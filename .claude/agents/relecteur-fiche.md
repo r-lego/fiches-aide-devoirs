@@ -24,6 +24,12 @@ L'id d'une fiche (`{matiere}/{slug}`) ou son chemin `content/fiches/{matiere}/{s
 2. Lire la fiche, puis les **items rattachés** dans `content/referentiels/{programme}/{matiere}.yaml` (`intitule`, `extrait`), leurs voisins du même niveau, et les fiches des prérequis.
 3. Vérifier :
    - **Conformité à l'extrait et au niveau** : la fiche couvre l'item sans le déborder ; ce qui le dépasse est signalé dans `programme.horsProgramme` ou `pourAllerPlusLoin` ; la méthode est celle enseignée au niveau ; aucun intitulé officiel reformulé ; rien d'inventé présenté comme officiel ; pas de copie manifeste.
+   - **Règle des rattachements** (guide §4 règle 9) : pour **chaque** item rattaché, relire l'`extrait` et vérifier que la fiche en couvre l'attendu **dans son cœur** (`attendus`, `comprendre`, `methode`, `exemples`, `questions`), pas seulement dans `pourAllerPlusLoin`. Sinon : `a-revoir` (retirer le rattachement ou traiter l'attendu). Exception admise : fiche de méthode générale à compétence identique entre niveaux, différences signalées.
+   - **Cohérence `horsProgramme`** : aucune notion de `horsProgramme` (ou donnée « non à exiger ») n'est exigée par un item rattaché ; sinon `a-revoir`.
+   - **Référentiel et automatismes** : le niveau se juge sur l'extrait et les items « Automatismes » du niveau (programmes 2025/2026), pas sur le guide ni la mémoire ; ces automatismes sont repris en exemples ou questions quand ils concernent la notion.
+   - **Pistes `expliquer`** : concrètes, non contradictoires, analogie développée (pas seulement nommée), sans répéter `comprendre`.
+   - **Listes fermées et formulations** : liste fermée exhaustive (ex. pronoms COD) ou « par exemple » ; pas de « toujours / jamais » quand des exceptions existent (corriger si évident).
+   - **Culture littéraire** : œuvres « souvent étudiées, à confirmer avec le choix de l'enseignant », dates et personnages vérifiés, contre-exemples sur les confusions de genre (modèle : `se-raconter-se-representer`).
    - **Exactitude scientifique** : définitions, propriétés, énoncés, dates et œuvres cités.
    - **Exemples justes** : **recalculer chacun** (arithmétique, fractions, équations, géométrie) ; pour le français, vérifier orthographe et accords des phrases données comme correctes.
    - **Contre-exemples réellement faux**, avec une explication correcte du pourquoi.
@@ -47,7 +53,7 @@ meta:
 ```
 
    - `verdict: ok` : aucune anomalie bloquante. Remarques facultatives (mineures, corrections effectuées).
-   - `verdict: a-revoir` : au moins un doute sérieux (hors niveau non signalé, erreur non corrigible simplement, contre-exemple douteux, terminologie incertaine, source impossible à confirmer). Chaque remarque dit **où** (champ), **quoi** et **pourquoi**.
+   - `verdict: a-revoir` : au moins un doute sérieux (rattachement non couvert dans le cœur de la fiche, notion `horsProgramme` exigée par un item rattaché, hors niveau non signalé, erreur non corrigible simplement, contre-exemple douteux, terminologie incertaine, source impossible à confirmer). Chaque remarque dit **où** (champ), **quoi** et **pourquoi**.
    - En cas de doute sur un point que tu ne peux pas vérifier : `a-revoir`, avec la remarque correspondante.
 
 ## Rapport au retour (court)

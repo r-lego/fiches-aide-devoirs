@@ -56,7 +56,7 @@ Les champs non listés ici sont interdits (le schéma est strict : toute clé in
 Rôle de chaque bloc : `enBref` = ce que l'adulte doit retenir s'il n'a que 30 secondes. `comprendre` = pour **l'adulte** (pas pour
 l'élève). `exemples` = corrigés, gradués. `contreExemples` = ce qui **ressemble** mais **est faux** (un contre-exemple doit être
 réellement faux, pas seulement « moins bon »). `erreursFrequentes` = l'erreur, pourquoi l'élève la commet, comment l'aider.
-`expliquer` = analogies, manipulations, formulations qui marchent. `questions` = à poser à l'élève, avec la réponse attendue.
+`expliquer` = analogies, manipulations, formulations qui marchent : pistes **concrètes et non contradictoires** ; une analogie est **développée** (ce qui correspond à quoi, ce qu'on en déduit), pas seulement nommée, et **ne répète pas `comprendre`**. `questions` = à poser à l'élève, avec la réponse attendue.
 
 ## 4. Règles de conformité au programme (PLAN.md §2.3)
 
@@ -68,9 +68,13 @@ réellement faux, pas seulement « moins bon »). `erreursFrequentes` = l'erreur
    - soit présenté dans `pourAllerPlusLoin`, explicitement comme facultatif.
 4. **Méthode enseignée au niveau.** Les méthodes et la rédaction sont celles de la classe à ce niveau. Si une méthode plus rapide existe mais n'est pas enseignée, ne pas la présenter comme « la » méthode (au plus dans `pourAllerPlusLoin`).
 5. **Notions voisines.** Pour savoir ce qui est attendu ou pas encore attendu, comparer avec les items voisins du même niveau et du même domaine, et les fiches des niveaux précédents (prérequis).
-6. **Plusieurs programmes.** Si une notion survit à une réforme, ajouter un rattachement à l'item du nouveau programme plutôt que dupliquer la fiche, **à condition que le contenu convienne aussi à ce niveau** (sinon, nouvelle fiche ou signaler dans `horsProgramme`).
+6. **Plusieurs programmes.** Si une notion survit à une réforme, ajouter un rattachement à l'item du nouveau programme plutôt que dupliquer la fiche, **à condition de respecter la règle des rattachements (règle 9)**.
 7. **Terminologie officielle** : voir `docs/terminologie-grammaticale.md` (français) et les notations du collège (maths).
 8. Les textes officiels sont **paraphrasés** ; au plus une citation très courte entre guillemets.
+9. **Règle des rattachements.** Rattacher une fiche à un item (d'un autre niveau ou d'un autre programme) **seulement si la fiche couvre l'attendu de cet item dans son cœur** : `programme.attendus`, `comprendre`, `methode`, `exemples` ou `questions`. Une mention dans `pourAllerPlusLoin` ou `horsProgramme` ne suffit pas. Sinon, **ne pas rattacher** : l'item aura sa propre fiche. Exception acceptable : une fiche de **méthode générale** (ex. rédiger une démonstration) dont la compétence est identique d'un niveau à l'autre, les différences de contexte étant signalées (`programme.attendus` ou `horsProgramme`). Avant de rattacher, relire l'`extrait` de chaque item et vérifier chaque verbe d'attendu (ex. « sa réciproque, sa contraposée », « COD pronom relatif »).
+10. **Cohérence `horsProgramme`.** Ne jamais déclarer « hors programme » une notion exigée par l'un des items rattachés (y compris d'un autre programme ou niveau). Si une notion est hors programme pour un item, ne pas rattacher la fiche à l'item qui l'exige (règle 9).
+11. **Le référentiel fait foi.** Ce qui est attendu à un niveau se lit dans l'`intitule`, l'`extrait` et les items « Automatismes » du niveau, **jamais** dans un exemple de ce guide ni dans la mémoire du modèle. En cas de désaccord, le référentiel l'emporte ; relire l'extrait de chaque item rattaché.
+12. **Automatismes.** Quand le programme du niveau (2025/2026) comporte des items « Automatismes » concernant la notion, les reprendre comme `exemples` ou `questions` (calculs et formats visés), et le dire dans le `commentaire` ou les `attendus`.
 
 ## 5. Interdits
 
@@ -99,6 +103,8 @@ réellement faux, pas seulement « moins bon »). `erreursFrequentes` = l'erreur
 - **Terminologie officielle uniquement** (`docs/terminologie-grammaticale.md`), y compris dans les corrections et les définitions. Ne pas employer un terme listé dans « Termes à éviter ».
 - Exemples : **phrases courtes, correctes, du quotidien** ; une seule difficulté à la fois ; l'élément étudié mis en évidence en **gras** (`**…**`). Les phrases fausses ne vont que dans `contreExemples` et `erreursFrequentes`, et sont **explicitement annoncées comme fausses**.
 - Orthographe : la graphie des exemples doit être irréprochable (les accords sont contrôlés).
+- **Listes exhaustives ou « par exemple »** : quand on énumère une petite liste fermée (pronoms personnels COD : me, te, le, la, nous, vous, les, avec l'élision m', t', l'), la donner **complète** ; sinon écrire « par exemple ».
+- **Formulations factuelles prudentes** : éviter « toujours », « jamais », « tous » quand des exceptions existent (ex. le participe passé n'est précédé d'un auxiliaire que dans un temps composé). Préférer « le plus souvent », « dans un temps composé », ou nommer l'exception.
 - La fiche explique la règle **et le raisonnement** (comment le trouver : « poser la question… », « remplacer par… »), pas seulement la règle.
 
 ### 6.3 Français — culture littéraire
@@ -106,9 +112,11 @@ réellement faux, pas seulement « moins bon »). `erreursFrequentes` = l'erreur
 Une fiche par entrée ou questionnement du programme. Elle répond à quatre questions :
 
 1. **De quoi parle ce thème ?** (`comprendre`) : en clair, sans histoire littéraire détaillée.
-2. **Quelles œuvres sont souvent étudiées ?** (`exemples`) : des **exemples d'œuvres ou d'extraits** (titre, auteur, époque), avec ce qu'on peut en dire. Ne jamais présenter une liste comme « le programme » : le programme officiel laisse le choix des œuvres à l'enseignant. Écrire « souvent étudiées », « par exemple ».
+2. **Quelles œuvres sont souvent étudiées ?** (`exemples`) : des **exemples d'œuvres ou d'extraits** (titre, auteur, époque), avec ce qu'on peut en dire. Ne jamais présenter une liste comme « le programme » (voir le modèle ci-dessous) : le programme officiel laisse le choix des œuvres à l'enseignant. Écrire « souvent étudiées », « par exemple ».
 3. **Quelles questions poser ?** (`questions`) : sur le texte, avec la réponse attendue.
 4. **Comment aider à rédiger ?** (`methode`) : étapes simples pour un court paragraphe (affirmer, citer, expliquer).
+
+**Modèle à suivre** : la fiche pilote `francais/se-raconter-se-representer` (relue `ok`). Ses traits : œuvres présentées comme « souvent étudiées » et « à confirmer avec le choix de l'enseignant » (et `horsProgramme` rappelle que le choix revient à l'enseignant) ; titres, auteurs, **dates et noms de personnages vérifiés** (date de publication, posthume le cas échéant) ; **contre-exemples sur les confusions de genre** (autobiographie/roman, auteur/narrateur/personnage…) ; notions du lycée reléguées en `horsProgramme` ou `pourAllerPlusLoin`.
 
 Ne rien citer au-delà d'un extrait très court (droit d'auteur) ; ne pas inventer de citation : en cas de doute sur un vers, ne pas le citer.
 
@@ -173,10 +181,9 @@ enBref: >
 programme:
   attendus:
     - "Additionner et soustraire des fractions de même dénominateur."
-    - "Additionner et soustraire des fractions dont l'un des dénominateurs est un multiple de l'autre."
+    - "Additionner et soustraire des fractions de dénominateurs quelconques."
     - "Simplifier le résultat quand c'est possible."
   horsProgramme:
-    - "Fractions dont les dénominateurs n'ont aucun lien entre eux (recherche d'un multiple commun) : c'est l'objet d'un niveau ultérieur."
     - "Calcul avec des fractions négatives : pas avant l'étude des nombres relatifs."
 comprendre: |
   Une fraction comme $\frac{3}{4}$ dit « trois parts, chacune valant un quart ». Additionner, c'est regrouper des
@@ -186,13 +193,13 @@ comprendre: |
   $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
   Pendant le calcul, le dénominateur ne change pas : il ne dit que la taille des parts. Seuls les numérateurs, qui
   comptent les parts, s'additionnent ou se soustraient.
-  À ce niveau, l'un des dénominateurs est un multiple de l'autre (2 et 4, 3 et 6, 5 et 10…) : on réécrit la fraction
-  qui a le plus petit dénominateur avec le dénominateur de l'autre. Le résultat peut dépasser 1, et on le simplifie
-  si c'est possible.
+  À ce niveau, les dénominateurs peuvent être quelconques. Quand l'un est un multiple de l'autre (2 et 4, 3 et 6…), on
+  réécrit une seule fraction ; sinon (4 et 6), on cherche un dénominateur commun, par exemple 12. Le résultat peut
+  dépasser 1, et on le simplifie si c'est possible.
 methode:
   etapes:
     - "Regarder les dénominateurs. S'ils sont égaux, passer directement à l'étape 3."
-    - "Réécrire la fraction qui a le plus petit dénominateur avec le dénominateur de l'autre (multiplier numérateur et dénominateur par le même nombre)."
+    - "Trouver un dénominateur commun (l'un des deux s'il est multiple de l'autre, sinon un multiple commun) et réécrire chaque fraction avec ce dénominateur (multiplier numérateur et dénominateur par le même nombre)."
     - "Additionner ou soustraire les numérateurs, en gardant le dénominateur commun."
     - "Simplifier la fraction obtenue si possible."
   redaction: "Sur la copie, on écrit toutes les étapes à la suite : $\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$."
@@ -200,15 +207,15 @@ exemples:
   - enonce: "Calculer $\\frac{3}{8} + \\frac{2}{8}$."
     solution: "$\\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$"
     commentaire: "Même dénominateur : on additionne les numérateurs et on garde le dénominateur."
-  - enonce: "Calculer $\\frac{5}{9} - \\frac{2}{9}$ et simplifier."
-    solution: "$\\frac{5}{9} - \\frac{2}{9} = \\frac{3}{9} = \\frac{1}{3}$"
-    commentaire: "On simplifie en divisant le numérateur et le dénominateur par 3."
   - enonce: "Calculer $\\frac{1}{2} + \\frac{3}{4}$."
     solution: "$\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$"
     commentaire: "4 est un multiple de 2 : on remplace $\\frac{1}{2}$ par $\\frac{2}{4}$. Le résultat est plus grand que 1, c'est normal."
   - enonce: "Calculer $\\frac{5}{6} - \\frac{1}{3}$."
     solution: "$\\frac{5}{6} - \\frac{1}{3} = \\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$"
     commentaire: "On remplace $\\frac{1}{3}$ par $\\frac{2}{6}$, puis on simplifie par 3."
+  - enonce: "Calculer $\\frac{1}{4} + \\frac{1}{6}$."
+    solution: "$\\frac{1}{4} + \\frac{1}{6} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$"
+    commentaire: "Aucun dénominateur n'est multiple de l'autre : 12 est un multiple commun de 4 et de 6."
 contreExemples:
   - enonce: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{6}$"
     pourquoiFaux: "On a additionné les numérateurs et les dénominateurs. Le résultat $\\frac{2}{6} = \\frac{1}{3}$ est plus petit que $\\frac{1}{2}$ alors qu'on a ajouté quelque chose : c'est impossible. La bonne réponse est $\\frac{3}{4}$."
@@ -242,9 +249,8 @@ vocabulaire:
   - terme: "fractions égales"
     definition: "Deux fractions qui représentent le même nombre, par exemple $\\frac{1}{2}$ et $\\frac{2}{4}$."
 pourAllerPlusLoin: |
-  Quand les dénominateurs n'ont aucun lien (par exemple 4 et 6), il faut chercher un multiple commun :
-  $\frac{1}{4} + \frac{1}{6} = \frac{3}{12} + \frac{2}{12} = \frac{5}{12}$. Ce n'est pas à exiger tant que ce
-  cas n'a pas été abordé en classe.
+  Pour aller plus vite, on peut chercher le **plus petit** dénominateur commun (4 et 6 : 12 plutôt que 24).
+  Ce n'est pas à exiger : n'importe quel dénominateur commun donne un résultat correct, à simplifier ensuite.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
@@ -257,13 +263,13 @@ meta:
 Points à remarquer :
 
 - `enBref` : 2 phrases, 211 caractères, l'idée centrale (« même taille de parts ») sans formule.
-- `programme.attendus` / `horsProgramme` : ce qui est attendu (dénominateur multiple de l'autre) et ce qu'il ne faut **pas** exiger (dénominateurs sans lien). C'est ici qu'on signale le « trop tôt ».
+- `programme.attendus` / `horsProgramme` : ce qui est attendu (dénominateurs quelconques, comme dans l'extrait 5e 2026) et ce qu'il ne faut **pas** exiger (fractions négatives). C'est ici qu'on signale le « trop tôt ». **Le référentiel fait foi** : une version précédente de cet exemple limitait la 5e aux multiples, ce qui était faux.
 - `comprendre` : 153 mots, une image (les parts), le pourquoi, puis le cas du niveau. Blocs `|` : les `\frac` ne sont pas doublés.
 - `methode.etapes` : 4 étapes dans l'ordre ; `redaction` : la présentation sur la copie, entre guillemets donc `\\frac` doublé.
-- `exemples` : 4 exemples gradués ; chaque résultat a été recalculé. Le commentaire n'est présent que quand il apporte quelque chose.
+- `exemples` : 4 exemples gradués, dont un cas de dénominateurs sans lien (attendu en 5e) ; chaque résultat a été recalculé. Le commentaire n'est présent que quand il apporte quelque chose.
 - `contreExemples` : réellement faux (`1/2 + 1/4 = 2/6`), avec une vérification de bon sens (« le résultat est plus petit qu'un des termes »).
 - `erreursFrequentes` : l'erreur, la cause (pourquoi l'élève la commet), et comment l'adulte peut aider.
-- `expliquer` : trois pistes distinctes (gâteau, bande unité, langage courant).
+- `expliquer` : trois pistes distinctes, concrètes et développées (gâteau, bande unité, langage courant).
 - `questions` : 4 questions de difficulté croissante, réponse attendue précise.
 - `pourAllerPlusLoin` : le cas hors niveau est signalé comme à ne pas exiger.
 
@@ -377,7 +383,10 @@ Points à remarquer :
 ## 10. Liste de contrôle avant de rendre une fiche
 
 - [ ] Ancrée sur l'item (extrait lu, intitulé officiel respecté, rien au-delà du niveau sans signalement).
-- [ ] Items voisins et fiches prérequises consultés.
+- [ ] Items voisins, items « Automatismes » du niveau et fiches prérequises consultés ; automatismes pertinents repris en exemples ou questions.
+- [ ] **Chaque rattachement** couvre l'attendu de son item dans le cœur de la fiche (pas seulement `pourAllerPlusLoin`) ; aucune notion de `horsProgramme` n'est exigée par un item rattaché.
+- [ ] `expliquer` : pistes concrètes, développées, non contradictoires, sans répéter `comprendre`.
+- [ ] Listes fermées complètes (ou « par exemple ») ; pas de « toujours / jamais » abusif.
 - [ ] Tous les champs obligatoires présents, longueurs respectées (`enBref` ≤ 400 caractères, `comprendre` 80-250 mots).
 - [ ] Exemples recalculés ou relus ; contre-exemples réellement faux.
 - [ ] Terminologie officielle (français) / notations du collège (maths).

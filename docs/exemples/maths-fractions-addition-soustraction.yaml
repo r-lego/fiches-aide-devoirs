@@ -1,96 +1,112 @@
-# EXEMPLE ILLUSTRATIF (voir docs/guide-redaction.md) : l'id d'item ci-dessous ne correspond pas
-# forcément à un référentiel existant. Ne pas copier dans content/fiches/.
 id: maths/fractions-addition-soustraction
-titre: "Additionner et soustraire des fractions"
+titre: "Additionner et soustraire des fractions, résoudre des problèmes"
 matiere: maths
 rattachements:
-  - college-c4-2026.maths.5e.nombres-calcul.fractions-addition-soustraction
-prerequis: [maths/fractions-sens, maths/fractions-egalite]
-voirAussi: [maths/fractions-comparaison]
+  - college-c4-2026.maths.5e.nombres-calcul.fractions-addition
+  - college-c4-2026.maths.5e.nombres-calcul.fractions-problemes-addition
+prerequis: [maths/fractions-egalite, maths/fractions-comparaison]
+voirAussi: [maths/multiples-diviseurs]
 dureeLecture: 5
 enBref: >
-  On ne peut additionner ou soustraire que des parts de même taille : il faut donc d'abord
-  écrire les deux fractions avec le même dénominateur. Ensuite, on garde ce dénominateur
-  et on calcule avec les numérateurs.
+  On ne peut additionner ou soustraire que des parts de même taille. Si les dénominateurs sont
+  différents, on commence par écrire les deux fractions avec un même dénominateur. Ensuite, on
+  garde ce dénominateur et on calcule seulement avec les numérateurs.
 programme:
   attendus:
-    - "Additionner et soustraire des fractions de même dénominateur."
-    - "Additionner et soustraire des fractions dont l'un des dénominateurs est un multiple de l'autre."
-    - "Simplifier le résultat quand c'est possible."
+    - "Additionner et soustraire des fractions, y compris quand les dénominateurs sont différents (dénominateurs quelconques, mais de taille raisonnable)."
+    - "Trouver un dénominateur commun, en s'aidant des multiples des dénominateurs."
+    - "Additionner ou soustraire un nombre entier et une fraction (par exemple $3 + \\frac{2}{5}$ ou $1 - \\frac{2}{3}$)."
+    - "Résoudre des problèmes qui se traduisent par une addition ou une soustraction de fractions, et vérifier que le résultat est vraisemblable."
   horsProgramme:
-    - "Fractions dont les dénominateurs n'ont aucun lien entre eux (recherche d'un multiple commun) : c'est l'objet d'un niveau ultérieur."
-    - "Calcul avec des fractions négatives : pas avant l'étude des nombres relatifs."
+    - "Chercher systématiquement le plus petit dénominateur commun ou simplifier chaque résultat : la simplification des fractions est travaillée en 4e. Un dénominateur commun quelconque, même grand, est accepté."
+    - "Fractions négatives ou calculs avec des nombres relatifs fractionnaires : ils viennent plus tard."
+    - "Multiplication et division de fractions : niveaux suivants."
 comprendre: |
-  Une fraction comme $\frac{3}{4}$ dit « trois parts, chacune valant un quart ». Additionner, c'est regrouper des
-  parts : deux quarts plus un quart font trois quarts. Cela ne marche que parce que les parts ont la même taille.
-  Pour $\frac{1}{2} + \frac{1}{4}$, les parts sont de tailles différentes (des moitiés et des quarts). On les rend
-  comparables en découpant la moitié en deux quarts : $\frac{1}{2} = \frac{2}{4}$. On obtient alors
-  $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
-  Pendant le calcul, le dénominateur ne change pas : il ne dit que la taille des parts. Seuls les numérateurs, qui
-  comptent les parts, s'additionnent ou se soustraient.
-  À ce niveau, l'un des dénominateurs est un multiple de l'autre (2 et 4, 3 et 6, 5 et 10…) : on réécrit la fraction
-  qui a le plus petit dénominateur avec le dénominateur de l'autre. Le résultat peut dépasser 1, et on le simplifie
-  si c'est possible.
+  Une fraction comme $\frac{3}{4}$ se lit « trois parts, chacune valant un quart ». Additionner, c'est regrouper des
+  parts : deux quarts et un quart font trois quarts. Cela n'a de sens que si les parts ont la même taille, comme on
+  ne peut pas additionner « 2 pommes » et « 3 poires » sans dire « 5 fruits ».
+  Pour $\frac{2}{5} + \frac{1}{4}$, les parts sont des cinquièmes et des quarts. On découpe alors tout en vingtièmes :
+  $\frac{2}{5} = \frac{8}{20}$ et $\frac{1}{4} = \frac{5}{20}$. On compte ensuite : $\frac{8}{20} + \frac{5}{20} = \frac{13}{20}$.
+  Le dénominateur ne change pas pendant le calcul : il indique seulement la taille des parts. Seuls les numérateurs,
+  qui comptent les parts, s'additionnent ou se soustraient.
+  Le dénominateur commun est un multiple des deux dénominateurs. Si l'un est multiple de l'autre (7 et 21), on prend
+  le plus grand. Sinon, le produit des deux fonctionne toujours (5 × 4 = 20). On peut aussi chercher un plus petit
+  multiple commun, mais ce n'est pas obligatoire.
+  Un nombre entier s'écrit comme une fraction : $3 = \frac{15}{5}$.
 methode:
   etapes:
     - "Regarder les dénominateurs. S'ils sont égaux, passer directement à l'étape 3."
-    - "Réécrire la fraction qui a le plus petit dénominateur avec le dénominateur de l'autre (multiplier numérateur et dénominateur par le même nombre)."
+    - "Chercher un multiple commun aux deux dénominateurs (l'un des deux s'il est multiple de l'autre, sinon leur produit), puis réécrire chaque fraction avec ce dénominateur, en multipliant le numérateur et le dénominateur par le même nombre. Un nombre entier s'écrit avec le dénominateur voulu (par exemple $1 = \\frac{3}{3}$)."
     - "Additionner ou soustraire les numérateurs, en gardant le dénominateur commun."
-    - "Simplifier la fraction obtenue si possible."
-  redaction: "Sur la copie, on écrit toutes les étapes à la suite : $\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$."
+    - "Dans un problème, conclure par une phrase avec l'unité ou la situation, et vérifier que le résultat est plausible (une fraction de la tablette mangée est inférieure à 1)."
+  redaction: "Sur la copie, une égalité par ligne ou à la suite : $\\frac{2}{5} + \\frac{1}{4} = \\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$."
 exemples:
-  - enonce: "Calculer $\\frac{3}{8} + \\frac{2}{8}$."
-    solution: "$\\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$"
-    commentaire: "Même dénominateur : on additionne les numérateurs et on garde le dénominateur."
-  - enonce: "Calculer $\\frac{5}{9} - \\frac{2}{9}$ et simplifier."
-    solution: "$\\frac{5}{9} - \\frac{2}{9} = \\frac{3}{9} = \\frac{1}{3}$"
-    commentaire: "On simplifie en divisant le numérateur et le dénominateur par 3."
-  - enonce: "Calculer $\\frac{1}{2} + \\frac{3}{4}$."
-    solution: "$\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$"
-    commentaire: "4 est un multiple de 2 : on remplace $\\frac{1}{2}$ par $\\frac{2}{4}$. Le résultat est plus grand que 1, c'est normal."
-  - enonce: "Calculer $\\frac{5}{6} - \\frac{1}{3}$."
-    solution: "$\\frac{5}{6} - \\frac{1}{3} = \\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$"
-    commentaire: "On remplace $\\frac{1}{3}$ par $\\frac{2}{6}$, puis on simplifie par 3."
+  - enonce: "Calculer $\\frac{3}{5} + \\frac{4}{5}$."
+    solution: "$\\frac{3}{5} + \\frac{4}{5} = \\frac{7}{5}$"
+    commentaire: "Même dénominateur : on additionne les numérateurs et on garde 5. Le résultat est supérieur à 1, c'est normal (7 cinquièmes, c'est plus qu'une unité)."
+  - enonce: "Calculer $\\frac{4}{7} - \\frac{2}{21}$."
+    solution: "$\\frac{4}{7} - \\frac{2}{21} = \\frac{12}{21} - \\frac{2}{21} = \\frac{10}{21}$"
+    commentaire: "21 est un multiple de 7 : on écrit $\\frac{4}{7} = \\frac{4 \\times 3}{7 \\times 3} = \\frac{12}{21}$."
+  - enonce: "Calculer $\\frac{2}{5} + \\frac{1}{4}$."
+    solution: "$\\frac{2}{5} + \\frac{1}{4} = \\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$"
+    commentaire: "Aucun dénominateur n'est multiple de l'autre : on prend 5 × 4 = 20 comme dénominateur commun."
+  - enonce: "Léa mange $\\frac{1}{3}$ d'une tablette de chocolat et Hugo en mange $\\frac{1}{4}$. Quelle fraction de la tablette ont-ils mangée ensemble ? Quelle fraction en reste-t-il ?"
+    solution: "Ensemble : $\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$. Il reste : $1 - \\frac{7}{12} = \\frac{12}{12} - \\frac{7}{12} = \\frac{5}{12}$. Ils ont mangé les $\\frac{7}{12}$ de la tablette et il en reste les $\\frac{5}{12}$."
+    commentaire: "Vérification : $\\frac{7}{12} + \\frac{5}{12} = \\frac{12}{12} = 1$, la tablette entière. Le mot « ensemble » signale une addition, « il reste » une soustraction à partir de 1."
 contreExemples:
-  - enonce: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{6}$"
-    pourquoiFaux: "On a additionné les numérateurs et les dénominateurs. Le résultat $\\frac{2}{6} = \\frac{1}{3}$ est plus petit que $\\frac{1}{2}$ alors qu'on a ajouté quelque chose : c'est impossible. La bonne réponse est $\\frac{3}{4}$."
-  - enonce: "$\\frac{3}{4} - \\frac{1}{2} = \\frac{2}{2}$"
-    pourquoiFaux: "On a soustrait les numérateurs et les dénominateurs sans rendre les parts comparables ; de plus $\\frac{2}{2} = 1$ est plus grand que $\\frac{3}{4}$ alors qu'on a retiré quelque chose. Avec $\\frac{1}{2} = \\frac{2}{4}$, on trouve $\\frac{3}{4} - \\frac{2}{4} = \\frac{1}{4}$."
+  - enonce: "$\\frac{1}{3} + \\frac{1}{4} = \\frac{2}{7}$ (faux)"
+    pourquoiFaux: "On a additionné les numérateurs et les dénominateurs. Or $\\frac{2}{7}$ est plus petit que $\\frac{1}{3}$, alors qu'on a ajouté une quantité : c'est impossible. La bonne réponse est $\\frac{7}{12}$."
+  - enonce: "$3 + \\frac{2}{5} = \\frac{5}{5}$ (faux)"
+    pourquoiFaux: "$\\frac{5}{5}$ vaut 1, alors que le résultat doit être plus grand que 3. On a ajouté 3 et 2 en haut en oubliant que 3 unités valent $\\frac{15}{5}$. Le bon résultat est $\\frac{15}{5} + \\frac{2}{5} = \\frac{17}{5}$."
 erreursFrequentes:
-  - erreur: "Additionner les numérateurs ET les dénominateurs."
-    cause: "L'élève lit la fraction comme « deux nombres l'un sur l'autre » et calcule en haut et en bas, comme il le fait pour la multiplication."
-    commentAider: "Revenir à un dessin : une barre de chocolat coupée en 2, une autre en 4. Demander : « Peut-on dire combien de parts on a, si elles n'ont pas la même taille ? »"
-  - erreur: "Changer le dénominateur sans changer le numérateur (écrire $\\frac{1}{2} = \\frac{1}{4}$)."
-    cause: "L'élève retient « il faut un 4 en bas » mais oublie que la fraction doit rester égale."
-    commentAider: "Faire constater, sur un dessin, qu'une moitié vaut deux quarts : ce qu'on fait en bas, on le fait en haut."
+  - erreur: "Additionner les numérateurs ET les dénominateurs (par exemple $\\frac{2}{5} + \\frac{1}{4} = \\frac{3}{9}$)."
+    cause: "L'élève lit une fraction comme deux nombres l'un sur l'autre et calcule en haut et en bas, comme pour la multiplication."
+    commentAider: "Revenir à un dessin : une tablette coupée en 5, une autre en 4. Demander : « Peut-on dire combien de parts on a, si elles n'ont pas la même taille ? » Faire aussi constater que le résultat est plus petit qu'un des termes."
+  - erreur: "Changer le dénominateur sans changer le numérateur (écrire $\\frac{2}{5} = \\frac{2}{20}$)."
+    cause: "L'élève retient qu'il faut un 20 en bas, mais oublie que la fraction doit rester égale."
+    commentAider: "Rappeler : ce qu'on fait en bas, on le fait en haut. Sur un dessin, montrer qu'un cinquième vaut quatre vingtièmes."
+  - erreur: "Oublier de transformer l'entier dans $1 - \\frac{2}{3}$ ou $3 + \\frac{2}{5}$."
+    cause: "L'entier n'a pas de « barre de fraction », donc l'élève ne voit pas qu'il a lui aussi un dénominateur à mettre."
+    commentAider: "Demander : « Combien de tiers y a-t-il dans 1 ? » Réponse : 3 tiers, donc $1 = \\frac{3}{3}$."
 expliquer:
-  - "Parler de parts de gâteau : on ne peut pas compter ensemble des moitiés et des quarts sans les découper de la même façon. On découpe les moitiés en quarts, puis on compte."
-  - "Utiliser une bande unité (ou une règle graduée) découpée en 2, 4 et 8 : l'élève voit directement que $\\frac{1}{2}$ et $\\frac{2}{4}$ occupent la même place."
-  - "Rapprocher du langage courant : « 2 pommes + 3 pommes = 5 pommes ». Les « pommes » sont les quarts ; on ne change pas d'unité en comptant."
+  - "Parler de parts de gâteau ou de pizza : on ne peut pas compter ensemble des cinquièmes et des quarts sans les découper de la même façon. On redécoupe tout en vingtièmes, puis on compte."
+  - "Utiliser une bande de papier de 20 carreaux : un cinquième, c'est 4 carreaux, un quart, c'est 5 carreaux. L'élève voit que $\\frac{2}{5} + \\frac{1}{4}$ fait 8 + 5 = 13 carreaux sur 20."
+  - "Faire le rapprochement avec le langage courant : « 2 pommes + 3 pommes = 5 pommes ». Les « pommes » sont les vingtièmes ; on ne change pas d'unité en comptant."
+  - "Pour un problème, faire d'abord un schéma (un rectangle représentant le tout), puis demander ce qu'on cherche : un total (addition) ou ce qui reste (soustraction)."
 questions:
   - question: "Combien font $\\frac{2}{7} + \\frac{4}{7}$ ?"
-    reponseAttendue: "$\\frac{6}{7}$ : on garde le dénominateur 7."
-  - question: "Comment écrire $\\frac{1}{3}$ avec 6 en bas ?"
-    reponseAttendue: "$\\frac{2}{6}$ : on multiplie en haut et en bas par 2."
-  - question: "Combien font $\\frac{1}{3} + \\frac{1}{6}$ ?"
-    reponseAttendue: "$\\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$."
-  - question: "Pourquoi le résultat de $\\frac{1}{2} + \\frac{1}{4}$ s'exprime-t-il en quarts ?"
-    reponseAttendue: "Parce qu'on ne peut compter ensemble que des parts de même taille : on travaille en quarts, donc le résultat est $\\frac{3}{4}$."
+    reponseAttendue: "$\\frac{6}{7}$ : on garde le dénominateur 7 et on additionne les numérateurs."
+  - question: "Comment écrire $\\frac{1}{3}$ avec 12 en bas ?"
+    reponseAttendue: "$\\frac{4}{12}$ : on multiplie le numérateur et le dénominateur par 4."
+  - question: "Combien font $\\frac{3}{4} - \\frac{1}{6}$ ?"
+    reponseAttendue: "On prend 24 comme dénominateur commun : $\\frac{18}{24} - \\frac{4}{24} = \\frac{14}{24}$. (Avec 12 : $\\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$, même valeur.)"
+  - question: "Combien font $1 - \\frac{2}{3}$ ?"
+    reponseAttendue: "$\\frac{3}{3} - \\frac{2}{3} = \\frac{1}{3}$."
+  - question: "Une recette utilise $\\frac{1}{2}$ litre de lait puis $\\frac{1}{3}$ litre. Combien de lait au total ?"
+    reponseAttendue: "$\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$ : cinq sixièmes de litre, un peu moins d'un litre."
 vocabulaire:
   - terme: "dénominateur"
     definition: "Le nombre du bas d'une fraction : il indique en combien de parts égales l'unité est partagée."
   - terme: "numérateur"
     definition: "Le nombre du haut d'une fraction : il indique combien de parts on prend."
+  - terme: "dénominateur commun"
+    definition: "Un dénominateur identique donné aux deux fractions, qui est un multiple des deux dénominateurs de départ."
   - terme: "fractions égales"
     definition: "Deux fractions qui représentent le même nombre, par exemple $\\frac{1}{2}$ et $\\frac{2}{4}$."
 pourAllerPlusLoin: |
-  Quand les dénominateurs n'ont aucun lien (par exemple 4 et 6), il faut chercher un multiple commun :
-  $\frac{1}{4} + \frac{1}{6} = \frac{3}{12} + \frac{2}{12} = \frac{5}{12}$. Ce n'est pas à exiger tant que ce
-  cas n'a pas été abordé en classe.
+  Pour des dénominateurs comme 4 et 6, le plus petit multiple commun est 12, et non 24 :
+  $\frac{3}{4} - \frac{1}{6} = \frac{9}{12} - \frac{2}{12} = \frac{7}{12}$. Les nombres restent plus petits et
+  le résultat est déjà simplifié. Ce n'est pas exigé à ce niveau : le résultat $\frac{14}{24}$ est correct, et la
+  simplification d'une fraction sera travaillée en 4e.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
   relecture:
     verdict: ok
-    remarques: []
+    remarques:
+      - "Tous les calculs ont été recalculés (exemples, contre-exemples, questions, pourAllerPlusLoin) : aucun n'est faux. Aucune correction factuelle nécessaire."
+      - "Conformité : les exemples reprennent les automatismes 5e (3/5+4/5, 4/7-2/21, 2/5+1/4, 1-2/3, 3+2/5) ; dénominateurs quelconques conformes à l'extrait officiel 5e (l'exemple du guide, limité aux multiples, est volontairement dépassé)."
+      - "La simplification est correctement placée dans horsProgramme et pourAllerPlusLoin : l'item fractions-simplifier appartient au référentiel 4e."
+      - "Contre-exemples réellement faux (2/7 < 1/3 ; 5/5 = 1 < 3) et explications correctes. LaTeX cohérent (antislashs doublés entre guillemets, non doublés dans les blocs | et >). Longueurs conformes (enBref 268 caractères, comprendre environ 183 mots)."
+      - "Mineur, non bloquant : le rattachement porte sur les deux items fractions-addition et fractions-problemes-addition, ce qui est cohérent avec le contenu."
   majLe: 2026-11-28

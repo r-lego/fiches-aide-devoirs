@@ -1,0 +1,113 @@
+id: francais/se-raconter-se-representer
+titre: "Se raconter, se représenter : autobiographie et écriture de soi"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.culture-litteraire.se-raconter-se-representer
+prerequis: []
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Ce questionnement porte sur les textes où un auteur parle de lui-même : autobiographie,
+  mémoires, autoportrait, roman autobiographique. En 3e, l'élève lit au moins un livre en entier
+  et apprend à distinguer l'auteur, le narrateur et le personnage, et à voir comment on se met
+  en scène en écrivant.
+programme:
+  attendus:
+    - "Découvrir différentes formes d'écriture de soi et d'autoportrait."
+    - "Lire en entier un livre relevant de l'autobiographie ou du roman autobiographique (lecture intégrale)."
+    - "Comprendre qu'un auteur qui se raconte choisit, organise et met en forme ses souvenirs : il se représente, il ne se contente pas de tout dire."
+    - "Écrire pour se raconter ou se représenter, en s'inspirant des textes lus."
+  horsProgramme:
+    - "Théories littéraires sur le genre (par exemple le « pacte autobiographique ») : c'est du domaine du lycée et de l'université."
+    - "Histoire détaillée du genre, de l'Antiquité à nos jours : on situe simplement les œuvres dans le temps."
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Se raconter, c'est écrire sur sa propre vie : l'enfance, une époque, une rencontre, une blessure, une vocation.
+  Plusieurs formes existent. L'**autobiographie** raconte la vie de l'auteur, souvent de façon chronologique, et
+  l'auteur, le narrateur et le personnage principal sont une seule et même personne (en général, on lit « je »).
+  Les **mémoires** racontent surtout ce que l'auteur a vu et vécu des événements de son temps. L'**autoportrait**
+  ne raconte pas forcément une histoire : il dessine, avec des mots, qui l'on est (caractère, goûts, défauts).
+  Le **roman autobiographique** s'inspire de la vie de l'auteur, mais l'auteur invente, change des noms ou
+  des faits, et le personnage porte souvent un autre nom.
+  L'idée clé pour l'élève : un texte autobiographique n'est jamais une simple photographie. L'auteur choisit ce qu'il
+  raconte, comment, et pourquoi (comprendre, se justifier, témoigner, garder une trace). Il donne de lui une image.
+  Pour l'adulte qui aide : le mot « je » de l'auteur adulte n'est pas celui de l'enfant qu'il fut. On peut demander
+  à l'élève qui parle, à quel moment de sa vie, et ce que l'auteur cherche à montrer de lui.
+methode:
+  etapes:
+    - "Identifier la forme : qui dit « je », est-ce que l'auteur le dit, le livre se présente-t-il comme un récit de vie ou comme un roman ?"
+    - "Repérer le moment raconté (enfance, adolescence, âge adulte) et le moment où l'on raconte : la distance entre les deux."
+    - "Dire en une phrase ce que l'auteur cherche à montrer de lui (un souvenir, un sentiment, une image de lui-même)."
+    - "Relever un ou deux indices dans le texte (un mot, un souvenir, un jugement) qui le montrent."
+    - "Rédiger un court paragraphe : j'affirme, je cite, j'explique."
+  redaction: "Modèle de paragraphe : « Dans cet extrait, l'auteur se présente comme … Il écrit : « … ». Cela montre que … » Pour un sujet d'écriture : raconter un souvenir précis à la première personne, dire ce qu'on a ressenti, puis ce que ce souvenir change pour soi aujourd'hui."
+exemples:
+  - enonce: "Marcel Pagnol, *La Gloire de mon père* (1957) : souvenirs d'enfance d'un écrivain, dans le sud de la France."
+    solution: "Une autobiographie : l'auteur adulte raconte son enfance avec le regard et la tendresse de l'adulte, en gardant le ton de l'enfant qu'il fut."
+    commentaire: "Œuvre souvent étudiée : récit chronologique, facile d'accès, qui permet de bien distinguer l'adulte qui raconte et l'enfant raconté."
+  - enonce: "Jean-Jacques Rousseau, *Les Confessions* (publiées à partir de 1782) : un auteur qui veut se montrer tel qu'il est, défauts compris."
+    solution: "Une autobiographie qui est aussi une défense de soi : Rousseau raconte ses fautes et ses qualités pour se faire comprendre du lecteur."
+    commentaire: "Souvent étudiée par extraits. Elle montre qu'on peut se raconter pour se justifier autant que pour témoigner."
+  - enonce: "Nathalie Sarraute, *Enfance* (1983), ou Marjane Satrapi, *Persepolis* (bande dessinée, 2000-2003) : deux façons de se raconter autrement."
+    solution: "Sarraute fait dialoguer l'auteure avec une voix qui questionne ses souvenirs ; Satrapi se représente en dessin, enfant puis adolescente, pendant la révolution iranienne. Les deux disent « je », avec des formes très différentes."
+    commentaire: "Exemples fréquents pour montrer que l'écriture de soi prend des formes variées, y compris en images."
+  - enonce: "Albert Camus, *Le Premier Homme* (publié en 1994, après sa mort) ou Jules Vallès, *L'Enfant* (1878) : des romans qui s'inspirent de la vie de l'auteur."
+    solution: "Des romans autobiographiques : le personnage (Jacques Cormery chez Camus, Jacques Vingtras chez Vallès) a un autre nom que l'auteur, qui s'inspire de son enfance sans prétendre tout raconter exactement."
+    commentaire: "Œuvres souvent proposées pour la lecture intégrale. À confirmer avec le choix de l'enseignant : les œuvres lues varient d'une classe à l'autre."
+contreExemples:
+  - enonce: "« Une autobiographie et un roman autobiographique, c'est la même chose. »"
+    pourquoiFaux: "Dans une autobiographie, l'auteur s'engage à raconter sa vraie vie sous son propre nom. Dans un roman autobiographique, il s'inspire de sa vie mais invente, et le héros porte souvent un autre nom."
+  - enonce: "« Une autobiographie dit toute la vérité sur la vie de l'auteur. »"
+    pourquoiFaux: "L'auteur choisit ses souvenirs, en oublie ou en arrange certains, et donne de lui l'image qu'il veut. Un récit de vie est un texte construit, pas une photographie."
+  - enonce: "« Un autoportrait raconte forcément toute la vie de l'auteur dans l'ordre. »"
+    pourquoiFaux: "Un autoportrait décrit surtout la personne (caractère, goûts, manières d'être), sans suivre l'ordre de la vie. Il peut être écrit, peint ou dessiné."
+erreursFrequentes:
+  - erreur: "Confondre l'auteur, le narrateur et le personnage."
+    cause: "Dans un récit à la première personne, l'élève lit « je » et pense toujours à l'auteur, y compris dans un roman. Ou à l'inverse, il oublie qu'en autobiographie l'auteur adulte parle de lui enfant."
+    commentAider: "Faire un petit schéma à trois cases : qui a écrit le livre (l'auteur, sur la couverture), qui raconte (le narrateur, le « je »), de qui parle-t-on (le personnage). Demander : « Dans ce livre, ces trois-là sont-ils la même personne ? Comment le sais-tu ? »"
+  - erreur: "Résumer la vie de l'auteur au lieu d'analyser comment il se raconte."
+    cause: "L'élève confond raconter ce qui se passe et expliquer ce que le texte dit de la façon dont l'auteur se voit."
+    commentAider: "Poser la question : « Qu'est-ce que l'auteur veut qu'on pense de lui dans ce passage ? » et demander de recopier le mot ou la phrase qui le montre."
+expliquer:
+  - "Partir du vécu : une photo de vacances choisie pour être publiée n'est pas toute la journée. De même, l'auteur choisit les souvenirs qu'il montre."
+  - "Demander à l'élève de se raconter en trois phrases pour un nouveau camarade, puis pour un grand-père : ce qu'il dit change. Cela fait comprendre que se raconter, c'est se représenter."
+  - "Utiliser le schéma auteur, narrateur, personnage (trois cases) et le remplir pour un livre autobiographique, puis pour un roman, afin de voir la différence."
+  - "Comparer un autoportrait peint (un tableau) et un autoportrait écrit : dans les deux cas, on choisit ce que l'on montre de soi."
+questions:
+  - question: "Qui dit « je » dans ce texte, et de quand parle-t-il : de ce moment, ou d'un souvenir ?"
+    reponseAttendue: "L'auteur (ou le narrateur) adulte qui raconte, et le souvenir d'enfance ou de jeunesse qu'il évoque : on attend que l'élève distingue le moment où l'on écrit et le moment raconté."
+  - question: "Ce livre est-il une autobiographie ou un roman autobiographique ? Qu'est-ce qui te le fait penser ?"
+    reponseAttendue: "Un indice : le nom du personnage est celui de l'auteur ou non, la mention « roman » sur la couverture, ou la présentation du livre."
+  - question: "Pourquoi, à ton avis, l'auteur raconte-t-il ce souvenir : pour témoigner, se justifier, comprendre, garder une trace ?"
+    reponseAttendue: "Une réponse justifiée par un élément du texte, par exemple : pour comprendre ce qui l'a marqué, pour garder la trace d'une époque disparue."
+  - question: "Quelle image de lui-même l'auteur donne-t-il dans ce passage ? Quel mot ou quelle phrase le montre ?"
+    reponseAttendue: "Une qualité, un défaut ou un sentiment (timide, fier, révolté…) appuyé sur une citation courte, puis expliqué."
+  - question: "Sujet d'écriture : raconte un souvenir qui t'a marqué. Que dois-tu choisir de dire ?"
+    reponseAttendue: "Un seul souvenir précis, raconté à la première personne, avec des détails et des sentiments, et une phrase qui dit ce que ce souvenir représente pour lui aujourd'hui."
+vocabulaire:
+  - terme: "autobiographie"
+    definition: "Récit de sa propre vie écrit par l'auteur lui-même, qui dit « je » et se nomme."
+  - terme: "mémoires"
+    definition: "Récit de ce que l'auteur a vécu et vu, souvent à propos d'événements publics de son temps."
+  - terme: "autoportrait"
+    definition: "Portrait de soi-même, en mots ou en images : il montre qui l'on est plus qu'il ne raconte une histoire."
+  - terme: "roman autobiographique"
+    definition: "Roman qui s'inspire de la vie de l'auteur, mais où des faits et des noms sont inventés ou changés."
+  - terme: "narrateur"
+    definition: "Celui qui raconte l'histoire dans le texte. Il n'est pas toujours l'auteur."
+pourAllerPlusLoin: |
+  Facultatif, au-delà de ce qui est attendu en 3e : le critique Philippe Lejeune a appelé « pacte autobiographique »
+  l'engagement de l'auteur à dire qu'il est bien le narrateur et le personnage. On peut aussi comparer un journal
+  intime (écrit au jour le jour) à une autobiographie (écrite après coup). Ce n'est pas à exiger de l'élève.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle nécessaire. Œuvres, auteurs, dates et noms de personnages vérifiés : Pagnol, La Gloire de mon père (1957) ; Rousseau, Les Confessions (parties publiées à partir de 1782, à titre posthume) ; Sarraute, Enfance (1983) ; Satrapi, Persepolis (BD, 2000-2003) ; Camus, Le Premier Homme (posthume, 1994, Jacques Cormery) ; Vallès, L'Enfant (1878, Jacques Vingtras)."
+      - "Les œuvres sont bien présentées comme des exemples (commentaires « souvent étudiée », « à confirmer avec le choix de l'enseignant ») et horsProgramme précise que le choix revient à l'enseignant : pas de liste officielle suggérée."
+      - "exemples, 3e exemple, solution : Persepolis suit Marjane de l'enfance à l'âge adulte ; « enfant puis adolescente » est légèrement restrictif mais non faux. Mineur."
+      - "programme.attendus : les attendus « comprendre qu'un auteur choisit… » et « écrire pour se raconter » sont des paraphrases raisonnables, mais l'extrait du référentiel ne cite que la découverte des formes et la lecture intégrale ; à garder en tête si on veut coller strictement à l'extrait."
+      - "Longueurs conformes (enBref environ 330 caractères, comprendre environ 190 mots, 4 exemples, 3 contre-exemples, 2 erreurs fréquentes, 5 questions). Notions du lycée (pacte autobiographique de Lejeune) correctement reléguées en horsProgramme et pourAllerPlusLoin."
+  majLe: 2026-11-28

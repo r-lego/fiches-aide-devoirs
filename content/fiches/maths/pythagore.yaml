@@ -1,0 +1,121 @@
+id: maths/pythagore
+titre: "Le théorème de Pythagore et sa réciproque"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.pythagore
+  - college-c4-2026.maths.4e.espace-geometrie.pythagore
+prerequis: [maths/racine-carree, maths/carres-parfaits]
+voirAussi: [maths/thales, maths/cosinus]
+dureeLecture: 5
+enBref: >
+  Dans un triangle rectangle, le carré du plus grand côté (l'hypoténuse) est égal à la somme
+  des carrés des deux autres côtés. Cela sert à calculer une longueur manquante. La réciproque
+  prouve qu'un triangle dont on connaît les trois côtés est rectangle ; la contraposée, qu'il ne l'est pas.
+programme:
+  attendus:
+    - "Utiliser le théorème de Pythagore pour calculer la longueur d'un côté d'un triangle rectangle quand on connaît les deux autres."
+    - "Utiliser la réciproque pour prouver qu'un triangle dont on connaît les trois longueurs est rectangle."
+    - "Utiliser la contraposée pour prouver qu'un triangle n'est pas rectangle : si l'égalité de Pythagore n'est pas vérifiée, il n'est pas rectangle (mot explicite au programme 2026 ; le raisonnement est le même en 2020)."
+    - "Rédiger la démarche : nommer le triangle, citer le théorème, écrire l'égalité, calculer, conclure avec l'unité."
+    - "Donner une valeur exacte avec une racine carrée, ou une valeur approchée à la calculatrice quand ce n'est pas un carré parfait."
+  horsProgramme:
+    - "Le travail de logique général sur réciproque et contraposée d'un énoncé quelconque (item voisin du programme 2026, hors de cette fiche) : voir « Pour aller plus loin »."
+    - "Démonstrations du théorème (puzzles d'aires, calcul algébrique) : on ne les exige pas."
+    - "Simplifier une racine carrée (par exemple écrire $\\sqrt{50} = 5\\sqrt{2}$) : hors niveau."
+comprendre: |
+  Le théorème de Pythagore ne fonctionne que dans un **triangle rectangle** (avec un angle droit).
+  Le côté opposé à l'angle droit, toujours le plus long, s'appelle l'**hypoténuse**.
+  Le théorème dit : *le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés*.
+  Si ABC est rectangle en A, alors $BC^2 = AB^2 + AC^2$. Avec un vrai carré construit sur chaque côté, l'aire du
+  grand carré est égale à la somme des aires des deux petits : c'est ce qui rend l'égalité crédible.
+  Il a trois usages.
+  1. **Calculer une longueur** (théorème direct) : on connaît deux côtés, on cherche le troisième. Pour l'hypoténuse
+  on additionne les carrés, pour un autre côté on soustrait ; à la fin, la racine carrée donne la longueur.
+  2. **Prouver qu'un triangle est rectangle** (réciproque) : on connaît les trois côtés et on compare le carré du plus
+  grand avec la somme des carrés des deux autres. S'il y a égalité, le triangle est rectangle.
+  3. **Prouver qu'il ne l'est pas** (contraposée) : si les deux nombres sont différents, l'égalité de Pythagore n'est
+  pas vérifiée, donc le triangle n'est pas rectangle.
+  Le mot « contraposée » est explicitement au programme 2026 ; l'élève du programme 2020 fait le même raisonnement
+  sans forcément le nommer.
+methode:
+  etapes:
+    - "Repérer l'angle droit et nommer l'hypoténuse (le côté en face de l'angle droit, le plus long)."
+    - "Pour calculer une longueur : écrire l'égalité de Pythagore avec les lettres du triangle."
+    - "Remplacer par les valeurs connues, puis calculer les carrés. Pour un côté de l'angle droit, soustraire ; pour l'hypoténuse, additionner."
+    - "Passer du carré à la longueur : prendre la racine carrée (valeur exacte, ou valeur approchée à la calculatrice avec l'unité)."
+    - "Pour savoir si un triangle est rectangle : calculer séparément le carré du plus grand côté, puis la somme des carrés des deux autres, et comparer. Égalité : il est rectangle (réciproque) ; pas d’égalité : il n’est pas rectangle (contraposée)."
+    - "Conclure par une phrase, avec l'unité si on a trouvé une longueur."
+  redaction: "Calcul d'une longueur : « Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore, on a $BC^2 = AB^2 + AC^2$. Donc $BC^2 = 6^2 + 8^2 = 36 + 64 = 100$, d'où $BC = \\sqrt{100} = 10$ cm. » Réciproque (cas rectangle) : « Dans le triangle EFG, $[EF]$ est le plus grand côté. D'une part $EF^2 = \\dots$, d'autre part $EG^2 + FG^2 = \\dots$. On constate que $EF^2 = EG^2 + FG^2$, donc d'après la réciproque du théorème de Pythagore, le triangle EFG est rectangle en G. » Contraposée (cas non rectangle) : « Dans le triangle KLM, $[KL]$ est le plus grand côté. D'une part $KL^2 = \\dots$ ; d'autre part $KM^2 + LM^2 = \\dots$. Ces deux résultats sont différents, donc l'égalité de Pythagore n'est pas vérifiée : d'après la contraposée du théorème de Pythagore, le triangle KLM n'est pas rectangle. »"
+exemples:
+  - enonce: "Le triangle ABC est rectangle en B, avec $AC = 13$ cm et $AB = 5$ cm. Calculer $BC$."
+    solution: "L'hypoténuse est $[AC]$ (en face de l'angle droit en B). $AC^2 = AB^2 + BC^2$, donc $BC^2 = AC^2 - AB^2 = 13^2 - 5^2 = 169 - 25 = 144$, d'où $BC = \\sqrt{144} = 12$ cm."
+    commentaire: "Ici on cherche un côté de l'angle droit : on soustrait. 12 est bien plus petit que 13."
+  - enonce: "Le triangle ABC est rectangle en A, avec $AB = 3$ cm et $AC = 5$ cm. Calculer $BC$ (valeur approchée au centième)."
+    solution: "$BC^2 = 3^2 + 5^2 = 9 + 25 = 34$, donc $BC = \\sqrt{34} \\approx 5{,}83$ cm."
+    commentaire: "34 n'est pas un carré parfait : on garde $\\sqrt{34}$ comme valeur exacte et on donne une valeur approchée à la calculatrice. Vérification : $5{,}83$ est un peu supérieur à 5, comme attendu."
+  - enonce: "Le triangle EFG est tel que $EF = 7{,}5$ cm, $EG = 6$ cm et $FG = 4{,}5$ cm. Est-il rectangle ?"
+    solution: "Le plus grand côté est $[EF]$. D'une part $EF^2 = 7{,}5^2 = 56{,}25$. D'autre part $EG^2 + FG^2 = 36 + 20{,}25 = 56{,}25$. Donc $EF^2 = EG^2 + FG^2$ : d'après la réciproque du théorème de Pythagore, le triangle EFG est rectangle en G."
+    commentaire: "On compare deux calculs séparés, sans écrire l'égalité avant de savoir qu'elle est vraie. L'angle droit est au sommet opposé au plus grand côté, donc en G."
+  - enonce: "Le triangle KLM est tel que $KL = 6$ cm, $KM = 4$ cm et $LM = 5$ cm. Est-il rectangle ?"
+    solution: "Le plus grand côté est $[KL]$. D'une part $KL^2 = 36$. D'autre part $KM^2 + LM^2 = 16 + 25 = 41$. Ces deux résultats sont différents, donc l'égalité de Pythagore n'est pas vérifiée : d'après la contraposée du théorème de Pythagore, le triangle KLM n'est pas rectangle."
+    commentaire: "On ne conclut jamais « rectangle » sans égalité exacte. Le résultat 36 contre 41 suffit à exclure l'angle droit ; on n'écrit pas l'égalité avant de savoir si elle est vraie."
+contreExemples:
+  - enonce: "Le triangle ABC est rectangle en A avec $AB = 3$ cm et $AC = 4$ cm. « Donc $BC = 3 + 4 = 7$ cm. »"
+    pourquoiFaux: "Le théorème porte sur les carrés, pas sur les longueurs. La bonne réponse est $BC^2 = 9 + 16 = 25$, donc $BC = 5$ cm. On peut aussi vérifier que 7 est impossible : dans un triangle, un côté est toujours plus court que la somme des deux autres, et 7 est égal à $3 + 4$ (le triangle serait plat)."
+  - enonce: "Un triangle a pour côtés 4 cm, 5 cm et 6 cm. « $4^2 + 5^2 = 41$ et $6^2 = 36$ : c'est à peu près égal, donc le triangle est rectangle. »"
+    pourquoiFaux: "La réciproque exige une égalité exacte : $41 \\neq 36$, donc le triangle n'est pas rectangle. « À peu près » ne suffit pas, sinon on pourrait prouver n'importe quoi."
+erreursFrequentes:
+  - erreur: "Additionner les longueurs au lieu des carrés, ou oublier la racine carrée à la fin (donner $BC = 100$)."
+    cause: "L'élève retient « il y a une addition » et s'arrête dès qu'il a un résultat, sans se demander si c'est une longueur ou un carré de longueur."
+    commentAider: "Demander : « Ce que tu viens de calculer, c'est $BC$ ou $BC^2$ ? » Faire comparer avec le dessin : 100 cm est absurde pour un triangle de 6 cm et 8 cm."
+  - erreur: "Toujours additionner les carrés, même quand on cherche un côté de l'angle droit."
+    cause: "La formule est apprise par cœur sans repérer l'hypoténuse."
+    commentAider: "Faire entourer l'angle droit, puis colorier l'hypoténuse. Rappeler qu'elle est toujours le plus grand côté : si le résultat dépasse l'hypoténuse, il y a une erreur."
+  - erreur: "Appliquer le théorème dans un triangle qui n'est pas rectangle, ou prendre un mauvais côté comme hypoténuse dans la réciproque."
+    cause: "L'élève oublie la condition « triangle rectangle » ou ne cherche pas le plus grand côté avant de comparer."
+    commentAider: "Faire écrire d'abord : « le triangle est rectangle en … » (donnée) ou « le plus grand côté est … » (réciproque)."
+expliquer:
+  - "Faire dessiner un triangle rectangle de 3 cm et 4 cm sur papier quadrillé, puis tracer un carré sur chaque côté : 9 petits carreaux + 16 petits carreaux = 25 petits carreaux, aire du grand carré. L'élève voit l'égalité avant de la nommer."
+  - "Faire mesurer l'hypoténuse de ce triangle à la règle (5 cm) pour valider le calcul : le théorème donne un résultat que l'on peut contrôler."
+  - "Utiliser des situations concrètes : la diagonale d'un écran ou d'un cadre, la longueur d'une échelle posée contre un mur. L'angle droit est celui du mur et du sol."
+  - "Présenter la réciproque comme un « test » : on mesure les trois côtés d'un coin de feuille ou d'une pièce, on calcule, et si l'égalité est vraie, l'angle est droit (c'est ce que font les maçons avec une corde à nœuds 3-4-5)."
+questions:
+  - question: "Un triangle est rectangle en A avec $AB = 9$ et $AC = 12$. Quelle est la longueur de $BC$ ?"
+    reponseAttendue: "$BC^2 = 81 + 144 = 225$, donc $BC = 15$."
+  - question: "Un triangle rectangle a une hypoténuse de 10 cm et un côté de 6 cm. Combien mesure le troisième côté ?"
+    reponseAttendue: "$100 - 36 = 64$, donc le troisième côté mesure $\\sqrt{64} = 8$ cm."
+  - question: "Un triangle a pour côtés 5, 12 et 13. Est-il rectangle ? Comment le sais-tu ?"
+    reponseAttendue: "Oui : $13^2 = 169$ et $5^2 + 12^2 = 25 + 144 = 169$, donc d'après la réciproque du théorème de Pythagore il est rectangle."
+  - question: "Un triangle a pour côtés 6, 7 et 10. Est-il rectangle ? Rédige la conclusion."
+    reponseAttendue: "$10^2 = 100$ et $6^2 + 7^2 = 36 + 49 = 85$. Ces résultats sont différents, donc l'égalité de Pythagore n'est pas vérifiée : d'après la contraposée du théorème de Pythagore, le triangle n'est pas rectangle."
+  - question: "Pourquoi, dans la réciproque, compare-t-on le carré du plus grand côté avec la somme des deux autres carrés ?"
+    reponseAttendue: "Parce que, s'il est rectangle, l'hypoténuse est forcément le plus grand côté : c'est donc le seul côté qui peut jouer ce rôle."
+vocabulaire:
+  - terme: "hypoténuse"
+    definition: "Dans un triangle rectangle, le côté opposé à l'angle droit. C'est le plus long des trois côtés."
+  - terme: "triangle rectangle"
+    definition: "Triangle qui a un angle droit."
+  - terme: "réciproque"
+    definition: "Énoncé obtenu en échangeant ce qu'on sait et ce qu'on conclut : ici, on part de l'égalité des carrés pour conclure que le triangle est rectangle."
+  - terme: "contraposée"
+    definition: "Ici : si l'égalité de Pythagore n'est pas vérifiée, alors le triangle n'est pas rectangle. Elle sert à prouver qu'un angle n'est pas droit."
+  - terme: "carré parfait"
+    definition: "Carré d'un nombre entier, comme 25 $= 5^2$ ou 144 $= 12^2$."
+pourAllerPlusLoin: |
+  Le programme 2026 propose aussi, dans un item voisin, un travail de logique plus général sur la réciproque et la
+  contraposée d'un énoncé quelconque (pas seulement Pythagore) : vérifier si une réciproque est vraie, repérer
+  qu'un énoncé et sa contraposée disent la même chose. Ce n'est pas nécessaire pour utiliser Pythagore.
+  Des triplets comme (3 ; 4 ; 5), (5 ; 12 ; 13) ou (6 ; 8 ; 10) sont souvent cités : ils permettent de reconnaître vite
+  un triangle rectangle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés et justes (exemples, contre-exemples, questions) ; sqrt(34) = 5,831 donc 5,83 correct ; angle droit en G bien placé dans l'exemple EFG. Aucune correction factuelle nécessaire."
+      - "Contraposée traitée dans le coeur (attendus, comprendre, redaction, exemple KLM, question 4) et non déclarée hors programme ; seul l'item voisin logique-reciproque-contraposee est renvoyé à pourAllerPlusLoin/horsProgramme, ce qui est cohérent avec les deux rattachements (2020 : théorème + réciproque ; 2026 : + contraposée)."
+      - "Mineur : methode.etapes ne mentionne la contraposée que via la redaction (étape 5 : « comparer ») ; on pourrait ajouter « si les deux résultats diffèrent, le triangle n'est pas rectangle »."
+      - "Mineur : contre-exemple 1, « un côté est toujours plus court que la somme des deux autres » est strictement une inégalité large (cas plat évoqué juste après) ; acceptable."
+      - "Les fiches prérequis (racine-carree, carres-parfaits) et voirAussi (thales, cosinus) n'existent pas encore : avertissements du content:check, sans gravité."
+  majLe: 2026-11-28

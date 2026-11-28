@@ -1,0 +1,136 @@
+id: maths/rediger-une-demonstration
+titre: "Rédiger une démonstration courte en géométrie"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.raisonnement-demonstration
+  - college-c4-2020.maths.3e.espace-geometrie.raisonnement-demonstration
+prerequis: [maths/pythagore]
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Une démonstration relie des informations connues à une conclusion, en s'appuyant sur une propriété
+  du cours. Sur la copie, elle s'écrit en trois temps : « On sait que… » (les données), « Or… » (la
+  propriété utilisée), « Donc… » (la conclusion). Ce qui se voit sur la figure ne prouve rien.
+programme:
+  attendus:
+    - "Mener un raisonnement en utilisant les propriétés des figures et des configurations vues en classe."
+    - "S'initier à la démonstration : partir des données de l'énoncé, citer la propriété du cours utilisée, conclure."
+    - "Distinguer ce qui est donné, ce qui est à démontrer et ce qui est seulement « vu » sur la figure."
+  horsProgramme:
+    - "Une rédaction parfaitement formalisée dès la 4e : l'initiation est progressive, et des démonstrations en une ou deux étapes suffisent."
+    - "Les propriétés des transformations de 3e (rotation, homothétie) : elles s'ajoutent en 3e, la méthode reste la même."
+    - "Les symboles logiques du lycée (implication, équivalence) : on rédige en phrases."
+comprendre: |
+  Démontrer, c'est convaincre quelqu'un avec des arguments que personne ne peut contester. En géométrie, un dessin
+  n'est jamais un argument : il peut être mal tracé, et deux droites qui « ont l'air » parallèles ne le sont pas
+  forcément. Les seules choses admises sont les données de l'énoncé (« codées » ou écrites sur la figure) et les
+  propriétés du cours.
+  Une démonstration courte est une chaîne : on part de ce que l'on sait, on applique une propriété du cours dont les
+  conditions sont exactement réunies, et on obtient une nouvelle information. Parfois il faut plusieurs maillons,
+  la conclusion d'un maillon servant de donnée au suivant.
+  Une propriété a la forme « Si (condition), alors (résultat) ». On ne peut l'utiliser que si la condition est vraie
+  pour la figure étudiée. Attention à la propriété réciproque : « si (résultat), alors (condition) » est une autre
+  propriété, avec son propre nom et son propre usage. Pour l'adulte qui aide : demandez toujours « qu'est-ce qu'on
+  sait ? » avant « qu'est-ce qu'on cherche ? ».
+methode:
+  etapes:
+    - "Repérer ce qu'on veut démontrer (la conclusion) et le recopier à part : il ne servira jamais de donnée."
+    - "Lister les données de l'énoncé et les informations de la figure (codages, angles droits, milieux, longueurs)."
+    - "Chercher une propriété du cours dont la condition correspond à des données et dont le résultat rapproche de la conclusion."
+    - "Vérifier que toutes les conditions de la propriété sont bien des données (ou des résultats déjà démontrés)."
+    - "Rédiger en trois temps, puis, s'il faut plusieurs étapes, recommencer avec le résultat obtenu comme nouvelle donnée."
+    - "Relire : chaque phrase s'appuie-t-elle sur une donnée ou une propriété, et jamais sur « ça se voit » ?"
+  redaction: |
+    Modèle de rédaction sur la copie :
+
+    **On sait que** (les données utiles, avec les noms des points et des droites).
+
+    **Or** (la propriété du cours, énoncée en entier : « si… alors… »).
+
+    **Donc** (la conclusion, écrite en phrase, avec l'unité si c'est une longueur).
+
+    Exemple : « Dans le triangle ABC rectangle en A, on sait que AB = 6 cm et AC = 8 cm. Or, d'après le théorème de
+    Pythagore, $BC^2 = AB^2 + AC^2$. Donc $BC^2 = 36 + 64 = 100$, d'où BC = 10 cm. »
+exemples:
+  - enonce: "ABCD est un parallélogramme de centre I. On sait que AC = 9 cm. Quelle est la longueur AI ? Rédiger."
+    solution: |
+      **On sait que** ABCD est un parallélogramme de centre I (I est le point d'intersection de ses diagonales) et que AC = 9 cm.
+      **Or** les diagonales d'un parallélogramme se coupent en leur milieu.
+      **Donc** I est le milieu de [AC], et AI = 9 ÷ 2 = 4,5 cm.
+    commentaire: "Une seule étape. Remarquer que la propriété est dite en entier : « les diagonales d'un parallélogramme se coupent en leur milieu »."
+  - enonce: "Les droites (d₁) et (d₂) sont parallèles. La droite (d₃) est perpendiculaire à (d₁). Que peut-on dire de (d₃) et (d₂) ?"
+    solution: |
+      **On sait que** (d₁) // (d₂) et que (d₃) ⊥ (d₁).
+      **Or** si deux droites sont parallèles, toute droite perpendiculaire à l'une est perpendiculaire à l'autre.
+      **Donc** (d₃) ⊥ (d₂).
+    commentaire: "Les trois temps sont les mêmes quelle que soit la propriété. Seules les données et la propriété changent."
+  - enonce: "Le triangle EFG est tel que EF = 5 cm, FG = 12 cm et EG = 13 cm. Est-il rectangle ?"
+    solution: |
+      **On sait que** dans le triangle EFG, le plus grand côté est [EG] et que $EG^2 = 13^2 = 169$.
+      D'autre part $EF^2 + FG^2 = 25 + 144 = 169$.
+      **Or** d'après la réciproque du théorème de Pythagore, si dans un triangle le carré du plus grand côté est égal à la somme des carrés des deux autres, alors ce triangle est rectangle (en face du plus grand côté).
+      **Donc** le triangle EFG est rectangle en F.
+    commentaire: "Ici, on ne sait pas encore que le triangle est rectangle : c'est pour cela qu'on utilise la réciproque. Les calculs servent de données."
+  - enonce: "ABC est rectangle en A, avec AB = 6 cm et AC = 8 cm. M est le milieu de [BC]. Calculer BM."
+    solution: |
+      **On sait que** ABC est rectangle en A, avec AB = 6 cm et AC = 8 cm.
+      **Or** d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$, donc BC = 10 cm.
+      **Donc** BC = 10 cm.
+      **On sait que** M est le milieu de [BC] et que BC = 10 cm.
+      **Or** le milieu d'un segment le partage en deux segments de même longueur.
+      **Donc** BM = 10 ÷ 2 = 5 cm.
+    commentaire: "Deux maillons : la conclusion du premier (BC = 10 cm) devient une donnée du second. C'est le maximum à attendre en 4e."
+contreExemples:
+  - enonce: "Pour démontrer que ABC est rectangle en A : « On sait que ABC est rectangle en A. Or le théorème de Pythagore dit que $BC^2 = AB^2 + AC^2$. Donc ABC est rectangle en A. »"
+    pourquoiFaux: "La conclusion à démontrer a été utilisée comme donnée : le raisonnement tourne en rond et ne prouve rien. Il faut partir des longueurs données, calculer $BC^2$ et $AB^2 + AC^2$, puis utiliser la réciproque."
+  - enonce: "« Sur la figure, (d₁) et (d₂) ont l'air parallèles, donc (d₁) // (d₂). »"
+    pourquoiFaux: "« Avoir l'air » n'est pas une donnée : une figure n'est ni précise ni à l'échelle. Deux droites parallèles en apparence peuvent se couper loin de la feuille. Le parallélisme doit venir de l'énoncé, d'un codage ou d'une propriété du cours."
+  - enonce: "Dans ABC, on sait que $AB^2 + AC^2 = BC^2$. « Or si un triangle est rectangle, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés. Donc ABC est rectangle. »"
+    pourquoiFaux: "La propriété citée est le théorème direct : sa condition est « le triangle est rectangle », ce qu'on ne sait pas encore. Pour passer de l'égalité des carrés à « rectangle », il faut la réciproque du théorème de Pythagore."
+erreursFrequentes:
+  - erreur: "Écrire la conclusion comme si elle était connue, ou conclure « parce que ça se voit »."
+    cause: "L'élève voit le résultat sur la figure et pense qu'il suffit de le dire ; la différence entre « constater » et « prouver » n'est pas encore claire."
+    commentAider: "Demander : « Qu'est-ce que l'énoncé t'a donné, mot pour mot ? » Faire souligner les données en une couleur, la conclusion en une autre. Rappeler que la figure donne des idées, jamais des preuves."
+  - erreur: "Oublier la propriété (écrire seulement « On sait que… Donc… ») ou la citer de façon vague (« d'après le cours »)."
+    cause: "L'élève trouve le résultat par intuition ou par calcul et ne voit pas l'intérêt de dire pourquoi il a le droit de conclure."
+    commentAider: "Demander : « Quelle phrase du cours te permet de passer de ce que tu sais à ce que tu affirmes ? » Faire réciter la propriété sous la forme « si… alors… »."
+  - erreur: "Confondre une propriété et sa réciproque."
+    cause: "Les deux phrases se ressemblent et ont les mêmes mots, dans un ordre différent."
+    commentAider: "Faire repérer ce que l'on sait au départ : si c'est « le triangle est rectangle », propriété directe ; si c'est une égalité de longueurs, réciproque. Faire écrire les deux phrases côte à côte."
+expliquer:
+  - "Comparer à une enquête : on n'accuse pas quelqu'un parce qu'il « a l'air coupable », il faut des preuves (les données) et une règle (la propriété) qui permet de conclure."
+  - "Jouer le rôle de l'avocat sceptique : après chaque phrase de l'élève, demander « Qui te dit que c'est vrai ? ». La réponse doit être une donnée ou une propriété du cours."
+  - "Utiliser le modèle comme une grille à trous : écrire « On sait que… Or… Donc… » sur une feuille, et faire remplir une case à la fois, en commençant par « Donc… » (ce qu'on cherche) puis « On sait que… »."
+  - "Faire dessiner une figure volontairement fausse (droites presque parallèles) pour montrer que seules les données comptent."
+questions:
+  - question: "Dans « On sait que… Or… Donc… », que doit-on mettre après « Or » ?"
+    reponseAttendue: "La propriété du cours qui permet de conclure, énoncée en entier (« si… alors… »)."
+  - question: "On te demande de montrer qu'un triangle est rectangle. Peux-tu écrire « On sait que le triangle est rectangle » ?"
+    reponseAttendue: "Non : c'est la conclusion, pas une donnée. On part des longueurs ou des angles donnés."
+  - question: "Deux droites te paraissent parallèles sur la figure. Que dois-tu chercher pour pouvoir l'écrire ?"
+    reponseAttendue: "Une donnée de l'énoncé, un codage, ou une propriété du cours qui prouve le parallélisme."
+  - question: "Dans un triangle, $AB^2 + AC^2 = BC^2$. Quelle propriété permet de dire qu'il est rectangle ?"
+    reponseAttendue: "La réciproque du théorème de Pythagore (et non le théorème direct). Le triangle est rectangle en A."
+vocabulaire:
+  - terme: "donnée"
+    definition: "Information fournie par l'énoncé ou codée sur la figure, qu'on a le droit d'utiliser sans la démontrer."
+  - terme: "propriété"
+    definition: "Règle du cours de la forme « si… alors… », utilisable quand sa condition est vraie."
+  - terme: "conclusion"
+    definition: "Ce que l'on veut démontrer, écrit en dernier."
+  - terme: "réciproque"
+    definition: "Propriété obtenue en échangeant la condition et le résultat d'une propriété. C'est une autre propriété, à démontrer ou à connaître séparément."
+pourAllerPlusLoin: |
+  En 3e, la méthode ne change pas : les propriétés disponibles s'enrichissent (Thalès et sa réciproque, rotation, homothétie…) et les démonstrations peuvent comporter plus d'étapes. Ce niveau d'enchaînement n'est pas à exiger en 4e. Certains enseignants demandent aussi de nommer les propriétés avec leur intitulé exact : se référer au cahier de l'élève.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle nécessaire : les quatre démonstrations rédigées ont été recalculées (BC = 10, AI = 4,5, EFG rectangle en F car 13² = 169 = 25 + 144, BM = 5) et sont justes."
+      - "Propriétés utilisées toutes connues en 4e ou avant (diagonales du parallélogramme et milieu : acquis de 5e/6e ; parallèles et perpendiculaires : acquis antérieur ; Pythagore et réciproque : 4e)."
+      - "Les trois contre-exemples sont réellement fautifs (conclusion utilisée comme donnée, figure prise pour preuve, théorème direct au lieu de la réciproque), avec explications correctes."
+      - "Rattachement 3e pertinent (même intitulé, extrait 3e centré sur rotation et homothétie, correctement signalé dans horsProgramme et pourAllerPlusLoin). Mineur : l'extrait 4e cite la translation, non mentionnée dans la fiche ; sans conséquence car aucun exemple ne la requiert."
+      - "Longueurs conformes (enBref environ 330 caractères, comprendre environ 200 mots, 4 exemples, 3 contre-exemples, 3 erreurs, 4 questions)."
+  majLe: 2026-11-28
