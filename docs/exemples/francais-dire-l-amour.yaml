@@ -1,0 +1,93 @@
+# EXEMPLE ILLUSTRATIF (voir docs/guide-redaction.md) : fiche de culture littéraire. L'id d'item ne
+# correspond pas forcément à un référentiel existant. Ne pas copier dans content/fiches/.
+id: francais/dire-l-amour
+titre: "Dire l'amour"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.dire-l-amour
+prerequis: []
+voirAussi: [francais/figures-de-style-comparaison-metaphore]
+dureeLecture: 5
+enBref: >
+  Ce thème interroge la façon dont la littérature met des mots sur l'amour : déclarations,
+  joie, souffrance, amour impossible. Les élèves lisent des poèmes, des scènes de théâtre
+  et des récits, et apprennent à repérer comment les mots font ressentir les sentiments.
+programme:
+  attendus:
+    - "Lire des textes variés (poèmes, théâtre, récits) qui expriment l'amour sous différentes formes."
+    - "Comprendre comment le choix des mots, des images et du rythme exprime un sentiment."
+    - "Mettre en relation plusieurs textes pour dégager des points communs et des différences."
+    - "Écrire pour dire un sentiment, en s'inspirant des textes lus."
+  horsProgramme:
+    - "Histoire détaillée des courants littéraires : à ce niveau, on situe seulement les œuvres dans le temps."
+    - "Analyse savante de la versification : la lecture à voix haute suffit pour sentir le rythme."
+comprendre: |
+  Le thème « Dire l'amour » ne demande pas d'expliquer ce qu'est l'amour, mais de regarder comment les auteurs le
+  racontent ou le chantent. Un même sentiment peut se dire de façons très différentes : en vers pour un poème
+  (le poète s'adresse à la personne aimée ou parle de lui), en dialogue au théâtre (les personnages se parlent, on les
+  voit agir), en récit dans un roman (un narrateur décrit ce que ressentent les personnages).
+  Les textes ne parlent pas que de bonheur : on y trouve aussi l'attente, la jalousie, la séparation, l'amour
+  interdit ou impossible. Un texte dit parfois l'amour sans employer le mot : par des images (une comparaison, une
+  métaphore), par des mots qui évoquent la douceur ou la douleur, ou par le rythme des phrases.
+  Pour l'adulte qui aide : l'essentiel est de faire parler l'élève sur ce qu'il ressent à la lecture, puis de
+  l'aider à retrouver, dans le texte, les mots ou les images qui provoquent cet effet.
+methode:
+  etapes:
+    - "Lire le texte à voix haute, puis demander à l'élève : « Qui parle ? À qui ? »"
+    - "Dire en une phrase ce que le texte exprime (joie, regret, déclaration, plainte…)."
+    - "Relever deux ou trois mots ou images qui montrent ce sentiment, et expliquer leur effet."
+    - "Rédiger un court paragraphe : une phrase pour affirmer l'idée, une citation du texte, une phrase pour expliquer."
+  redaction: "Modèle de paragraphe : « Dans ce poème, l'auteur exprime … Il écrit : « … ». Cette image montre que … »"
+exemples:
+  - enonce: "Ronsard, « Mignonne, allons voir si la rose… » (XVIe siècle) : un poème qui dit l'amour en parlant d'une fleur."
+    solution: "Le poète invite la femme aimée à profiter du moment présent, car la beauté passe vite, comme la rose. L'amour est dit à travers le temps qui passe."
+    commentaire: "Un bon point de départ : un poème court, qu'on peut lire à voix haute, avec une image simple à repérer."
+  - enonce: "Shakespeare, *Roméo et Juliette* (vers 1595) : au théâtre, un amour que la haine entre deux familles rend impossible."
+    solution: "Les deux jeunes gens s'aiment malgré l'interdit et la pièce se termine par leur mort. L'amour est montré par le dialogue et l'action, pas seulement par des images."
+    commentaire: "Occasion de montrer que « dire l'amour » n'est pas toujours raconter un bonheur."
+  - enonce: "Rostand, *Cyrano de Bergerac* (1897) : un personnage qui dit son amour avec des mots, mais sous le nom d'un autre."
+    solution: "Cyrano met son talent d'écrivain au service de Roxane sans oser avouer que les lettres viennent de lui. Les mots deviennent la seule façon de dire l'amour."
+    commentaire: "Œuvre souvent choisie par les enseignants, en extraits ou en intégralité : à confirmer avec le cahier de l'élève."
+contreExemples:
+  - enonce: "« Dire l'amour, c'est toujours raconter une histoire d'amour heureuse. »"
+    pourquoiFaux: "De nombreuses œuvres disent l'amour à travers la séparation, la souffrance ou la mort (*Roméo et Juliette*). Le thème couvre toutes les formes de l'amour, pas seulement le bonheur."
+  - enonce: "« Un texte parle d'amour seulement s'il contient le mot « amour ». »"
+    pourquoiFaux: "Le sentiment peut être exprimé par des images, des gestes ou le rythme. Le poème de Ronsard compare la femme à une fleur sans définir l'amour."
+erreursFrequentes:
+  - erreur: "Résumer l'histoire au lieu d'expliquer comment le texte dit le sentiment."
+    cause: "L'élève confond « raconter ce qui se passe » et « analyser les mots employés »."
+    commentAider: "Poser la question : « Quel mot ou quelle image te fait sentir cela ? » et demander de le recopier avant de rédiger."
+  - erreur: "Citer le texte sans l'expliquer."
+    cause: "L'élève pense qu'une citation « prouve » toute seule ce qu'il avance."
+    commentAider: "Proposer le schéma : j'affirme, je cite, j'explique. Faire écrire « Cela montre que… » après chaque citation."
+expliquer:
+  - "Partir du vécu : « Comment dirais-tu à quelqu'un que tu tiens à lui, sans lui dire « je t'aime » ? » Les réponses de l'élève ressemblent aux procédés des auteurs."
+  - "Comparer un poème et une chanson d'amour que l'élève connaît : mêmes procédés (images, répétitions, rythme)."
+  - "Faire lire à voix haute avec deux intonations différentes (tendre, triste) pour sentir comment le ton change le sens."
+questions:
+  - question: "Qui parle dans ce texte, et à qui ?"
+    reponseAttendue: "On attend une identification de celui qui parle (poète, personnage, narrateur) et de la personne à qui il s'adresse."
+  - question: "Quel sentiment ressens-tu à la lecture : joie, tristesse, désir, regret ?"
+    reponseAttendue: "Une réponse personnelle, qu'il faut ensuite appuyer sur un mot ou une image du texte."
+  - question: "Quel mot ou quelle image montre ce sentiment ?"
+    reponseAttendue: "Un mot, une comparaison ou une métaphore relevés dans le texte et expliqués."
+  - question: "Ce texte parle-t-il d'un amour heureux ? Pourquoi ?"
+    reponseAttendue: "Une réponse justifiée : heureux, impossible, perdu… avec un élément du texte."
+vocabulaire:
+  - terme: "registre lyrique"
+    definition: "Façon d'exprimer des sentiments personnels (amour, tristesse, nostalgie), souvent en poésie."
+  - terme: "sonnet"
+    definition: "Poème de quatorze vers, souvent utilisé pour dire l'amour."
+  - terme: "tragédie"
+    definition: "Pièce de théâtre qui se termine mal, souvent par la mort des personnages."
+pourAllerPlusLoin: |
+  On peut comparer la façon dont un même thème (l'amour) est traité à des époques différentes : un poème du
+  XVIe siècle, une chanson d'aujourd'hui. Ce n'est pas exigé au niveau, mais cela aide l'élève à comprendre que
+  les mots de l'amour ont une histoire.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-28
