@@ -1,0 +1,1540 @@
+# Transcription du programme de français du cycle 4 (arrêté du 18 février 2026, BO n°10 du 5 mars 2026), Annexe 1.
+# Domaines = rubriques officielles. Lecture / Écriture / Oral : item = sous-rubrique, sousItems = objectifs d’apprentissage.
+# Vocabulaire et Grammaire : item = objectif d’apprentissage (une notion par item). Culture littéraire : un item par entrée.
+# Intitulés mot pour mot (graphie rectifiée du texte conservée). Voir sources/README.md.
+programme: college-c4-2026
+matiere: francais
+niveaux:
+- niveau: 5e
+  domaines:
+  - id: lecture
+    intitule: Lecture
+    items:
+    - id: comprendre-interpreter-apprecier
+      intitule: Comprendre, interpréter, apprécier
+      extrait: Rédiger un texte personnel pour rendre compte de sa réception et s’approprier sa lecture. Travailler la lecture silencieuse et développer les différentes stratégies de compréhension. Poursuivre son apprentissage de lecteur autonome, contrôler sa compréhension. …
+      source: {doc: annexe, page: 3}
+      motsCles: [compréhension, interprétation, appréciation, jugement de lecteur]
+      sousItems:
+      - id: ecrit-appropriation-lecture
+        intitule: Rédiger un texte personnel pour rendre compte de sa réception et s’approprier sa lecture.
+        extrait: Rédiger un texte personnel pour rendre compte de sa réception et s’approprier sa lecture.
+        source: {doc: annexe, page: 3}
+      - id: lecture-silencieuse-strategies
+        intitule: Travailler la lecture silencieuse et développer les différentes stratégies de compréhension.
+        extrait: Travailler la lecture silencieuse et développer les différentes stratégies de compréhension.
+        source: {doc: annexe, page: 3}
+      - id: lecteur-autonome-controler-comprehension
+        intitule: Poursuivre son apprentissage de lecteur autonome, contrôler sa compréhension.
+        extrait: Poursuivre son apprentissage de lecteur autonome, contrôler sa compréhension.
+        source: {doc: annexe, page: 4}
+      - id: formuler-jugement-lecteur
+        intitule: Formuler un jugement fondé sur des émotions, sur des critères esthétiques, sur des idées et des valeurs.
+        extrait: Formuler un jugement fondé sur des émotions, sur des critères esthétiques, sur des idées et des valeurs.
+        source: {doc: annexe, page: 4}
+      - id: justifier-point-de-vue-lecteur
+        intitule: Justifier son point de vue de lecteur.
+        extrait: Justifier son point de vue de lecteur.
+        source: {doc: annexe, page: 4}
+      - id: outils-analyse-textes
+        intitule: Apprendre à recourir à quelques outils d’analyse pertinents pour lire les textes rencontrés.
+        extrait: Apprendre à recourir à quelques outils d’analyse pertinents pour lire les textes rencontrés.
+        source: {doc: annexe, page: 4}
+    - id: lire-a-voix-haute
+      intitule: Lire à voix haute, seul ou à plusieurs
+      extrait: Lire un texte d’une vingtaine de lignes avec aisance devant un auditoire. Lire un texte de manière expressive en utilisant les ressources de la voix, du rythme, du regard et éventuellement de la gestuelle. Réciter un court texte en vers ou en prose. …
+      source: {doc: annexe, page: 4}
+      motsCles: [lecture à voix haute, lecture expressive, récitation]
+      sousItems:
+      - id: lire-texte-aisance-auditoire
+        intitule: Lire un texte d’une vingtaine de lignes avec aisance devant un auditoire.
+        extrait: Lire un texte d’une vingtaine de lignes avec aisance devant un auditoire.
+        source: {doc: annexe, page: 4}
+      - id: lecture-expressive
+        intitule: Lire un texte de manière expressive en utilisant les ressources de la voix, du rythme, du regard et éventuellement de la gestuelle.
+        extrait: Lire un texte de manière expressive en utilisant les ressources de la voix, du rythme, du regard et éventuellement de la gestuelle.
+        source: {doc: annexe, page: 4}
+      - id: reciter-court-texte
+        intitule: Réciter un court texte en vers ou en prose.
+        extrait: Réciter un court texte en vers ou en prose.
+        source: {doc: annexe, page: 4}
+      - id: ameliorer-lecture-oralisee
+        intitule: Repérer des éléments à améliorer dans sa lecture oralisée ou celle des autres.
+        extrait: Repérer des éléments à améliorer dans sa lecture oralisée ou celle des autres.
+        source: {doc: annexe, page: 4}
+    - id: apprehender-une-oeuvre
+      intitule: Appréhender une œuvre dans des contextes artistiques variés
+      extrait: Rendre compte de sa lecture personnelle d’une œuvre. Comprendre et interpréter le parcours d’un ou de plusieurs personnages afin d’appréhender les enjeux de l’œuvre et la situer dans son contexte. Comparer les langages différents d’une œuvre littéraire et d’une œuvre artistique. …
+      source: {doc: annexe, page: 4}
+      motsCles: [œuvre, contexte artistique, personnages, genre littéraire]
+      sousItems:
+      - id: rendre-compte-lecture-personnelle-oeuvre
+        intitule: Rendre compte de sa lecture personnelle d’une œuvre.
+        extrait: Rendre compte de sa lecture personnelle d’une œuvre.
+        source: {doc: annexe, page: 4}
+      - id: parcours-personnages-enjeux-oeuvre
+        intitule: Comprendre et interpréter le parcours d’un ou de plusieurs personnages afin d’appréhender les enjeux de l’œuvre et la situer dans son contexte.
+        extrait: Comprendre et interpréter le parcours d’un ou de plusieurs personnages afin d’appréhender les enjeux de l’œuvre et la situer dans son contexte.
+        source: {doc: annexe, page: 4}
+      - id: comparer-langages-oeuvre-litteraire-artistique
+        intitule: Comparer les langages différents d’une œuvre littéraire et d’une œuvre artistique.
+        extrait: Comparer les langages différents d’une œuvre littéraire et d’une œuvre artistique.
+        source: {doc: annexe, page: 4}
+      - id: contexte-de-production-oeuvre
+        intitule: Tirer parti des informations sur le contexte de production d’une œuvre pour la comprendre et l’interpréter.
+        extrait: Tirer parti des informations sur le contexte de production d’une œuvre pour la comprendre et l’interpréter.
+        source: {doc: annexe, page: 4}
+    - id: connaissances-litteraires-culturelles
+      intitule: Acquérir, structurer et mobiliser des connaissances littéraires et culturelles
+      extrait: S’approprier les mots importants de l’univers de l’œuvre étudiée. Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une dizaine de lignes ou vers. Se constituer des repères dans l’histoire littéraire. Mettre en relation les textes nouveaux avec ceux de lus ou étudiés précédemment.
+      source: {doc: annexe, page: 4}
+      motsCles: [histoire littéraire, culture littéraire, mémoriser un passage, repères]
+      sousItems:
+      - id: mots-univers-oeuvre
+        intitule: S’approprier les mots importants de l’univers de l’œuvre étudiée.
+        extrait: S’approprier les mots importants de l’univers de l’œuvre étudiée.
+        source: {doc: annexe, page: 4}
+      - id: memoriser-passage-oeuvre-integrale
+        intitule: Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une dizaine de lignes ou vers.
+        extrait: Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une dizaine de lignes ou vers.
+        source: {doc: annexe, page: 4}
+      - id: reperes-histoire-litteraire
+        intitule: Se constituer des repères dans l’histoire littéraire.
+        extrait: Se constituer des repères dans l’histoire littéraire.
+        source: {doc: annexe, page: 4}
+      - id: relier-textes-nouveaux-textes-etudies
+        intitule: Mettre en relation les textes nouveaux avec ceux de lus ou étudiés précédemment.
+        extrait: Mettre en relation les textes nouveaux avec ceux de lus ou étudiés précédemment.
+        source: {doc: annexe, page: 4}
+  - id: culture-litteraire
+    intitule: Culture littéraire et artistique
+    sousTitre: 'Perspective annuelle – Éprouver, expérimenter : la découverte de soi, d’autrui et du monde'
+    items:
+    - id: devenir-heroine-heros-destins-romanesques
+      intitule: 'Devenir héroïne/héros : destins romanesques (récit, fiction)'
+      extrait: Surclassant l’humanité moyenne – des récits mythologiques ou bibliques jusqu’aux superhéroïnes et superhéros modernes –, les figures héroïques conjuguent bravoure, exploits extraordinaires et destins édifiants.
+      source: {doc: annexe, page: 6}
+      motsCles: [héros, héroïne, épopée, roman, récit]
+    - id: voyager-en-poesie
+      intitule: 'Voyager en poésie : « Du monde entier au cœur du monde » (poésie)'
+      extrait: 'Par la poésie, l’invitation au voyage se démultiplie : l’exploration des horizons réels ou imaginaires jouxte celle des continents intérieurs, toutes deux sublimées par le dépaysement langagier. Un chemin est ainsi frayé « [d]u monde entier au cœur du monde », selon la formule de Blaise Cendrars.'
+      source: {doc: annexe, page: 6}
+      motsCles: [poésie, voyage, Cendrars, poèmes]
+    - id: jouer-au-theatre-societe-sens-dessus-dessous
+      intitule: 'Expérimenter et jouer au théâtre : la société sens dessus dessous (théâtre)'
+      extrait: 'Amour d’un laquais pour une reine, fronde des valets, société sens dessus dessous : le théâtre aime à secouer, le temps de la représentation, le joug de l’ordre établi, à contester pensée dominante et conformismes sociaux, pour mieux libérer une force vitale subversive, héritière des traditions …'
+      source: {doc: annexe, page: 6}
+      motsCles: [théâtre, comédie, comique, valets, pièce]
+    - id: histoires-pour-plaire-et-instruire
+      intitule: 'Imaginer, sentir, raisonner : des histoires pour plaire et instruire (récit, fiction)'
+      extrait: En prise avec les plaisirs de l’enfance, de son imaginaire, de ses sensations, l’univers du conte ou de la fable allie les charmes de la narration à la réflexion morale.
+      source: {doc: annexe, page: 6}
+      motsCles: [conte, fable, apologue, morale, récit]
+  - id: ecriture
+    intitule: Écriture
+    items:
+    - id: ecrire-pour-reflechir-apprendre-memoriser
+      intitule: Écrire pour réfléchir, apprendre et mémoriser
+      extrait: 'Utiliser différents supports pour écrire, apprendre et mémoriser. Repérer l’idée principale d’un message écrit ou oral. Produire des écrits de travail : listes, synthèses, brouillons d’oral, etc.'
+      source: {doc: annexe, page: 9}
+      motsCles: [écrits de travail, prise de notes, mémoriser, brouillon]
+      sousItems:
+      - id: supports-pour-ecrire-apprendre-memoriser
+        intitule: Utiliser différents supports pour écrire, apprendre et mémoriser.
+        extrait: Utiliser différents supports pour écrire, apprendre et mémoriser.
+        source: {doc: annexe, page: 9}
+      - id: idee-principale-message
+        intitule: Repérer l’idée principale d’un message écrit ou oral.
+        extrait: Repérer l’idée principale d’un message écrit ou oral.
+        source: {doc: annexe, page: 9}
+      - id: ecrits-de-travail
+        intitule: 'Produire des écrits de travail : listes, synthèses, brouillons d’oral, etc.'
+        extrait: 'Produire des écrits de travail : listes, synthèses, brouillons d’oral, etc.'
+        source: {doc: annexe, page: 9}
+    - id: ecrire-textes-invention-reflexion
+      intitule: Écrire des textes d’invention et de réflexion pour soi et pour autrui
+      extrait: Planifier un écrit en étant accompagné dans sa démarche. S’initier à une pratique artistique et créative de l’écriture, seul ou avec ses pairs. Écrire des textes narratifs et descriptifs. Écrire un texte à visée argumentative à partir de consignes simples et explicitées.
+      source: {doc: annexe, page: 9}
+      motsCles: [rédaction, écriture créative, texte argumentatif, récit]
+      sousItems:
+      - id: planifier-ecrit-accompagne
+        intitule: Planifier un écrit en étant accompagné dans sa démarche.
+        extrait: Planifier un écrit en étant accompagné dans sa démarche.
+        source: {doc: annexe, page: 9}
+      - id: pratique-artistique-creative-ecriture
+        intitule: S’initier à une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        extrait: S’initier à une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        source: {doc: annexe, page: 9}
+      - id: textes-narratifs-descriptifs
+        intitule: Écrire des textes narratifs et descriptifs.
+        extrait: Écrire des textes narratifs et descriptifs.
+        source: {doc: annexe, page: 10}
+      - id: texte-argumentatif-consignes-simples
+        intitule: Écrire un texte à visée argumentative à partir de consignes simples et explicitées.
+        extrait: Écrire un texte à visée argumentative à partir de consignes simples et explicitées.
+        source: {doc: annexe, page: 10}
+    - id: evaluer-son-ecrit
+      intitule: Évaluer son écrit et savoir le faire évoluer
+      extrait: Savoir utiliser le brouillon comme un écrit pour retravailler son texte. Réviser un écrit en suivant les consignes des professeurs. Faire évoluer un écrit en fonction de nouvelles consignes.
+      source: {doc: annexe, page: 10}
+      motsCles: [relecture, réécriture, révision, correction]
+      sousItems:
+      - id: brouillon-retravailler-texte
+        intitule: Savoir utiliser le brouillon comme un écrit pour retravailler son texte.
+        extrait: Savoir utiliser le brouillon comme un écrit pour retravailler son texte.
+        source: {doc: annexe, page: 10}
+      - id: reviser-ecrit-consignes-professeurs
+        intitule: Réviser un écrit en suivant les consignes des professeurs.
+        extrait: Réviser un écrit en suivant les consignes des professeurs.
+        source: {doc: annexe, page: 10}
+      - id: faire-evoluer-ecrit-nouvelles-consignes
+        intitule: Faire évoluer un écrit en fonction de nouvelles consignes.
+        extrait: Faire évoluer un écrit en fonction de nouvelles consignes.
+        source: {doc: annexe, page: 10}
+  - id: oral
+    intitule: Oral
+    items:
+    - id: prendre-la-parole
+      intitule: Prendre la parole, communiquer et interagir
+      extrait: Pratiquer un oral adapté à la situation de communication. Prendre la parole seul et s’exprimer de façon fluide. Entrer dans un dialogue. Intervenir dans un débat en respectant les règles d’un échange argumentatif.
+      source: {doc: annexe, page: 11}
+      motsCles: [oral, exposé, débat, dialogue]
+      sousItems:
+      - id: oral-adapte-situation-communication
+        intitule: Pratiquer un oral adapté à la situation de communication.
+        extrait: Pratiquer un oral adapté à la situation de communication.
+        source: {doc: annexe, page: 11}
+      - id: parole-seul-fluidite
+        intitule: Prendre la parole seul et s’exprimer de façon fluide.
+        extrait: Prendre la parole seul et s’exprimer de façon fluide.
+        source: {doc: annexe, page: 11}
+      - id: entrer-dans-un-dialogue
+        intitule: Entrer dans un dialogue.
+        extrait: Entrer dans un dialogue.
+        source: {doc: annexe, page: 11}
+      - id: debat-echange-argumentatif
+        intitule: Intervenir dans un débat en respectant les règles d’un échange argumentatif.
+        extrait: Intervenir dans un débat en respectant les règles d’un échange argumentatif.
+        source: {doc: annexe, page: 11}
+    - id: ecouter-comprendre-interpreter
+      intitule: Écouter, comprendre et interpréter
+      extrait: Écouter une production orale et en mémoriser les principaux éléments. Comprendre les visées d’une production orale spécifique.
+      source: {doc: annexe, page: 12}
+      motsCles: [écoute, message oral, comprendre à l’oral]
+      sousItems:
+      - id: ecouter-memoriser-principaux-elements
+        intitule: Écouter une production orale et en mémoriser les principaux éléments.
+        extrait: Écouter une production orale et en mémoriser les principaux éléments.
+        source: {doc: annexe, page: 12}
+      - id: visees-production-orale
+        intitule: Comprendre les visées d’une production orale spécifique.
+        extrait: Comprendre les visées d’une production orale spécifique.
+        source: {doc: annexe, page: 12}
+    - id: dire-lire-jouer-un-texte
+      intitule: Dire, lire, jouer un texte
+      extrait: Lire et réciter avec fluidité. Utiliser les ressources de la voix et du corps pour faire vivre un texte. S’exercer à la pratique théâtrale.
+      source: {doc: annexe, page: 12}
+      motsCles: [réciter, théâtre, expressivité, mise en scène]
+      sousItems:
+      - id: lire-reciter-fluidite
+        intitule: Lire et réciter avec fluidité.
+        extrait: Lire et réciter avec fluidité.
+        source: {doc: annexe, page: 12}
+      - id: voix-et-corps-faire-vivre-un-texte
+        intitule: Utiliser les ressources de la voix et du corps pour faire vivre un texte.
+        extrait: Utiliser les ressources de la voix et du corps pour faire vivre un texte.
+        source: {doc: annexe, page: 12}
+      - id: pratique-theatrale
+        intitule: S’exercer à la pratique théâtrale.
+        extrait: S’exercer à la pratique théâtrale.
+        source: {doc: annexe, page: 12}
+  - id: vocabulaire-orthographe-lexicale
+    intitule: Vocabulaire et orthographe lexicale
+    items:
+    - id: deduire-verifier-rechercher-sens-d-un-mot
+      intitule: Savoir déduire, vérifier ou rechercher le sens d’un mot.
+      extrait: Savoir déduire, vérifier ou rechercher le sens d’un mot.
+      source: {doc: annexe, page: 13}
+      motsCles: [sens d'un mot, déduire, contexte, dictionnaire]
+    - id: mobiliser-vocabulaire-nouveau
+      intitule: Mobiliser le vocabulaire nouveau pour améliorer ses productions écrites et orales.
+      extrait: Mobiliser le vocabulaire nouveau pour améliorer ses productions écrites et orales.
+      source: {doc: annexe, page: 13}
+      motsCles: [vocabulaire nouveau, réemploi]
+    - id: organiser-savoirs-lexicaux
+      intitule: Organiser les savoirs lexicaux (collections, familles de mots, portfolios, etc.).
+      extrait: Organiser les savoirs lexicaux (collections, familles de mots, portfolios, etc.).
+      source: {doc: annexe, page: 13}
+      motsCles: [familles de mots, collections, portfolio lexical]
+    - id: dictionnaire-de-langue-papier-numerique
+      intitule: Maitriser l’usage du dictionnaire de langue en version papier et numérique.
+      extrait: Maitriser l’usage du dictionnaire de langue en version papier et numérique.
+      source: {doc: annexe, page: 13}
+      motsCles: [dictionnaire, recherche, numérique]
+    - id: relations-de-sens-entre-les-mots
+      intitule: Reconnaitre et savoir nommer les relations de sens entre les mots.
+      extrait: Reconnaitre et savoir nommer les relations de sens entre les mots.
+      source: {doc: annexe, page: 13}
+      motsCles: [synonymes, antonymes, relations de sens]
+    - id: relations-de-forme-entre-les-mots
+      intitule: Reconnaitre et savoir nommer les relations de forme (morphologie) entre les mots.
+      extrait: Reconnaitre et savoir nommer les relations de forme (morphologie) entre les mots.
+      source: {doc: annexe, page: 13}
+      motsCles: [morphologie, famille de mots, forme]
+    - id: composition-d-un-mot-prefixe-radical-suffixe
+      intitule: S’appuyer sur la composition d’un mot (préfixe, radical, suffixe) pour en déduire le sens.
+      extrait: S’appuyer sur la composition d’un mot (préfixe, radical, suffixe) pour en déduire le sens.
+      source: {doc: annexe, page: 13}
+      motsCles: [préfixe, radical, suffixe]
+    - id: variations-de-sens-des-mots
+      intitule: Utiliser les mots en exploitant les variations de sens.
+      extrait: Utiliser les mots en exploitant les variations de sens.
+      source: {doc: annexe, page: 14}
+      motsCles: [variations de sens, polysémie]
+    - id: registres-de-langue-vocabulaire
+      intitule: Distinguer les registres de langue et les utiliser en s’ajustant au contexte, à l’écrit comme à l’oral.
+      extrait: Distinguer les registres de langue et les utiliser en s’ajustant au contexte, à l’écrit comme à l’oral.
+      source: {doc: annexe, page: 14}
+      motsCles: [registres de langue, familier, courant, soutenu]
+    - id: neologisme
+      intitule: Comprendre le fonctionnement du néologisme (de forme et de sens).
+      extrait: Comprendre le fonctionnement du néologisme (de forme et de sens).
+      source: {doc: annexe, page: 14}
+      motsCles: [néologisme, mot nouveau]
+    - id: jouer-avec-les-mots-materiau-sonore
+      intitule: Jouer avec les mots comme matériau sonore.
+      extrait: Jouer avec les mots comme matériau sonore.
+      source: {doc: annexe, page: 14}
+      motsCles: [jeux de mots, sonorités, rimes]
+    - id: formation-des-mots-analogies-regularites
+      intitule: Consolider la connaissance de la formation des mots, repérer les analogies, les régularités entre eux.
+      extrait: Consolider la connaissance de la formation des mots, repérer les analogies, les régularités entre eux.
+      source: {doc: annexe, page: 14}
+      motsCles: [formation des mots, analogies, régularités]
+    - id: sens-prefixes-suffixes-frequents
+      intitule: Connaitre le sens des préfixes et suffixes les plus fréquents.
+      extrait: Connaitre le sens des préfixes et suffixes les plus fréquents.
+      source: {doc: annexe, page: 14}
+      motsCles: [préfixes, suffixes, sens]
+    - id: etymologie-latin-grec-langues-etrangeres
+      intitule: Appréhender la dimension historique des mots (étymologie) en maitrisant quelques éléments latins, grecs ou empruntés aux langues étrangères.
+      extrait: Appréhender la dimension historique des mots (étymologie) en maitrisant quelques éléments latins, grecs ou empruntés aux langues étrangères.
+      source: {doc: annexe, page: 14}
+      motsCles: [étymologie, latin, grec, emprunts]
+    - id: derivation-incidence-orthographe
+      intitule: Comprendre le principe de la dérivation des mots et son incidence sur l’orthographe.
+      extrait: Comprendre le principe de la dérivation des mots et son incidence sur l’orthographe.
+      source: {doc: annexe, page: 14}
+      motsCles: [dérivation, orthographe, famille de mots]
+    - id: memoriser-orthographe-vocabulaire
+      intitule: Mémoriser l’orthographe du vocabulaire rencontré.
+      extrait: Mémoriser l’orthographe du vocabulaire rencontré.
+      source: {doc: annexe, page: 14}
+      motsCles: [orthographe lexicale, mémoriser]
+    - id: etymologie-orthographe-meme-radical
+      intitule: Utiliser sa connaissance de l’étymologie pour orthographier des mots ayant le même radical.
+      extrait: Utiliser sa connaissance de l’étymologie pour orthographier des mots ayant le même radical.
+      source: {doc: annexe, page: 14}
+      motsCles: [étymologie, radical, orthographe]
+    - id: reflexes-ecriture-regularites-orthographiques
+      intitule: Construire des réflexes d’écriture en s’appuyant sur les régularités orthographiques.
+      extrait: Construire des réflexes d’écriture en s’appuyant sur les régularités orthographiques.
+      source: {doc: annexe, page: 14}
+      motsCles: [régularités orthographiques, réflexes]
+  - id: grammaire-orthographe-grammaticale
+    intitule: Grammaire et orthographe grammaticale
+    items:
+    - id: ponctuation-et-constituants-de-la-phrase
+      intitule: Identifier et réinvestir le rôle des différents signes de ponctuation en lien avec les constituants de la phrase.
+      extrait: Identifier et réinvestir le rôle des différents signes de ponctuation en lien avec les constituants de la phrase.
+      source: {doc: annexe, page: 16}
+      motsCles: [ponctuation, virgule, point, constituants]
+    - id: types-de-phrases-effets
+      intitule: Identifier trois types de phrases et analyser leurs effets dans un texte.
+      extrait: Identifier trois types de phrases et analyser leurs effets dans un texte.
+      source: {doc: annexe, page: 16}
+      motsCles: [phrase déclarative, interrogative, injonctive]
+    - id: formes-de-phrases-exclamative-negative
+      intitule: Reconnaitre trois formes de phrases et leurs caractéristiques (exclamative et négative).
+      extrait: Reconnaitre trois formes de phrases et leurs caractéristiques (exclamative et négative).
+      source: {doc: annexe, page: 16}
+      motsCles: [forme exclamative, forme négative]
+    - id: phrase-simple-complexe-non-verbale
+      intitule: Comprendre et expliciter la différence entre phrase simple, phrase complexe, phrase non verbale.
+      extrait: Comprendre et expliciter la différence entre phrase simple, phrase complexe, phrase non verbale.
+      source: {doc: annexe, page: 16}
+      motsCles: [phrase simple, phrase complexe, phrase non verbale]
+    - id: relations-entre-propositions
+      intitule: Comprendre, identifier et employer les relations entre les propositions.
+      extrait: Comprendre, identifier et employer les relations entre les propositions.
+      source: {doc: annexe, page: 16}
+      motsCles: [propositions, relations]
+    - id: juxtaposition-et-coordination-effets-de-sens
+      intitule: Comprendre les effets de sens produits par les relations de juxtaposition et coordination.
+      extrait: Comprendre les effets de sens produits par les relations de juxtaposition et coordination.
+      source: {doc: annexe, page: 16}
+      motsCles: [juxtaposition, coordination]
+    - id: progression-et-coherence-du-texte
+      intitule: Organiser la progression d’un texte et assurer sa cohérence par l’enchainement des phrases.
+      extrait: Organiser la progression d’un texte et assurer sa cohérence par l’enchainement des phrases.
+      source: {doc: annexe, page: 16}
+      motsCles: [cohérence, progression, enchaînement des phrases]
+    - id: groupe-sujet-groupe-verbal-groupe-circonstanciel
+      intitule: Analyser les constituants du groupe sujet, du groupe verbal et du groupe circonstanciel.
+      extrait: Analyser les constituants du groupe sujet, du groupe verbal et du groupe circonstanciel.
+      source: {doc: annexe, page: 16}
+      motsCles: [groupe sujet, groupe verbal, groupe circonstanciel]
+      sousItems:
+      - id: groupe-sujet
+        intitule: Le groupe sujet
+        extrait: …du groupe sujet…
+        source: {doc: annexe, page: 16}
+      - id: groupe-verbal
+        intitule: Le groupe verbal
+        extrait: …du groupe verbal…
+        source: {doc: annexe, page: 16}
+      - id: groupe-circonstanciel
+        intitule: Le groupe circonstanciel
+        extrait: …du groupe circonstanciel…
+        source: {doc: annexe, page: 16}
+    - id: fonctions-grammaticales-de-base
+      intitule: Identifier le sujet, les compléments d’objet direct et indirect, l’attribut du sujet, les compléments circonstanciels de lieu, de cause, de temps et de manière, en utilisant des manipulations syntaxiques et en verbalisant son raisonnement pour s’assurer de sa compréhension.
+      extrait: Identifier le sujet, les compléments d’objet direct et indirect, l’attribut du sujet, les compléments circonstanciels de lieu, de cause, de temps et de manière, en utilisant des manipulations syntaxiques et en verbalisant son raisonnement pour s’assurer de sa compréhension.
+      source: {doc: annexe, page: 16}
+      motsCles: [sujet, COD, COI, attribut du sujet, complément circonstanciel]
+      sousItems:
+      - id: sujet
+        intitule: Identifier le sujet
+        extrait: …le sujet…
+        source: {doc: annexe, page: 16}
+      - id: complements-objet-direct-indirect
+        intitule: Identifier les compléments d’objet direct et indirect
+        extrait: …les compléments d’objet direct et indirect…
+        source: {doc: annexe, page: 16}
+      - id: attribut-du-sujet
+        intitule: Identifier l’attribut du sujet
+        extrait: …l’attribut du sujet…
+        source: {doc: annexe, page: 16}
+      - id: complements-circonstanciels
+        intitule: Identifier les compléments circonstanciels de lieu, de cause, de temps et de manière
+        extrait: …les compléments circonstanciels de lieu, de cause, de temps et de manière…
+        source: {doc: annexe, page: 16}
+    - id: groupe-nominal-minimal-etendu
+      intitule: Comprendre la structure du groupe nominal minimal et du groupe nominal étendu ; les identifier dans une phrase ou un court passage.
+      extrait: Comprendre la structure du groupe nominal minimal et du groupe nominal étendu ; les identifier dans une phrase ou un court passage.
+      source: {doc: annexe, page: 17}
+      motsCles: [groupe nominal, expansion du nom]
+    - id: prepositions-adverbes-mots-subordonnants
+      intitule: Identifier les prépositions, les adverbes et les mots subordonnants.
+      extrait: Identifier les prépositions, les adverbes et les mots subordonnants.
+      source: {doc: annexe, page: 17}
+      motsCles: [préposition, adverbe, subordonnant]
+      sousItems:
+      - id: prepositions
+        intitule: Identifier les prépositions
+        extrait: …les prépositions…
+        source: {doc: annexe, page: 17}
+      - id: adverbes
+        intitule: Identifier les adverbes
+        extrait: …les adverbes…
+        source: {doc: annexe, page: 17}
+      - id: mots-subordonnants
+        intitule: Identifier les mots subordonnants
+        extrait: …les mots subordonnants…
+        source: {doc: annexe, page: 17}
+    - id: determinants-et-pronoms
+      intitule: Distinguer les déterminants et les pronoms.
+      extrait: Distinguer les déterminants et les pronoms.
+      source: {doc: annexe, page: 17}
+      motsCles: [déterminant, pronom]
+    - id: pronoms-personnels-demonstratifs-indefinis
+      intitule: Identifier les pronoms personnels, démonstratifs et indéfinis, sans chercher l’exhaustivité.
+      extrait: Identifier les pronoms personnels, démonstratifs et indéfinis, sans chercher l’exhaustivité.
+      source: {doc: annexe, page: 17}
+      motsCles: [pronom personnel, démonstratif, indéfini]
+      sousItems:
+      - id: pronoms-personnels
+        intitule: Identifier les pronoms personnels
+        extrait: …pronoms personnels…
+        source: {doc: annexe, page: 17}
+      - id: pronoms-demonstratifs
+        intitule: Identifier les pronoms démonstratifs
+        extrait: …démonstratifs…
+        source: {doc: annexe, page: 17}
+      - id: pronoms-indefinis
+        intitule: Identifier les pronoms indéfinis
+        extrait: …indéfinis…
+        source: {doc: annexe, page: 17}
+    - id: mots-coordonnants
+      intitule: Identifier les mots coordonnants et comprendre leurs rôles syntaxique et sémantique dans la phrase.
+      extrait: Identifier les mots coordonnants et comprendre leurs rôles syntaxique et sémantique dans la phrase.
+      source: {doc: annexe, page: 17}
+      motsCles: [conjonction de coordination, mais ou et donc or ni car]
+    - id: grammaire-de-l-ecrit-et-de-l-oral
+      intitule: Découvrir et comprendre les différences entre grammaire de l’écrit et grammaire de l’oral (registre de langue, syntaxe, langue écrite ou parlée plus ou moins normée, contexte d’énonciation).
+      extrait: Découvrir et comprendre les différences entre grammaire de l’écrit et grammaire de l’oral (registre de langue, syntaxe, langue écrite ou parlée plus ou moins normée, contexte d’énonciation).
+      source: {doc: annexe, page: 17}
+      motsCles: [grammaire de l'oral, registre, syntaxe]
+    - id: identifier-paroles-rapportees-direct-indirect
+      intitule: Identifier des paroles rapportées aux discours direct et indirect.
+      extrait: Identifier des paroles rapportées aux discours direct et indirect.
+      source: {doc: annexe, page: 17}
+      motsCles: [discours direct, discours indirect]
+    - id: inserer-paroles-discours-direct
+      intitule: Insérer des paroles au discours direct dans un texte.
+      extrait: Insérer des paroles au discours direct dans un texte.
+      source: {doc: annexe, page: 17}
+      motsCles: [dialogue, discours direct, guillemets]
+    - id: forme-verbale-radical-terminaison
+      intitule: 'Découvrir, comprendre et mémoriser les éléments qui constituent une forme verbale : radical verbal et terminaison (marques de temps et de personne).'
+      extrait: 'Découvrir, comprendre et mémoriser les éléments qui constituent une forme verbale : radical verbal et terminaison (marques de temps et de personne).'
+      source: {doc: annexe, page: 17}
+      motsCles: [radical, terminaison, marques de temps et de personne]
+    - id: morphologie-temps-simples-et-composes
+      intitule: Comprendre la morphologie des temps simples (présent, futur simple, imparfait, passé simple de l’indicatif, conditionnel et présent de l’impératif) et des temps composés (passé composé et plus-que-parfait de l’indicatif).
+      extrait: Comprendre la morphologie des temps simples (présent, futur simple, imparfait, passé simple de l’indicatif, conditionnel et présent de l’impératif) et des temps composés (passé composé et plus-que-parfait de l’indicatif).
+      source: {doc: annexe, page: 17}
+      motsCles: [temps simples, temps composés, conjugaison]
+      sousItems:
+      - id: temps-simples
+        intitule: Morphologie des temps simples
+        extrait: …des temps simples (présent, futur simple, imparfait, passé simple de l’indicatif, conditionnel et présent de l’impératif)…
+        source: {doc: annexe, page: 17}
+      - id: temps-composes
+        intitule: Morphologie des temps composés
+        extrait: …des temps composés (passé composé et plus-que-parfait de l’indicatif)…
+        source: {doc: annexe, page: 17}
+    - id: conjuguer-passe-anterieur-futur-anterieur
+      intitule: Conjuguer un verbe par imitation, au passé antérieur et au futur antérieur de l’indicatif.
+      extrait: Conjuguer un verbe par imitation, au passé antérieur et au futur antérieur de l’indicatif.
+      source: {doc: annexe, page: 17}
+      motsCles: [passé antérieur, futur antérieur]
+    - id: conjugaison-verbes-reguliers-et-irreguliers
+      intitule: Consolider la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical.
+      extrait: Consolider la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical.
+      source: {doc: annexe, page: 17}
+      motsCles: [verbes irréguliers, radical]
+    - id: valeurs-temporelles-et-aspectuelles
+      intitule: Approfondir sa maitrise des valeurs temporelles et aspectuelles des temps simples et composés.
+      extrait: Approfondir sa maitrise des valeurs temporelles et aspectuelles des temps simples et composés.
+      source: {doc: annexe, page: 17}
+      motsCles: [valeurs des temps, aspect, temps simples et composés]
+    - id: modes-indicatif-et-imperatif
+      intitule: Approfondir sa maitrise des modes indicatif et impératif.
+      extrait: Approfondir sa maitrise des modes indicatif et impératif.
+      source: {doc: annexe, page: 17}
+      motsCles: [indicatif, impératif, modes]
+    - id: chaines-d-accord-groupe-nominal
+      intitule: Maitriser les chaines d’accord du groupe nominal en développant son raisonnement.
+      extrait: Maitriser les chaines d’accord du groupe nominal en développant son raisonnement.
+      source: {doc: annexe, page: 17}
+      motsCles: [accord dans le groupe nominal, genre, nombre]
+    - id: chaines-d-accord-attribut-du-sujet
+      intitule: Maitriser les chaines d’accord de l’attribut du sujet en développant son raisonnement.
+      extrait: Maitriser les chaines d’accord de l’attribut du sujet en développant son raisonnement.
+      source: {doc: annexe, page: 17}
+      motsCles: [accord de l'attribut, adjectif attribut]
+    - id: accord-sujet-verbe-cas-complexes
+      intitule: Maitriser les cas complexes de l’accord sujet-verbe (sujet séparé du verbe par un complément, sujet comportant plusieurs noms).
+      extrait: Maitriser les cas complexes de l’accord sujet-verbe (sujet séparé du verbe par un complément, sujet comportant plusieurs noms).
+      source: {doc: annexe, page: 17}
+      motsCles: [accord sujet-verbe, sujet éloigné, plusieurs noms]
+      sousItems:
+      - id: sujet-separe-du-verbe
+        intitule: Sujet séparé du verbe par un complément
+        extrait: …sujet séparé du verbe par un complément…
+        source: {doc: annexe, page: 17}
+      - id: sujet-plusieurs-noms
+        intitule: Sujet comportant plusieurs noms
+        extrait: …sujet comportant plusieurs noms…
+        source: {doc: annexe, page: 17}
+    - id: accord-participe-passe-etre-avoir
+      intitule: Justifier à l'oral ou à l'écrit l'accord du participe passé employé avec l'auxiliaire être et avec l'auxiliaire avoir (COD antéposé dont pronom personnel COD, à distinguer du COI). Identifier les verbes attributifs en repérant l’emploi occasionnellement attributif de certains verbes.
+      extrait: Justifier à l'oral ou à l'écrit l'accord du participe passé employé avec l'auxiliaire être et avec l'auxiliaire avoir (COD antéposé dont pronom personnel COD, à distinguer du COI). Identifier les verbes attributifs en repérant l’emploi occasionnellement attributif de certains verbes.
+      source: {doc: annexe, page: 17}
+      motsCles: [participe passé, auxiliaire être, auxiliaire avoir, COD antéposé]
+      sousItems:
+      - id: participe-passe-etre
+        intitule: Accord du participe passé avec l’auxiliaire être
+        extrait: …l'accord du participe passé employé avec l'auxiliaire être…
+        source: {doc: annexe, page: 17}
+      - id: participe-passe-avoir
+        intitule: Accord du participe passé avec l’auxiliaire avoir (COD antéposé)
+        extrait: …l'auxiliaire avoir (COD antéposé dont pronom personnel COD, à distinguer du COI)…
+        source: {doc: annexe, page: 17}
+      - id: verbes-attributifs
+        intitule: Verbes attributifs
+        extrait: …Identifier les verbes attributifs en repérant l’emploi occasionnellement attributif de certains verbes.…
+        source: {doc: annexe, page: 17}
+    - id: attribut-du-sujet-caracteristiques
+      intitule: Identifier et comprendre les caractéristiques spécifiques de l’attribut du sujet.
+      extrait: Identifier et comprendre les caractéristiques spécifiques de l’attribut du sujet.
+      source: {doc: annexe, page: 17}
+      motsCles: [attribut du sujet, fonction]
+- niveau: 4e
+  domaines:
+  - id: lecture
+    intitule: Lecture
+    items:
+    - id: comprendre-interpreter-apprecier
+      intitule: Comprendre, interpréter, apprécier
+      extrait: Écrire un texte d’une dizaine de lignes pour s’approprier sa lecture. Mettre en relation des informations pour comprendre l’implicite. Défendre et justifier son point de vue de lecteur dans un débat interprétatif en s’appuyant sur des éléments du texte. …
+      source: {doc: annexe, page: 4}
+      motsCles: [compréhension, interprétation, appréciation, jugement de lecteur]
+      sousItems:
+      - id: ecrit-appropriation-lecture
+        intitule: Écrire un texte d’une dizaine de lignes pour s’approprier sa lecture.
+        extrait: Écrire un texte d’une dizaine de lignes pour s’approprier sa lecture.
+        source: {doc: annexe, page: 4}
+      - id: implicite-mettre-en-relation-informations
+        intitule: Mettre en relation des informations pour comprendre l’implicite.
+        extrait: Mettre en relation des informations pour comprendre l’implicite.
+        source: {doc: annexe, page: 4}
+      - id: debat-interpretatif
+        intitule: Défendre et justifier son point de vue de lecteur dans un débat interprétatif en s’appuyant sur des éléments du texte.
+        extrait: Défendre et justifier son point de vue de lecteur dans un débat interprétatif en s’appuyant sur des éléments du texte.
+        source: {doc: annexe, page: 4}
+      - id: notions-litteraires-outils-analyse
+        intitule: Mobiliser à bon escient quelques notions littéraires et outils d’analyse pour interpréter un texte.
+        extrait: Mobiliser à bon escient quelques notions littéraires et outils d’analyse pour interpréter un texte.
+        source: {doc: annexe, page: 4}
+      - id: justifier-reviser-appreciation
+        intitule: Justifier et réviser son appréciation.
+        extrait: Justifier et réviser son appréciation.
+        source: {doc: annexe, page: 4}
+    - id: lire-a-voix-haute
+      intitule: Lire à voix haute, seul ou à plusieurs
+      extrait: Exprimer sa compréhension et son interprétation par sa lecture à voix haute. Réciter un texte, d’une quinzaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation. S’entrainer, seul ou avec ses pairs, pour améliorer sa lecture.
+      source: {doc: annexe, page: 4}
+      motsCles: [lecture à voix haute, lecture expressive, récitation]
+      sousItems:
+      - id: lecture-voix-haute-comprehension-interpretation
+        intitule: Exprimer sa compréhension et son interprétation par sa lecture à voix haute.
+        extrait: Exprimer sa compréhension et son interprétation par sa lecture à voix haute.
+        source: {doc: annexe, page: 4}
+      - id: reciter-quinzaine-lignes-ponctuation
+        intitule: Réciter un texte, d’une quinzaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation.
+        extrait: Réciter un texte, d’une quinzaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation.
+        source: {doc: annexe, page: 4}
+      - id: s-entrainer-ameliorer-lecture
+        intitule: S’entrainer, seul ou avec ses pairs, pour améliorer sa lecture.
+        extrait: S’entrainer, seul ou avec ses pairs, pour améliorer sa lecture.
+        source: {doc: annexe, page: 4}
+    - id: apprehender-une-oeuvre
+      intitule: Appréhender une œuvre dans des contextes artistiques variés
+      extrait: Comprendre, interpréter la structure globale d’une œuvre afin d’en appréhender les enjeux et de la situer dans son contexte. Comprendre, interpréter, apprécier une œuvre dans son contexte de publication. Comparer des œuvres littéraires et artistiques en utilisant un vocabulaire adapté. …
+      source: {doc: annexe, page: 4}
+      motsCles: [œuvre, contexte artistique, personnages, genre littéraire]
+      sousItems:
+      - id: structure-globale-oeuvre
+        intitule: Comprendre, interpréter la structure globale d’une œuvre afin d’en appréhender les enjeux et de la situer dans son contexte.
+        extrait: Comprendre, interpréter la structure globale d’une œuvre afin d’en appréhender les enjeux et de la situer dans son contexte.
+        source: {doc: annexe, page: 4}
+      - id: oeuvre-contexte-de-publication
+        intitule: Comprendre, interpréter, apprécier une œuvre dans son contexte de publication.
+        extrait: Comprendre, interpréter, apprécier une œuvre dans son contexte de publication.
+        source: {doc: annexe, page: 4}
+      - id: comparer-oeuvres-litteraires-artistiques
+        intitule: Comparer des œuvres littéraires et artistiques en utilisant un vocabulaire adapté.
+        extrait: Comparer des œuvres littéraires et artistiques en utilisant un vocabulaire adapté.
+        source: {doc: annexe, page: 4}
+      - id: caracteristiques-genres-litteraires
+        intitule: Connaitre quelques caractéristiques des genres littéraires abordés dans l’année.
+        extrait: Connaitre quelques caractéristiques des genres littéraires abordés dans l’année.
+        source: {doc: annexe, page: 4}
+    - id: connaissances-litteraires-culturelles
+      intitule: Acquérir, structurer et mobiliser des connaissances littéraires et culturelles
+      extrait: Identifier quelques caractéristiques du style d’un auteur. Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une quinzaine de lignes ou de vers. Relier les œuvres entre elles selon leurs contextes de création. Argumenter en prenant appui sur des exemples littéraires.
+      source: {doc: annexe, page: 4}
+      motsCles: [histoire littéraire, culture littéraire, mémoriser un passage, repères]
+      sousItems:
+      - id: style-d-un-auteur
+        intitule: Identifier quelques caractéristiques du style d’un auteur.
+        extrait: Identifier quelques caractéristiques du style d’un auteur.
+        source: {doc: annexe, page: 4}
+      - id: memoriser-passage-quinzaine-lignes
+        intitule: Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une quinzaine de lignes ou de vers.
+        extrait: Mémoriser pour une œuvre intégrale étudiée un passage choisi d’une quinzaine de lignes ou de vers.
+        source: {doc: annexe, page: 4}
+      - id: relier-oeuvres-contextes-de-creation
+        intitule: Relier les œuvres entre elles selon leurs contextes de création.
+        extrait: Relier les œuvres entre elles selon leurs contextes de création.
+        source: {doc: annexe, page: 4}
+      - id: argumenter-exemples-litteraires
+        intitule: Argumenter en prenant appui sur des exemples littéraires.
+        extrait: Argumenter en prenant appui sur des exemples littéraires.
+        source: {doc: annexe, page: 4}
+  - id: culture-litteraire
+    intitule: Culture littéraire et artistique
+    sousTitre: 'Perspective annuelle – Rêver, délibérer, développer son jugement : en quête de valeurs et de vérité'
+    items:
+    - id: fiction-aux-limites-de-notre-monde
+      intitule: 'Sonder, explorer, anticiper : la fiction aux limites de notre monde (récit, fiction)'
+      extrait: Où s’arrête le réel ? Où commencent l’imaginaire et le rêve ? Récits fantastiques ou d’anticipation, enquêtes policières ou paranormales brouillent les frontières de la fiction pour accompagner l’exploration intranquille du réel.
+      source: {doc: annexe, page: 7}
+      motsCles: [fantastique, science-fiction, anticipation, policier]
+    - id: habiter-la-terre-en-poete
+      intitule: 'Contempler, célébrer, veiller : habiter la terre en poète (poésie)'
+      extrait: De la poésie orphique à la poésie contemporaine, le poète contemple et célèbre le monde. À l’instar de René Char, « veilleur qui attend l’aube » dans les Feuillets d’Hypnos, de Victor Hugo dans Les Rayons et les ombres ou d’Emily Dickinson, le poète est un regard qui veille et s’émerveille.
+      source: {doc: annexe, page: 7}
+      motsCles: [poésie, nature, poète, Hugo, Char]
+    - id: conflits-de-valeurs-sur-scene
+      intitule: Obéir, désobéir, trahir ? Conflits de valeurs sur scène (théâtre)
+      extrait: Si le conflit n’est pas spécifique au théâtre et constitue souvent un ressort essentiel du romanesque, la scène l’expose exemplairement aux yeux du spectateur comme moteur de l’action et objet de réflexion.
+      source: {doc: annexe, page: 7}
+      motsCles: [théâtre, conflit, dilemme, tragédie, valeurs]
+    - id: lumieres-en-heritage
+      intitule: 'Critiquer, dénoncer, penser : les Lumières en héritage (discours, essai, récit, fiction)'
+      extrait: Penser l’héritage des Lumières, c’est mesurer, au-delà du seul XVIIIe siècle, la force émancipatrice des idées qu’elles ont fait émerger et l’actualité toujours vive des combats humanistes qu’elles inspirent, en faveur de l’égalité, de la justice comme de l’accès au savoir.
+      source: {doc: annexe, page: 7}
+      motsCles: [Lumières, conte philosophique, argumentation, essai]
+  - id: ecriture
+    intitule: Écriture
+    items:
+    - id: ecrire-pour-reflechir-apprendre-memoriser
+      intitule: Écrire pour réfléchir, apprendre et mémoriser
+      extrait: 'Choisir de façon autonome les supports adaptés aux objectifs d’écriture. Prendre en notes un message oral ou écrit : organisation du propos et enchainement des idées. Utiliser l’écrit de travail en autonomie S’initier aux écrits réflexifs.'
+      source: {doc: annexe, page: 10}
+      motsCles: [écrits de travail, prise de notes, mémoriser, brouillon]
+      sousItems:
+      - id: choisir-supports-ecriture-autonomie
+        intitule: Choisir de façon autonome les supports adaptés aux objectifs d’écriture.
+        extrait: Choisir de façon autonome les supports adaptés aux objectifs d’écriture.
+        source: {doc: annexe, page: 10}
+      - id: prise-de-notes
+        intitule: 'Prendre en notes un message oral ou écrit : organisation du propos et enchainement des idées.'
+        extrait: 'Prendre en notes un message oral ou écrit : organisation du propos et enchainement des idées.'
+        source: {doc: annexe, page: 10}
+      - id: ecrit-de-travail-autonomie
+        intitule: Utiliser l’écrit de travail en autonomie
+        extrait: Utiliser l’écrit de travail en autonomie
+        source: {doc: annexe, page: 10}
+      - id: ecrits-reflexifs-initiation
+        intitule: S’initier aux écrits réflexifs.
+        extrait: S’initier aux écrits réflexifs.
+        source: {doc: annexe, page: 10}
+    - id: ecrire-textes-invention-reflexion
+      intitule: Écrire des textes d’invention et de réflexion pour soi et pour autrui
+      extrait: Planifier un écrit et devenir autonome. Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs. Écrire des textes libres, favorisant l’expression de soi, des sentiments et des idées. …
+      source: {doc: annexe, page: 10}
+      motsCles: [rédaction, écriture créative, texte argumentatif, récit]
+      sousItems:
+      - id: planifier-ecrit-autonomie
+        intitule: Planifier un écrit et devenir autonome.
+        extrait: Planifier un écrit et devenir autonome.
+        source: {doc: annexe, page: 10}
+      - id: pratique-artistique-creative-ecriture
+        intitule: Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        extrait: Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        source: {doc: annexe, page: 10}
+      - id: textes-libres-expression-de-soi
+        intitule: Écrire des textes libres, favorisant l’expression de soi, des sentiments et des idées.
+        extrait: Écrire des textes libres, favorisant l’expression de soi, des sentiments et des idées.
+        source: {doc: annexe, page: 10}
+      - id: textes-melant-narration-description-paroles-rapportees
+        intitule: Écrire des textes qui mêlent les différents types de texte mêlant narration, description, paroles rapportées directement ou indirectement, en s’initiant aux codes propres aux genres et types de textes abordés.
+        extrait: Écrire des textes qui mêlent les différents types de texte mêlant narration, description, paroles rapportées directement ou indirectement, en s’initiant aux codes propres aux genres et types de textes abordés.
+        source: {doc: annexe, page: 10}
+      - id: texte-argumentatif-argument-exemple
+        intitule: Écrire des textes à visée argumentative présentant au moins un argument et un exemple l’illustrant.
+        extrait: Écrire des textes à visée argumentative présentant au moins un argument et un exemple l’illustrant.
+        source: {doc: annexe, page: 10}
+    - id: evaluer-son-ecrit
+      intitule: Évaluer son écrit et savoir le faire évoluer
+      extrait: Construire des objectifs de relecture seul ou avec ses pairs. Améliorer un écrit en exploitant un lexique ou des lectures. …
+      source: {doc: annexe, page: 10}
+      motsCles: [relecture, réécriture, révision, correction]
+      sousItems:
+      - id: objectifs-de-relecture
+        intitule: Construire des objectifs de relecture seul ou avec ses pairs.
+        extrait: Construire des objectifs de relecture seul ou avec ses pairs.
+        source: {doc: annexe, page: 10}
+      - id: ameliorer-ecrit-lexique-lectures
+        intitule: Améliorer un écrit en exploitant un lexique ou des lectures.
+        extrait: Améliorer un écrit en exploitant un lexique ou des lectures.
+        source: {doc: annexe, page: 10}
+      - id: versions-intermediaires-brouillon
+        intitule: Explorer les versions intermédiaires d’un texte, utiliser les ressorts du brouillon. Utiliser des dictionnaires variés imprimés ou en ligne, apprendre à utiliser un vérificateur orthographique, une grammaire, pour accompagner, améliorer ou corriger la production d’un écrit.
+        extrait: Explorer les versions intermédiaires d’un texte, utiliser les ressorts du brouillon. Utiliser des dictionnaires variés imprimés ou en ligne, apprendre à utiliser un vérificateur orthographique, une grammaire, pour accompagner, améliorer ou corriger la production d’un écrit.
+        source: {doc: annexe, page: 10}
+  - id: oral
+    intitule: Oral
+    items:
+    - id: prendre-la-parole
+      intitule: Prendre la parole, communiquer et interagir
+      extrait: Pratiquer un oral construit adapté à la situation de communication. Prendre la parole sans préparation. Prendre part de manière active et raisonnée à un débat.
+      source: {doc: annexe, page: 12}
+      motsCles: [oral, exposé, débat, dialogue]
+      sousItems:
+      - id: oral-construit
+        intitule: Pratiquer un oral construit adapté à la situation de communication.
+        extrait: Pratiquer un oral construit adapté à la situation de communication.
+        source: {doc: annexe, page: 12}
+      - id: parole-sans-preparation
+        intitule: Prendre la parole sans préparation.
+        extrait: Prendre la parole sans préparation.
+        source: {doc: annexe, page: 12}
+      - id: debat-participation-active-raisonnee
+        intitule: Prendre part de manière active et raisonnée à un débat.
+        extrait: Prendre part de manière active et raisonnée à un débat.
+        source: {doc: annexe, page: 12}
+    - id: ecouter-comprendre-interpreter
+      intitule: Écouter, comprendre et interpréter
+      extrait: Écouter une production orale et en mémoriser les idées principales. Distinguer l’explicite et l’implicite. Comprendre dans une production orale l’organisation des informations et pouvoir la restituer.
+      source: {doc: annexe, page: 12}
+      motsCles: [écoute, message oral, comprendre à l’oral]
+      sousItems:
+      - id: ecouter-memoriser-idees-principales
+        intitule: Écouter une production orale et en mémoriser les idées principales.
+        extrait: Écouter une production orale et en mémoriser les idées principales.
+        source: {doc: annexe, page: 12}
+      - id: explicite-implicite-oral
+        intitule: Distinguer l’explicite et l’implicite.
+        extrait: Distinguer l’explicite et l’implicite.
+        source: {doc: annexe, page: 12}
+      - id: organisation-des-informations-restituer
+        intitule: Comprendre dans une production orale l’organisation des informations et pouvoir la restituer.
+        extrait: Comprendre dans une production orale l’organisation des informations et pouvoir la restituer.
+        source: {doc: annexe, page: 12}
+    - id: dire-lire-jouer-un-texte
+      intitule: Dire, lire, jouer un texte
+      extrait: Lire et réciter avec expressivité pour autrui. Prendre en compte un auditoire. Jouer une scène de théâtre.
+      source: {doc: annexe, page: 12}
+      motsCles: [réciter, théâtre, expressivité, mise en scène]
+      sousItems:
+      - id: lire-reciter-expressivite
+        intitule: Lire et réciter avec expressivité pour autrui.
+        extrait: Lire et réciter avec expressivité pour autrui.
+        source: {doc: annexe, page: 12}
+      - id: prendre-en-compte-un-auditoire
+        intitule: Prendre en compte un auditoire.
+        extrait: Prendre en compte un auditoire.
+        source: {doc: annexe, page: 12}
+      - id: jouer-une-scene-de-theatre
+        intitule: Jouer une scène de théâtre.
+        extrait: Jouer une scène de théâtre.
+        source: {doc: annexe, page: 12}
+  - id: vocabulaire-orthographe-lexicale
+    intitule: Vocabulaire et orthographe lexicale
+    items:
+    - id: lexique-analyse-litteraire-theatre-roman
+      intitule: Enrichir son lexique de l’analyse littéraire, en particulier celui du théâtre et du roman.
+      extrait: Enrichir son lexique de l’analyse littéraire, en particulier celui du théâtre et du roman.
+      source: {doc: annexe, page: 14}
+      motsCles: [lexique littéraire, théâtre, roman]
+    - id: conditions-d-emploi-d-un-lexique
+      intitule: Questionner en s’appuyant sur le contexte les conditions d’emploi d’un lexique (époque, lieu, etc.).
+      extrait: Questionner en s’appuyant sur le contexte les conditions d’emploi d’un lexique (époque, lieu, etc.).
+      source: {doc: annexe, page: 14}
+      motsCles: [époque, lieu, emploi d'un lexique]
+    - id: justifier-emploi-du-lexique-a-l-oral
+      intitule: Justifier l’emploi de son lexique à l’oral.
+      extrait: Justifier l’emploi de son lexique à l’oral.
+      source: {doc: annexe, page: 14}
+      motsCles: [lexique, oral, justifier]
+    - id: lexique-interdisciplinaire
+      intitule: Construire un lexique interdisciplinaire.
+      extrait: Construire un lexique interdisciplinaire.
+      source: {doc: annexe, page: 14}
+      motsCles: [lexique, interdisciplinaire]
+    - id: dictionnaire-ou-encyclopedie-consultation
+      intitule: Maitriser la consultation d’un dictionnaire de langue ou une encyclopédie lorsque les stratégies déductives ne suffisent pas pour éclairer le sens.
+      extrait: Maitriser la consultation d’un dictionnaire de langue ou une encyclopédie lorsque les stratégies déductives ne suffisent pas pour éclairer le sens.
+      source: {doc: annexe, page: 14}
+      motsCles: [dictionnaire, encyclopédie, consultation]
+    - id: glissements-variations-de-sens-locutions
+      intitule: Consolider la connaissance des relations de sens entre les mots (glissements et variations de sens, locutions).
+      extrait: Consolider la connaissance des relations de sens entre les mots (glissements et variations de sens, locutions).
+      source: {doc: annexe, page: 14}
+      motsCles: [glissement de sens, locutions, relations de sens]
+    - id: relations-de-forme-composition
+      intitule: Consolider la connaissance des relations de forme entre les mots (composition).
+      extrait: Consolider la connaissance des relations de forme entre les mots (composition).
+      source: {doc: annexe, page: 14}
+      motsCles: [composition, mots composés]
+    - id: mettre-les-mots-en-reseau
+      intitule: Mettre les mots en réseau.
+      extrait: Mettre les mots en réseau.
+      source: {doc: annexe, page: 14}
+      motsCles: [champ lexical, réseau de mots]
+    - id: classement-intensite-generalite
+      intitule: Maitriser le classement par degré d’intensité et de généralité, et les utiliser à l’écrit et à l’oral.
+      extrait: Maitriser le classement par degré d’intensité et de généralité, et les utiliser à l’écrit et à l’oral.
+      source: {doc: annexe, page: 14}
+      motsCles: [degré d'intensité, généralité, hyperonyme]
+    - id: sens-des-mots-en-contexte
+      intitule: 'Analyser en contexte le sens des mots : polysémie et synonymie, antonymie et homonymie, dénotation et connotation.'
+      extrait: 'Analyser en contexte le sens des mots : polysémie et synonymie, antonymie et homonymie, dénotation et connotation.'
+      source: {doc: annexe, page: 14}
+      motsCles: [polysémie, synonymie, antonymie, homonymie, connotation]
+      sousItems:
+      - id: polysemie-synonymie
+        intitule: Polysémie et synonymie
+        extrait: …polysémie et synonymie…
+        source: {doc: annexe, page: 14}
+      - id: antonymie-homonymie
+        intitule: Antonymie et homonymie
+        extrait: …antonymie et homonymie…
+        source: {doc: annexe, page: 14}
+      - id: denotation-connotation
+        intitule: Dénotation et connotation
+        extrait: …dénotation et connotation…
+        source: {doc: annexe, page: 14}
+    - id: comparer-vocabulaire-textes-meme-genre-periode
+      intitule: Comparer le vocabulaire et le sens des mots entre des textes de même genre ou de même période.
+      extrait: Comparer le vocabulaire et le sens des mots entre des textes de même genre ou de même période.
+      source: {doc: annexe, page: 14}
+      motsCles: [vocabulaire, comparer, genre, période]
+    - id: variation-des-mots-traduction-adaptation
+      intitule: Explorer la variation des mots en traduction et en adaptation.
+      extrait: Explorer la variation des mots en traduction et en adaptation.
+      source: {doc: annexe, page: 14}
+      motsCles: [traduction, adaptation, variation]
+    - id: jeux-d-expansion-reprise-deplacement
+      intitule: Expérimenter les jeux d’expansion, de reprise ou de déplacement des mots.
+      extrait: Expérimenter les jeux d’expansion, de reprise ou de déplacement des mots.
+      source: {doc: annexe, page: 14}
+      motsCles: [expansion, reprise, déplacement]
+    - id: formation-des-mots-regularites-exceptions
+      intitule: Approfondir la connaissance de la formation des mots, distinguer des régularités et des exceptions.
+      extrait: Approfondir la connaissance de la formation des mots, distinguer des régularités et des exceptions.
+      source: {doc: annexe, page: 14}
+      motsCles: [formation des mots, exceptions, régularités]
+    - id: emploi-des-prefixes-et-suffixes-frequents
+      intitule: Décrire et justifier l’emploi des préfixes et suffixes les plus fréquents.
+      extrait: Décrire et justifier l’emploi des préfixes et suffixes les plus fréquents.
+      source: {doc: annexe, page: 14}
+      motsCles: [préfixes, suffixes, emploi]
+    - id: evolution-des-mots-sens-et-graphies
+      intitule: Appréhender la dimension historique des mots à travers quelques exemples d’évolutions de sens et de graphies.
+      extrait: Appréhender la dimension historique des mots à travers quelques exemples d’évolutions de sens et de graphies.
+      source: {doc: annexe, page: 14}
+      motsCles: [évolution du sens, graphies, histoire des mots]
+    - id: morphologie-des-mots-deduire-orthographe
+      intitule: S’appuyer sur la morphologie des mots pour en déduire leur orthographe.
+      extrait: S’appuyer sur la morphologie des mots pour en déduire leur orthographe.
+      source: {doc: annexe, page: 14}
+      motsCles: [morphologie, orthographe]
+    - id: radicaux-verbaux-indicatif-imperatif
+      intitule: Développer un raisonnement pour résoudre les difficultés orthographiques liées aux radicaux verbaux (indicatif et impératif).
+      extrait: Développer un raisonnement pour résoudre les difficultés orthographiques liées aux radicaux verbaux (indicatif et impératif).
+      source: {doc: annexe, page: 14}
+      motsCles: [radical verbal, indicatif, impératif, orthographe]
+    - id: conjonctions-et-homophones
+      intitule: 'Construire des réflexes orthographiques : les conjonctions et leurs homophones.'
+      extrait: 'Construire des réflexes orthographiques : les conjonctions et leurs homophones.'
+      source: {doc: annexe, page: 14}
+      motsCles: [conjonctions, homophones, mais, mes]
+  - id: grammaire-orthographe-grammaticale
+    intitule: Grammaire et orthographe grammaticale
+    items:
+    - id: point-virgule
+      intitule: Employer à bon escient le point-virgule.
+      extrait: Employer à bon escient le point-virgule.
+      source: {doc: annexe, page: 17}
+      motsCles: [point-virgule, ponctuation]
+    - id: subordination-principale-subordonnee
+      intitule: Comprendre la relation de subordination en analysant les liens entre proposition principale et proposition subordonnée.
+      extrait: Comprendre la relation de subordination en analysant les liens entre proposition principale et proposition subordonnée.
+      source: {doc: annexe, page: 17}
+      motsCles: [proposition subordonnée, proposition principale]
+    - id: enchainement-imbrication-subordonnees
+      intitule: Analyser l’enchainement et l’imbrication des propositions subordonnées.
+      extrait: Analyser l’enchainement et l’imbrication des propositions subordonnées.
+      source: {doc: annexe, page: 17}
+      motsCles: [subordonnées imbriquées, enchaînement]
+    - id: subordonnees-relatives-et-conjonctives-fonctions
+      intitule: Comprendre les fonctions grammaticales des propositions subordonnées relatives et conjonctives.
+      extrait: Comprendre les fonctions grammaticales des propositions subordonnées relatives et conjonctives.
+      source: {doc: annexe, page: 17}
+      motsCles: [subordonnée relative, subordonnée conjonctive]
+    - id: subordonnee-interrogative-indirecte
+      intitule: Identifier la proposition subordonnée interrogative indirecte dans le cadre d’une interrogation totale ou partielle.
+      extrait: Identifier la proposition subordonnée interrogative indirecte dans le cadre d’une interrogation totale ou partielle.
+      source: {doc: annexe, page: 17}
+      motsCles: [interrogation indirecte, interrogation totale, partielle]
+    - id: conjonctions-de-subordination-pronoms-relatifs
+      intitule: Identifier et nommer les conjonctions de subordination et pronoms relatifs, sans chercher l’exhaustivité.
+      extrait: Identifier et nommer les conjonctions de subordination et pronoms relatifs, sans chercher l’exhaustivité.
+      source: {doc: annexe, page: 18}
+      motsCles: [conjonction de subordination, pronom relatif]
+    - id: fonctions-subordonnees-conjonctives-et-relatives
+      intitule: Identifier les fonctions des propositions subordonnées conjonctives et relatives.
+      extrait: Identifier les fonctions des propositions subordonnées conjonctives et relatives.
+      source: {doc: annexe, page: 18}
+      motsCles: [fonction, subordonnée conjonctive, relative]
+    - id: complement-circonstanciel-opposition-condition-apposition
+      intitule: Identifier les fonctions de complément circonstanciel d’opposition, de condition et la fonction apposition.
+      extrait: Identifier les fonctions de complément circonstanciel d’opposition, de condition et la fonction apposition.
+      source: {doc: annexe, page: 18}
+      motsCles: [opposition, condition, apposition]
+      sousItems:
+      - id: complement-circonstanciel-opposition-condition
+        intitule: Compléments circonstanciels d’opposition et de condition
+        extrait: …complément circonstanciel d’opposition, de condition…
+        source: {doc: annexe, page: 18}
+      - id: apposition
+        intitule: La fonction apposition
+        extrait: …la fonction apposition…
+        source: {doc: annexe, page: 18}
+    - id: groupe-nominal-etendu-structure-fonctions
+      intitule: Approfondir l’analyse de la structure du groupe nominal étendu et de ses différentes fonctions grammaticales.
+      extrait: Approfondir l’analyse de la structure du groupe nominal étendu et de ses différentes fonctions grammaticales.
+      source: {doc: annexe, page: 18}
+      motsCles: [groupe nominal étendu, fonctions]
+    - id: progression-texte-avec-subordonnees
+      intitule: Organiser la progression d’un texte comportant des subordonnées et assurer sa cohérence et sa cohésion.
+      extrait: Organiser la progression d’un texte comportant des subordonnées et assurer sa cohérence et sa cohésion.
+      source: {doc: annexe, page: 18}
+      motsCles: [cohérence, cohésion, subordonnées]
+    - id: registres-de-langue-identifier
+      intitule: Identifier les différents registres de langue.
+      extrait: Identifier les différents registres de langue.
+      source: {doc: annexe, page: 18}
+      motsCles: [registres de langue, familier, courant, soutenu]
+    - id: registre-courant-oral-scolaire
+      intitule: Employer le registre de langue courant, contrôlé, voire soutenu, dans un oral scolaire et en exclure volontairement le registre de langue familier.
+      extrait: Employer le registre de langue courant, contrôlé, voire soutenu, dans un oral scolaire et en exclure volontairement le registre de langue familier.
+      source: {doc: annexe, page: 18}
+      motsCles: [oral scolaire, registre courant, registre soutenu]
+    - id: paroles-rapportees-indirect-et-direct-en-alternance
+      intitule: Insérer dans un texte des paroles rapportées au discours indirect en alternance avec le discours direct.
+      extrait: Insérer dans un texte des paroles rapportées au discours indirect en alternance avec le discours direct.
+      source: {doc: annexe, page: 18}
+      motsCles: [discours indirect, discours direct, alternance]
+    - id: temps-composes-plus-que-parfait-conditionnel-passe
+      intitule: Découvrir, comprendre et mémoriser les éléments qui caractérisent les temps composés (plus-que-parfait, passé antérieur, futur antérieur et conditionnel passé de l’indicatif).
+      extrait: Découvrir, comprendre et mémoriser les éléments qui caractérisent les temps composés (plus-que-parfait, passé antérieur, futur antérieur et conditionnel passé de l’indicatif).
+      source: {doc: annexe, page: 18}
+      motsCles: [plus-que-parfait, passé antérieur, futur antérieur, conditionnel passé]
+    - id: identifier-morphologie-temps-composes-dans-un-texte
+      intitule: Identifier la morphologie du plus-que-parfait, du passé antérieur, du futur antérieur et du conditionnel dans un texte, en explicitant sa démarche.
+      extrait: Identifier la morphologie du plus-que-parfait, du passé antérieur, du futur antérieur et du conditionnel dans un texte, en explicitant sa démarche.
+      source: {doc: annexe, page: 18}
+      motsCles: [plus-que-parfait, morphologie, identifier un temps]
+    - id: participes-passes-e-i-u-consonne-finale-muette
+      intitule: Mémoriser les particularités orthographiques des participes passés en -é, -i, -u ainsi que les formes avec une consonne finale muette.
+      extrait: Mémoriser les particularités orthographiques des participes passés en -é, -i, -u ainsi que les formes avec une consonne finale muette.
+      source: {doc: annexe, page: 18}
+      motsCles: [participe passé, -é, -i, -u, consonne muette]
+    - id: voix-passive
+      intitule: Comprendre la construction de la voix passive.
+      extrait: Comprendre la construction de la voix passive.
+      source: {doc: annexe, page: 18}
+      motsCles: [voix passive, complément d'agent]
+    - id: conjugaison-verbes-reguliers-irreguliers-radical
+      intitule: Maitriser la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical, sans viser l’exhaustivité.
+      extrait: Maitriser la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical, sans viser l’exhaustivité.
+      source: {doc: annexe, page: 18}
+      motsCles: [verbes irréguliers, radical, conjugaison]
+    - id: conditionnel-valeurs-temporelle-et-modales
+      intitule: Étudier la valeur temporelle et les valeurs modales du conditionnel.
+      extrait: Étudier la valeur temporelle et les valeurs modales du conditionnel.
+      source: {doc: annexe, page: 18}
+      motsCles: [conditionnel, valeur modale, futur dans le passé]
+    - id: valeurs-aspectuelles-borne-accompli
+      intitule: 'Approfondir l’emploi des valeurs aspectuelles des temps étudiés précédemment : borné et non borné, accompli et non accompli.'
+      extrait: 'Approfondir l’emploi des valeurs aspectuelles des temps étudiés précédemment : borné et non borné, accompli et non accompli.'
+      source: {doc: annexe, page: 18}
+      motsCles: [aspect, borné, accompli, temps]
+    - id: subjonctif-valeurs
+      intitule: Identifier les valeurs du mode subjonctif.
+      extrait: Identifier les valeurs du mode subjonctif.
+      source: {doc: annexe, page: 18}
+      motsCles: [subjonctif, mode, souhait]
+    - id: chaines-d-accord-determinant-indefini
+      intitule: Comprendre et maitriser le fonctionnement des chaines d’accord dans un groupe nominal présentant un déterminant indéfini.
+      extrait: Comprendre et maitriser le fonctionnement des chaines d’accord dans un groupe nominal présentant un déterminant indéfini.
+      source: {doc: annexe, page: 18}
+      motsCles: [déterminant indéfini, accord, chaîne d'accord]
+    - id: accord-verbe-sujet-cas-complexes-personnes-relatif
+      intitule: Comprendre, mémoriser et maitriser l’accord du verbe avec le sujet dans des cas complexes (sujet comportant plusieurs personnes et pronom relatif sujet).
+      extrait: Comprendre, mémoriser et maitriser l’accord du verbe avec le sujet dans des cas complexes (sujet comportant plusieurs personnes et pronom relatif sujet).
+      source: {doc: annexe, page: 18}
+      motsCles: [sujet de personnes différentes, pronom relatif sujet]
+      sousItems:
+      - id: sujet-plusieurs-personnes
+        intitule: Sujet comportant plusieurs personnes
+        extrait: …sujet comportant plusieurs personnes…
+        source: {doc: annexe, page: 18}
+      - id: pronom-relatif-sujet
+        intitule: Pronom relatif sujet
+        extrait: …pronom relatif sujet…
+        source: {doc: annexe, page: 18}
+    - id: accord-participe-passe-verbes-pronominaux
+      intitule: Découvrir l’accord du participe passé des verbes pronominaux.
+      extrait: Découvrir l’accord du participe passé des verbes pronominaux.
+      source: {doc: annexe, page: 18}
+      motsCles: [verbes pronominaux, participe passé, accord]
+- niveau: 3e
+  domaines:
+  - id: lecture
+    intitule: Lecture
+    items:
+    - id: comprendre-interpreter-apprecier
+      intitule: Comprendre, interpréter, apprécier
+      extrait: Écrire un texte d’une quinzaine de lignes pour s’approprier sa lecture. Identifier la ou les visées de textes et de supports variés. Justifier son interprétation en s’appuyant sur des éléments textuels variés. …
+      source: {doc: annexe, page: 5}
+      motsCles: [compréhension, interprétation, appréciation, jugement de lecteur]
+      sousItems:
+      - id: ecrit-appropriation-lecture
+        intitule: Écrire un texte d’une quinzaine de lignes pour s’approprier sa lecture.
+        extrait: Écrire un texte d’une quinzaine de lignes pour s’approprier sa lecture.
+        source: {doc: annexe, page: 5}
+      - id: visees-des-textes-et-supports
+        intitule: Identifier la ou les visées de textes et de supports variés.
+        extrait: Identifier la ou les visées de textes et de supports variés.
+        source: {doc: annexe, page: 5}
+      - id: justifier-interpretation-elements-textuels
+        intitule: Justifier son interprétation en s’appuyant sur des éléments textuels variés.
+        extrait: Justifier son interprétation en s’appuyant sur des éléments textuels variés.
+        source: {doc: annexe, page: 5}
+      - id: approfondir-lecture-notions-outils
+        intitule: Approfondir sa lecture en mobilisant quelques notions littéraires et outils d’analyse pertinents.
+        extrait: Approfondir sa lecture en mobilisant quelques notions littéraires et outils d’analyse pertinents.
+        source: {doc: annexe, page: 5}
+      - id: effets-esthetiques-langue-litteraire
+        intitule: Percevoir des effets esthétiques et significatifs de la langue littéraire.
+        extrait: Percevoir des effets esthétiques et significatifs de la langue littéraire.
+        source: {doc: annexe, page: 5}
+    - id: lire-a-voix-haute
+      intitule: Lire à voix haute, seul ou à plusieurs
+      extrait: Utiliser les ressources de la voix, de la respiration, du regard et de la gestuelle pour lire, pour jouer un texte. Réciter un texte, d’une vingtaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation. Comparer et apprécier différentes lectures ou mises en scène d’un texte.
+      source: {doc: annexe, page: 5}
+      motsCles: [lecture à voix haute, lecture expressive, récitation]
+      sousItems:
+      - id: voix-respiration-regard-gestuelle
+        intitule: Utiliser les ressources de la voix, de la respiration, du regard et de la gestuelle pour lire, pour jouer un texte.
+        extrait: Utiliser les ressources de la voix, de la respiration, du regard et de la gestuelle pour lire, pour jouer un texte.
+        source: {doc: annexe, page: 5}
+      - id: reciter-vingtaine-lignes-ponctuation
+        intitule: Réciter un texte, d’une vingtaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation.
+        extrait: Réciter un texte, d’une vingtaine de lignes ou de vers, de manière expressive en s’appuyant sur la ponctuation.
+        source: {doc: annexe, page: 5}
+      - id: comparer-lectures-mises-en-scene
+        intitule: Comparer et apprécier différentes lectures ou mises en scène d’un texte.
+        extrait: Comparer et apprécier différentes lectures ou mises en scène d’un texte.
+        source: {doc: annexe, page: 5}
+    - id: apprehender-une-oeuvre
+      intitule: Appréhender une œuvre dans des contextes artistiques variés
+      extrait: Identifier des thèmes et des motifs littéraires au sein d’une œuvre et comparer leurs échos d’une œuvre à l’autre. Comprendre qu’une œuvre propose une représentation subjective. Formuler un jugement argumenté sur une œuvre en tenant compte de son contexte historique. …
+      source: {doc: annexe, page: 5}
+      motsCles: [œuvre, contexte artistique, personnages, genre littéraire]
+      sousItems:
+      - id: themes-motifs-litteraires-echos
+        intitule: Identifier des thèmes et des motifs littéraires au sein d’une œuvre et comparer leurs échos d’une œuvre à l’autre.
+        extrait: Identifier des thèmes et des motifs littéraires au sein d’une œuvre et comparer leurs échos d’une œuvre à l’autre.
+        source: {doc: annexe, page: 5}
+      - id: oeuvre-representation-subjective
+        intitule: Comprendre qu’une œuvre propose une représentation subjective.
+        extrait: Comprendre qu’une œuvre propose une représentation subjective.
+        source: {doc: annexe, page: 5}
+      - id: jugement-argumente-oeuvre-contexte-historique
+        intitule: Formuler un jugement argumenté sur une œuvre en tenant compte de son contexte historique.
+        extrait: Formuler un jugement argumenté sur une œuvre en tenant compte de son contexte historique.
+        source: {doc: annexe, page: 5}
+      - id: genre-litteraire-contexte-production
+        intitule: Mobiliser sa connaissance du genre littéraire d’une œuvre et de son contexte de production pour affiner sa compréhension.
+        extrait: Mobiliser sa connaissance du genre littéraire d’une œuvre et de son contexte de production pour affiner sa compréhension.
+        source: {doc: annexe, page: 5}
+    - id: connaissances-litteraires-culturelles
+      intitule: Acquérir, structurer et mobiliser des connaissances littéraires et culturelles
+      extrait: Repérer quelques caractéristiques d’écriture (choix de langue, de formes et de procédés au service du sens) des textes et œuvres lus. Mémoriser dans une œuvre intégrale lue un passage d’une vingtaine de lignes ou de vers. …
+      source: {doc: annexe, page: 5}
+      motsCles: [histoire littéraire, culture littéraire, mémoriser un passage, repères]
+      sousItems:
+      - id: caracteristiques-d-ecriture
+        intitule: Repérer quelques caractéristiques d’écriture (choix de langue, de formes et de procédés au service du sens) des textes et œuvres lus.
+        extrait: Repérer quelques caractéristiques d’écriture (choix de langue, de formes et de procédés au service du sens) des textes et œuvres lus.
+        source: {doc: annexe, page: 5}
+      - id: memoriser-passage-vingtaine-lignes
+        intitule: Mémoriser dans une œuvre intégrale lue un passage d’une vingtaine de lignes ou de vers.
+        extrait: Mémoriser dans une œuvre intégrale lue un passage d’une vingtaine de lignes ou de vers.
+        source: {doc: annexe, page: 5}
+      - id: periodes-et-courants-litteraires
+        intitule: Identifier quelques caractéristiques majeures de périodes et de courants rencontrés à travers l’étude de textes et d’œuvres, les comparer et les mobiliser pour enrichir son interprétation.
+        extrait: Identifier quelques caractéristiques majeures de périodes et de courants rencontrés à travers l’étude de textes et d’œuvres, les comparer et les mobiliser pour enrichir son interprétation.
+        source: {doc: annexe, page: 5}
+      - id: contexte-geographique-culturel-oeuvres
+        intitule: Situer les œuvres et les textes lus dans leur contexte géographique et culturel.
+        extrait: Situer les œuvres et les textes lus dans leur contexte géographique et culturel.
+        source: {doc: annexe, page: 5}
+  - id: culture-litteraire
+    intitule: Culture littéraire et artistique
+    sousTitre: 'Perspective annuelle – S’affirmer, s’émanciper : l’engagement humaniste'
+    items:
+    - id: roman-recit-a-l-epreuve-du-reel
+      intitule: 'Montrer, témoigner, réparer : le roman, le récit à l’épreuve du réel (récit, fiction)'
+      extrait: À mesure qu’ils s’affranchissent de l’héritage épique, roman et récit s’engagent dans un rapport privilégié et complexe avec le réel. Montrer, témoigner, tenter de réparer sont autant de possibles littéraires offerts à l’auteur.
+      source: {doc: annexe, page: 7}
+      motsCles: [roman, récit, témoignage, autobiographie]
+    - id: amour-en-poesie
+      intitule: 'S’unir, se désunir, se réunir en mots : l’amour en poésie (poésie)'
+      extrait: Lesbie, Marie, Délie, Aurélia, Nadja, Elsa, Hélène… autant de muses incarnées dont le visage et la voix conjuguent amour et poésie.
+      source: {doc: annexe, page: 8}
+      motsCles: [poésie amoureuse, lyrisme, recueil, poème]
+    - id: la-scene-et-la-cite
+      intitule: 'Représenter, penser, questionner la société au théâtre : la scène et la Cité (théâtre)'
+      extrait: Lors des concours tragiques, c’est en lien direct avec les évènements de la Cité que les tragédies antiques puisent dans les mythes. Dès son origine, le théâtre sert ainsi à « relier des éléments du présent à des questions éternelles », selon la formule d’Olivier Py.
+      source: {doc: annexe, page: 8}
+      motsCles: [théâtre, mythe, tragédie, société, mise en scène]
+    - id: ecrivains-et-journalistes-acteurs-de-leur-temps
+      intitule: 'Défendre les valeurs humanistes : écrivains et journalistes acteurs de leur temps (articles, essai, récit)'
+      extrait: 'Dès le début du XIXe siècle, l’essor de la presse bouleverse le champ littéraire : les écrivains deviennent journalistes, les journalistes se font écrivains et les modes d’écriture s’influencent.'
+      source: {doc: annexe, page: 8}
+      motsCles: [journalisme, reportage, article, engagement, presse]
+  - id: ecriture
+    intitule: Écriture
+    items:
+    - id: ecrire-pour-reflechir-apprendre-memoriser
+      intitule: Écrire pour réfléchir, apprendre et mémoriser
+      extrait: S’initier à la prise de notes d’un message oral ou écrit pour apprendre et mémoriser dans toutes les disciplines. Maitriser les écrits de travail. Produire des écrits réflexifs.
+      source: {doc: annexe, page: 10}
+      motsCles: [écrits de travail, prise de notes, mémoriser, brouillon]
+      sousItems:
+      - id: prise-de-notes
+        intitule: S’initier à la prise de notes d’un message oral ou écrit pour apprendre et mémoriser dans toutes les disciplines.
+        extrait: S’initier à la prise de notes d’un message oral ou écrit pour apprendre et mémoriser dans toutes les disciplines.
+        source: {doc: annexe, page: 10}
+      - id: maitriser-ecrits-de-travail
+        intitule: Maitriser les écrits de travail.
+        extrait: Maitriser les écrits de travail.
+        source: {doc: annexe, page: 10}
+      - id: ecrits-reflexifs-production
+        intitule: Produire des écrits réflexifs.
+        extrait: Produire des écrits réflexifs.
+        source: {doc: annexe, page: 10}
+    - id: ecrire-textes-invention-reflexion
+      intitule: Écrire des textes d’invention et de réflexion pour soi et pour autrui
+      extrait: Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs. Écrire de façon autonome des textes s’inscrivant dans des genres variés. Écrire un texte argumentatif structuré, en utilisant des stratégies variées. …
+      source: {doc: annexe, page: 10}
+      motsCles: [rédaction, écriture créative, texte argumentatif, récit]
+      sousItems:
+      - id: pratique-artistique-creative-ecriture
+        intitule: Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        extrait: Développer une pratique artistique et créative de l’écriture, seul ou avec ses pairs.
+        source: {doc: annexe, page: 10}
+      - id: ecrire-textes-genres-varies-autonomie
+        intitule: Écrire de façon autonome des textes s’inscrivant dans des genres variés.
+        extrait: Écrire de façon autonome des textes s’inscrivant dans des genres variés.
+        source: {doc: annexe, page: 10}
+      - id: texte-argumentatif-structure
+        intitule: Écrire un texte argumentatif structuré, en utilisant des stratégies variées.
+        extrait: Écrire un texte argumentatif structuré, en utilisant des stratégies variées.
+        source: {doc: annexe, page: 10}
+      - id: courts-textes-analyse-litteraire
+        intitule: S’initier à la rédaction de courts textes d’analyse littéraire qui prennent appui sur un ou plusieurs faits de langue et de style simples et explicites.
+        extrait: S’initier à la rédaction de courts textes d’analyse littéraire qui prennent appui sur un ou plusieurs faits de langue et de style simples et explicites.
+        source: {doc: annexe, page: 10}
+    - id: evaluer-son-ecrit
+      intitule: Évaluer son écrit et savoir le faire évoluer
+      extrait: 'Développer un regard critique afin de faire évoluer son écrit de façon autonome. Enrichir un écrit à partir de ses lectures, savoir mobiliser l’intertextualité. Évaluer son écrit selon au moins deux critères : le respect de la consigne et celui des normes orthographiques et syntaxiques.'
+      source: {doc: annexe, page: 10}
+      motsCles: [relecture, réécriture, révision, correction]
+      sousItems:
+      - id: regard-critique-ecrit-autonomie
+        intitule: Développer un regard critique afin de faire évoluer son écrit de façon autonome.
+        extrait: Développer un regard critique afin de faire évoluer son écrit de façon autonome.
+        source: {doc: annexe, page: 10}
+      - id: enrichir-ecrit-intertextualite
+        intitule: Enrichir un écrit à partir de ses lectures, savoir mobiliser l’intertextualité.
+        extrait: Enrichir un écrit à partir de ses lectures, savoir mobiliser l’intertextualité.
+        source: {doc: annexe, page: 10}
+      - id: evaluer-ecrit-deux-criteres
+        intitule: 'Évaluer son écrit selon au moins deux critères : le respect de la consigne et celui des normes orthographiques et syntaxiques.'
+        extrait: 'Évaluer son écrit selon au moins deux critères : le respect de la consigne et celui des normes orthographiques et syntaxiques.'
+        source: {doc: annexe, page: 10}
+  - id: oral
+    intitule: Oral
+    items:
+    - id: prendre-la-parole
+      intitule: Prendre la parole, communiquer et interagir
+      extrait: S’exprimer en continu à l’oral de façon maitrisée. Interagir avec autrui, en s’ajustant au contexte de communication. Prendre part à un débat, l’animer ou l’arbitrer.
+      source: {doc: annexe, page: 12}
+      motsCles: [oral, exposé, débat, dialogue]
+      sousItems:
+      - id: s-exprimer-en-continu
+        intitule: S’exprimer en continu à l’oral de façon maitrisée.
+        extrait: S’exprimer en continu à l’oral de façon maitrisée.
+        source: {doc: annexe, page: 12}
+      - id: interagir-contexte-de-communication
+        intitule: Interagir avec autrui, en s’ajustant au contexte de communication.
+        extrait: Interagir avec autrui, en s’ajustant au contexte de communication.
+        source: {doc: annexe, page: 12}
+      - id: debat-participer-animer-arbitrer
+        intitule: Prendre part à un débat, l’animer ou l’arbitrer.
+        extrait: Prendre part à un débat, l’animer ou l’arbitrer.
+        source: {doc: annexe, page: 12}
+    - id: ecouter-comprendre-interpreter
+      intitule: Écouter, comprendre et interpréter
+      extrait: Écouter et comprendre une production orale en autonomie. Distinguer les arguments et les exemples dans un message oral. Identifier le thème et les thèses d’un message oral. Formuler l’implicite d’un message oral.
+      source: {doc: annexe, page: 12}
+      motsCles: [écoute, message oral, comprendre à l’oral]
+      sousItems:
+      - id: ecouter-comprendre-en-autonomie
+        intitule: Écouter et comprendre une production orale en autonomie.
+        extrait: Écouter et comprendre une production orale en autonomie.
+        source: {doc: annexe, page: 12}
+      - id: arguments-et-exemples-message-oral
+        intitule: Distinguer les arguments et les exemples dans un message oral.
+        extrait: Distinguer les arguments et les exemples dans un message oral.
+        source: {doc: annexe, page: 12}
+      - id: theme-et-theses-message-oral
+        intitule: Identifier le thème et les thèses d’un message oral.
+        extrait: Identifier le thème et les thèses d’un message oral.
+        source: {doc: annexe, page: 12}
+      - id: implicite-message-oral
+        intitule: Formuler l’implicite d’un message oral.
+        extrait: Formuler l’implicite d’un message oral.
+        source: {doc: annexe, page: 12}
+    - id: dire-lire-jouer-un-texte
+      intitule: Dire, lire, jouer un texte
+      extrait: Réciter et interpréter avec une intention expressive. Interpréter et mettre en scène un texte théâtral. Pratiquer des genres variés de l’oral.
+      source: {doc: annexe, page: 12}
+      motsCles: [réciter, théâtre, expressivité, mise en scène]
+      sousItems:
+      - id: reciter-interpreter-intention-expressive
+        intitule: Réciter et interpréter avec une intention expressive.
+        extrait: Réciter et interpréter avec une intention expressive.
+        source: {doc: annexe, page: 12}
+      - id: interpreter-mettre-en-scene-texte-theatral
+        intitule: Interpréter et mettre en scène un texte théâtral.
+        extrait: Interpréter et mettre en scène un texte théâtral.
+        source: {doc: annexe, page: 12}
+      - id: genres-varies-de-l-oral
+        intitule: Pratiquer des genres variés de l’oral.
+        extrait: Pratiquer des genres variés de l’oral.
+        source: {doc: annexe, page: 12}
+  - id: vocabulaire-orthographe-lexicale
+    intitule: Vocabulaire et orthographe lexicale
+    items:
+    - id: informations-lexicales-implicite
+      intitule: Mettre en relation des informations lexicales pour comprendre et affiner sa compréhension de l’implicite.
+      extrait: Mettre en relation des informations lexicales pour comprendre et affiner sa compréhension de l’implicite.
+      source: {doc: annexe, page: 15}
+      motsCles: [implicite, lexique, compréhension]
+    - id: lexique-analyse-litteraire-poesie-argumentation
+      intitule: Compléter son lexique de l’analyse littéraire, en particulier celui de la poésie et de l’argumentation.
+      extrait: Compléter son lexique de l’analyse littéraire, en particulier celui de la poésie et de l’argumentation.
+      source: {doc: annexe, page: 15}
+      motsCles: [lexique littéraire, poésie, argumentation]
+    - id: outils-d-analyse-stylistique
+      intitule: Maitriser les outils d’analyse stylistique essentiels.
+      extrait: Maitriser les outils d’analyse stylistique essentiels.
+      source: {doc: annexe, page: 15}
+      motsCles: [stylistique, figures de style, analyse]
+    - id: dictionnaires-historique-etymologique-culturel
+      intitule: 'Explorer la variété des dictionnaires : historique, étymologique, culturel.'
+      extrait: 'Explorer la variété des dictionnaires : historique, étymologique, culturel.'
+      source: {doc: annexe, page: 15}
+      motsCles: [dictionnaire historique, étymologique, culturel]
+    - id: effets-de-mise-en-reseau-des-mots
+      intitule: Identifier et interpréter les effets de mise en réseau des mots dans le texte.
+      extrait: Identifier et interpréter les effets de mise en réseau des mots dans le texte.
+      source: {doc: annexe, page: 15}
+      motsCles: [réseau de mots, champ lexical, effets]
+    - id: mots-de-liaison-et-connecteurs
+      intitule: Identifier et utiliser à bon escient les mots de liaison et connecteurs qui permettent l’articulation de la pensée.
+      extrait: Identifier et utiliser à bon escient les mots de liaison et connecteurs qui permettent l’articulation de la pensée.
+      source: {doc: annexe, page: 15}
+      motsCles: [connecteurs, mots de liaison, articulation]
+    - id: lexique-univers-organise
+      intitule: Comprendre que le lexique fonctionne comme un univers organisé par les types de relation entre les mots.
+      extrait: Comprendre que le lexique fonctionne comme un univers organisé par les types de relation entre les mots.
+      source: {doc: annexe, page: 15}
+      motsCles: [lexique, relations entre les mots]
+    - id: diversifier-nuancer-son-expression
+      intitule: Diversifier et nuancer son expression.
+      extrait: Diversifier et nuancer son expression.
+      source: {doc: annexe, page: 15}
+      motsCles: [nuances, expression, synonymes]
+    - id: denotation-connotation
+      intitule: Distinguer la dénotation et la connotation et comprendre les types de connotations.
+      extrait: Distinguer la dénotation et la connotation et comprendre les types de connotations.
+      source: {doc: annexe, page: 15}
+      motsCles: [dénotation, connotation]
+    - id: ecrits-d-imitation
+      intitule: Identifier et produire des écrits s’appuyant sur l’imitation.
+      extrait: Identifier et produire des écrits s’appuyant sur l’imitation.
+      source: {doc: annexe, page: 15}
+      motsCles: [imitation, pastiche, écriture]
+    - id: ecrits-en-augmentation
+      intitule: Identifier et produire des écrits en augmentation d’un texte.
+      extrait: Identifier et produire des écrits en augmentation d’un texte.
+      source: {doc: annexe, page: 15}
+      motsCles: [augmentation, expansion de texte]
+    - id: disposition-des-mots-sur-la-page
+      intitule: Comprendre et imiter les effets sémantiques de la disposition des mots sur la page.
+      extrait: Comprendre et imiter les effets sémantiques de la disposition des mots sur la page.
+      source: {doc: annexe, page: 15}
+      motsCles: [calligramme, typographie, disposition]
+    - id: ecart-code-oral-code-ecrit
+      intitule: Observer avec précision l’écart entre le code oral et le code écrit.
+      extrait: Observer avec précision l’écart entre le code oral et le code écrit.
+      source: {doc: annexe, page: 15}
+      motsCles: [code oral, code écrit, orthographe]
+    - id: formation-lexicale
+      intitule: Comprendre et exploiter la formation lexicale.
+      extrait: Comprendre et exploiter la formation lexicale.
+      source: {doc: annexe, page: 15}
+      motsCles: [formation lexicale, dérivation, composition]
+    - id: precision-d-un-enonce-formation-des-mots
+      intitule: Apprécier en lecture et en écriture le degré de précision d’un énoncé par la formation des mots.
+      extrait: Apprécier en lecture et en écriture le degré de précision d’un énoncé par la formation des mots.
+      source: {doc: annexe, page: 15}
+      motsCles: [précision, formation des mots]
+    - id: chercher-le-sens-d-un-mot-par-sa-formation
+      intitule: Développer une stratégie de recherche autonome du sens d’un mot par sa formation.
+      extrait: Développer une stratégie de recherche autonome du sens d’un mot par sa formation.
+      source: {doc: annexe, page: 15}
+      motsCles: [sens d'un mot, formation, autonomie]
+    - id: connaissances-morphologiques-orthographe
+      intitule: Exploiter les connaissances morphologiques des mots.
+      extrait: Exploiter les connaissances morphologiques des mots.
+      source: {doc: annexe, page: 15}
+      motsCles: [morphologie, orthographe]
+    - id: radicaux-verbaux-conditionnel-subjonctif
+      intitule: Développer un raisonnement pour résoudre les difficultés orthographiques des radicaux verbaux (conditionnel, subjonctif).
+      extrait: Développer un raisonnement pour résoudre les difficultés orthographiques des radicaux verbaux (conditionnel, subjonctif).
+      source: {doc: annexe, page: 15}
+      motsCles: [radical verbal, conditionnel, subjonctif, orthographe]
+    - id: homophones-lexicaux
+      intitule: Consolider les réflexes orthographiques pour orthographier les homophones lexicaux.
+      extrait: Consolider les réflexes orthographiques pour orthographier les homophones lexicaux.
+      source: {doc: annexe, page: 15}
+      motsCles: [homophones, orthographe, a / à]
+  - id: grammaire-orthographe-grammaticale
+    intitule: Grammaire et orthographe grammaticale
+    items:
+    - id: point-virgule-et-virgule-structures-complexes
+      intitule: Employer à bon escient le point-virgule et la virgule dans des phrases aux structures plus complexes.
+      extrait: Employer à bon escient le point-virgule et la virgule dans des phrases aux structures plus complexes.
+      source: {doc: annexe, page: 18}
+      motsCles: [point-virgule, virgule, phrase complexe]
+    - id: phrase-emphatique
+      intitule: Identifier la phrase de forme emphatique et ses différents modes de construction.
+      extrait: Identifier la phrase de forme emphatique et ses différents modes de construction.
+      source: {doc: annexe, page: 18}
+      motsCles: [phrase emphatique, mise en relief]
+    - id: subordonnees-conjonctives-circonstancielles-fonctions
+      intitule: Comprendre les fonctions grammaticales des propositions subordonnées conjonctives et circonstancielles en évitant l’exhaustivité.
+      extrait: Comprendre les fonctions grammaticales des propositions subordonnées conjonctives et circonstancielles en évitant l’exhaustivité.
+      source: {doc: annexe, page: 18}
+      motsCles: [subordonnée complétive, circonstancielle, fonction]
+    - id: pronom-relatif
+      intitule: Comprendre le fonctionnement du pronom relatif.
+      extrait: Comprendre le fonctionnement du pronom relatif.
+      source: {doc: annexe, page: 18}
+      motsCles: [pronom relatif, qui, que, dont, où]
+    - id: connecteurs-logiques
+      intitule: Employer des connecteurs logiques variés pour assurer la progression logique d’un texte.
+      extrait: Employer des connecteurs logiques variés pour assurer la progression logique d’un texte.
+      source: {doc: annexe, page: 18}
+      motsCles: [connecteurs logiques, cause, conséquence, opposition]
+    - id: fonctions-grammaticales-structures-complexes
+      intitule: Consolider l’identification de différentes fonctions grammaticales dans des structures plus complexes (subordonnées complétives, circonstancielles et subordonnées relatives).
+      extrait: Consolider l’identification de différentes fonctions grammaticales dans des structures plus complexes (subordonnées complétives, circonstancielles et subordonnées relatives).
+      source: {doc: annexe, page: 19}
+      motsCles: [fonctions grammaticales, subordonnées]
+    - id: groupe-verbal-structures-complexes
+      intitule: Consolider l’identification du groupe verbal dans des structures plus complexes comprenant des subordonnées conjonctives ou des groupes prépositionnels.
+      extrait: Consolider l’identification du groupe verbal dans des structures plus complexes comprenant des subordonnées conjonctives ou des groupes prépositionnels.
+      source: {doc: annexe, page: 19}
+      motsCles: [groupe verbal, subordonnée conjonctive, groupe prépositionnel]
+    - id: groupe-nominal-etendu-structures-complexes
+      intitule: 'Consolider l’identification du groupe nominal étendu lorsqu’il comporte des structures plus complexes : subordonnées relatives, groupes prépositionnels et adjectivaux.'
+      extrait: 'Consolider l’identification du groupe nominal étendu lorsqu’il comporte des structures plus complexes : subordonnées relatives, groupes prépositionnels et adjectivaux.'
+      source: {doc: annexe, page: 19}
+      motsCles: [groupe nominal étendu, relative, groupe prépositionnel]
+    - id: adapter-son-registre-oral-scolaire
+      intitule: Adapter son registre de langue dans le cadre d’un oral scolaire, en excluant volontairement le registre de langue familier.
+      extrait: Adapter son registre de langue dans le cadre d’un oral scolaire, en excluant volontairement le registre de langue familier.
+      source: {doc: annexe, page: 19}
+      motsCles: [registre de langue, oral scolaire]
+    - id: registres-de-langue-ecrivains
+      intitule: Comprendre que les écrivains peuvent employer tous les registres de langue selon les effets recherchés sur le lecteur.
+      extrait: Comprendre que les écrivains peuvent employer tous les registres de langue selon les effets recherchés sur le lecteur.
+      source: {doc: annexe, page: 19}
+      motsCles: [registres de langue, effets, écrivains]
+    - id: discours-indirect-libre
+      intitule: Identifier des paroles rapportées au discours indirect libre et en apprécier les effets littéraires.
+      extrait: Identifier des paroles rapportées au discours indirect libre et en apprécier les effets littéraires.
+      source: {doc: annexe, page: 19}
+      motsCles: [discours indirect libre, effets littéraires]
+    - id: alternance-des-paroles-rapportees-dans-un-recit
+      intitule: Comprendre l’alternance de différentes formes de paroles rapportées dans un récit.
+      extrait: Comprendre l’alternance de différentes formes de paroles rapportées dans un récit.
+      source: {doc: annexe, page: 19}
+      motsCles: [paroles rapportées, récit, alternance]
+    - id: identifier-tous-les-temps-connus
+      intitule: Identifier tous les temps connus dans un texte en raisonnant sur la morphologie des verbes.
+      extrait: Identifier tous les temps connus dans un texte en raisonnant sur la morphologie des verbes.
+      source: {doc: annexe, page: 19}
+      motsCles: [temps verbaux, morphologie, identifier]
+    - id: subjonctif-present-et-passe
+      intitule: Employer et identifier le présent et le passé du subjonctif à l’écrit et à l’oral.
+      extrait: Employer et identifier le présent et le passé du subjonctif à l’écrit et à l’oral.
+      source: {doc: annexe, page: 19}
+      motsCles: [subjonctif présent, subjonctif passé]
+    - id: morphologie-subjonctif-passe
+      intitule: Connaitre la morphologie du passé du subjonctif.
+      extrait: Connaitre la morphologie du passé du subjonctif.
+      source: {doc: annexe, page: 19}
+      motsCles: [subjonctif passé, morphologie]
+    - id: conjugaison-verbes-reguliers-irreguliers-radical
+      intitule: Maitriser la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical sans viser l’exhaustivité.
+      extrait: Maitriser la conjugaison des verbes réguliers et des principaux verbes irréguliers en fonction de la variation de leur radical sans viser l’exhaustivité.
+      source: {doc: annexe, page: 19}
+      motsCles: [verbes irréguliers, radical, conjugaison]
+    - id: voix-modes-valeurs-des-temps
+      intitule: Maitriser l’emploi des voix, des modes (emplois élargis du subjonctif après certaines conjonctions) et des valeurs aspectuelles et temporelles des temps.
+      extrait: Maitriser l’emploi des voix, des modes (emplois élargis du subjonctif après certaines conjonctions) et des valeurs aspectuelles et temporelles des temps.
+      source: {doc: annexe, page: 19}
+      motsCles: [voix, modes, subjonctif, conjonctions]
+    - id: conditionnel-emplois
+      intitule: 'Consolider la maitrise du conditionnel et comprendre ses différents emplois : temps verbal de l’indicatif qui présente des valeurs temporelles et modales.'
+      extrait: 'Consolider la maitrise du conditionnel et comprendre ses différents emplois : temps verbal de l’indicatif qui présente des valeurs temporelles et modales.'
+      source: {doc: annexe, page: 19}
+      motsCles: [conditionnel, valeurs temporelles et modales]
+    - id: accord-groupe-nominal-relative
+      intitule: 'Maitriser l’accord au sein du groupe nominal (minimal et étendu : avec une proposition subordonnée relative comprise dans le groupe nominal).'
+      extrait: 'Maitriser l’accord au sein du groupe nominal (minimal et étendu : avec une proposition subordonnée relative comprise dans le groupe nominal).'
+      source: {doc: annexe, page: 19}
+      motsCles: [accord, groupe nominal, proposition relative]
+    - id: accord-adjectif-ou-groupe-adjectival
+      intitule: Maitriser l’accord de l’adjectif ou du groupe adjectival (fonctions épithète, attribut et apposition).
+      extrait: Maitriser l’accord de l’adjectif ou du groupe adjectival (fonctions épithète, attribut et apposition).
+      source: {doc: annexe, page: 19}
+      motsCles: [adjectif, épithète, attribut, apposition]
+      sousItems:
+      - id: adjectif-epithete
+        intitule: Adjectif épithète
+        extrait: …épithète…
+        source: {doc: annexe, page: 19}
+      - id: adjectif-attribut
+        intitule: Adjectif attribut
+        extrait: …attribut…
+        source: {doc: annexe, page: 19}
+      - id: adjectif-apposition
+        intitule: Adjectif en apposition
+        extrait: …apposition…
+        source: {doc: annexe, page: 19}
+    - id: accord-participe-passe-cod-pronom-relatif
+      intitule: Maitriser l’accord du participe passé (auxiliaire avoir avec un complément d’objet direct pronom relatif placé avant le verbe).
+      extrait: Maitriser l’accord du participe passé (auxiliaire avoir avec un complément d’objet direct pronom relatif placé avant le verbe).
+      source: {doc: annexe, page: 19}
+      motsCles: [participe passé, COD, pronom relatif, avoir]
+    - id: accord-sujet-verbe-pronom-collectif-distributif
+      intitule: Maitriser l’accord sujet-verbe dans des cas complexes (pronom collectif ou distributif comme sujet, groupe nominal incluant un complément du nom).
+      extrait: Maitriser l’accord sujet-verbe dans des cas complexes (pronom collectif ou distributif comme sujet, groupe nominal incluant un complément du nom).
+      source: {doc: annexe, page: 19}
+      motsCles: [sujet, pronom collectif, pronom distributif]
+      sousItems:
+      - id: pronom-collectif-distributif-sujet
+        intitule: Pronom collectif ou distributif comme sujet
+        extrait: …pronom collectif ou distributif comme sujet…
+        source: {doc: annexe, page: 19}
+      - id: groupe-nominal-complement-du-nom
+        intitule: Groupe nominal incluant un complément du nom
+        extrait: …groupe nominal incluant un complément du nom…
+        source: {doc: annexe, page: 19}
