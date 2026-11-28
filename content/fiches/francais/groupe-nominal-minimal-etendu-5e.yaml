@@ -1,0 +1,95 @@
+id: francais/groupe-nominal-minimal-etendu-5e
+titre: "Le groupe nominal minimal et le groupe nominal étendu"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.groupe-nominal-minimal-etendu
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e]
+voirAussi: [francais/chaines-accord-groupe-nominal-5e, francais/determinants-pronoms-5e]
+dureeLecture: 4
+enBref: >
+  Un groupe nominal minimal est formé d'un déterminant et d'un nom (« le chat »). Un groupe nominal étendu y ajoute
+  des expansions du nom, qu'on peut supprimer : un adjectif épithète (« le petit chat ») ou un complément du nom
+  (« le chat de ma voisine »). Le nom auquel tout se rapporte s'appelle le noyau.
+programme:
+  attendus:
+    - "Identifier le noyau d'un groupe nominal, son déterminant et les expansions du nom."
+    - "Distinguer le groupe nominal minimal (déterminant + nom) du groupe nominal étendu (avec une ou plusieurs expansions)."
+    - "Nommer les deux expansions courantes : l'épithète (adjectif) et le complément du nom (groupe introduit par une préposition)."
+    - "Repérer un groupe nominal dans une phrase ou un court passage, en s'aidant de la suppression des expansions."
+  horsProgramme:
+    - "L'analyse détaillée des propositions relatives et de l'apposition comme expansions : on les mentionne sans les exiger."
+    - "Les accords dans le groupe nominal : ils sont traités dans la fiche sur les chaines d'accord."
+comprendre: |
+  Un **groupe nominal** (GN) est un groupe de mots organisé autour d'un **nom**, qu'on appelle le **noyau**. Le noyau est le mot qui
+  « commande » le genre et le nombre.
+  Le GN **minimal** comprend un déterminant et un nom : « **le chat** », « **mes voisins** ». Un nom propre peut aussi former un GN à lui seul (« Léa »).
+  Le GN **étendu** contient en plus une ou plusieurs **expansions du nom**, des mots ou groupes de mots qui donnent des précisions :
+  - l'**épithète** : un adjectif qui qualifie le nom, placé avant ou après (« le **petit** chat », « le chat **gris** ») ;
+  - le **complément du nom** : un groupe introduit le plus souvent par une préposition (« le chat **de ma voisine** », « une tasse **à café** »).
+  Les expansions peuvent être supprimées sans que la phrase devienne incorrecte : il reste alors le GN minimal. On peut en cumuler plusieurs :
+  « le **petit** chat **gris** **de ma voisine** ».
+  Pour identifier un GN, on cherche le nom, puis le déterminant qui l'accompagne, puis ce qui se rapporte au nom.
+methode:
+  etapes:
+    - "Repérer le nom : c'est le mot qui peut avoir un déterminant devant lui."
+    - "Repérer son déterminant (article, déterminant possessif, démonstratif…)."
+    - "Chercher tout ce qui se rapporte au nom : adjectifs, groupes introduits par une préposition."
+    - "Supprimer ces éléments un à un : s'il reste « déterminant + nom », c'est le GN minimal ; ce qu'on a supprimé, ce sont les expansions."
+    - "Nommer chaque expansion : adjectif = épithète ; groupe introduit par une préposition = complément du nom."
+  redaction: "À l'oral : « Le noyau est « chat ». « Le chat » est le GN minimal. « Petit » est une épithète, « de ma voisine » est un complément du nom : le GN est étendu. »"
+exemples:
+  - enonce: "Ce GN est-il minimal ou étendu : « **le chat** » ?"
+    solution: "GN minimal : déterminant « le » + nom « chat »."
+  - enonce: "Ce GN est-il minimal ou étendu : « le **petit** chat **gris** » ?"
+    solution: "GN étendu : noyau « chat », deux épithètes (« petit » et « gris »)."
+    commentaire: "Si on supprime les deux adjectifs, il reste « le chat » : le GN minimal."
+  - enonce: "Donner l'expansion du nom : « la maison **de ma grand-mère** »."
+    solution: "« De ma grand-mère » est un complément du nom « maison » : le GN est étendu."
+    commentaire: "Le noyau est « maison », pas « grand-mère ». C'est « maison » qui commande le genre (féminin) et le nombre (singulier)."
+  - enonce: "Dans « Le **vieux** chien **de mon voisin** dort », identifier le GN sujet et ses expansions."
+    solution: "GN sujet : « Le vieux chien de mon voisin ». Noyau : « chien » ; épithète : « vieux » ; complément du nom : « de mon voisin »."
+contreExemples:
+  - enonce: "(Affirmation fausse) « le chat noir » est un groupe nominal minimal."
+    pourquoiFaux: "« Noir » est une épithète, c'est-à-dire une expansion du nom. Le GN est donc étendu. Le GN minimal serait « le chat »."
+  - enonce: "(Affirmation fausse) Dans « la maison de ma grand-mère », le noyau est « grand-mère »."
+    pourquoiFaux: "Le noyau est le nom dont dépend tout le reste : « maison ». « De ma grand-mère » est un complément du nom qui précise « maison »."
+erreursFrequentes:
+  - erreur: "Prendre le dernier nom du GN pour le noyau (« de ma voisine » dans « le chat de ma voisine »)."
+    cause: "L'élève retient le nom le plus proche du verbe ou de la fin de la phrase."
+    commentAider: "Faire supprimer l'expansion : « le chat dort » se comprend, « de ma voisine dort » non. Le noyau est le nom qu'on ne peut pas supprimer."
+  - erreur: "Dire qu'un adjectif est un GN."
+    cause: "L'élève regroupe tous les mots de la « famille » du nom."
+    commentAider: "Rappeler que l'adjectif est une expansion, qui accompagne le nom sans former à lui seul un groupe nominal."
+  - erreur: "Oublier le déterminant en identifiant le GN."
+    cause: "L'élève ne repère que le nom et ses adjectifs."
+    commentAider: "Demander : « Peut-on dire « petit chat » sans rien devant ? » Un GN commence en général par un déterminant."
+expliquer:
+  - "Comparer un GN à un sandwich : le pain et la garniture (déterminant + nom) forment le sandwich minimal. Les ingrédients ajoutés (salade, fromage) sont les expansions : on peut les retirer sans que ce soit un autre sandwich. Plus on ajoute, plus il est étendu."
+  - "Faire jouer au « jeu de l'effeuillage » : écrire un GN étendu et rayer un mot à la fois, en gardant à chaque fois quelque chose de correct. Ce qui reste à la fin est le GN minimal."
+  - "Faire inventer des expansions : à partir de « le chien », ajouter une épithète puis un complément du nom. L'élève voit comment on étend un GN en écriture."
+questions:
+  - question: "Quel est le noyau de « le grand arbre du jardin » ?"
+    reponseAttendue: "« Arbre » : c'est le nom dont dépendent « grand » et « du jardin »."
+  - question: "Donne le GN minimal de « mes nouvelles chaussures de sport »."
+    reponseAttendue: "« Mes chaussures » : déterminant + noyau. « Nouvelles » est une épithète, « de sport » un complément du nom."
+  - question: "Combien d'expansions y a-t-il dans « une grande tasse à café » ? Lesquelles ?"
+    reponseAttendue: "Deux : « grande » (épithète) et « à café » (complément du nom)."
+  - question: "Pourquoi « Léa » est-il un groupe nominal minimal ?"
+    reponseAttendue: "Le nom propre peut former à lui seul un groupe nominal, sans déterminant."
+vocabulaire:
+  - terme: "noyau"
+    definition: "Nom autour duquel s'organise un groupe nominal, qui commande son genre et son nombre."
+  - terme: "expansion du nom"
+    definition: "Mot ou groupe de mots qui précise le nom et qu'on peut supprimer : épithète, complément du nom."
+  - terme: "épithète"
+    definition: "Adjectif qui qualifie directement le nom, placé avant ou après lui."
+  - terme: "complément du nom"
+    definition: "Groupe de mots, le plus souvent introduit par une préposition, qui précise un nom."
+pourAllerPlusLoin: |
+  Une expansion peut aussi être une proposition qui commence par « qui » ou « que » (« le chat qui dort sur le canapé »). Elle est étudiée plus
+  tard sous le nom de proposition subordonnée relative : ce n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

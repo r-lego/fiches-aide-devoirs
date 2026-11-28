@@ -1,0 +1,88 @@
+id: maths/relatifs-parentheses-ecriture-5e
+titre: "Parenthèses, simplification d'écriture et enchaînement d'additions et de soustractions de relatifs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-parentheses-necessaires
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-simplifier-ecriture
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-enchainer
+prerequis: [maths/nombres-relatifs-addition-5e, maths/nombres-relatifs-soustraction-5e]
+voirAussi: [maths/nombres-relatifs-problemes-5e]
+dureeLecture: 5
+enBref: >
+  Les parenthèses sont indispensables dès qu'un nombre négatif suit un signe d'opération : on écrit 5 + (−3)
+  et non 5 + −3. Pour simplifier, on supprime les parenthèses en appliquant la règle des signes de l'addition
+  et de la soustraction, puis on calcule en regroupant.
+programme:
+  attendus:
+    - "Savoir quand des parenthèses sont indispensables au sens d'une écriture (un nombre négatif précédé d'un signe d'opération) et le justifier."
+    - "Simplifier l'écriture d'une somme comportant des parenthèses (par exemple $(+7) + (-4)$ devient $7 - 4$)."
+    - "Enchaîner des additions et des soustractions de décimaux relatifs, en regroupant les termes."
+  horsProgramme:
+    - "La multiplication et la division de relatifs : elles sont étudiées en 4e."
+    - "Les expressions avec lettres et signes − devant une parenthèse contenant plusieurs termes : elles font partie du calcul littéral des classes suivantes."
+comprendre: |
+  Une écriture comme $5 + -3$ est ambiguë, voire illisible : deux signes se touchent. On sépare les signes avec des
+  **parenthèses** : $5 + (-3)$. Les parenthèses sont donc indispensables quand un nombre négatif suit un signe
+  d'opération. Elles ne sont pas nécessaires pour un nombre positif au début d'une écriture, ni pour un nombre négatif
+  placé au tout début : on écrit $-3 + 5$ sans parenthèses.
+  **Simplifier** une écriture, c'est supprimer les parenthèses en conservant la valeur. Quatre cas :
+  $a + (+b) = a + b$ ; $a + (-b) = a - b$ ; $a - (+b) = a - b$ ; $a - (-b) = a + b$. Ils découlent de la règle « soustraire,
+  c'est ajouter l'opposé ». Par exemple $(-2) - (-6) = -2 + 6 = 4$.
+  L'écriture simplifiée, comme $-12 + 7 - 4{,}5 + 10$, se lit comme une suite de gains et de pertes : on regroupe les
+  nombres précédés de $+$ d'un côté ($7 + 10 = 17$), ceux précédés de $-$ de l'autre ($12 + 4{,}5 = 16{,}5$), et on
+  fait la différence.
+methode:
+  etapes:
+    - "Repérer chaque parenthèse et le signe d'opération qui la précède."
+    - "Supprimer les parenthèses avec la règle : + (+b) donne + b ; + (−b) donne − b ; − (+b) donne − b ; − (−b) donne + b."
+    - "Regrouper d'un côté les nombres précédés de + et de l'autre ceux précédés de −."
+    - "Calculer chaque groupe, puis faire la différence, en gardant le signe du groupe le plus grand."
+    - "Vérifier avec un autre ordre de calcul ou une situation de gains et de pertes."
+  redaction: "Sur la copie : $A = (-3) + (+5) - (-8) - (+2) = -3 + 5 + 8 - 2 = 8$."
+exemples:
+  - enonce: "Pourquoi ne peut-on pas écrire $5 + -3$ ? Comment l'écrire, et calculer ?"
+    solution: "Deux signes se suivent, ce qui est ambigu : il faut une parenthèse. On écrit $5 + (-3) = 2$."
+    commentaire: "Les parenthèses sont indispensables ici. En revanche, on écrit directement $-3 + 5 = 2$."
+  - enonce: "Supprimer les parenthèses puis calculer : $(+7) + (-4)$ et $(-2) - (-6)$."
+    solution: "$(+7) + (-4) = 7 - 4 = 3$. $(-2) - (-6) = -2 + 6 = 4$."
+    commentaire: null
+  - enonce: "Calculer $(-3) + (+5) - (-8) - (+2)$."
+    solution: "$(-3) + (+5) - (-8) - (+2) = -3 + 5 + 8 - 2 = 8$."
+    commentaire: "Contrôle : $-3 + 5 = 2$ ; $2 + 8 = 10$ ; $10 - 2 = 8$."
+  - enonce: "Calculer $-12 + 7 - 4{,}5 + 10$."
+    solution: "Termes en $+$ : $7 + 10 = 17$. Termes en $-$ : $12 + 4{,}5 = 16{,}5$. Résultat : $17 - 16{,}5 = 0{,}5$."
+    commentaire: "Regrouper évite de calculer avec des nombres négatifs intermédiaires."
+contreExemples:
+  - enonce: "« $5 - (-3) = 5 - 3 = 2$ »"
+    pourquoiFaux: "Supprimer les parenthèses d'un nombre négatif précédé de − change le signe : $5 - (-3) = 5 + 3 = 8$. Vérification : $8 + (-3) = 5$."
+  - enonce: "« $-3 + (-5) = -3 + 5 = 2$ »"
+    pourquoiFaux: "Devant la parenthèse, il y a +, donc on garde le signe moins : $-3 + (-5) = -3 - 5 = -8$."
+erreursFrequentes:
+  - erreur: "Supprimer les parenthèses sans changer les signes (écrire $4 - (+3) = 4 + 3$)."
+    cause: "L'élève traite les parenthèses comme un décor qu'on peut retirer sans effet."
+    commentAider: "Revenir à « soustraire, c'est ajouter l'opposé » : $4 - (+3) = 4 + (-3) = 4 - 3$. Faire écrire les deux étapes."
+  - erreur: "Oublier le signe du premier nombre en regroupant (écrire $-12 + 7 = 5$)."
+    cause: "Dans une suite simplifiée, le signe du premier nombre est moins visible que celui qui suit un opérateur."
+    commentAider: "Faire entourer chaque nombre avec son signe : $-12$, $+7$, $-4{,}5$, $+10$. Un nombre appartient au groupe de son signe."
+expliquer:
+  - "Dire une suite simplifiée comme une histoire : « Tu perds 12, puis tu gagnes 7, puis tu perds 4,5, puis tu gagnes 10. Quel est le bilan ? » La parenthèse devient un détail d'écriture."
+  - "Faire constater à l'élève qu'il peut calculer dans n'importe quel ordre, à condition de garder le signe de chaque nombre : $-3 + 5 + 8 - 2$ donne 8, qu'on fasse $5 + 8$ avant ou après."
+  - "Pour justifier les parenthèses, écrire au tableau $5 + -3$ et demander de le lire à voix haute : on ne sait pas si c'est un plus ou un moins. La parenthèse lève le doute."
+questions:
+  - question: "Pourquoi écrit-on $4 + (-2)$ et non $4 + -2$ ?"
+    reponseAttendue: "Deux signes qui se suivent prêtent à confusion : la parenthèse sépare le signe de l'opération et le signe du nombre."
+  - question: "Simplifier $(+2) - (+9)$ puis calculer."
+    reponseAttendue: "$2 - 9 = -7$."
+  - question: "Simplifier et calculer $8 + (-5) - (-1)$."
+    reponseAttendue: "$8 - 5 + 1 = 4$."
+  - question: "Calculer $-6 + 10 - 7$."
+    reponseAttendue: "Termes en +, 10 ; termes en −, 6 + 7 = 13 ; $10 - 13 = -3$."
+vocabulaire:
+  - terme: "simplifier l'écriture"
+    definition: "Supprimer les parenthèses d'une somme de relatifs sans changer sa valeur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

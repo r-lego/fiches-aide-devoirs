@@ -1,0 +1,83 @@
+id: maths/symetrie-axiale-6e
+titre: "La symétrie axiale : symétrique d'un point et d'une figure"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.symetrie-axiale
+prerequis: [maths/mediatrice-6e, maths/lexique-codage-figures-6e]
+voirAussi: [maths/bissectrice-6e]
+dureeLecture: 5
+enBref: >
+  Le symétrique d'un point A par rapport à une droite (d) est le point A' tel que (d) est la médiatrice de
+  [AA'] (et A' = A si A est sur (d)). La symétrie conserve les longueurs, les angles et l'alignement : on
+  construit le symétrique d'une figure point par point.
+programme:
+  attendus:
+    - "Connaître la définition du symétrique d'un point par rapport à une droite."
+    - "Connaître les propriétés de la symétrie axiale (conservation des longueurs, des angles, de l'alignement) et les utiliser pour construire le symétrique de segments, droites, cercles et figures."
+  horsProgramme:
+    - "Les symétries centrales, rotations et translations ne sont pas à ce niveau."
+    - "La démonstration des propriétés n'est pas exigée : on les constate et on les utilise."
+comprendre: |
+  Placez un miroir le long d'une droite (d) : l'image d'un point A semble de l'autre côté du miroir, à la même
+  distance. Ce point-image est le **symétrique** A' de A par rapport à (d). La définition exacte : si A n'est pas sur (d),
+  alors **(d) est la médiatrice du segment [AA']**, c'est-à-dire que (AA') est perpendiculaire à (d) et que (d) passe
+  par le milieu de [AA']. Si A est sur (d), son symétrique est lui-même.
+  **Construire** le symétrique de A : avec l'équerre, tracer la perpendiculaire à (d) passant par A ; mesurer la
+  distance de A à (d), la reporter de l'autre côté sur la perpendiculaire. Au compas : tracer deux arcs centrés sur (d)
+  qui passent par A ; ils se recoupent en A'. Sur quadrillage, on compte les carreaux.
+  La symétrie axiale **conserve** : les longueurs (A'B' = AB), les angles (même mesure), l'alignement (trois points alignés
+  restent alignés), donc aussi le périmètre et l'aire. Le symétrique d'un segment est un segment, d'un cercle un cercle de
+  même rayon. Pour construire le symétrique d'une figure, on construit celui de ses points clés (sommets) et on les relie dans le même ordre.
+methode:
+  etapes:
+    - "Repérer l'axe de symétrie (d) et le point A à transformer."
+    - "Tracer la perpendiculaire à (d) passant par A (à l'équerre, ou sur quadrillage)."
+    - "Reporter de l'autre côté de (d) la distance de A à (d) (règle ou compas) : on obtient A'."
+    - "Recommencer pour chaque sommet, puis relier les symétriques dans le même ordre que sur la figure de départ."
+    - "Contrôler : mesurer quelques longueurs et angles, ou plier le long de (d) pour vérifier la superposition."
+  redaction: "« A' est le symétrique de A par rapport à (d), donc (d) est la médiatrice de [AA'] : AA' est perpendiculaire à (d) et le milieu de [AA'] est sur (d). »"
+exemples:
+  - enonce: "Le point A est à 3 cm de la droite (d). Où est son symétrique A' ?"
+    solution: "A' est de l'autre côté de (d), sur la perpendiculaire à (d) passant par A, à 3 cm de (d). Donc AA' = 6 cm."
+  - enonce: "A et B ont pour symétriques A' et B'. On sait que AB = 4,5 cm. Que vaut A'B' ?"
+    solution: "La symétrie conserve les longueurs : A'B' = AB = 4,5 cm."
+  - enonce: "Construire le symétrique du triangle ABC par rapport à (d), où B est sur (d)."
+    solution: "B est sur (d), donc B' = B. On construit A' et C' comme symétriques de A et C, puis on trace le triangle A'B'C'. Il a les mêmes longueurs et les mêmes angles que ABC."
+  - enonce: "Un cercle de centre O et de rayon 2 cm est symétrique par rapport à (d). Que peut-on dire de son symétrique ?"
+    solution: "C'est un cercle de centre O', symétrique de O, et de même rayon 2 cm."
+contreExemples:
+  - enonce: "« Le symétrique de A est le point A' situé de l'autre côté de (d), à la même hauteur sans tenir compte de la perpendiculaire. »"
+    pourquoiFaux: "Si AA' n'est pas perpendiculaire à (d), A' n'est pas le symétrique : (d) doit être la médiatrice de [AA'], donc perpendiculaire à (AA') et passer par le milieu."
+  - enonce: "« Le symétrique d'un segment de 5 cm est un segment de 3 cm, car il a changé de côté. »"
+    pourquoiFaux: "La symétrie conserve les longueurs : le symétrique d'un segment de 5 cm mesure 5 cm."
+erreursFrequentes:
+  - erreur: "Reporter la distance sans tracer la perpendiculaire à l'axe (en décalant simplement le point en horizontale)."
+    cause: "L'élève compare les distances « à l'œil » sans tenir compte de l'orientation de l'axe quand celui-ci est oblique."
+    commentAider: "Faire tracer la perpendiculaire à l'équerre, ou plier le long de l'axe pour superposer A et A'."
+  - erreur: "Relier les symétriques dans le désordre (le contour est alors déformé)."
+    cause: "L'élève ne suit pas l'ordre des sommets de la figure de départ."
+    commentAider: "Nommer les sommets A', B', C', et relier dans le même ordre que A, B, C."
+expliquer:
+  - "Plier la feuille le long de l'axe, piquer un point avec la pointe du compas : la trace de l'autre côté est le symétrique."
+  - "Utiliser un miroir posé sur l'axe : l'image se superpose à ce qu'on dessinerait."
+  - "Sur quadrillage, compter le nombre de carreaux entre le point et l'axe, puis les reporter de l'autre côté."
+questions:
+  - question: "Comment définit-on le symétrique A' d'un point A par rapport à une droite (d) ?"
+    reponseAttendue: "(d) est la médiatrice du segment [AA'] (si A n'est pas sur (d))."
+  - question: "Quel est le symétrique d'un point situé sur l'axe ?"
+    reponseAttendue: "Lui-même."
+  - question: "Un angle mesure 40°. Que mesure son symétrique ?"
+    reponseAttendue: "40° : la symétrie conserve les angles."
+  - question: "Si A est à 2,5 cm de l'axe, combien mesure AA' ?"
+    reponseAttendue: "5 cm."
+vocabulaire:
+  - terme: "symétrique"
+    definition: "Image d'un point par la symétrie axiale : A' est le symétrique de A si l'axe est la médiatrice de [AA']."
+  - terme: "axe de symétrie"
+    definition: "Droite par rapport à laquelle on construit le symétrique."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

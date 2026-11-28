@@ -1,0 +1,92 @@
+id: maths/formule-dependance-5e
+titre: "Produire une formule de dépendance et en tirer un tableau de valeurs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.tableau-depuis-formule
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.formule-dependance
+prerequis: [maths/en-fonction-de-tableau-valeurs-5e, maths/formules-5e]
+voirAussi: [maths/graphique-cartesien-points-5e, maths/proportionnalite-reconnaitre-situations-5e]
+dureeLecture: 5
+enBref: >
+  Une formule décrit comment une grandeur se calcule à partir d'une autre : prix = 2,5 × nombre d'objets, par
+  exemple. En remplaçant la lettre ou le mot par plusieurs valeurs, on obtient un tableau de valeurs. Inversement, on
+  produit une formule en observant ce qu'on fait pour passer d'une grandeur à l'autre.
+programme:
+  attendus:
+    - "Traduire la relation de dépendance entre deux grandeurs par un tableau de valeurs, à partir d'une formule donnée."
+    - "Produire une formule simple représentant la dépendance de deux grandeurs (périmètre, prix, tarif, durée)."
+  horsProgramme:
+    - "La notation $f(x)$ et les expressions algébriques plus complexes : niveaux suivants."
+    - "Résoudre une équation pour retrouver la valeur de départ à partir d'un résultat donné : cette fiche se limite au calcul direct."
+comprendre: |
+  Une **formule** exprime la règle de calcul qui relie deux grandeurs. Dans un parking à 2 € l'heure, le prix à payer
+  se calcule par : prix $= 2 \times$ nombre d'heures. On peut écrire cette formule avec des mots, ou avec des lettres :
+  $P = 2 \times h$, où $P$ est le prix en euros et $h$ le nombre d'heures.
+  **De la formule au tableau** : on choisit des valeurs de la grandeur de départ (h : 1, 2, 3, 5) et on calcule chaque
+  fois la grandeur correspondante (P : 2, 4, 6, 10). Le tableau ainsi obtenu est un tableau de valeurs.
+  **Du texte à la formule** : on cherche ce qu'on fait pour passer d'une valeur à l'autre. Pour une piscine avec
+  10 € d'abonnement et 3 € par entrée, le prix est 10 plus 3 fois le nombre d'entrées : $P = 10 + 3 \times n$. Avec
+  0 entrée, on paie déjà 10 € ; avec 2 entrées, $10 + 3 \times 2 = 16$ €.
+  Une bonne démarche : tester la formule sur un cas que l'on connait déjà (1 entrée : $10 + 3 = 13$ €) avant de calculer d'autres valeurs.
+  Quand la formule est de la forme « nombre × grandeur », on retrouve une situation de proportionnalité ; avec un
+  « + nombre » fixe, ce n'est pas le cas.
+methode:
+  etapes:
+    - "Identifier les deux grandeurs et leurs unités ; choisir une lettre pour chacune (ou garder des mots)."
+    - "Pour produire une formule : chercher ce qu'on fait pour passer de la première grandeur à la seconde sur un exemple chiffré, puis généraliser avec la lettre."
+    - "Pour produire un tableau : remplacer la lettre par chaque valeur choisie et calculer, en respectant les priorités opératoires."
+    - "Vérifier avec un cas connu de l'énoncé, puis présenter le tableau avec les unités."
+  redaction: "Sur la copie : « $P = 10 + 3 \\times n$. Pour $n = 2$ : $P = 10 + 3 \\times 2 = 10 + 6 = 16$. »"
+exemples:
+  - enonce: "Un parking coûte 2 € par heure. Écrire une formule donnant le prix $P$ en fonction du nombre d'heures $h$, puis compléter un tableau pour 1, 2, 3 et 5 heures."
+    solution: "$P = 2 \\times h$. h : 1 ; 2 ; 3 ; 5 — P (en €) : 2 ; 4 ; 6 ; 10."
+    commentaire: "C'est une situation de proportionnalité : le coefficient est 2 (€ par heure)."
+  - enonce: "Une piscine demande 10 € d'abonnement puis 3 € par entrée. Écrire la formule du prix $P$ en fonction du nombre $n$ d'entrées et calculer $P$ pour $n = 0$, 2 et 5."
+    solution: "$P = 10 + 3 \\times n$. Pour $n = 0$ : 10 € ; pour $n = 2$ : $10 + 6 = 16$ € ; pour $n = 5$ : $10 + 15 = 25$ €."
+    commentaire: "On calcule d'abord la multiplication, puis l'addition (priorités opératoires)."
+  - enonce: "L'aire d'un rectangle de largeur 3 cm est donnée par $A = 3 \\times L$, où $L$ est la longueur en cm. Compléter le tableau pour $L = 2$, 4 et 7,5."
+    solution: "$L = 2$ : $A = 6$ ; $L = 4$ : $A = 12$ ; $L = 7{,}5$ : $A = 22{,}5$ (en cm²)."
+    commentaire: "Calcul de $3 \\times 7{,}5$ : $3 \\times 7 = 21$, puis $3 \\times 0{,}5 = 1{,}5$, soit $22{,}5$."
+contreExemples:
+  - enonce: "La formule du prix de la piscine est $P = 13 \\times n$, car 1 entrée coûte 10 + 3 = 13 €. (faux)"
+    pourquoiFaux: "Avec cette formule, 2 entrées coûteraient 26 €, alors que le tarif donne $10 + 3 \\times 2 = 16$ €. L'abonnement de 10 € n'est payé qu'une seule fois."
+  - enonce: "Avec $P = 10 + 3 \\times n$, pour $n = 2$ on calcule $(10 + 3) \\times 2 = 26$. (faux)"
+    pourquoiFaux: "La multiplication est prioritaire : $3 \\times 2$ se calcule d'abord, puis on ajoute 10. Le résultat est $10 + 6 = 16$."
+erreursFrequentes:
+  - erreur: "Écrire une formule qui ne marche que pour l'exemple de départ."
+    cause: "L'élève généralise à partir d'un seul cas, sans tester d'autres valeurs."
+    commentAider: "Faire tester la formule sur une deuxième valeur de l'énoncé (ou sur la valeur 0) avant de la valider."
+  - erreur: "Se tromper dans l'ordre des calculs en remplaçant la lettre par un nombre (par exemple $10 + 3n$ avec $n = 2$ devient $13 \\times 2$)."
+    cause: "L'élève calcule de gauche à droite sans tenir compte des priorités opératoires."
+    commentAider: "Faire écrire d'abord $10 + 3 \\times 2$ en toutes lettres, puis entourer la multiplication à effectuer en premier."
+expliquer:
+  - "Faire remplir un tableau en parlant : « Pour 1 heure, je paie 2 ; pour 2 heures, je paie 2 fois 2… » L'élève découvre lui-même la règle que la formule résume, puis on l'écrit avec une lettre."
+  - "Utiliser une « machine » : on met le nombre d'heures, la machine multiplie par 2 et donne le prix. La formule est le mode d'emploi de la machine, le tableau est la liste de ce qu'elle donne pour quelques entrées."
+  - "Avant de calculer, demander : « Que vaut le prix pour 0 ? » La réponse (0 € pour le parking, 10 € pour la piscine) aide à choisir la bonne formule."
+questions:
+  - question: "Un cinéma vend les places à 8 €. Quelle formule donne le prix $P$ de $n$ places ?"
+    reponseAttendue: "$P = 8 \\times n$."
+  - question: "Avec $P = 8 \\times n$, quel est le prix de 3 places ? de 5 places ?"
+    reponseAttendue: "24 € et 40 €."
+  - question: "Une location de vélo coûte 5 € de départ plus 4 € par heure. Quelle formule donne le prix $P$ pour $h$ heures ? Combien pour 3 heures ?"
+    reponseAttendue: "$P = 5 + 4 \\times h$ ; pour 3 heures : $5 + 12 = 17$ €."
+  - question: "Pourquoi la situation du vélo n'est-elle pas de proportionnalité ?"
+    reponseAttendue: "Pour 0 heure, on paie déjà 5 € ; et 2 heures (13 €) ne coûtent pas le double d'1 heure (9 €)."
+vocabulaire:
+  - terme: "formule"
+    definition: "Une règle de calcul écrite avec des mots ou des lettres, qui relie des grandeurs."
+  - terme: "variable (la lettre)"
+    definition: "La lettre qui représente un nombre pouvant prendre plusieurs valeurs dans la formule."
+  - terme: "tableau de valeurs"
+    definition: "La liste de valeurs de la grandeur de départ avec les valeurs calculées de l'autre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (tableau depuis une formule, produire une formule simple) sont couverts dans le cœur de la fiche."
+      - "Tous les calculs recalculés (2 × h ; 10 + 3n : 10, 16, 25 ; 3 × 7,5 = 22,5 ; 5 + 4h : 17, 13 et 9) : exacts. Contre-exemples réellement faux."
+      - "horsProgramme (f(x), résolution d'équation) non exigé par les items rattachés."
+  majLe: 2026-11-28

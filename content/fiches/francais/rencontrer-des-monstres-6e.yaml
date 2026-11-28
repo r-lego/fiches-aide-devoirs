@@ -1,0 +1,100 @@
+id: francais/rencontrer-des-monstres-6e
+titre: "Rencontrer des monstres : expérience de l'autre, expérience de soi"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.culture-litteraire.rencontrer-des-monstres
+prerequis: []
+voirAussi: [francais/partir-a-l-aventure-6e, francais/recits-des-origines-6e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait lire des contes et des récits où apparaît un personnage monstrueux : ogre, cyclope,
+  créature effrayante. Le monstre inspire la peur, parfois la compassion, et on découvre sa part d'humanité.
+  On cherche aussi la leçon, la visée éducative, que le conte ou le récit veut transmettre.
+programme:
+  attendus:
+    - "Découvrir des personnages monstrueux dans des contes, des mythes et des récits."
+    - "Découvrir la part d'humanité d'un personnage monstrueux, qui inspire la peur ou la compassion."
+    - "Dégager la visée éducative d'un conte ou d'un récit (ce qu'il veut apprendre au lecteur)."
+    - "Comprendre que la rencontre avec le monstre est une expérience de l'autre (ce qui est différent) et de soi (ce que l'on ressent)."
+  horsProgramme:
+    - "L'histoire littéraire du fantastique et l'analyse savante du monstre : on lit des récits, on les compare simplement."
+    - "L'interprétation psychologique des contes : à ce niveau, on repère la peur, la leçon et la part d'humanité."
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Un **monstre** est un être qui fait peur par son apparence, sa force ou sa cruauté : ogre, cyclope, minotaure, créature. Les monstres apparaissent depuis
+  très longtemps dans les mythes et les contes. Ils donnent au lecteur le frisson, mais ils servent aussi à autre chose.
+  Rencontrer un monstre, c'est rencontrer **l'autre**, celui qui est très différent. Le héros doit alors se connaître lui-même : a-t-il peur ? Est-il courageux, rusé, généreux ?
+  C'est aussi une **expérience de soi**.
+  Certains monstres sont purement effrayants. D'autres révèlent une **part d'humanité** : ils souffrent, ils sont seuls, ils sont trompés, et le lecteur ressent
+  de la compassion. La peur et la pitié peuvent se mêler.
+  Beaucoup de contes ont une **visée éducative** : ils transmettent une leçon. Le conte dit, par exemple, qu'il ne faut pas se fier aux apparences, qu'il faut être prudent,
+  ou que l'intelligence peut vaincre la force. Cette leçon se trouve parfois dans une morale écrite à la fin, parfois dans l'histoire elle-même.
+  Pour l'adulte qui aide, on peut demander : « Qui fait peur, et pourquoi ? Est-ce qu'on a de la pitié pour lui à un moment ? Qu'est-ce que le conte veut nous apprendre ? »
+methode:
+  etapes:
+    - "Repérer qui est le monstre et ce qui le rend effrayant (apparence, actes, pouvoir)."
+    - "Relever les passages qui inspirent la peur et, s'il y en a, ceux qui inspirent la pitié ou montrent un côté humain du monstre."
+    - "Observer comment le héros réagit : peur, ruse, courage, bonté."
+    - "Chercher la leçon : qu'est-ce que le conte ou le récit veut faire comprendre ?"
+    - "Rédiger un court paragraphe : j'affirme ce que montre le monstre, je cite, j'explique la leçon ou la part d'humanité."
+  redaction: "Modèle : « Dans ce récit, le monstre est … . On a peur quand … . On peut aussi éprouver de la pitié car le texte dit « … ». Le récit nous apprend que … . »"
+exemples:
+  - enonce: "Homère, *Odyssée*, chant IX : Ulysse et ses compagnons sont enfermés dans la grotte du cyclope Polyphème ; Ulysse se présente comme « Personne » puis aveugle le géant."
+    solution: "Un monstre à un seul œil, mangeur d'hommes, vaincu par la ruse et non par la force. On comprend que l'intelligence peut triompher d'un adversaire plus puissant."
+    commentaire: "Épisode très souvent étudié en 6e, en adaptation. À confirmer avec le choix de l'enseignant."
+  - enonce: "Le mythe du Minotaure : en Crète, le héros Thésée entre dans le labyrinthe pour affronter ce monstre mi-homme, mi-taureau."
+    solution: "Un monstre enfermé dans un labyrinthe, qui dévore les jeunes gens envoyés vers lui. Le héros réussit à en sortir grâce au fil d'Ariane. On peut s'interroger sur la solitude du monstre, enfermé et craint de tous."
+    commentaire: "Mythe grec souvent étudié, notamment à partir d'adaptations."
+  - enonce: "Charles Perrault, *Le Petit Poucet* (1697) : un ogre mange de petits garçons ; Poucet et ses frères, perdus dans la forêt, se réfugient chez lui."
+    solution: "L'ogre est dangereux, mais il se fait tromper par Poucet, plus petit et plus malin. Le conte apprend à être prudent et ingénieux ; la morale en vers du conte insiste sur ce que l'on peut accomplir malgré sa faiblesse."
+    commentaire: "Conte très étudié. Perrault a écrit d'autres contes avec des figures effrayantes (par exemple Barbe bleue, 1697)."
+  - enonce: "Madame Leprince de Beaumont, *La Belle et la Bête* (1756) : une jeune fille accepte de vivre auprès d'une Bête au grand cœur."
+    solution: "La Bête fait peur par son aspect, mais elle est bonne et malheureuse. La Belle apprend à regarder au-delà des apparences. La leçon : il ne faut pas se fier aux apparences."
+    commentaire: "Texte souvent proposé pour montrer la part d'humanité du monstre."
+contreExemples:
+  - enonce: "« Tous les monstres des contes sont méchants et ne méritent aucune pitié. »"
+    pourquoiFaux: "Certains monstres sont malheureux, trompés ou seuls (la Bête de La Belle et la Bête, par exemple). Le lecteur peut éprouver de la pitié, ce qui est justement l'un des enjeux du thème."
+  - enonce: "« Un conte sert seulement à distraire les enfants, il n'a pas de leçon. »"
+    pourquoiFaux: "Beaucoup de contes ont une visée éducative : prudence, courage, ruse, méfiance envers les apparences. Perrault ajoute même une morale à la fin."
+  - enonce: "« Le cyclope et l'ogre existent réellement. »"
+    pourquoiFaux: "Ce sont des personnages imaginaires de mythes et de contes : ils font peur dans le récit et portent une idée, pas une réalité."
+erreursFrequentes:
+  - erreur: "Résumer l'histoire sans dire ce que le monstre représente ou quelle leçon le conte donne."
+    cause: "L'élève reste au niveau de l'action et ne pense pas à la visée du conte."
+    commentAider: "Demander : « Qu'est-ce que ce conte veut nous apprendre ? Et si l'histoire se passait de nos jours, qui serait le monstre ? »"
+  - erreur: "Croire que la peur est la seule émotion possible face au monstre."
+    cause: "L'élève retient l'apparence terrifiante et ne cherche pas d'autres indices."
+    commentAider: "Faire chercher les passages où le monstre souffre, est seul, ou est trompé : « Que ressent-on ici ? »"
+expliquer:
+  - "Partir d'une expérience simple : avoir peur d'un chien énorme, puis découvrir qu'il est doux. Les récits de monstres jouent avec ce passage de la peur à la compréhension."
+  - "Demander à l'élève de dessiner un monstre, puis de lui inventer une raison d'être comme il est (un chagrin, une malédiction). Il perçoit la part d'humanité."
+  - "Lire la morale d'un conte à voix haute sans le conte et demander à l'élève d'imaginer l'histoire qui lui correspond, ou l'inverse."
+  - "Comparer deux monstres (Polyphème et la Bête) dans un tableau : ce qui fait peur, ce qui touche, comment le héros s'en sort."
+questions:
+  - question: "Qui est le monstre dans ce récit, et qu'est-ce qui fait peur chez lui ?"
+    reponseAttendue: "Le personnage nommé et deux éléments précis (apparence, actes, pouvoir), appuyés sur le texte."
+  - question: "À quel moment le monstre peut-il aussi inspirer de la pitié ?"
+    reponseAttendue: "Un passage où il souffre, est seul ou est trompé, avec une explication."
+  - question: "Comment le héros s'en sort-il : par la force, la ruse, la bonté ?"
+    reponseAttendue: "Le moyen utilisé, illustré par un passage, et ce que cela montre de lui."
+  - question: "Quelle leçon ce conte veut-il transmettre ?"
+    reponseAttendue: "Une leçon (prudence, ruse, ne pas se fier aux apparences) justifiée par un passage ou une morale."
+  - question: "Qu'est-ce que cette rencontre apprend au héros sur lui-même ?"
+    reponseAttendue: "Une découverte (courage, ruse, générosité) appuyée sur ses réactions dans l'histoire."
+vocabulaire:
+  - terme: "monstre"
+    definition: "Être imaginaire qui fait peur par son aspect, sa force ou sa cruauté."
+  - terme: "ogre"
+    definition: "Personnage de conte, géant qui mange les humains, surtout les enfants."
+  - terme: "morale"
+    definition: "Leçon que l'on tire d'un conte ou d'une fable, parfois écrite à la fin."
+  - terme: "visée éducative"
+    definition: "Ce que le conte ou le récit cherche à enseigner à son lecteur."
+pourAllerPlusLoin: |
+  Facultatif : on peut comparer une version ancienne et une version moderne d'un même monstre (au cinéma, en bande dessinée) pour voir ce qui a changé. Ce
+  n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

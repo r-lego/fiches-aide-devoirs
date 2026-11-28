@@ -1,0 +1,84 @@
+id: maths/automatismes-empilements-cubes-5e
+titre: "Automatismes : vues d'empilements de cubes, dénombrement, cube et patron"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.representation-espace-automatismes
+prerequis: [maths/solides-usuels-6e]
+voirAussi: [maths/perspective-cavaliere-patron-5e, maths/volume-cube-pave-prisme-5e]
+dureeLecture: 4
+enBref: >
+  Quatre réflexes à entretenir : reconnaître les vues (dessus, dessous, face…) d'un empilement de cubes, compter
+  les cubes en les regroupant par colonnes, reconnaître un cube ou un pavé dessiné en perspective cavalière, et
+  reconnaître si un schéma est un patron de cube.
+programme:
+  attendus:
+    - "Reconnaître des vues (de dessus, dessous…) d'empilements de cubes."
+    - "Dénombrer des cubes dans des empilements."
+    - "Reconnaître un cube, un pavé représenté en perspective cavalière."
+    - "Reconnaître un patron d'un cube."
+  horsProgramme:
+    - "Construire soi-même la perspective cavalière d'un solide : c'est l'objet d'un autre item (fiche sur la perspective cavalière et le patron)."
+    - "Calculer un volume avec une formule : autre item du niveau."
+comprendre: |
+  Ce sont des **automatismes** : de petites questions rapides, sans longue rédaction, pour entraîner le regard dans
+  l'espace.
+  **Vues d'un empilement.** Un empilement de cubes se décrit par un tableau qui donne, pour chaque emplacement posé au
+  sol, le nombre de cubes empilés. La **vue de dessus** montre le contour au sol (un carré par colonne non vide). Les
+  vues de face ou de côté montrent, pour chaque colonne, la hauteur du plus haut cube visible : un cube plus bas caché
+  derrière un plus haut ne se voit pas.
+  **Dénombrer.** On ne compte pas un par un : on additionne les hauteurs des colonnes. Attention aux cubes cachés, qui
+  existent bien même si on ne les voit pas.
+  **Cube et pavé en perspective cavalière.** Le dessin garde les faces de face en vraie grandeur (un carré pour le
+  cube) ; les arêtes qui partent vers l'arrière sont dessinées en biais et raccourcies, et les arêtes cachées sont en
+  pointillés.
+  **Patron du cube.** C'est un ensemble de 6 carrés collés par les côtés qui, une fois plié, fait un cube sans
+  recouvrement. Il existe 11 patrons différents ; une bande de 4 carrés avec un carré collé de chaque côté en est un.
+methode: null
+exemples:
+  - enonce: "Un empilement est posé sur une grille de 2 lignes et 2 colonnes. Nombre de cubes dans chaque colonne : avant gauche 3, avant droit 1, arrière gauche 2, arrière droit 2. Combien de cubes au total ? Quelle est la vue de dessus ?"
+    solution: "Total : $3 + 1 + 2 + 2 = 8$ cubes. Vue de dessus : les quatre colonnes ont au moins un cube, donc on voit 4 carrés formant un grand carré 2 sur 2."
+    commentaire: "La vue de dessus ne dit pas combien de cubes il y a dans chaque colonne, seulement où il y en a."
+  - enonce: "Pour le même empilement, regardé de face (devant), combien de carrés voit-on dans chaque colonne de gauche à droite ?"
+    solution: "Colonne de gauche : les colonnes avant et arrière font 3 et 2, on voit la plus haute : 3 carrés. Colonne de droite : hauteurs 1 et 2, on voit 2 carrés."
+    commentaire: "On retient la plus grande hauteur dans chaque direction regardée."
+  - enonce: "Un schéma est formé de 6 carrés : 4 alignés horizontalement, un collé au-dessus du 2e carré, un collé en dessous du 3e. Est-ce un patron de cube ?"
+    solution: "Oui. En pliant : la bande de 4 carrés fait 4 faces autour du cube (avant, droite, arrière, gauche) ; le carré du dessus se replie en couvercle et celui du dessous en fond, sans se recouvrir."
+    commentaire: "On vérifie qu'aucune face n'est recouverte par deux carrés."
+contreExemples:
+  - enonce: "Un schéma est formé de 6 carrés rangés en un rectangle de 2 lignes et 3 colonnes. « C'est un patron de cube. »"
+    pourquoiFaux: "En pliant, les carrés se recouvrent : certaines faces seraient doublées et d'autres manqueraient. Une bande de 6 carrés alignés ne convient pas non plus."
+  - enonce: "Un empilement vu de dessus montre 5 carrés. « Il y a donc 5 cubes. »"
+    pourquoiFaux: "La vue de dessus ne montre qu'un carré par colonne. S'il y a des colonnes de plusieurs cubes, il y en a davantage (par exemple 5 colonnes de 2 cubes font 10 cubes)."
+erreursFrequentes:
+  - erreur: "Oublier les cubes cachés quand on dénombre."
+    cause: "L'élève compte ce qu'il voit sur le dessin au lieu de raisonner par colonnes."
+    commentAider: "Faire poser un empilement réel avec des cubes (ou des morceaux de sucre) et le faire dénombrer colonne par colonne."
+  - erreur: "Se tromper de vue : confondre dessus et dessous, ou face et côté."
+    cause: "L'élève ne se place pas mentalement à l'endroit d'où l'on regarde."
+    commentAider: "Faire tourner l'empilement et poser la question : « d'où regardes-tu ? ». Utiliser une feuille de papier pour cacher ce que l'on ne voit pas."
+expliquer:
+  - "Construire l'empilement avec des cubes réels (jeu de construction, dés) : l'élève prédit les vues, puis vérifie en posant l'objet sur la table et en se baissant."
+  - "Pour le patron : découper un patron dans une feuille quadrillée et le plier. Tester aussi un faux patron (2 lignes de 3 carrés) pour voir le défaut."
+  - "Pour le dénombrement : comparer à un immeuble. Chaque colonne est une tour dont on compte les étages ; le total est la somme des étages."
+questions:
+  - question: "Un empilement a 4 colonnes de hauteurs 1, 2, 2 et 3. Combien de cubes ?"
+    reponseAttendue: "$1 + 2 + 2 + 3 = 8$ cubes."
+  - question: "Dans une vue de dessus d'empilement, que voit-on pour chaque colonne ?"
+    reponseAttendue: "Un seul carré, quelle que soit la hauteur de la colonne."
+  - question: "Pour un cube dessiné en perspective cavalière, quelles arêtes sont en pointillés ?"
+    reponseAttendue: "Les arêtes cachées, c'est-à-dire celles que l'on ne verrait pas si le solide était plein."
+  - question: "Un schéma de 6 carrés alignés en une bande est-il un patron de cube ?"
+    reponseAttendue: "Non : en pliant, les carrés se recouvrent et le cube ne se ferme pas."
+vocabulaire:
+  - terme: "patron"
+    definition: "Figure plane qui, découpée et pliée, donne un solide."
+  - terme: "vue de dessus"
+    definition: "Ce que l'on voit en regardant le solide d'en haut."
+  - terme: "arête cachée"
+    definition: "Arête que l'on ne voit pas depuis l'endroit où l'on regarde, dessinée en pointillés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,93 @@
+id: francais/temps-composes-6e
+titre: "Les temps composés : passé composé et plus-que-parfait"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-temps-composes
+prerequis: []
+voirAussi: [francais/accord-participe-passe-6e, francais/valeur-des-temps-6e]
+dureeLecture: 5
+enBref: >
+  Un temps composé se forme en deux parties : un auxiliaire (être ou avoir) conjugué, suivi du participe passé du verbe.
+  Au passé composé, l'auxiliaire est au présent (« j'ai chanté ») ; au plus-que-parfait, il est à l'imparfait (« j'avais
+  chanté »).
+programme:
+  attendus:
+    - "Connaître la composition des temps composés en deux parties : auxiliaire + participe passé."
+    - "Conjuguer correctement le passé composé et le plus-que-parfait."
+    - "Choisir l'auxiliaire (avoir ou être) et former le participe passé."
+    - "Consolider la maîtrise de ces temps à l'oral et à l'écrit."
+  horsProgramme:
+    - "Accord du participe passé (avec être, avec avoir et COD antéposé) : voir la fiche dédiée."
+    - "Autres temps composés (futur antérieur, passé antérieur) : non demandés par l'item."
+comprendre: |
+  Les **temps simples** se conjuguent avec **un seul mot** (« je chante », « je chantais »). Les **temps composés** se
+  conjuguent avec **deux mots** : un **auxiliaire** (« avoir » ou « être ») **conjugué**, suivi du **participe passé**
+  du verbe : « j'**ai chanté** », « elle **est partie** ».
+  Le **passé composé** utilise l'auxiliaire au **présent** : « j'ai mangé », « nous sommes arrivés ». Le **plus-que-parfait**
+  utilise l'auxiliaire à l'**imparfait** : « j'avais mangé », « nous étions arrivés ».
+  Avec quel auxiliaire ? La plupart des verbes se conjuguent avec **avoir**. Certains verbes de mouvement ou de changement
+  (par exemple « aller », « venir », « arriver », « partir », « naître », « tomber », « rester ») et les verbes pronominaux
+  se conjuguent avec **être**.
+  Le participe passé se forme selon le groupe du verbe : -é pour les verbes du 1er groupe (« chanté »), -i pour le 2e
+  (« fini »), et des formes variées pour le 3e (« vu », « pris », « fait », « dit »).
+  Un temps composé compte pour **un seul verbe**, même s'il s'écrit en deux mots.
+methode:
+  etapes:
+    - "Repérer l'auxiliaire (être ou avoir) et le participe passé : ensemble, ils forment un seul verbe."
+    - "Pour conjuguer : choisir l'auxiliaire du verbe (avoir dans la majorité des cas, être pour quelques verbes de mouvement ou de changement et les verbes pronominaux)."
+    - "Conjuguer l'auxiliaire au présent (passé composé) ou à l'imparfait (plus-que-parfait), à la bonne personne."
+    - "Écrire le participe passé du verbe."
+    - "Vérifier : un auxiliaire conjugué + un participe passé."
+  redaction: "« « Nous avions fini » est au plus-que-parfait : l'auxiliaire « avoir » à l'imparfait (« nous avions ») + le participe passé « fini ». »"
+exemples:
+  - enonce: "Conjuguer « chanter » au passé composé à la 1re personne du singulier."
+    solution: "« J'ai chanté. »"
+    commentaire: "Auxiliaire « avoir » au présent (« ai ») + participe passé en -é."
+  - enonce: "Conjuguer « finir » au plus-que-parfait à la 2e personne du pluriel."
+    solution: "« Vous aviez fini. »"
+    commentaire: "Auxiliaire « avoir » à l'imparfait (« aviez ») + participe passé « fini »."
+  - enonce: "Conjuguer « arriver » au passé composé à la 3e personne du singulier (féminin)."
+    solution: "« Elle est arrivée. »"
+    commentaire: "Auxiliaire « être » au présent + participe passé accordé avec le sujet (voir la fiche sur l'accord)."
+  - enonce: "Conjuguer « prendre » au plus-que-parfait à la 3e personne du pluriel (masculin)."
+    solution: "« Ils avaient pris. »"
+contreExemples:
+  - enonce: "(Forme fausse) « J'ai allé au marché »."
+    pourquoiFaux: "« Aller » se conjugue avec l'auxiliaire « être » : « Je suis allé(e) au marché »."
+  - enonce: "(Forme fausse) « Nous avons mangeons »."
+    pourquoiFaux: "Après l'auxiliaire, on met le participe passé (« mangé »), pas un verbe conjugué."
+erreursFrequentes:
+  - erreur: "Écrire « il a prendu » ou « j'ai finit » au lieu de « il a pris » ou « j'ai fini »."
+    cause: "L'élève applique la formation régulière à un verbe irrégulier, ou confond avec une autre forme."
+    commentAider: "Faire apprendre les participes passés irréguliers fréquents (pris, fait, dit, vu, mis, venu)."
+  - erreur: "Employer « avoir » à la place de « être » (« j'ai tombé »)."
+    cause: "« Avoir » est l'auxiliaire le plus fréquent."
+    commentAider: "Faire mémoriser une liste de verbes courants qui se conjuguent avec « être » et les faire employer dans des phrases."
+expliquer:
+  - "Comparer à un mot coupé en deux : l'auxiliaire porte la personne et le temps (le « moteur »), le participe passé porte le sens du verbe (le « chargement »)."
+  - "Faire passer une même phrase par les trois temps : « il chante », « il a chanté », « il avait chanté » : on voit ce qui bouge (l'auxiliaire) et ce qui reste (le participe)."
+  - "Faire souligner l'auxiliaire en rouge et le participe en bleu dans un texte au passé composé."
+questions:
+  - question: "Quels sont les deux éléments d'un temps composé ?"
+    reponseAttendue: "Un auxiliaire (être ou avoir) conjugué et le participe passé du verbe."
+  - question: "Conjugue « jouer » à la 1re personne du pluriel au passé composé."
+    reponseAttendue: "« Nous avons joué »."
+  - question: "Quelle est la différence entre « j'ai fini » et « j'avais fini » ?"
+    reponseAttendue: "Dans le premier, l'auxiliaire est au présent (passé composé) ; dans le second, à l'imparfait (plus-que-parfait)."
+  - question: "Écris « partir » au passé composé à la 3e personne du pluriel (masculin)."
+    reponseAttendue: "« Ils sont partis » (auxiliaire être, participe accordé avec le sujet)."
+vocabulaire:
+  - terme: "temps composé"
+    definition: "Temps formé d'un auxiliaire conjugué suivi du participe passé."
+  - terme: "auxiliaire"
+    definition: "Verbe (être ou avoir) qui aide à former un temps composé."
+  - terme: "participe passé"
+    definition: "Forme du verbe employée après un auxiliaire (« chanté », « fini », « pris »)."
+pourAllerPlusLoin: |
+  Il existe d'autres temps composés (futur antérieur, passé antérieur) : ils suivent le même principe, avec un
+  auxiliaire à un autre temps. Ce n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

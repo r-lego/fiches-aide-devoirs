@@ -1,0 +1,93 @@
+id: maths/effectifs-frequences-5e
+titre: "Effectifs et fréquences"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.effectifs-frequences
+prerequis: [maths/statistiques-recueillir-representer-5e]
+voirAussi: [maths/pourcentages-proportions-5e, maths/experience-aleatoire-repetee-5e]
+dureeLecture: 4
+enBref: >
+  L'effectif est le nombre de fois où une valeur apparait. La fréquence est la part de cette valeur dans le total :
+  c'est l'effectif divisé par l'effectif total. On peut l'écrire en fraction, en nombre décimal ou en pourcentage.
+programme:
+  attendus:
+    - "Calculer des effectifs et l'effectif total d'une série de données."
+    - "Calculer une fréquence (effectif divisé par effectif total) et l'exprimer sous forme fractionnaire, décimale ou en pourcentage."
+    - "Passer d'une écriture de la fréquence à une autre."
+  horsProgramme:
+    - "Les fréquences cumulées et les données regroupées en classes : niveaux suivants."
+    - "Les calculs de pourcentages d'évolution : ce n'est pas l'objet de cet item."
+comprendre: |
+  Dans une classe de 20 élèves, 8 viennent en bus. L'**effectif** des élèves en bus est 8, l'**effectif total** est 20.
+  Dire « 8 » ne suffit pas pour comparer avec une autre classe : 8 sur 20 n'est pas la même chose que 8 sur 40.
+  C'est pourquoi on utilise la **fréquence** : la part du total, c'est-à-dire $\frac{8}{20}$.
+  Cette fraction peut s'écrire autrement : $\frac{8}{20} = \frac{2}{5} = 0{,}4 = 40\,\%$. Ce sont trois écritures du même
+  nombre. Un pourcentage est une fraction de dénominateur 100 : $40\,\% = \frac{40}{100}$.
+  Une fréquence est toujours comprise entre 0 et 1 (entre 0 % et 100 %), car un effectif ne dépasse jamais le total. Et
+  la somme des fréquences de toutes les valeurs vaut 1, soit 100 %, puisque le total des parts est le tout.
+  Pour retrouver un effectif à partir d'une fréquence, on fait le chemin inverse : effectif = fréquence × effectif total.
+  La calculatrice est utile, mais il faut savoir passer d'une écriture à l'autre pour les cas simples (moitié, quart,
+  dixième, cinquième).
+methode:
+  etapes:
+    - "Compter les effectifs et calculer l'effectif total (somme des effectifs)."
+    - "Écrire la fréquence sous forme de fraction : effectif de la valeur sur effectif total."
+    - "La convertir si on le demande : en nombre décimal en divisant, en pourcentage en multipliant la fréquence décimale par 100."
+    - "Vérifier : chaque fréquence est comprise entre 0 et 1 et leur somme vaut 1 (ou 100 %)."
+  redaction: "Sur la copie : « Fréquence des élèves en bus : $\\frac{8}{20} = 0{,}4 = 40\\,\\%$. »"
+exemples:
+  - enonce: "Dans une classe de 20 élèves, 8 viennent en bus, 4 à vélo, 5 à pied et 3 en voiture. Calculer la fréquence des élèves en bus, sous les trois formes."
+    solution: "$\\frac{8}{20} = \\frac{2}{5} = 0{,}4 = 40\\,\\%$"
+    commentaire: "Ici on a l'effectif de chaque mode, et l'effectif total 8 + 4 + 5 + 3 = 20."
+  - enonce: "Avec les mêmes données, calculer les fréquences de « vélo », « à pied » et « voiture » en pourcentage, puis vérifier le total."
+    solution: "Vélo : $\\frac{4}{20} = 0{,}2 = 20\\,\\%$. À pied : $\\frac{5}{20} = 0{,}25 = 25\\,\\%$. Voiture : $\\frac{3}{20} = 0{,}15 = 15\\,\\%$. Total : $40 + 20 + 25 + 15 = 100\\,\\%$."
+    commentaire: "La somme de 100 % confirme qu'aucune erreur de calcul n'a été faite."
+  - enonce: "Sur 8 lancers d'une pièce, on obtient 3 fois « pile ». Donner la fréquence de « pile » en fraction, puis en pourcentage."
+    solution: "$\\frac{3}{8} = 3 \\div 8 = 0{,}375 = 37{,}5\\,\\%$"
+    commentaire: "Quand la fraction n'est pas simple à convertir, on divise le numérateur par le dénominateur à la calculatrice."
+  - enonce: "Dans une école de 32 élèves, la fréquence des élèves qui mangent à la cantine est $0{,}25$. Combien d'élèves mangent à la cantine ?"
+    solution: "$0{,}25 \\times 32 = 8$. Huit élèves mangent à la cantine."
+    commentaire: "0,25 est un quart : un quart de 32 se retrouve aussi en divisant par 4."
+contreExemples:
+  - enonce: "La fréquence de « 8 élèves en bus sur 20 » est 8 %. (faux)"
+    pourquoiFaux: "On a recopié l'effectif en y ajoutant le signe %. La fréquence est $\\frac{8}{20} = 0{,}4 = 40\\,\\%$. Un pourcentage n'est pas un effectif."
+  - enonce: "Les fréquences 0,3 ; 0,5 et 0,4 conviennent pour trois réponses possibles. (faux)"
+    pourquoiFaux: "Leur somme vaut 1,2, alors que la somme des fréquences d'une série complète doit valoir 1 (100 %). Au moins un calcul est faux."
+erreursFrequentes:
+  - erreur: "Diviser l'effectif total par l'effectif de la valeur (par exemple $\\frac{20}{8}$ au lieu de $\\frac{8}{20}$)."
+    cause: "L'élève ne sait pas lequel est « le tout » ; il place les nombres dans le désordre."
+    commentAider: "Demander : « On cherche quelle part du total ? » Le total va au dénominateur. Faire constater qu'une fréquence ne peut pas dépasser 1."
+  - erreur: "Confondre effectif et fréquence, ou donner un pourcentage sans avoir divisé par l'effectif total."
+    cause: "Les mots sont proches et les deux se calculent à partir de la même table."
+    commentAider: "Faire écrire deux phrases : « Il y a 8 élèves en bus » (effectif) et « 40 % des élèves viennent en bus » (fréquence). Comparer à un autre groupe pour voir l'intérêt de la fréquence."
+expliquer:
+  - "Comparer deux classes : 8 élèves sur 20 prennent le bus dans l'une, 12 sur 40 dans l'autre. Les effectifs sont différents, mais en transformant en pourcentages (40 % contre 30 %), on voit laquelle a le plus de « bus » en proportion."
+  - "Utiliser une grille de 100 carrés : colorier 40 carrés pour 40 %. Cela relie le pourcentage à la fraction de 100, puis à la fraction simplifiée $\\frac{2}{5}$."
+  - "Réviser les conversions de base : un quart = 0,25 = 25 %, un demi = 0,5 = 50 %, un dixième = 0,1 = 10 %, un cinquième = 0,2 = 20 %."
+questions:
+  - question: "Une classe de 25 élèves compte 5 gauchers. Quelle est la fréquence des gauchers en fraction, en décimal et en pourcentage ?"
+    reponseAttendue: "$\\frac{5}{25} = \\frac{1}{5} = 0{,}2 = 20\\,\\%$."
+  - question: "Une fréquence peut-elle valoir 1,4 ?"
+    reponseAttendue: "Non : un effectif ne dépasse pas l'effectif total, donc une fréquence est comprise entre 0 et 1 (0 % et 100 %)."
+  - question: "Sur 50 élèves interrogés, la fréquence de « aime lire » est 0,6. Combien d'élèves aiment lire ?"
+    reponseAttendue: "$0{,}6 \\times 50 = 30$ élèves."
+  - question: "Écrire un quart sous forme décimale et en pourcentage."
+    reponseAttendue: "0,25 et 25 %."
+vocabulaire:
+  - terme: "effectif total"
+    definition: "Le nombre total de données : la somme de tous les effectifs."
+  - terme: "fréquence"
+    definition: "La part d'une valeur dans le total : l'effectif de la valeur divisé par l'effectif total."
+  - terme: "pourcentage"
+    definition: "Une fraction de dénominateur 100, écrite avec le signe %. Par exemple 40 % veut dire 40 centièmes."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item unique couvert dans le coeur (attendus, methode, exemples, questions). Calculs recalcules : 8/20=2/5=0,4=40 % ; 4/20, 5/20, 3/20 (somme 100 %) ; 3/8=0,375 ; 0,25x32=8 ; 5/25=0,2 ; 0,6x50=30 : justes."
+      - "Contre-exemples reellement faux et expliques ; horsProgramme coherent avec l'item."
+      - "Mineur : prerequis maths/statistiques-recueillir-representer-5e valide, mais voirAussi pointe vers maths/pourcentages-proportions-5e a verifier a l'ecriture."
+  majLe: 2026-11-28

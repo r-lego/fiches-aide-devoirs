@@ -1,0 +1,89 @@
+id: maths/cercle-disque-6e
+titre: "Cercles et disques : rayon, diamètre, corde"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.cercles-disques
+prerequis: [maths/distance-milieu-6e]
+voirAussi: [maths/perimetre-disque-6e, maths/mediatrice-6e]
+dureeLecture: 4
+enBref: >
+  Le cercle de centre O et de rayon r est l'ensemble des points situés à la distance r de O. Le disque
+  est le cercle avec tout son intérieur : les points situés à une distance de O inférieure ou égale à r.
+  Rayon, diamètre et corde sont des segments (le diamètre vaut deux rayons).
+programme:
+  attendus:
+    - "Connaître les définitions d'un cercle, d'un disque, d'un rayon, d'un diamètre et d'une corde."
+    - "Comprendre le cercle et le disque comme des ensembles de points définis par leur distance au centre."
+    - "Résoudre des problèmes mettant en jeu des distances à un point (un point est-il sur le cercle, dans le disque, à l'extérieur ?)."
+  horsProgramme:
+    - "Le périmètre du disque est traité dans une autre fiche."
+    - "Les positions relatives de droite et de cercle (tangente…) ne sont pas à exiger."
+comprendre: |
+  Plantez un clou en O, attachez-y une ficelle de 3 cm et tendez-la en tournant : le crayon dessine un **cercle** de
+  **centre** O et de **rayon** 3 cm. Tous les points du cercle sont à la même distance du centre : c'est la définition
+  du cercle. Le **disque** est la surface délimitée par le cercle, bord compris.
+  Le **rayon** est un segment qui joint le centre à un point du cercle (on parle aussi de la longueur de ce segment). Une
+  **corde** est un segment qui joint deux points du cercle. Le **diamètre** est une corde qui passe par le centre ; c'est
+  la plus longue corde du cercle, et sa longueur vaut deux fois le rayon.
+  Pour un cercle de centre O et de rayon 3 cm, un point M est : **sur le cercle** si OM = 3 cm ; **dans le disque** si
+  OM ≤ 3 cm (à l'intérieur strict si OM < 3 cm) ; **à l'extérieur** si OM > 3 cm. Le cercle est une ligne (un contour), le
+  disque une surface : on parle de périmètre pour le cercle et d'aire pour le disque.
+methode:
+  etapes:
+    - "Repérer le centre et le rayon (ou le diamètre, qu'on divise par 2)."
+    - "Pour un tracé : ouvrir le compas à la longueur du rayon, piquer en O, tracer."
+    - "Pour situer un point M : mesurer OM et le comparer au rayon."
+    - "Conclure en citant la définition (« M est sur le cercle car OM = r »)."
+  redaction: "« Le cercle est de centre O et de rayon 3 cm. OM = 2,5 cm < 3 cm, donc M est à l'intérieur du disque, mais n'est pas sur le cercle. »"
+exemples:
+  - enonce: "Un cercle a pour diamètre 9 cm. Quel est son rayon ?"
+    solution: "Le rayon est la moitié du diamètre : 9 ÷ 2 = 4,5 cm."
+  - enonce: "Un cercle de centre O a pour rayon 3 cm. A est tel que OA = 3 cm, B tel que OB = 2,5 cm et C tel que OC = 4 cm. Où sont-ils par rapport au cercle ?"
+    solution: "A est sur le cercle (OA = 3). B est dans le disque, à l'intérieur du cercle (OB < 3). C est à l'extérieur (OC > 3)."
+  - enonce: "[AB] est un diamètre d'un cercle de centre O, et AB = 10 cm. Que valent OA et OB ? Cite une corde qui n'est pas un diamètre."
+    solution: "O est le milieu de [AB] : OA = OB = 5 cm. Si M est un point du cercle distinct de A et B, [AM] est une corde qui ne passe pas par le centre : ce n'est pas un diamètre."
+  - enonce: "Je cherche un point situé à 4 cm de A et à 3 cm de B, avec AB = 5 cm. Comment le trouver ?"
+    solution: "Il est sur le cercle de centre A et de rayon 4 cm, et sur le cercle de centre B et de rayon 3 cm : on trace les deux cercles et on prend leur point d'intersection (il y en a deux)."
+    commentaire: "C'est le principe de la construction d'un triangle au compas."
+contreExemples:
+  - enonce: "« Un segment dont les extrémités sont sur un cercle est un diamètre. »"
+    pourquoiFaux: "C'est une corde. Le diamètre est une corde qui passe de plus par le centre du cercle."
+  - enonce: "Un cercle a pour centre O et pour rayon 3 cm. « Le point B, situé à 2 cm de O, est sur le cercle. »"
+    pourquoiFaux: "Un point est sur le cercle seulement si sa distance au centre est exactement égale au rayon. Ici OB = 2 cm < 3 cm : B est à l'intérieur, dans le disque, mais pas sur le cercle."
+erreursFrequentes:
+  - erreur: "Confondre rayon et diamètre, ou cercle et disque."
+    cause: "Les mots sont proches et, dans le langage courant, on dit « rond » pour les deux."
+    commentAider: "Faire repasser le cercle au feutre rouge, colorier le disque en jaune, tracer un rayon en vert, un diamètre en bleu."
+  - erreur: "Ouvrir le compas à la longueur du diamètre au lieu du rayon."
+    cause: "L'élève retient la grande dimension de la figure sans penser que le compas est piqué au centre."
+    commentAider: "Vérifier : l'écartement du compas va de la pointe au crayon, donc de O au bord du cercle."
+expliquer:
+  - "Faire le jeu de la ficelle : un élève tient le bout de la ficelle au centre, un autre tend la ficelle et marche autour : il décrit un cercle."
+  - "Colorier le disque et repasser le cercle de deux couleurs différentes pour ne pas les confondre : un cercle est un fil, un disque est une pièce de monnaie."
+  - "Placer des points à différentes distances du centre, puis les trier : sur le cercle, dans le disque, à l'extérieur."
+questions:
+  - question: "Comment définir un cercle de centre O et de rayon 4 cm ?"
+    reponseAttendue: "L'ensemble des points situés à 4 cm de O."
+  - question: "Quel est le rayon d'un cercle de diamètre 14 cm ?"
+    reponseAttendue: "7 cm."
+  - question: "Un point M est à 6 cm du centre d'un cercle de rayon 5 cm. Où est-il ?"
+    reponseAttendue: "À l'extérieur du disque, car OM = 6 cm > 5 cm."
+  - question: "Quelle est la plus longue corde d'un cercle ?"
+    reponseAttendue: "Le diamètre."
+vocabulaire:
+  - terme: "cercle"
+    definition: "Ensemble des points situés à la même distance (le rayon) d'un point appelé centre."
+  - terme: "disque"
+    definition: "Surface limitée par un cercle, bord compris."
+  - terme: "rayon"
+    definition: "Segment joignant le centre à un point du cercle, ou sa longueur."
+  - terme: "diamètre"
+    definition: "Corde passant par le centre, ou sa longueur (deux fois le rayon)."
+  - terme: "corde"
+    definition: "Segment dont les deux extrémités sont sur le cercle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

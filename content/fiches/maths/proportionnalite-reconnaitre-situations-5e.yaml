@@ -1,0 +1,100 @@
+id: maths/proportionnalite-reconnaitre-situations-5e
+titre: "Reconnaitre une situation de proportionnalité"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-situations
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-reconnaitre
+prerequis: [maths/proportionnalite-6e]
+voirAussi: [maths/proportionnalite-coefficient-procedures-5e, maths/proportionnalite-tableau-graphique-5e]
+dureeLecture: 5
+enBref: >
+  Deux grandeurs sont proportionnelles quand on obtient l'une en multipliant l'autre toujours par le même nombre :
+  si l'une double, l'autre double. Dans un tableau, tous les quotients (deuxième ligne divisée par la première)
+  doivent être égaux. Un prix fixe en plus (forfait) casse la proportionnalité.
+programme:
+  attendus:
+    - "Identifier si une situation concrète relève ou non de la proportionnalité (prix, recettes, distances, échelles)."
+    - "Reconnaitre une situation de proportionnalité à partir d'un tableau, par la linéarité ou par un rapport constant."
+    - "Reconnaitre la proportionnalité sur une représentation graphique : points alignés avec l'origine du repère."
+  horsProgramme:
+    - "Écrire la relation sous la forme $y = ax$ et parler de fonction linéaire : niveaux suivants."
+    - "Les calculs qui utilisent le produit en croix de façon automatique, sans compréhension de la linéarité."
+comprendre: |
+  Deux grandeurs sont **proportionnelles** quand on passe de l'une à l'autre en multipliant toujours par le même
+  nombre, appelé **coefficient de proportionnalité**. Concrètement : si l'une double, l'autre double ; si l'une
+  est multipliée par 3, l'autre aussi ; la somme de deux valeurs de l'une correspond à la somme des valeurs de l'autre.
+  Exemple : 3 baguettes à 1,20 € coûtent 3,60 € ; 6 baguettes coûtent le double, 7,20 €. Le prix est proportionnel
+  au nombre de baguettes, avec le coefficient 1,20.
+  Dans un tableau, on teste la proportionnalité de deux façons : soit on cherche un nombre par lequel on multiplie
+  toute la première ligne pour obtenir la seconde, soit on vérifie que les quotients « deuxième ligne divisée par
+  première ligne » sont tous égaux. Il suffit qu'un seul quotient diffère pour conclure qu'il n'y a pas de proportionnalité.
+  Sur un graphique, la proportionnalité se reconnait à des points alignés avec l'origine du repère.
+  Beaucoup de situations de la vie courante ne sont **pas** proportionnelles : l'âge et la taille d'un enfant, le
+  prix d'un abonnement avec un tarif fixe en plus, ou l'aire d'un carré en fonction de son côté. Un bon réflexe : se
+  demander « que se passe-t-il pour une quantité nulle, ou pour une quantité doublée ? »
+methode:
+  etapes:
+    - "Identifier les deux grandeurs et dire en une phrase comment elles dépendent l'une de l'autre."
+    - "Se demander : si l'une double (ou triple), l'autre double-t-elle (ou triple-t-elle) ? Quelle est la valeur de la seconde pour la valeur 0 de la première ?"
+    - "Dans un tableau, calculer les quotients (deuxième ligne divisée par première ligne) ou tester la linéarité."
+    - "Conclure par une phrase : « Les deux grandeurs sont proportionnelles, de coefficient … » ou « ne sont pas proportionnelles car … » (avec un calcul qui le montre)."
+  redaction: "Sur la copie : « $\\frac{5}{2} = 2{,}5$ ; $\\frac{10}{4} = 2{,}5$ ; $\\frac{15}{6} = 2{,}5$. Les quotients sont égaux : c'est un tableau de proportionnalité. »"
+exemples:
+  - enonce: "Une recette utilise 200 g de farine pour 4 personnes. La quantité de farine est-elle proportionnelle au nombre de personnes ? Quelle quantité faut-il pour 6 personnes ?"
+    solution: "Oui, si l'on garde la même recette : pour deux fois plus de personnes, il faut deux fois plus de farine. Pour 6 personnes : $200 \\div 4 = 50$ g par personne, donc $50 \\times 6 = 300$ g."
+    commentaire: "Le contexte (même recette) fournit la proportionnalité. Les procédures de calcul sont détaillées dans une autre fiche."
+  - enonce: "Le tableau donne le prix de lots de crayons. Nombre de crayons : 2, 4, 6. Prix en euros : 5, 10, 15. Est-ce un tableau de proportionnalité ?"
+    solution: "$\\frac{5}{2} = 2{,}5$ ; $\\frac{10}{4} = 2{,}5$ ; $\\frac{15}{6} = 2{,}5$. Les quotients sont égaux : oui, avec le coefficient 2,5."
+    commentaire: "On peut aussi voir que la deuxième colonne est le double de la première (4 = 2 × 2 et 10 = 2 × 5)."
+  - enonce: "Une salle de sport demande 10 € d'inscription plus 2 € par séance. Le tableau donne le prix payé : 1 séance : 12 € ; 2 séances : 14 € ; 3 séances : 16 €. Est-ce un tableau de proportionnalité ?"
+    solution: "$\\frac{12}{1} = 12$ ; $\\frac{14}{2} = 7$ ; $\\frac{16}{3}$ n'est pas égal à 12 ni à 7. Les quotients sont différents : ce n'est pas un tableau de proportionnalité. De plus, 2 séances ne coûtent pas le double de 1 séance (14 € contre 24 €)."
+    commentaire: "Le prix fixe d'inscription casse la proportionnalité : avec 0 séance, on paie déjà 10 €."
+  - enonce: "Le côté d'un carré mesure 1 cm, 2 cm, puis 3 cm. L'aire est 1, 4, puis 9 cm². L'aire est-elle proportionnelle au côté ? Et le périmètre ?"
+    solution: "Aire : $\\frac{1}{1} = 1$, $\\frac{4}{2} = 2$, $\\frac{9}{3} = 3$ : non proportionnelle. Périmètre : 4, 8, 12 cm ; les quotients valent 4, 4, 4 : proportionnel, de coefficient 4."
+    commentaire: "Pour un côté deux fois plus grand, l'aire est quatre fois plus grande : ce n'est pas le même mécanisme que « double donne double »."
+contreExemples:
+  - enonce: "Léa a 12 ans et mesure 1,50 m. Dans deux ans, elle aura 24 ans, donc elle mesurera 3 m. (faux)"
+    pourquoiFaux: "L'âge et la taille ne sont pas proportionnels : la taille ne double pas quand l'âge double. La croissance se ralentit et s'arrête."
+  - enonce: "Un tableau a pour première ligne 1, 2, 3 et pour deuxième ligne 3, 5, 7 ; la deuxième ligne « augmente régulièrement », donc c'est de la proportionnalité. (faux)"
+    pourquoiFaux: "La deuxième ligne augmente de 2 à chaque fois, mais les quotients sont différents : $\\frac{3}{1} = 3$ et $\\frac{5}{2} = 2{,}5$. Une augmentation régulière ne suffit pas, il faut que ce soit une multiplication par un même nombre."
+erreursFrequentes:
+  - erreur: "Dire qu'un tableau est de proportionnalité parce que les nombres « augmentent tous les deux »."
+    cause: "L'élève confond « les deux grandeurs augmentent ensemble » et « elles sont proportionnelles »."
+    commentAider: "Faire calculer les quotients ligne à ligne ou tester la linéarité (le double donne-t-il le double ?). Montrer un cas qui augmente sans être proportionnel (le tarif avec forfait)."
+  - erreur: "Ne tester qu'un seul quotient (ou deux) pour conclure à la proportionnalité."
+    cause: "L'élève s'arrête au premier résultat qui marche."
+    commentAider: "Rappeler : pour conclure « oui », tous les quotients doivent être égaux ; un seul quotient différent suffit pour conclure « non »."
+expliquer:
+  - "Utiliser la question du double : « Si j'achète deux fois plus, je paie deux fois plus ? » Pour un lot sans offre, oui ; avec une inscription fixe, non. L'élève classe ainsi ses exemples du quotidien (tarif de cinéma, pain, abonnement, taille d'un enfant)."
+  - "Regarder la valeur zéro : si la quantité de la première grandeur est nulle, la seconde est-elle nulle ? Pour 0 baguette on paie 0 €, mais pour 0 séance de sport on paie 10 € d'inscription."
+  - "Faire construire un tableau à partir d'un ticket de caisse réel (nombre d'articles identiques, prix payé) : l'élève calcule les quotients et constate qu'ils sont tous égaux au prix d'un article."
+questions:
+  - question: "Un jus de fruit coûte 2 € le litre. Le prix est-il proportionnel au nombre de litres ?"
+    reponseAttendue: "Oui : 2 litres coûtent le double de 1 litre, le coefficient est 2 (€ par litre)."
+  - question: "Tableau : nombre de photos 10, 20, 30 ; prix 4 €, 8 €, 12 €. Est-ce de la proportionnalité ?"
+    reponseAttendue: "Oui : $\\frac{4}{10} = \\frac{8}{20} = \\frac{12}{30} = 0{,}4$."
+  - question: "Un taxi facture 3 € de prise en charge puis 2 € par kilomètre. Le prix est-il proportionnel à la distance ?"
+    reponseAttendue: "Non : pour 0 km on paie déjà 3 €, et 2 km ne coûtent pas le double de 1 km (7 € contre 5 €)."
+  - question: "Un seul quotient d'un tableau est différent des autres. Que peut-on conclure ?"
+    reponseAttendue: "Le tableau n'est pas un tableau de proportionnalité."
+  - question: "Les points d'un graphique sont alignés mais la droite ne passe pas par l'origine du repère. Est-ce de la proportionnalité ?"
+    reponseAttendue: "Non : pour la valeur 0 de la première grandeur, la seconde n'est pas 0."
+vocabulaire:
+  - terme: "grandeurs proportionnelles"
+    definition: "Deux grandeurs dont les valeurs se correspondent en multipliant toujours par le même nombre."
+  - terme: "coefficient de proportionnalité"
+    definition: "Le nombre par lequel on multiplie les valeurs de la première grandeur pour obtenir celles de la seconde."
+  - terme: "linéarité"
+    definition: "Propriété de la proportionnalité : si on multiplie une valeur par un nombre, l'autre est multipliée par ce même nombre ; la somme de deux valeurs correspond à la somme des deux autres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement proportionnalite-situations (strictement verifie) : situations de prix, recettes, forfaits, distance (taxi), grandeurs geometriques traitees dans exemples et questions ; l'echelle n'apparait que dans attendus (mineur). Rattachement proportionnalite-reconnaitre : tableau (quotients, linearite) et graphique (points alignes avec l'origine : attendus, comprendre, question 5) couverts dans le coeur."
+      - "Calculs recalcules (200/4x6=300 ; quotients 2,5 ; 12 et 7 ; perimetre 4,8,12 ; 0,4) : justes. Contre-exemples reellement faux."
+      - "Mineur : prerequis maths/proportionnalite-6e n'existe pas (les fiches existantes sont proportionnalite-definition-6e et proportionnalite-resoudre-6e) : a corriger."
+      - "Mineur : la piste expliquer 2 (valeur zero) repete la derniere phrase de comprendre."
+  majLe: 2026-11-28

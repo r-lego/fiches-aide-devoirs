@@ -1,0 +1,78 @@
+id: maths/decimaux-addition-soustraction-6e
+titre: "Additionner et soustraire des nombres décimaux"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.decimaux-addition-soustraction
+prerequis: [maths/numeration-rang-unites-6e, maths/decimaux-comparer-ordonner-6e]
+voirAussi: [maths/decimaux-multiplication-6e, maths/decimaux-multiplication-problemes-6e]
+dureeLecture: 4
+enBref: >
+  Pour additionner ou soustraire des décimaux en posant l'opération, on aligne les virgules :
+  unités sous unités, dixièmes sous dixièmes, centièmes sous centièmes. On complète par des
+  zéros les places vides, puis on calcule comme avec des entiers en gardant la virgule alignée.
+programme:
+  attendus:
+    - "Additionner et soustraire des nombres décimaux, en posant l'opération ou mentalement quand les nombres sont simples."
+    - "Placer correctement la virgule du résultat, en alignant les rangs."
+    - "Vérifier un résultat par un calcul approché (ordre de grandeur) ou par l'opération inverse."
+  horsProgramme:
+    - "Les nombres relatifs : on ne soustrait que lorsque le résultat est positif."
+comprendre: |
+  Additionner ou soustraire, c'est regrouper ou retirer des quantités de même nature : des unités avec des unités, des dixièmes avec des dixièmes, des centièmes avec des centièmes. Dans une opération posée, on aligne donc les virgules l'une sous l'autre : chaque colonne correspond à un rang.
+  Quand un nombre a moins de chiffres après la virgule, on complète par des zéros, qui ne changent pas sa valeur : 12,5 = 12,50. Cela évite d'oublier une colonne, notamment en soustraction.
+  On calcule ensuite comme pour les entiers, de la droite vers la gauche, avec les retenues. La virgule du résultat est placée dans la même colonne que celle des nombres. Pour soustraire un entier, on écrit l'entier avec une virgule et des zéros (7 = 7,00).
+  Avant de se lancer, on estime le résultat : 12,5 + 3,78 doit être proche de 12 + 4 = 16. Si l'on trouve 5,03 ou 150,3, la virgule est mal placée.
+methode:
+  etapes:
+    - "Estimer le résultat avec des nombres arrondis (ordre de grandeur)."
+    - "Écrire les nombres l'un sous l'autre, virgules alignées, et compléter par des zéros les rangs vides."
+    - "Calculer colonne par colonne, de la droite vers la gauche, avec les retenues."
+    - "Placer la virgule du résultat dans la colonne des virgules, puis vérifier avec l'estimation."
+  redaction: "On pose l'opération avec les virgules alignées et on conclut par une phrase : « $12{,}5 + 3{,}78 = 16{,}28$ »."
+exemples:
+  - enonce: "Calculer $12{,}5 + 3{,}78$."
+    solution: "On écrit 12,50 + 3,78 : $12{,}50 + 3{,}78 = 16{,}28$."
+    commentaire: "Estimation : 12 + 4 = 16, le résultat 16,28 est cohérent."
+  - enonce: "Calculer $45{,}2 - 8{,}76$."
+    solution: "On écrit 45,20 − 8,76 : $45{,}20 - 8{,}76 = 36{,}44$."
+    commentaire: "Estimation : 45 − 9 = 36. On vérifie aussi : 36,44 + 8,76 = 45,20."
+  - enonce: "Calculer $7 - 2{,}35$."
+    solution: "On écrit 7,00 − 2,35 : $7{,}00 - 2{,}35 = 4{,}65$."
+  - enonce: "Un pain coûte 1,35 € et un jus 2,90 €. On paie avec un billet de 5 €. Combien le commerçant rend-il ?"
+    solution: "Prix total : $1{,}35 + 2{,}90 = 4{,}25$ €. Monnaie rendue : $5 - 4{,}25 = 0{,}75$ €."
+contreExemples:
+  - enonce: "$6{,}4 + 2{,}35 = 2{,}99$"
+    pourquoiFaux: "Les nombres ont été alignés à droite (64 sous 35) et non selon la virgule. Le résultat 2,99 est plus petit que 6,4 alors qu'on a ajouté un nombre : c'est impossible. Bonne réponse : $6{,}40 + 2{,}35 = 8{,}75$."
+  - enonce: "$5 - 2{,}3 = 3{,}3$"
+    pourquoiFaux: "On a calculé 5 − 2 = 3 et recopié « ,3 ». En fait $5{,}0 - 2{,}3 = 2{,}7$. On peut vérifier : 2,7 + 2,3 = 5."
+erreursFrequentes:
+  - erreur: "Aligner les chiffres à droite sans tenir compte de la virgule."
+    cause: "Avec les entiers, on aligne toujours à droite ; l'élève garde ce réflexe."
+    commentAider: "Demander de colorier la virgule dans chaque nombre et de la placer exactement dans la même colonne ; compléter avec des zéros pour que chaque nombre ait le même nombre de décimales."
+  - erreur: "Soustraire sans compléter l'entier par des zéros (écrire 7 − 2,35 = 5,35)."
+    cause: "L'élève oublie que l'entier a aussi des dixièmes et des centièmes (7 = 7,00) et qu'il faut « emprunter » à la colonne de gauche."
+    commentAider: "Écrire 7,00 et faire dire à voix haute : « 7 unités, c'est 700 centièmes. »"
+expliquer:
+  - "Utiliser l'argent : 12,50 € + 3,78 €, c'est 12 € et 50 c plus 3 € et 78 c. On additionne euros avec euros et centimes avec centimes. Cela montre pourquoi les virgules sont alignées."
+  - "Convertir en entiers si besoin : 12,50 + 3,78 revient à 1 250 centièmes + 378 centièmes = 1 628 centièmes, soit 16,28. L'élève voit que la virgule suit le rang."
+  - "Faire estimer avant de calculer : « Plutôt 5, 16 ou 160 ? » Le réflexe d'ordre de grandeur évite beaucoup d'erreurs de virgule."
+questions:
+  - question: "Calculer 3,6 + 2,45."
+    reponseAttendue: "6,05."
+  - question: "Calculer 10 − 4,7."
+    reponseAttendue: "5,3."
+  - question: "Calculer 12,3 − 0,45."
+    reponseAttendue: "11,85."
+  - question: "Pourquoi écrit-on 2,5 sous la forme 2,50 dans une soustraction posée ?"
+    reponseAttendue: "Pour que les centièmes aient chacun leur colonne : 2,50 vaut 2,5 mais on évite d'oublier une colonne."
+vocabulaire:
+  - terme: "somme"
+    definition: "Le résultat d'une addition."
+  - terme: "différence"
+    definition: "Le résultat d'une soustraction."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

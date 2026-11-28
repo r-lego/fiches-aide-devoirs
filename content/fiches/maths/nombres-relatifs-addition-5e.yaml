@@ -1,0 +1,89 @@
+id: maths/nombres-relatifs-addition-5e
+titre: "Additionner des nombres relatifs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-addition-deux
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-addition-plusieurs
+prerequis: [maths/relatifs-droite-graduee-comparaison-5e]
+voirAussi: [maths/nombres-relatifs-soustraction-5e, maths/relatifs-parentheses-ecriture-5e]
+dureeLecture: 5
+enBref: >
+  Deux relatifs de même signe : on additionne leurs valeurs sans signe et on garde le signe. Deux
+  relatifs de signes contraires : on soustrait la plus petite valeur sans signe à la plus grande et on garde
+  le signe de la plus grande. Avec plusieurs nombres, on peut regrouper les positifs et les négatifs.
+programme:
+  attendus:
+    - "Additionner deux nombres décimaux relatifs."
+    - "Additionner plusieurs nombres décimaux relatifs, en regroupant astucieusement (positifs entre eux, négatifs entre eux, opposés qui s'annulent)."
+    - "Justifier un résultat par un déplacement sur une droite graduée ou par une situation (température, solde)."
+  horsProgramme:
+    - "La multiplication et la division de relatifs : elles sont étudiées en 4e."
+    - "L'addition de relatifs en écriture fractionnaire : on reste sur des décimaux."
+comprendre: |
+  Additionner, c'est composer deux déplacements sur la droite graduée. On part du premier nombre, puis on avance de la
+  valeur du second si elle est positive, on recule si elle est négative. Ou, en termes d'argent : $+5$ est un gain
+  de 5 €, $-3$ une perte de 3 €, et la somme donne le bilan.
+  Deux **signes identiques** : les gains s'ajoutent ($+3$ et $+5$ font $+8$) ou les pertes s'ajoutent ($-3$ et $-5$ font
+  $-8$). On additionne les valeurs sans signe et on garde le signe commun.
+  Deux **signes contraires** : gains et pertes se compensent. $(-7) + (+4)$ : on perd 7, on gagne 4, il reste une perte
+  de 3, donc $-3$. On soustrait la petite valeur sans signe à la grande (7 − 4 = 3) et on garde le signe de la plus grande
+  (le 7 était négatif). Deux nombres opposés donnent 0.
+  Avec plusieurs nombres, l'ordre n'a pas d'importance : on regroupe les positifs, on regroupe les négatifs, puis on
+  conclut avec la règle précédente.
+methode:
+  etapes:
+    - "Regarder les signes des deux nombres : identiques ou contraires ?"
+    - "Signes identiques : additionner les valeurs sans signe et garder le signe commun."
+    - "Signes contraires : soustraire la plus petite valeur sans signe de la plus grande, et garder le signe du nombre dont la valeur sans signe est la plus grande."
+    - "Avec plusieurs nombres : regrouper les positifs entre eux et les négatifs entre eux (ou repérer des opposés), calculer chaque groupe, puis additionner les deux résultats."
+    - "Contrôler sur la droite graduée ou avec une situation de gain et de perte."
+  redaction: "Sur la copie : $(-7) + (+4) = -3$, car 7 − 4 = 3 et le nombre qui a la plus grande valeur sans signe est négatif."
+exemples:
+  - enonce: "Calculer $(+3) + (+5)$ et $(-3) + (-5)$."
+    solution: "$(+3) + (+5) = +8$. $(-3) + (-5) = -8$."
+    commentaire: "Même signe : 3 + 5 = 8, et on garde le signe commun."
+  - enonce: "Calculer $(-7) + (+4)$ et $(+2{,}5) + (-6)$."
+    solution: "$(-7) + (+4) = -3$. $(+2{,}5) + (-6) = -3{,}5$."
+    commentaire: "Signes contraires : 7 − 4 = 3 puis 6 − 2,5 = 3,5. Dans les deux cas, la plus grande valeur sans signe est celle du nombre négatif."
+  - enonce: "Calculer $(-4{,}5) + (+4{,}5)$ et $(-1{,}2) + (-0{,}8)$."
+    solution: "$(-4{,}5) + (+4{,}5) = 0$ (nombres opposés). $(-1{,}2) + (-0{,}8) = -2$."
+    commentaire: null
+  - enonce: "Calculer $(+5) + (-8) + (+3) + (-6)$."
+    solution: "Positifs : $5 + 3 = 8$. Négatifs : $(-8) + (-6) = -14$. Somme : $8 + (-14) = -6$."
+    commentaire: "On regroupe les positifs et les négatifs avant de conclure."
+contreExemples:
+  - enonce: "« $(-3) + (+5) = -8$ »"
+    pourquoiFaux: "On a additionné 3 et 5 sans tenir compte des signes contraires. Une perte de 3 et un gain de 5 donnent un gain de 2 : $(-3) + (+5) = +2$."
+  - enonce: "« $(-4) + (-6) = +10$ »"
+    pourquoiFaux: "Deux pertes ne font pas un gain. $(-4) + (-6) = -10$ : on ajoute 4 et 6 et on garde le signe commun."
+erreursFrequentes:
+  - erreur: "Garder le signe du premier nombre (écrire $(-2) + (+7) = -5$)."
+    cause: "L'élève applique une règle partielle : « on garde le signe » sans voir lequel."
+    commentAider: "Demander : « Qui l'emporte, la perte de 2 ou le gain de 7 ? » La somme prend le signe de celui qui l'emporte."
+  - erreur: "Additionner les valeurs sans signe quand les signes sont contraires."
+    cause: "L'élève oublie que gain et perte se compensent."
+    commentAider: "Faire placer le calcul sur une droite graduée : on part de $-2$ et on avance de 7."
+expliquer:
+  - "Utiliser des jetons de deux couleurs : un jeton rouge vaut $-1$, un jeton bleu vaut $+1$. Un jeton rouge et un jeton bleu s'annulent. $(-7) + (+4)$ : sur 7 rouges et 4 bleus, 4 paires s'annulent et il reste 3 rouges, soit $-3$."
+  - "Dessiner la droite graduée et faire avancer ou reculer un pion : on part du premier nombre, on avance pour un positif, on recule pour un négatif."
+  - "Parler d'ascenseur (étages négatifs sous le rez-de-chaussée) : on est à l'étage $-2$ et on monte de 7 étages, à quel étage arrive-t-on ?"
+questions:
+  - question: "Combien font $(-6) + (-9)$ ?"
+    reponseAttendue: "$-15$ : mêmes signes, on additionne 6 et 9 et on garde le signe moins."
+  - question: "Combien font $(+8) + (-3)$ ?"
+    reponseAttendue: "$+5$ : on fait 8 − 3 = 5 et on garde le signe de 8, le nombre qui a la plus grande valeur sans signe."
+  - question: "Combien font $(-3{,}5) + (+1{,}5)$ ?"
+    reponseAttendue: "$-2$ : 3,5 − 1,5 = 2 et le signe est celui de $-3{,}5$."
+  - question: "Combien font $(-4) + (+6) + (-3) + (+1)$ ?"
+    reponseAttendue: "Positifs : 6 + 1 = 7. Négatifs : $(-4) + (-3) = -7$. Somme : $7 + (-7) = 0$."
+vocabulaire:
+  - terme: "somme"
+    definition: "Résultat d'une addition."
+  - terme: "valeur sans signe"
+    definition: "Nombre sans son signe, qui donne la distance à zéro (on parle aussi de valeur absolue)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

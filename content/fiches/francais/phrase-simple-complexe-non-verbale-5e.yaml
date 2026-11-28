@@ -1,0 +1,94 @@
+id: francais/phrase-simple-complexe-non-verbale-5e
+titre: "Phrase simple, phrase complexe, phrase non verbale"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.phrase-simple-complexe-non-verbale
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e]
+voirAussi: [francais/relations-entre-propositions-5e, francais/juxtaposition-coordination-5e]
+dureeLecture: 4
+enBref: >
+  Pour distinguer les phrases, on compte les verbes conjugués. Un seul verbe conjugué : phrase simple.
+  Plusieurs verbes conjugués : phrase complexe (elle contient plusieurs propositions). Aucun verbe conjugué :
+  phrase non verbale, comme un titre ou « Quelle belle journée ! ». La longueur de la phrase n'a rien à voir.
+programme:
+  attendus:
+    - "Repérer les verbes conjugués d'une phrase et en déduire s'il s'agit d'une phrase simple, complexe ou non verbale."
+    - "Expliquer la différence : une proposition = un verbe conjugué ; une phrase simple en contient une, une phrase complexe plusieurs."
+    - "Savoir qu'un infinitif ou un participe ne compte pas comme verbe conjugué."
+    - "Reconnaitre les emplois courants de la phrase non verbale (titres, panneaux, exclamations, réponses brèves)."
+  horsProgramme:
+    - "Le classement détaillé des propositions subordonnées (relative, conjonctive, etc.) : à ne pas exiger sur cette fiche."
+    - "L'analyse des relations logiques entre propositions : elle fait l'objet d'une autre fiche."
+comprendre: |
+  Une **proposition**, c'est un groupe de mots organisé autour d'**un verbe conjugué**. Pour classer une phrase, on compte donc ses
+  verbes conjugués.
+  La phrase **simple** a une seule proposition : « Le chien **dort** sur le canapé. » Elle peut être longue ou courte, elle a un seul
+  verbe conjugué. « Elle **veut** partir demain » est aussi simple : « partir » est un infinitif, il ne se conjugue pas.
+  La phrase **complexe** a plusieurs propositions, donc plusieurs verbes conjugués : « Le chien **dort** et le chat **joue**. »
+  Les propositions peuvent être juxtaposées, coordonnées ou subordonnées (« Je **pense** que tu **as** raison. »).
+  La phrase **non verbale** n'a pas de verbe conjugué. Elle est parfaitement correcte et très courante : un titre
+  (« Grève des transports »), une exclamation (« Quelle belle journée ! »), un panneau (« Sortie de secours »), une réponse
+  (« Demain, peut-être. »).
+  Pour reconnaitre un verbe conjugué, on essaie de changer le temps ou la personne : seul le verbe conjugué change (« dort » devient
+  « dormait » ou « dorment »).
+methode:
+  etapes:
+    - "Chercher les verbes : mots qui changent quand on change le temps (« hier ») ou la personne (« nous »)."
+    - "Écarter les infinitifs et les participes : ce ne sont pas des verbes conjugués."
+    - "Compter les verbes conjugués : aucun = phrase non verbale ; un = phrase simple ; deux ou plus = phrase complexe."
+    - "Pour une phrase complexe, entourer chaque verbe conjugué : chacun est le centre d'une proposition."
+  redaction: "Sur la copie : « Cette phrase comporte deux verbes conjugués, « dort » et « joue » : c'est une phrase complexe. »"
+exemples:
+  - enonce: "Phrase simple, complexe ou non verbale : « Le chien **dort** sur le canapé. »"
+    solution: "Phrase simple : un seul verbe conjugué, « dort »."
+  - enonce: "Phrase simple, complexe ou non verbale : « Elle **veut** partir demain. »"
+    solution: "Phrase simple : un seul verbe conjugué, « veut ». « Partir » est un infinitif."
+    commentaire: "Piège classique : deux verbes visibles, mais un seul est conjugué."
+  - enonce: "Phrase simple, complexe ou non verbale : « Le chien **dort** et le chat **joue**. »"
+    solution: "Phrase complexe : deux verbes conjugués, « dort » et « joue ». Les deux propositions sont reliées par « et »."
+  - enonce: "Phrase simple, complexe ou non verbale : « Quelle belle journée ! »"
+    solution: "Phrase non verbale : aucun verbe conjugué."
+    commentaire: "Une phrase non verbale n'est pas une erreur : elle est correcte, même si elle ne contient pas de verbe."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Elle veut partir demain. » est une phrase complexe parce qu'elle contient deux verbes."
+    pourquoiFaux: "Un seul des deux verbes est conjugué. « Partir » est à l'infinitif : on compte une seule proposition, donc une phrase simple."
+  - enonce: "(Affirmation fausse) « Quelle belle journée ! » est incorrecte car elle n'a pas de verbe."
+    pourquoiFaux: "La phrase non verbale est une construction courante et correcte, avec une majuscule et une ponctuation finale. Elle n'a simplement pas de verbe conjugué."
+erreursFrequentes:
+  - erreur: "Penser qu'une phrase longue est forcément une phrase complexe."
+    cause: "L'élève associe « complexe » à « longue » plutôt qu'au nombre de verbes conjugués."
+    commentAider: "Donner une phrase longue à un seul verbe (« Hier soir, après le repas, mon grand frère a rangé toute la cuisine. ») et faire compter les verbes."
+  - erreur: "Compter un infinitif comme verbe conjugué."
+    cause: "L'élève repère un mot « d'action » sans vérifier s'il est conjugué."
+    commentAider: "Faire changer le sujet ou le temps : « nous voulons partir » : « partir » ne bouge pas, donc il n'est pas conjugué."
+  - erreur: "Corriger une phrase non verbale en y ajoutant un verbe."
+    cause: "L'élève croit qu'une phrase doit forcément avoir un verbe."
+    commentAider: "Montrer des exemples de la vie courante (titres de journaux, panneaux) et expliquer qu'ils sont écrits ainsi volontairement."
+expliquer:
+  - "Utiliser l'image du compte des moteurs : chaque verbe conjugué est un moteur qui fait avancer une proposition. Un moteur, phrase simple. Plusieurs moteurs, phrase complexe. Pas de moteur, phrase non verbale. L'infinitif est comme une roue de secours : il ne fait pas avancer seul."
+  - "Faire écrire un titre de journal (« Victoire des Bleus ») puis le transformer en phrase verbale (« Les Bleus ont gagné »). L'élève voit que la phrase non verbale dit l'essentiel en peu de mots."
+  - "Faire changer le temps de la phrase : seuls les verbes conjugués se modifient. C'est un test sûr pour les repérer et les compter."
+questions:
+  - question: "Combien y a-t-il de verbes conjugués dans « Nous avons mangé puis nous sommes sortis. » ? Quelle est la nature de la phrase ?"
+    reponseAttendue: "Deux (« avons mangé » et « sommes sortis ») : phrase complexe."
+  - question: "« Je préfère rester ici. » : phrase simple ou complexe ? Pourquoi ?"
+    reponseAttendue: "Phrase simple : un seul verbe conjugué, « préfère ». « Rester » est à l'infinitif."
+  - question: "« Attention, travaux ! » : de quelle sorte de phrase s'agit-il ?"
+    reponseAttendue: "Une phrase non verbale : il n'y a pas de verbe conjugué."
+  - question: "Pourquoi une phrase très longue peut-elle être simple ?"
+    reponseAttendue: "Parce qu'elle n'a qu'un seul verbe conjugué : la longueur vient de groupes de mots ajoutés, pas de verbes supplémentaires."
+vocabulaire:
+  - terme: "proposition"
+    definition: "Groupe de mots organisé autour d'un verbe conjugué."
+  - terme: "verbe conjugué"
+    definition: "Verbe dont la forme change avec la personne et le temps, par exemple « dort », « dormait »."
+  - terme: "phrase non verbale"
+    definition: "Phrase sans verbe conjugué, comme un titre ou une exclamation."
+pourAllerPlusLoin: |
+  On peut montrer que les propositions d'une phrase complexe n'ont pas toutes le même statut : l'une peut dépendre d'une autre
+  (« Je pense que tu as raison »). C'est le sujet de la fiche sur les relations entre les propositions ; ce n'est pas à exiger ici.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,90 @@
+id: maths/puissances-valeur-numerique-5e
+titre: "Calculer avec des puissances : expressions numériques et littérales"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.puissances-valeur-numerique
+  - college-c4-2026.maths.5e.nombres-calcul.puissances-expression-litterale
+prerequis: [maths/puissances-carre-cube-5e, maths/priorites-operatoires-5e]
+voirAussi: [maths/substitution-egalite-5e]
+dureeLecture: 4
+enBref: >
+  Dans un calcul, la puissance se calcule avant les multiplications, les additions et les soustractions,
+  sauf si des parenthèses l'imposent : 3 + 2² = 3 + 4 = 7, alors que (3 + 2)² = 25. Pour une expression
+  littérale, on remplace la lettre par sa valeur, puis on calcule dans cet ordre.
+programme:
+  attendus:
+    - "Calculer la valeur numérique d'expressions contenant des puissances simples (carré, cube), des additions, des soustractions et des produits."
+    - "Calculer la valeur d'une expression littérale contenant une puissance simple en remplaçant la lettre par un nombre."
+    - "Respecter l'ordre : parenthèses, puissances, multiplications et divisions, additions et soustractions."
+  horsProgramme:
+    - "Les identités remarquables comme $(a + b)^2$ : elles sont étudiées en 3e."
+    - "Les valeurs négatives dans les expressions avec puissances : elles font l'objet de règles étudiées plus tard."
+comprendre: |
+  Une puissance est une multiplication répétée : $2^3 = 2 \times 2 \times 2$. Elle « colle » son nombre et son exposant,
+  comme une multiplication colle ses facteurs : on la calcule donc **avant** les autres opérations. L'ordre complet est :
+  parenthèses, puis puissances, puis multiplications et divisions, puis additions et soustractions.
+  Dans $3 + 2^2$, on calcule $2^2 = 4$ avant d'additionner : le résultat est 7. Dans $(3 + 2)^2$, la parenthèse passe
+  en premier : $5^2 = 25$. Dans $5 \times 3^2$, la puissance passe avant la multiplication : $5 \times 9 = 45$ (et non
+  $15^2$).
+  Avec une lettre, on remplace d'abord la lettre par sa valeur, en gardant toutes les opérations, puis on calcule.
+  Pour $x^2 + 1$ avec $x = 3$, on écrit $3^2 + 1 = 9 + 1 = 10$. Pour $2x^2$, il faut penser au signe $\times$ sous-entendu :
+  $2x^2 = 2 \times x^2$, donc avec $x = 4$ : $2 \times 16 = 32$, et non $8^2 = 64$.
+methode:
+  etapes:
+    - "Si l'expression contient une lettre, la remplacer par sa valeur en écrivant les opérations manquantes (signes $\\times$) et des parenthèses autour de la valeur si besoin."
+    - "Calculer d'abord ce qui est entre parenthèses."
+    - "Calculer ensuite les puissances."
+    - "Effectuer les multiplications et divisions, puis les additions et soustractions, de gauche à droite."
+    - "Écrire une ligne par étape, puis le résultat."
+  redaction: "Sur la copie : pour $x = 4$, $2x^2 = 2 \\times 4^2 = 2 \\times 16 = 32$."
+exemples:
+  - enonce: "Calculer $3 + 2^2$ et $(3 + 2)^2$."
+    solution: "$3 + 2^2 = 3 + 4 = 7$. $(3 + 2)^2 = 5^2 = 25$."
+    commentaire: "Les parenthèses changent le résultat."
+  - enonce: "Calculer $5 \\times 3^2$ et $20 - 2^3$."
+    solution: "$5 \\times 3^2 = 5 \\times 9 = 45$. $20 - 2^3 = 20 - 8 = 12$."
+    commentaire: null
+  - enonce: "Calculer $4^2 + 3 \\times 2^2$."
+    solution: "$4^2 + 3 \\times 2^2 = 16 + 3 \\times 4 = 16 + 12 = 28$."
+    commentaire: "Deux puissances d'abord, puis la multiplication, enfin l'addition."
+  - enonce: "Calculer $x^2 + 1$ pour $x = 3$, puis $2x^2$ et $(2x)^2$ pour $x = 4$."
+    solution: "$x^2 + 1 = 3^2 + 1 = 9 + 1 = 10$. $2x^2 = 2 \\times 4^2 = 2 \\times 16 = 32$. $(2x)^2 = (2 \\times 4)^2 = 8^2 = 64$."
+    commentaire: "$2x^2$ et $(2x)^2$ sont deux expressions différentes."
+contreExemples:
+  - enonce: "« $2 \\times 3^2 = 6^2 = 36$ »"
+    pourquoiFaux: "La puissance est prioritaire : $3^2 = 9$ d'abord, puis $2 \\times 9 = 18$. On ne peut pas multiplier le 2 par le 3 avant de passer au carré."
+  - enonce: "« $(3 + 2)^2 = 3^2 + 2^2 = 13$ »"
+    pourquoiFaux: "$(3 + 2)^2 = 5^2 = 25$, car le carré s'applique à la somme calculée. On peut vérifier : $5 \\times 5 = 25$, et non 13."
+erreursFrequentes:
+  - erreur: "Calculer de gauche à droite sans respecter la priorité de la puissance ($3 + 2^2 = 5^2 = 25$)."
+    cause: "L'élève lit la somme $3 + 2$ comme un bloc, alors que l'exposant ne concerne que le 2."
+    commentAider: "Souligner la puissance et la calculer en premier : $2^2 = 4$, puis $3 + 4 = 7$."
+  - erreur: "Dans $2x^2$ avec $x = 4$, calculer $(2 \\times 4)^2$."
+    cause: "L'élève remplace $x$ par 4 et « colle » le 2 devant, comme dans « 24 »."
+    commentAider: "Faire écrire le signe $\\times$ caché : $2 \\times x^2$, puis $2 \\times 4^2$."
+expliquer:
+  - "Raconter le calcul : « Le petit nombre en haut ne concerne que le nombre juste à côté. » Pour $3 + 2^2$, le « petit 2 » ne s'applique qu'au 2."
+  - "Pour une expression littérale, remplacer la lettre par des parenthèses vides, puis y écrire la valeur : $\\dots^2 + 1$ avec 3 dedans. Cela évite d'oublier un signe."
+  - "Faire vérifier le résultat par un ordre de grandeur : $5 \\times 3^2$ est proche de $5 \\times 10 = 50$, donc 45 est plausible, alors que $15^2 = 225$ ne l'est pas."
+questions:
+  - question: "Combien font $2 + 3^2$ et $(2 + 3)^2$ ?"
+    reponseAttendue: "$2 + 9 = 11$ et $5^2 = 25$."
+  - question: "Combien font $4 \\times 5^2$ ?"
+    reponseAttendue: "$4 \\times 25 = 100$."
+  - question: "Combien font $10 - 2^2$ ?"
+    reponseAttendue: "$10 - 4 = 6$."
+  - question: "Calculer $x^2 - 4$ pour $x = 5$."
+    reponseAttendue: "$5^2 - 4 = 25 - 4 = 21$."
+  - question: "Calculer $2x^2 + 1$ pour $x = 3$."
+    reponseAttendue: "$2 \\times 3^2 + 1 = 2 \\times 9 + 1 = 18 + 1 = 19$."
+vocabulaire:
+  - terme: "valeur numérique"
+    definition: "Résultat obtenu quand on remplace la lettre d'une expression par un nombre et qu'on calcule."
+  - terme: "expression littérale"
+    definition: "Expression qui contient une ou plusieurs lettres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

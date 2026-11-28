@@ -1,0 +1,83 @@
+id: maths/proportionnalite-definition-6e
+titre: "La proportionnalité : définition et reconnaissance"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.proportionnalite.proportionnalite-definition
+  - college-c3-2025.maths.6e.proportionnalite.proportionnalite-reconnaitre
+prerequis: [maths/relations-multiplicatives-6e]
+voirAussi: [maths/proportionnalite-resoudre-6e, maths/echelles-6e]
+dureeLecture: 5
+enBref: >
+  Deux grandeurs sont proportionnelles quand, si l'une est multipliée par un nombre, l'autre est multipliée par le
+  même nombre : 2 fois plus d'un côté, 2 fois plus de l'autre. Beaucoup de situations de la vie courante (prix au kilo,
+  recettes) relèvent de ce modèle, mais pas toutes.
+programme:
+  attendus:
+    - "Connaître la définition de la proportionnalité entre deux grandeurs et la relier à des expressions de la vie courante (prix au kilo, « deux fois plus… deux fois plus »)."
+    - "Identifier si une situation relève du modèle de la proportionnalité."
+  horsProgramme:
+    - "Les procédures de calcul (linéarité, retour à l'unité) et les tableaux sont traités dans la fiche suivante."
+    - "Les fonctions linéaires et la représentation graphique ne sont pas à ce niveau."
+comprendre: |
+  Au marché, un kilo de pommes coûte 2 €. Deux kilos coûtent 4 €, trois kilos 6 €, dix kilos 20 € : quand la quantité
+  est multipliée par 2, 3, 10, le prix l'est aussi. Le prix est **proportionnel** à la masse. C'est la définition à
+  retenir : **deux grandeurs sont proportionnelles lorsque, si on multiplie l'une par un nombre, on multiplie l'autre par
+  le même nombre**. Dans le langage courant, on dit « deux fois plus de farine, deux fois plus de gâteaux », « au prix de
+  2 € le kilo ».
+  Mais toutes les situations ne sont pas proportionnelles. L'âge et la taille d'un enfant augmentent ensemble, sans que
+  le double de l'âge donne le double de la taille. Un tarif avec abonnement (5 € par mois + 2 € par entrée) n'est pas
+  proportionnel : le prix pour 0 entrée n'est pas 0.
+  Pour **reconnaître** : on teste. Pour savoir si deux grandeurs sont proportionnelles, on vérifie qu'en doublant (ou
+  triplant…) l'une, l'autre double (triple…) aussi. Si on trouve un seul cas où ça ne marche pas, la situation n'est pas
+  proportionnelle. Un autre repère : dans une situation de proportionnalité, quand une grandeur vaut 0, l'autre aussi.
+methode:
+  etapes:
+    - "Repérer les deux grandeurs en jeu (prix et masse, durée et distance…)."
+    - "Se demander : si l'une double (ou triple), est-ce que l'autre double (ou triple) ?"
+    - "Tester avec les valeurs de l'énoncé : multiplier une grandeur par un nombre, vérifier que l'autre est multipliée par le même nombre."
+    - "Conclure : si c'est vrai à chaque test, la situation relève de la proportionnalité ; un seul cas faux suffit à conclure que non."
+  redaction: "« 3 kg coûtent 6 € ; 6 kg coûtent 12 €. Quand la masse est multipliée par 2, le prix aussi : le prix est proportionnel à la masse. »"
+exemples:
+  - enonce: "3 kg de pommes coûtent 4,50 € et 5 kg coûtent 7,50 €. Le prix est-il proportionnel à la masse ?"
+    solution: "Le prix de 1 kg est 4,50 ÷ 3 = 1,50 € dans le premier cas et 7,50 ÷ 5 = 1,50 € dans le second : le prix au kilo est le même, donc oui, il y a proportionnalité."
+    commentaire: "Un « prix au kilo » constant est le signe de la proportionnalité."
+  - enonce: "Un livreur demande 5 € de frais fixes et 2 € par kilo. 1 kg coûte donc 7 € et 2 kg 9 €. Le prix est-il proportionnel à la masse ?"
+    solution: "Non : la masse a doublé (1 kg à 2 kg), mais le prix n'a pas doublé (7 € à 9 €, et non 14 €)."
+  - enonce: "Un enfant mesure 1,00 m à 4 ans et 1,40 m à 12 ans. La taille est-elle proportionnelle à l'âge ?"
+    solution: "Non : l'âge est triplé (4 ans à 12 ans), mais la taille n'est pas triplée (1,00 m à 1,40 m, et non 3 m)."
+contreExemples:
+  - enonce: "« Quand l'âge augmente, la taille augmente, donc la taille est proportionnelle à l'âge. »"
+    pourquoiFaux: "Deux grandeurs peuvent augmenter ensemble sans être proportionnelles. Il faut que le double de l'une donne le double de l'autre."
+  - enonce: "« 2 cahiers coûtent 3 €, 4 cahiers coûtent 6 €, 5 cahiers coûtent 8 € : c'est proportionnel. »"
+    pourquoiFaux: "Pour 5 cahiers, on attendrait 7,50 € (1,50 € par cahier). Le prix de 5 cahiers (8 €) casse la proportionnalité."
+erreursFrequentes:
+  - erreur: "Penser que toute situation où « plus ça augmente, plus ça augmente » est proportionnelle."
+    cause: "L'élève confond « varier dans le même sens » et « varier dans le même rapport »."
+    commentAider: "Proposer un test systématique : « Si je double une quantité, est-ce que l'autre double exactement ? »"
+  - erreur: "Conclure à la proportionnalité après un seul test réussi."
+    cause: "L'élève trouve un exemple qui marche et en déduit que ce sera toujours vrai."
+    commentAider: "Faire tester au moins deux ou trois cas différents (doubler, tripler)."
+expliquer:
+  - "Utiliser le prix au kilo : si 1 kg coûte 2 €, alors 2 kg coûtent 2 fois plus, 10 kg dix fois plus."
+  - "Utiliser une recette : pour deux fois plus de personnes, il faut deux fois plus de farine, d'œufs, de sucre."
+  - "Comparer avec un contre-exemple concret (taille et âge, âge de deux frères) pour que l'élève voie que ce n'est pas toujours proportionnel."
+questions:
+  - question: "Comment sait-on que deux grandeurs sont proportionnelles ?"
+    reponseAttendue: "Quand on multiplie l'une par un nombre, l'autre est multipliée par le même nombre."
+  - question: "Le prix de 4 baguettes est de 5 €. Le prix de 8 baguettes est-il 10 € ? Pourquoi ?"
+    reponseAttendue: "Oui, si le prix est proportionnel au nombre de baguettes : 8 est le double de 4, donc le prix double (5 × 2 = 10 €)."
+  - question: "L'âge d'une personne et sa masse sont-ils proportionnels ?"
+    reponseAttendue: "Non : à 20 ans, on ne pèse pas le double de ce qu'on pèse à 10 ans."
+  - question: "Un parking coûte 3 € l'entrée plus 1 € par heure. Est-ce proportionnel à la durée ?"
+    reponseAttendue: "Non : à 0 heure, on paie déjà 3 € ; le double de la durée ne donne pas le double du prix."
+vocabulaire:
+  - terme: "grandeurs proportionnelles"
+    definition: "Deux grandeurs telles que multiplier l'une par un nombre multiplie l'autre par le même nombre."
+  - terme: "coefficient de proportionnalité"
+    definition: "Nombre par lequel on multiplie une grandeur pour obtenir l'autre (par exemple 1,5 € par kilo)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

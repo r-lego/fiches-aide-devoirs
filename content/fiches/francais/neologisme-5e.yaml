@@ -1,0 +1,88 @@
+id: francais/neologisme-5e
+titre: "Le néologisme : comment naissent les mots nouveaux (de forme et de sens)"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.neologisme
+prerequis: [francais/composition-prefixes-suffixes-5e]
+voirAussi: [francais/etymologie-5e, francais/polysemie-variations-de-sens-5e]
+dureeLecture: 4
+enBref: >
+  Un néologisme est un mot nouveau ou un mot ancien qui prend un sens nouveau. On en crée par
+  dérivation, par composition, par emprunt à une autre langue ou par changement de sens (« souris »
+  pour l'ordinateur). Comprendre comment ils se forment permet de les deviner et de les employer.
+programme:
+  attendus:
+    - "Comprendre ce qu'est un néologisme et distinguer les néologismes de forme (mot nouveau) et de sens (nouveau sens d'un mot existant)."
+    - "Repérer comment un mot nouveau est formé (préfixe, suffixe, composition, emprunt) pour en déduire le sens."
+  horsProgramme:
+    - "Les débats sur l'académie, la norme et l'acceptation des mots nouveaux : on se limite au fonctionnement."
+    - "Les procédés rares (siglaison, troncation, verlan) en détail : on peut les mentionner sans les exiger."
+comprendre: |
+  Une langue vit : chaque année, de nouveaux mots y entrent parce que le monde change (techniques, usages, modes). Ces
+  mots nouveaux sont des **néologismes**. Il en existe deux grandes familles.
+  Les **néologismes de forme** sont de vrais mots nouveaux, fabriqués à partir de mots ou d'éléments déjà connus :
+  par dérivation (« textoter » : texto + -er), par composition (« covoiturage », « télétravail »), par
+  emprunt à une autre langue (« podcast » vient de l'anglais), ou par fusion de deux mots (« courriel » :
+  courrier + électronique).
+  Les **néologismes de sens** sont des mots anciens qui prennent un sens nouveau : « souris » (l'animal puis l'objet
+  d'ordinateur), « nuage » (dans le ciel, puis en informatique), « toile » (tissu, puis internet).
+  Pour comprendre un néologisme, on le découpe (préfixe, radical, suffixe) et on se sert du contexte. Un néologisme n'est
+  pas une faute : il devient un mot ordinaire quand il s'installe dans l'usage et entre dans les dictionnaires.
+  Inventer un mot pour jouer ou pour exprimer une idée nouvelle est un procédé créatif ; on doit pouvoir l'expliquer.
+methode:
+  etapes:
+    - "Repérer le mot qu'on ne connait pas et qui semble récent ou inventé."
+    - "Le découper : préfixe, radical, suffixe ou deux mots composés ; sinon penser à un emprunt."
+    - "Déduire un sens à partir de ces éléments, puis le tester dans la phrase."
+    - "Se demander s'il s'agit d'un mot nouveau (forme) ou d'un mot ancien avec un sens nouveau (sens)."
+  redaction: null
+exemples:
+  - enonce: "Expliquer « **télétravail** » et dire de quel type de néologisme il s'agit."
+    solution: "télé- (à distance) + travail : travail fait à distance. Néologisme de forme (composition)."
+    commentaire: "Le préfixe télé- se retrouve dans télévision, téléphone."
+  - enonce: "Expliquer « **souris** » dans « Il déplace la souris sur l'écran »."
+    solution: "Néologisme de sens : le mot garde sa forme, mais désigne un objet qui ressemble à la petite bête."
+    commentaire: "On compare avec le sens propre pour comprendre l'image."
+  - enonce: "Expliquer « **courriel** »."
+    solution: "Mot-valise formé de « courrier » et « électronique » : courrier envoyé par ordinateur. Néologisme de forme."
+    commentaire: "Le mot est entré dans le dictionnaire : un néologisme peut devenir un mot courant."
+contreExemples:
+  - enonce: "« Un néologisme est un mot que l'on invente par erreur. »"
+    pourquoiFaux: "Un néologisme est un mot nouveau ou un sens nouveau, créé volontairement ou apparu avec l'usage. Il n'est pas une faute en soi."
+  - enonce: "« « Souris », pour l'ordinateur, est un nouveau mot. »"
+    pourquoiFaux: "« Souris » existait déjà : c'est un mot ancien qui a pris un sens nouveau (néologisme de sens), pas un nouveau mot (néologisme de forme)."
+erreursFrequentes:
+  - erreur: "Croire qu'un néologisme est forcément un mot familier ou incorrect."
+    cause: "L'élève associe « nouveau » à « pas encore accepté »."
+    commentAider: "Montrer des néologismes entrés dans le dictionnaire (courriel, covoiturage) et dire que l'usage les a installés."
+  - erreur: "Ne pas voir le néologisme de sens."
+    cause: "Le mot est connu : l'élève ne pense pas qu'il peut avoir pris un sens nouveau."
+    commentAider: "Demander : « Est-ce que le mot veut dire la même chose ici ? Qu'est-ce qui a changé ? »"
+expliquer:
+  - "Faire fabriquer à l'élève un mot nouveau pour un objet imaginaire (par exemple un mot pour désigner un outil qui range les chaussures) puis l'expliquer à un tiers : il découvre que tout se fait avec des briques connues."
+  - "Faire une liste des mots que les grands-parents n'utilisaient pas dans leur jeunesse (smartphone, selfie, télécharger) pour montrer que le vocabulaire évolue avec le monde."
+  - "Lire un extrait comique qui joue sur des mots inventés : l'élève devine le sens par le contexte et la forme."
+questions:
+  - question: "Qu'est-ce qu'un néologisme ?"
+    reponseAttendue: "Un mot nouveau, ou un mot ancien qui prend un sens nouveau."
+  - question: "« Covoiturage » : comment est-il formé ?"
+    reponseAttendue: "co- (ensemble) + voiturage : se déplacer à plusieurs dans une même voiture. Néologisme de forme (composition)."
+  - question: "« Nuage » en informatique est-il un néologisme de forme ou de sens ?"
+    reponseAttendue: "De sens : le mot existait déjà avec le sens météorologique."
+  - question: "Comment deviner le sens d'un mot nouveau ?"
+    reponseAttendue: "En le découpant (préfixe, radical, suffixe) et en regardant le contexte."
+vocabulaire:
+  - terme: "néologisme"
+    definition: "Mot nouveau ou sens nouveau donné à un mot existant."
+  - terme: "emprunt"
+    definition: "Mot pris à une langue étrangère (podcast, baby-sitter)."
+  - terme: "mot-valise"
+    definition: "Mot formé en fusionnant deux mots (courriel = courrier + électronique)."
+pourAllerPlusLoin: |
+  On peut aussi s'intéresser à la façon dont un néologisme est accepté ou non par les dictionnaires et les académies.
+  Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

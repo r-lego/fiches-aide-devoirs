@@ -1,0 +1,98 @@
+id: francais/voyager-en-poesie-5e
+titre: "Voyager en poésie : « Du monde entier au cœur du monde »"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.culture-litteraire.voyager-en-poesie
+prerequis: []
+voirAussi: [francais/jeux-de-mots-sonorites-5e, francais/lire-reciter-voix-corps-5e]
+dureeLecture: 5
+enBref: >
+  Ce thème invite à lire des poèmes de voyage : horizons réels ou imaginaires, mais aussi voyage au
+  fond de soi, « du monde entier au cœur du monde » selon Blaise Cendrars. L'élève découvre comment les
+  mots, les sons et les images donnent l'impression d'être ailleurs.
+programme:
+  attendus:
+    - "Lire des poèmes qui évoquent le voyage, réel ou imaginaire, et l'exploration de soi."
+    - "Comprendre comment la poésie donne du dépaysement par les mots, les images et les rythmes."
+    - "Lire à voix haute et mémoriser un poème de voyage."
+    - "Écrire un court poème ou un texte de voyage à partir des poèmes lus."
+  horsProgramme:
+    - "L'analyse savante de la versification (alexandrin, hémistiche, types de rimes) : lire à voix haute suffit pour sentir le rythme."
+    - "Une histoire détaillée de la poésie : on situe seulement les poèmes dans leur siècle."
+    - "Exiger la connaissance d'un poème précis : le choix des poèmes revient à l'enseignant."
+comprendre: |
+  Voyager en poésie, c'est partir sans quitter son livre. Un poème peut décrire un voyage vrai (un train qui traverse un
+  pays), un voyage rêvé (une terre lointaine qu'on imagine) ou un voyage intérieur : les pays qu'on découvre en soi, ses
+  émotions, ses souvenirs. L'expression de Blaise Cendrars, « du monde entier au cœur du monde », dit bien que le poète
+  va des lointains jusqu'à l'essentiel.
+  Ce qui fait la poésie, c'est le **dépaysement par les mots** : des noms de lieux qui sonnent, des images inattendues,
+  des rythmes qui imitent la marche, le train ou la vague. Le poème n'explique pas, il fait sentir. Les vers (les lignes
+  du poème) sont souvent regroupés en **strophes**, et les mots peuvent rimer.
+  Pour lire un poème de voyage, on se demande : qui parle ? Où va-t-il ? Voyage-t-il vraiment ou en rêve ? Quels mots
+  nous font voir, entendre, sentir ? On lit à voix haute pour en entendre la musique.
+methode:
+  etapes:
+    - "Lire le poème à voix haute, puis dire ce qu'on a vu, entendu, senti."
+    - "Se demander : qui parle ? Où va-t-il ? Quel voyage est-ce : réel, rêvé, intérieur ?"
+    - "Relever deux ou trois mots ou images qui donnent l'impression du voyage et dire leur effet."
+    - "Rédiger un court paragraphe : j'affirme ce que le poème exprime, je cite un vers, j'explique."
+  redaction: "Modèle : « Dans ce poème, le poète évoque un voyage … Il écrit : « … ». Cette image montre que … » Pour écrire : choisir un lieu (réel ou rêvé), trois sensations (ce que je vois, entends, sens), quelques images ou comparaisons, puis les organiser en strophes."
+exemples:
+  - enonce: "Joachim du Bellay, « Heureux qui, comme Ulysse, a fait un beau voyage » (*Les Regrets*, 1558) : un poète loin de chez lui."
+    solution: "Du Bellay, installé à Rome, regrette son pays. Il se compare à Ulysse revenu de son voyage. Le voyage est ici nostalgie : il dit surtout le désir de rentrer."
+    commentaire: "Poème de la Renaissance, souvent étudié : permet de voir qu'un voyage peut aussi dire le manque."
+  - enonce: "Charles Baudelaire, « L'Invitation au voyage » (*Les Fleurs du mal*, 1857) : un voyage vers un pays rêvé."
+    solution: "Le poète invite la personne aimée à partir vers un pays imaginaire de calme et de beauté. Le voyage est un rêve, rendu par la douceur des sons et des images."
+    commentaire: "À lire à voix haute : on entend la douceur du rythme. Choix de l'enseignant, parfois par extraits."
+  - enonce: "Arthur Rimbaud, « Ma Bohème » (écrit en 1870) : un jeune poète qui marche sur les routes."
+    solution: "Le poète raconte une marche joyeuse, poings dans les poches, dans la nature, et s'invente en poète vagabond. Le voyage est une liberté."
+    commentaire: "Poème souvent lu en classe : un voyage à pied, réel et rêvé à la fois."
+  - enonce: "Blaise Cendrars, *La Prose du Transsibérien et de la petite Jehanne de France* (1913) : un voyage en train à travers la Russie."
+    solution: "Le poète raconte un voyage en train rapide et en images qui défilent. Les vers libres et la répétition donnent l'impression du train qui avance."
+    commentaire: "On peut lire des extraits : la forme suit le rythme du voyage."
+contreExemples:
+  - enonce: "« Un poème de voyage décrit forcément un voyage réel. »"
+    pourquoiFaux: "Le voyage peut être rêvé (Baudelaire) ou intérieur. Le poème dit parfois plus les émotions du voyageur que les lieux."
+  - enonce: "« Un poème, c'est un texte où tous les vers riment. »"
+    pourquoiFaux: "Beaucoup de poèmes riment, mais pas tous : la poésie moderne emploie souvent des vers libres, sans rimes régulières (Cendrars)."
+  - enonce: "« Le « je » du poème est toujours le poète. »"
+    pourquoiFaux: "Le « je » est celui qui parle dans le poème : il peut être le poète, mais aussi un personnage, une voix inventée. Il faut le vérifier."
+erreursFrequentes:
+  - erreur: "Paraphraser le poème au lieu de dire ce qu'il fait ressentir."
+    cause: "L'élève traduit les vers en prose au lieu d'observer les mots et les sons."
+    commentAider: "Demander : « Quel mot te fait voir ou entendre le voyage ? » et faire recopier ce mot."
+  - erreur: "Confondre vers et phrase, ou strophe et vers."
+    cause: "L'élève lit un poème comme un texte de prose, sans regarder la disposition."
+    commentAider: "Faire compter les vers d'une strophe et dire où le sens continue d'un vers à l'autre."
+expliquer:
+  - "Faire fermer les yeux à l'élève pendant qu'on lit le poème : il dit ce qu'il voit, entend, sent. On compare ensuite avec les mots du poème qui provoquent ces sensations."
+  - "Comparer le poème à une carte postale : elle montre un lieu, mais surtout ce que le voyageur a ressenti. On cherche ce que le poète ressent."
+  - "Proposer d'écrire une « carte postale en vers » : un lieu, trois sensations, une image. L'élève comprend ce que fait un poète de voyage."
+questions:
+  - question: "Qui parle dans ce poème, et où va-t-il ?"
+    reponseAttendue: "Le poète ou une voix inventée, vers un lieu réel, rêvé ou intérieur."
+  - question: "Le voyage est-il réel, rêvé ou intérieur ? Comment le sais-tu ?"
+    reponseAttendue: "Une réponse justifiée par un mot, un verbe ou une image."
+  - question: "Quel mot ou quelle image te fait sentir le voyage ?"
+    reponseAttendue: "Un mot ou une image relevés dans le poème, avec l'effet produit expliqué."
+  - question: "Quel rythme entends-tu : lent, rapide, régulier ? Que cela évoque-t-il ?"
+    reponseAttendue: "Par exemple : un rythme rapide comme un train, un rythme lent comme une marche. À justifier par l'écoute."
+  - question: "Sujet d'écriture : écris quelques vers sur un lieu où tu aimerais voyager."
+    reponseAttendue: "Un lieu, trois sensations, au moins une image ou comparaison, quelques vers (la rime n'est pas obligatoire)."
+vocabulaire:
+  - terme: "vers"
+    definition: "Ligne d'un poème."
+  - terme: "strophe"
+    definition: "Groupe de vers séparé des autres par un blanc."
+  - terme: "dépaysement"
+    definition: "Impression d'être dans un lieu nouveau, loin de ses habitudes."
+  - terme: "vers libre"
+    definition: "Vers qui ne suit pas de règle fixe de rime ou de longueur."
+pourAllerPlusLoin: |
+  On peut comparer un même thème (le train, la mer) traité par plusieurs poètes d'époques différentes, ou ajouter la
+  photographie ou la peinture. Ce n'est pas exigé au niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

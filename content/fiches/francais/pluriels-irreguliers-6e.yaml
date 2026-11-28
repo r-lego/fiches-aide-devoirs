@@ -1,0 +1,90 @@
+id: francais/pluriels-irreguliers-6e
+titre: "Les pluriels irréguliers : -x et -al / -aux"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.orthographe-pluriels-irreguliers
+prerequis: []
+voirAussi: [francais/chaine-accords-gn-6e]
+dureeLecture: 4
+enBref: >
+  La plupart des noms prennent un -s au pluriel, mais certains prennent un -x (« un bateau, des bateaux », « un jeu, des
+  jeux », sept noms en -ou) et les noms en -al font leur pluriel en -aux (« un cheval, des chevaux »). Chaque règle
+  a ses exceptions, qu'il faut connaître.
+programme:
+  attendus:
+    - "Connaître et utiliser le pluriel en -x des noms en -eau, -au, -eu (« des bateaux », « des tuyaux », « des jeux »)."
+    - "Connaître le pluriel en -x des sept noms en -ou : bijou, caillou, chou, genou, hibou, joujou, pou."
+    - "Connaître et utiliser le pluriel en -aux des noms en -al (« un journal, des journaux »)."
+    - "Connaître quelques exceptions courantes (« un pneu, des pneus », « un bal, des bals »)."
+  horsProgramme:
+    - "Pluriels très rares ou de mots peu fréquents."
+    - "Pluriels des noms en -ail (« des travaux », mais « des détails ») : cas voisin, non demandé par l'item."
+comprendre: |
+  Pour mettre un nom au pluriel, on ajoute en général un **-s** : « un livre, des livres ». Quelques noms sont
+  **irréguliers**.
+  - Les noms en **-eau**, **-au** et **-eu** prennent un **-x** : « un bateau, des bateaux », « un tuyau, des tuyaux »,
+  « un jeu, des jeux ». Exceptions : « un pneu, des pneus », « un bleu, des bleus », « un landau, des landaus ».
+  - Les noms en **-ou** prennent un **-s** (« un clou, des clous », « un trou, des trous »), sauf sept d'entre eux, qui
+  prennent un **-x** : bijou, caillou, chou, genou, hibou, joujou, pou.
+  - Les noms en **-al** font leur pluriel en **-aux** : « un cheval, des chevaux », « un journal, des journaux ».
+  Exceptions : « un bal, des bals », « un carnaval, des carnavals », « un festival, des festivals », « un récital, des
+  récitals ».
+  Pour l'adulte : ces exceptions se mémorisent. Une phrase mnémotechnique ou un carnet peut aider.
+  Les noms qui se terminent déjà par -s, -x ou -z ne changent pas au pluriel : « un nez, des nez ».
+methode:
+  etapes:
+    - "Repérer la terminaison du nom au singulier : -eau, -au, -eu, -ou ou -al ?"
+    - "Appliquer la règle : -x pour -eau/-au/-eu, -aux pour -al."
+    - "Pour les noms en -ou, se demander s'il fait partie des sept noms en -x ; sinon, mettre un -s."
+    - "Vérifier si le nom fait partie des exceptions connues (pneu, bleu, bal, carnaval, festival, récital…)."
+  redaction: null
+exemples:
+  - enonce: "Écrire au pluriel : « un cadeau », « un neveu »."
+    solution: "« Des cadeaux », « des neveux »."
+    commentaire: "Terminaisons en -eau et -eu : on ajoute un -x."
+  - enonce: "Écrire au pluriel : « un cheval », « un animal »."
+    solution: "« Des chevaux », « des animaux »."
+    commentaire: "Terminaison en -al : le pluriel est en -aux."
+  - enonce: "Écrire au pluriel : « un clou », « un genou »."
+    solution: "« Des clous » (-s), « des genoux » (-x : genou est l'un des sept noms)."
+  - enonce: "Écrire au pluriel : « un pneu », « un festival »."
+    solution: "« Des pneus », « des festivals »."
+    commentaire: "Ce sont des exceptions : ils suivent la règle générale du -s."
+contreExemples:
+  - enonce: "(Orthographe fausse) « des chevals », « des bateaus »."
+    pourquoiFaux: "Le pluriel de « cheval » est « chevaux » (-aux) et celui de « bateau » est « bateaux » (-x)."
+  - enonce: "(Orthographe fausse) « des clouxs », « des genous »."
+    pourquoiFaux: "« Clou » prend un -s (« clous ») ; « genou » est l'un des sept noms en -ou qui prennent un -x : « genoux »."
+erreursFrequentes:
+  - erreur: "Étendre la règle du -x à tous les noms en -ou (« des trous »→« des troux »)."
+    cause: "L'élève retient « -ou → -x » en oubliant que seuls sept noms sont concernés."
+    commentAider: "Faire apprendre les sept noms par cœur (bijou, caillou, chou, genou, hibou, joujou, pou) ; tous les autres prennent un -s."
+  - erreur: "Écrire « chevals », « journals » en appliquant la règle générale."
+    cause: "Le -s est la marque du pluriel la plus connue."
+    commentAider: "Montrer la prononciation : on dit « chevaux », « journaux » ; l'écriture suit le son."
+expliquer:
+  - "Faire écouter le pluriel : à l'oral, « un cheval / des chevaux » ne se prononce pas pareil. L'oreille aide à retrouver l'écriture."
+  - "Faire un carnet « mes pluriels à retenir » avec trois colonnes (-aux, -x, exceptions en -s) et l'enrichir à chaque dictée."
+  - "Présenter les sept noms en -ou sous forme de phrase à répéter : « Les bijoux, cailloux, choux, genoux, hiboux, joujoux et poux. »"
+questions:
+  - question: "Écris au pluriel : « un tuyau », « un jeu », « un journal »."
+    reponseAttendue: "« Des tuyaux », « des jeux », « des journaux »."
+  - question: "Écris au pluriel : « un trou », « un chou »."
+    reponseAttendue: "« Des trous » (-s) et « des choux » (-x, un des sept noms)."
+  - question: "Cite trois exceptions à la règle du pluriel en -aux pour les noms en -al."
+    reponseAttendue: "Par exemple « bal », « carnaval », « festival » (ou « récital »)."
+  - question: "Pourquoi écrit-on « des pneus » et non « des pneux » ?"
+    reponseAttendue: "« Pneu » est une exception à la règle des noms en -eu : il prend un -s."
+vocabulaire:
+  - terme: "pluriel irrégulier"
+    definition: "Pluriel qui ne se forme pas avec un simple -s."
+  - terme: "exception"
+    definition: "Mot qui ne suit pas la règle générale."
+pourAllerPlusLoin: |
+  Quelques mots ont un pluriel très particulier (« un œil, des yeux », « un ciel, des cieux »). Ils ne font pas
+  partie de ce qui est exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

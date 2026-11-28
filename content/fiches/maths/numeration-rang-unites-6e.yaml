@@ -1,0 +1,85 @@
+id: maths/numeration-rang-unites-6e
+titre: "Valeur des chiffres, unités de numération et grands nombres"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.valeur-chiffre-rang
+  - college-c3-2025.maths.6e.nombres-calcul.unites-numeration
+  - college-c3-2025.maths.6e.nombres-calcul.grands-nombres
+prerequis: []
+voirAussi: [maths/decimaux-reconnaitre-ecritures-6e, maths/decimaux-comparer-ordonner-6e]
+dureeLecture: 5
+enBref: >
+  Dans l'écriture d'un nombre, un chiffre vaut plus ou moins selon sa place : le 3 de 435 vaut
+  30, celui de 4,63 vaut 3 centièmes. Chaque unité vaut 10 fois l'unité de droite, et c'est
+  ce lien qui permet de lire et d'écrire les grands nombres, jusqu'aux milliards.
+programme:
+  attendus:
+    - "Dire la valeur d'un chiffre selon son rang, dans un entier comme dans un nombre décimal (ex. dans 7 452,38 : le 5 vaut 50, le 8 vaut 8 centièmes)."
+    - "Connaître les liens entre unité, dizaine, centaine, millier, dixième, centième, millième (1 centaine = 10 dizaines, 1 unité = 10 dixièmes, 1 dixième = 10 centièmes, etc.)."
+    - "Lire, écrire et décomposer des grands nombres entiers, jusqu'à la classe des milliards."
+  horsProgramme:
+    - "Les puissances de 10 et la notation scientifique : ce sont des notions de cycle 4."
+comprendre: |
+  Notre écriture des nombres est dite « de position » : un même chiffre n'a pas la même valeur selon sa place. Dans 333, le premier 3 vaut 300, le deuxième 30 et le dernier 3. Chaque rang a un nom : unités, dizaines, centaines, milliers… et, après la virgule, dixièmes, centièmes, millièmes.
+  Le lien entre deux rangs voisins est toujours le même : **une unité d'un rang vaut 10 unités du rang juste à sa droite**. Une centaine, c'est 10 dizaines ; une unité, c'est 10 dixièmes ; un dixième, c'est 10 centièmes. À l'inverse, un dixième est dix fois plus petit que l'unité.
+  Pour les grands nombres, les chiffres se groupent par tranches de trois (les classes) : unités, milliers, millions, milliards. On lit chaque tranche comme un petit nombre, suivi du nom de sa classe : 3 084 507 216 se lit « trois milliards quatre-vingt-quatre millions cinq cent sept mille deux cent seize ». Un million, c'est mille milliers ; un milliard, mille millions.
+methode:
+  etapes:
+    - "Repérer la virgule : à gauche, les unités, dizaines, centaines… ; à droite, les dixièmes, centièmes, millièmes."
+    - "Se placer sur le chiffre demandé et nommer son rang (en comptant depuis la virgule, ou depuis la droite pour un entier)."
+    - "En déduire sa valeur : le chiffre multiplié par la valeur du rang (le 7 des dizaines vaut 70)."
+    - "Pour un grand nombre, séparer les chiffres par tranches de trois en partant de la droite, puis lire tranche par tranche."
+  redaction: "Dans 4 372,58, le chiffre 7 est le chiffre des dizaines : sa valeur est $7 \\times 10 = 70$. Le chiffre 8 est le chiffre des centièmes : sa valeur est $8 \\times 0{,}01 = 0{,}08$."
+exemples:
+  - enonce: "Dans 4 372,58, quel est le chiffre des centaines ? Quelle est la valeur du chiffre 7 ?"
+    solution: "Le chiffre des centaines est 3. Le chiffre 7 est celui des dizaines : il vaut 70."
+    commentaire: "On lit les rangs depuis la virgule : unités (2), dizaines (7), centaines (3), milliers (4)."
+  - enonce: "Décomposer 52,304 avec les unités de numération."
+    solution: "$52{,}304 = 5 \\times 10 + 2 \\times 1 + 3 \\times 0{,}1 + 0 \\times 0{,}01 + 4 \\times 0{,}001$, soit 5 dizaines, 2 unités, 3 dixièmes et 4 millièmes."
+    commentaire: "Le 0 des centièmes marque une place vide ; il ne faut pas l'oublier."
+  - enonce: "Combien y a-t-il de centièmes dans 2 dixièmes ? Combien de dixièmes dans 3 unités ?"
+    solution: "1 dixième = 10 centièmes, donc 2 dixièmes = 20 centièmes. 1 unité = 10 dixièmes, donc 3 unités = 30 dixièmes."
+  - enonce: "Écrire en chiffres « douze milliards cinq cent trois millions quarante mille sept » puis donner le chiffre des millions."
+    solution: "12 503 040 007. Le chiffre des millions est 3."
+    commentaire: "Les tranches vides se remplissent par des 0 : ici « quarante mille » donne 040 et « sept » donne 007."
+contreExemples:
+  - enonce: "« Dans 4,63, le chiffre 3 vaut 3 unités. »"
+    pourquoiFaux: "Le 3 est à droite de la virgule, au rang des centièmes : il vaut 3 centièmes, soit 0,03."
+  - enonce: "« Trois millions deux cent mille quatre » s'écrit 3 200 4."
+    pourquoiFaux: "Il faut des tranches de trois chiffres : « deux cent mille » occupe la tranche des milliers (200) et « quatre » celle des unités (004). On écrit 3 200 004."
+erreursFrequentes:
+  - erreur: "Confondre « chiffre des dizaines » et « nombre de dizaines » (dans 4 372, dire que le nombre de dizaines est 7)."
+    cause: "Le chiffre des dizaines est le 7, mais le nombre total de dizaines contenues dans 4 372 est 437. L'élève mélange la place d'un chiffre et la quantité contenue dans le nombre."
+    commentAider: "Prendre un petit nombre comme 4 372 et demander : « Combien de paquets de 10 peut-on faire avec 4 372 billes ? » Comparer avec « Quel chiffre est à la place des dizaines ? »."
+  - erreur: "Penser que les centièmes sont « plus grands » que les dixièmes parce que 100 est plus grand que 10."
+    cause: "L'élève retient le nombre 100 et oublie qu'on partage l'unité en 100 parts : les parts sont plus petites."
+    commentAider: "Montrer une bande d'une unité partagée en 10, puis chaque dixième partagé en 10 : un centième est dix fois plus petit qu'un dixième."
+expliquer:
+  - "Utiliser de la monnaie : des billets de 100, des billets de 10 et des pièces de 1 pour écrire un nombre entier. Dix pièces de 1 s'échangent contre un billet de 10, et ainsi de suite : c'est exactement le lien entre rangs voisins."
+  - "Pour les décimaux, la même idée « à l'envers » : une pièce de 1 euro s'échange contre dix pièces de 10 centimes (les dixièmes), et une pièce de 10 centimes contre dix pièces de 1 centime (les centièmes)."
+  - "Dessiner un tableau de numération avec une colonne par rang, et y placer le nombre chiffre par chiffre. Le tableau montre où se trouve chaque chiffre, y compris les 0, et aide à lire à voix haute."
+questions:
+  - question: "Dans 6 084,29, quel est le chiffre des centièmes ? Et celui des centaines ?"
+    reponseAttendue: "Le chiffre des centièmes est 9 ; celui des centaines est 0."
+  - question: "Combien de dizaines y a-t-il dans une centaine ? Combien de centièmes dans un dixième ?"
+    reponseAttendue: "10 dizaines dans une centaine ; 10 centièmes dans un dixième."
+  - question: "Quelle est la valeur du chiffre 4 dans 2,047 ?"
+    reponseAttendue: "Le 4 est au rang des centièmes : il vaut 4 centièmes, soit 0,04."
+  - question: "Comment se lit 7 050 300 000 ?"
+    reponseAttendue: "Sept milliards cinquante millions trois cent mille."
+  - question: "Combien de millions y a-t-il dans un milliard ?"
+    reponseAttendue: "Mille millions."
+vocabulaire:
+  - terme: "rang"
+    definition: "La place d'un chiffre dans l'écriture d'un nombre (unités, dizaines, centaines, dixièmes, centièmes…)."
+  - terme: "classe"
+    definition: "Une tranche de trois chiffres dans un grand nombre : unités, milliers, millions, milliards."
+  - terme: "dixième, centième, millième"
+    definition: "Un dixième est une unité partagée en 10 parts égales ; un centième, en 100 ; un millième, en 1 000."
+pourAllerPlusLoin: |
+  Au-delà du programme de 6e, on peut remarquer que chaque rang est une puissance de 10 ($100 = 10 \times 10$, $0{,}01 = \frac{1}{100}$). Cette écriture sera vue plus tard et n'est pas à exiger.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

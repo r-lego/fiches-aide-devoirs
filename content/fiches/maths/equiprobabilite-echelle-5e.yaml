@@ -1,0 +1,100 @@
+id: maths/equiprobabilite-echelle-5e
+titre: "Probabilité dans les cas d'équiprobabilité et échelle de probabilité"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.equiprobabilite
+  - college-c4-2026.maths.5e.donnees-probabilites.probabilites-automatismes
+prerequis: [maths/probabilite-vocabulaire-5e, maths/effectifs-frequences-5e]
+voirAussi: [maths/experience-aleatoire-repetee-5e, maths/pourcentages-proportions-5e]
+dureeLecture: 5
+enBref: >
+  La probabilité d'un évènement est un nombre de 0 à 1 qui mesure sa chance de se réaliser : 0 s'il est impossible,
+  1 s'il est certain. Quand toutes les issues ont la même chance (équiprobabilité), on divise le nombre d'issues
+  favorables par le nombre d'issues possibles.
+programme:
+  attendus:
+    - "Attribuer une probabilité à un évènement dans un cas simple d'équiprobabilité : nombre d'issues favorables sur nombre d'issues possibles."
+    - "Positionner des évènements sur une échelle de probabilité (de 0 à 1) : impossible, certain, pile avec une pièce équilibrée, une valeur donnée avec un dé équilibré, une couleur lors d'un tirage dans une urne, ne pas obtenir la bonne combinaison au loto, obtenir 10 fois de suite la valeur 1 avec un dé."
+    - "Donner une probabilité sous forme de fraction, de nombre décimal ou de pourcentage ; relier « une chance sur quatre » à la probabilité $\\frac{1}{4}$."
+  horsProgramme:
+    - "Les probabilités d'évènements composés (deux lancers, tirages successifs) : niveaux suivants."
+    - "Le calcul de la probabilité d'obtenir 10 fois de suite la valeur 1 : on demande seulement de la situer, très proche de 0 mais pas égale à 0."
+comprendre: |
+  Une probabilité mesure la chance qu'un évènement se réalise. C'est un nombre compris entre 0 et 1 : 0 pour un
+  évènement impossible, 1 pour un évènement certain. On peut aussi l'écrire en pourcentage (de 0 % à 100 %).
+  Quand toutes les issues ont **la même chance** de sortir (on dit qu'elles sont **équiprobables**), la probabilité d'un
+  évènement est : $\frac{\text{nombre d'issues qui le réalisent}}{\text{nombre total d'issues}}$.
+  Avec un dé équilibré à six faces, obtenir un 5 a pour probabilité $\frac{1}{6}$, et obtenir un nombre pair
+  $\frac{3}{6} = \frac{1}{2}$. Pour une pièce équilibrée, « pile » vaut $\frac{1}{2} = 0{,}5 = 50\,\%$. Le mot
+  « équilibré » est important : il garantit l'équiprobabilité.
+  Dans une urne, ce sont les **boules** qui sont équiprobables, pas les couleurs : avec 1 boule rouge et 3 boules
+  bleues, « rouge » a pour probabilité $\frac{1}{4}$, « bleue » $\frac{3}{4}$.
+  Sur l'échelle de 0 à 1, on place les évènements du plus improbable au plus probable. Gagner au loto est très proche de
+  0 mais n'est pas impossible ; obtenir dix fois de suite un 1 avec un dé l'est encore plus. « Une chance sur quatre »
+  se traduit par $\frac{1}{4} = 0{,}25 = 25\,\%$.
+methode:
+  etapes:
+    - "Vérifier que les issues sont équiprobables (dé, pièce, boules indiscernables au toucher)."
+    - "Compter les issues possibles (dénominateur)."
+    - "Compter les issues qui réalisent l'évènement (numérateur)."
+    - "Écrire la probabilité en fraction, la simplifier ou la convertir en décimal ou en pourcentage si besoin, puis la placer sur l'échelle de 0 à 1."
+  redaction: "Sur la copie : « Le dé est équilibré, donc les 6 issues sont équiprobables. Il y a 3 issues favorables (2, 4, 6) : la probabilité d'obtenir un nombre pair est $\\frac{3}{6} = \\frac{1}{2}$. »"
+exemples:
+  - enonce: "On lance un dé équilibré à six faces. Donner la probabilité d'obtenir un 5, puis celle d'obtenir un nombre pair."
+    solution: "Obtenir un 5 : $\\frac{1}{6}$ (environ 0,17, soit 17 %). Obtenir un nombre pair : $\\frac{3}{6} = \\frac{1}{2} = 0{,}5 = 50\\,\\%$."
+    commentaire: "Les cinq premiers évènements des automatismes : certain (probabilité 1), impossible (0), pile (une chance sur deux), valeur donnée d'un dé, couleur dans une urne. Donner la forme fractionnaire reste la plus précise pour $\\frac{1}{6}$."
+  - enonce: "Une urne contient 5 boules rouges, 3 bleues et 2 vertes, indiscernables au toucher. On tire une boule au hasard. Donner la probabilité de tirer une boule bleue sous trois formes."
+    solution: "Il y a 10 boules, dont 3 bleues : $\\frac{3}{10} = 0{,}3 = 30\\,\\%$."
+    commentaire: "On compte les boules, pas les couleurs."
+  - enonce: "Placer sur une échelle de 0 à 1 les évènements : A « obtenir pile avec une pièce équilibrée » ; B « obtenir un nombre inférieur à 7 avec un dé » ; C « obtenir 7 avec un dé » ; D « gagner au loto »."
+    solution: "C est à 0 (impossible). D est très proche de 0, sans être égal à 0. A est au milieu, à 0,5. B est à 1 (certain)."
+    commentaire: "« Très improbable » ne veut pas dire « impossible » : D reste à placer juste après 0."
+  - enonce: "Traduire « une chance sur quatre » en probabilité, puis donner une expérience qui correspond."
+    solution: "$\\frac{1}{4} = 0{,}25 = 25\\,\\%$. Par exemple, tirer un cœur dans un jeu de 4 cartes de couleurs différentes (un cœur, un trèfle, un carreau, un pique)."
+    commentaire: "Une urne avec 1 boule rouge et 3 boules bleues convient aussi, pour tirer la rouge."
+contreExemples:
+  - enonce: "Dans une urne avec 1 boule rouge et 3 boules bleues, la probabilité de tirer la rouge est $\\frac{1}{2}$ car il y a deux couleurs. (faux)"
+    pourquoiFaux: "Les couleurs ne sont pas équiprobables : il y a 4 boules, et une seule est rouge. La probabilité est $\\frac{1}{4}$, soit 25 %."
+  - enonce: "Dans un jeu où l'on tire un nombre au hasard, « soit je gagne, soit je perds, donc j'ai une chance sur deux de gagner ». (faux)"
+    pourquoiFaux: "Deux issues ne sont pas forcément équiprobables. S'il y a une seule boule gagnante sur 100, la probabilité de gagner est $\\frac{1}{100}$, pas $\\frac{1}{2}$."
+erreursFrequentes:
+  - erreur: "Compter les couleurs (ou les issues « différentes ») au lieu des boules, ou oublier de vérifier l'équiprobabilité."
+    cause: "L'élève traduit « il y a trois couleurs » par « une chance sur trois »."
+    commentAider: "Demander : « Combien y a-t-il de boules en tout ? Combien sont rouges ? » Faire dessiner l'urne avec toutes les boules."
+  - erreur: "Donner une probabilité supérieure à 1, par exemple $\\frac{6}{5}$, ou inverser fraction (écrire $\\frac{6}{1}$ pour le dé)."
+    cause: "L'élève met le total au numérateur ; il ne voit pas que la partie n'est jamais plus grande que le tout."
+    commentAider: "Rappeler : le nombre d'issues possibles est au dénominateur. Faire constater qu'une probabilité est entre 0 et 1, comme une fréquence."
+expliquer:
+  - "Dessiner l'échelle comme un thermomètre : tout en bas « impossible » (0), tout en haut « certain » (1), au milieu « une chance sur deux ». L'élève y accroche ses évènements avec une flèche et une phrase."
+  - "Faire le lien avec la phrase : « une chance sur quatre » = 1 parmi 4 issues équiprobables. Cela évite de croire que la probabilité est un autre nombre mystérieux."
+  - "Faire jouer un tirage : une urne de 10 jetons, 3 bleus, 7 rouges. L'élève annonce la probabilité de bleu avant de tirer, puis on compare avec ce qui sort après 20 tirages (voir la fiche sur la répétition d'expériences)."
+questions:
+  - question: "Quelle est la probabilité d'obtenir un 2 avec un dé équilibré à six faces ?"
+    reponseAttendue: "$\\frac{1}{6}$."
+  - question: "Une urne contient 2 boules noires et 8 boules blanches. Probabilité de tirer une noire, en pourcentage ?"
+    reponseAttendue: "$\\frac{2}{10} = 0{,}2 = 20\\,\\%$."
+  - question: "Quelle est la probabilité d'un évènement impossible ? d'un évènement certain ?"
+    reponseAttendue: "0 pour l'impossible, 1 (100 %) pour le certain."
+  - question: "Obtenir dix fois de suite un 1 avec un dé est-il impossible ?"
+    reponseAttendue: "Non : c'est possible, mais sa probabilité est très proche de 0."
+  - question: "Que signifie « une chance sur dix » en probabilité et en pourcentage ?"
+    reponseAttendue: "$\\frac{1}{10} = 0{,}1 = 10\\,\\%$."
+vocabulaire:
+  - terme: "probabilité"
+    definition: "Un nombre entre 0 et 1 qui mesure la chance qu'un évènement se réalise."
+  - terme: "équiprobabilité"
+    definition: "Situation où toutes les issues ont la même chance d'arriver (dé équilibré, pièce équilibrée, boules indiscernables)."
+  - terme: "issue favorable"
+    definition: "Une issue qui réalise l'évènement qui nous intéresse."
+pourAllerPlusLoin: null
+meta:
+  statut: a-revoir
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: a-revoir
+    remarques:
+      - "Rattachement probabilites-automatismes, champ exemples (exemple 3) et comprendre : l'evenement officiel est « ne pas obtenir la bonne combinaison au loto » (probabilite tres proche de 1, sans etre egale a 1). La fiche ne traite que « gagner au loto » (tres proche de 0) dans comprendre, l'exemple 3 et le coeur ; l'evenement officiel n'apparait que dans attendus. Traiter l'evenement tel qu'enonce dans l'extrait (placer pres de 1) ou retirer le rattachement."
+      - "Correction factuelle faite (erreursFrequentes, erreur 2, cause) : « la partie est toujours plus petite que le tout » remplace par « la partie n'est jamais plus grande que le tout » (une probabilite peut valoir 1)."
+      - "Le reste est juste : 1/6 ; 3/6 ; 3/10 ; 2/10 ; 1/4 ; 1/10 ; echelle 0/0,5/1 ; equiprobabilite des boules et non des couleurs. 10 lancers de 1 : situer pres de 0 couvert dans comprendre et questions, mais pas en exemple."
+      - "Mineur : le commentaire de l'exemple 1 (« Les cinq premiers evenements des automatismes... ») est peu clair pour un adulte non specialiste."
+  majLe: 2026-11-28

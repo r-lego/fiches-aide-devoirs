@@ -1,0 +1,94 @@
+id: francais/comprendre-sens-global-inferences-6e
+titre: "Comprendre le sens global d'un texte et faire des inférences"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.comprendre-sens-global
+  - college-c3-2025.francais.6e.lecture.comprendre-inferences
+prerequis: []
+voirAussi: [francais/explicite-implicite-liens-reprises-6e, francais/justifier-reponse-s-appuyer-texte-6e]
+dureeLecture: 5
+enBref: >
+  Comprendre un texte, c'est d'abord pouvoir dire en une ou deux phrases de quoi il parle (le sens global),
+  puis repérer les informations importantes et deviner ce que le texte ne dit pas directement (les
+  inférences). Un lecteur autonome vérifie lui-même qu'il comprend, et relit quand il doute.
+programme:
+  attendus:
+    - "Dégager le sens global d'un texte, affiner sa compréhension et devenir un lecteur autonome."
+    - "Dégager le sens global de textes de genres différents."
+    - "Repérer une information plus ou moins saillante (plus ou moins mise en avant) dans un texte."
+    - "Effectuer des inférences sur de larges extraits, c'est-à-dire déduire ce que le texte ne dit pas explicitement."
+  horsProgramme:
+    - "L'analyse littéraire approfondie (symboles, registres, effets de style) : à ce niveau, on comprend d'abord l'histoire, les personnages et les informations."
+    - "Des textes très longs lus sans aide : les larges extraits sont lus avec l'accompagnement du professeur."
+comprendre: |
+  Le **sens global** d'un texte, c'est son idée d'ensemble : qui, où, quand, que se passe-t-il, pourquoi ? Pour l'adulte,
+  un bon test est de demander à l'élève de raconter ou de résumer le texte « en deux phrases, comme à un ami qui ne l'a pas
+  lu ». S'il n'y arrive pas, il a peut-être lu sans suivre le fil.
+  Dans un texte, toutes les informations n'ont pas le même poids. Certaines sont **saillantes** : elles sont placées au début,
+  répétées ou essentielles pour l'histoire. D'autres sont des détails. Savoir les distinguer aide à ne pas se perdre.
+  Enfin, un texte ne dit pas tout. Le lecteur doit faire des **inférences** : il relie des indices du texte à ce qu'il sait
+  déjà pour en déduire une information non écrite. « Elle ouvrit son parapluie » permet de comprendre qu'il pleut, même si le
+  mot « pluie » n'apparaît pas.
+  Un **lecteur autonome** se pose des questions pendant sa lecture, relit un passage quand il ne comprend plus, cherche le sens
+  d'un mot inconnu avec le contexte, et fait le lien avec ce qu'il sait.
+methode:
+  etapes:
+    - "Lire le texte en entier une première fois, sans s'arrêter sur chaque mot difficile, pour se faire une idée générale."
+    - "Se poser les questions de base : qui ? où ? quand ? que se passe-t-il ? pourquoi ?"
+    - "Dire le sens global en une ou deux phrases avec ses propres mots."
+    - "Relire en repérant les informations importantes et les indices (mots, actions, descriptions) qui ne disent pas tout."
+    - "Pour chaque inférence, se demander : qu'est-ce que le texte me fait comprendre sans le dire, et quel indice me le montre ?"
+  redaction: "Modèle de réponse : « Le texte ne dit pas que …, mais on le comprend parce que … »."
+exemples:
+  - enonce: "Texte : « Léa regarde par la fenêtre. Le ciel est noir et les gouttes frappent la vitre. Elle range sa raquette dans son sac en soupirant. » Quel est le sens global ?"
+    solution: "Léa devait sans doute jouer dehors au tennis, mais le mauvais temps l'en empêche, et elle est déçue."
+    commentaire: "Une phrase simple suffit. On vérifie que le résumé répond à : qui, que se passe-t-il, pourquoi."
+  - enonce: "Dans le texte précédent, que peut-on déduire de « en soupirant » ?"
+    solution: "Léa est déçue ou résignée. Le texte ne le dit pas, mais le soupir est un indice de ses sentiments."
+    commentaire: "C'est une inférence : un indice du texte, plus ce que l'on sait du comportement d'une personne déçue."
+  - enonce: "« Hugo arriva à l'école avec un sac vide et le visage rouge. La maîtresse regarda sa montre. » Qu'est-ce qui est dit, qu'est-ce qui est à déduire ?"
+    solution: "Dit : Hugo arrive avec un sac vide, le visage rouge ; la maîtresse regarde sa montre. À déduire : il est en retard, il a couru, et il a probablement oublié ses affaires."
+    commentaire: "Plusieurs indices se combinent. Une inférence doit toujours pouvoir être appuyée sur au moins un indice du texte."
+  - enonce: "Dans un récit de dix lignes, une phrase répétée trois fois dit « La porte restait fermée ». Cette information est-elle saillante ?"
+    solution: "Oui : elle est répétée, donc l'auteur la met en avant. On peut chercher pourquoi elle compte pour la suite de l'histoire."
+contreExemples:
+  - enonce: "Texte : « Léa range sa raquette en soupirant. » Réponse d'élève : « Léa est malade. »"
+    pourquoiFaux: "Rien dans le texte ne permet de le déduire : c'est une invention, pas une inférence. Une inférence s'appuie sur un indice du texte."
+  - enonce: "Résumer le texte en recopiant sa première phrase."
+    pourquoiFaux: "Le sens global résume l'ensemble du texte avec ses mots, pas un seul passage. La première phrase peut ne donner que le décor."
+erreursFrequentes:
+  - erreur: "Répondre à côté en s'appuyant sur ce que l'élève sait déjà plutôt que sur le texte."
+    cause: "Il reconnaît un thème familier et devine la suite sans relire le passage."
+    commentAider: "Demander : « Montre-moi la phrase qui dit ça, ou celle qui le fait penser. » Une réponse sans indice est à revoir."
+  - erreur: "Comprendre les mots mais pas l'histoire : lire phrase par phrase sans relier."
+    cause: "L'attention est tout entière sur le décodage ou sur le vocabulaire."
+    commentAider: "Faire raconter le texte à l'oral avant de répondre aux questions. S'il bloque, relire ensemble un paragraphe à la fois en demandant « que s'est-il passé ? »."
+expliquer:
+  - "Comparer la lecture à une enquête : le texte livre des indices, le lecteur doit les relier pour comprendre. Comme un détective, on ne peut conclure que ce que les indices permettent."
+  - "Faire résumer un film ou un épisode de série vu récemment en deux phrases : c'est exactement le travail du sens global, et l'élève voit qu'il sait le faire à l'oral."
+  - "Utiliser des jeux d'indices : donner un court texte sans nom de lieu et demander « Où sommes-nous ? ». L'élève doit expliquer par quels indices il l'a deviné."
+  - "Quand l'élève ne comprend pas un texte long, le faire lire par paragraphes et titrer chacun en quelques mots ; les titres mis bout à bout donnent le sens global."
+questions:
+  - question: "Peux-tu raconter ce texte en deux phrases, sans regarder ?"
+    reponseAttendue: "Un résumé qui dit qui, ce qui se passe et pourquoi, avec les mots de l'élève et sans détail inutile."
+  - question: "Qu'est-ce que le texte ne dit pas, mais te fait comprendre ?"
+    reponseAttendue: "Une information déduite (un sentiment, une cause, un lieu) avec l'indice du texte qui la montre."
+  - question: "Quelle information te paraît la plus importante pour comprendre l'histoire, et pourquoi ?"
+    reponseAttendue: "Une information placée au début, répétée ou qui déclenche la suite, justifiée en une phrase."
+  - question: "Que fais-tu quand tu ne comprends plus ce que tu lis ?"
+    reponseAttendue: "Revenir en arrière, relire le passage, chercher le sens du mot dans le contexte, se demander qui fait quoi, demander de l'aide si besoin."
+vocabulaire:
+  - terme: "sens global"
+    definition: "Idée d'ensemble d'un texte : de quoi il parle et ce qui s'y passe."
+  - terme: "inférence"
+    definition: "Information que le lecteur déduit à partir d'indices du texte, sans que le texte la dise directement."
+  - terme: "information saillante"
+    definition: "Information mise en avant dans un texte (au début, répétée, essentielle à l'histoire)."
+pourAllerPlusLoin: |
+  Facultatif : on peut faire pratiquer le « résumé en une phrase », puis en trois mots-clés, pour entraîner à hiérarchiser.
+  Ce n'est pas une exigence du programme de 6e : voir la fiche sur le résumé.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

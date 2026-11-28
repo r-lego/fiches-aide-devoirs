@@ -1,0 +1,78 @@
+id: maths/fractions-operateur-6e
+titre: "Prendre une fraction d'un nombre"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.fractions-operateur-multiplicatif
+prerequis: [maths/fractions-sens-quotient-6e, maths/fractions-automatismes-6e]
+voirAussi: [maths/fractions-operations-6e, maths/pourcentages-6e]
+dureeLecture: 4
+enBref: >
+  Prendre les 3/4 de 10 m, c'est calculer 3/4 × 10. On peut partager 10 en 4 parts égales puis
+  prendre 3 parts, ou multiplier 3 × 10 puis diviser par 4. Les deux chemins donnent le même
+  résultat : 7,5 m.
+programme:
+  attendus:
+    - "Utiliser une multiplication pour appliquer une fraction à un nombre entier."
+    - "Savoir que « prendre les 2/3 de 12 » se calcule par $\\frac{2}{3} \\times 12$, en passant par le partage de 12 en 3 puis par 2 parts."
+    - "Résoudre des problèmes de fraction d'une quantité (longueur, prix, effectif)."
+  horsProgramme:
+    - "Multiplier deux fractions entre elles : notion de cycle 4."
+comprendre: |
+  Prendre une fraction d'un nombre, c'est le partager puis garder certaines parts. Pour les $\frac{3}{4}$ de 10 m : on partage 10 m en 4 parts égales (10 ÷ 4 = 2,5 m), puis on prend 3 parts (3 × 2,5 = 7,5 m).
+  Ce calcul s'écrit comme une multiplication : « les $\frac{3}{4}$ de 10 » se note $\frac{3}{4} \times 10$. Le mot « de » se traduit par « × ». On peut montrer que $\frac{3}{4} \times 10$ est aussi égal à $3 \times 10 \div 4 = 30 \div 4 = 7{,}5$.
+  On peut donc partager d'abord (diviser par le dénominateur) puis multiplier par le numérateur, ou multiplier d'abord puis diviser : le résultat est le même. On choisit le chemin qui tombe juste : pour $\frac{2}{3}$ de 12, il est plus facile de calculer 12 ÷ 3 = 4 puis 2 × 4 = 8.
+  Une fraction inférieure à 1 donne un résultat plus petit que le nombre de départ : $\frac{2}{3}$ de 12 est plus petit que 12.
+methode:
+  etapes:
+    - "Repérer la fraction et la quantité : « les 3/4 de 10 m »."
+    - "Diviser la quantité par le dénominateur pour obtenir la valeur d'une part (10 ÷ 4 = 2,5)."
+    - "Multiplier cette part par le numérateur (3 × 2,5 = 7,5)."
+    - "Écrire le calcul sous forme de multiplication $\\frac{3}{4} \\times 10$ et conclure avec l'unité."
+  redaction: "On écrit : $\\frac{3}{4} \\times 10 = 10 \\div 4 \\times 3 = 2{,}5 \\times 3 = 7{,}5$. Les trois quarts de 10 m font 7,5 m."
+exemples:
+  - enonce: "Calculer $\\frac{1}{5}$ de 40, puis $\\frac{3}{5}$ de 40."
+    solution: "$40 \\div 5 = 8$ donc $\\frac{1}{5}$ de 40 est 8 ; $\\frac{3}{5}$ de 40 est $3 \\times 8 = 24$."
+    commentaire: "Calculer d'abord un cinquième, puis trois fois ce cinquième."
+  - enonce: "Calculer les $\\frac{3}{4}$ de 10 m."
+    solution: "$\\frac{3}{4} \\times 10 = 10 \\div 4 \\times 3 = 2{,}5 \\times 3 = 7{,}5$ m."
+  - enonce: "Une classe compte 28 élèves. Les $\\frac{3}{7}$ d'entre eux sont demi-pensionnaires. Combien y en a-t-il ?"
+    solution: "$28 \\div 7 = 4$ ; $3 \\times 4 = 12$. Il y a 12 élèves demi-pensionnaires."
+  - enonce: "Calculer $\\frac{2}{3} \\times 12$ et $\\frac{5}{2} \\times 6$."
+    solution: "$\\frac{2}{3} \\times 12 = 12 \\div 3 \\times 2 = 8$ ; $\\frac{5}{2} \\times 6 = 6 \\div 2 \\times 5 = 15$."
+    commentaire: "La seconde fraction est plus grande que 1 : le résultat est plus grand que 6."
+contreExemples:
+  - enonce: "$\\frac{1}{4}$ de 20 est $20 \\times 4 = 80$."
+    pourquoiFaux: "Prendre un quart d'un nombre, c'est le partager en 4 : $20 \\div 4 = 5$. Le résultat doit être plus petit que 20."
+  - enonce: "$\\frac{2}{3}$ de 12 est $12 \\div 2 \\times 3 = 18$."
+    pourquoiFaux: "On a utilisé les nombres à l'envers. Il faut diviser par le dénominateur (3) puis multiplier par le numérateur (2) : $12 \\div 3 \\times 2 = 8$."
+erreursFrequentes:
+  - erreur: "Diviser par le numérateur et multiplier par le dénominateur."
+    cause: "L'élève mélange le rôle du haut et du bas de la fraction."
+    commentAider: "Dessiner la quantité en bande partagée en parts égales : « le dénominateur dit en combien de parts je partage ; le numérateur dit combien j'en prends »."
+  - erreur: "Chercher la fraction de la quantité avec une soustraction (3/4 de 10 → 10 − 3/4)."
+    cause: "L'élève ne relie pas « de » à la multiplication."
+    commentAider: "Utiliser des quantités faciles (la moitié de 12 euros, un quart d'heure) avant les fractions compliquées."
+expliquer:
+  - "Dessiner une bande de 10 cm partagée en 4 parts égales : chaque part mesure 2,5 cm. Colorier 3 parts : on voit 7,5 cm. L'élève comprend que partager, puis prendre des parts, est la même chose que multiplier."
+  - "Utiliser la monnaie : les 3/4 de 10 € sont 7,50 € (un quart de 10 € est 2,50 €, trois fois cela 7,50 €)."
+  - "Faire le lien avec ce qu'on sait : « la moitié de 12 » et « 12 ÷ 2 » sont le même calcul, donc $\\frac{1}{2}$ de 12 = $\\frac{1}{2} \\times 12$."
+questions:
+  - question: "Calculer les 2/5 de 30."
+    reponseAttendue: "$30 \\div 5 = 6$ puis $2 \\times 6 = 12$."
+  - question: "Calculer 3/4 de 20 €."
+    reponseAttendue: "15 € (un quart vaut 5 €, trois quarts 15 €)."
+  - question: "Calculer 1/3 × 21."
+    reponseAttendue: "7."
+  - question: "Une randonnée fait 18 km. On a fait les 5/6 du parcours. Quelle distance a-t-on parcourue ?"
+    reponseAttendue: "$18 \\div 6 = 3$ puis $5 \\times 3 = 15$ km."
+  - question: "Le résultat de 2/3 × 12 est-il plus grand ou plus petit que 12 ? Pourquoi ?"
+    reponseAttendue: "Plus petit : on ne prend que deux tiers de 12."
+vocabulaire:
+  - terme: "fraction d'un nombre"
+    definition: "Le résultat obtenu en prenant une fraction d'une quantité, par exemple les 3/4 de 10."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

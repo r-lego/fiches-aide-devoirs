@@ -1,0 +1,82 @@
+id: maths/automatismes-triangles-5e
+titre: "Automatismes : triangles codés, troisième angle, médiatrice et cercle circonscrit"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.triangles-automatismes
+prerequis: [maths/triangles-particuliers-6e, maths/angles-6e]
+voirAussi: [maths/somme-angles-triangle-5e, maths/mediatrices-cercle-circonscrit-5e]
+dureeLecture: 4
+enBref: >
+  Trois réflexes : lire un schéma codé pour reconnaître un triangle isocèle, équilatéral ou rectangle ; utiliser la
+  somme des angles (180°) pour trouver le troisième angle ; connaître la médiatrice d'un segment et le cercle
+  circonscrit à un triangle.
+programme:
+  attendus:
+    - "Reconnaître un triangle isocèle, équilatéral ou rectangle à partir d'un schéma codé."
+    - "Connaître la somme des angles d'un triangle et calculer le 3e angle d'un triangle connaissant les mesures des deux autres."
+    - "Connaître la notion de médiatrice et de cercle circonscrit."
+  horsProgramme:
+    - "Démontrer la somme des angles ou les propriétés du cercle circonscrit : autres items du niveau, traités dans d'autres fiches."
+comprendre: |
+  Un schéma est **codé** quand on y marque des égalités et des angles : de petits traits identiques sur deux côtés
+  signifient qu'ils ont la même longueur ; un petit carré dans un coin signifie un angle droit.
+  Un triangle est **isocèle** s'il a deux côtés de même longueur (deux traits identiques), **équilatéral** s'il a trois
+  côtés de même longueur (trois traits identiques) et **rectangle** s'il a un angle droit (petit carré).
+  La **somme des angles** d'un triangle est toujours 180°. Pour trouver le troisième angle, on additionne les deux
+  connus et on soustrait de 180°.
+  La **médiatrice** d'un segment est la droite perpendiculaire à ce segment en son milieu. Elle est formée de tous les
+  points à égale distance des deux extrémités.
+  Le **cercle circonscrit** à un triangle est le cercle qui passe par ses trois sommets. Son centre est le point où se
+  coupent les médiatrices des côtés. Il est à égale distance des trois sommets.
+  Ces automatismes servent d'entraînement rapide ; les raisonnements complets sont repris dans les fiches sur la somme
+  des angles et sur les médiatrices.
+methode: null
+exemples:
+  - enonce: "Sur un schéma, le triangle ABC a un petit carré dans l'angle en A, et les côtés [AB] et [AC] portent chacun un trait identique. Quelle est la nature de ABC ?"
+    solution: "Le petit carré indique un angle droit en A : ABC est rectangle en A. Les traits identiques indiquent $AB = AC$ : il est aussi isocèle en A. C'est donc un triangle rectangle isocèle."
+    commentaire: "Un même triangle peut avoir plusieurs natures à la fois ; on les cite toutes quand le codage les montre."
+  - enonce: "Un triangle a deux angles de 50° et 65°. Quel est le troisième angle ?"
+    solution: "$180° - (50° + 65°) = 180° - 115° = 65°$."
+    commentaire: "Le triangle a deux angles égaux (65°) : il est isocèle."
+  - enonce: "Le segment [AB] mesure 6 cm. Quelle est la distance d'un point M de sa médiatrice à A, si M est à 5 cm de B ?"
+    solution: "Les points de la médiatrice sont à égale distance des extrémités : $MA = MB = 5$ cm."
+  - enonce: "Dans un triangle équilatéral de côté 4 cm, quelle est la mesure de chaque angle ?"
+    solution: "Les trois angles sont égaux et leur somme vaut 180° : $180° \\div 3 = 60°$."
+contreExemples:
+  - enonce: "« Un triangle a un angle de 100° et un autre de 90° : le troisième est de $180° - 100° = 80°$. »"
+    pourquoiFaux: "Il faut soustraire la somme des deux angles connus : $180° - (100° + 90°) = -10°$, impossible. Un tel triangle n'existe pas."
+  - enonce: "« Le cercle circonscrit à un triangle passe par les milieux de ses côtés. »"
+    pourquoiFaux: "Il passe par les trois sommets, pas par les milieux des côtés."
+erreursFrequentes:
+  - erreur: "Soustraire un seul angle de 180° pour obtenir le troisième."
+    cause: "L'élève oublie qu'il y a deux angles connus à additionner d'abord."
+    commentAider: "Faire écrire d'abord « somme des deux angles = … » puis « 180° – … = … »."
+  - erreur: "Confondre médiatrice et médiane, ou prendre la perpendiculaire en un point quelconque du segment."
+    cause: "Les mots se ressemblent et la propriété « en son milieu » est oubliée."
+    commentAider: "Rappeler les deux mots-clés de la médiatrice : perpendiculaire et milieu."
+expliquer:
+  - "Découper un triangle dans du papier, déchirer ses trois coins et les mettre côte à côte : ils forment un angle plat, c'est-à-dire 180°. C'est une manipulation qui rend la règle crédible."
+  - "Plier un segment dessiné sur du papier pour faire coïncider ses extrémités : le pli est la médiatrice."
+  - "Pour le cercle circonscrit : poser trois points sur une feuille, tracer deux médiatrices, puis un cercle de centre leur intersection passant par un des points : il passe par les deux autres."
+questions:
+  - question: "Comment reconnaît-on un triangle isocèle sur un schéma codé ?"
+    reponseAttendue: "Deux côtés portent le même codage (mêmes petits traits)."
+  - question: "Deux angles d'un triangle mesurent 30° et 80°. Combien mesure le troisième ?"
+    reponseAttendue: "$180° - (30° + 80°) = 70°$."
+  - question: "Qu'est-ce que la médiatrice d'un segment ?"
+    reponseAttendue: "La droite perpendiculaire au segment en son milieu."
+  - question: "Où se trouve le centre du cercle circonscrit à un triangle ?"
+    reponseAttendue: "À l'intersection des médiatrices des côtés ; il est à égale distance des trois sommets."
+vocabulaire:
+  - terme: "médiatrice"
+    definition: "Droite perpendiculaire à un segment en son milieu."
+  - terme: "cercle circonscrit"
+    definition: "Cercle passant par les trois sommets d'un triangle."
+  - terme: "codage"
+    definition: "Marques portées sur une figure pour indiquer des côtés égaux ou des angles droits."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

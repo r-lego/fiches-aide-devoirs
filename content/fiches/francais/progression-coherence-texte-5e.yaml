@@ -1,0 +1,98 @@
+id: francais/progression-coherence-texte-5e
+titre: "Progression et cohérence d'un texte : l'enchainement des phrases"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.progression-et-coherence-du-texte
+prerequis: [francais/juxtaposition-coordination-5e]
+voirAussi: [francais/determinants-pronoms-5e, francais/valeurs-temporelles-aspectuelles-5e]
+dureeLecture: 5
+enBref: >
+  Un texte progresse quand chaque phrase reprend ce qui est déjà connu puis ajoute une information nouvelle. Il est
+  cohérent quand on sait toujours de qui ou de quoi l'on parle (reprises par pronoms ou par d'autres mots), quand les
+  liens entre les phrases sont marqués (mots de liaison) et quand les temps des verbes s'accordent.
+programme:
+  attendus:
+    - "Repérer comment les phrases s'enchainent : reprise d'une information connue, apport d'une information nouvelle."
+    - "Identifier les reprises (pronoms, groupes nominaux, synonymes) qui évitent les répétitions sans créer d'ambigüité."
+    - "Utiliser des mots de liaison (temps, cause, opposition…) et des signes de ponctuation pour organiser le texte."
+    - "Garder une cohérence des temps verbaux dans un texte et corriger un texte incohérent."
+  horsProgramme:
+    - "Les classements savants de la progression thématique (linéaire, à thème constant, etc.) : à ne pas exiger."
+    - "L'analyse de textes longs ou argumentatifs complexes."
+comprendre: |
+  Un texte n'est pas une pile de phrases : c'est une chaine. Chaque phrase s'appuie sur ce qui précède (une information déjà
+  donnée) et fait avancer le texte (une information nouvelle). C'est la **progression**.
+  La **cohérence** tient à plusieurs choses.
+  Les **reprises** : pour parler du même personnage ou du même objet sans se répéter, on utilise un pronom (« il », « elle »), un autre
+  groupe nominal (« le chaton » puis « la petite bête ») ou un synonyme. Il faut que le lecteur sache toujours à quoi renvoie la reprise.
+  Les **mots de liaison** : d'abord, ensuite, puis, mais, car, donc, pourtant… Ils disent comment les phrases sont liées.
+  Les **temps verbaux** : on ne passe pas sans raison du passé au présent.
+  La **ponctuation** et les **paragraphes** : un paragraphe, une idée ou une étape du récit.
+  Quand un texte « boite », on cherche d'abord ce qui est répété, puis ce qui est ambigu (« elle » = qui ?), puis ce qui manque
+  comme lien.
+methode:
+  etapes:
+    - "Relire le texte en se demandant, à chaque phrase : « De qui ou de quoi parle-t-on ? Qu'apprend-on de nouveau ? »"
+    - "Souligner les reprises (noms, pronoms, synonymes) et vérifier que chaque reprise renvoie clairement à une seule personne ou chose."
+    - "Remplacer les répétitions par un pronom ou un autre mot, sans créer de confusion."
+    - "Ajouter ou corriger les mots de liaison pour montrer l'ordre, la cause, l'opposition."
+    - "Vérifier que les temps des verbes sont cohérents d'un bout à l'autre."
+  redaction: "À l'oral : « Dans cette phrase, « il » reprend « le chien » : on comprend de qui l'on parle, donc la reprise est correcte. »"
+exemples:
+  - enonce: "Quelles sont les reprises dans : « Léa a trouvé **un chaton**. **Le chaton** était perdu. Elle **l'**a recueilli. » ?"
+    solution: "« Un chaton » est repris par « le chaton », puis par le pronom « l' » ; « Léa » est reprise par « elle »."
+    commentaire: "L'article indéfini « un » présente le chaton, l'article défini « le » le reprend comme déjà connu."
+  - enonce: "Éviter les répétitions : « Tom a un chien. Le chien de Tom est noir. Le chien de Tom s'appelle Pilou. »"
+    solution: "Tom a un chien. **Il** est noir et **s'**appelle Pilou."
+    commentaire: "On garde l'information nouvelle (noir, Pilou) et on remplace le groupe répété par un pronom."
+  - enonce: "Ordonner avec des mots de liaison : « Nous avons mangé. Nous avons préparé le repas. Nous avons fait les courses. »"
+    solution: "**D'abord**, nous avons fait les courses. **Ensuite**, nous avons préparé le repas. **Enfin**, nous avons mangé."
+    commentaire: "Les mots de liaison de temps rendent la progression visible."
+  - enonce: "Corriger l'ambigüité : « Léa a dit à Inès qu'elle avait gagné. »"
+    solution: "Selon le sens voulu : « Léa a dit à Inès : « J'ai gagné ! » » ou « Léa a dit à Inès : « Tu as gagné ! » »."
+    commentaire: "Ici « elle » peut renvoyer à Léa ou à Inès : on précise pour que la reprise soit claire. Les graphies « ambigüité » (rectifiée) et « ambiguïté » sont toutes deux acceptées."
+contreExemples:
+  - enonce: "(Texte faux) « Hier, nous allons au parc. Demain, nous étions heureux. »"
+    pourquoiFaux: "Les temps ne correspondent pas aux indications de temps : « hier » appelle le passé, « demain » le futur. Le texte n'est pas cohérent : « Hier, nous sommes allés au parc. Demain, nous serons heureux. »"
+  - enonce: "(Texte faux) « Nous avons visité un musée. Elles étaient très belles. »"
+    pourquoiFaux: "Le pronom « elles » ne renvoie à aucun mot de la phrase précédente : le lecteur ne sait pas de quoi on parle. Il faut préciser (« Les salles étaient très belles »)."
+erreursFrequentes:
+  - erreur: "Répéter le même nom ou le même groupe de mots à chaque phrase."
+    cause: "L'élève craint d'être confus s'il utilise un pronom."
+    commentAider: "Faire remplacer le groupe répété par un pronom ou un synonyme, puis relire pour vérifier qu'on comprend toujours de qui on parle."
+  - erreur: "Employer un pronom qui peut désigner deux personnes (« elle », « il »)."
+    cause: "L'élève sait de qui il parle et ne se met pas à la place du lecteur."
+    commentAider: "Demander à un autre lecteur (ou à l'adulte) de dire à quoi renvoie le pronom. S'il hésite, on précise avec un nom."
+  - erreur: "Passer du passé au présent sans raison dans un récit."
+    cause: "L'élève suit le fil de ses idées et oublie le temps choisi au départ."
+    commentAider: "Faire entourer tous les verbes d'un paragraphe et vérifier qu'ils relèvent du même temps, sauf en cas de raison précise (paroles, commentaire)."
+expliquer:
+  - "Comparer le texte à un escalier : chaque phrase est une marche qui s'appuie sur la précédente (ce qui est connu) et monte d'un cran (ce qui est nouveau). Une marche qui ne s'appuie sur rien, ou un escalier qui ne monte pas (même phrase répétée), fait trébucher le lecteur."
+  - "Faire lire le texte à voix haute à quelqu'un d'autre : si le lecteur hésite, il y a une reprise ambiguë ou un lien qui manque. Cet essai remplace la relecture solitaire."
+  - "Sur une photocopie, faire souligner d'une même couleur tout ce qui désigne le même personnage ou objet : on voit la « chaine » des reprises et ses éventuels trous."
+questions:
+  - question: "Comment éviter de répéter « le loup » dans trois phrases de suite ?"
+    reponseAttendue: "On le remplace par un pronom (« il ») ou un autre groupe de mots (« le fauve », « l'animal »), en veillant à ce qu'on comprenne qu'il s'agit du loup."
+  - question: "Pourquoi « Marie parle à Julie. Elle est contente. » peut-il poser problème ?"
+    reponseAttendue: "« Elle » peut désigner Marie ou Julie : la reprise est ambiguë. Il faut préciser."
+  - question: "Quels mots de liaison peut-on utiliser pour montrer l'ordre dans un récit ?"
+    reponseAttendue: "Par exemple « d'abord », « ensuite », « puis », « enfin »."
+  - question: "Pourquoi « Hier, je vais au marché » n'est-il pas cohérent ?"
+    reponseAttendue: "« Hier » indique le passé, alors que le verbe est au présent : il faut un temps du passé (« je suis allé »)."
+vocabulaire:
+  - terme: "progression"
+    definition: "Avancée d'un texte : chaque phrase reprend du connu et ajoute du nouveau."
+  - terme: "cohérence"
+    definition: "Qualité d'un texte dont les parties s'accordent : reprises claires, liens marqués, temps compatibles."
+  - terme: "reprise"
+    definition: "Mot ou groupe de mots (pronom, nom, synonyme) qui désigne à nouveau une personne ou une chose déjà mentionnée."
+  - terme: "mot de liaison"
+    definition: "Mot ou groupe de mots qui indique le lien entre deux phrases ou deux propositions."
+pourAllerPlusLoin: |
+  On peut observer, dans un texte d'auteur, comment les reprises changent de nom au fil des phrases pour apporter de nouvelles
+  informations (« un chaton », puis « la petite boule de poils »). Ce n'est pas à exiger en 5e, mais cela nourrit l'écriture.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

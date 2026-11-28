@@ -1,0 +1,100 @@
+id: francais/recits-des-origines-6e
+titre: "Créer, recréer le monde : récits des origines"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.culture-litteraire.recits-des-origines
+prerequis: []
+voirAussi: [francais/reconnaitre-genre-texte-6e, francais/rencontrer-des-monstres-6e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait découvrir comment des peuples ont raconté la naissance du monde, des êtres vivants ou des hommes :
+  un texte fondateur (par exemple issu d'une religion monothéiste), des mythes et des contes qui expliquent
+  l'origine d'une chose (contes étiologiques). On les lit comme des récits, pas comme des cours de sciences.
+programme:
+  attendus:
+    - "Découvrir au moins un texte fondateur (issu notamment des religions monothéistes)."
+    - "Découvrir quelques mythes et contes étiologiques, issus de différents continents et de différentes traditions culturelles."
+    - "Comprendre que ces récits cherchent à expliquer l'origine du monde, des êtres ou des choses et à donner du sens à ce que les humains observent."
+    - "Lire, comparer et mettre en voix des extraits, puis écrire à partir de ces récits."
+  horsProgramme:
+    - "Une étude religieuse ou théologique : en classe de français, on lit ces textes comme des récits qui nourrissent la culture littéraire, sans en juger la croyance."
+    - "L'histoire détaillée des religions et des mythologies."
+    - "Exiger la connaissance d'une œuvre précise : le choix des textes revient à l'enseignant."
+comprendre: |
+  Depuis toujours, les êtres humains se demandent : d'où vient le monde ? D'où viennent les étoiles, les animaux, les humains, la mort ? Avant les
+  explications scientifiques, des peuples ont répondu par des récits. On parle de **récits des origines**.
+  Un **texte fondateur** est un texte très ancien sur lequel une culture ou une religion s'appuie (la Bible en est un exemple, issu des religions
+  monothéistes). Un **mythe** est un récit traditionnel, souvent avec des dieux ou des êtres puissants, qui raconte comment le monde ou
+  les humains sont apparus. Un **conte étiologique** (du grec *aitia*, « cause ») explique de façon imagée pourquoi une chose est comme elle est : pourquoi le
+  chameau a une bosse, pourquoi le soleil se lève le matin.
+  Ces récits ne se lisent pas comme des cours de sciences : ce sont des récits, pleins d'images, qui disent comment un peuple se
+  représente le monde. Pour l'adulte qui aide, une bonne question est : « Qu'est-ce que ce récit cherche à expliquer, et avec quelles images ? »
+  Comparer des récits venus de pays différents montre que les mêmes questions se retrouvent partout, avec des réponses variées.
+methode:
+  etapes:
+    - "Lire l'extrait et dire en une phrase ce qui est expliqué : l'origine du monde, des humains, d'un animal, d'une coutume."
+    - "Repérer qui agit (un dieu, un esprit, un animal, un humain) et ce qui se passe, dans l'ordre."
+    - "Relever une image ou une expression frappante et dire ce qu'elle fait imaginer."
+    - "Comparer avec un autre récit : ce qui ressemble, ce qui diffère."
+    - "Rédiger un court paragraphe : j'affirme ce que le récit explique, je cite un passage, j'explique."
+  redaction: "Modèle : « Ce récit explique pourquoi … . Le texte dit « … », ce qui montre que … . On comprend que ce peuple imaginait l'origine de … comme … . »"
+exemples:
+  - enonce: "La Genèse (premier livre de la Bible) : le récit de la création du monde, avec la séparation de la lumière et des ténèbres, puis la création des êtres vivants."
+    solution: "Un texte fondateur : il est important pour les religions juive et chrétienne. Le récit raconte la création en plusieurs temps. Il se lit en classe comme un récit riche en images, sans qu'il soit demandé de croire ou non."
+    commentaire: "Souvent étudié par extraits. D'autres textes fondateurs peuvent être choisis : à confirmer avec le choix de l'enseignant."
+  - enonce: "Hésiode, *Théogonie* (vers 700 av. J.-C.), ou Ovide, *Métamorphoses* (début du Ier siècle ap. J.-C.), livre I : des récits grecs et latins de l'origine du monde."
+    solution: "Des récits de la mythologie antique : on y voit apparaître le Chaos, la Terre, les dieux, puis (chez Ovide) les humains et le déluge. Ce sont des mythes."
+    commentaire: "Œuvres souvent citées pour les mythes de l'Antiquité, en versions adaptées pour les élèves."
+  - enonce: "Rudyard Kipling, *Histoires comme ça* (1902) : un conte explique, par exemple, comment le chameau a eu sa bosse."
+    solution: "Un conte étiologique : il explique avec humour l'origine d'une particularité animale. Ce n'est pas une explication scientifique."
+    commentaire: "Texte souvent étudié pour sa drôlerie. Il montre qu'un récit des origines peut être léger."
+  - enonce: "Le *Popol Vuh*, récit de tradition maya k'iche' mis par écrit au XVIe siècle, raconte la création des humains."
+    solution: "Un mythe d'Amérique centrale : il raconte plusieurs essais des dieux pour créer les humains. Il permet de comparer avec des récits d'autres continents."
+    commentaire: "Exemple proposé pour élargir à d'autres cultures ; à confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un mythe est un mensonge, donc ça ne sert à rien de le lire. »"
+    pourquoiFaux: "Un mythe n'est pas un cours de sciences, mais un récit symbolique qui exprime comment un peuple se représente le monde. Il garde une valeur littéraire et culturelle."
+  - enonce: "« Un conte étiologique est un conte de fées. »"
+    pourquoiFaux: "Un conte étiologique explique l'origine d'une chose (pourquoi le chameau a une bosse). Un conte de fées raconte une aventure merveilleuse sans chercher forcément à expliquer l'origine de quelque chose."
+  - enonce: "« Tous les récits des origines racontent la même histoire de la même façon. »"
+    pourquoiFaux: "Les questions sont proches, mais les réponses varient beaucoup selon les cultures : personnages, images, déroulement. C'est justement l'intérêt de les comparer."
+erreursFrequentes:
+  - erreur: "Lire un récit des origines comme une explication scientifique et le juger « faux » ou « vrai »."
+    cause: "L'élève cherche si c'est réel et ne perçoit pas le caractère symbolique du récit."
+    commentAider: "Demander : « Qu'est-ce que ce récit cherche à faire comprendre ? Quelle image trouves-tu belle ou étonnante ? »"
+  - erreur: "Mélanger les mythes de traditions différentes (dieux grecs, texte biblique, conte africain)."
+    cause: "Les récits sont lus à la suite et les noms se confondent."
+    commentAider: "Faire un tableau avec une colonne par récit : origine du texte, personnages, ce qui est expliqué."
+expliquer:
+  - "Partir d'une question d'enfant : « Pourquoi le ciel est-il bleu ? ». On peut y répondre par une explication scientifique ou par une histoire. Les récits des origines sont les histoires qu'on a longtemps racontées pour répondre à ces « pourquoi »."
+  - "Proposer de transformer une explication simple en conte : « Pourquoi le hérisson a-t-il des piquants ? ». L'élève invente un récit imagé, ce qui montre comment fonctionne un conte étiologique."
+  - "Lire à voix haute un début de création (« Au commencement… ») et demander à l'élève de dessiner ce qu'il imagine : on voit les images que le texte fait naître."
+  - "Comparer deux récits sur une même question avec un tableau à deux colonnes, pour faire apparaître ressemblances et différences."
+questions:
+  - question: "Qu'est-ce que ce récit cherche à expliquer ?"
+    reponseAttendue: "L'origine d'une chose (le monde, les humains, un animal, une coutume), formulée en une phrase."
+  - question: "Quelle différence entre un mythe et un conte étiologique ?"
+    reponseAttendue: "Le mythe raconte l'origine du monde ou des humains, souvent avec des dieux ; le conte étiologique explique de façon imagée pourquoi une chose est comme elle est."
+  - question: "Pourquoi ne faut-il pas lire un mythe comme un cours de sciences ?"
+    reponseAttendue: "Parce que c'est un récit imagé, qui exprime la façon dont un peuple imaginait le monde, et non une démonstration."
+  - question: "Quelle image du texte t'a le plus frappé, et que te fait-elle imaginer ?"
+    reponseAttendue: "Une image précise recopiée avec une explication personnelle."
+  - question: "Quelle ressemblance et quelle différence entre deux récits des origines que tu as lus ?"
+    reponseAttendue: "Une question commune (d'où vient le monde ?) et des réponses différentes (personnages, images, manière de créer)."
+vocabulaire:
+  - terme: "récit des origines"
+    definition: "Récit qui raconte comment le monde, les êtres vivants ou les humains sont apparus."
+  - terme: "texte fondateur"
+    definition: "Texte très ancien sur lequel une culture ou une religion s'appuie."
+  - terme: "mythe"
+    definition: "Récit traditionnel, souvent avec des dieux ou des êtres puissants, qui explique l'origine du monde ou des humains."
+  - terme: "conte étiologique"
+    definition: "Conte qui explique de façon imagée l'origine ou la cause d'une chose (par exemple pourquoi un animal a une particularité)."
+pourAllerPlusLoin: |
+  Facultatif : on peut remarquer que plusieurs cultures racontent un grand déluge (récit biblique, Ovide, d'autres traditions). Comparer ces versions est
+  un beau travail de lecture, mais ce n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

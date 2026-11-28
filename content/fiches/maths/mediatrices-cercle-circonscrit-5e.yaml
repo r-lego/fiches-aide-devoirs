@@ -1,0 +1,93 @@
+id: maths/mediatrices-cercle-circonscrit-5e
+titre: "Médiatrices d'un triangle et cercle circonscrit, dans les triangles particuliers"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.mediatrices-cercle-circonscrit
+  - college-c4-2026.maths.5e.espace-geometrie.proprietes-triangles-particuliers
+prerequis: [maths/automatismes-triangles-5e, maths/symetrie-axiale-6e]
+voirAussi: [maths/hauteurs-triangle-5e, maths/medianes-triangle-5e]
+dureeLecture: 5
+enBref: >
+  La médiatrice d'un segment est la droite perpendiculaire en son milieu ; ses points sont à égale distance des deux
+  extrémités. Les trois médiatrices d'un triangle se coupent en un point, centre du cercle qui passe par les trois sommets
+  (cercle circonscrit). Les triangles isocèles et équilatéraux ont des médiatrices particulières.
+programme:
+  attendus:
+    - "Connaître les propriétés de la médiatrice : ses points sont à égale distance des extrémités du segment ; tout point équidistant des extrémités est sur la médiatrice."
+    - "Savoir que les médiatrices des côtés d'un triangle se coupent en un point, centre du cercle circonscrit, et tracer ce cercle."
+    - "Utiliser ces propriétés dans le cas de triangles particuliers : isocèle (la médiatrice de la base passe par le sommet principal, c'est un axe de symétrie), équilatéral (les trois médiatrices sont des axes de symétrie)."
+  horsProgramme:
+    - "Démonstrations complètes de la concourance des médiatrices : elles ne sont pas demandées à ce niveau."
+comprendre: |
+  La **médiatrice** d'un segment [AB] est la droite perpendiculaire à [AB] qui passe par son milieu. On la trace à
+  l'équerre et à la règle graduée, ou avec le compas.
+  **Propriété** : un point est sur la médiatrice de [AB] si, et seulement si, il est à **égale distance** de A et de B.
+  Par exemple, si M est sur la médiatrice de [AB], alors $MA = MB$. Inversement, un point tel que $MA = MB$ est sur la
+  médiatrice.
+  Dans un triangle ABC, on peut tracer la médiatrice de chacun des trois côtés. Ces trois droites se coupent **en un seul
+  point O**. Comme O est sur les médiatrices de [AB] et [AC], on a $OA = OB$ et $OA = OC$ : O est à égale distance des trois
+  sommets. Le cercle de centre O qui passe par A passe donc aussi par B et C : c'est le **cercle circonscrit** au triangle.
+  Pour le tracer, deux médiatrices suffisent pour trouver O.
+  **Triangles particuliers.** Dans un triangle isocèle en A, la médiatrice de la base [BC] passe par A : c'est un axe de
+  symétrie du triangle. Dans un triangle équilatéral, les trois médiatrices sont des axes de symétrie et se coupent en O,
+  centre du cercle circonscrit.
+methode:
+  etapes:
+    - "Tracer la médiatrice d'un segment : placer le milieu (règle graduée), tracer la perpendiculaire en ce point (équerre)."
+    - "Pour utiliser la propriété : repérer le point M sur la médiatrice et conclure $MA = MB$ (ou l'inverse)."
+    - "Pour tracer le cercle circonscrit à ABC : tracer les médiatrices de deux côtés ; leur point d'intersection O est le centre."
+    - "Mettre la pointe du compas en O, l'ouvrir jusqu'à un sommet, tracer le cercle ; vérifier qu'il passe par les deux autres sommets."
+    - "Pour un triangle isocèle ou équilatéral : repérer les axes de symétrie, qui sont des médiatrices."
+  redaction: "« Le point M est sur la médiatrice de $[AB]$, donc il est à égale distance de A et de B : $MA = MB$. »"
+exemples:
+  - enonce: "M est un point de la médiatrice de [AB] et $MA = 5$ cm. Que vaut MB ?"
+    solution: "Tout point de la médiatrice est à égale distance des extrémités : $MB = MA = 5$ cm."
+  - enonce: "On sait que $PK = PL$. Que peut-on dire de P par rapport au segment [KL] ?"
+    solution: "P est à égale distance de K et L : P est sur la médiatrice de [KL]."
+    commentaire: "C'est la réciproque de la propriété. Elle sert à prouver qu'un point est sur une médiatrice."
+  - enonce: "Tracer le cercle circonscrit à un triangle ABC. Décrire les étapes."
+    solution: "On trace les médiatrices de [AB] et de [AC]. Elles se coupent en O. On trace le cercle de centre O passant par A ; il passe aussi par B et C."
+  - enonce: "Le triangle ABC est isocèle en A. Quelle droite est un axe de symétrie du triangle ?"
+    solution: "La médiatrice de [BC] (la base) : elle passe par A et par le milieu de [BC]."
+    commentaire: "On vérifie qu'en pliant le triangle le long de cette droite, les deux moitiés se superposent."
+contreExemples:
+  - enonce: "« Les médiatrices d'un triangle sont toujours à l'intérieur du triangle. »"
+    pourquoiFaux: "Le point de rencontre O des médiatrices peut être à l'extérieur du triangle, par exemple pour un triangle avec un angle obtus."
+  - enonce: "« Si $MA = 4$ et $MB = 6$, alors M est sur la médiatrice de [AB]. »"
+    pourquoiFaux: "Un point de la médiatrice est à la même distance de A et de B. Ici les distances sont différentes, donc M n'est pas sur la médiatrice."
+erreursFrequentes:
+  - erreur: "Tracer la perpendiculaire à un endroit quelconque du segment, ou le milieu sans la perpendiculaire."
+    cause: "L'élève retient « perpendiculaire » ou « milieu », mais pas les deux."
+    commentAider: "Faire écrire les deux conditions : « perpendiculaire » et « en son milieu » ; contrôler avec le compas."
+  - erreur: "Confondre médiatrice et médiane (ou hauteur)."
+    cause: "Trois mots proches, trois droites remarquables différentes."
+    commentAider: "Associer : médiatrice = milieu + perpendiculaire ; médiane = sommet + milieu ; hauteur = sommet + perpendiculaire."
+expliquer:
+  - "Plier une feuille de papier de façon que A tombe sur B : le pli est la médiatrice de [AB]. On voit que chaque point du pli est équidistant de A et de B."
+  - "Placer trois points sur une feuille et chercher le centre d'une pièce ronde qui passe par les trois : on trace deux médiatrices, le centre est à leur croisement. C'est le procédé utilisé pour retrouver le centre d'un plat cassé."
+  - "Pour l'isocèle, plier le triangle en deux : les deux moitiés se superposent, le pli est la médiatrice de la base."
+questions:
+  - question: "Comment trace-t-on la médiatrice d'un segment ?"
+    reponseAttendue: "On trace la perpendiculaire au segment en son milieu."
+  - question: "M est sur la médiatrice de [EF], et $ME = 7$ cm. Que vaut MF ?"
+    reponseAttendue: "$MF = 7$ cm."
+  - question: "Combien de médiatrices faut-il tracer au minimum pour trouver le centre du cercle circonscrit à un triangle ?"
+    reponseAttendue: "Deux : leur intersection est le centre."
+  - question: "Dans un triangle équilatéral, combien de médiatrices sont des axes de symétrie ?"
+    reponseAttendue: "Trois, une pour chaque côté."
+vocabulaire:
+  - terme: "médiatrice"
+    definition: "Droite perpendiculaire à un segment en son milieu ; ses points sont à égale distance des extrémités."
+  - terme: "cercle circonscrit"
+    definition: "Cercle passant par les trois sommets d'un triangle."
+  - terme: "concourantes"
+    definition: "Droites qui passent par un même point."
+pourAllerPlusLoin: |
+  Dans un triangle rectangle, le centre du cercle circonscrit est le milieu de l'hypoténuse. Cette propriété est souvent
+  rencontrée, et le triangle rectangle est un « triangle particulier », mais elle n'est pas nécessaire pour réussir
+  les exercices de médiatrices de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

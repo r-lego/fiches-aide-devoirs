@@ -1,0 +1,85 @@
+id: maths/parallelogramme-definition-construction-5e
+titre: "Le parallélogramme : définition et construction"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogramme-definition
+  - college-c4-2026.maths.5e.espace-geometrie.construire-parallelogrammes
+prerequis: [maths/droites-paralleles-6e, maths/quadrilateres-6e]
+voirAussi: [maths/parallelogramme-proprietes-5e, maths/symetrie-centrale-demi-tour-5e]
+dureeLecture: 4
+enBref: >
+  Un parallélogramme est un quadrilatère dont les côtés opposés sont parallèles deux à deux. On le construit avec la règle,
+  l'équerre et le compas, en traçant des parallèles ou en reportant des longueurs.
+programme:
+  attendus:
+    - "Définir le parallélogramme : un quadrilatère dont les côtés opposés sont parallèles deux à deux."
+    - "Construire un parallélogramme à partir de données (trois sommets, deux côtés consécutifs et leur angle, etc.), avec les instruments de géométrie."
+  horsProgramme:
+    - "Les propriétés caractéristiques (côtés opposés égaux, diagonales de même milieu) font l'objet d'une autre fiche."
+    - "Construction par transformations (vecteurs, translation) : hors niveau."
+comprendre: |
+  Un **quadrilatère** est un polygone à quatre côtés. Un **parallélogramme** est un quadrilatère dont les côtés opposés sont
+  parallèles deux à deux : dans ABCD, $(AB) \parallel (DC)$ et $(AD) \parallel (BC)$. Les côtés [AB] et [DC] sont **opposés** ;
+  [AD] et [BC] aussi. Les sommets A et C sont **opposés**, de même B et D. Les segments [AC] et [BD] sont les **diagonales**.
+  Un parallélogramme a la forme d'un rectangle « penché ». Le rectangle, le losange et le carré sont des parallélogrammes
+  particuliers.
+  **Construire un parallélogramme.** Plusieurs méthodes sont possibles selon les données.
+  À partir de trois sommets A, B, C : on trace la parallèle à (AB) passant par C et la parallèle à (BC) passant par A ; elles se
+  coupent en D. Ou, au compas : D est à la distance AB de C et à la distance BC de A, du bon côté.
+  À partir de deux côtés consécutifs et de l'angle compris : on trace [AB], puis l'angle $\widehat{ABC}$ au rapporteur et on
+  place C avec la longueur BC ; on termine par les deux parallèles comme ci-dessus.
+  D'autres constructions utilisent les diagonales (voir la fiche sur les propriétés du parallélogramme).
+methode:
+  etapes:
+    - "Faire un croquis à main levée avec les données et noter les lettres dans l'ordre (A, B, C, D autour du quadrilatère)."
+    - "Tracer les trois sommets ou les deux côtés donnés."
+    - "Tracer deux parallèles avec l'équerre et la règle (parallèle à (AB) passant par C, parallèle à (BC) passant par A), ou reporter les longueurs au compas."
+    - "Repérer le quatrième sommet D à l'intersection."
+    - "Vérifier : les côtés opposés ont la même longueur et sont parallèles (contrôle à l'équerre ou à la règle)."
+  redaction: "Programme de construction : « 1) Tracer $[AB]$ de 5 cm. 2) Tracer le point C tel que $BC = 3$ cm et $\\widehat{ABC} = 70°$. 3) Tracer la parallèle à $(AB)$ passant par C. 4) Tracer la parallèle à $(BC)$ passant par A. 5) Elles se coupent en D. »"
+exemples:
+  - enonce: "ABCD est un parallélogramme. Nommer les côtés opposés à [AB] et les diagonales."
+    solution: "Le côté opposé à [AB] est [DC]. Les diagonales sont [AC] et [BD]."
+  - enonce: "Construire un parallélogramme ABCD tel que $AB = 5$ cm, $BC = 3$ cm et $\\widehat{ABC} = 70°$."
+    solution: "On trace [AB], l'angle de 70° en B, C sur le côté de l'angle à 3 cm de B. On trace la parallèle à (AB) passant par C et la parallèle à (BC) passant par A ; elles se coupent en D."
+  - enonce: "On donne trois points A, B, C non alignés. Comment placer D pour que ABCD soit un parallélogramme ?"
+    solution: "On trace la parallèle à (AB) passant par C et la parallèle à (BC) passant par A. Leur intersection est D."
+    commentaire: "On peut contrôler au compas : $AD = BC$ et $DC = AB$."
+contreExemples:
+  - enonce: "« Un quadrilatère ayant seulement deux côtés parallèles est un parallélogramme. »"
+    pourquoiFaux: "Il faut que les deux paires de côtés opposés soient parallèles. Avec une seule paire, on a un trapèze."
+  - enonce: "« Dans le quadrilatère ABCD, [AC] et [BD] sont des côtés opposés. »"
+    pourquoiFaux: "[AC] et [BD] sont les diagonales (elles joignent des sommets opposés). Les côtés opposés sont [AB] et [DC], [AD] et [BC]."
+erreursFrequentes:
+  - erreur: "Placer les lettres dans le désordre, de sorte que le quadrilatère se croise."
+    cause: "Les sommets doivent être nommés dans l'ordre en tournant autour de la figure."
+    commentAider: "Faire repasser le contour au crayon de couleur en nommant A, B, C, D successivement."
+  - erreur: "Tracer une parallèle avec la mauvaise méthode (au jugé), sans équerre."
+    cause: "L'élève ne maîtrise pas le glissement de l'équerre le long de la règle."
+    commentAider: "Montrer la technique : la règle contre un côté de l'équerre, glisser l'équerre jusqu'au point."
+expliquer:
+  - "Présenter le parallélogramme comme un rectangle dont on a « poussé » le haut : les côtés restent parallèles deux à deux mais les angles ne sont plus droits."
+  - "Faire construire un parallélogramme articulé avec quatre bandes de carton et des attaches : en le déformant, il reste un parallélogramme (côtés opposés égaux), ce qui montre l'idée de côtés opposés parallèles."
+  - "Faire dire un programme de construction oralement, puis le faire exécuter par l'élève."
+questions:
+  - question: "Quels sont les côtés opposés dans le parallélogramme ABCD ?"
+    reponseAttendue: "[AB] et [DC] ; [AD] et [BC]."
+  - question: "Quelle est la définition d'un parallélogramme ?"
+    reponseAttendue: "Un quadrilatère dont les côtés opposés sont parallèles deux à deux."
+  - question: "Avec A, B, C donnés, comment trouver D pour que ABCD soit un parallélogramme ?"
+    reponseAttendue: "D est à l'intersection de la parallèle à (AB) passant par C et de la parallèle à (BC) passant par A."
+  - question: "Un quadrilatère avec une seule paire de côtés parallèles est-il un parallélogramme ?"
+    reponseAttendue: "Non : c'est un trapèze, sauf si l'autre paire est aussi parallèle."
+vocabulaire:
+  - terme: "côtés opposés"
+    definition: "Dans un quadrilatère, deux côtés qui n'ont pas de sommet commun."
+  - terme: "diagonale"
+    definition: "Segment qui joint deux sommets opposés d'un quadrilatère."
+  - terme: "quadrilatère"
+    definition: "Polygone à quatre côtés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

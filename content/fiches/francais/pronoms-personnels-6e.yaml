@@ -1,0 +1,88 @@
+id: francais/pronoms-personnels-6e
+titre: "Les pronoms personnels : fonction et antécédent"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.nature-pronoms-personnels
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.nature-pronom-antecedent
+prerequis: [francais/complements-du-verbe-6e]
+voirAussi: [francais/phrase-simple-constituants-6e]
+dureeLecture: 5
+enBref: >
+  Un pronom personnel remplace un groupe nominal et en reprend le sens pour éviter les répétitions (« Léa a un chat.
+  **Elle le** caresse »). Il a une fonction dans la phrase (sujet, COD, COI) et on peut retrouver le mot ou le groupe de
+  mots qu'il reprend : son antécédent.
+programme:
+  attendus:
+    - "Identifier aisément les pronoms personnels (je, tu, il, elle, on, nous, vous, ils, elles, le, la, les, lui, leur…)."
+    - "Préciser leur fonction : sujet, COD, COI."
+    - "Mettre en relation un pronom personnel avec son antécédent."
+  horsProgramme:
+    - "Pronoms « en » et « y » et pronoms personnels dans les constructions complexes (double pronom)."
+    - "Pronoms de renforcement (« moi, je… »), cas rares d'antécédent éloigné ou implicite."
+comprendre: |
+  Un **pronom** est un mot qui remplace un autre mot ou un groupe de mots. Le pronom **personnel** désigne les
+  personnes de la communication : « je » (celui qui parle), « tu » (celui à qui on parle), et la troisième personne
+  (« il », « elle », « ils », « elles », « le », « la », « les », « lui », « leur »…).
+  Le pronom a une **fonction** dans la phrase. Il peut être **sujet** (« **Elle** chante »), **COD** (« Je **le** vois »,
+  avec « le », « la », « les », « l' » devant une voyelle) ou **COI** (« Je **lui** parle », « Je **leur** écris »).
+  Quand il remplace un groupe qui a déjà été dit, ce groupe est son **antécédent** : « Léa a un chat. Elle le caresse. »
+  — « elle » reprend « Léa », « le » reprend « un chat ». L'antécédent permet de savoir de qui ou de quoi on parle ; il
+  donne aussi le genre et le nombre du pronom.
+  Attention : « le », « la », « les » peuvent être des **déterminants** (« le chat ») ou des **pronoms** (« je le vois ») ;
+  « leur » peut être un **pronom** (« je leur parle ») ou un **déterminant possessif** (« leur maison »).
+methode:
+  etapes:
+    - "Repérer le pronom : il remplace un mot ou un groupe et ne s'accompagne pas d'un nom."
+    - "Chercher son antécédent : à qui ou à quoi renvoie-t-il (souvent dans la phrase précédente) ?"
+    - "Trouver sa fonction : sujet (« c'est… qui »), COD (« qui ? / quoi ? » sans préposition), COI (« à qui ? »)."
+    - "Vérifier en remplaçant le pronom par son antécédent : la phrase doit rester correcte et garder le sens."
+  redaction: "« Dans « Léa a un chat. Elle le caresse. », « elle » est un pronom personnel sujet, antécédent « Léa » ; « le » est un pronom personnel COD, antécédent « un chat ». »"
+exemples:
+  - enonce: "Dans « Paul regarde ses amis. Il **les** salue. », quel est l'antécédent et la fonction de « les » ?"
+    solution: "« Les » est un pronom personnel COD ; son antécédent est « ses amis »."
+    commentaire: "Remplacement : « Il salue ses amis »."
+  - enonce: "Dans « Ma sœur a un chien. **Elle** **lui** donne à manger. », que remplacent « elle » et « lui » ?"
+    solution: "« Elle » (sujet) remplace « ma sœur » ; « lui » (COI) remplace « un chien »."
+  - enonce: "Dans « Les enfants m'ont écrit. Je **leur** réponds. », « leur » est-il un pronom ou un déterminant ?"
+    solution: "Pronom personnel COI ; son antécédent est « les enfants » (« je réponds aux enfants »)."
+    commentaire: "Dans « leur réponse », ce serait un déterminant possessif : il serait suivi d'un nom."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Le chat dort », « le » est un pronom personnel. »"
+    pourquoiFaux: "« Le » est ici placé devant le nom « chat » : c'est un déterminant (un article défini)."
+  - enonce: "(Analyse fausse) « Dans « Il les voit », l'antécédent de « les » est « il ». »"
+    pourquoiFaux: "« Il » est le sujet. L'antécédent de « les » est le groupe nominal pluriel dont on parlait avant (« les enfants », par exemple) ; « il » a son propre antécédent."
+erreursFrequentes:
+  - erreur: "Ne pas savoir ce que reprend le pronom (« Il », « elle » sans antécédent clair)."
+    cause: "L'élève écrit sans relire ce qui précède, ou le texte ne dit pas clairement de qui l'on parle."
+    commentAider: "Faire entourer le pronom puis relier d'une flèche au mot qu'il remplace."
+  - erreur: "Confondre « leur » pronom et « leur » déterminant, ou « le/la/les » pronom et article."
+    cause: "Ce sont les mêmes lettres, mais les mots n'ont pas le même rôle."
+    commentAider: "Regarder ce qui suit : un nom (déterminant) ou un verbe (pronom) ?"
+expliquer:
+  - "Comparer le pronom à une « doublure » au cinéma : il prend la place de l'acteur (le groupe nominal) pour éviter de le répéter, mais il faut savoir qui il remplace."
+  - "Faire un exercice de récriture : remplacer chaque pronom par son antécédent, puis le contraire, dans un petit texte. L'élève voit ce que le pronom apporte et ce qu'il évite."
+  - "Poser la question « qui est-ce ? » devant chaque pronom de troisième personne d'un texte, pour entraîner à retrouver l'antécédent."
+questions:
+  - question: "Dans « Tom a trouvé un livre. Il le lit. », que remplacent « il » et « le » ?"
+    reponseAttendue: "« Il » remplace « Tom » (sujet) ; « le » remplace « un livre » (COD)."
+  - question: "Quelle est la fonction de « lui » dans « Je lui téléphone » ?"
+    reponseAttendue: "COI : « je téléphone à lui »."
+  - question: "« La » est-il un pronom ou un article dans « Je la vois » ? Et dans « La fille chante » ?"
+    reponseAttendue: "Pronom COD dans la première phrase (il remplace quelqu'un) ; article défini (déterminant) dans la seconde (devant un nom)."
+  - question: "Pourquoi le pronom a-t-il besoin d'un antécédent ?"
+    reponseAttendue: "Pour savoir de qui ou de quoi il parle et pour en retrouver le genre et le nombre."
+vocabulaire:
+  - terme: "pronom personnel"
+    definition: "Mot qui remplace un groupe nominal ou désigne une personne de la communication (je, tu, il, elle, nous, vous, ils, elles, le, la, les, lui, leur…)."
+  - terme: "antécédent"
+    definition: "Mot ou groupe de mots repris par un pronom."
+  - terme: "reprise pronominale"
+    definition: "Remplacement d'un groupe de mots déjà cité par un pronom."
+pourAllerPlusLoin: |
+  Les pronoms « en » et « y » reprennent aussi des groupes (« J'en veux », « J'y vais »). Ils ne font pas partie des
+  attendus de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

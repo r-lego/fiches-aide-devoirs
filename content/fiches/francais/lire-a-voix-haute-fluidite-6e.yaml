@@ -1,0 +1,96 @@
+id: francais/lire-a-voix-haute-fluidite-6e
+titre: "Lire avec fluidité et lire à voix haute avec expressivité"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.lire-avec-fluidite
+  - college-c3-2025.francais.6e.lecture.lire-voix-haute-expressivite
+prerequis: []
+voirAussi: [francais/oral-dire-pour-etre-compris-6e, francais/lire-une-oeuvre-6e]
+dureeLecture: 4
+enBref: >
+  Lire avec fluidité, c'est lire sans buter, par groupes de mots qui ont un sens, en respectant la
+  ponctuation. Lire à voix haute avec expressivité, c'est en plus faire entendre les émotions, les
+  dialogues et l'intention de l'auteur, en regardant son auditoire. Cela s'acquiert par la répétition.
+programme:
+  attendus:
+    - "Poursuivre l'entraînement à la lecture silencieuse et à voix haute, avec un phrasé et une prosodie (rythme, intonation) adaptés au texte."
+    - "Tenir compte des groupes de mots qui ont un sens, de la ponctuation et des liaisons."
+    - "Viser, en moyenne, environ 130 mots lus correctement par minute."
+    - "Lire à voix haute un texte de 10 à 20 lignes avec aisance et expressivité, en regardant l'auditoire."
+    - "Rendre les émotions des personnages et les intentions de l'auteur, et donner du rythme et de l'intonation aux dialogues d'un récit."
+    - "Prendre du plaisir à lire et à partager sa lecture."
+  horsProgramme:
+    - "Faire de la vitesse un but en soi : les 130 mots par minute sont un repère moyen, pas une note à exiger à chaque lecture."
+    - "Une diction de comédien : on attend une lecture claire et expressive, pas une interprétation théâtrale."
+comprendre: |
+  Un lecteur fluide ne déchiffre plus mot à mot : son œil prend des **groupes de mots** (« le vieux pêcheur », « ramenait ses filets »)
+  et sa voix suit le sens de la phrase. C'est important, car un élève qui bute sur chaque mot dépense toute son énergie à
+  décoder et comprend moins bien ce qu'il lit.
+  La fluidité repose sur trois points : lire **juste** (sans erreur ni mot sauté), lire **à un rythme naturel** (on repère
+  environ 130 mots par minute en moyenne en 6e, sans en faire une course) et lire **en respectant la ponctuation** (une pause
+  courte à la virgule, plus longue au point, une voix qui monte à la question).
+  L'expressivité ajoute le sens : on se demande qui parle, ce qu'il ressent, ce que veut l'auteur. Dans un dialogue de récit,
+  on change légèrement de voix, de rythme et de volume pour que l'auditeur reconnaisse le personnage, sans caricaturer.
+  Pour l'adulte qui aide : le plus efficace est de faire relire **plusieurs fois le même texte court**, d'abord en silence,
+  puis à voix haute. La deuxième ou la troisième lecture est presque toujours meilleure, et l'élève le constate.
+methode:
+  etapes:
+    - "Lire le texte une première fois en silence pour comprendre l'histoire et repérer les mots difficiles (noms propres, mots rares) ; chercher leur prononciation si besoin."
+    - "Repérer les groupes de mots et les marques de ponctuation ; on peut les marquer au crayon avec des barres (/) pour les pauses."
+    - "Se demander qui parle, ce qu'il ressent et dans quel ton dire chaque passage (calme, inquiet, joyeux, en colère)."
+    - "S'entraîner à voix haute deux ou trois fois, en ralentissant sur les passages difficiles, puis en retrouvant un rythme naturel."
+    - "Lire devant l'auditoire en levant régulièrement les yeux, avec une voix assez forte, sans se précipiter."
+  redaction: null
+exemples:
+  - enonce: "Calculer la vitesse de lecture d'un élève qui a lu correctement 156 mots en 1 minute 12 secondes."
+    solution: "1 minute 12 secondes = 72 secondes. 156 mots × 60 ÷ 72 = 130 mots par minute."
+    commentaire: "On ne compte que les mots lus correctement. 130 est le repère moyen visé en 6e ; un élève un peu en dessous progresse avec de l'entraînement régulier."
+  - enonce: "Découper en groupes de mots, pour la lecture : « Le vieux pêcheur ramenait ses filets au lever du jour. »"
+    solution: "Le vieux pêcheur / ramenait ses filets / au lever du jour."
+    commentaire: "Chaque groupe a un sens : qui ? que fait-il ? quand ? Lire par groupes évite de hacher la phrase mot à mot."
+  - enonce: "Comment lire à voix haute : « Sors d'ici ! » cria le géant. « Pitié… » murmura l'enfant."
+    solution: "Le premier dialogue se lit avec une voix forte, ferme, qui monte à la fin. Le second se lit plus doucement, plus lentement, avec une voix qui tremble un peu. Les deux voix doivent être différentes."
+    commentaire: "Les verbes « cria » et « murmura » donnent l'indice du ton à adopter."
+  - enonce: "Quel signe de ponctuation demande une pause courte, lequel une pause plus longue, lequel une voix qui monte ?"
+    solution: "La virgule : pause courte. Le point : pause plus longue, la voix descend. Le point d'interrogation : la voix monte à la fin de la question."
+contreExemples:
+  - enonce: "« Lire bien, c'est lire le plus vite possible. »"
+    pourquoiFaux: "Une lecture trop rapide mange les mots, ignore la ponctuation et empêche l'auditeur de comprendre. On vise un rythme naturel, adapté au texte."
+  - enonce: "Lire « Il pleurait, / et ses mains tremblaient. » d'une voix joyeuse et enjouée."
+    pourquoiFaux: "Le texte décrit un personnage triste ou bouleversé. Une voix joyeuse contredit le sens : l'expressivité doit suivre ce que le texte dit."
+erreursFrequentes:
+  - erreur: "Lire mot à mot, d'une voix monotone, sans tenir compte de la ponctuation."
+    cause: "L'élève met son attention sur le décodage de chaque mot ; il n'a plus de ressources pour penser au sens ni à la voix."
+    commentAider: "Faire relire le même passage deux ou trois fois. Lire une phrase à voix haute à sa place, puis la lui faire redire. Marquer les groupes de mots avec des barres."
+  - erreur: "Se précipiter ou lire trop bas par timidité, sans regarder l'auditoire."
+    cause: "Peur de se tromper ou d'être jugé : l'élève veut en finir vite."
+    commentAider: "Rassurer, faire lire d'abord à un seul auditeur bienveillant, puis à deux. Demander de lever les yeux à la fin de chaque phrase, pas en cours de phrase."
+expliquer:
+  - "Comparer la lecture à la musique : les notes sont les mots, mais ce qui rend la mélodie agréable, c'est le rythme et les silences. Les virgules et les points sont les silences de la lecture."
+  - "Enregistrer l'élève avec un téléphone, puis lui faire réécouter. Il entend lui-même les passages hachés et ceux qui sonnent juste, ce qui est plus parlant qu'un conseil."
+  - "Jouer à lire le même dialogue de trois façons (en colère, fatigué, joyeux) et deviner l'humeur lue : l'élève comprend que la voix porte le sens."
+  - "Pour le plaisir de lire : choisir un court passage qui plaît à l'élève (drôle, mystérieux) et le lire à tour de rôle, plutôt qu'un texte imposé."
+questions:
+  - question: "Pourquoi lire par groupes de mots aide-t-il à mieux comprendre ?"
+    reponseAttendue: "Parce que chaque groupe a un sens (qui, quoi, quand) ; on comprend la phrase au fur et à mesure au lieu de ne retenir que des mots isolés."
+  - question: "Que fait la voix à la virgule, au point, au point d'interrogation ?"
+    reponseAttendue: "Pause courte à la virgule ; pause plus longue au point, voix qui descend ; voix qui monte à la fin d'une question."
+  - question: "Quel indice du texte t'aide à choisir le ton d'un personnage qui parle ?"
+    reponseAttendue: "Le verbe qui introduit la parole (cria, murmura, soupira), les points d'exclamation ou de suspension, et la situation décrite."
+  - question: "Un élève lit 117 mots en 54 secondes. Quelle est sa vitesse en mots par minute ?"
+    reponseAttendue: "117 × 60 ÷ 54 = 130 mots par minute."
+vocabulaire:
+  - terme: "fluidité"
+    definition: "Capacité à lire sans buter, à un rythme naturel, en suivant le sens du texte."
+  - terme: "prosodie"
+    definition: "Rythme, pauses et intonation de la voix quand on lit ou qu'on parle."
+  - terme: "lecture expressive"
+    definition: "Lecture à voix haute qui fait entendre les émotions des personnages et l'intention de l'auteur."
+pourAllerPlusLoin: |
+  Facultatif : on peut apprendre un court texte (poème, extrait de théâtre) par cœur et le dire sans papier, ce qui
+  oblige à penser au sens plutôt qu'au décodage. Ce n'est pas exigé par le programme de 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

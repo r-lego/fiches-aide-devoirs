@@ -1,0 +1,88 @@
+id: francais/strategies-mot-inconnu-6e
+titre: "Comprendre un mot inconnu : déduire, vérifier, chercher"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.enrichir-son-vocabulaire
+prerequis: []
+voirAussi: [francais/formation-des-mots-6e, francais/etymologie-evolution-du-sens-6e]
+dureeLecture: 4
+enBref: >
+  Face à un mot inconnu, l'élève ne doit pas s'arrêter de lire : il essaie d'abord de déduire le
+  sens grâce à la phrase et à la forme du mot, puis il vérifie, et seulement ensuite il cherche
+  dans un dictionnaire. Il apprend à choisir seul la stratégie la plus efficace.
+programme:
+  attendus:
+    - "Choisir de manière autonome une stratégie pour comprendre un mot inconnu : déduire le sens, le vérifier, ou le rechercher."
+    - "Déduire le sens d'un mot à partir du contexte (la phrase, le texte) et de sa construction (famille de mots, préfixe, suffixe)."
+    - "Utiliser un dictionnaire (papier ou numérique) et choisir, parmi plusieurs sens, celui qui convient au texte."
+    - "Enrichir un vocabulaire spécifique lié aux différents univers de référence (les disciplines, les thèmes étudiés en classe)."
+  horsProgramme:
+    - "Connaissance savante de l'étymologie : une sensibilisation suffit à ce niveau."
+    - "Lecture des abréviations techniques d'un dictionnaire spécialisé."
+comprendre: |
+  Rencontrer un mot qu'on ne connaît pas est normal, même pour un adulte. L'objectif en 6e n'est pas de tout savoir,
+  mais d'avoir des réflexes efficaces et de décider soi-même lequel employer.
+  **Déduire.** On relit la phrase et celles qui l'entourent : que dit le texte autour du mot ? On regarde aussi le mot
+  lui-même : reconnaît-on un radical connu (« un **ensoleillé** » rappelle « soleil »), un préfixe (« **in**visible »),
+  un suffixe ? On peut aussi remplacer le mot par un autre que l'on propose.
+  **Vérifier.** L'hypothèse tient-elle quand on relit le texte avec le sens proposé ? Si la phrase reste cohérente,
+  c'est bon signe ; sinon on corrige.
+  **Rechercher.** Quand la déduction ne suffit pas, on ouvre le dictionnaire. Beaucoup de mots ont plusieurs sens : il
+  faut choisir celui qui correspond à la phrase. On peut aussi demander à quelqu'un.
+  Enfin, chaque matière a son vocabulaire propre (« périmètre » en maths, « érosion » en géographie). Le noter et le
+  réemployer l'aide à rester en mémoire.
+methode:
+  etapes:
+    - "Ne pas s'arrêter : lire la phrase en entier, puis la phrase d'avant et celle d'après."
+    - "Observer le mot : reconnaît-on un radical, un préfixe, un suffixe, un mot de la même famille ?"
+    - "Proposer un sens, ou un mot qui pourrait le remplacer, et relire le texte avec cette proposition pour la vérifier."
+    - "Si le doute reste, chercher dans le dictionnaire et choisir, parmi les sens donnés, celui qui convient au texte."
+    - "Noter le mot et sa définition (cahier de vocabulaire) pour le réemployer à l'oral et à l'écrit."
+  redaction: "On peut faire dire à l'élève : « Je ne connais pas ce mot. Dans la phrase, il est question de… ; il ressemble à… ; je pense qu'il veut dire… ; je vérifie dans le dictionnaire. »"
+exemples:
+  - enonce: "Dans la phrase « Le randonneur, **harassé** après dix heures de marche, s'effondra sur un banc », que peut signifier « harassé » ?"
+    solution: "Très fatigué, épuisé."
+    commentaire: "Le contexte suffit : dix heures de marche, s'effondrer sur un banc. On déduit le sens sans dictionnaire."
+  - enonce: "Comment deviner le sens de « **invisible** » et de « **imprévisible** » si on ne connaît pas ces mots ?"
+    solution: "Le préfixe « in- » exprime le plus souvent le contraire : invisible = qu'on ne peut pas voir ; imprévisible = qu'on ne peut pas prévoir."
+    commentaire: "On s'appuie sur la construction du mot (préfixe + radical). « in- » devient « im- » devant p, b, m."
+  - enonce: "Dans « Le **bureau** de mon père est rangé » et dans « Elle s'assoit à son **bureau** », « bureau » a-t-il le même sens ?"
+    solution: "Non : dans la première phrase, il s'agit d'une pièce ou d'un lieu de travail ; dans la seconde, d'un meuble. Un dictionnaire donne les deux sens, et le contexte permet de choisir."
+contreExemples:
+  - enonce: "(Raisonnement faux) « Je ne connais pas « harassé » mais je n'ai pas besoin de relire : cela veut sûrement dire « content », parce que le randonneur est arrivé. »"
+    pourquoiFaux: "Un sens deviné doit toujours être vérifié. Ici, la phrase parle de dix heures de marche et d'un randonneur qui s'effondre : « content » ne convient pas, « épuisé » oui. Une hypothèse non vérifiée peut être fausse."
+erreursFrequentes:
+  - erreur: "Sauter le mot et continuer à lire sans se poser de question."
+    cause: "L'élève préfère ne pas s'arrêter, ou pense qu'un mot inconnu ne va pas empêcher de comprendre."
+    commentAider: "Demander : « Que dirais-tu si on enlevait ce mot ? » ; si la phrase perd son sens, il faut s'y arrêter, puis revenir à la lecture."
+  - erreur: "Choisir le premier sens du dictionnaire sans le comparer à la phrase."
+    cause: "Le premier sens est le plus visible, mais beaucoup de mots ont plusieurs sens."
+    commentAider: "Faire relire la phrase avec chaque définition proposée et garder celle qui ne change pas le sens du texte."
+expliquer:
+  - "Comparer avec une enquête : le mot est un indice, la phrase et le texte sont les témoins, le dictionnaire est la dernière vérification. L'élève mène l'enquête avant d'ouvrir le dictionnaire."
+  - "Proposer un jeu : cacher un mot dans un texte court, demander à l'élève de proposer des mots possibles, puis de les tester en relisant la phrase."
+  - "Montrer l'intérêt du réemploi : demander de réutiliser le mot nouveau dans une phrase de la vie courante dans les jours qui suivent."
+questions:
+  - question: "Tu rencontres un mot que tu ne connais pas. Quelle est la première chose à faire ?"
+    reponseAttendue: "Relire la phrase (et celles autour) pour essayer de déduire le sens grâce au contexte."
+  - question: "Comment peux-tu vérifier le sens que tu as deviné ?"
+    reponseAttendue: "En relisant le texte avec ce sens à la place du mot : la phrase doit rester cohérente. On peut aussi consulter un dictionnaire."
+  - question: "Que fais-tu si un mot du dictionnaire a plusieurs définitions ?"
+    reponseAttendue: "Je les relis une à une avec la phrase et je garde celle qui convient au texte."
+  - question: "Cite un mot propre à une matière (maths, histoire, sciences…) et explique-le."
+    reponseAttendue: "Réponse libre vérifiée avec le cours, par exemple « angle » en maths ou « érosion » en géographie, expliqué avec les mots de l'élève."
+vocabulaire:
+  - terme: "contexte"
+    definition: "Ce qui entoure un mot (la phrase, le texte) et aide à comprendre son sens."
+  - terme: "radical"
+    definition: "Partie du mot qui porte le sens principal et que l'on retrouve dans les mots de la même famille."
+  - terme: "polysémie"
+    definition: "Fait qu'un mot ait plusieurs sens."
+pourAllerPlusLoin: |
+  Pour les curieux : certains mots ont une histoire qui éclaire leur sens (voir la fiche sur l'étymologie).
+  Ce n'est pas exigé pour comprendre un mot inconnu.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

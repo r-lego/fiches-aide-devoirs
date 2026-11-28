@@ -1,0 +1,81 @@
+id: maths/aire-parallelogramme-5e
+titre: "Calculer l'aire d'un parallélogramme et de figures complexes"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.aire-parallelogramme
+prerequis: [maths/aire-rectangle-6e, maths/aire-triangle-5e]
+voirAussi: [maths/conversions-longueurs-aires-5e, maths/parallelogramme-proprietes-5e]
+dureeLecture: 4
+enBref: >
+  L'aire d'un parallélogramme est sa base multipliée par la hauteur correspondante (perpendiculaire à la base, pas le côté
+  oblique). Pour une figure complexe, on la découpe en rectangles, triangles, parallélogrammes dont on additionne ou soustrait les aires.
+programme:
+  attendus:
+    - "Calculer l'aire d'un parallélogramme à partir d'une base et de la hauteur correspondante."
+    - "Calculer l'aire d'une figure complexe en la décomposant en figures usuelles (rectangle, triangle, parallélogramme) ou par soustraction."
+  horsProgramme:
+    - "Aire d'un trapèze avec formule : non citée dans cet item."
+    - "Calculs avec des racines carrées pour trouver une hauteur : hors niveau."
+comprendre: |
+  Un parallélogramme se transforme en rectangle de même aire : on coupe un triangle rectangle à une extrémité et on le recolle de
+  l'autre côté. Le rectangle obtenu a pour dimensions la **base** du parallélogramme et sa **hauteur**.
+  $$\mathcal{A}_{\text{parallélogramme}} = \text{base} \times \text{hauteur}.$$
+  La **hauteur** est la distance entre deux côtés parallèles : elle est **perpendiculaire** à la base. Ce n'est pas la longueur du
+  côté oblique, qui est plus longue. Chaque côté peut servir de base, avec sa hauteur correspondante.
+  Pour une **figure complexe**, on la décompose en figures dont on sait calculer l'aire (rectangles, triangles, parallélogrammes)
+  puis on additionne ; ou on enlève une partie à une figure simple (« rectangle moins un trou »).
+  On vérifie les unités (toutes les longueurs dans la même unité) et on écrit le résultat avec une unité d'aire (cm², m²…).
+methode:
+  etapes:
+    - "Repérer la base et la hauteur correspondante (perpendiculaire à la base)."
+    - "Pour une figure complexe : la découper en figures simples, nommer chaque morceau, et noter les dimensions utiles."
+    - "Calculer l'aire de chaque morceau avec la bonne formule."
+    - "Additionner (ou soustraire) les aires des morceaux."
+    - "Conclure avec l'unité d'aire et vérifier l'ordre de grandeur."
+  redaction: "« L'aire du parallélogramme est $\\mathcal{A} = \\text{base} \\times \\text{hauteur} = 7 \\times 4 = 28$ cm². »"
+exemples:
+  - enonce: "Un parallélogramme a une base de 7 cm et la hauteur correspondante de 4 cm. Calculer son aire."
+    solution: "$\\mathcal{A} = 7 \\times 4 = 28$ cm²."
+  - enonce: "Un parallélogramme ABCD a $AB = 8$ cm, $AD = 5$ cm et la hauteur relative à [AB] mesure 4 cm. Calculer son aire."
+    solution: "Base [AB] et hauteur 4 cm : $\\mathcal{A} = 8 \\times 4 = 32$ cm²."
+    commentaire: "5 cm est la longueur du côté oblique, pas une hauteur : on ne l'utilise pas."
+  - enonce: "Une figure est formée d'un rectangle de 6 cm sur 4 cm surmonté d'un triangle de base 6 cm (le côté du rectangle) et de hauteur 3 cm. Calculer son aire."
+    solution: "Rectangle : $6 \\times 4 = 24$ cm². Triangle : $\\dfrac{6 \\times 3}{2} = 9$ cm². Aire totale : $24 + 9 = 33$ cm²."
+  - enonce: "Un parallélogramme a pour aire 36 cm² et pour base 9 cm. Quelle est la hauteur ?"
+    solution: "$9 \\times h = 36$, donc $h = 36 \\div 9 = 4$ cm."
+contreExemples:
+  - enonce: "Parallélogramme de base 8 cm, côté oblique 5 cm, hauteur 4 cm : « $\\mathcal{A} = 8 \\times 5 = 40$ cm² »."
+    pourquoiFaux: "5 cm est le côté oblique, pas la hauteur. L'aire est $8 \\times 4 = 32$ cm²."
+  - enonce: "Parallélogramme de base 7 cm et de hauteur 4 cm : « $\\mathcal{A} = \\dfrac{7 \\times 4}{2} = 14$ cm² »."
+    pourquoiFaux: "La division par 2 est celle du triangle. Le parallélogramme a pour aire 28 cm², comme un rectangle de même base et même hauteur."
+erreursFrequentes:
+  - erreur: "Prendre le côté oblique pour la hauteur."
+    cause: "L'élève utilise les longueurs données comme celles du rectangle, par habitude."
+    commentAider: "Faire tracer la hauteur à l'équerre et la comparer au côté oblique."
+  - erreur: "Mélanger les unités (cm et m) dans une figure complexe."
+    cause: "Les données sont dans des unités différentes dans l'énoncé."
+    commentAider: "Réécrire toutes les longueurs dans la même unité avant de calculer."
+expliquer:
+  - "Découper un parallélogramme en papier, détacher le triangle rectangle d'un bout et le recoller de l'autre côté pour former un rectangle."
+  - "Dessiner un parallélogramme sur quadrillage et compter les carreaux entiers et demi-carreaux."
+  - "Pour une figure complexe : tracer des traits de découpage et colorier chaque morceau d'une couleur."
+questions:
+  - question: "Aire d'un parallélogramme de base 10 cm et de hauteur 6 cm ?"
+    reponseAttendue: "$10 \\times 6 = 60$ cm²."
+  - question: "La hauteur est-elle égale à la longueur du côté oblique ?"
+    reponseAttendue: "Non : la hauteur est perpendiculaire à la base et plus petite que le côté oblique."
+  - question: "Un parallélogramme a une aire de 48 cm² et une hauteur de 6 cm. Quelle est la base ?"
+    reponseAttendue: "$48 \\div 6 = 8$ cm."
+  - question: "Comment calculer l'aire d'un rectangle de 10 cm sur 8 cm dont on a enlevé un carré de 2 cm de côté ?"
+    reponseAttendue: "$10 \\times 8 - 2 \\times 2 = 80 - 4 = 76$ cm²."
+vocabulaire:
+  - terme: "hauteur d'un parallélogramme"
+    definition: "Distance entre deux côtés parallèles, mesurée perpendiculairement à ces côtés."
+  - terme: "figure complexe"
+    definition: "Figure que l'on peut découper en figures usuelles pour calculer son aire."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

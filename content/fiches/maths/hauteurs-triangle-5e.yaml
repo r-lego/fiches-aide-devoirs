@@ -1,0 +1,88 @@
+id: maths/hauteurs-triangle-5e
+titre: "Les hauteurs d'un triangle : définition, tracé, concours"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.hauteurs
+  - college-c4-2026.maths.5e.espace-geometrie.hauteurs-concourantes
+prerequis: [maths/droites-perpendiculaires-6e, maths/automatismes-triangles-5e]
+voirAussi: [maths/aire-triangle-5e, maths/medianes-triangle-5e, maths/mediatrices-cercle-circonscrit-5e]
+dureeLecture: 4
+enBref: >
+  Une hauteur d'un triangle est la droite qui passe par un sommet et qui est perpendiculaire à la droite portant le côté
+  opposé. Un triangle a trois hauteurs, et elles se coupent toujours en un même point.
+programme:
+  attendus:
+    - "Définir une hauteur d'un triangle."
+    - "Tracer les trois hauteurs d'un triangle à l'équerre, dans les cas d'un triangle acutangle, rectangle ou obtusangle."
+    - "Savoir que les trois hauteurs d'un triangle sont concourantes."
+  horsProgramme:
+    - "Démontrer la concourance des hauteurs : elle est admise ou constatée sur des figures."
+    - "Calculs avec l'orthocentre, géométrie dans le repère : hors niveau."
+comprendre: |
+  Dans un triangle ABC, la **hauteur issue de A** est la droite qui passe par A et qui est **perpendiculaire** à la
+  droite (BC), celle qui porte le côté opposé. On la trace à l'équerre : un côté de l'équerre le long de (BC), l'autre
+  passant par A. Le triangle a trois hauteurs, une par sommet.
+  Le mot « hauteur » désigne aussi la longueur du segment entre le sommet et la droite (BC) ; c'est la distance de A à
+  cette droite, utile pour calculer l'aire.
+  Les hauteurs ne sont pas toujours à l'intérieur du triangle. Dans un triangle **rectangle**, deux hauteurs sont les côtés
+  de l'angle droit. Dans un triangle **obtusangle** (un angle obtus), deux hauteurs sont à l'extérieur : il faut prolonger le
+  côté pour y poser l'équerre.
+  Il y a une propriété remarquable : **les trois hauteurs d'un triangle se coupent en un seul point**. On dit qu'elles sont
+  **concourantes**. Ce point est à l'intérieur du triangle si tous les angles sont aigus, au sommet de l'angle droit pour un
+  triangle rectangle, et à l'extérieur pour un triangle obtusangle. Tracer deux hauteurs suffit alors pour trouver la troisième.
+methode:
+  etapes:
+    - "Choisir un sommet et repérer le côté opposé."
+    - "Prolonger au besoin le côté opposé pour avoir une droite assez longue (triangle obtusangle)."
+    - "Poser l'équerre avec un côté contre cette droite, et faire glisser jusqu'à ce que l'autre côté passe par le sommet."
+    - "Tracer la droite perpendiculaire, coder l'angle droit."
+    - "Recommencer pour les deux autres sommets et constater que les trois hauteurs se coupent en un point."
+  redaction: null
+exemples:
+  - enonce: "Dans le triangle ABC acutangle, comment tracer la hauteur issue de A ?"
+    solution: "On trace la perpendiculaire à (BC) passant par A, à l'équerre. Elle coupe (BC) en un point H, pied de la hauteur ; la hauteur est la droite (AH)."
+  - enonce: "ABC est rectangle en A. Quelle est la hauteur issue de B ? Où se coupent les trois hauteurs ?"
+    solution: "(AB) est perpendiculaire à (AC) et passe par B : c'est la hauteur issue de B. De même (AC) est la hauteur issue de C. Ces deux hauteurs se coupent en A, donc les trois hauteurs se coupent en A (la troisième, issue de A, passe aussi par A)."
+    commentaire: "Dans un triangle rectangle, le point de concours est le sommet de l'angle droit."
+  - enonce: "Dans un triangle ABC où l'angle en B est obtus, la hauteur issue de A est-elle à l'intérieur du triangle ?"
+    solution: "Non : la perpendiculaire à (BC) passant par A coupe la droite (BC) sur le prolongement de [BC], en dehors du segment. La hauteur est à l'extérieur du triangle."
+contreExemples:
+  - enonce: "« La hauteur issue de A est le segment qui joint A au milieu de [BC]. »"
+    pourquoiFaux: "Ce segment est la médiane. La hauteur est perpendiculaire à (BC) ; elle ne passe par le milieu de [BC] que dans certains triangles (par exemple isocèle en A)."
+  - enonce: "« Dans un triangle obtusangle, on ne peut pas tracer toutes les hauteurs. »"
+    pourquoiFaux: "On peut toujours les tracer : il suffit de prolonger les côtés. Les hauteurs peuvent être à l'extérieur du triangle."
+erreursFrequentes:
+  - erreur: "Tracer une médiane à la place d'une hauteur."
+    cause: "Les deux partent d'un sommet vers le côté opposé ; l'élève n'utilise pas l'équerre."
+    commentAider: "Rappeler : hauteur = perpendiculaire (équerre) ; médiane = milieu (règle)."
+  - erreur: "Ne pas savoir tracer la hauteur quand elle sort du triangle."
+    cause: "L'élève cherche à placer l'équerre sur le segment et non sur la droite prolongée."
+    commentAider: "Faire prolonger le côté au crayon, puis poser l'équerre sur cette droite."
+expliquer:
+  - "Tenir un triangle découpé et le suspendre : la hauteur est la « verticale » quand un côté est posé au sol. C'est pourquoi on parle de hauteur."
+  - "Mesurer la hauteur de la même figure en posant le triangle sur chacun de ses côtés : trois positions, trois hauteurs."
+  - "Dessiner les trois hauteurs dans trois triangles différents (acutangle, rectangle, obtusangle) et observer où se coupe le point de concours."
+questions:
+  - question: "Qu'est-ce que la hauteur issue de A dans le triangle ABC ?"
+    reponseAttendue: "La droite passant par A et perpendiculaire à (BC)."
+  - question: "Combien de hauteurs a un triangle ?"
+    reponseAttendue: "Trois, une par sommet."
+  - question: "Que sait-on des trois hauteurs d'un triangle ?"
+    reponseAttendue: "Elles se coupent en un même point : elles sont concourantes."
+  - question: "Dans un triangle rectangle en A, où se coupent les hauteurs ?"
+    reponseAttendue: "En A, le sommet de l'angle droit."
+vocabulaire:
+  - terme: "hauteur"
+    definition: "Droite passant par un sommet du triangle et perpendiculaire à la droite qui porte le côté opposé ; aussi la longueur correspondante."
+  - terme: "concourantes"
+    definition: "Se dit de droites qui passent toutes par un même point."
+  - terme: "triangle obtusangle"
+    definition: "Triangle qui a un angle obtus (plus grand que 90°)."
+pourAllerPlusLoin: |
+  Le point de concours des hauteurs porte le nom d'orthocentre. Le programme demande seulement de savoir que les hauteurs
+  se coupent en un point.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

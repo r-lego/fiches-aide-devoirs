@@ -1,0 +1,94 @@
+id: maths/distributivite-5e
+titre: "La distributivité : calculer plus vite, développer et factoriser"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.distributivite-simple
+  - college-c4-2026.maths.5e.nombres-calcul.distributivite-k
+prerequis: [maths/priorites-operatoires-5e]
+voirAussi: [maths/vocabulaire-calcul-5e, maths/reduire-expression-5e]
+dureeLecture: 5
+enBref: >
+  Multiplier un nombre par une somme (ou une différence), c'est multiplier chaque terme puis
+  additionner (ou soustraire) : k(a + b) = ka + kb et k(a − b) = ka − kb. Cela aide à calculer de tête
+  (7 × 102) et, avec des lettres, à développer ou à factoriser.
+programme:
+  attendus:
+    - "Utiliser la distributivité simple sur des exemples numériques pour calculer mentalement (7 × 102, 6 × 98)."
+    - "Développer une expression littérale de la forme k(a + b) ou k(a − b) (par exemple 3(x + 4))."
+    - "Factoriser une somme ou une différence qui a un facteur commun simple (par exemple 5x + 15)."
+  horsProgramme:
+    - "La double distributivité $(a + b)(c + d)$ : elle est étudiée en 4e."
+    - "Les identités remarquables : elles viennent en 3e."
+comprendre: |
+  Une multiplication par une somme se « distribue » sur chaque terme. Pour $4 \times 13$, on peut penser
+  $4 \times (10 + 3) = 4 \times 10 + 4 \times 3 = 40 + 12 = 52$. Une figure aide : un rectangle de 4 lignes sur 13
+  colonnes se découpe en un rectangle de 4 sur 10 et un rectangle de 4 sur 3.
+  La relation générale s'écrit $k(a + b) = ka + kb$, et de même $k(a - b) = ka - kb$. En calcul mental, elle sert
+  à décomposer un nombre difficile en un nombre simple plus ou moins un petit écart : $7 \times 102 = 7 \times 100 + 7 \times 2$.
+  Lue de gauche à droite, c'est **développer** ; lue de droite à gauche, c'est **factoriser** : on repère le
+  facteur commun de $5x + 15$ (c'est 5, car $15 = 5 \times 3$) et on écrit $5(x + 3)$.
+  Avec une lettre, le signe $\times$ est sous-entendu : $3(x + 4)$ signifie $3 \times (x + 4)$. On ne peut pas
+  « oublier » un terme : le facteur 3 multiplie $x$ **et** 4.
+methode:
+  etapes:
+    - "Repérer le nombre qui multiplie la parenthèse (pour développer) ou le facteur commun à tous les termes (pour factoriser)."
+    - "Pour développer : multiplier chaque terme de la parenthèse par ce nombre, en gardant le signe + ou − entre eux."
+    - "Pour factoriser : écrire le facteur commun, puis, entre parenthèses, ce qu'il faut lui multiplier pour retrouver chaque terme."
+    - "Contrôler en remplaçant la lettre par un nombre simple (par exemple 2) dans les deux expressions : les valeurs doivent être égales."
+  redaction: "Sur la copie : $A = 3(x + 4)$ donc $A = 3 \\times x + 3 \\times 4 = 3x + 12$."
+exemples:
+  - enonce: "Calculer mentalement $7 \\times 102$."
+    solution: "$7 \\times 102 = 7 \\times (100 + 2) = 7 \\times 100 + 7 \\times 2 = 700 + 14 = 714$."
+    commentaire: null
+  - enonce: "Calculer mentalement $6 \\times 98$."
+    solution: "$6 \\times 98 = 6 \\times (100 - 2) = 600 - 12 = 588$."
+    commentaire: "On utilise une différence : 98 est proche de 100."
+  - enonce: "Développer $3(x + 4)$ puis $2(x - 5)$."
+    solution: "$3(x + 4) = 3 \\times x + 3 \\times 4 = 3x + 12$. $2(x - 5) = 2 \\times x - 2 \\times 5 = 2x - 10$."
+    commentaire: "Vérification pour $x = 1$ : $3 \\times 5 = 15$ et $3 + 12 = 15$."
+  - enonce: "Factoriser $5x + 15$ puis $6x - 12$."
+    solution: "$5x + 15 = 5 \\times x + 5 \\times 3 = 5(x + 3)$. $6x - 12 = 6 \\times x - 6 \\times 2 = 6(x - 2)$."
+    commentaire: "Vérification pour $x = 2$ : $5 \\times 2 + 15 = 25$ et $5 \\times (2 + 3) = 25$."
+contreExemples:
+  - enonce: "« $3(x + 4) = 3x + 4$ »"
+    pourquoiFaux: "Le facteur 3 multiplie aussi le 4. Pour $x = 2$, le membre de gauche vaut $3 \\times 6 = 18$ et celui de droite vaut $6 + 4 = 10$ : les deux valeurs diffèrent."
+  - enonce: "« $2(x - 5) = 2x - 5$ »"
+    pourquoiFaux: "On a oublié de multiplier le 5 par 2. Pour $x = 6$ : $2 \\times 1 = 2$ à gauche, $12 - 5 = 7$ à droite. Le bon développement est $2x - 10$."
+erreursFrequentes:
+  - erreur: "Ne multiplier que le premier terme de la parenthèse."
+    cause: "L'élève lit $3(x + 4)$ comme « 3 fois x », puis recopie le reste."
+    commentAider: "Dessiner un rectangle de largeur 3 et de longueur $x + 4$ découpé en deux, et demander l'aire de chaque morceau."
+  - erreur: "Utiliser la distributivité sur un produit : « $3 \\times (4 \\times 5) = 12 \\times 15$ »."
+    cause: "L'élève applique « on multiplie tout » à toutes les parenthèses."
+    commentAider: "Faire calculer les deux côtés : $3 \\times 20 = 60$, alors que $12 \\times 15 = 180$. La distributivité concerne une somme ou une différence entre parenthèses."
+  - erreur: "En factorisant, oublier le « 1 » : écrire $5x + 5 = 5(x)$."
+    cause: "Le terme 5 contient le facteur 5 une fois, mais l'élève ne le voit pas."
+    commentAider: "Faire écrire $5 = 5 \\times 1$ : on obtient $5x + 5 \\times 1 = 5(x + 1)$."
+expliquer:
+  - "Utiliser l'aire d'un rectangle : un rectangle de largeur 3 et de longueur $x + 4$ se coupe en un rectangle $3 \\times x$ et un rectangle $3 \\times 4$. L'aire totale est la somme des deux aires."
+  - "Pour le calcul mental, penser à la monnaie : 7 billets de 100 € plus 7 fois 2 € font 714 €. On « distribue » les 7 sur les deux parties de 102."
+  - "Pour factoriser, demander d'abord « par quel nombre peut-on diviser chaque terme ? », puis écrire le quotient dans la parenthèse. Vérifier en redéveloppant."
+questions:
+  - question: "Calculer $4 \\times (10 + 3)$ avec la distributivité."
+    reponseAttendue: "$4 \\times 10 + 4 \\times 3 = 40 + 12 = 52$."
+  - question: "Comment calculer $9 \\times 98$ de tête ?"
+    reponseAttendue: "$9 \\times (100 - 2) = 900 - 18 = 882$."
+  - question: "Développer $5(a + 2)$."
+    reponseAttendue: "$5a + 10$."
+  - question: "Factoriser $6x - 12$."
+    reponseAttendue: "$6(x - 2)$ : 6 est le facteur commun."
+  - question: "Comment vérifier un développement ou une factorisation avec un nombre ?"
+    reponseAttendue: "On remplace la lettre par un nombre simple dans les deux expressions, et on vérifie qu'on obtient la même valeur."
+vocabulaire:
+  - terme: "développer"
+    definition: "Transformer un produit en somme ou différence : $3(x + 4)$ devient $3x + 12$."
+  - terme: "factoriser"
+    definition: "Transformer une somme ou différence en produit, en repérant un facteur commun : $3x + 12$ devient $3(x + 4)$."
+  - terme: "facteur commun"
+    definition: "Nombre (ou lettre) qui multiplie chacun des termes d'une somme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

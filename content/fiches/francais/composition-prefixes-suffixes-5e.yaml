@@ -1,0 +1,91 @@
+id: francais/composition-prefixes-suffixes-5e
+titre: "Préfixes, radicaux, suffixes : la formation des mots"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.composition-d-un-mot-prefixe-radical-suffixe
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.sens-prefixes-suffixes-frequents
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.formation-des-mots-analogies-regularites
+prerequis: [francais/familles-de-mots-5e]
+voirAussi: [francais/etymologie-5e, francais/neologisme-5e]
+dureeLecture: 5
+enBref: >
+  Beaucoup de mots se fabriquent en ajoutant un préfixe avant un radical ou un suffixe après lui :
+  « refaire », « défaire », « faisable ». Connaitre le sens des préfixes et suffixes fréquents permet de
+  deviner le sens de mots nouveaux et de repérer des régularités.
+programme:
+  attendus:
+    - "Décomposer un mot en préfixe, radical et suffixe pour en déduire le sens."
+    - "Connaitre le sens des préfixes et suffixes les plus fréquents."
+    - "Repérer des analogies et des régularités dans la formation des mots (mêmes préfixes ou suffixes dans plusieurs mots)."
+  horsProgramme:
+    - "Les préfixes et suffixes rares ou savants : on se limite aux plus fréquents (re-, dé-/dés-, in-/im-, pré-, anti- ; -able, -eur, -tion, -ment, -ité par exemple)."
+    - "Les mots composés de deux radicaux grecs ou latins sont abordés dans la fiche sur l'étymologie."
+comprendre: |
+  Un mot construit se découpe en parties. Le **radical** porte le sens de base. Le **préfixe** se place avant lui et
+  change son sens : « **dé**faire » est le contraire de faire. Le **suffixe** se place après et indique souvent la
+  nature du mot ou une idée : « faisa**ble** » (qui peut être fait). Ainsi, « imprévisible » = im- (contraire) + prévisible :
+  qui ne peut pas être prévu.
+  Quelques préfixes fréquents : re- (de nouveau : refaire), dé-/dés- (contraire : défaire, désobéir), in-/im-/il-/ir-
+  (contraire : incapable, impossible), pré- (avant : préhistoire), anti- (contre : antivol). Quelques suffixes
+  fréquents : -able / -ible (qui peut être : lavable), -eur / -euse (celui qui fait : chanteur), -tion (action : décoration),
+  -ment (manière : doucement), -ité (qualité : fragilité).
+  Ces formations sont régulières : « lire », « lisible », « illisible », « relire » suivent la même mécanique que
+  « faire », « faisable », « infaisable », « refaire ». Attention : on ne peut pas toujours couper un mot en
+  morceaux (« reste » ne veut pas dire « de nouveau être »). Le test : le mot sans le préfixe existe-t-il et garde-t-il un lien de sens ?
+methode:
+  etapes:
+    - "Chercher un morceau reconnu au début du mot (préfixe possible) et à la fin (suffixe possible)."
+    - "Vérifier que ce qui reste est un radical connu, avec un lien de sens."
+    - "Dire le sens du préfixe et du suffixe, puis reconstruire le sens du mot."
+    - "Chercher un mot construit de la même façon pour confirmer (analogie)."
+  redaction: null
+exemples:
+  - enonce: "Décomposer et expliquer « **inattendu** »."
+    solution: "in- (contraire) + attendu : qui n'était pas attendu."
+    commentaire: "Cas simple : le radical « attendu » existe tel quel."
+  - enonce: "Décomposer et expliquer « **déboisement** »."
+    solution: "dé- (contraire, enlever) + boiser + -ment (action) : action d'enlever les arbres d'une zone."
+    commentaire: "On retrouve dé- dans « défaire » et -ment dans « arrachement » : même régularité."
+  - enonce: "Décomposer « **imprévisible** » et trouver deux mots construits de la même façon."
+    solution: "im- (contraire) + prévisible (prévoir + -ible) : qui ne peut pas être prévu. Mots analogues : impensable, inimaginable."
+    commentaire: "Le préfixe devient im- devant un radical commençant par p (impossible, imprévu)."
+contreExemples:
+  - enonce: "« « Reste » se décompose en re- + ste : « de nouveau » + « ste ». »"
+    pourquoiFaux: "« ste » n'est pas un radical et le lien de sens est inexistant. Ce n'est pas un mot construit avec un préfixe : « reste » vient du verbe « rester »."
+  - enonce: "« Tous les mots qui commencent par in- ont un sens contraire. »"
+    pourquoiFaux: "Dans « intérieur », « inviter » ou « insecte », in- n'est pas un préfixe de négation : le reste du mot n'a pas de lien de sens avec une idée de contraire. Il faut vérifier que ce qui suit existe et que le sens est bien inversé."
+erreursFrequentes:
+  - erreur: "Couper un mot au hasard (re-ste, en-tre, par-ti) en voyant une lettre qui ressemble à un préfixe."
+    cause: "L'élève connait quelques préfixes et les cherche partout."
+    commentAider: "Faire le test : « Le mot sans le préfixe existe-t-il ? Garde-t-il un rapport de sens ? »"
+  - erreur: "Écrire « inpossible » au lieu de « impossible »."
+    cause: "L'élève applique in- sans connaitre la régularité devant p, b, m."
+    commentAider: "Montrer une série (impossible, imbuvable, immangeable) et demander ce qu'ont en commun les lettres qui suivent."
+expliquer:
+  - "Comparer avec un jeu de construction : le radical est la pièce de base, le préfixe et le suffixe sont des pièces à clipser avant et après. On peut défaire et refaire."
+  - "Faire un tableau à trois colonnes (préfixe, radical, suffixe) pour une dizaine de mots, que l'élève complète avec un surligneur de trois couleurs."
+  - "Proposer de créer des mots plausibles en classe (« dé-ranger », « dé-penser ») puis de vérifier s'ils existent : cela montre la régularité de la formation."
+questions:
+  - question: "Que veut dire le préfixe de « refaire » ? Et celui de « défaire » ?"
+    reponseAttendue: "re- : de nouveau ; dé- : le contraire, défaire ce qui a été fait."
+  - question: "Décompose « lavable » et donne son sens."
+    reponseAttendue: "lav(er) + -able : qui peut être lavé."
+  - question: "Quel est le contraire de « lisible » ? Comment est-il formé ?"
+    reponseAttendue: "« Illisible » : le préfixe il- (contraire) devant le mot qui commence par l."
+  - question: "Pourquoi « reste » n'est-il pas formé avec le préfixe re- ?"
+    reponseAttendue: "Parce que « ste » n'est pas un radical : le mot n'est pas construit avec re-."
+vocabulaire:
+  - terme: "préfixe"
+    definition: "Élément placé avant le radical, qui modifie son sens (re-, dé-, in-…)."
+  - terme: "suffixe"
+    definition: "Élément placé après le radical, qui forme un mot nouveau (-able, -eur, -tion…)."
+  - terme: "radical"
+    definition: "Partie qui porte le sens principal du mot et qu'on retrouve dans sa famille."
+pourAllerPlusLoin: |
+  Les élèves curieux peuvent chercher les mots construits avec plusieurs suffixes (« inoubliablement ») ou comparer
+  des préfixes de sens proche (in-, a-, anti-). Ce n'est pas exigé au niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

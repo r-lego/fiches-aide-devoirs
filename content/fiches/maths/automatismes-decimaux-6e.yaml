@@ -1,0 +1,76 @@
+id: maths/automatismes-decimaux-6e
+titre: "Automatismes : dixièmes, centièmes, millièmes et multiplication ou division par 10, 100, 1 000"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.automatismes-nombres-decimaux
+prerequis: [maths/numeration-rang-unites-6e]
+voirAussi: [maths/decimaux-multiplier-diviser-10-100-1000-6e, maths/decimaux-reconnaitre-ecritures-6e]
+dureeLecture: 4
+enBref: >
+  Quelques résultats doivent être sus par cœur : 1/10 = 0,1 ; 1/100 = 0,01 ; 1/1 000 = 0,001,
+  et 1 = 10/10 = 100/100. Multiplier ou diviser par 10, 100, 1 000 déplace les chiffres
+  de 1, 2 ou 3 rangs par rapport à la virgule.
+programme:
+  attendus:
+    - "Restituer sans calcul les relations entre 1/1 000, 1/100, 1/10 et 1 (par exemple 1 = 10/10 = 100/100 ; 1/10 = 10/100 ; 1 = 10 × 1/10 ; 1/10 = 10 × 1/100)."
+    - "Restituer les équivalences 1/10 = 0,1 ; 1/100 = 0,01 ; 1/1 000 = 0,001."
+    - "Passer sans hésiter d'une fraction décimale (ou d'une somme de fractions décimales) à l'écriture à virgule, et inversement."
+    - "Multiplier un nombre décimal par 1, 10, 100 ou 1 000, et le diviser par 1, 10, 100 ou 1 000, en s'appuyant sur la numération."
+  horsProgramme: []
+comprendre: |
+  Ces automatismes reposent sur une seule idée : chaque rang vaut dix fois le rang à sa droite. Un dixième, c'est $\frac{1}{10}$ ; dix dixièmes font une unité ; un centième est un dixième partagé en dix, et ainsi de suite. D'où les égalités à connaître : $1 = \frac{10}{10} = \frac{100}{100} = \frac{1\,000}{1\,000}$, $\frac{1}{10} = \frac{10}{100}$, $\frac{1}{100} = \frac{10}{1\,000}$.
+  Une fraction décimale (dénominateur 10, 100 ou 1 000) s'écrit directement à virgule : $\frac{7}{10} = 0{,}7$, $\frac{35}{100} = 0{,}35$, $\frac{237}{1\,000} = 0{,}237$. Le nombre de zéros du dénominateur donne le nombre de chiffres après la virgule.
+  Pour multiplier par 10, 100 ou 1 000, chaque chiffre prend une valeur 10, 100 ou 1 000 fois plus grande : il se décale de 1, 2 ou 3 rangs vers la gauche, la virgule restant à sa place. Pour diviser, le décalage se fait vers la droite. Multiplier ou diviser par 1 ne change rien.
+methode:
+  etapes:
+    - "Pour une fraction décimale : compter les zéros du dénominateur, c'est le nombre de chiffres après la virgule (37/100 : deux chiffres, donc 0,37)."
+    - "Pour une somme de fractions décimales : écrire chaque morceau à son rang (3 unités, 5 dixièmes, 2 centièmes : 3,52)."
+    - "Pour multiplier par 10, 100, 1 000 : décaler chaque chiffre de 1, 2 ou 3 rangs vers la gauche ; compléter par des zéros si nécessaire."
+    - "Pour diviser par 10, 100, 1 000 : décaler chaque chiffre de 1, 2 ou 3 rangs vers la droite ; écrire un 0 devant la virgule si besoin."
+exemples:
+  - enonce: "Compléter : $\\frac{1}{10} = \\frac{\\dots}{100}$ ; $1 = \\frac{\\dots}{1\\,000}$ ; $\\frac{1}{100} = \\frac{\\dots}{1\\,000}$."
+    solution: "$\\frac{1}{10} = \\frac{10}{100}$ ; $1 = \\frac{1\\,000}{1\\,000}$ ; $\\frac{1}{100} = \\frac{10}{1\\,000}$."
+  - enonce: "Écrire à virgule : $\\frac{9}{100}$ ; $\\frac{125}{10}$ ; $4 + \\frac{3}{10} + \\frac{5}{100}$. Puis écrire 0,006 en fraction."
+    solution: "$\\frac{9}{100} = 0{,}09$ ; $\\frac{125}{10} = 12{,}5$ ; $4 + \\frac{3}{10} + \\frac{5}{100} = 4{,}35$ ; $0{,}006 = \\frac{6}{1\\,000}$."
+    commentaire: "Pour $\\frac{125}{10}$, on peut voir 125 dixièmes, c'est-à-dire 12 unités et 5 dixièmes."
+  - enonce: "Calculer $3{,}45 \\times 10$ ; $0{,}07 \\times 100$ ; $2{,}5 \\times 1\\,000$."
+    solution: "$3{,}45 \\times 10 = 34{,}5$ ; $0{,}07 \\times 100 = 7$ ; $2{,}5 \\times 1\\,000 = 2\\,500$."
+    commentaire: "Dans le dernier cas, il faut compléter par deux zéros pour que les chiffres atteignent leur nouveau rang."
+  - enonce: "Calculer $52{,}3 \\div 10$ ; $8 \\div 100$ ; $4{,}6 \\div 1\\,000$."
+    solution: "$52{,}3 \\div 10 = 5{,}23$ ; $8 \\div 100 = 0{,}08$ ; $4{,}6 \\div 1\\,000 = 0{,}0046$."
+contreExemples:
+  - enonce: "$2{,}5 \\times 10 = 2{,}50$"
+    pourquoiFaux: "2,50 est seulement une autre écriture de 2,5 : le nombre n'a pas changé. Multiplier par 10 décale les chiffres d'un rang : $2{,}5 \\times 10 = 25$."
+  - enonce: "$\\frac{1}{100} = 0{,}1$"
+    pourquoiFaux: "Un centième se place au rang des centièmes, deuxième chiffre après la virgule : $\\frac{1}{100} = 0{,}01$. L'écriture 0,1 représente un dixième."
+erreursFrequentes:
+  - erreur: "Dire qu'on « ajoute un zéro » pour multiplier par 10 (et écrire 3,5 × 10 = 3,50)."
+    cause: "La règle apprise avec les entiers marche pour 35 × 10 = 350, mais elle n'a plus de sens avec une virgule."
+    commentAider: "Revenir au décalage : le 3 passe des unités aux dizaines, le 5 des dixièmes aux unités. On obtient 35. Le tableau de numération rend cela visible."
+  - erreur: "Déplacer la virgule dans le mauvais sens (diviser par 100 en écrivant 4,5 ÷ 100 = 450)."
+    cause: "L'élève retient « on déplace la virgule » sans se demander si le résultat doit être plus grand ou plus petit."
+    commentAider: "Demander d'abord : « Diviser, est-ce que le nombre grandit ou diminue ? ». Vérifier le résultat avec un ordre de grandeur."
+expliquer:
+  - "Partir de l'argent : 1 euro = 10 pièces de 10 centimes = 100 pièces de 1 centime. Les pièces de 10 centimes sont les dixièmes, celles de 1 centime les centièmes ; on retrouve 1/10 = 0,1 et 1/100 = 0,01."
+  - "Dans un tableau de numération, écrire 3,45 en plaçant un chiffre par colonne, puis décaler chaque chiffre d'une colonne vers la gauche pour multiplier par 10. La virgule ne bouge pas, ce sont les chiffres qui changent de rang."
+  - "Faire des séances courtes et régulières à l'oral (une minute) : le calcul automatique se construit par répétition, pas par explication."
+questions:
+  - question: "Quelle fraction de 100 est égale à 1/10 ?"
+    reponseAttendue: "10/100."
+  - question: "Écrire 3/1 000 à virgule."
+    reponseAttendue: "0,003."
+  - question: "Calculer 0,6 × 100 puis 0,6 ÷ 10."
+    reponseAttendue: "60 et 0,06."
+  - question: "Écrire 7 + 2/10 + 9/1 000 à virgule."
+    reponseAttendue: "7,209 (pas de centièmes : on écrit un 0 à ce rang)."
+  - question: "Combien faut-il de dixièmes pour faire une unité ? Et de centièmes ?"
+    reponseAttendue: "10 dixièmes ; 100 centièmes."
+vocabulaire:
+  - terme: "fraction décimale"
+    definition: "Une fraction dont le dénominateur est 10, 100, 1 000… (par exemple 7/10 ou 35/100)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

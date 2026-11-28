@@ -1,0 +1,93 @@
+id: francais/complements-du-verbe-6e
+titre: "COD, COI et attribut du sujet"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.complements-du-verbe
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-attribut-sujet-cod
+prerequis: [francais/phrase-simple-constituants-6e]
+voirAussi: [francais/complement-circonstanciel-6e, francais/pronoms-personnels-6e]
+dureeLecture: 5
+enBref: >
+  Le COD complète le verbe sans préposition (« Léa lit **un livre** »). Le COI le complète avec une préposition,
+  « à » ou « de » (« Léa parle **à son frère** »). L'attribut du sujet suit un verbe attributif comme « être » et dit
+  comment est le sujet ou ce qu'il est (« Léa est **contente** »).
+programme:
+  attendus:
+    - "Repérer et identifier le complément d'objet direct (COD), le complément d'objet indirect (COI) et l'attribut du sujet."
+    - "Distinguer l'attribut du sujet et le COD : l'attribut renvoie au même être ou à la même chose que le sujet, ce qui n'est pas le cas du COD."
+    - "S'appuyer sur des manipulations (poser la question, remplacer par un pronom) pour justifier l'analyse."
+  horsProgramme:
+    - "COD qui est un pronom relatif, complément d'objet second, attribut du complément d'objet : cas plus complexes, à ne pas exiger."
+    - "Verbes impersonnels et compléments du verbe impersonnel."
+comprendre: |
+  Certains verbes ont besoin d'un complément pour que la phrase ait un sens complet. On les appelle **compléments du
+  verbe**.
+  Le **COD** (complément d'objet direct) se place directement après le verbe, **sans préposition**. On le trouve avec la
+  question « qui ? » ou « quoi ? » posée après le verbe : « Léa lit **un livre** » (Léa lit quoi ? un livre).
+  Le **COI** (complément d'objet indirect) est relié au verbe **par une préposition**, le plus souvent « à » ou « de » :
+  « Léa parle **à son frère** » (parle à qui ?), « Léa se souvient **de ses vacances** » (se souvient de quoi ?).
+  L'**attribut du sujet** vient après un **verbe attributif** (être, devenir, paraître, sembler, rester…, par exemple). Il
+  dit **ce qu'est** ou **comment est** le sujet : « Léa est **contente** », « Léa devient **médecin** ». Il désigne la même
+  personne ou chose que le sujet, et il s'accorde avec lui.
+  Pour distinguer COD et attribut : « Léa aime **sa sœur** » (sa sœur n'est pas Léa : COD) ; « Léa est **ma sœur** » (ma
+  sœur, c'est Léa : attribut).
+methode:
+  etapes:
+    - "Repérer le verbe conjugué, puis le sujet (« qui est-ce qui… ? » ou « c'est… qui »)."
+    - "Se demander si le verbe est attributif (peut-on le remplacer par « est » sans changer le sens de la phrase ?). Si oui, le mot qui suit est probablement un attribut."
+    - "Sinon, poser « qui ? » ou « quoi ? » après le verbe : si la réponse suit directement, sans préposition, c'est un COD."
+    - "Si la réponse est introduite par « à » ou « de » (« à qui ? », « de quoi ? »), c'est un COI."
+    - "Vérifier : l'attribut désigne le même être que le sujet et s'accorde avec lui ; le COD peut être remplacé par « le », « la », « les »."
+  redaction: "« Dans « Léa lit un livre », « un livre » répond à « Léa lit quoi ? » et n'a pas de préposition : c'est un COD. »"
+exemples:
+  - enonce: "Dans « Mon voisin répare **sa voiture** », quelle est la fonction du groupe en gras ?"
+    solution: "COD du verbe « répare »."
+    commentaire: "« Il répare quoi ? sa voiture » : pas de préposition. On peut remplacer par « la » : « il la répare »."
+  - enonce: "Dans « Tu parles **à ton ami** », quelle est la fonction du groupe en gras ?"
+    solution: "COI du verbe « parles »."
+    commentaire: "« Tu parles à qui ? à ton ami » : le complément est introduit par la préposition « à »."
+  - enonce: "Dans « Les enfants sont **fatigués** », quelle est la fonction du mot en gras ?"
+    solution: "Attribut du sujet « les enfants »."
+    commentaire: "« Sont » est un verbe attributif et « fatigués » s'accorde avec « les enfants »."
+  - enonce: "Comparer « Paul est **le frère de Léa** » et « Paul appelle **le frère de Léa** »."
+    solution: "Dans la première phrase, « le frère de Léa » est un attribut du sujet (c'est Paul). Dans la seconde, c'est un COD (Paul appelle une autre personne)."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Elle devient pilote », « pilote » est un COD. »"
+    pourquoiFaux: "« Devient » est un verbe attributif : « pilote » dit ce qu'elle devient et désigne la même personne qu'« elle ». C'est un attribut du sujet, pas un COD."
+  - enonce: "(Analyse fausse) « Dans « Il pense à son voyage », « à son voyage » est un COD. »"
+    pourquoiFaux: "Le complément est introduit par la préposition « à » : c'est un COI. Un COD n'a pas de préposition."
+erreursFrequentes:
+  - erreur: "Confondre attribut et COD parce que les deux se placent après le verbe."
+    cause: "L'élève repère « ce qui suit le verbe » sans se demander ce que le mot désigne."
+    commentAider: "Demander : « Le groupe parle-t-il de la même personne que le sujet ? » Si oui, c'est un attribut."
+  - erreur: "Prendre un complément circonstanciel (« dans le jardin ») pour un COD ou un COI."
+    cause: "L'élève cherche un complément et choisit le premier groupe de mots qu'il voit."
+    commentAider: "Faire poser « qui ? » ou « quoi ? » : si la réponse ne marche pas, ou si le groupe peut être supprimé ou déplacé, ce n'est pas un complément du verbe."
+expliquer:
+  - "Faire une « phrase à trous » : « Tu lis… » : le verbe attend quelque chose. Les mots qui comblent le trou sont le complément ; avec « à » ou « de », c'est un COI."
+  - "Pour l'attribut, comparer à une étiquette : « Léa est contente » colle une étiquette sur Léa, alors que « Léa lit un livre » parle de deux choses différentes (Léa et le livre)."
+  - "Remplacer le complément par un pronom : « Léa **le** lit » (COD, on peut remplacer par « le », « la », « les »), « Léa **lui** parle » (COI introduit par « à », avec une personne). Cette manipulation aide à choisir entre COD et COI."
+questions:
+  - question: "Dans « Ma sœur lit un roman », trouve le COD et explique comment."
+    reponseAttendue: "« un roman » : « ma sœur lit quoi ? un roman », sans préposition."
+  - question: "Dans « Il téléphone à sa tante », quelle est la fonction de « à sa tante » ?"
+    reponseAttendue: "COI : il téléphone à qui ? à sa tante, avec la préposition « à »."
+  - question: "Dans « Mes voisins sont gentils », quelle est la fonction de « gentils » ?"
+    reponseAttendue: "Attribut du sujet « mes voisins » ; il s'accorde avec lui (masculin pluriel)."
+  - question: "« Elle est ma cousine » et « Elle appelle ma cousine » : quelle différence de fonction ?"
+    reponseAttendue: "Dans la première, « ma cousine » est un attribut (c'est « elle ») ; dans la seconde, c'est un COD (une autre personne)."
+vocabulaire:
+  - terme: "complément du verbe"
+    definition: "Groupe de mots qui complète le verbe : COD, COI ou attribut du sujet."
+  - terme: "verbe attributif"
+    definition: "Verbe qui introduit un attribut du sujet : « être », par exemple, ou « devenir », « sembler », « paraître »."
+  - terme: "attribut du sujet"
+    definition: "Mot ou groupe de mots qui dit comment est le sujet ou ce qu'il est, après un verbe attributif."
+pourAllerPlusLoin: |
+  Un même verbe peut avoir à la fois un COD et un COI (« Léa donne **un livre** **à son frère** »). On identifie
+  alors chacun des deux compléments avec les mêmes questions.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

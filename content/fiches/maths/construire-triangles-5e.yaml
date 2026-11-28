@@ -1,0 +1,87 @@
+id: maths/construire-triangles-5e
+titre: "Construire un triangle à partir de données partielles"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.construire-triangles
+prerequis: [maths/triangles-particuliers-6e, maths/angles-6e]
+voirAussi: [maths/somme-angles-triangle-5e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  On peut construire un triangle avec trois côtés, avec deux côtés et l'angle qu'ils forment, ou avec un côté et les deux
+  angles qui lui sont adjacents. Pour trois côtés, il faut que le plus grand soit plus petit que la somme des deux autres.
+programme:
+  attendus:
+    - "Construire un triangle connaissant les trois côtés (règle et compas)."
+    - "Construire un triangle connaissant deux côtés et l'angle compris entre eux (règle et rapporteur)."
+    - "Construire un triangle connaissant un côté et les deux angles adjacents à ce côté (règle et rapporteur)."
+    - "Savoir qu'un triangle de côtés donnés n'existe que si le plus grand côté est plus court que la somme des deux autres."
+  horsProgramme:
+    - "Les cas de constructions ambigus (deux côtés et un angle non compris) : non cités dans l'item."
+    - "Les cas d'égalité et de similitude de triangles : notions de 4e et au-delà."
+comprendre: |
+  Pour construire un triangle, on a besoin de **trois informations bien choisies**. Trois cas sont à connaître.
+  **Trois côtés** : on trace un côté avec la règle, puis, avec le compas, un arc de cercle de centre chaque extrémité et de
+  rayon la longueur des deux autres côtés. Le troisième sommet est à l'intersection des arcs. Cela ne marche que si le plus
+  grand côté est **plus petit que la somme** des deux autres : sinon les arcs ne se coupent pas (inégalité triangulaire).
+  **Deux côtés et l'angle compris entre eux** : on trace un des côtés, on place l'angle au rapporteur à une extrémité, on
+  reporte la longueur du second côté sur le côté de l'angle, puis on ferme le triangle.
+  **Un côté et les deux angles adjacents** : on trace le côté, on place un angle à chaque extrémité ; les deux demi-droites se
+  coupent au troisième sommet. La somme des deux angles doit être inférieure à 180°.
+  Il est toujours bon de réaliser d'abord un **croquis** à main levée avec les données.
+methode:
+  etapes:
+    - "Faire un croquis à main levée du triangle et y noter les données."
+    - "Tracer le premier côté (la longueur donnée) avec la règle graduée."
+    - "Selon le cas : tracer deux arcs au compas (trois côtés), ou tracer un angle au rapporteur à une extrémité (deux côtés + angle ; un côté + deux angles)."
+    - "Repérer le troisième sommet (intersection des arcs, ou des demi-droites) et le nommer."
+    - "Tracer les côtés manquants, coder la figure et vérifier les mesures."
+  redaction: "Programme de construction : « 1) Tracer $[AB]$ de longueur 5 cm. 2) Tracer l'arc de cercle de centre A et de rayon 4 cm. 3) Tracer l'arc de cercle de centre B et de rayon 3 cm. 4) Ils se coupent en C. 5) Tracer $[AC]$ et $[BC]$. »"
+exemples:
+  - enonce: "Construire un triangle ABC tel que $AB = 5$ cm, $AC = 4$ cm et $BC = 3$ cm."
+    solution: "On trace $[AB]$ de 5 cm, puis un arc de centre A et de rayon 4 cm et un arc de centre B et de rayon 3 cm. Ils se coupent en C. Le triangle existe car $5 < 4 + 3 = 7$."
+    commentaire: "Ce triangle particulier est rectangle en C : on peut le constater en vérifiant à l'équerre."
+  - enonce: "Construire un triangle EFG tel que $EF = 6$ cm, $EG = 4$ cm et $\\widehat{FEG} = 50°$."
+    solution: "On trace $[EF]$ de 6 cm. En E, on trace un angle de 50° avec le rapporteur, puis on place G sur le côté de l'angle à 4 cm de E. On relie F à G."
+  - enonce: "Construire un triangle KLM tel que $KL = 6$ cm, $\\widehat{K} = 50°$ et $\\widehat{L} = 60°$. Que vaut $\\widehat{M}$ ?"
+    solution: "On trace $[KL]$ de 6 cm, un angle de 50° en K et de 60° en L ; les demi-droites se coupent en M. Par la somme des angles : $\\widehat{M} = 180° - (50° + 60°) = 70°$."
+  - enonce: "Peut-on construire un triangle de côtés 2 cm, 3 cm et 7 cm ?"
+    solution: "Non : $7 > 2 + 3 = 5$. Les deux arcs de cercle ne se coupent pas."
+    commentaire: "À vérifier avant de construire : plus grand côté < somme des deux autres."
+contreExemples:
+  - enonce: "« On peut construire un triangle de côtés 3 cm, 4 cm et 8 cm. »"
+    pourquoiFaux: "Le plus grand côté (8 cm) dépasse la somme des deux autres ($3 + 4 = 7$ cm) : les arcs ne se coupent pas, le triangle n'existe pas."
+  - enonce: "« Un triangle dont deux angles mesurent 100° et 90° peut être construit. »"
+    pourquoiFaux: "La somme des deux angles est déjà $190°$, supérieure à 180° : les demi-droites ne se coupent pas du bon côté."
+erreursFrequentes:
+  - erreur: "Mesurer l'angle au rapporteur depuis la mauvaise graduation."
+    cause: "Le rapporteur comporte deux graduations ; l'élève part de 0 du mauvais côté."
+    commentAider: "Placer le centre du rapporteur sur le sommet et le zéro sur le côté tracé, puis se demander si l'angle est aigu ou obtus."
+  - erreur: "Oublier le croquis ou l'ordre des lettres : placer C du mauvais côté."
+    cause: "L'élève trace directement sans anticiper la figure."
+    commentAider: "Faire un croquis à main levée avec toutes les données avant de tracer."
+expliquer:
+  - "Découper des bandes de papier de longueurs données (3, 4, 5 cm) et les assembler : elles forment un triangle quand la plus longue est plus courte que les deux autres mises bout à bout."
+  - "Présenter le compas comme un outil à « reporter une distance » : chaque arc représente tous les points situés à la même distance d'un sommet."
+  - "Faire écrire un programme de construction : une phrase par étape, comme une recette, et la faire suivre par un autre élève pour vérifier."
+questions:
+  - question: "Peut-on construire un triangle de côtés 4, 5 et 10 ? Pourquoi ?"
+    reponseAttendue: "Non : $10 > 4 + 5 = 9$, le plus grand côté est trop long."
+  - question: "Quels instruments pour construire un triangle dont on connaît les trois côtés ?"
+    reponseAttendue: "La règle graduée et le compas."
+  - question: "Pour construire un triangle avec un côté et deux angles adjacents, quel instrument de plus ?"
+    reponseAttendue: "Le rapporteur."
+  - question: "Un triangle a un côté de 7 cm et deux angles adjacents de 40° et 70°. Que vaut le troisième angle ?"
+    reponseAttendue: "$180° - (40° + 70°) = 70°$."
+vocabulaire:
+  - terme: "croquis"
+    definition: "Dessin à main levée qui sert à prévoir la construction."
+  - terme: "programme de construction"
+    definition: "Suite d'instructions qui décrit comment tracer la figure."
+  - terme: "inégalité triangulaire"
+    definition: "Dans un triangle, chaque côté est plus court que la somme des deux autres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

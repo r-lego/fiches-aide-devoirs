@@ -1,0 +1,89 @@
+id: francais/lire-documents-images-6e
+titre: "Lire des textes, des documents et des images pour apprendre"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.documents-pour-apprendre
+prerequis: []
+voirAussi: [francais/reconnaitre-genre-texte-6e, francais/ecouter-pour-comprendre-6e]
+dureeLecture: 5
+enBref: >
+  Pour apprendre dans toutes les matières, on lit des documents variés : articles, tableaux, schémas, images,
+  documents qui mêlent texte et image. Avant de lire, on identifie la nature et la source du document ; ensuite
+  on repère l'essentiel, on met en relation les informations et on interprète les images.
+programme:
+  attendus:
+    - "Identifier la nature (article, schéma, tableau, photographie, œuvre d'art…) et la source d'un document."
+    - "Rencontrer des textes, des œuvres et des documents variés (image, tableau, schéma, articles de presse, etc.)."
+    - "Comparer des documents de genres différents et repérer ce qui les rapproche et ce qui les différencie."
+    - "Mettre en relation des informations dans un document composite."
+    - "Prendre appui sur les éléments essentiels d'une image fixe et les interpréter."
+  horsProgramme:
+    - "L'analyse approfondie des images (cadrage, composition, symbolique) : à ce niveau, on repère ce qu'on voit et on propose une interprétation simple."
+    - "La critique complète des sources (fiabilité, biais) : on apprend surtout à demander qui a produit le document, quand et pour qui."
+comprendre: |
+  Dans toutes les matières, on apprend avec des documents qui ne sont pas des romans : un article de journal, un schéma de géographie,
+  un tableau de chiffres, une photographie, un tableau de peintre. Lire un document, c'est d'abord se demander **quelle est sa nature**
+  (un article, un schéma, une affiche, une œuvre d'art) et **quelle est sa source** : qui l'a produit, quand, où il a été publié.
+  Cela donne déjà des indices sur son but : informer, convaincre, décrire, émouvoir.
+  Pour un **texte**, on repère le titre, les paragraphes, les mots-clés. Pour un **schéma** ou un **tableau**, on lit le titre, la légende et les unités.
+  Pour une **image fixe**, on regarde ce qui est au premier plan, les personnages, les couleurs, puis on propose une interprétation :
+  ce que l'image montre, ce qu'elle veut faire ressentir ou comprendre.
+  Un **document composite** associe plusieurs éléments (texte, photographie, légende, schéma). Il faut les relier : la légende explique l'image, le texte donne le contexte.
+  On peut enfin **comparer** deux documents, par exemple un texte et une image sur le même sujet : qu'est-ce qui est pareil, qu'est-ce qui diffère ?
+methode:
+  etapes:
+    - "Identifier la nature du document (article, schéma, tableau, photographie, œuvre peinte…) et sa source (auteur, date, publication)."
+    - "Lire le titre, la légende, les éléments de repère (chapeau, unités, échelle, date)."
+    - "Dire en une phrase de quoi parle le document."
+    - "Repérer les informations essentielles et, s'il y a plusieurs éléments, les mettre en relation."
+    - "Pour une image, décrire ce qu'on voit (premier plan, arrière-plan, personnages) puis proposer une interprétation appuyée sur ces éléments."
+  redaction: "Modèle : « Ce document est un article de presse publié dans … le … . Il explique que … . L'image qui l'accompagne montre … , ce qui illustre … . »"
+exemples:
+  - enonce: "Un document porte le titre « Le cycle de l'eau », avec un dessin fléché et trois courtes légendes. Quelle est sa nature ?"
+    solution: "Un schéma explicatif : il représente un phénomène avec des flèches et des légendes. On lit d'abord le titre, puis on suit les flèches."
+  - enonce: "Au bas d'un article, on lit : « Journal local, 12 mai, texte de la rédaction ». Que peut-on dire de sa source ?"
+    solution: "Il vient d'un journal local, a été publié un 12 mai et n'est pas signé par une personne : l'auteur est la rédaction du journal. On peut s'attendre à des informations de proximité."
+    commentaire: "Source ne veut pas dire fiabilité garantie : on demande simplement qui a produit le document."
+  - enonce: "Une photographie montre un enfant, au premier plan, qui tient un seau de sable devant la mer au coucher du soleil. Comment interpréter l'image ?"
+    solution: "Elle montre un moment de calme et de joie simple : l'enfant est concentré sur son jeu, la lumière du soir donne une ambiance douce. L'interprétation s'appuie sur ce qui se voit (position, objet, lumière)."
+  - enonce: "Un article sur un volcan est accompagné d'un schéma et d'une photographie. Comment mettre en relation ces éléments ?"
+    solution: "Le texte donne l'information générale (comment un volcan entre en éruption) ; le schéma montre le trajet du magma ; la photographie montre une éruption réelle. Ensemble, ils s'expliquent."
+contreExemples:
+  - enonce: "« Pour comprendre un document, il suffit de lire le texte et de regarder les images plus tard, si on a le temps. »"
+    pourquoiFaux: "Dans un document composite, les éléments se complètent : la légende, le schéma ou l'image donnent des informations que le texte ne répète pas. Les ignorer, c'est perdre une partie du sens."
+  - enonce: "« Ce qui est publié dans un journal est forcément vrai et complet. »"
+    pourquoiFaux: "Un article a un auteur, une date et un but ; il peut choisir ce qu'il met en avant. D'où l'importance de se demander qui l'a produit et quand."
+erreursFrequentes:
+  - erreur: "Passer directement au contenu sans regarder le titre, la source ou la légende."
+    cause: "L'élève veut aller vite et croit que ces éléments sont secondaires."
+    commentAider: "Donner un réflexe : « Qui ? Quand ? Quoi ? » avant de lire. Faire entourer le titre et la source."
+  - erreur: "Décrire l'image sans l'interpréter (« il y a un enfant et la mer »), ou l'interpréter sans s'appuyer sur ce qu'on voit."
+    cause: "L'élève ne distingue pas ce que l'on voit de ce que l'on comprend."
+    commentAider: "Demander deux phrases : « Je vois… » puis « Donc cela me fait penser que… parce que… »."
+expliquer:
+  - "Comparer le document à une carte d'identité : nature, auteur, date et lieu de publication permettent de savoir à qui on a affaire avant de lui faire confiance."
+  - "Faire jouer l'élève au journaliste : il choisit une photographie de famille et écrit une légende. Il comprend ainsi qu'une légende oriente la lecture d'une image."
+  - "Pour un schéma, faire raconter oralement le trajet des flèches comme une histoire : « D'abord…, ensuite…, enfin… »."
+  - "Superposer deux documents sur le même sujet (par exemple un conte et un texte documentaire sur le loup) et faire écrire deux ressemblances et deux différences."
+questions:
+  - question: "Quelle est la nature de ce document, et d'où vient-il ?"
+    reponseAttendue: "Article, schéma, tableau, photographie, œuvre peinte, etc., avec l'auteur ou le journal, et la date si elle est indiquée."
+  - question: "Que montre cette image au premier plan, et qu'est-ce que cela fait ressentir ?"
+    reponseAttendue: "Une description précise (personnage, objet, lumière) suivie d'une interprétation appuyée sur ces éléments."
+  - question: "Comment la légende aide-t-elle à comprendre la photographie ?"
+    reponseAttendue: "Elle donne le lieu, la date ou l'explication : elle précise ce que l'image ne dit pas seule."
+  - question: "Quelle ressemblance et quelle différence entre un article de presse et un conte sur le même sujet ?"
+    reponseAttendue: "Ressemblance : même sujet ou personnage. Différence : l'article informe sur des faits réels, le conte raconte une histoire imaginée."
+vocabulaire:
+  - terme: "source"
+    definition: "Origine d'un document : qui l'a produit, quand, où il a été publié."
+  - terme: "légende"
+    definition: "Petit texte qui explique une image, un schéma ou une photographie."
+  - terme: "document composite"
+    definition: "Document qui associe plusieurs éléments, par exemple du texte, une image et un schéma."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

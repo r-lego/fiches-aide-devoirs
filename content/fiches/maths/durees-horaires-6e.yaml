@@ -1,0 +1,87 @@
+id: maths/durees-horaires-6e
+titre: "Horaires et durées : lire l'heure, calculer, convertir"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.grandeurs-mesures.automatismes-durees
+  - college-c3-2025.maths.6e.grandeurs-mesures.durees
+prerequis: [maths/numeration-rang-unites-6e]
+voirAussi: [maths/proportionnalite-resoudre-6e]
+dureeLecture: 5
+enBref: >
+  Les durées ne se calculent pas en base 10 : 1 h = 60 min et 1 min = 60 s. Pour calculer une durée ou
+  un horaire d'arrivée, on découpe par étapes (jusqu'à l'heure pile). Pour convertir, on s'appuie sur ces relations.
+programme:
+  attendus:
+    - "Lire l'heure sur un cadran à aiguilles ou un affichage digital, et placer les aiguilles pour une heure donnée."
+    - "Connaître les unités jour, heure, minute, seconde et leurs relations ; savoir qu'une année compte 365 jours (366 si bissextile), qu'un siècle compte 100 ans et un millénaire 1 000 ans."
+    - "Savoir qu'une demi-heure = 30 minutes, un quart d'heure = 15 minutes, trois quarts d'heure = 45 minutes."
+    - "Calculer sur des horaires et des durées, résoudre des problèmes, convertir des durées."
+  horsProgramme:
+    - "Les règles de calcul de l'année bissextile (années divisibles par 4, exception des siècles) ne sont pas à exiger."
+    - "Les fuseaux horaires ne sont pas à exiger."
+comprendre: |
+  Une heure comprend 60 minutes, et une minute 60 secondes. Un jour fait 24 heures. Le temps n'est donc pas
+  « décimal » : 1 h 30 min n'est pas 1,30 h, mais 1,5 h (une demi-heure = 0,5 h). Les repères à connaître : un quart
+  d'heure = 15 min, une demi-heure = 30 min, trois quarts d'heure = 45 min ; une année = 365 jours (366 si elle est
+  bissextile), un siècle = 100 ans, un millénaire = 1 000 ans.
+  **Calculer une durée** : on avance par étapes, de l'heure de départ vers l'heure pile suivante, puis par heures
+  entières, puis on ajoute les minutes restantes. De 9 h 45 à 12 h 20 : 15 min jusqu'à 10 h, 2 h jusqu'à 12 h, 20 min
+  de plus : 2 h 35 min.
+  **Ajouter une durée à un horaire** : on ajoute les heures, puis les minutes ; si les minutes dépassent 60, on retire
+  60 et on ajoute 1 h. Pour convertir, on s'appuie sur les relations : 135 min = 2 × 60 + 15 = 2 h 15 min.
+methode:
+  etapes:
+    - "Écrire les données avec leurs unités (h, min, s)."
+    - "Pour une durée entre deux horaires : aller de l'heure de départ jusqu'à l'heure pile suivante, puis ajouter les heures entières, puis les minutes restantes."
+    - "Pour un horaire d'arrivée : ajouter les heures, puis les minutes, et retenir 1 h chaque fois que les minutes dépassent 60."
+    - "Pour convertir : utiliser 1 h = 60 min et 1 min = 60 s (diviser par 60 pour passer à l'unité supérieure, avec reste ; multiplier par 60 dans l'autre sens)."
+    - "Conclure par une phrase avec les unités, et vérifier que le résultat est cohérent."
+  redaction: "« De 9 h 45 à 12 h 20 : 9 h 45 + 15 min = 10 h ; 10 h + 2 h = 12 h ; 12 h + 20 min = 12 h 20. La durée est 15 min + 2 h + 20 min = 2 h 35 min. »"
+exemples:
+  - enonce: "Combien de minutes dans un quart d'heure, une demi-heure, trois quarts d'heure ? Et combien de secondes dans 2 minutes ?"
+    solution: "15 min, 30 min et 45 min ; 2 min = 2 × 60 = 120 s."
+  - enonce: "Un film commence à 14 h 35 et dure 1 h 50 min. À quelle heure finit-il ?"
+    solution: "14 h 35 + 1 h = 15 h 35 ; 15 h 35 + 50 min = 15 h 85 min = 16 h 25."
+    commentaire: "85 minutes, c'est 1 h 25 : on retient 1 h."
+  - enonce: "Quelle est la durée entre 9 h 45 et 12 h 20 ?"
+    solution: "De 9 h 45 à 10 h : 15 min. De 10 h à 12 h : 2 h. De 12 h à 12 h 20 : 20 min. Durée : 2 h 35 min."
+  - enonce: "Convertir 135 min en heures et minutes, puis 3 h 20 min en minutes."
+    solution: "135 min = 120 min + 15 min = 2 h 15 min. 3 h 20 min = 3 × 60 + 20 = 200 min."
+contreExemples:
+  - enonce: "« 2,5 h = 2 h 50 min »"
+    pourquoiFaux: "0,5 h est une demi-heure, soit 30 min : 2,5 h = 2 h 30 min. Le temps n'est pas décimal."
+  - enonce: "« De 9 h 45 à 12 h 20, la durée est 12,20 − 9,45 = 2,75 h »"
+    pourquoiFaux: "On a soustrait comme des décimaux, alors que 1 h = 60 min. La durée est 2 h 35 min."
+erreursFrequentes:
+  - erreur: "Écrire 1 h 75 min ou garder plus de 59 minutes dans le résultat."
+    cause: "L'élève calcule les minutes comme des nombres décimaux sans retenue à 60."
+    commentAider: "Demander : « Combien d'heures dans 75 minutes ? » et refaire le calcul avec 60 comme base."
+  - erreur: "Oublier de passer par l'heure pile et soustraire directement les nombres."
+    cause: "La soustraction posée est automatique, mais elle suppose la base 10."
+    commentAider: "Faire dessiner une ligne du temps : on avance par bonds jusqu'à l'heure pile, puis par heures."
+expliquer:
+  - "Utiliser une horloge à aiguilles : faire tourner la grande aiguille d'un tour pour voir 60 minutes, d'un quart de tour pour 15 minutes."
+  - "Faire dessiner une ligne du temps : on place l'horaire de départ à gauche, l'horaire d'arrivée à droite, et on trace des bonds (jusqu'à l'heure pile, puis les heures, puis les minutes)."
+  - "Faire un lien avec le quotidien : durée d'un trajet en bus, d'une émission, d'une récréation."
+questions:
+  - question: "Combien de minutes y a-t-il dans 2 h 15 min ?"
+    reponseAttendue: "2 × 60 + 15 = 135 min."
+  - question: "Un train part à 17 h 40 et arrive à 19 h 10. Quelle est la durée du trajet ?"
+    reponseAttendue: "De 17 h 40 à 18 h : 20 min ; de 18 h à 19 h : 1 h ; de 19 h à 19 h 10 : 10 min. Durée : 1 h 30 min."
+  - question: "Quelle heure est-il 45 minutes après 8 h 30 ?"
+    reponseAttendue: "9 h 15 (8 h 30 + 30 min = 9 h, puis 15 min)."
+  - question: "Combien de jours y a-t-il dans une année bissextile ? Combien d'années dans un siècle ?"
+    reponseAttendue: "366 jours ; 100 ans."
+vocabulaire:
+  - terme: "durée"
+    definition: "Temps écoulé entre deux instants (un horaire de début et un horaire de fin)."
+  - terme: "horaire"
+    definition: "Instant précis de la journée donné par l'heure (par exemple 14 h 35)."
+  - terme: "année bissextile"
+    definition: "Année de 366 jours (le 29 février existe)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,78 @@
+id: maths/enquete-6e
+titre: "Planifier une enquête et recueillir des données"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.donnees-probabilites.enquete-planifier
+prerequis: [maths/tableaux-filtrer-6e]
+voirAussi: [maths/lecture-tableaux-diagrammes-6e]
+dureeLecture: 4
+enBref: >
+  Mener une enquête, c'est choisir une question claire, savoir qui on interroge, prévoir comment noter les réponses
+  (avec une grille ou un tableau de comptage), puis recueillir les données. Une bonne préparation évite des réponses
+  inutilisables.
+programme:
+  attendus:
+    - "Planifier une enquête : choisir la question, les personnes interrogées et la façon de noter."
+    - "Recueillir des données (questionnaire, comptage) et les noter pour pouvoir les organiser ensuite."
+  horsProgramme:
+    - "Les méthodes d'échantillonnage et la validité statistique d'un sondage ne sont pas à ce niveau."
+    - "Les calculs d'indicateurs (moyenne, médiane) ne sont pas à ce niveau."
+comprendre: |
+  Une enquête répond à une **question** précise : « Quel est le fruit préféré des élèves de la classe ? » ou « Combien de
+  temps les élèves mettent-ils pour venir au collège ? ». Avant d'interroger, on prépare :
+  1. **La question** : claire, courte, qui n'oriente pas la réponse, avec des réponses possibles (choix fermé) ou une
+  mesure à noter (nombre de minutes).
+  2. **Qui on interroge** : toute la classe, un groupe, des voisins. On le précise dans le tableau.
+  3. **Comment on note** : une grille avec une ligne par personne, ou un tableau de comptage avec des bâtons (un trait
+  par réponse, le cinquième barre les quatre autres).
+  4. **Quand et où** : il faut recueillir les réponses de la même manière pour toutes les personnes.
+  Les données sont ensuite organisées dans un tableau (voir la fiche sur la construction de tableaux) pour être lues et comparées.
+  Un résultat n'est valable que pour les personnes qu'on a interrogées : « les élèves de ma classe » n'est pas « tous les collégiens ».
+methode:
+  etapes:
+    - "Formuler la question de l'enquête (courte, précise, sans orienter)."
+    - "Décider qui on interroge et combien de personnes."
+    - "Choisir la façon de noter : liste de réponses ou tableau de comptage à bâtons."
+    - "Interroger chacun de la même manière et noter chaque réponse immédiatement."
+    - "Vérifier que le total des réponses est égal au nombre de personnes interrogées."
+exemples:
+  - enonce: "On veut connaître le fruit préféré des 24 élèves de la classe. Proposer une question et une grille."
+    solution: "Question : « Quel fruit préfères-tu parmi pomme, banane, orange, fraise ? ». Grille : un tableau avec 4 lignes (une par fruit) et une colonne de comptage ; on met un bâton par élève. Le total doit faire 24."
+  - enonce: "Les réponses sont : pomme, pomme, banane, orange, pomme, banane. Écrire le comptage."
+    solution: "Pomme : 3 (III), banane : 2 (II), orange : 1 (I). Total : 6 réponses."
+  - enonce: "On veut savoir le temps de trajet entre la maison et le collège pour 5 élèves : 10, 25, 15, 10, 30 minutes. Comment organiser ?"
+    solution: "Un tableau avec une ligne par élève et une colonne « durée (min) » : 10, 25, 15, 10, 30. Le trajet le plus court est 10 min, le plus long 30 min."
+contreExemples:
+  - enonce: "Question : « Tu aimes les pommes, qui sont délicieuses, n'est-ce pas ? »"
+    pourquoiFaux: "La question oriente la réponse et ne permet pas de comparer plusieurs fruits. Une question claire et neutre : « Quel fruit préfères-tu ? »."
+  - enonce: "On interroge 5 élèves de la classe et on annonce : « Tous les collégiens préfèrent le foot. »"
+    pourquoiFaux: "Le résultat n'est valable que pour les 5 élèves interrogés. On ne peut pas généraliser à tous les collégiens."
+erreursFrequentes:
+  - erreur: "Poser une question trop vague (« Qu'est-ce que tu aimes ? »)."
+    cause: "L'élève veut garder toutes les réponses possibles et obtient des réponses impossibles à comparer."
+    commentAider: "Faire préciser : « De quoi veut-on parler : sports, fruits, musique ? » et proposer quelques choix."
+  - erreur: "Oublier de noter une réponse ou noter deux fois la même personne."
+    cause: "Le comptage se fait de tête, sans liste."
+    commentAider: "Utiliser une liste des personnes interrogées et un tableau de bâtons ; vérifier le total à la fin."
+expliquer:
+  - "Faire choisir à l'élève une question qui l'intéresse (jeu préféré, trajet) et la tester auprès de deux personnes avant de la poser à tous."
+  - "Montrer le comptage par bâtons : quatre traits puis un trait barré pour faire un paquet de cinq."
+  - "Relire ensemble la question : « Est-ce que quelqu'un peut répondre de deux façons différentes ? »"
+questions:
+  - question: "Quelles sont les étapes pour préparer une enquête ?"
+    reponseAttendue: "Choisir la question, décider qui interroger, prévoir comment noter les réponses, puis recueillir de la même manière."
+  - question: "Pourquoi une question ne doit-elle pas orienter la réponse ?"
+    reponseAttendue: "Parce que la personne interrogée pourrait répondre ce qu'on attend d'elle, et pas ce qu'elle pense."
+  - question: "On a interrogé 20 élèves et compté 7 + 6 + 5. Que vérifie-t-on ?"
+    reponseAttendue: "Le total : 7 + 6 + 5 = 18, il manque 2 réponses (ou il y a une erreur)."
+vocabulaire:
+  - terme: "enquête"
+    definition: "Recherche d'informations auprès d'un groupe de personnes pour répondre à une question."
+  - terme: "tableau de comptage"
+    definition: "Tableau où l'on note chaque réponse par un bâton."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

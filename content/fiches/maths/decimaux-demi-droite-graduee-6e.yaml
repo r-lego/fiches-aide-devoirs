@@ -1,0 +1,78 @@
+id: maths/decimaux-demi-droite-graduee-6e
+titre: "Placer et repérer un nombre décimal sur une demi-droite graduée"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.decimal-placer-demi-droite
+  - college-c3-2025.maths.6e.nombres-calcul.decimal-reperer-demi-droite
+prerequis: [maths/numeration-rang-unites-6e]
+voirAussi: [maths/decimaux-comparer-ordonner-6e, maths/fractions-sens-quotient-6e]
+dureeLecture: 4
+enBref: >
+  Sur une demi-droite graduée, chaque point est repéré par un nombre, son abscisse. Pour lire
+  ou placer un décimal, on regarde en combien de parts l'unité est partagée : si elle est
+  coupée en 10, chaque graduation vaut 0,1.
+programme:
+  attendus:
+    - "Lire l'abscisse d'un point d'une demi-droite graduée, quand elle est un nombre décimal."
+    - "Placer un point d'abscisse décimale donnée, en déterminant d'abord la valeur d'une graduation."
+    - "Utiliser des changements d'échelle (unité partagée en 2, 4, 5, 10, 100 parts) pour placer des dixièmes et des centièmes."
+  horsProgramme:
+    - "Les abscisses négatives et les repères du plan : on reste sur la demi-droite, à partir de l'origine 0."
+comprendre: |
+  Une demi-droite graduée part d'un point appelé origine, repéré par 0. On y choisit une longueur unité : l'écart entre 0 et 1. Chaque point de la demi-droite correspond alors à un nombre, son abscisse.
+  Pour lire un nombre décimal, on commence par regarder comment l'unité est découpée. Si entre 0 et 1 il y a 10 intervalles égaux, chaque graduation vaut un dixième, 0,1. Si l'unité est découpée en 100 parts, chaque graduation vaut 0,01. On compte ensuite les graduations depuis le dernier nombre connu.
+  Pour placer un nombre, on fait le chemin inverse. Pour 2,7, on repère les unités (entre 2 et 3), puis on compte 7 dixièmes après le 2. Il faut parfois changer d'échelle : pour placer 0,45, on « zoome » entre 0,4 et 0,5 et l'on découpe cet intervalle en 10 centièmes.
+  La demi-droite aide aussi à comprendre l'ordre des nombres : plus un point est à droite, plus son abscisse est grande.
+methode:
+  etapes:
+    - "Repérer deux nombres connus consécutifs sur la demi-droite (par exemple 0 et 1, ou 3 et 4)."
+    - "Compter en combien d'intervalles égaux ils sont séparés, pour trouver la valeur d'une graduation."
+    - "Pour lire : compter les graduations depuis le nombre connu le plus proche à gauche du point, et additionner."
+    - "Pour placer : séparer le nombre en partie entière et partie décimale, placer d'abord la partie entière, puis compter les graduations."
+    - "Si les graduations ne suffisent pas, partager l'intervalle voulu en 10 pour placer les centièmes."
+  redaction: "Sur la copie, on précise la valeur d'une graduation : « Entre 2 et 3 il y a 10 intervalles, donc une graduation vaut 0,1 ; le point A est à 7 graduations après 2, donc son abscisse est 2,7. »"
+exemples:
+  - enonce: "Sur une demi-droite graduée où l'unité est partagée en 10, le point A est situé 4 graduations après le nombre 3. Quelle est son abscisse ?"
+    solution: "Une graduation vaut 0,1. Le point A est à 4 dixièmes après 3 : son abscisse est 3,4."
+  - enonce: "Placer le point B d'abscisse 1,8 sur une demi-droite graduée de 0 à 3, avec 10 intervalles par unité."
+    solution: "On place 1, puis on compte 8 graduations (8 dixièmes) vers la droite : B est situé entre 1,7 et 1,9, soit 2 graduations avant 2."
+    commentaire: "Autre contrôle : 1,8 est proche de 2, donc B doit se trouver juste avant 2."
+  - enonce: "Une demi-droite est graduée de 0,1 en 0,1. Placer le point C d'abscisse 0,45."
+    solution: "0,45 est entre 0,4 et 0,5. On partage cet intervalle en 10 parts égales (des centièmes) et on compte 5 parts après 0,4 : C est exactement au milieu entre 0,4 et 0,5."
+    commentaire: "Les 5 centièmes valent la moitié de 10 centièmes, d'où le milieu."
+contreExemples:
+  - enonce: "Sur une demi-droite où l'unité est partagée en 100 parts égales, le point situé 3 graduations après 2 a pour abscisse 2,3."
+    pourquoiFaux: "Avec 100 parts par unité, une graduation vaut 0,01 : le point est à 3 centièmes après 2, son abscisse est 2,03. L'abscisse 2,3 correspond à 3 dixièmes, soit 30 graduations après 2."
+erreursFrequentes:
+  - erreur: "Lire les graduations comme des unités entières (dire 3 au lieu de 2,3)."
+    cause: "L'élève compte les traits sans chercher ce que vaut un intervalle."
+    commentAider: "Demander d'abord : « Entre 0 et 1, combien d'intervalles ? Que vaut un intervalle ? » avant de compter."
+  - erreur: "Placer 1,45 après 1,5 parce que 45 est plus grand que 5."
+    cause: "L'élève lit la partie après la virgule comme un entier indépendant."
+    commentAider: "Faire placer 1,4 puis 1,5 sur la demi-droite et chercher où se trouve 1,45 entre les deux : 1,45 est entre 1,4 et 1,5."
+expliquer:
+  - "Comparer la demi-droite à une règle de bricolage : on regarde d'abord ce que vaut un trait avant de lire une mesure. Un trait peut valoir 1 mm ou 1 cm selon la règle."
+  - "Faire dessiner par l'élève plusieurs demi-droites avec des échelles différentes (unité = 10 cm, 1 dixième = 1 cm ; ou unité = 10 carreaux) et y placer les mêmes nombres : il voit que la place relative des points ne change pas."
+  - "Changer d'échelle avec un « zoom » : agrandir l'intervalle entre 0,4 et 0,5 sur une nouvelle demi-droite graduée de 0,40 à 0,50."
+questions:
+  - question: "Entre 0 et 1, une demi-droite est partagée en 5 intervalles égaux. Que vaut une graduation ?"
+    reponseAttendue: "0,2 (un cinquième de l'unité)."
+  - question: "Le point D est à 6 graduations après 4, l'unité étant partagée en 10 intervalles. Quelle est son abscisse ?"
+    reponseAttendue: "4,6."
+  - question: "Entre quels deux dixièmes consécutifs se place 5,37 ?"
+    reponseAttendue: "Entre 5,3 et 5,4."
+  - question: "Où faut-il placer 0,05 par rapport à 0 et 0,1 ?"
+    reponseAttendue: "Au milieu entre 0 et 0,1."
+vocabulaire:
+  - terme: "abscisse"
+    definition: "Le nombre qui repère la position d'un point sur une droite ou une demi-droite graduée."
+  - terme: "graduation"
+    definition: "Chaque trait d'une demi-droite graduée ; son écart avec le suivant est toujours le même."
+  - terme: "origine"
+    definition: "Le point de départ de la demi-droite graduée, d'abscisse 0."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

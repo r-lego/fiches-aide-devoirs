@@ -1,0 +1,88 @@
+id: francais/polysemie-variations-de-sens-5e
+titre: "Les mots qui ont plusieurs sens : polysémie et sens propre ou figuré"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.variations-de-sens-des-mots
+prerequis: [francais/strategies-mot-inconnu-6e]
+voirAussi: [francais/deduire-sens-mot-dictionnaire-5e, francais/relations-de-sens-synonymes-antonymes-5e]
+dureeLecture: 4
+enBref: >
+  Beaucoup de mots ont plusieurs sens : c'est la polysémie. Le contexte indique lequel est utilisé.
+  Un mot peut aussi passer du sens propre (concret) au sens figuré (image). Savoir jouer de ces
+  variations permet de mieux comprendre les textes et d'écrire avec plus de précision.
+programme:
+  attendus:
+    - "Reconnaitre qu'un même mot peut avoir plusieurs sens et identifier le sens employé selon le contexte."
+    - "Distinguer sens propre et sens figuré."
+    - "Employer des mots dans leurs différents sens, en exploitant ces variations."
+  horsProgramme:
+    - "Distinguer théoriquement polysémie et homonymie : on peut seulement remarquer que certains mots écrits pareil ont des sens sans lien."
+    - "Analyser les figures de style (métaphore, métonymie) en détail : on se limite à repérer un sens figuré."
+comprendre: |
+  Prenons le mot « pied » : le pied d'un enfant, le pied d'une table, le pied d'une montagne. Un seul mot, plusieurs
+  sens : on parle de **polysémie**. Les sens sont souvent liés par une image : le pied est ce qui porte le corps, puis
+  ce qui porte la table, ce qui est en bas de la montagne.
+  Le **sens propre** est le sens premier, concret : « une rivière coule ». Le **sens figuré** est une image, un sens
+  transposé : « le temps coule ». Le sens figuré est très présent dans la langue de tous les jours (« avoir un coup de
+  foudre », « noyer le poisson ») et dans les textes littéraires.
+  Pour trouver le sens d'un mot, on lit la phrase en entier : le contexte écarte les sens impossibles. Dans un
+  dictionnaire, les sens d'un même mot sont numérotés dans un seul article ; certains mots écrits de la même manière
+  mais d'origine différente (« avocat » le fruit, « avocat » le juriste) ont des articles séparés.
+  Jouer avec ces sens est un procédé fréquent : en humour (« il a pris la porte ») ou en poésie.
+methode:
+  etapes:
+    - "Relire la phrase entière et repérer les mots qui entourent le mot étudié."
+    - "Se demander : s'agit-il d'une chose concrète (sens propre) ou d'une image (sens figuré) ?"
+    - "Remplacer le mot par un synonyme ou une définition pour tester le sens trouvé."
+    - "Vérifier au besoin dans le dictionnaire, en lisant tous les sens numérotés de l'article."
+  redaction: null
+exemples:
+  - enonce: "Dans quelles phrases « feuille » a-t-il le même sens ? « Une **feuille** tombe de l'arbre. » / « Il écrit sur une **feuille** de papier. »"
+    solution: "Le sens n'est pas le même : partie verte de la plante dans la première, morceau de papier dans la seconde."
+    commentaire: "Le sens papier est une image, par ressemblance de forme : un exemple de polysémie."
+  - enonce: "Dire si le sens est propre ou figuré : « Il **brule** la main de son ami. » / « Elle **brule** d'impatience. »"
+    solution: "Propre dans la première phrase (la chaleur blesse vraiment), figuré dans la seconde (l'impatience est comparée à un feu)."
+    commentaire: "Le contexte (« d'impatience ») montre qu'il s'agit d'une image."
+  - enonce: "Dans « Le **pied** de la montagne était couvert de brume », quel est le sens de « pied » ?"
+    solution: "Le bas de la montagne, là où elle touche le sol."
+    commentaire: "C'est un sens étendu à partir de « pied du corps » : ce qui est en bas, ce qui porte. Le contexte (« montagne ») écarte le sens « partie du corps »."
+contreExemples:
+  - enonce: "« Quand un mot a plusieurs sens, on peut choisir celui qu'on veut dans la phrase. »"
+    pourquoiFaux: "Le contexte impose le sens. Dans « Il range ses affaires dans un tiroir », « tiroir » ne peut pas avoir un autre sens que celui du meuble."
+  - enonce: "« « Il a un cœur de pierre » : cela veut dire que son cœur est fait de pierre. »"
+    pourquoiFaux: "C'est un sens figuré : on veut dire que la personne est insensible. Prendre au sens propre une expression figurée est une erreur de lecture."
+erreursFrequentes:
+  - erreur: "Comprendre une expression figurée au sens propre."
+    cause: "L'élève lit mot à mot et ne pense pas que l'auteur utilise une image."
+    commentAider: "Demander : « Est-ce que ça peut vraiment arriver ? Que veut dire l'auteur, à ton avis ? »"
+  - erreur: "Retenir un seul sens d'un mot."
+    cause: "Le sens le plus fréquent masque les autres dans l'esprit de l'élève."
+    commentAider: "Faire chercher le mot dans le dictionnaire et lire tous les sens numérotés, puis écrire une phrase par sens."
+expliquer:
+  - "Dessiner un mot au centre d'une feuille et tracer des flèches vers plusieurs petits dessins (le « pied » : celui du corps, de la table, de la montagne) : l'élève voit le fil qui relie les sens."
+  - "Faire écrire à l'élève deux phrases pour chaque sens d'un mot de son choix (« souris », « clé », « baguette »), puis les faire deviner : cela montre le rôle du contexte."
+  - "Partir d'expressions que l'élève utilise : « j'ai un chat dans la gorge ». Demander à quoi cela ressemble au sens propre et ce que cela veut dire vraiment."
+questions:
+  - question: "Trouve trois sens du mot « pièce »."
+    reponseAttendue: "Par exemple : une pièce d'une maison, une pièce de monnaie, une pièce de théâtre. Plusieurs réponses sont possibles."
+  - question: "« Tomber amoureux » : sens propre ou figuré ?"
+    reponseAttendue: "Figuré : on ne tombe pas réellement."
+  - question: "Comment sait-on quel sens est utilisé dans une phrase ?"
+    reponseAttendue: "On regarde le contexte, les mots autour, et on teste une définition."
+  - question: "Écris deux phrases où « prendre » n'a pas le même sens."
+    reponseAttendue: "Par exemple : « Je prends mon sac » (saisir) et « Je prends le bus » (utiliser un moyen de transport)."
+vocabulaire:
+  - terme: "polysémie"
+    definition: "Fait qu'un même mot possède plusieurs sens."
+  - terme: "sens propre"
+    definition: "Sens premier et concret d'un mot."
+  - terme: "sens figuré"
+    definition: "Sens imagé, obtenu par comparaison ou transposition à partir du sens propre."
+pourAllerPlusLoin: |
+  On peut remarquer que certains mots écrits pareil n'ont aucun lien d'origine (homonymes). Cette distinction fine n'est
+  pas exigée en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

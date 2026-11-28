@@ -1,0 +1,92 @@
+id: francais/lire-reciter-voix-corps-5e
+titre: "Lire à voix haute, réciter et jouer un texte : voix, rythme, regard, geste"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.lecture.lire-a-voix-haute
+  - college-c4-2026.francais.5e.oral.dire-lire-jouer-un-texte
+prerequis: []
+voirAussi: [francais/jeux-de-mots-sonorites-5e, francais/prendre-la-parole-5e]
+dureeLecture: 5
+enBref: >
+  Lire à voix haute et réciter, c'est faire comprendre et sentir un texte : on prépare, on respecte la
+  ponctuation, on joue sur la voix, le rythme, le regard et parfois le geste. En 5e, l'élève lit environ
+  vingt lignes avec aisance, récite un court texte et s'exerce au théâtre.
+programme:
+  attendus:
+    - "Lire un texte d'une vingtaine de lignes avec aisance devant un auditoire."
+    - "Lire de manière expressive en utilisant la voix, le rythme, le regard et éventuellement la gestuelle."
+    - "Réciter un court texte en vers ou en prose avec fluidité."
+    - "Repérer ce qui peut être amélioré dans sa lecture ou celle des autres."
+    - "S'exercer à la pratique théâtrale : faire vivre un texte avec la voix et le corps."
+  horsProgramme:
+    - "Exiger une diction de comédien ou une mise en scène aboutie : il s'agit de s'exercer."
+    - "Réciter de longs textes : le programme demande un court texte en vers ou en prose."
+comprendre: |
+  Lire à voix haute est un exercice différent de la lecture silencieuse : on lit pour un auditoire, qui doit comprendre et
+  ressentir. Cela se prépare. On lit d'abord le texte en silence pour le comprendre, on repère les mots difficiles et on
+  les prononce à part, on marque au crayon les pauses et les mots à mettre en valeur.
+  La **ponctuation** guide la voix : la virgule fait une petite pause, le point une pause plus longue, le point
+  d'interrogation ou d'exclamation change la mélodie. La **voix** joue sur le volume (fort, doux), le débit (rapide, lent)
+  et le ton (joyeux, inquiet). Le **regard** se lève pour s'adresser aux auditeurs, et le **geste** accompagne la parole sans
+  la couvrir. Pour **réciter**, on apprend par petites parties, en comprenant le sens, puis on dit le texte plusieurs fois
+  à voix haute.
+  Au théâtre, on s'exerce à dire un texte en jouant : on bouge, on se place dans l'espace, on écoute son partenaire. Après
+  chaque lecture, on peut évaluer avec bienveillance : a-t-on compris ? entendu les pauses ? senti l'émotion ?
+methode:
+  etapes:
+    - "Lire le texte en silence, le comprendre, chercher les mots inconnus et savoir les prononcer."
+    - "Marquer les pauses, les mots importants et les changements de ton au crayon."
+    - "S'entrainer à voix haute, d'abord lentement puis avec expressivité (voix, rythme)."
+    - "Lever les yeux de temps en temps, se tenir droit et choisir quelques gestes simples."
+    - "Évaluer sa lecture ou celle d'un camarade : voix audible, rythme, pauses, expression."
+  redaction: null
+exemples:
+  - enonce: "Préparer la lecture d'un extrait : quelles marques mettre ?"
+    solution: "Un trait pour les pauses (aux virgules et aux points), un soulignement pour les mots importants, une flèche montante ou descendante pour les questions et les exclamations."
+    commentaire: "Ces marques aident à lire sans hésiter et à faire sentir le sens."
+  - enonce: "Lire « Vous ne dormez donc jamais ? » avec deux intentions : l'inquiétude, puis la moquerie."
+    solution: "Inquiétude : voix basse, débit lent, pause avant « jamais ». Moquerie : voix plus haute, débit plus vif, accent sur « donc »."
+    commentaire: "Le même texte change de sens selon la voix : l'élève sent le rôle de l'intonation."
+  - enonce: "Réciter un court poème : comment s'y prendre ?"
+    solution: "Apprendre vers par vers (ou phrase par phrase) en comprenant le sens, réciter à voix haute plusieurs fois, puis dire le texte de mémoire, sans le lire, devant quelqu'un."
+    commentaire: "Comprendre le texte aide à le retenir, mieux que répéter sans sens."
+contreExemples:
+  - enonce: "« Bien lire à voix haute, c'est lire le plus vite possible. »"
+    pourquoiFaux: "Lire trop vite empêche de comprendre. Un bon débit laisse le temps à l'auditoire d'entendre et de sentir le texte."
+  - enonce: "« Pour réciter, il suffit de connaitre les mots par cœur. »"
+    pourquoiFaux: "Il faut aussi comprendre le sens, respecter le rythme et exprimer l'intention. Un texte récité sans expression est monotone."
+erreursFrequentes:
+  - erreur: "Lire d'un ton monocorde, sans pauses."
+    cause: "L'élève se concentre sur le déchiffrage des mots et oublie la ponctuation et l'auditoire."
+    commentAider: "Faire relire en marquant au crayon les pauses, puis faire redire avec un ton différent à chaque phrase."
+  - erreur: "Parler trop bas ou trop vite par timidité."
+    cause: "L'élève cherche à finir vite."
+    commentAider: "Faire respirer, s'exercer à voix haute devant un miroir ou un proche, puis augmenter progressivement le volume."
+expliquer:
+  - "Comparer un lecteur à un guide qui fait visiter un lieu : il ralentit devant ce qui est important, il se tourne vers son groupe, il change de ton selon ce qu'il montre."
+  - "S'enregistrer avec un téléphone, s'écouter, puis refaire : l'élève entend lui-même les pauses oubliées ou le ton plat. Proposer d'abord de repérer deux points à améliorer."
+  - "Faire lire une même phrase de quatre façons (joyeuse, triste, fâchée, ennuyée) pour sentir que la voix et le corps portent le sens, comme au théâtre."
+questions:
+  - question: "Que fait la ponctuation quand on lit à voix haute ?"
+    reponseAttendue: "Elle indique les pauses (virgule, point) et la mélodie (question, exclamation)."
+  - question: "Quels outils de la voix peut-on utiliser ?"
+    reponseAttendue: "Le volume, le débit, le ton, les pauses."
+  - question: "Comment préparer un poème à réciter ?"
+    reponseAttendue: "Comprendre le sens, apprendre par petites parties, le dire à voix haute plusieurs fois, puis de mémoire."
+  - question: "Que peut-on améliorer dans la lecture d'un camarade ? Comment le dire gentiment ?"
+    reponseAttendue: "Par exemple : le volume, les pauses, le rythme. On commence par ce qui est réussi."
+vocabulaire:
+  - terme: "diction"
+    definition: "Façon de prononcer les mots de façon claire."
+  - terme: "intonation"
+    definition: "Variation de la voix (montante, descendante) qui donne le sens et l'émotion."
+  - terme: "débit"
+    definition: "Vitesse à laquelle on parle."
+pourAllerPlusLoin: |
+  On peut s'exercer à lire un même texte en changeant de personnage ou à enregistrer une lecture pour un camarade
+  malvoyant. Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

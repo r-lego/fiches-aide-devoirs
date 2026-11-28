@@ -1,0 +1,98 @@
+id: francais/accord-participe-passe-6e
+titre: "Accord du participe passé : avec être, et avec avoir si le COD est un pronom placé avant"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-participe-passe-etre
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-participe-passe-avoir-cod
+prerequis: [francais/temps-composes-6e, francais/complements-du-verbe-6e, francais/pronoms-personnels-6e]
+voirAussi: [francais/accord-participe-passe]
+dureeLecture: 5
+enBref: >
+  Avec l'auxiliaire être, le participe passé s'accorde avec le sujet, comme un adjectif (« elles sont parties »). Avec
+  l'auxiliaire avoir, il ne s'accorde pas avec le sujet ; il s'accorde avec le COD seulement si ce COD est un pronom
+  personnel placé avant le verbe (« je les ai vues »).
+programme:
+  attendus:
+    - "Accorder le participe passé employé avec l'auxiliaire être avec le sujet."
+    - "Savoir que le participe passé employé avec avoir ne s'accorde pas avec le sujet."
+    - "Accorder le participe passé employé avec avoir avec le COD quand celui-ci est un pronom personnel placé avant le verbe (me, te, nous, vous, le, la, l', les)."
+    - "Rester sur les verbes étudiés et des cas simples."
+  horsProgramme:
+    - "Participe passé des verbes pronominaux (« elles se sont lavées »)."
+    - "COD antéposé qui n'est pas un pronom personnel (pronom relatif « que », groupe nominal interrogatif) : cas non attendus à ce niveau."
+    - "Participes invariables (« coûté », « pesé ») et cas d'un participe suivi d'un infinitif."
+comprendre: |
+  Dans un temps composé, le participe passé est précédé d'un auxiliaire. Tout dépend de cet auxiliaire.
+  **Avec être**, le participe passé s'accorde en genre et en nombre avec le **sujet**, comme un adjectif attribut : « Elle
+  est **partie** », « Ils sont **partis** ».
+  **Avec avoir**, le participe passé **ne s'accorde pas avec le sujet** : « Elles ont **chanté** ». Il s'accorde seulement
+  avec le **COD, si celui-ci est placé avant le verbe**. À ce niveau, ce COD est un **pronom personnel** (« me », « te »,
+  « nous », « vous », « le », « la », « l' », « les ») : « Les pommes, je **les** ai **mangées** » (« les » = les
+  pommes, féminin pluriel). Si le COD est placé après le verbe, ou s'il n'y en a pas, le participe ne change pas : « J'ai
+  mangé des pommes. »
+  Pour trouver le COD, on pose la question « qui ? » ou « quoi ? » après le verbe conjugué, puis on regarde s'il est placé
+  avant lui.
+  La raison est simple : au moment d'écrire le participe, il faut déjà « connaître » le COD pour pouvoir l'accorder.
+methode:
+  etapes:
+    - "Repérer le participe passé et l'auxiliaire : être ou avoir ?"
+    - "Avec être : accorder le participe passé avec le sujet (genre et nombre)."
+    - "Avec avoir : chercher le COD (« j'ai vu qui ? quoi ? »)."
+    - "Regarder où il est : s'il est un pronom personnel placé avant le verbe (« les », « la », « l' »…), accorder le participe avec lui ; sinon ne rien changer."
+    - "Remplacer le pronom par le groupe nominal qu'il reprend pour connaître son genre et son nombre."
+  redaction: "« Auxiliaire avoir ; le COD « les » (= les clés) est placé avant le verbe, féminin pluriel : j'écris « trouvées ». »"
+exemples:
+  - enonce: "Écrire le participe : « Mes cousines sont (venir) hier. »"
+    solution: "« Mes cousines sont venues hier. »"
+    commentaire: "Auxiliaire être : accord avec le sujet « mes cousines » (féminin pluriel)."
+  - enonce: "Écrire le participe : « Lola a (chanter) une chanson. »"
+    solution: "« Lola a chanté une chanson. »"
+    commentaire: "Auxiliaire avoir ; le COD « une chanson » est après le verbe : aucun accord."
+  - enonce: "Écrire le participe : « Tes clés, je les ai (trouver) hier. »"
+    solution: "« Tes clés, je les ai trouvées hier. »"
+    commentaire: "Le COD « les » (= tes clés), placé avant le verbe, est au féminin pluriel : accord."
+  - enonce: "Écrire le participe : « Léa, je l'ai (voir) ce matin. »"
+    solution: "« Léa, je l'ai vue ce matin. »"
+    commentaire: "Le COD « l' » reprend « Léa » (féminin singulier) : accord en -e."
+contreExemples:
+  - enonce: "(Phrase fausse) « Les enfants sont arrivé en retard. »"
+    pourquoiFaux: "Avec être, le participe passé s'accorde avec le sujet « les enfants » (masculin pluriel) : « arrivés »."
+  - enonce: "(Phrase fausse) « Elles ont chantées. »"
+    pourquoiFaux: "Avec avoir, le participe ne s'accorde pas avec le sujet. Il n'y a pas de COD placé avant : « chanté »."
+  - enonce: "(Phrase fausse) « Les pommes, je les ai mangé. »"
+    pourquoiFaux: "Le COD « les » (= les pommes) est placé avant le verbe, au féminin pluriel : le participe doit s'accorder, « mangées »."
+erreursFrequentes:
+  - erreur: "Accorder avec le sujet quand l'auxiliaire est avoir (« Elles ont chantées »)."
+    cause: "L'élève étend aux deux auxiliaires la règle qu'il connaît pour être."
+    commentAider: "Faire entourer l'auxiliaire d'abord ; rappeler : « avoir, le sujet ne compte pas »."
+  - erreur: "Ne pas accorder quand le COD est un petit pronom (« Je les ai vu »)."
+    cause: "Le pronom est court et passe inaperçu devant l'auxiliaire."
+    commentAider: "Demander : « Qui as-tu vu ? » et faire remplacer le pronom par le groupe nominal (« les voisines »)."
+expliquer:
+  - "Comparer avec l'adjectif : « Elle est partie » se comporte comme « Elle est petite ». Pour être, l'élève n'a rien de nouveau à apprendre."
+  - "Faire poser la question avant d'écrire le participe avec avoir : « Est-ce que je sais déjà ce qui est vu, pris, mangé ? » Si oui (COD avant), on accorde ; sinon on laisse tel quel."
+  - "Faire dire la phrase avec un verbe dont le féminin s'entend, comme « prendre » : « les photos, je les ai prises » fait entendre le [z] du féminin."
+questions:
+  - question: "Dans « Mes sœurs sont parti… », comment écrit-on le participe ?"
+    reponseAttendue: "« Parties » : auxiliaire être, accord avec le sujet « mes sœurs » (féminin pluriel)."
+  - question: "Pourquoi n'écrit-on pas « achetés » dans « Mon frère a acheté des livres » ?"
+    reponseAttendue: "Avec avoir, le COD « des livres » est placé après le verbe : pas d'accord."
+  - question: "Complète : « Ces photos, je les ai pris… »."
+    reponseAttendue: "« Prises » : le COD « les » (= ces photos) est avant le verbe, féminin pluriel."
+  - question: "Complète : « Ton cahier, je l'ai oublié… »."
+    reponseAttendue: "« Oublié » : « l' » reprend « ton cahier », masculin singulier : aucune marque en plus."
+vocabulaire:
+  - terme: "participe passé"
+    definition: "Forme du verbe qui sert à former les temps composés, après un auxiliaire."
+  - terme: "COD antéposé"
+    definition: "COD placé avant le verbe (ici un pronom personnel comme « les » ou « l' »)."
+  - terme: "auxiliaire"
+    definition: "Verbe (être ou avoir) placé devant le participe passé dans un temps composé."
+pourAllerPlusLoin: |
+  Les années suivantes complètent la règle : verbes pronominaux, COD introduit par le pronom relatif « que »
+  (« les photos que j'ai prises »). Ce n'est pas un attendu de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

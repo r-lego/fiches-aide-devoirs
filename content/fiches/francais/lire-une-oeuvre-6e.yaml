@@ -1,0 +1,92 @@
+id: francais/lire-une-oeuvre-6e
+titre: "Lire une œuvre et se l'approprier : lecture intégrale et lecture cursive"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.lire-une-oeuvre
+prerequis: []
+voirAussi: [francais/lire-a-voix-haute-fluidite-6e, francais/justifier-reponse-s-appuyer-texte-6e]
+dureeLecture: 5
+enBref: >
+  En 6e, l'élève lit des œuvres entières : trois œuvres du patrimoine étudiées en classe (lecture intégrale)
+  et trois œuvres complètes lues en autonomie (lecture cursive). Il apprend à s'engager dans sa lecture,
+  à dire ce qu'il en pense, à s'appuyer sur le texte pour comprendre et à partager son plaisir de lire.
+programme:
+  attendus:
+    - "Lire et étudier en classe trois œuvres du patrimoine en lecture intégrale et trois œuvres complètes en lecture cursive."
+    - "Développer sa culture littéraire et artistique."
+    - "Mettre en relation le texte lu avec d'autres références (expérience vécue, connaissances culturelles, enjeux contemporains)."
+    - "Proposer une évocation spontanée de sa lecture."
+    - "Prendre appui sur des éléments précis pour fonder sa compréhension fine d'une œuvre et engager son interprétation."
+    - "Partager ses impressions de lecture, en débattre, confronter ses jugements."
+    - "Développer le plaisir de lire, s'engager et persévérer dans sa lecture."
+  horsProgramme:
+    - "Le choix des œuvres revient à l'enseignant : on n'exige pas la connaissance d'une œuvre précise."
+    - "Une analyse littéraire savante : on attend une compréhension fine, appuyée sur des éléments précis du texte, pas un commentaire de lycée."
+comprendre: |
+  Le programme distingue deux façons de lire. La **lecture intégrale** est celle d'une œuvre du patrimoine lue en entier, étudiée en classe avec le professeur.
+  La **lecture cursive** est celle d'une œuvre complète lue davantage en autonomie, à la maison, sans étude ligne à ligne.
+  Dans les deux cas, l'élève ne lit pas pour « finir le livre » : il construit une compréhension, garde une trace de ce qu'il lit et
+  en parle. Il peut le faire avec un **carnet de lecture** (résumé du chapitre, passage préféré, personnage, questions) ou à l'oral.
+  La première réaction est précieuse : une **évocation spontanée** (« j'ai aimé parce que… », « ça m'a fait penser à… ») est un point de départ.
+  Ensuite, on cherche à comprendre plus finement en s'appuyant sur des éléments précis : une phrase, un geste, une description. On met aussi le livre en relation
+  avec d'autres choses : une expérience vécue, un film, un tableau, un fait d'actualité.
+  Enfin, on **partage** : on explique pourquoi on recommande ou non un livre, on écoute les avis des autres et on peut débattre.
+  Pour l'adulte, l'enjeu principal est d'aider l'élève à **persévérer** quand le début est difficile et à garder le plaisir de lire.
+methode:
+  etapes:
+    - "Choisir un moment calme et régulier pour lire, même peu de pages chaque jour ; s'engager et persévérer plutôt que lire beaucoup d'un coup."
+    - "Après chaque séance, noter dans le carnet : ce qui s'est passé, le personnage qui a marqué, une phrase ou un mot choisi."
+    - "Formuler une première réaction : ce que j'ai aimé, ce qui m'a gêné, ce que j'ai compris."
+    - "Revenir au texte pour vérifier et préciser : quel passage justifie mon impression ?"
+    - "Mettre en relation avec autre chose (expérience, film, autre livre) puis en parler à quelqu'un."
+  redaction: "Modèle de note de carnet : « Aujourd'hui, j'ai lu les chapitres 3 et 4. Le personnage principal … . Ce qui m'a plu : … . Passage choisi : « … ». Cela me fait penser à … . »"
+exemples:
+  - enonce: "Quelle est la différence entre lecture intégrale et lecture cursive ?"
+    solution: "La lecture intégrale concerne une œuvre du patrimoine lue en entier et étudiée en classe avec le professeur. La lecture cursive concerne une œuvre complète lue de façon plus autonome, souvent à la maison."
+  - enonce: "Exemples d'œuvres souvent proposées en 6e. À confirmer avec le choix de l'enseignant."
+    solution: "En lecture intégrale, par exemple : un recueil de contes de Perrault (1697), des fables de La Fontaine (premier recueil en 1668), une adaptation de l'Odyssée d'Homère, une pièce comme Les Fourberies de Scapin de Molière (1671). En lecture cursive, par exemple : un roman d'aventures, un roman contemporain pour la jeunesse, une bande dessinée."
+    commentaire: "Ces œuvres sont des exemples fréquents, pas une liste officielle : le professeur choisit les titres."
+  - enonce: "Un élève écrit dans son carnet : « J'ai aimé ce chapitre parce que le héros a eu peur mais il y est allé quand même. » Comment l'aider à aller plus loin ?"
+    solution: "Lui demander quelle phrase ou quel mot montre cette peur et ce courage, puis lui faire écrire : « Cela me fait penser à… » (une expérience, un autre livre ou un film)."
+    commentaire: "On passe de la réaction spontanée à la compréhension fine, appuyée sur un passage précis."
+contreExemples:
+  - enonce: "« Lire une œuvre en entier, c'est seulement la lire jusqu'à la dernière page. »"
+    pourquoiFaux: "Arriver à la fin ne suffit pas : l'élève doit comprendre l'œuvre, garder une trace, en parler et justifier ses impressions avec le texte."
+  - enonce: "« Les trois œuvres de la lecture intégrale sont toujours les mêmes dans toutes les classes. »"
+    pourquoiFaux: "Le programme demande trois œuvres en lecture intégrale et trois en lecture cursive, mais le choix des titres est laissé à l'enseignant : ils varient d'une classe à l'autre."
+erreursFrequentes:
+  - erreur: "Abandonner un livre au bout de quelques pages parce que le début est difficile ou lent."
+    cause: "L'élève attend de l'action tout de suite ou n'arrive pas à se représenter les personnages."
+    commentAider: "Lire ensemble le début à voix haute, dessiner les personnages ou noter leurs noms, et se fixer un petit objectif (dix pages). Si le livre ne plaît vraiment pas, en parler avec l'enseignant plutôt que de renoncer sans rien dire."
+  - erreur: "Résumer l'histoire au lieu de dire ce qu'on en pense ou comment on l'a comprise."
+    cause: "Le résumé est plus facile que l'expression d'un avis."
+    commentAider: "Poser des questions simples : « Qu'est-ce qui t'a surpris ? Quel personnage aimerais-tu rencontrer ? Qu'aurais-tu fait à sa place ? »"
+expliquer:
+  - "Comparer la lecture à un voyage : le début est parfois lent, comme la route pour sortir de la ville, puis le paysage s'ouvre. Un carnet de lecture est le carnet de bord du voyage."
+  - "Proposer de lire à tour de rôle un chapitre : l'adulte lit un passage, l'élève le suivant, puis chacun dit ce qu'il a retenu. La lecture devient un moment partagé."
+  - "Utiliser les trois mots « j'ai aimé, j'ai compris, ça me fait penser à » pour guider l'expression de l'élève sans lui imposer de longs commentaires."
+  - "Faire des rencontres de lecture : l'élève présente en une minute son livre à un camarade ou à un proche, sans révéler la fin, pour donner envie de le lire."
+questions:
+  - question: "Raconte-moi en trois phrases ce que tu as lu aujourd'hui, puis dis-moi ce que tu en penses."
+    reponseAttendue: "Un court résumé suivi d'un avis personnel, même simple, justifié par un élément du livre."
+  - question: "Quel passage t'a le plus marqué, et pourquoi ?"
+    reponseAttendue: "Un passage précis (page, phrase ou événement) et une raison qui renvoie au contenu ou à ses propres sentiments."
+  - question: "À quoi ce livre te fait-il penser (une expérience, un film, un autre livre) ?"
+    reponseAttendue: "Une mise en relation personnelle, expliquée par un point commun précis."
+  - question: "Pourquoi recommanderais-tu ou non ce livre à un camarade ?"
+    reponseAttendue: "Un avis clair avec deux raisons liées au livre (personnages, histoire, ambiance)."
+  - question: "Que fais-tu quand tu t'ennuies au début d'un livre ?"
+    reponseAttendue: "Se fixer un petit objectif, relire le début avec des notes, demander de l'aide plutôt qu'abandonner sans réfléchir."
+vocabulaire:
+  - terme: "lecture intégrale"
+    definition: "Lecture d'une œuvre entière, étudiée en classe avec le professeur."
+  - terme: "lecture cursive"
+    definition: "Lecture d'une œuvre complète faite en grande partie en autonomie, sans étude détaillée en classe."
+  - terme: "carnet de lecture"
+    definition: "Cahier où l'élève note ses impressions, des extraits, des résumés et ses questions sur ce qu'il lit."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

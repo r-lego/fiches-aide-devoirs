@@ -1,0 +1,81 @@
+id: maths/symetrie-axiale-automatismes-5e
+titre: "Automatismes : symétrique d'une figure par symétrie axiale"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.transformations-automatismes
+prerequis: [maths/symetrie-axiale-6e]
+voirAussi: [maths/symetrie-centrale-demi-tour-5e]
+dureeLecture: 3
+enBref: >
+  Le symétrique d'un point par rapport à un axe est le point tel que l'axe soit la médiatrice du segment qui les
+  joint. Sur quadrillage, on compte les carreaux ; sur feuille blanche, on utilise l'équerre et le compas.
+programme:
+  attendus:
+    - "Reconnaître et construire le symétrique d'une figure par symétrie axiale, dont l'axe est vertical, horizontal, ou en diagonale sur quadrillage."
+    - "Construire le symétrique, par rapport à un axe, d'un point, d'une figure, sur feuille blanche."
+  horsProgramme:
+    - "Démontrer des propriétés de la symétrie axiale : on les utilise sans les démontrer."
+    - "Composer plusieurs symétries : hors niveau."
+comprendre: |
+  Ces automatismes reprennent la symétrie axiale étudiée à l'école et en 6e : l'**axe** est comme un miroir.
+  Le symétrique d'un point A par rapport à une droite (d) est le point A' tel que (d) soit la **médiatrice** de [AA'] :
+  la droite (d) passe par le milieu de [AA'] et lui est perpendiculaire. Un point de l'axe est son propre symétrique.
+  **Sur quadrillage** (axe vertical, horizontal ou diagonal) : on compte les carreaux entre le point et l'axe, puis on
+  les reporte de l'autre côté de l'axe, sur la même ligne (axe vertical), la même colonne (axe horizontal), ou en
+  suivant les diagonales des carreaux (axe diagonal).
+  **Sur feuille blanche** : on trace par A la perpendiculaire à l'axe (équerre), on mesure la distance de A à l'axe,
+  puis on la reporte (compas) de l'autre côté. On recommence pour chaque sommet d'une figure.
+  La symétrie axiale conserve les longueurs, les angles et les aires : le symétrique d'un segment a la même longueur,
+  celui d'un angle la même mesure. Elle « retourne » la figure, comme dans un miroir.
+methode:
+  etapes:
+    - "Repérer l'axe de symétrie (vertical, horizontal ou diagonal)."
+    - "Pour un point A : tracer la perpendiculaire à l'axe passant par A, à l'équerre (ou suivre la ligne du quadrillage)."
+    - "Reporter au compas, ou en comptant les carreaux, la distance de A à l'axe de l'autre côté : on obtient A'."
+    - "Recommencer pour chaque sommet de la figure et relier les symétriques dans le même ordre."
+    - "Vérifier avec du papier calque plié le long de l'axe : la figure et son symétrique se superposent."
+  redaction: null
+exemples:
+  - enonce: "Sur quadrillage, l'axe est une droite verticale. Le point A est à 3 carreaux à gauche de l'axe. Où est son symétrique A' ?"
+    solution: "A' est sur la même ligne que A, à 3 carreaux à droite de l'axe."
+  - enonce: "Sur quadrillage, l'axe est la droite qui passe par les nœuds diagonaux d'un carré : si l'on prend l'un de ces nœuds comme origine, l'axe contient les points situés autant de carreaux à droite que de carreaux en haut. Le point A est à 4 carreaux à droite de l'origine et à 1 carreau au-dessus. Où est son symétrique A' ?"
+    solution: "On échange les deux comptages : A' est à 1 carreau à droite de l'origine et à 4 carreaux au-dessus."
+    commentaire: "Pour un axe en diagonale, la symétrie échange le décalage horizontal et le décalage vertical."
+  - enonce: "Sur feuille blanche, on veut le symétrique du point A par rapport à la droite (d), sachant que A est à 4 cm de (d). Comment s'y prend-on ?"
+    solution: "On trace la perpendiculaire à (d) passant par A, puis on reporte 4 cm de l'autre côté de (d) sur cette perpendiculaire, ce qui donne A'."
+contreExemples:
+  - enonce: "Sur quadrillage, l'axe est vertical. A est 3 carreaux à gauche de l'axe, et un élève place A' 3 carreaux plus haut, du même côté de l'axe."
+    pourquoiFaux: "Le symétrique est de l'autre côté de l'axe et sur la même ligne : pour un axe vertical, on ne change pas de ligne, on traverse l'axe."
+  - enonce: "« Le segment [AB] mesure 5 cm. Son symétrique par rapport à l'axe mesure 4 cm, car il est de l'autre côté de l'axe. »"
+    pourquoiFaux: "La symétrie axiale conserve les longueurs : le symétrique de [AB] mesure aussi 5 cm."
+erreursFrequentes:
+  - erreur: "Reporter la distance sans respecter la perpendiculaire à l'axe, surtout quand l'axe est oblique."
+    cause: "L'élève place A' « à l'œil » en reculant en ligne droite horizontale."
+    commentAider: "Faire tracer d'abord la perpendiculaire à l'équerre, puis reporter la distance au compas."
+  - erreur: "Oublier que les sommets déjà situés sur l'axe sont à leur propre place."
+    cause: "L'élève cherche toujours un point différent."
+    commentAider: "Plier le calque : les points sur le pli ne bougent pas."
+expliquer:
+  - "Mettre un miroir le long de l'axe sur la feuille : on voit le symétrique dans le miroir, ce qui permet de vérifier la construction."
+  - "Plier le papier le long de l'axe et piquer les sommets avec la pointe d'un compas : le trou donne le symétrique."
+  - "Sur quadrillage, utiliser les couleurs : colorier les carreaux à compter de la même couleur de chaque côté de l'axe."
+questions:
+  - question: "Quel est le symétrique d'un point situé sur l'axe de symétrie ?"
+    reponseAttendue: "Lui-même."
+  - question: "Pourquoi l'axe est-il perpendiculaire au segment [AA'] ?"
+    reponseAttendue: "Parce que l'axe est la médiatrice de [AA'] : il passe par le milieu de [AA'] et lui est perpendiculaire."
+  - question: "Un segment de 6 cm a un symétrique de quelle longueur ?"
+    reponseAttendue: "6 cm : la symétrie axiale conserve les longueurs."
+  - question: "Un angle de 40° a pour symétrique un angle de quelle mesure ?"
+    reponseAttendue: "40° : la symétrie conserve les angles."
+vocabulaire:
+  - terme: "axe de symétrie"
+    definition: "Droite qui joue le rôle de miroir."
+  - terme: "médiatrice"
+    definition: "Droite perpendiculaire à un segment en son milieu."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

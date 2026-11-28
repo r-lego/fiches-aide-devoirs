@@ -1,0 +1,89 @@
+id: francais/synonymes-antonymes-6e
+titre: "Synonymes et antonymes"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.synonymes-antonymes
+prerequis: []
+voirAussi: [francais/polysemie-reemploi-vocabulaire-6e, francais/formation-des-mots-6e]
+dureeLecture: 4
+enBref: >
+  Un synonyme est un mot de sens proche ; un antonyme est un mot de sens contraire. Le mot proposé doit appartenir à la
+  même classe grammaticale que le mot de départ (un verbe pour un verbe, un adjectif pour un adjectif) et convenir dans
+  la phrase.
+programme:
+  attendus:
+    - "Donner des exemples de synonymes et d'antonymes d'un mot."
+    - "Respecter la classe grammaticale du mot cible : le synonyme ou l'antonyme est de même classe que lui."
+    - "Vérifier un synonyme ou un antonyme en le remplaçant dans la phrase."
+    - "Savoir qu'un antonyme peut se former avec un préfixe (« possible » / « impossible »), mais pas toujours."
+  horsProgramme:
+    - "Nuances fines de registre ou de connotation entre synonymes : à ce niveau, on vérifie surtout que le sens convient dans la phrase."
+    - "Classement savant des antonymes (complémentaires, gradables…) : pas de terminologie linguistique à exiger."
+comprendre: |
+  Deux mots sont **synonymes** quand leur sens est proche et qu'on peut souvent les remplacer l'un par l'autre :
+  « joli » et « beau », « commencer » et « débuter ». Ils sont **antonymes** quand leur sens s'oppose :
+  « ouvrir » et « fermer », « grand » et « petit ».
+  Règle essentielle : le synonyme ou l'antonyme doit être **de la même classe grammaticale** que le mot cible. Pour un
+  verbe, on cherche un verbe ; pour un nom, un nom ; pour un adjectif, un adjectif. Ainsi, l'antonyme de l'adjectif
+  « grand » est « petit », pas le nom « petitesse ».
+  Deux autres points à connaître. D'abord, les synonymes ne sont presque jamais parfaitement identiques : « maison » et
+  « demeure » n'ont pas tout à fait le même usage. Ensuite, un mot qui a plusieurs sens a des synonymes différents selon
+  la phrase : « Il a **joué** un rôle » (« interprété ») n'est pas « Il a **joué** au ballon » (« s'est amusé »).
+  Pour vérifier, on remplace le mot dans la phrase : elle doit rester correcte et garder le même sens (ou le sens opposé
+  pour un antonyme).
+methode:
+  etapes:
+    - "Identifier la classe grammaticale du mot (verbe, nom, adjectif…) et son sens dans la phrase."
+    - "Chercher un ou plusieurs mots de sens proche (ou opposé) qui appartiennent à la même classe."
+    - "Remplacer le mot dans la phrase et la relire : le sens est-il conservé (ou inversé) ? La phrase est-elle correcte ?"
+    - "Au besoin, utiliser le dictionnaire (rubriques « synonymes » et « contraires »)."
+  redaction: "« Dans cette phrase, « rapide » est un adjectif. Un synonyme adjectif est « vif » ; l'antonyme est « lent ». »"
+exemples:
+  - enonce: "Donner un synonyme et un antonyme de l'adjectif « **joyeux** » dans « Elle est **joyeuse** aujourd'hui. »"
+    solution: "Synonyme : « gai ». Antonyme : « triste »."
+    commentaire: "Les trois mots sont des adjectifs, qui s'accordent avec le sujet : « Elle est gaie / triste »."
+  - enonce: "Donner un synonyme du verbe « **commencer** » et un antonyme."
+    solution: "Synonyme : « débuter ». Antonyme : « finir » (ou « terminer »)."
+  - enonce: "Dans « Le chien **court** vite », proposer un synonyme du verbe et un antonyme de l'adverbe."
+    solution: "Synonyme du verbe « court » : « file » (ou « galope »). Antonyme de l'adverbe « vite » : « lentement »."
+    commentaire: "On respecte la classe : un verbe pour le verbe, un adverbe pour l'adverbe."
+contreExemples:
+  - enonce: "(Réponse fausse) « Un antonyme de l'adjectif « grand » est « petitesse ». »"
+    pourquoiFaux: "« Petitesse » est un nom, alors que « grand » est un adjectif. L'antonyme doit être un adjectif : « petit »."
+  - enonce: "(Réponse fausse) « Un synonyme du verbe « manger » est « repas ». »"
+    pourquoiFaux: "« Repas » est un nom. Le mot cible est un verbe : on attend un verbe de sens proche, comme « dévorer » ou « avaler »."
+erreursFrequentes:
+  - erreur: "Proposer un mot de la même famille ou du même thème, mais de classe différente (« chaud » → « chaleur »)."
+    cause: "L'élève cherche un mot « qui va avec » sans penser à la classe grammaticale."
+    commentAider: "Demander : « Est-ce que je peux mettre ton mot exactement à la place de l'autre dans la phrase ? »"
+  - erreur: "Croire que deux synonymes sont toujours interchangeables dans n'importe quelle phrase."
+    cause: "Le sens est proche, mais l'usage, l'accord ou le registre peut changer."
+    commentAider: "Tester la phrase avec le nouveau mot et l'ajuster si besoin (« un grand ami » et « un ami grand » ne disent pas la même chose)."
+expliquer:
+  - "Utiliser un jeu de « remplacement » : l'élève lit une phrase en remplaçant un mot par son synonyme, et l'adulte vérifie si le sens a changé."
+  - "Dessiner une échelle : « froid » – « frais » – « tiède » – « chaud » – « brûlant ». Les mots proches ne sont pas identiques, il faut choisir le bon degré. Cela explique pourquoi on parle de « sens proche » et non « même sens »."
+  - "Faire créer l'antonyme par préfixe quand c'est possible (« possible » / « impossible », « heureux » / « malheureux ») puis faire constater que ce n'est pas toujours possible (« grand » n'a pas de préfixe contraire)."
+questions:
+  - question: "Donne un synonyme du verbe « regarder »."
+    reponseAttendue: "Par exemple « observer », « contempler » ou « fixer » ; c'est un verbe."
+  - question: "Quel est l'antonyme de l'adjectif « lourd » ?"
+    reponseAttendue: "« Léger »."
+  - question: "Pourquoi « courage » n'est-il pas un bon synonyme du nom « peur » ?"
+    reponseAttendue: "Parce qu'il est de sens contraire : c'est plutôt un antonyme."
+  - question: "Comment vérifier qu'un synonyme convient dans une phrase ?"
+    reponseAttendue: "En remplaçant le mot dans la phrase et en relisant : le sens doit rester le même et la phrase correcte."
+vocabulaire:
+  - terme: "synonyme"
+    definition: "Mot de sens proche d'un autre mot, de même classe grammaticale."
+  - terme: "antonyme"
+    definition: "Mot de sens contraire à un autre mot, de même classe grammaticale (aussi appelé « contraire »)."
+  - terme: "classe grammaticale"
+    definition: "Catégorie d'un mot (nom, verbe, adjectif, adverbe, déterminant, pronom, conjonction, préposition)."
+pourAllerPlusLoin: |
+  On peut montrer que le choix du synonyme dépend du ton : « voiture », « auto », « bagnole » ne s'emploient pas dans
+  les mêmes situations (registre de langue). Ce n'est pas un attendu de cet item.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

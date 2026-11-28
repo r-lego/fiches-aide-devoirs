@@ -1,0 +1,94 @@
+id: francais/grammaire-ecrit-oral-5e
+titre: "La grammaire de l'écrit et la grammaire de l'oral"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.grammaire-de-l-ecrit-et-de-l-oral
+prerequis: [francais/formes-de-phrases-exclamative-negative-5e]
+voirAussi: [francais/discours-direct-indirect-5e, francais/ponctuation-constituants-phrase-5e]
+dureeLecture: 4
+enBref: >
+  À l'oral, on parle devant quelqu'un, avec la voix, les gestes et la situation pour aider à comprendre : la
+  construction des phrases est plus libre (« ma sœur, elle est partie », « j'sais pas »). À l'écrit, tout doit passer
+  par les mots, les accords et la ponctuation. Aucune des deux n'est « fausse » : on choisit selon la situation.
+programme:
+  attendus:
+    - "Repérer des différences entre une phrase orale et la même phrase à l'écrit : négation, reprises, constructions, mots courants à l'oral."
+    - "Comprendre le rôle du contexte (interlocuteur présent, ton, gestes) : à l'oral il aide à comprendre, à l'écrit il faut tout dire."
+    - "Comprendre qu'une langue peut être plus ou moins soignée (registre de langue) et ajuster son choix à la situation."
+    - "Reconnaitre qu'à l'écrit certaines marques ne s'entendent pas (-s, -nt, accords) et doivent être raisonnées."
+  horsProgramme:
+    - "L'analyse linguistique savante de l'oral (corpus, syntaxe de l'oral, linguistique de l'énonciation) : à ne pas exiger."
+    - "Le classement détaillé des registres de langue et des variétés régionales du français."
+comprendre: |
+  On ne parle pas comme on écrit, et c'est normal. L'oral et l'écrit ont chacun leur **grammaire**, c'est-à-dire leurs habitudes de
+  construction.
+  À **l'oral**, celui qui parle voit son interlocuteur, utilise sa voix et ses gestes, peut se reprendre. Du coup, les phrases sont plus
+  libres : on supprime souvent le « ne » de la négation (« j'sais pas »), on répète le sujet par un pronom (« ma sœur, elle est partie »),
+  on dit « y a » pour « il y a », on emploie « on » pour « nous ». On peut aussi laisser des phrases inachevées.
+  À **l'écrit**, le lecteur est absent : il faut tout dire avec les mots. On soigne la construction, on emploie les deux mots de
+  la négation, on accorde (certains accords, comme le -nt de « ils mangent », ne s'entendent pas) et on ponctue.
+  Ces différences touchent aussi le **registre de langue** : familier, courant ou soutenu. Le bon registre dépend de la situation :
+  on ne parle pas à un ami comme on écrit à un directeur. Un écrivain peut aussi reproduire l'oral à dessein dans un dialogue.
+methode:
+  etapes:
+    - "Lire la phrase à voix haute, puis se demander : « Est-ce de l'oral ou de l'écrit ? À qui s'adresse-t-on ? »"
+    - "Relever ce qui est propre à l'oral : « ne » absent, reprise du sujet, « y a », « on » pour « nous », mots familiers."
+    - "Réécrire la phrase pour l'écrit : négation complète, une seule mention du sujet, mots plus courants ou plus soutenus."
+    - "Vérifier les marques qui ne s'entendent pas : -s du pluriel, -nt du verbe, accords."
+    - "Choisir le registre adapté à la situation (copie, lettre, dialogue d'un récit)."
+  redaction: "À l'oral : « Dans cette phrase de dialogue, l'auteur écrit « j'sais pas » pour faire entendre la parole familière du personnage. »"
+exemples:
+  - enonce: "Transposer à l'écrit soigné : « J'sais pas. »"
+    solution: "Je ne sais pas."
+    commentaire: "À l'oral, le « ne » disparait et « je » s'élide. À l'écrit, on garde les deux mots de la négation."
+  - enonce: "Transposer à l'écrit soigné : « Ma sœur, elle est partie. »"
+    solution: "Ma sœur est partie."
+    commentaire: "À l'oral, on annonce la personne, puis on la reprend par un pronom. À l'écrit, une seule mention suffit."
+  - enonce: "Transposer à l'écrit soigné : « Y a plus de pain. »"
+    solution: "Il n'y a plus de pain."
+    commentaire: "« Y a » devient « il y a », et on rétablit la négation complète."
+  - enonce: "Expliquer la différence : à l'oral « Donne-moi ça ! » (en montrant du doigt), à l'écrit « Donne-moi le stylo bleu ! »"
+    solution: "À l'oral, le geste remplace le mot précis. À l'écrit, le lecteur ne voit rien : il faut nommer l'objet."
+contreExemples:
+  - enonce: "(Affirmation fausse) La grammaire de l'oral n'a pas de règles : on y dit n'importe quoi."
+    pourquoiFaux: "L'oral a ses propres régularités (reprise du sujet, négation sans « ne », intonation pour poser une question). Elles sont différentes de celles de l'écrit, mais elles existent."
+  - enonce: "(Affirmation fausse) « J'sais pas » est incorrect même dans le dialogue d'un roman."
+    pourquoiFaux: "Un auteur peut écrire l'oral à dessein pour faire entendre un personnage. C'est un choix d'écriture, non une faute."
+erreursFrequentes:
+  - erreur: "Écrire comme on parle dans une copie (« J'sais pas », « Y a »)."
+    cause: "L'élève écrit ce qu'il entend et ne pense pas au changement de situation."
+    commentAider: "Faire relire la phrase en se demandant à qui elle s'adresse. Proposer la version écrite à voix haute pour comparer."
+  - erreur: "Penser que l'oral est « mauvais »."
+    cause: "L'école insiste sur l'écrit soigné, et l'élève en conclut que la parole courante est fautive."
+    commentAider: "Rappeler que chaque situation a son registre. Donner l'exemple du dialogue avec un ami et de la lettre à un directeur."
+  - erreur: "Oublier les marques qui ne s'entendent pas (« ils mange »)."
+    cause: "À l'oral, « il mange » et « ils mangent » se prononcent de la même façon."
+    commentAider: "Faire chercher le sujet pour décider de la marque : l'oreille ne suffit pas, il faut raisonner."
+expliquer:
+  - "Comparer l'oral à une conversation en face à face et l'écrit à une lettre : dans la lettre, on ne peut ni montrer du doigt, ni se reprendre, ni voir l'air étonné de l'autre. Il faut tout mettre dans les mots."
+  - "Faire enregistrer une courte conversation, la faire transcrire telle quelle, puis la faire réécrire pour la copie. L'élève repère lui-même ce qui change."
+  - "Faire lire un dialogue de roman à voix haute : l'élève voit comment l'auteur a choisi de transcrire l'oral et pourquoi."
+questions:
+  - question: "Comment dit-on à l'écrit soigné « J'veux pas y aller » ?"
+    reponseAttendue: "« Je ne veux pas y aller. » : on rétablit « je » entier et les deux mots de la négation."
+  - question: "Pourquoi écrit-on « Elle est partie » plutôt que « Elle, elle est partie » ?"
+    reponseAttendue: "À l'écrit, il n'est pas utile de répéter le sujet avec un pronom : la phrase est déjà claire et plus courte."
+  - question: "Quelle différence y a-t-il entre « ils mangent » et « il mange » à l'oral et à l'écrit ?"
+    reponseAttendue: "À l'oral, aucune ; à l'écrit, le -nt marque le pluriel et doit être raisonné."
+  - question: "Dans quel cas un auteur écrit-il « j'sais pas » ?"
+    reponseAttendue: "Dans un dialogue, pour faire entendre la parole familière d'un personnage."
+vocabulaire:
+  - terme: "registre de langue"
+    definition: "Façon de parler ou d'écrire plus ou moins soignée : familier, courant ou soutenu (on dit parfois aussi « niveau de langue »)."
+  - terme: "contexte d'énonciation"
+    definition: "Situation dans laquelle on parle ou écrit : qui parle, à qui, où, quand, avec quels gestes."
+  - terme: "reprise du sujet"
+    definition: "Construction de l'oral où le sujet est annoncé puis repris par un pronom (« ma sœur, elle… »)."
+pourAllerPlusLoin: |
+  Beaucoup d'écrivains jouent avec l'oral : ils transcrivent des phrases inachevées, des hésitations, des mots familiers. Comparer un passage de dialogue
+  et sa version « corrigée » permet de voir l'effet recherché. Ce n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

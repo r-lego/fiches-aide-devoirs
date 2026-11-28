@@ -1,0 +1,84 @@
+id: maths/fractions-operations-6e
+titre: "Additionner, soustraire, multiplier par un entier : les opérations sur les fractions"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.fractions-operations
+prerequis: [maths/fractions-comparer-6e, maths/fractions-automatismes-6e]
+voirAussi: [maths/fractions-addition-soustraction, maths/fractions-operateur-6e]
+dureeLecture: 5
+enBref: >
+  On ne peut additionner ou soustraire que des parts de même taille : on écrit les fractions avec
+  le même dénominateur, puis on calcule sur les numérateurs. Multiplier une fraction par un entier
+  revient à répéter la fraction : 3 × 2/5 = 6/5.
+programme:
+  attendus:
+    - "Additionner et soustraire des fractions de même dénominateur, ou dont l'un des dénominateurs est un multiple de l'autre."
+    - "Multiplier une fraction par un nombre entier."
+    - "Résoudre des problèmes mettant en jeu des fractions, et en inventer."
+  horsProgramme:
+    - "Additionner des fractions de dénominateurs quelconques sans lien entre eux (1/4 + 1/6) : non exigé en 6e, où l'on réactive diviseurs et multiples pour traiter les cas simples."
+    - "Multiplier deux fractions : notion de cycle 4."
+comprendre: |
+  Additionner des fractions, c'est regrouper des parts. Cela n'a de sens que si les parts ont la même taille : deux quarts plus un quart font trois quarts, mais un demi plus un quart ne se compte pas tel quel. On commence donc par rendre les parts comparables : $\frac{1}{2} = \frac{2}{4}$, puis $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
+  Pendant le calcul, le dénominateur ne change pas : il dit seulement la taille des parts. Seuls les numérateurs s'additionnent ou se soustraient. Si le résultat dépasse 1, c'est normal ($\frac{3}{4} + \frac{3}{4} = \frac{6}{4}$).
+  Multiplier une fraction par un entier, c'est répéter une addition : $3 \times \frac{2}{5} = \frac{2}{5} + \frac{2}{5} + \frac{2}{5} = \frac{6}{5}$. On multiplie le numérateur par l'entier et on garde le dénominateur.
+  Les tables de multiplication et les multiples servent à trouver le dénominateur commun, et à simplifier le résultat quand c'est possible.
+methode:
+  etapes:
+    - "Regarder les dénominateurs : s'ils sont égaux, passer directement à l'étape 3."
+    - "Si l'un est un multiple de l'autre, réécrire la fraction qui en a besoin avec l'autre dénominateur (multiplier numérateur et dénominateur par le même nombre)."
+    - "Additionner ou soustraire les numérateurs, en gardant le dénominateur commun."
+    - "Pour multiplier par un entier : multiplier le numérateur par l'entier, garder le dénominateur."
+    - "Simplifier le résultat si possible, et conclure par une phrase dans un problème."
+  redaction: "On écrit toutes les étapes à la suite : $\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$."
+exemples:
+  - enonce: "Calculer $\\frac{3}{8} + \\frac{2}{8}$ puis $\\frac{1}{2} + \\frac{3}{4}$."
+    solution: "$\\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$ ; $\\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$."
+    commentaire: "Le second résultat est plus grand que 1, c'est normal."
+  - enonce: "Calculer $\\frac{5}{6} - \\frac{1}{3}$."
+    solution: "$\\frac{5}{6} - \\frac{1}{3} = \\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$."
+    commentaire: "6 est un multiple de 3 ; on simplifie par 3 à la fin."
+  - enonce: "Calculer $3 \\times \\frac{2}{5}$ et $4 \\times \\frac{3}{8}$."
+    solution: "$3 \\times \\frac{2}{5} = \\frac{6}{5}$ ; $4 \\times \\frac{3}{8} = \\frac{12}{8} = \\frac{3}{2}$."
+  - enonce: "Léa mange $\\frac{1}{4}$ d'un gâteau et Tom en mange $\\frac{3}{8}$. Quelle part ont-ils mangée ? Quelle part reste-t-il ?"
+    solution: "$\\frac{1}{4} + \\frac{3}{8} = \\frac{2}{8} + \\frac{3}{8} = \\frac{5}{8}$ du gâteau a été mangé. Il reste $1 - \\frac{5}{8} = \\frac{8}{8} - \\frac{5}{8} = \\frac{3}{8}$ du gâteau."
+contreExemples:
+  - enonce: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{6}$"
+    pourquoiFaux: "On a additionné les numérateurs et les dénominateurs. Le résultat $\\frac{2}{6} = \\frac{1}{3}$ est plus petit que $\\frac{1}{2}$, alors qu'on a ajouté quelque chose : c'est impossible. La bonne réponse est $\\frac{3}{4}$."
+  - enonce: "$3 \\times \\frac{2}{5} = \\frac{6}{15}$"
+    pourquoiFaux: "On a multiplié aussi le dénominateur. Trois fois deux cinquièmes font six cinquièmes : $\\frac{6}{5}$, un nombre plus grand que 1."
+erreursFrequentes:
+  - erreur: "Additionner les numérateurs et les dénominateurs."
+    cause: "L'élève lit la fraction comme deux nombres l'un sur l'autre et calcule en haut et en bas, comme pour d'autres opérations."
+    commentAider: "Revenir au dessin : une moitié de gâteau et un quart de gâteau. Demander : « Combien de quarts fait la moitié ? » avant d'additionner."
+  - erreur: "Changer le dénominateur sans changer le numérateur (écrire 1/2 = 1/4)."
+    cause: "L'élève retient « il faut un 4 en bas » mais oublie que la fraction doit rester égale."
+    commentAider: "Faire constater sur une bande qu'une moitié est égale à deux quarts : ce qu'on fait en bas, on le fait en haut."
+expliquer:
+  - "Parler de parts de gâteau : on ne peut pas compter ensemble des moitiés et des quarts sans les découper de la même façon. On découpe les moitiés en quarts, puis on compte."
+  - "Faire le rapprochement avec le langage courant : 2 pommes + 3 pommes = 5 pommes. Les « pommes » sont les quarts : on ne change pas d'unité en comptant."
+  - "Pour multiplier par un entier, écrire l'addition répétée : 2/5 + 2/5 + 2/5, puis compter les cinquièmes. L'élève retrouve que le dénominateur ne bouge pas."
+  - "Pour inventer un problème, partir d'un calcul (3/4 − 1/4) et chercher une histoire (une bouteille, un gâteau, un trajet) ; le résultat de l'histoire doit correspondre au calcul."
+questions:
+  - question: "Combien font 2/7 + 4/7 ?"
+    reponseAttendue: "6/7."
+  - question: "Écrire 1/3 avec 6 en bas."
+    reponseAttendue: "2/6 : on multiplie en haut et en bas par 2."
+  - question: "Calculer 7/8 − 1/2."
+    reponseAttendue: "$\\frac{7}{8} - \\frac{4}{8} = \\frac{3}{8}$."
+  - question: "Calculer 5 × 3/10."
+    reponseAttendue: "$\\frac{15}{10} = \\frac{3}{2}$ (soit 1,5)."
+  - question: "Invente un problème qui se résout par $\\frac{3}{4} - \\frac{1}{2}$."
+    reponseAttendue: "Par exemple : un réservoir est plein aux trois quarts ; on en utilise la moitié du réservoir ; quelle part reste-t-il ? Réponse : un quart du réservoir."
+vocabulaire:
+  - terme: "dénominateur commun"
+    definition: "Un même dénominateur pour deux fractions, qui rend leurs parts de même taille."
+  - terme: "simplifier"
+    definition: "Écrire une fraction avec un numérateur et un dénominateur plus petits, en divisant les deux par un même nombre."
+pourAllerPlusLoin: |
+  Quand aucun dénominateur n'est multiple de l'autre (par exemple 1/4 et 1/6), on peut utiliser un multiple commun (12). Cette situation n'est pas exigée en 6e : elle est abordée aux niveaux suivants.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

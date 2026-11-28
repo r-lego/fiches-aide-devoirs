@@ -1,0 +1,92 @@
+id: maths/perimetre-disque-6e
+titre: "Périmètre d'un disque et de figures composées"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.grandeurs-mesures.longueurs
+prerequis: [maths/longueurs-conversions-perimetre-6e, maths/cercle-disque-6e]
+voirAussi: [maths/proportionnalite-definition-6e]
+dureeLecture: 5
+enBref: >
+  Le périmètre d'un disque (la longueur de son cercle) est proportionnel à son diamètre : on le
+  multiplie par un nombre fixe, π, voisin de 3,14. Formule : P = π × diamètre = 2 × π × rayon.
+  On s'en sert aussi pour les contours de figures composées.
+programme:
+  attendus:
+    - "Savoir que le périmètre d'un disque est proportionnel à son diamètre."
+    - "Connaître la formule du périmètre d'un disque et l'utiliser pour calculer le périmètre d'un disque, à partir du rayon ou du diamètre."
+    - "Calculer le périmètre de figures composées (segments et arcs de cercle, par exemple demi-cercle)."
+    - "Résoudre des problèmes de longueurs (tour d'une roue, d'une piste, d'un jardin)."
+  horsProgramme:
+    - "L'aire du disque n'est pas demandée à ce niveau."
+    - "Expliquer pourquoi π est irrationnel ou en donner de nombreuses décimales : on retient π ≈ 3,14 ; la calculatrice donne la touche π."
+comprendre: |
+  Mesurez avec une ficelle le tour d'une boîte ronde, puis son diamètre (la largeur de la boîte, en passant par le
+  centre). Quelle que soit la boîte, le tour est toujours un peu plus de 3 fois le diamètre. Ce nombre, le même pour
+  tous les cercles, s'appelle **π** (« pi ») et vaut environ 3,14. On dit que le périmètre est **proportionnel** au
+  diamètre : si le diamètre double, le périmètre double aussi.
+  Formule : **P = π × d**, où d est le diamètre. Comme le diamètre vaut deux rayons, on peut aussi écrire
+  **P = 2 × π × r**.
+  Le nombre π n'a pas d'écriture décimale finie. On le garde donc écrit dans le résultat (« 10 × π cm » est la valeur
+  exacte), ou on donne une valeur approchée avec 3,14 ou avec la touche π de la calculatrice. La consigne précise ce
+  qui est demandé.
+  Pour une figure composée, on additionne les longueurs de **chaque morceau du contour** : segments entiers et arcs
+  de cercle. Un demi-cercle a pour longueur la moitié du périmètre du cercle complet. Les segments qui sont à
+  l'intérieur de la figure ne font pas partie du contour.
+methode:
+  etapes:
+    - "Repérer si on connaît le rayon ou le diamètre (le diamètre vaut deux fois le rayon)."
+    - "Écrire la formule : P = π × diamètre, ou P = 2 × π × rayon."
+    - "Remplacer par les valeurs et calculer, en gardant π ou en donnant une valeur approchée (3,14 ou calculatrice)."
+    - "Pour une figure composée : tracer ou décrire le contour, calculer chaque morceau (segments, arcs), puis les additionner."
+    - "Conclure par une phrase avec l'unité, et vérifier la vraisemblance (un peu plus de 3 fois le diamètre)."
+  redaction: "« Le diamètre du disque est 10 cm. Donc $P = \\pi \\times 10 = 10\\pi$ cm, soit environ 31,4 cm. »"
+exemples:
+  - enonce: "Calculer le périmètre d'un disque de diamètre 10 cm."
+    solution: "P = π × 10 = 10π cm, soit environ 31,4 cm (avec π ≈ 3,14)."
+    commentaire: "Un peu plus de 3 fois 10 cm : le résultat est vraisemblable."
+  - enonce: "Calculer le périmètre d'un disque de rayon 4 cm, arrondi au dixième."
+    solution: "Le diamètre est 8 cm. P = π × 8 = 8π ≈ 25,1 cm (à la calculatrice : 25,13…)."
+    commentaire: "On peut aussi écrire P = 2 × π × 4. C'est la même chose."
+  - enonce: "Une roue de vélo a un diamètre de 60 cm. Quelle distance parcourt le vélo en un tour de roue (au centimètre près) ?"
+    solution: "P = π × 60 = 60π ≈ 188 cm (à la calculatrice : 188,49…), soit environ 1,88 m."
+  - enonce: "Un rectangle de 6 cm sur 4 cm porte, sur son petit côté (4 cm), un demi-cercle extérieur de diamètre 4 cm. Quel est le périmètre de la figure obtenue ?"
+    solution: "Le contour comprend les deux côtés de 6 cm, le côté opposé de 4 cm et le demi-cercle. Demi-cercle : (π × 4) ÷ 2 = 2π ≈ 6,28 cm. Total : 6 + 6 + 4 + 6,28 = 22,28 cm, soit environ 22,3 cm."
+    commentaire: "Le côté de 4 cm qui porte le demi-cercle n'est plus sur le contour : on ne le compte pas."
+contreExemples:
+  - enonce: "« Le périmètre d'un disque de rayon 5 cm est π × 5 = 5π cm. »"
+    pourquoiFaux: "On a utilisé le rayon à la place du diamètre. Le diamètre est 10 cm donc P = π × 10 = 10π cm (environ 31,4 cm)."
+  - enonce: "Une figure composée d'un carré de 4 cm de côté et d'un demi-disque ajouté sur un côté : « P = 4 × 4 + π × 4 »."
+    pourquoiFaux: "Le côté qui porte le demi-disque n'est plus sur le contour et l'arc n'a que la moitié de la longueur du cercle : P = 3 × 4 + (π × 4) ÷ 2."
+erreursFrequentes:
+  - erreur: "Confondre rayon et diamètre."
+    cause: "Les deux mots se ressemblent, et le dessin n'indique parfois que l'un des deux."
+    commentAider: "Faire repasser en couleur le rayon (du centre au cercle) puis le diamètre (d'un bord à l'autre, par le centre) et répéter que d = 2 × r."
+  - erreur: "Ajouter à la figure composée des segments qui ne sont pas sur le contour, ou compter un demi-cercle en entier."
+    cause: "L'élève calcule toutes les longueurs qu'il voit au lieu de suivre le contour."
+    commentAider: "Faire passer un doigt (ou un feutre) sur le contour de la figure, une fois, sans lever la main, et noter chaque morceau parcouru."
+expliquer:
+  - "Faire mesurer avec une ficelle le tour de plusieurs objets ronds (verre, assiette, boîte) et leur diamètre, puis calculer le quotient : on trouve à chaque fois environ 3,1, ce qui fait comprendre la proportionnalité."
+  - "Dérouler l'idée : un cercle de diamètre 1 m a un tour d'un peu plus de 3 m. Avec un diamètre de 2 m, le tour double (un peu plus de 6 m)."
+  - "Pour un demi-cercle, plier un disque en deux : le bord replié représente la moitié du tour."
+questions:
+  - question: "Quel est le périmètre d'un disque de diamètre 20 cm ? Donner la valeur exacte."
+    reponseAttendue: "P = π × 20 = 20π cm (environ 62,8 cm)."
+  - question: "Quel est le périmètre d'un disque de rayon 3 m ? (valeur approchée au dixième)"
+    reponseAttendue: "Le diamètre est 6 m. P = 6π ≈ 18,8 m."
+  - question: "Si le diamètre d'un cercle est multiplié par 2, que devient son périmètre ?"
+    reponseAttendue: "Il est aussi multiplié par 2 : le périmètre est proportionnel au diamètre."
+  - question: "Quelle est la longueur d'un demi-cercle de diamètre 10 cm ?"
+    reponseAttendue: "La moitié de 10π, soit 5π cm (environ 15,7 cm)."
+vocabulaire:
+  - terme: "π (pi)"
+    definition: "Nombre égal au quotient du périmètre d'un cercle par son diamètre, environ 3,14."
+  - terme: "valeur exacte"
+    definition: "Résultat écrit avec π, par exemple 10π, sans arrondi."
+  - terme: "valeur approchée"
+    definition: "Résultat arrondi avec une valeur décimale de π, par exemple 31,4."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

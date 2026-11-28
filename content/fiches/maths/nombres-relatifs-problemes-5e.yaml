@@ -1,0 +1,87 @@
+id: maths/nombres-relatifs-problemes-5e
+titre: "Résoudre des problèmes avec des nombres relatifs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-problemes
+prerequis: [maths/nombres-relatifs-addition-5e, maths/nombres-relatifs-soustraction-5e]
+voirAussi: [maths/relatifs-parentheses-ecriture-5e, maths/nombres-relatifs-definition-5e]
+dureeLecture: 4
+enBref: >
+  Dans un problème avec des températures, des altitudes ou un compte en banque, on traduit chaque donnée
+  par un nombre relatif, puis par une addition ou une soustraction. Un gain, une montée ou un dépôt
+  s'écrit avec +, une perte, une descente ou une dépense avec −.
+programme:
+  attendus:
+    - "Résoudre des problèmes qui se traduisent par une addition ou une soustraction de nombres décimaux relatifs (température, altitude, solde d'un compte, écart entre deux valeurs)."
+    - "Calculer une variation (valeur finale moins valeur initiale) et interpréter son signe."
+    - "Rédiger une réponse avec une phrase et l'unité, et contrôler la vraisemblance."
+  horsProgramme:
+    - "Les problèmes qui demandent de multiplier ou de diviser des relatifs : ils viennent en 4e."
+    - "Les problèmes avec équations à inconnue, étudiées plus loin."
+comprendre: |
+  Dans ces problèmes, le calcul sur les relatifs est un outil pour répondre à une question. Le travail essentiel est de
+  **traduire** : on choisit un zéro (0 °C, le niveau de la mer, un solde nul), puis on écrit chaque donnée avec son
+  signe. Une température de 4 degrés en dessous de zéro s'écrit $-4$ ; une hausse de 9 degrés s'écrit $+9$.
+  Deux types de questions reviennent. Soit on cherche une **valeur finale** à partir d'une valeur de départ et de
+  variations : on additionne (par exemple $-4 + (+9) = +5$). Soit on cherche une **variation**, c'est-à-dire l'écart entre
+  deux valeurs : on calcule valeur finale moins valeur initiale. La température passe de $+3$ à $-6$ : la variation
+  est $(-6) - (+3) = -9$, soit une baisse de 9 degrés. Le signe de la variation dit le sens : positive, c'est une
+  hausse ; négative, une baisse.
+  On conclut par une phrase avec l'unité, et on vérifie que le résultat est plausible.
+methode:
+  etapes:
+    - "Lire l'énoncé et repérer la grandeur (température, altitude, solde) et son « zéro »."
+    - "Traduire chaque donnée par un nombre relatif avec son signe (hausse ou gain : +, baisse ou perte : −)."
+    - "Dire si l'on cherche une valeur finale (addition) ou une variation (valeur finale moins valeur initiale), et écrire le calcul."
+    - "Calculer en appliquant les règles sur les relatifs, une ligne par étape."
+    - "Conclure par une phrase avec l'unité et contrôler la vraisemblance (par exemple avec un schéma ou une droite graduée)."
+  redaction: "Sur la copie : « Variation : $(-6) - (+3) = (-6) + (-3) = -9$. La température a baissé de 9 °C. »"
+exemples:
+  - enonce: "Il fait $-4$ °C à 7 h. La température monte de 9 °C jusqu'à midi. Quelle est la température à midi ?"
+    solution: "$(-4) + (+9) = +5$. À midi, il fait $+5$ °C."
+    commentaire: "Contrôle : de $-4$ à 0, il y a 4 degrés, puis encore 5 degrés : 9 en tout."
+  - enonce: "La température passe de $+3$ °C à $-6$ °C. Quelle est la variation ?"
+    solution: "Variation : $(-6) - (+3) = (-6) + (-3) = -9$. La température a baissé de 9 °C."
+    commentaire: "Variation = valeur finale moins valeur initiale. Le signe moins indique une baisse."
+  - enonce: "Le solde d'un compte est de $-35$ €. On dépense 20 € puis on dépose 80 €. Quel est le nouveau solde ?"
+    solution: "$(-35) + (-20) + (+80) = -55 + 80 = +25$. Le nouveau solde est $+25$ €."
+    commentaire: "Une dépense est une perte, donc $-20$ ; un dépôt est un gain, donc $+80$."
+  - enonce: "Un plongeur est à $-12$ m. Il remonte de 7 m puis redescend de 15 m. À quelle altitude se trouve-t-il ?"
+    solution: "$-12 + 7 - 15 = -5 - 15 = -20$. Il se trouve à $-20$ m, soit 20 m sous la surface."
+    commentaire: "Remonter est une variation positive, redescendre une variation négative."
+contreExemples:
+  - enonce: "« La température passe de $-6$ °C à $+4$ °C : la variation est $-2$ °C. »"
+    pourquoiFaux: "On a calculé $4 - 6$ en perdant les signes. La variation est $(+4) - (-6) = +10$ : on est passé de $-6$ à 0 (6 degrés), puis de 0 à $+4$ (4 degrés), soit 10 degrés de plus."
+  - enonce: "« Un compte à $-35$ € auquel on ajoute 20 € de dépenses passe à $-15$ €. »"
+    pourquoiFaux: "Une dépense fait baisser le solde : $-35 - 20 = -55$ €. Le solde ne peut pas remonter quand on dépense."
+erreursFrequentes:
+  - erreur: "Calculer une variation dans le mauvais sens (valeur de départ moins valeur d'arrivée)."
+    cause: "L'élève soustrait les nombres dans l'ordre où ils apparaissent dans l'énoncé."
+    commentAider: "Répéter : « arrivée moins départ ». Faire vérifier sur la droite : le sens du déplacement doit correspondre au signe trouvé."
+  - erreur: "Oublier le signe des données (traiter 20 € de dépense comme +20)."
+    cause: "L'élève lit des nombres sans se demander s'il s'agit d'un gain ou d'une perte."
+    commentAider: "Demander : « Est-ce que mon compte gagne ou perd de l'argent ? » avant d'écrire le signe."
+expliquer:
+  - "Faire un schéma vertical (thermomètre, échelle d'altitude) : l'élève place le point de départ, puis dessine chaque variation par une flèche vers le haut ou vers le bas."
+  - "Pour un compte, tenir un petit tableau « opération, montant (avec signe), solde après » : ligne par ligne, l'élève voit le solde évoluer."
+  - "Toujours relire la question : « valeur finale » ou « variation » ? C'est ce qui décide entre addition et soustraction."
+questions:
+  - question: "À 8 h, il fait $-2$ °C. À 14 h, il fait $+7$ °C. Quelle est la variation de température ?"
+    reponseAttendue: "$(+7) - (-2) = +9$ : la température a augmenté de 9 °C."
+  - question: "Un alpiniste est à 1 200 m d'altitude et descend de 350 m. À quelle altitude arrive-t-il ?"
+    reponseAttendue: "$1\\,200 + (-350) = 850$ : il arrive à 850 m."
+  - question: "Un compte est à $+50$ €. On y dépense 80 €. Quel est le solde ?"
+    reponseAttendue: "$(+50) + (-80) = -30$ : le compte est à découvert de 30 €."
+  - question: "La température minimale est de $-8$ °C et la maximale de $+7$ °C. Quel est l'écart entre les deux ?"
+    reponseAttendue: "$(+7) - (-8) = +15$ : l'écart est de 15 °C."
+vocabulaire:
+  - terme: "variation"
+    definition: "Écart entre une valeur finale et une valeur initiale : valeur finale moins valeur initiale."
+  - terme: "solde"
+    definition: "Somme d'argent disponible sur un compte, positive ou négative (à découvert)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

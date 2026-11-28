@@ -1,0 +1,96 @@
+id: francais/formation-des-mots-6e
+titre: "Mots simples, dérivés et composés : composer et décomposer"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.mots-composer-decomposer
+  - college-c3-2025.francais.6e.vocabulaire.mots-simples-derives-composes
+prerequis: []
+voirAussi: [francais/strategies-mot-inconnu-6e, francais/synonymes-antonymes-6e]
+dureeLecture: 5
+enBref: >
+  Un mot simple n'a qu'un seul élément (« chat »). Un mot dérivé ajoute un préfixe ou un suffixe à un radical
+  (« défaire », « chanteur »). Un mot composé réunit plusieurs mots (« tire-bouchon »). Savoir décomposer un mot aide
+  à en comprendre le sens et à en fabriquer de nouveaux.
+programme:
+  attendus:
+    - "Différencier un mot simple, un mot dérivé et un mot composé."
+    - "Décomposer un mot dérivé en radical, préfixe et suffixe, et dire ce que chaque partie apporte au sens."
+    - "Trouver des mots de la même famille (même radical) et en créer de nouveaux par ajout d'un préfixe ou d'un suffixe, ou par composition."
+    - "S'appuyer sur les relations de forme et de sens entre les mots pour comprendre ou orthographier un mot."
+  horsProgramme:
+    - "Classement détaillé des types de composés (par exemple selon la classe grammaticale des éléments) : à ce niveau, on reconnaît simplement un mot formé de plusieurs mots."
+    - "Étude des racines latines et grecques : voir la fiche sur l'étymologie, sans exigence de mémorisation."
+comprendre: |
+  Les mots se fabriquent. On peut les ranger en trois groupes.
+  Un **mot simple** n'est pas décomposable en éléments qui ont un sens : « chat », « table », « marcher ».
+  Un **mot dérivé** est construit à partir d'un **radical** (la partie qui porte le sens principal) auquel on ajoute
+  un **préfixe** (devant) ou un **suffixe** (derrière) : « **dé**faire » = préfixe « dé- » + radical « faire » ;
+  « chant**eur** » = radical « chant- » + suffixe « -eur ». Le préfixe change souvent le sens (« dé- », « in- », « re- »),
+  le suffixe change souvent la classe grammaticale (« chanter » est un verbe, « chanteur » est un nom).
+  Un **mot composé** associe plusieurs mots qui existent seuls : « tire-bouchon » (tirer + bouchon), « chou-fleur »,
+  « gratte-ciel », « portefeuille ».
+  Les mots qui ont le même radical forment une **famille de mots** : « terre », « terrain », « enterrer », « déterrer ».
+  Connaître la famille aide à comprendre un mot inconnu et à retrouver son orthographe (le « t » de « chant » se
+  retrouve dans « chanter »).
+methode:
+  etapes:
+    - "Chercher si le mot contient un élément au début (préfixe) ou à la fin (suffixe) que l'on retrouve ailleurs."
+    - "Enlever ces éléments : le reste est-il un mot, ou un radical que l'on reconnaît ? Si oui, c'est un mot dérivé."
+    - "Si le mot est formé de deux mots qui existent seuls (souvent reliés par un trait d'union), c'est un mot composé."
+    - "Si l'on ne peut rien enlever qui ait un sens, c'est un mot simple."
+    - "Pour créer un mot : ajouter un préfixe ou un suffixe à un radical, ou associer deux mots, puis vérifier dans le dictionnaire que le mot existe."
+  redaction: "« Le mot « reconstruction » est un mot dérivé : préfixe « re- », radical « construct- », suffixe « -ion ». »"
+exemples:
+  - enonce: "Classer « **jardin** » et « **jardinier** » : mot simple ou mot dérivé ?"
+    solution: "« jardin » est un mot simple ; « jardinier » est un mot dérivé (radical « jardin- » + suffixe « -ier »)."
+    commentaire: "On enlève « -ier » : il reste « jardin », un mot connu dont le sens est proche. Le suffixe indique ici celui qui s'occupe du jardin."
+  - enonce: "Décomposer « **malheureux** » et « **défaire** »."
+    solution: "« malheureux » = préfixe « mal- » + radical « heureux » ; « défaire » = préfixe « dé- » + radical « faire »."
+    commentaire: "Dans les deux cas, le préfixe donne le sens contraire ou négatif du radical."
+  - enonce: "Trouver trois mots de la famille de « **terre** »."
+    solution: "Par exemple : « terrain », « enterrer », « déterrer », « atterrir », « terrasse »."
+    commentaire: "Tous partagent le radical « terr- » ; le sens renvoie à la terre."
+  - enonce: "Dire si « **tire-bouchon** » et « **chou-fleur** » sont des mots simples, dérivés ou composés."
+    solution: "Ce sont des mots composés : « tire-bouchon » = verbe « tirer » + nom « bouchon » ; « chou-fleur » = nom « chou » + nom « fleur »."
+contreExemples:
+  - enonce: "(Affirmation fausse) « « Poisson » est un mot dérivé, parce qu'il se termine par « -on ». »"
+    pourquoiFaux: "« -on » n'est pas ici un suffixe : si on l'enlève, il reste « poiss- », qui ne forme aucun mot de la même famille avec ce sens. « Poisson » est un mot simple. Il faut vérifier que ce qui reste existe et a un sens commun avec le mot de départ."
+  - enonce: "(Affirmation fausse) « « Chanteur » est un mot composé car il est formé de deux parties. »"
+    pourquoiFaux: "« -eur » n'existe pas comme mot seul : c'est un suffixe. Un mot composé associe des éléments qui sont eux-mêmes des mots (« tire » + « bouchon »)."
+erreursFrequentes:
+  - erreur: "Croire qu'une fin de mot qui ressemble à un suffixe en est un (« poisson » décomposé en « poiss- » + « -on »)."
+    cause: "L'élève se fie à la ressemblance des lettres sans vérifier le sens de ce qui reste."
+    commentAider: "Faire vérifier : « Si j'enlève cet élément, est-ce que ce qui reste est un mot que je connais, avec un sens lié au mot de départ ? »"
+  - erreur: "Couper un mot dérivé au hasard, là où le son change, au lieu de chercher son radical."
+    cause: "L'élève ne pense pas à chercher des mots de la même famille."
+    commentAider: "Chercher d'abord des mots de la même famille (« heureux », « bonheur ») pour isoler le radical, puis repérer ce qui s'ajoute."
+expliquer:
+  - "Comparer avec un jeu de construction : le radical est la pièce principale, le préfixe et le suffixe sont des pièces qu'on clipse devant et derrière. On peut défaire la construction pour voir comment elle est faite."
+  - "Faire fabriquer des mots : partir de « porter » et ajouter « re- », « trans- », « -able », « -eur » : que deviennent le sens et la classe du mot ?"
+  - "Demander de classer des mots d'un texte lu en trois colonnes (simples, dérivés, composés) et de justifier chaque rangement par la décomposition."
+questions:
+  - question: "Décompose « refaire ». Quel est le radical, quel est le préfixe ?"
+    reponseAttendue: "Préfixe « re- » + radical « faire » ; « re- » indique la répétition."
+  - question: "« Pommier » et « porte-monnaie » : l'un est dérivé, l'autre est composé. Lequel est lequel ?"
+    reponseAttendue: "« Pommier » est dérivé de « pomme » (radical + suffixe « -ier ») ; « porte-monnaie » est composé de « porter » et « monnaie »."
+  - question: "Trouve deux mots de la famille de « lait »."
+    reponseAttendue: "Par exemple « laitier », « laiterie », « allaiter », « laitage »."
+  - question: "Pourquoi connaître la famille d'un mot aide-t-il à l'orthographier ?"
+    reponseAttendue: "Parce que la lettre finale muette ou le doublement apparaissent dans les mots de la même famille : « chant » avec un « t » grâce à « chanter »."
+vocabulaire:
+  - terme: "radical"
+    definition: "Partie du mot qui porte le sens principal et que l'on retrouve dans les mots de la même famille."
+  - terme: "préfixe"
+    definition: "Élément placé devant le radical, qui modifie le sens (« dé- » dans « défaire »)."
+  - terme: "suffixe"
+    definition: "Élément placé après le radical, qui peut changer la classe du mot (« -eur » dans « chanteur »)."
+  - terme: "famille de mots"
+    definition: "Ensemble de mots qui ont le même radical (« terre », « terrain », « enterrer »)."
+pourAllerPlusLoin: |
+  Certains mots composés viennent de racines latines ou grecques (« thermomètre »). Ce n'est pas exigé en 6e, mais
+  on peut le signaler à un élève curieux.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,81 @@
+id: maths/fractions-comparer-6e
+titre: "Égalités de fractions, comparaison, encadrement et rangement"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.fractions-comparer
+prerequis: [maths/fractions-sens-quotient-6e, maths/fractions-automatismes-6e]
+voirAussi: [maths/fractions-operations-6e, maths/decimaux-comparer-ordonner-6e]
+dureeLecture: 5
+enBref: >
+  Une fraction ne change pas quand on multiplie (ou divise) son numérateur et son dénominateur
+  par le même nombre : 1/2 = 2/4 = 3/6. Pour comparer deux fractions, on les écrit avec le même
+  dénominateur, ou on compare chacune à 1 ou à 1/2.
+programme:
+  attendus:
+    - "Établir des égalités de fractions en multipliant ou en divisant numérateur et dénominateur par un même nombre (simplifier)."
+    - "Comparer et encadrer des fractions (même dénominateur, dénominateurs multiples l'un de l'autre, comparaison à 1)."
+    - "Ordonner une liste de nombres écrits sous forme de fractions ou de nombres mixtes."
+  horsProgramme:
+    - "Comparer des fractions de dénominateurs quelconques en cherchant systématiquement le plus petit dénominateur commun : on se limite aux cas où l'un des dénominateurs est un multiple de l'autre."
+comprendre: |
+  Une fraction représente un partage de l'unité en parts égales. Si on découpe chaque part en deux, on a deux fois plus de parts, deux fois plus petites : on en prend alors deux fois plus. C'est pourquoi $\frac{1}{2} = \frac{2}{4}$ : multiplier numérateur et dénominateur par le même nombre ne change pas la fraction. Dans l'autre sens, on **simplifie** : $\frac{6}{8} = \frac{3}{4}$ en divisant par 2.
+  Pour comparer deux fractions, la méthode la plus sûre est de les écrire avec le même dénominateur : on compare alors les numérateurs. Pour $\frac{3}{4}$ et $\frac{5}{8}$, on écrit $\frac{3}{4} = \frac{6}{8}$ et on voit que $\frac{6}{8} > \frac{5}{8}$.
+  D'autres raccourcis : à même numérateur, la fraction qui a le plus grand dénominateur est la plus petite ($\frac{1}{5} < \frac{1}{3}$) ; on peut aussi comparer chaque fraction à 1 ou à $\frac{1}{2}$.
+  Pour encadrer ou ranger des fractions et des nombres mixtes (comme $1 + \frac{1}{2}$), on les écrit tous avec le même dénominateur, puis on range les numérateurs.
+methode:
+  etapes:
+    - "Chercher si un dénominateur est un multiple de l'autre."
+    - "Écrire les deux fractions avec le même dénominateur (multiplier numérateur et dénominateur par le même nombre)."
+    - "Comparer les numérateurs ; la plus grande fraction est celle qui a le plus grand numérateur."
+    - "Pour ranger plusieurs nombres (fractions ou nombres mixtes), tout écrire avec un dénominateur commun, ranger les numérateurs, puis réécrire les nombres de départ dans l'ordre."
+  redaction: "On écrit : $\\frac{3}{4} = \\frac{6}{8}$ et $\\frac{6}{8} > \\frac{5}{8}$ ; donc $\\frac{3}{4} > \\frac{5}{8}$."
+exemples:
+  - enonce: "Compléter : $\\frac{1}{2} = \\frac{\\dots}{6}$ ; $\\frac{3}{4} = \\frac{6}{\\dots}$ ; puis simplifier $\\frac{6}{8}$."
+    solution: "$\\frac{1}{2} = \\frac{3}{6}$ ; $\\frac{3}{4} = \\frac{6}{8}$ ; $\\frac{6}{8} = \\frac{3}{4}$ (en divisant par 2)."
+  - enonce: "Comparer $\\frac{3}{4}$ et $\\frac{5}{8}$ ; puis $\\frac{2}{3}$ et $\\frac{2}{5}$."
+    solution: "$\\frac{3}{4} = \\frac{6}{8} > \\frac{5}{8}$, donc $\\frac{3}{4} > \\frac{5}{8}$. À même numérateur, des tiers sont plus grands que des cinquièmes : $\\frac{2}{3} > \\frac{2}{5}$."
+  - enonce: "Encadrer $\\frac{7}{4}$ par deux nombres entiers consécutifs."
+    solution: "$1 = \\frac{4}{4}$ et $2 = \\frac{8}{4}$ ; comme $4 < 7 < 8$, on a $1 < \\frac{7}{4} < 2$."
+  - enonce: "Ranger dans l'ordre croissant : $\\frac{7}{4}$ ; $1 + \\frac{1}{2}$ ; $\\frac{5}{8}$ ; 2."
+    solution: "En huitièmes : $\\frac{14}{8}$ ; $\\frac{12}{8}$ ; $\\frac{5}{8}$ ; $\\frac{16}{8}$. L'ordre croissant est $\\frac{5}{8} < 1 + \\frac{1}{2} < \\frac{7}{4} < 2$."
+    commentaire: "Le nombre mixte $1 + \\frac{1}{2}$ vaut $\\frac{3}{2}$, soit $\\frac{12}{8}$."
+contreExemples:
+  - enonce: "$\\frac{3}{5} = \\frac{4}{6}$ (on a ajouté 1 en haut et en bas)."
+    pourquoiFaux: "Pour garder la même fraction, on multiplie (ou on divise) par le même nombre, on n'ajoute pas. Ici $\\frac{3}{5} = 0{,}6$ alors que $\\frac{4}{6}$ vaut environ 0,67."
+  - enonce: "$\\frac{1}{3} > \\frac{1}{2}$ car 3 est plus grand que 2."
+    pourquoiFaux: "Un tiers d'une pizza est plus petit qu'une moitié : plus on partage en un grand nombre de parts, plus chaque part est petite. On a $\\frac{1}{3} < \\frac{1}{2}$."
+erreursFrequentes:
+  - erreur: "Comparer seulement les dénominateurs (dire que 1/8 est plus grand que 1/4 car 8 > 4)."
+    cause: "L'élève applique la règle des entiers : plus grand nombre, plus grande valeur."
+    commentAider: "Dessiner deux barres de même longueur, partagées en 4 et en 8, et colorier un morceau de chaque : le huitième est plus petit."
+  - erreur: "Ajouter le même nombre au numérateur et au dénominateur pour trouver une fraction égale."
+    cause: "L'élève confond « faire pareil en haut et en bas » avec multiplier par le même nombre."
+    commentAider: "Utiliser une bande unité et ses partages en 2, 4, 8 : l'élève constate que multiplier est nécessaire."
+expliquer:
+  - "Utiliser une bande unité (ou une feuille pliée) : plier en 2, puis en 4, puis en 8. Une moitié occupe la même place que deux quarts ou quatre huitièmes, ce qui rend visible $\\frac{1}{2} = \\frac{2}{4} = \\frac{4}{8}$."
+  - "Aligner plusieurs demi-droites graduées en moitiés, en quarts et en huitièmes les unes sous les autres. On lit directement quelles fractions sont égales ou lesquelles sont plus grandes."
+  - "Comparer à 1 ou à 1/2 : $\\frac{5}{8}$ est un peu plus que $\\frac{1}{2}$ (car $\\frac{4}{8} = \\frac{1}{2}$), tandis que $\\frac{3}{8}$ est moins que $\\frac{1}{2}$."
+questions:
+  - question: "Compléter : 2/3 = …/9."
+    reponseAttendue: "6/9 (on multiplie en haut et en bas par 3)."
+  - question: "Simplifier 10/15."
+    reponseAttendue: "2/3 (on divise numérateur et dénominateur par 5)."
+  - question: "Comparer 5/6 et 2/3."
+    reponseAttendue: "$\\frac{2}{3} = \\frac{4}{6}$ donc $\\frac{5}{6} > \\frac{2}{3}$."
+  - question: "Ranger du plus petit au plus grand : 3/4 ; 1/2 ; 7/8."
+    reponseAttendue: "$\\frac{1}{2} < \\frac{3}{4} < \\frac{7}{8}$ (en huitièmes : 4/8 < 6/8 < 7/8)."
+  - question: "7/3 est-il plus grand ou plus petit que 2 ?"
+    reponseAttendue: "Plus grand : $2 = \\frac{6}{3}$ et $7 > 6$."
+vocabulaire:
+  - terme: "fractions égales"
+    definition: "Deux fractions qui représentent le même nombre, par exemple $\\frac{1}{2}$ et $\\frac{2}{4}$."
+  - terme: "simplifier"
+    definition: "Écrire une fraction avec un numérateur et un dénominateur plus petits, en divisant les deux par un même nombre."
+  - terme: "dénominateur commun"
+    definition: "Un même dénominateur pour deux fractions, qui permet de les comparer ou de les additionner."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

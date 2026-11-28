@@ -1,0 +1,90 @@
+id: francais/etymologie-5e
+titre: "L'étymologie : mots venus du latin, du grec et d'autres langues"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.etymologie-latin-grec-langues-etrangeres
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.etymologie-orthographe-meme-radical
+prerequis: [francais/composition-prefixes-suffixes-5e]
+voirAussi: [francais/derivation-orthographe-5e, francais/neologisme-5e]
+dureeLecture: 5
+enBref: >
+  Beaucoup de mots français viennent du latin et du grec ; d'autres ont été empruntés à des langues
+  étrangères. Connaitre quelques éléments latins ou grecs (aqua, graphein, phone…) aide à comprendre
+  des mots nouveaux et à écrire correctement les mots d'une même famille d'origine.
+programme:
+  attendus:
+    - "Découvrir la dimension historique des mots : le latin, le grec et quelques emprunts à d'autres langues."
+    - "Reconnaitre quelques éléments latins ou grecs fréquents (radicaux, préfixes) dans des mots français."
+    - "S'appuyer sur l'étymologie pour orthographier des mots ayant le même radical (ph, ch, y, qu…)."
+  horsProgramme:
+    - "Connaitre les évolutions phonétiques du latin au français : on remarque seulement que le mot a une origine plus ancienne."
+    - "Mémoriser de longues listes de racines : quelques éléments fréquents suffisent."
+comprendre: |
+  L'**étymologie** est l'histoire d'un mot : d'où il vient et comment il a évolué. Le français est surtout issu du latin,
+  parlé dans l'ancienne Rome. Il a aussi pris de nombreux mots au grec, notamment pour les sciences et les techniques, et
+  il emprunte à d'autres langues. Ces mots empruntés sont des **emprunts** : « sucre » vient de l'arabe, « balcon » de
+  l'italien, « sandwich » de l'anglais, « pyjama » d'une langue de l'Inde, par l'anglais.
+  Quelques éléments latins ou grecs reviennent souvent : *aqua* (eau) dans aquarium, aquatique, aqueduc ; *scribere*
+  (écrire) dans inscription, description ; le grec *graphein* (écrire) dans photographie, graphie ; *phone* (voix, son)
+  dans téléphone, microphone ; *chronos* (temps) dans chronologie, chronomètre.
+  Pour l'orthographe, c'est très utile : les mots de même origine partagent les mêmes lettres. Le son [f] s'écrit ph
+  dans les mots d'origine grecque (photographie, phonétique) ; le son [k] s'écrit ch dans chronique, chœur ; le y se
+  retrouve dans hydrater, hydraulique ; le qu de aqua se garde dans aquarium. Retenir un mot de la famille aide à
+  écrire tous les autres.
+methode:
+  etapes:
+    - "Chercher un élément connu dans le mot (aqua, graph, phone, chron…)."
+    - "Retrouver son sens (eau, écrire, son, temps) pour deviner celui du mot."
+    - "Chercher d'autres mots avec le même élément et vérifier qu'ils s'écrivent de la même façon (ph, ch, y…)."
+    - "Vérifier dans un dictionnaire si l'étymologie est indiquée (entre crochets ou en fin d'article)."
+  redaction: null
+exemples:
+  - enonce: "À partir de *aqua* (eau), expliquer « aquatique » et « aqueduc »."
+    solution: "« Aquatique » : qui vit dans l'eau ou y est lié. « Aqueduc » : construction qui conduit l'eau (aqua + ducere, conduire)."
+    commentaire: "On retrouve le qu, qui doit s'écrire de la même façon dans toute la famille."
+  - enonce: "Quel mot grec explique « photographie » et « télégraphe » ? Que veut-il dire ?"
+    solution: "*graphein* : écrire, dessiner. « Photographie » : écrire avec la lumière ; « télégraphe » : écrire à distance."
+    commentaire: "Le ph de « photo » vient aussi du grec (phôs, la lumière)."
+  - enonce: "Dans « sucre », « balcon », « sandwich », quelles langues d'origine ?"
+    solution: "Arabe, italien, anglais."
+    commentaire: "Ce sont des emprunts : l'élève peut repérer qu'un mot voyage avec la chose qu'il désigne."
+contreExemples:
+  - enonce: "« Tous les mots français viennent du latin. »"
+    pourquoiFaux: "Beaucoup viennent du latin, mais le français a aussi des mots d'origine grecque, germanique (guerre), arabe (sucre), italienne (balcon), anglaise (sandwich)…"
+  - enonce: "« « Photo » s'écrit avec f parce qu'on entend [f]. »"
+    pourquoiFaux: "Les mots d'origine grecque écrivent le son [f] avec ph (photographie, phonétique). Le mot est écrit comme dans sa langue d'origine."
+erreursFrequentes:
+  - erreur: "Écrire « fotographie » ou « fonétique »."
+    cause: "L'élève écrit comme il entend, sans connaitre l'origine grecque de ces mots."
+    commentAider: "Montrer plusieurs mots avec ph (photo, phare, phrase, phonétique) et expliquer qu'ils sont d'origine grecque."
+  - erreur: "Confondre l'origine d'un mot avec son sens actuel."
+    cause: "L'élève pense que le sens ancien est le seul valable."
+    commentAider: "Rappeler que les mots changent de sens : l'étymologie aide à comprendre, mais le dictionnaire donne le sens d'aujourd'hui."
+expliquer:
+  - "Utiliser une carte du monde ou de l'Europe pour placer le pays d'origine de quelques mots (sucre, balcon, sandwich) : les mots voyagent comme les objets et les gens."
+  - "Comparer avec un arbre généalogique : le latin est l'ancêtre, le français un descendant, et les autres langues des cousins qui ont prêté des mots."
+  - "Proposer un jeu de piste : à partir d'un élément (graph, phone, chron), l'élève cherche des mots dans le dictionnaire et en déduit le sens de l'élément."
+questions:
+  - question: "Qu'est-ce que l'étymologie d'un mot ?"
+    reponseAttendue: "L'origine du mot et son histoire."
+  - question: "Que veut dire *aqua* ? Donne deux mots français qui contiennent cet élément."
+    reponseAttendue: "Eau. Par exemple : aquarium, aquatique, aqueduc."
+  - question: "Pourquoi écrit-on « photographie » avec ph ?"
+    reponseAttendue: "Parce que c'est un mot d'origine grecque, où le son [f] s'écrit ph."
+  - question: "Cite un mot emprunté à une langue étrangère."
+    reponseAttendue: "Par exemple : sucre (arabe), balcon (italien), sandwich (anglais)."
+vocabulaire:
+  - terme: "étymologie"
+    definition: "Histoire et origine d'un mot."
+  - terme: "emprunt"
+    definition: "Mot pris à une autre langue et intégré au français."
+  - terme: "radical latin ou grec"
+    definition: "Élément venu du latin ou du grec, qu'on retrouve dans plusieurs mots français."
+pourAllerPlusLoin: |
+  On peut chercher comment un mot latin a évolué jusqu'au français (*aqua* est devenu « eau » après de nombreux
+  changements). Ce n'est pas exigé au niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

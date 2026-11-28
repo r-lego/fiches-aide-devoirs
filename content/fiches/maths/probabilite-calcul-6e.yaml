@@ -1,0 +1,85 @@
+id: maths/probabilite-calcul-6e
+titre: "Probabilité : un nombre entre 0 et 1, cas d'équiprobabilité"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.donnees-probabilites.probabilite-nombre-entre-0-et-1
+  - college-c3-2025.maths.6e.donnees-probabilites.probabilite-equiprobabilite
+prerequis: [maths/fractions-sens-6e]
+voirAussi: [maths/probabilite-frequences-6e]
+dureeLecture: 5
+enBref: >
+  La probabilité d'un évènement mesure ses chances de se produire : c'est un nombre compris entre 0 (impossible) et 1
+  (certain). Quand toutes les issues ont autant de chances d'arriver, la probabilité est le nombre d'issues favorables
+  divisé par le nombre d'issues possibles.
+programme:
+  attendus:
+    - "Savoir que la probabilité d'un évènement est un nombre compris entre 0 et 1."
+    - "Calculer des probabilités dans des situations simples d'équiprobabilité (dé, pièce, urne), sous forme de fraction."
+  horsProgramme:
+    - "Les expériences à deux étapes, les arbres de probabilités et les évènements contraires ne sont pas exigés."
+    - "Les calculs de probabilité sans équiprobabilité ne sont pas demandés."
+comprendre: |
+  On lance un dé : on ne sait pas quel numéro va sortir, mais on peut mesurer ses **chances**. La **probabilité** d'un
+  évènement est un nombre entre **0 et 1**. Un évènement **impossible** (obtenir 7 avec un dé à 6 faces) a pour
+  probabilité 0 ; un évènement **certain** (obtenir un nombre inférieur à 7) a pour probabilité 1. Entre les deux, plus le
+  nombre est proche de 1, plus l'évènement est probable.
+  On peut l'écrire en fraction, en nombre décimal ou en pourcentage : $\frac{1}{2} = 0{,}5 = 50\ \%$.
+  Quand toutes les **issues** (résultats possibles) ont **autant de chances** de se produire (on dit qu'elles sont
+  équiprobables), on calcule : probabilité = **nombre d'issues favorables ÷ nombre d'issues possibles**. Avec un dé
+  équilibré, obtenir 5 : 1 issue favorable sur 6, soit $\frac{1}{6}$. Obtenir un nombre pair (2, 4, 6) : 3 issues sur 6, soit
+  $\frac{3}{6} = \frac{1}{2}$.
+  Attention à l'équiprobabilité : dans un sac avec 1 bille rouge et 3 billes bleues, la couleur n'est pas équiprobable (il y a
+  plus de bleues) ; ce sont les **billes** qui ont autant de chances d'être tirées.
+methode:
+  etapes:
+    - "Décrire l'expérience et lister toutes les issues possibles ; vérifier qu'elles ont autant de chances."
+    - "Compter les issues possibles (le dénominateur)."
+    - "Compter les issues qui réalisent l'évènement demandé (le numérateur)."
+    - "Écrire la probabilité sous forme de fraction, puis simplifier si possible."
+    - "Vérifier que le résultat est compris entre 0 et 1."
+  redaction: "« Le dé est équilibré : il y a 6 issues équiprobables. 3 issues donnent un nombre pair (2, 4, 6). La probabilité est $\\frac{3}{6} = \\frac{1}{2}$. »"
+exemples:
+  - enonce: "On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir 5 ? D'obtenir un nombre pair ? D'obtenir 7 ?"
+    solution: "Obtenir 5 : $\\frac{1}{6}$. Nombre pair (2, 4, 6) : $\\frac{3}{6} = \\frac{1}{2}$. Obtenir 7 : impossible, probabilité 0."
+  - enonce: "Un sac contient 3 billes rouges et 2 billes bleues, indiscernables au toucher. On tire une bille au hasard. Quelle est la probabilité qu'elle soit bleue ?"
+    solution: "Il y a 5 billes, donc 5 issues équiprobables ; 2 sont bleues. Probabilité : $\\frac{2}{5} = 0{,}4$."
+  - enonce: "On lance une pièce équilibrée. Quelle est la probabilité d'obtenir face ?"
+    solution: "Deux issues équiprobables (pile, face), une favorable : $\\frac{1}{2}$."
+contreExemples:
+  - enonce: "Dans un sac, il y a 1 bille rouge et 3 billes bleues : « La probabilité de tirer une rouge est 1/2 car il y a deux couleurs. »"
+    pourquoiFaux: "Les couleurs ne sont pas équiprobables : il y a 4 billes équiprobables, dont 1 rouge, donc la probabilité est $\\frac{1}{4}$."
+  - enonce: "« La probabilité d'obtenir un nombre inférieur à 3 avec un dé est 5/4. »"
+    pourquoiFaux: "Une probabilité est comprise entre 0 et 1, donc ne peut pas dépasser 1. Ici, 2 issues (1 et 2) sur 6 : $\\frac{2}{6} = \\frac{1}{3}$."
+erreursFrequentes:
+  - erreur: "Compter les issues favorables au lieu des issues possibles au dénominateur (écrire 3/3 au lieu de 3/6)."
+    cause: "L'élève confond « ce que je veux » avec « tout ce qui peut arriver »."
+    commentAider: "Faire lister toutes les issues possibles (1 à 6), puis entourer celles qui conviennent."
+  - erreur: "Penser qu'il y a « une chance sur deux » dès qu'il y a deux possibilités."
+    cause: "L'élève ne vérifie pas que les issues ont autant de chances de se produire."
+    commentAider: "Faire compter les billes ou les cases : le calcul se fait toujours sur des issues équiprobables."
+expliquer:
+  - "Utiliser une roue ou un sac de billes : l'élève voit le nombre de cases et celles qui comptent."
+  - "Placer les évènements sur une ligne graduée de 0 à 1 : impossible à gauche, certain à droite, « une chance sur deux » au milieu."
+  - "Exprimer la probabilité de façons différentes : 1/4, 0,25, 25 %. Cela relie aux fractions et pourcentages vus en classe."
+questions:
+  - question: "Entre quelles valeurs se situe toujours une probabilité ?"
+    reponseAttendue: "Entre 0 et 1."
+  - question: "On tire une carte dans un jeu de 32 cartes. Quelle est la probabilité de tirer un as ? (il y a 4 as)"
+    reponseAttendue: "4 sur 32, soit $\\frac{4}{32} = \\frac{1}{8}$."
+  - question: "Quelle est la probabilité d'obtenir un nombre pair avec un dé à 6 faces ?"
+    reponseAttendue: "$\\frac{3}{6} = \\frac{1}{2}$."
+  - question: "Que veut dire « équiprobables » ?"
+    reponseAttendue: "Les issues ont toutes autant de chances de se produire."
+vocabulaire:
+  - terme: "évènement"
+    definition: "Ensemble de résultats d'une expérience (par exemple « obtenir un nombre pair »)."
+  - terme: "issue"
+    definition: "Résultat possible d'une expérience aléatoire."
+  - terme: "équiprobabilité"
+    definition: "Situation où toutes les issues ont la même chance de se produire."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

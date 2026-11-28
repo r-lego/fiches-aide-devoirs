@@ -1,0 +1,93 @@
+id: francais/formes-de-phrases-exclamative-negative-5e
+titre: "Les formes de phrases : exclamative et négative"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.formes-de-phrases-exclamative-negative
+prerequis: [francais/types-de-phrases-5e]
+voirAussi: [francais/grammaire-ecrit-oral-5e]
+dureeLecture: 4
+enBref: >
+  Une forme de phrase s'ajoute au type. La forme exclamative exprime une émotion (point d'exclamation,
+  « quel », « comme »…). La forme négative nie, avec un mot de négation de chaque côté du verbe conjugué
+  (« ne… pas », « ne… jamais »…). Une même phrase peut combiner un type et une ou plusieurs formes.
+programme:
+  attendus:
+    - "Reconnaitre la forme exclamative : point d'exclamation, mot exclamatif (quel, que, comme…), intonation à l'oral."
+    - "Reconnaitre la forme négative : deux mots de négation autour du verbe conjugué (ne… pas, ne… plus, ne… jamais, ne… rien, ne… personne)."
+    - "Savoir qu'une forme se combine avec un type : on peut avoir une phrase déclarative exclamative, interrogative négative, etc."
+    - "Transformer une phrase de base en phrase exclamative ou négative."
+  horsProgramme:
+    - "Les autres formes (passive, emphatique, impersonnelle) : elles sont vues ailleurs."
+    - "Les négations rares ou littéraires (« ne… guère », « ne… point », « ne… nul »)."
+comprendre: |
+  Le **type** d'une phrase (déclaratif, interrogatif, impératif) dit ce qu'elle fait. La **forme** donne une couleur
+  supplémentaire. Une phrase sans forme particulière (déclarative, positive, active, non exclamative) est la phrase « de base ».
+  La **forme négative** nie ce qui est dit. Elle s'écrit avec deux mots qui encadrent le verbe conjugué : « Je **ne** mange **pas** de poisson. »
+  Au lieu de « pas », on peut avoir « jamais », « plus », « rien », « personne ». Aux temps composés, les deux mots encadrent
+  l'auxiliaire : « Je **n'**ai **pas** mangé. » Le « ne » s'élide devant une voyelle (« n' »).
+  La **forme exclamative** exprime une émotion : surprise, joie, colère. Elle se reconnait au point d'exclamation et souvent à un
+  mot exclamatif : « **Quelle** belle journée ! », « **Comme** il est grand ! », « **Que** ce gâteau est bon ! ».
+  Les formes se **combinent** avec les types : « Tu ne viens pas ? » est interrogative et négative ; « Comme il ne fait pas chaud ! » est
+  déclarative, exclamative et négative. L'exclamation n'est donc pas un type, et la négation n'en est pas un non plus.
+methode:
+  etapes:
+    - "Repérer d'abord le type de la phrase (déclaratif, interrogatif, impératif)."
+    - "Chercher les deux éléments de la négation autour du verbe conjugué (ou de son auxiliaire) : s'ils sont là, la forme est négative."
+    - "Chercher le point d'exclamation et un éventuel mot exclamatif (quel, comme, que) : la forme est exclamative."
+    - "Donner l'ensemble : « type + forme(s) », par exemple « déclaratif, exclamatif »."
+  redaction: "Sur la copie : « Cette phrase est de type déclaratif et de forme négative : « ne… jamais » encadre le verbe « a visité ». »"
+exemples:
+  - enonce: "Mettre à la forme négative : « Je mange du poisson. »"
+    solution: "Je **ne** mange **pas** de poisson."
+    commentaire: "« Ne » se place avant le verbe conjugué, « pas » après. L'article « du » devient « de » dans cette phrase, ce qui est un détail d'orthographe à signaler sans l'exiger."
+  - enonce: "Mettre à la forme négative : « Elle a visité Rome. », avec « jamais »."
+    solution: "Elle **n'**a **jamais** visité Rome."
+    commentaire: "Au passé composé, la négation encadre l'auxiliaire « a », pas le participe passé."
+  - enonce: "Transformer en phrase exclamative : « Cette journée est belle. »"
+    solution: "**Quelle** belle journée !"
+    commentaire: "On peut aussi écrire : « Cette journée est si belle ! » ou « Comme cette journée est belle ! »"
+  - enonce: "Donner le type et les formes de : « Comme il **ne** fait **pas** chaud ! »"
+    solution: "Type déclaratif ; formes exclamative (« comme », point d'exclamation) et négative (« ne… pas »)."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Il n'y a que deux places. » est une phrase de forme négative."
+    pourquoiFaux: "« Ne… que » exprime une restriction (« seulement deux places ») : le sens reste positif. Ce n'est pas une négation comme « ne… pas »."
+  - enonce: "(Affirmation fausse) « Quelle heure est-il ? » est une phrase exclamative."
+    pourquoiFaux: "« Quelle » est ici un mot interrogatif et la phrase pose une question : elle est interrogative, sans point d'exclamation."
+erreursFrequentes:
+  - erreur: "Dire qu'une phrase est exclamative dès qu'elle contient « quel » ou « quelle »."
+    cause: "L'élève repère un mot sans regarder ce que fait la phrase."
+    commentAider: "Demander : « La phrase exprime-t-elle une émotion, ou pose-t-elle une question ? » Comparer « Quelle belle surprise ! » et « Quelle heure est-il ? »."
+  - erreur: "Écrire un seul mot de négation (« Je mange pas », « Il a pas dormi ») dans un écrit soigné."
+    cause: "À l'oral, le « ne » disparait souvent. L'élève écrit comme il parle."
+    commentAider: "Faire chercher le « ne » en relisant à voix haute de façon appuyée, et rappeler que la négation écrite se compose de deux mots."
+  - erreur: "Placer le second mot de négation après le participe passé (« Je n'ai mangé pas »)."
+    cause: "L'élève encadre le verbe en entier au lieu de l'auxiliaire seul."
+    commentAider: "Faire entourer la partie conjuguée du verbe (« ai ») et placer « ne » avant, « pas » après."
+expliquer:
+  - "Pour la négation, parler d'un « sandwich » : le verbe conjugué est la garniture, « ne » et « pas » sont les deux tranches de pain. Au passé composé, la garniture est l'auxiliaire, et le participe passé reste à l'extérieur, après le sandwich."
+  - "Pour l'exclamation, faire lire une même phrase à voix haute avec un ton neutre puis avec un ton d'étonnement : l'élève entend l'émotion que le point d'exclamation note à l'écrit."
+  - "Faire jouer au jeu des étiquettes : donner une phrase, puis demander son type, puis sa forme. Montrer que ce sont deux étiquettes différentes qui se combinent."
+questions:
+  - question: "Mets à la forme négative : « Nous sommes partis. »"
+    reponseAttendue: "« Nous ne sommes pas partis. » : « ne » et « pas » encadrent l'auxiliaire « sommes »."
+  - question: "Dans « Que ce film est drôle ! », quelle est la forme de la phrase ? Comment le vois-tu ?"
+    reponseAttendue: "Forme exclamative : le mot exclamatif « que » et le point d'exclamation."
+  - question: "« Tu ne viens pas ? » : quel est le type ? quelle est la forme ?"
+    reponseAttendue: "Type interrogatif ; forme négative."
+  - question: "Quels autres mots peuvent remplacer « pas » dans « Je ne mange pas » ?"
+    reponseAttendue: "Par exemple « jamais », « plus », « rien » : « Je ne mange jamais », « Je ne mange plus », « Je ne mange rien »."
+vocabulaire:
+  - terme: "forme de phrase"
+    definition: "Caractéristique qui s'ajoute au type de la phrase : par exemple négative ou exclamative."
+  - terme: "phrase de base"
+    definition: "Phrase déclarative, positive, active et non exclamative."
+  - terme: "mot exclamatif"
+    definition: "Mot qui introduit une exclamation, par exemple « quel », « comme » ou « que »."
+pourAllerPlusLoin: |
+  On peut observer comment la négation disparait souvent à l'oral (« je sais pas ») et pourquoi on la garde à l'écrit soigné.
+  C'est l'objet de la fiche sur la grammaire de l'écrit et de l'oral.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

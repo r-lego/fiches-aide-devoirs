@@ -1,0 +1,94 @@
+id: francais/chaine-accords-gn-6e
+titre: "La chaîne d'accords dans le groupe nominal"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.orthographe-chaine-accords-gn
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.orthographe-classes-de-mots-variables
+prerequis: [francais/groupe-nominal-6e]
+voirAussi: [francais/marques-du-feminin-6e, francais/pluriels-irreguliers-6e, francais/accord-sujet-verbe-6e]
+dureeLecture: 5
+enBref: >
+  Dans un groupe nominal, le nom commande : le déterminant et l'adjectif prennent son genre et son nombre (« les
+  grandes maisons blanches »). Les mots qui varient sont le nom, le déterminant, l'adjectif, le pronom et le verbe ; les
+  autres (adverbe, préposition, conjonction) ne changent pas.
+programme:
+  attendus:
+    - "Identifier les classes de mots qui varient (nom, déterminant, adjectif, pronom, verbe) et celles qui sont invariables (adverbe, préposition, conjonction)."
+    - "Réaliser la chaîne d'accords dans le groupe nominal : déterminant, nom noyau, adjectif épithète."
+    - "Accorder l'adjectif attribut avec le sujet."
+    - "Améliorer son orthographe grammaticale en production d'écrits et en exercices (relecture)."
+  horsProgramme:
+    - "Accords des adjectifs de couleur composés ou invariables, de « demi », « tout », « même » : cas particuliers."
+    - "Accord du participe passé : voir la fiche dédiée."
+comprendre: |
+  Certaines classes de mots **varient** en genre, en nombre ou en personne : le **nom**, le **déterminant**,
+  l'**adjectif**, le **pronom** et le **verbe**. D'autres sont **invariables** : l'**adverbe**, la **préposition**, la
+  **conjonction**.
+  Dans un groupe nominal, **le nom est le noyau**, et c'est lui qui commande. Le déterminant et l'adjectif
+  épithète prennent **son genre et son nombre** : « une **grande** maison blanche » (féminin singulier), « **les grandes
+  maisons blanches** » (féminin pluriel). C'est la **chaîne d'accords**.
+  Pour accorder, on identifie le nom noyau, on détermine son genre et son nombre (aide : le déterminant, le sens), puis on
+  reporte ces marques sur chaque mot qui l'accompagne. L'adjectif **attribut** s'accorde, lui, avec le **sujet** :
+  « Les maisons sont blanches ».
+  Pour l'adulte : le piège est de s'accorder avec le mot le plus proche plutôt qu'avec le noyau (« des chaussures de sport
+  blanches » : « blanches » s'accorde avec « chaussures », pas avec « sport »).
+methode:
+  etapes:
+    - "Repérer le nom noyau du groupe nominal."
+    - "Déterminer son genre (masculin ou féminin) et son nombre (singulier ou pluriel)."
+    - "Accorder le déterminant et chaque adjectif épithète avec ce nom."
+    - "Pour l'adjectif attribut, l'accorder avec le sujet du verbe."
+    - "Relire en reprenant chaque mot de la chaîne : « les » (pluriel), « grandes » (féminin pluriel), « maisons » (nom noyau), « blanches » (féminin pluriel)."
+  redaction: null
+exemples:
+  - enonce: "Mettre au pluriel : « le petit chat noir »."
+    solution: "« Les petits chats noirs. »"
+    commentaire: "Le nom noyau « chats » est masculin pluriel : le déterminant et les deux adjectifs prennent la marque du pluriel."
+  - enonce: "Dans « le vieux mur blanc », remplacer « mur » par « maison » et accorder."
+    solution: "« La vieille maison blanche. »"
+    commentaire: "Le nom « maison » est féminin : le déterminant et les adjectifs passent au féminin."
+  - enonce: "Accorder l'adjectif entre parenthèses : « Les fleurs de ce jardin sont (magnifique). »"
+    solution: "« Les fleurs de ce jardin sont magnifiques. »"
+    commentaire: "L'adjectif attribut s'accorde avec le sujet « les fleurs », et non avec « jardin »."
+  - enonce: "Dans « Elle marche lentement vers la gare », quels mots sont invariables ?"
+    solution: "« Lentement » (adverbe) et « vers » (préposition)."
+contreExemples:
+  - enonce: "(Orthographe fausse) « des chaussures de sport blancs »."
+    pourquoiFaux: "L'adjectif « blancs » s'accorde avec le nom noyau « chaussures » (féminin pluriel) : « des chaussures de sport blanches »."
+  - enonce: "(Orthographe fausse) « une grand maison », « des beau jardins »."
+    pourquoiFaux: "Le déterminant ou l'adjectif doit s'accorder avec le nom : « une grande maison », « de beaux jardins » (pluriel -x pour « beau »)."
+erreursFrequentes:
+  - erreur: "S'accorder avec le mot voisin (« la porte des voisins fermés »)."
+    cause: "L'élève regarde le mot le plus proche, qui est parfois un autre nom."
+    commentAider: "Demander : « Qui est fermé, la porte ou les voisins ? » et faire relier l'adjectif au bon nom."
+  - erreur: "Mettre la marque du pluriel au déterminant seul, ou au nom seul."
+    cause: "L'élève oublie qu'il faut marquer tous les mots variables du groupe."
+    commentAider: "Utiliser un tableau : un mot par colonne, avec une case « genre » et une case « nombre »."
+expliquer:
+  - "Comparer à un chef d'orchestre : le nom noyau donne le « ton » (genre et nombre), tous les mots variables du groupe s'y conforment."
+  - "Faire transformer un même groupe (singulier ↔ pluriel, masculin ↔ féminin) et noter tout ce qui change : on voit que tous les mots variables bougent ensemble."
+  - "Dessiner des flèches du nom vers chaque mot qui s'accorde. Ces flèches rendent la « chaîne » visible."
+questions:
+  - question: "Mets au pluriel : « la belle fleur rouge »."
+    reponseAttendue: "« Les belles fleurs rouges. »"
+  - question: "Quelles classes de mots varient ?"
+    reponseAttendue: "Le nom, le déterminant, l'adjectif, le pronom et le verbe."
+  - question: "Avec quel mot s'accorde « blanches » dans « des chaussures de sport blanches » ?"
+    reponseAttendue: "Avec le nom noyau « chaussures » (féminin pluriel)."
+  - question: "Pourquoi n'écrit-on pas d'accord pour « vite » dans « Elles courent vite » ?"
+    reponseAttendue: "Parce que « vite » est un adverbe, une classe de mots invariable."
+vocabulaire:
+  - terme: "nom noyau"
+    definition: "Nom autour duquel s'organise le groupe nominal, dont le genre et le nombre commandent les accords."
+  - terme: "mot invariable"
+    definition: "Mot qui ne change pas de forme (adverbe, préposition, conjonction)."
+  - terme: "chaîne d'accords"
+    definition: "Suite des accords de genre et de nombre entre le nom noyau et les mots qui s'y rattachent."
+pourAllerPlusLoin: |
+  Certains adjectifs ont des accords particuliers (« demi », « tout », adjectifs de couleur) : ils se voient plus
+  tard.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

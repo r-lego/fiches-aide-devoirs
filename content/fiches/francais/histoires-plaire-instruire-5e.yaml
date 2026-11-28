@@ -1,0 +1,98 @@
+id: francais/histoires-plaire-instruire-5e
+titre: "Des histoires pour plaire et instruire : conte, fable, apologue"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.culture-litteraire.histoires-pour-plaire-et-instruire
+prerequis: []
+voirAussi: [francais/heros-destins-romanesques-5e, francais/jeux-de-mots-sonorites-5e]
+dureeLecture: 5
+enBref: >
+  Contes et fables racontent de petites histoires qui plaisent à l'imagination et qui font réfléchir sur
+  ce qui est bien ou mal : la morale. L'élève apprend à distinguer conte et fable, à repérer la morale,
+  explicite ou sous-entendue, et à dire ce que l'histoire enseigne.
+programme:
+  attendus:
+    - "Lire des contes, des fables et d'autres récits à valeur d'enseignement."
+    - "Comprendre le lien entre le plaisir du récit (imaginaire, personnages, sensations) et la réflexion morale."
+    - "Repérer la morale d'un récit, explicite ou sous-entendue, et la discuter."
+    - "Écrire un court récit à visée morale, conte ou fable, en s'inspirant des textes lus."
+  horsProgramme:
+    - "Une histoire détaillée du conte et de la fable depuis l'Antiquité : on situe seulement les œuvres."
+    - "L'étude savante des classements de contes ou des structures narratives : on repère simplement les étapes."
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Raconter une histoire, c'est d'abord plaire : le merveilleux, les personnages attachants, les rebondissements captivent
+  les lecteurs, enfants comme adultes. Mais beaucoup d'histoires cherchent aussi à **instruire** : elles transmettent,
+  sans cours ni leçon, une idée sur la vie, ce qu'on appelle une **morale**.
+  Le **conte** est un récit, souvent merveilleux (fées, animaux qui parlent, objets magiques), qui suit des étapes : une
+  situation de départ, un problème, des épreuves, une fin qui répare ou punit. La **fable** est un récit très court,
+  souvent mettant en scène des animaux qui se comportent comme des humains, et dont on tire une leçon ; chez La Fontaine,
+  elle est écrite en vers. Un **apologue** est un récit bref qui illustre une idée.
+  La morale peut être **explicite** (une phrase l'énonce, souvent au début ou à la fin) ou **sous-entendue** (le lecteur la
+  déduit). Les animaux ou les fées permettent de parler des défauts des humains avec humour et distance.
+  Pour l'adulte : on peut demander « que veut nous apprendre cette histoire ? » puis « es-tu d'accord ? ». Une morale se
+  discute : ce n'est pas toujours évident ni unique.
+methode:
+  etapes:
+    - "Résumer l'histoire en quelques phrases : situation de départ, problème, fin."
+    - "Identifier les personnages et ce qu'ils représentent (un défaut, une qualité)."
+    - "Repérer la morale : est-elle écrite ou à déduire ? Quel passage la montre ?"
+    - "Dire si l'on est d'accord et pourquoi."
+    - "Pour écrire : choisir une morale, inventer des personnages et une situation, écrire l'histoire puis la morale."
+  redaction: "Modèle : « Dans cette fable, l'auteur veut montrer que … Il le fait avec le personnage de …, qui … La morale est : … » Pour écrire une fable : une morale à illustrer, deux animaux au caractère opposé, une situation, un dénouement, la morale."
+exemples:
+  - enonce: "Jean de La Fontaine, *Fables* (premier recueil, 1668), par exemple « Le Corbeau et le Renard » : le renard flatte le corbeau pour lui prendre son fromage."
+    solution: "Le renard obtient le fromage grâce à la flatterie. La morale, dite par le renard à la fin, est de se méfier de ceux qui nous flattent."
+    commentaire: "Fable souvent étudiée, en vers : la morale est formulée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Charles Perrault, *Histoires ou Contes du temps passé* (1697), par exemple « Le Petit Chaperon rouge » ou « Cendrillon »."
+    solution: "Ces contes mêlent merveilleux (la fée, les animaux) et épreuves. Chaque conte se termine par une morale écrite en vers, ce qui montre que le conte peut aussi instruire."
+    commentaire: "Perrault écrit à l'époque de Louis XIV, pour plaire et pour donner des leçons."
+  - enonce: "Hans Christian Andersen, « La Petite Sirène » (1837) : un conte où la morale est sous-entendue."
+    solution: "La sirène donne sa voix par amour pour un prince et finit transformée en esprit de l'air. Aucune phrase ne dit la morale : c'est le lecteur qui doit la chercher (le prix de l'amour, la générosité)."
+    commentaire: "Bon exemple pour travailler la morale sous-entendue et la discuter."
+contreExemples:
+  - enonce: "« Une fable et un conte, c'est la même chose. »"
+    pourquoiFaux: "Une fable est un récit très court qui met souvent en scène des animaux et dont on tire une morale. Un conte est plus long, souvent merveilleux, et n'a pas toujours de morale écrite."
+  - enonce: "« La morale d'une fable est toujours écrite à la fin. »"
+    pourquoiFaux: "Elle peut se trouver au début, à la fin, ou n'être écrite nulle part et se déduire du récit. Il ne faut pas la chercher seulement à la dernière ligne."
+  - enonce: "« Les contes sont réservés aux petits enfants. »"
+    pourquoiFaux: "Beaucoup de contes s'adressaient aussi aux adultes, et certains textes, comme les contes philosophiques de Voltaire (*Candide*, 1759), traitent d'idées sérieuses."
+erreursFrequentes:
+  - erreur: "Résumer l'histoire sans dire la morale."
+    cause: "L'élève raconte l'histoire, mais ne se demande pas ce qu'elle enseigne."
+    commentAider: "Demander : « Si l'histoire devait donner un conseil, lequel serait-ce ? Dans quel passage le vois-tu ? »"
+  - erreur: "Croire que la morale est unique et indiscutable."
+    cause: "L'élève cherche « la » bonne réponse."
+    commentAider: "Rappeler qu'une morale se discute : on peut être d'accord ou non, du moment qu'on explique pourquoi."
+expliquer:
+  - "Comparer avec un proverbe : « Mieux vaut tard que jamais » dit en une phrase ce qu'une histoire raconte en plusieurs lignes. Chercher un proverbe qui résumerait la fable lue."
+  - "Faire un tableau « personnage / défaut ou qualité / ce qui lui arrive / leçon » pour une fable : l'élève voit comment le récit construit la leçon."
+  - "Faire jouer la fable : un élève lit, deux autres miment les animaux. On voit comment le récit plait avant d'instruire."
+questions:
+  - question: "Raconte l'histoire en trois phrases."
+    reponseAttendue: "Le départ, le problème, la fin, sans les détails."
+  - question: "Quel défaut ou quelle qualité représente chaque personnage ?"
+    reponseAttendue: "Par exemple : le renard = la ruse, le corbeau = la vanité."
+  - question: "Où est la morale ? Est-elle écrite ou sous-entendue ?"
+    reponseAttendue: "L'emplacement (début, fin) ou « sous-entendue », avec le passage qui la montre."
+  - question: "Es-tu d'accord avec cette morale ? Pourquoi ?"
+    reponseAttendue: "Un avis personnel justifié par un exemple ou une idée."
+  - question: "Sujet d'écriture : écris une courte fable pour illustrer « Il ne faut pas se fier aux apparences »."
+    reponseAttendue: "Deux personnages (souvent des animaux), une situation, un dénouement, puis la morale, écrite ou sous-entendue."
+vocabulaire:
+  - terme: "conte"
+    definition: "Récit imaginaire, souvent merveilleux, qui suit des étapes (départ, épreuves, fin)."
+  - terme: "fable"
+    definition: "Récit très court, souvent avec des animaux, dont on tire une leçon."
+  - terme: "morale"
+    definition: "Leçon sur le bien et le mal qu'on tire d'une histoire."
+  - terme: "apologue"
+    definition: "Court récit qui illustre une idée ou une leçon."
+pourAllerPlusLoin: |
+  La Fontaine a repris des fables de l'écrivain grec Ésope (Antiquité) en les écrivant en vers. Comparer deux versions
+  d'une même fable est possible, mais n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

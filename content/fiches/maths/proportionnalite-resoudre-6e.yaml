@@ -1,0 +1,87 @@
+id: maths/proportionnalite-resoudre-6e
+titre: "Résoudre un problème de proportionnalité : linéarité, retour à l'unité, tableau"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.proportionnalite.proportionnalite-resoudre
+  - college-c3-2025.maths.6e.proportionnalite.proportionnalite-representer
+prerequis: [maths/proportionnalite-definition-6e, maths/relations-multiplicatives-6e]
+voirAussi: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e]
+dureeLecture: 5
+enBref: >
+  Pour trouver une valeur dans une situation de proportionnalité, on choisit une procédure : multiplier (ou diviser)
+  les deux grandeurs par le même nombre, additionner deux colonnes du tableau, ou passer par la valeur pour une unité
+  (retour à l'unité). Un tableau avec des flèches aide à s'y retrouver.
+programme:
+  attendus:
+    - "Résoudre un problème de proportionnalité en choisissant une procédure adaptée : linéarité multiplicative, linéarité additive, retour à l'unité."
+    - "Représenter une situation de proportionnalité par un tableau ou des notations symboliques (flèches avec « × » ou « ÷ »)."
+  horsProgramme:
+    - "Le coefficient de proportionnalité n'est pas l'outil exigé à ce niveau (il est travaillé plus tard) ; on peut le mentionner sans l'imposer."
+    - "La représentation graphique et les fonctions linéaires ne sont pas à ce niveau."
+comprendre: |
+  On connaît une situation de proportionnalité (par exemple 4 stylos coûtent 6 €) et on cherche une autre valeur (le
+  prix de 12 stylos). Trois procédures sont possibles, il faut choisir la plus simple.
+  1. **Linéarité multiplicative** : on passe d'une colonne du tableau à une autre en multipliant (ou en divisant) les
+  deux valeurs par le même nombre. 12 stylos, c'est 3 fois 4 stylos, donc le prix est 3 fois 6 €, soit 18 €.
+  2. **Linéarité additive** : on additionne deux colonnes. Si 2 kg coûtent 5 € et 3 kg coûtent 7,50 €, alors 5 kg
+  (= 2 kg + 3 kg) coûtent 5 + 7,50 = 12,50 €.
+  3. **Retour à l'unité** : on cherche d'abord la valeur pour **une** unité, puis on multiplie. Si 6 pains coûtent 9 €, un
+  pain coûte 9 ÷ 6 = 1,50 €, et 10 pains coûtent 10 × 1,50 = 15 €.
+  Le **tableau** range les valeurs : une ligne par grandeur, une colonne par « couple » de valeurs. Les flèches « × 3 »
+  entre deux colonnes disent ce qui est fait aux deux lignes. On peut aussi écrire : 4 stylos → 6 € ; 12 stylos → 18 €.
+methode:
+  etapes:
+    - "Dessiner un tableau à deux lignes (les deux grandeurs) avec le couple connu et la case à trouver."
+    - "Chercher un lien simple entre les quantités : multiplier ou diviser (linéarité multiplicative), ou additionner deux colonnes (linéarité additive)."
+    - "Si aucun lien simple n'apparaît, chercher la valeur pour 1 unité (retour à l'unité), puis multiplier."
+    - "Appliquer à la deuxième ligne la même opération que celle de la première ligne."
+    - "Conclure par une phrase avec l'unité et vérifier la vraisemblance."
+  redaction: "« 12 stylos, c'est 3 fois 4 stylos. Le prix est donc multiplié par 3 : 6 × 3 = 18. 12 stylos coûtent 18 €. »"
+exemples:
+  - enonce: "4 stylos coûtent 6 €. Quel est le prix de 12 stylos ?"
+    solution: "Tableau : 4 → 6 ; 12 → ?. On passe de 4 à 12 en multipliant par 3, donc 6 × 3 = 18. Prix : 18 €."
+  - enonce: "2 kg de cerises coûtent 5 € et 3 kg coûtent 7,50 €. Combien coûtent 5 kg ?"
+    solution: "5 kg = 2 kg + 3 kg, donc le prix est 5 € + 7,50 € = 12,50 €."
+  - enonce: "6 pains coûtent 9 €. Combien coûtent 10 pains ?"
+    solution: "Retour à l'unité : 1 pain coûte 9 ÷ 6 = 1,50 €. 10 pains coûtent 10 × 1,50 = 15 €."
+    commentaire: "On peut aussi trouver le prix de 2 pains (3 €) puis multiplier par 5. Plusieurs chemins mènent au résultat."
+  - enonce: "Une recette pour 4 personnes demande 300 g de farine. Quelle quantité pour 6 personnes ?"
+    solution: "6 = 4 + 2, et 2 est la moitié de 4. Pour 2 personnes : 300 ÷ 2 = 150 g. Pour 6 : 300 + 150 = 450 g."
+contreExemples:
+  - enonce: "4 stylos coûtent 6 €. « 12 stylos coûtent 6 + 8 = 14 €, car on ajoute 8 stylos et 8 €. »"
+    pourquoiFaux: "On ne peut pas ajouter le même nombre aux deux lignes. On multiplie ou on additionne des colonnes. Ici, 12 stylos coûtent 18 €."
+  - enonce: "4 stylos coûtent 6 €. « 10 stylos coûtent 6 × 10 = 60 €. »"
+    pourquoiFaux: "Multiplier 6 € par 10 donnerait le prix de 40 stylos (10 fois 4 stylos). Pour 10 stylos : 1 stylo coûte 6 ÷ 4 = 1,50 €, donc 10 stylos coûtent 15 €."
+erreursFrequentes:
+  - erreur: "Ajouter le même nombre aux deux lignes du tableau."
+    cause: "L'élève pense qu'ajouter est plus simple que multiplier, et que « on fait pareil des deux côtés »."
+    commentAider: "Montrer sur un petit cas : 1 stylo = 1,50 €, 2 stylos = 3 € : on ajoute 1 stylo, donc 1,50 €, mais pas le même nombre."
+  - erreur: "Choisir une procédure compliquée alors qu'un lien simple existe."
+    cause: "L'élève applique toujours le même réflexe (retour à l'unité) sans regarder les nombres."
+    commentAider: "Demander d'abord : « Peut-on passer de la première quantité à la seconde en multipliant ou en additionnant ? »"
+expliquer:
+  - "Dessiner des paquets : 4 stylos pour 6 €. Pour 12 stylos, on aligne 3 paquets, donc 3 fois 6 €."
+  - "Faire faire un tableau avec une recette de cuisine à doubler, tripler, diviser par 2."
+  - "Rappeler que le retour à l'unité marche toujours, même si c'est parfois plus long : « combien pour un seul ? »."
+questions:
+  - question: "3 cahiers coûtent 4,50 €. Combien coûtent 9 cahiers ?"
+    reponseAttendue: "9 = 3 × 3, donc 4,50 × 3 = 13,50 €."
+  - question: "5 kg de pommes coûtent 10 €. Combien coûtent 2 kg ?"
+    reponseAttendue: "1 kg coûte 10 ÷ 5 = 2 €, donc 2 kg coûtent 4 €."
+  - question: "Une voiture roule 120 km en 2 h (à vitesse constante). Quelle distance parcourt-elle en 3 h ?"
+    reponseAttendue: "En 1 h : 60 km ; en 3 h : 180 km. Ou 120 + 60 = 180 km."
+  - question: "Que signifient les flèches « × 4 » dans un tableau de proportionnalité ?"
+    reponseAttendue: "On multiplie par 4 les deux valeurs de la colonne pour obtenir l'autre colonne."
+vocabulaire:
+  - terme: "retour à l'unité"
+    definition: "Calculer d'abord la valeur correspondant à une unité, puis multiplier."
+  - terme: "linéarité"
+    definition: "Propriété de la proportionnalité : multiplier ou additionner les quantités revient à multiplier ou additionner les valeurs correspondantes."
+  - terme: "tableau de proportionnalité"
+    definition: "Tableau où chaque colonne donne un couple de valeurs de deux grandeurs proportionnelles."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

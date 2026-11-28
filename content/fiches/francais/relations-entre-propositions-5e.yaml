@@ -1,0 +1,97 @@
+id: francais/relations-entre-propositions-5e
+titre: "Les relations entre les propositions : juxtaposition, coordination, subordination"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.relations-entre-propositions
+prerequis: [francais/phrase-simple-complexe-non-verbale-5e]
+voirAussi: [francais/juxtaposition-coordination-5e, francais/prepositions-adverbes-subordonnants-5e]
+dureeLecture: 5
+enBref: >
+  Dans une phrase complexe, les propositions peuvent être reliées de trois façons : juxtaposées (placées côte à côte,
+  sans mot de liaison), coordonnées (reliées par « mais, ou, et, donc, or, ni, car ») ou l'une est subordonnée à l'autre
+  (introduite par un mot subordonnant comme « que » ou « parce que »).
+programme:
+  attendus:
+    - "Identifier dans une phrase complexe chaque proposition (un verbe conjugué) et la façon dont elle est reliée aux autres."
+    - "Distinguer juxtaposition (aucun mot de liaison), coordination (mot coordonnant) et subordination (mot subordonnant)."
+    - "Utiliser ces trois relations pour relier des phrases courtes dans ses écrits."
+    - "Reconnaitre, à l'aide de manipulations simples, si une proposition dépend d'une autre ou non."
+  horsProgramme:
+    - "Le classement des propositions subordonnées (relative, conjonctive, complétive, circonstancielle) et leur fonction : à ne pas exiger ici."
+    - "L'emploi des modes (indicatif, subjonctif) dans les subordonnées."
+comprendre: |
+  Une phrase complexe contient plusieurs **propositions** (chacune organisée autour d'un verbe conjugué). Ces propositions ne
+  sont pas posées au hasard : elles entretiennent des **relations**.
+  Elles peuvent être **juxtaposées** : placées l'une à côté de l'autre, séparées par une virgule, un point-virgule ou un
+  deux-points, sans mot de liaison. « Il pleut, nous restons à la maison. »
+  Elles peuvent être **coordonnées** : un mot coordonnant (mais, ou, et, donc, or, ni, car) les relie. Les deux propositions
+  restent de même rang, chacune pourrait former une phrase. « Il pleut **donc** nous restons à la maison. »
+  Enfin, une proposition peut être **subordonnée** à une autre : elle dépend d'elle et lui est reliée par un mot subordonnant
+  (que, quand, parce que, si, qui…). « Nous restons à la maison **parce qu'**il pleut. » La proposition subordonnée n'a pas de
+  sens complet seule, et on peut souvent la déplacer en tête de phrase.
+  Dans les trois cas, le **sens** de la relation (cause, conséquence, opposition, but…) peut être présent sans mot de liaison.
+methode:
+  etapes:
+    - "Repérer les verbes conjugués et délimiter chaque proposition."
+    - "Regarder entre les propositions : un signe de ponctuation seul (juxtaposition) ou un mot de liaison ?"
+    - "S'il y a un mot de liaison, voir s'il fait partie de la liste « mais, ou, et, donc, or, ni, car » (coordination) ; sinon, c'est un mot subordonnant (subordination)."
+    - "Vérifier par la manipulation : déplacer la proposition en début de phrase. Avec un mot subordonnant, c'est possible ; avec un mot coordonnant, ce ne l'est pas."
+    - "Dire le sens de la relation : cause, conséquence, opposition, addition…"
+  redaction: "Sur la copie : « Les deux propositions sont reliées par « donc », un mot coordonnant : elles sont coordonnées. Le sens est une conséquence. »"
+exemples:
+  - enonce: "Quelle relation entre les propositions : « Il **pleut**, nous **restons** à la maison. » ?"
+    solution: "Elles sont juxtaposées : une virgule les sépare, sans mot de liaison."
+    commentaire: "On comprend pourtant un lien de cause à conséquence : le sens existe sans mot pour le dire."
+  - enonce: "Quelle relation : « Il **pleut** donc nous **restons** à la maison. » ?"
+    solution: "Elles sont coordonnées par « donc », mot coordonnant qui exprime la conséquence."
+  - enonce: "Quelle relation : « Nous **restons** à la maison parce qu'il **pleut**. » ?"
+    solution: "La proposition « parce qu'il pleut » est subordonnée à « nous restons à la maison », avec le mot subordonnant « parce que »."
+    commentaire: "On peut déplacer : « Parce qu'il pleut, nous restons à la maison. »"
+  - enonce: "Relier avec « car » : « Je mets un manteau. Il fait froid. »"
+    solution: "Je mets un manteau **car** il fait froid."
+    commentaire: "« Car » est un mot coordonnant. Avec un mot subordonnant, on aurait : « Je mets un manteau parce qu'il fait froid. »"
+contreExemples:
+  - enonce: "(Affirmation fausse) Dans « Il sort parce qu'il fait beau », les deux propositions sont coordonnées."
+    pourquoiFaux: "« Parce que » n'est pas dans la liste des mots coordonnants. Il introduit une proposition qui dépend de l'autre : elle est subordonnée. On peut d'ailleurs écrire « Parce qu'il fait beau, il sort. »"
+  - enonce: "(Affirmation fausse) Dans « Il pleut, nous restons », il n'y a aucune relation entre les propositions puisqu'il n'y a pas de mot de liaison."
+    pourquoiFaux: "Il y a bien une relation : la juxtaposition, avec un lien de sens (cause ou conséquence). L'absence de mot de liaison ne veut pas dire absence de lien."
+erreursFrequentes:
+  - erreur: "Confondre « car » (coordination) et « parce que » (subordination)."
+    cause: "Les deux mots expriment la cause, donc l'élève les range ensemble."
+    commentAider: "Faire déplacer : « Parce qu'il pleut, nous restons » est possible, « Car il pleut, nous restons » ne l'est pas. C'est le test de la place."
+  - erreur: "Croire que « et » relie toujours des mots ou des groupes, jamais des propositions."
+    cause: "L'élève ne voit pas que le deuxième verbe conjugué ouvre une nouvelle proposition."
+    commentAider: "Faire compter les verbes conjugués de chaque côté de « et » : s'il y en a un de chaque côté, ce sont des propositions coordonnées."
+  - erreur: "Ne pas voir la juxtaposition lorsqu'il n'y a ni « et » ni « mais »."
+    cause: "L'élève cherche un mot de liaison et ne regarde pas la ponctuation."
+    commentAider: "Faire repérer la virgule, le point-virgule ou le deux-points qui sépare deux verbes conjugués."
+expliquer:
+  - "Utiliser l'image de wagons : des propositions juxtaposées sont deux wagons posés côte à côte, des propositions coordonnées sont deux wagons de même taille reliés par un attelage (« mais », « et »…), et une subordonnée est un wagon accroché à un autre qui ne roule pas seul."
+  - "Faire jouer au test de la suppression : on enlève la proposition principale ; si l'autre ne peut plus tenir seule (« parce qu'il pleut »), c'est une subordonnée."
+  - "Faire réécrire un même couple de phrases de trois façons (juxtaposé, coordonné, subordonné) et comparer l'effet : plus rapide, plus neutre, plus explicite."
+questions:
+  - question: "Quelles sont les propositions de « Léa chante et Tom danse » ? Comment sont-elles reliées ?"
+    reponseAttendue: "« Léa chante » et « Tom danse » sont deux propositions coordonnées par « et »."
+  - question: "Dans « Je pense qu'il viendra », quelle proposition est subordonnée ? Comment le sais-tu ?"
+    reponseAttendue: "« Qu'il viendra » : elle est introduite par le mot subordonnant « que » et ne peut pas former une phrase seule."
+  - question: "Quelle relation y a-t-il dans « Il est parti, il avait faim » ?"
+    reponseAttendue: "Une juxtaposition : une virgule sans mot de liaison. On comprend un lien de cause."
+  - question: "Pourquoi « car » et « parce que » ne sont-ils pas de même nature ?"
+    reponseAttendue: "« Car » est un mot coordonnant (on ne peut pas déplacer sa proposition en tête), « parce que » un mot subordonnant (on peut la déplacer)."
+vocabulaire:
+  - terme: "juxtaposition"
+    definition: "Relation entre deux propositions placées côte à côte, séparées par un signe de ponctuation, sans mot de liaison."
+  - terme: "coordination"
+    definition: "Relation entre deux éléments de même rang, reliés par un mot coordonnant (mais, ou, et, donc, or, ni, car)."
+  - terme: "subordination"
+    definition: "Relation où une proposition dépend d'une autre, introduite par un mot subordonnant."
+  - terme: "mot subordonnant"
+    definition: "Mot qui introduit une proposition subordonnée, par exemple « que », « quand », « parce que »."
+pourAllerPlusLoin: |
+  Les subordonnées se classent ensuite selon leur rôle : relative (introduite par « qui », « que »…), complétive
+  (« Je pense que… ») et circonstancielle (« parce que… », « quand… »). Ce classement est étudié plus tard et n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

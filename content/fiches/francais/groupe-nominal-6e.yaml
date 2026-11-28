@@ -1,0 +1,87 @@
+id: francais/groupe-nominal-6e
+titre: "Le groupe nominal et ses fonctions"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.nature-groupe-nominal
+prerequis: []
+voirAussi: [francais/expansions-du-nom-6e, francais/chaine-accords-gn-6e]
+dureeLecture: 4
+enBref: >
+  Un groupe nominal s'organise autour d'un nom (le noyau), le plus souvent accompagné d'un déterminant, et parfois
+  d'expansions (« le **petit chat** noir »). On le reconnaît quelle que soit sa fonction : sujet, COD, attribut du sujet,
+  ou élément d'un groupe introduit par une préposition.
+programme:
+  attendus:
+    - "Identifier le groupe nominal (GN) dans une phrase."
+    - "Repérer son noyau (le nom) et son déterminant."
+    - "Reconnaître un GN quelle que soit sa fonction : sujet, COD, attribut du sujet, ou à l'intérieur d'un groupe introduit par une préposition (par exemple un complément circonstanciel)."
+  horsProgramme:
+    - "Typologie complète des déterminants (articles, possessifs, démonstratifs, indéfinis…) : on reste sur leur rôle devant le nom."
+    - "Analyse des expansions du nom : voir la fiche sur l'épithète et le complément du nom."
+comprendre: |
+  Un **groupe nominal** (GN) est un groupe de mots dont le noyau est un **nom**. Il est le plus souvent introduit
+  par un **déterminant** (« le », « une », « mon », « ces »…) : « **le chat** », « **mes voisins** ». Il peut aussi
+  contenir des mots qui précisent le nom, appelés **expansions** : « le petit chat noir ».
+  Les noms propres forment un GN à eux seuls, sans déterminant : « Léa », « Paris ».
+  Le GN peut occuper plusieurs **fonctions** dans la phrase : sujet (« **Le chat** dort »), COD (« Je vois **le chat** »),
+  attribut du sujet (« Paul est **mon voisin** »). Placé après une préposition, il appartient à un groupe prépositionnel
+  (« dans **le jardin** »).
+  Pour reconnaître un GN, on peut le **remplacer par un pronom** (« le chat » → « il »). On peut aussi le déplacer
+  avec les autres éléments de la phrase : il reste un bloc.
+  Pour l'adulte : le déterminant ne s'efface pas d'un GN ordinaire ; il en est une partie essentielle.
+methode:
+  etapes:
+    - "Repérer les noms de la phrase."
+    - "Autour de chaque nom, repérer le déterminant et les mots qui le précisent : ils forment avec lui un groupe nominal."
+    - "Vérifier en remplaçant le groupe par un pronom (« il », « elle », « le », « la »…)."
+    - "Dire la fonction du groupe (sujet, COD, attribut du sujet…) avec les manipulations habituelles."
+  redaction: "« « Le petit chat » est un groupe nominal : le noyau est « chat », le déterminant « le », « petit » est une expansion. Fonction : sujet. »"
+exemples:
+  - enonce: "Dans « Ma sœur lit un livre », relever les groupes nominaux."
+    solution: "« Ma sœur » (sujet) et « un livre » (COD)."
+    commentaire: "Chaque groupe a un déterminant (« ma », « un ») et un nom noyau."
+  - enonce: "Dans « Léa est une élève sérieuse », relever les groupes nominaux et leur fonction."
+    solution: "« Léa » (sujet, nom propre) et « une élève sérieuse » (attribut du sujet)."
+  - enonce: "Dans « Les enfants jouent dans le jardin de leur voisin », relever les groupes nominaux."
+    solution: "« Les enfants » (sujet) ; « le jardin de leur voisin » (GN placé après la préposition « dans », dans un groupe de lieu) ; « leur voisin » (GN à l'intérieur du premier)."
+    commentaire: "Un GN peut en contenir un autre."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Je mange vite », « vite » est un groupe nominal. »"
+    pourquoiFaux: "« Vite » est un adverbe : il n'a ni nom ni déterminant."
+  - enonce: "(Analyse fausse) « Dans « dans le jardin », « dans le » est un groupe nominal. »"
+    pourquoiFaux: "Le GN est « le jardin » (déterminant + nom). « Dans » est une préposition qui n'appartient pas au GN ; avec lui, elle forme un groupe prépositionnel."
+erreursFrequentes:
+  - erreur: "Oublier le déterminant ou les expansions en délimitant le GN (« chat » au lieu de « le petit chat »)."
+    cause: "L'élève repère le nom et s'arrête."
+    commentAider: "Faire remplacer le groupe entier par « il » : tout ce qui part avec le pronom fait partie du GN."
+  - erreur: "Croire qu'un groupe nominal ne peut être que sujet."
+    cause: "Le sujet est la fonction la plus travaillée."
+    commentAider: "Faire chercher des GN dans toutes les positions d'une phrase (COD, attribut, après une préposition)."
+expliquer:
+  - "Comparer le GN à un paquet cadeau : le nom est le cadeau (le noyau), le déterminant est l'emballage qui le présente, les expansions sont les rubans qui le décorent. On déplace le paquet en entier."
+  - "Faire jouer au remplacement : un élève dit une phrase, l'autre remplace chaque GN par un pronom. Si la phrase fonctionne, le GN était bien délimité."
+  - "Faire souligner les GN d'un court texte, puis écrire leur fonction à côté."
+questions:
+  - question: "Quel est le noyau du GN « mes deux petits frères » ?"
+    reponseAttendue: "« Frères »."
+  - question: "Quels sont les GN de « Le facteur apporte un colis » ?"
+    reponseAttendue: "« Le facteur » (sujet) et « un colis » (COD)."
+  - question: "Comment vérifier qu'un groupe est un GN ?"
+    reponseAttendue: "On peut le remplacer par un pronom (« il », « elle », « le »…)."
+  - question: "Dans « Paul est mon voisin », quelle est la fonction du GN « mon voisin » ?"
+    reponseAttendue: "Attribut du sujet « Paul »."
+vocabulaire:
+  - terme: "groupe nominal"
+    definition: "Groupe de mots organisé autour d'un nom (le noyau), souvent précédé d'un déterminant."
+  - terme: "déterminant"
+    definition: "Mot qui accompagne le nom et en précise le genre et le nombre (article, déterminant possessif, démonstratif…)."
+  - terme: "noyau"
+    definition: "Mot principal du groupe, ici le nom."
+pourAllerPlusLoin: |
+  Un groupe nominal peut en contenir un autre (« le jardin de **leur voisin** »). L'analyse de ces emboîtements se
+  poursuit dans les classes suivantes.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

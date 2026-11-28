@@ -1,0 +1,88 @@
+id: maths/symetrie-centrale-demi-tour-5e
+titre: "Le demi-tour (symétrie centrale) : définition et propriétés"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.demi-tour-definition
+  - college-c4-2026.maths.5e.espace-geometrie.demi-tour-proprietes
+prerequis: [maths/symetrie-axiale-6e, maths/milieu-segment-6e]
+voirAussi: [maths/symetrie-axiale-automatismes-5e, maths/parallelogramme-proprietes-5e]
+dureeLecture: 5
+enBref: >
+  Le demi-tour de centre O envoie un point A sur le point A' tel que O soit le milieu de [AA']. Il conserve les
+  longueurs, les angles, l'alignement et les aires, et transforme une droite en une droite qui lui est parallèle.
+programme:
+  attendus:
+    - "Définir le demi-tour (ou symétrie centrale) : le symétrique de A par rapport à O est le point A' tel que O soit le milieu de [AA']."
+    - "Construire le symétrique d'un point, d'un segment, d'une figure par un demi-tour."
+    - "Connaître les propriétés : conservation des longueurs, des angles, de l'alignement, des aires ; image d'une droite par une droite parallèle."
+  horsProgramme:
+    - "Démontrer ces propriétés : elles sont admises ou vérifiées sur des figures à ce niveau."
+    - "Composition de transformations, symétrie centrale en repère : hors niveau."
+comprendre: |
+  Imaginez une figure dessinée sur une feuille de calque. Piquez la pointe d'un compas au point O et faites tourner la
+  feuille d'un **demi-tour** (la moitié d'un tour complet, soit 180°). La figure se retrouve « la tête en bas ».
+  Le **symétrique du point A par rapport à O** est le point A' atteint par A après ce demi-tour : A, O et A' sont
+  alignés, et $OA = OA'$. Autrement dit, **O est le milieu de $[AA']$**. Le centre O est son propre symétrique.
+  Pour construire A', on trace la droite (AO), puis on reporte au compas la longueur OA de l'autre côté de O.
+  Pour un segment ou un polygone, on construit le symétrique de chaque sommet puis on les relie.
+  Les propriétés à connaître : le demi-tour **conserve les longueurs** (un segment et son symétrique ont la même
+  longueur), **les angles**, **l'alignement** (trois points alignés ont des symétriques alignés) et **les aires**.
+  Le symétrique d'une droite est une droite **parallèle** à celle-ci. Le symétrique d'un cercle est un cercle de même
+  rayon. Une figure peut aussi être sa propre symétrique : on dit alors qu'elle a un centre de symétrie (par exemple
+  un parallélogramme).
+methode:
+  etapes:
+    - "Repérer le centre O et le point A à transformer."
+    - "Tracer la droite (AO)."
+    - "Reporter au compas la longueur OA de l'autre côté de O, sur la droite (AO) : on obtient A'."
+    - "Pour une figure, recommencer pour chaque sommet et relier les symétriques dans le même ordre."
+    - "Vérifier : O est bien le milieu de chaque segment [AA'], et chaque segment de la nouvelle figure est parallèle et de même longueur que le segment d'origine."
+  redaction: "« Le point $A'$ est le symétrique de $A$ par rapport à $O$, donc $O$ est le milieu de $[AA']$. Comme $OA = 3$ cm, $OA' = 3$ cm et $AA' = 6$ cm. »"
+exemples:
+  - enonce: "O est un point et A est un point tel que $OA = 3$ cm. A' est le symétrique de A par rapport à O. Que valent OA' et AA' ?"
+    solution: "O est le milieu de $[AA']$, donc $OA' = OA = 3$ cm et $AA' = 3 + 3 = 6$ cm."
+  - enonce: "Le segment [AB] mesure 4 cm. [A'B'] est son symétrique par rapport à un point O. Que peut-on dire de [A'B'] et de la droite (A'B') ?"
+    solution: "Le demi-tour conserve les longueurs : $A'B' = 4$ cm. Le symétrique d'une droite est une droite parallèle : $(A'B') \\parallel (AB)$."
+  - enonce: "L'angle $\\widehat{ABC}$ mesure 50°. Le triangle A'B'C' est le symétrique de ABC par rapport à O. Que mesure $\\widehat{A'B'C'}$ ?"
+    solution: "Le demi-tour conserve les angles : $\\widehat{A'B'C'} = 50°$."
+  - enonce: "ABCD est un parallélogramme de centre O (intersection des diagonales). Quel est le symétrique de A par rapport à O ? Que peut-on dire du symétrique de [AB] ?"
+    solution: "O est le milieu de $[AC]$, donc le symétrique de A est C. De même le symétrique de B est D, donc celui du segment [AB] est le segment [CD]."
+    commentaire: "Le parallélogramme est globalement envoyé sur lui-même : O est son centre de symétrie."
+contreExemples:
+  - enonce: "« A' est le symétrique de A par rapport à O, donc $AA' = OA$. »"
+    pourquoiFaux: "O est le milieu de [AA'], donc $AA' = 2 \\times OA$. Par exemple avec $OA = 3$ cm, $AA' = 6$ cm."
+  - enonce: "« Le symétrique de la droite (d) par rapport à O est une droite perpendiculaire à (d). »"
+    pourquoiFaux: "Un demi-tour ne fait pas pivoter la droite d'un quart de tour : la droite image est parallèle à (d) (ou confondue avec elle si (d) passe par O)."
+erreursFrequentes:
+  - erreur: "Confondre la symétrie centrale avec la symétrie axiale (reporter la longueur sur une perpendiculaire à un axe)."
+    cause: "Le mot « symétrie » évoque un miroir : l'élève cherche un axe."
+    commentAider: "Rappeler que le demi-tour est un point (O) autour duquel on tourne ; il n'y a pas d'axe, mais une droite (AO) passant par le centre."
+  - erreur: "Tracer A' du même côté de O que A, ou à une longueur différente."
+    cause: "L'élève ne reporte pas la longueur OA de l'autre côté du centre."
+    commentAider: "Demander : « O est-il bien au milieu de [AA'] ? » et faire contrôler à la règle."
+expliquer:
+  - "Faire dessiner une lettre (F ou R) sur un calque, planter la pointe d'un crayon au centre, tourner la feuille de moitié : on obtient la figure symétrique et on voit que le dessin est « à l'envers »."
+  - "Utiliser l'aiguille d'une horloge : après un demi-tour, la pointe est à l'opposé de sa position de départ, de l'autre côté du centre et à la même distance."
+  - "Quadrillage : pour un centre au sommet d'un carreau, compter les carreaux de A à O puis les reporter de l'autre côté."
+questions:
+  - question: "Comment construire le symétrique de A par rapport à O avec une règle et un compas ?"
+    reponseAttendue: "Tracer la droite (AO), puis reporter au compas la longueur OA de l'autre côté de O."
+  - question: "Si $OA = 5$ cm, que vaut AA' ?"
+    reponseAttendue: "$AA' = 2 \\times 5 = 10$ cm."
+  - question: "Un segment de 7 cm a pour symétrique par demi-tour un segment de quelle longueur ?"
+    reponseAttendue: "7 cm : le demi-tour conserve les longueurs."
+  - question: "Quel est le symétrique du point O par rapport à O ?"
+    reponseAttendue: "O lui-même."
+vocabulaire:
+  - terme: "demi-tour (symétrie centrale)"
+    definition: "Transformation qui envoie chaque point A sur le point A' tel que le centre O soit le milieu de [AA']."
+  - terme: "centre de symétrie"
+    definition: "Point O tel que le demi-tour de centre O envoie la figure sur elle-même."
+  - terme: "symétrique"
+    definition: "Image d'un point ou d'une figure par la symétrie."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

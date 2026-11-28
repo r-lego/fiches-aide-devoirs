@@ -1,0 +1,91 @@
+id: maths/vocabulaire-calcul-5e
+titre: "Vocabulaire du calcul : somme, produit, termes, facteurs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.vocabulaire-calcul
+  - college-c4-2026.maths.5e.nombres-calcul.somme-ou-produit
+prerequis: [maths/priorites-operatoires-5e]
+voirAussi: [maths/distributivite-5e, maths/traduire-expression-5e]
+dureeLecture: 3
+enBref: >
+  Une somme est le résultat d'une addition (ses nombres sont les termes), un produit celui d'une
+  multiplication (ses nombres sont les facteurs). Pour savoir si une expression est une somme ou
+  un produit, on regarde la dernière opération à effectuer en respectant les priorités.
+programme:
+  attendus:
+    - "Nommer un calcul : somme, différence, produit, quotient."
+    - "Distinguer les termes d'une somme et les facteurs d'un produit."
+    - "Déterminer si une expression numérique ou littérale est une somme ou un produit, en repérant la dernière opération."
+  horsProgramme:
+    - "Les sommes algébriques de relatifs (termes avec leurs signes) : elles viennent avec le calcul sur les relatifs."
+    - "Développer ou factoriser : c'est le sujet de la fiche sur la distributivité."
+comprendre: |
+  Les mots du calcul servent à parler précisément. Une **somme** est le résultat d'une addition ; les nombres qu'on
+  additionne sont les **termes**. Un **produit** est le résultat d'une multiplication ; les nombres qu'on multiplie sont
+  les **facteurs**. On parle aussi de **différence** (soustraction) et de **quotient** (division).
+  Attention, un même mot désigne le calcul et son résultat : « la somme de 7 et 5 » désigne $7 + 5$, qui vaut 12.
+  Pour une expression plus longue, on regarde la **dernière opération à effectuer**, en tenant compte des priorités.
+  Dans $3 + 4 \times 5$, la dernière opération est l'addition : c'est une somme de deux termes, 3 et $4 \times 5$.
+  Dans $(3 + 4) \times 5$, la dernière opération est la multiplication : c'est un produit de deux facteurs, $(3 + 4)$
+  et 5. En calcul littéral, $3x + 2$ est une somme (termes $3x$ et 2), alors que $3(x + 2)$ est un produit, et
+  $5x$ aussi, puisqu'on sous-entend le signe $\times$ : $5x = 5 \times x$.
+methode:
+  etapes:
+    - "Déterminer l'ordre dans lequel les opérations seraient faites, avec les priorités opératoires et les parenthèses."
+    - "Repérer la dernière opération qui serait effectuée."
+    - "Si c'est une addition : c'est une somme, dont les termes sont ce qui est de part et d'autre du signe +. Si c'est une multiplication : c'est un produit, dont les facteurs sont ce qui est de part et d'autre du signe $\\times$."
+    - "Rédiger : « C'est la somme de … et de … » ou « C'est le produit de … par … »."
+  redaction: "Sur la copie : « $3 + 4 \\times 5$ est la somme de 3 et de $4 \\times 5$. »"
+exemples:
+  - enonce: "Nommer le calcul $7 + 5$ et le calcul $7 \\times 5$, donner leurs termes ou facteurs et leur valeur."
+    solution: "$7 + 5$ est la somme de 7 et 5 (termes 7 et 5), elle vaut 12. $7 \\times 5$ est le produit de 7 par 5 (facteurs 7 et 5), il vaut 35."
+    commentaire: null
+  - enonce: "$3 + 4 \\times 5$ et $(3 + 4) \\times 5$ sont-ils des sommes ou des produits ?"
+    solution: "$3 + 4 \\times 5$ est une somme (termes 3 et $4 \\times 5$), qui vaut 23. $(3 + 4) \\times 5$ est un produit (facteurs $3 + 4$ et 5), qui vaut 35."
+    commentaire: "La dernière opération effectuée donne la nature de l'expression."
+  - enonce: "Les expressions $3x + 2$, $3(x + 2)$ et $5x$ sont-elles des sommes ou des produits ?"
+    solution: "$3x + 2$ est une somme de deux termes, $3x$ et 2. $3(x + 2)$ est un produit de 3 par $(x + 2)$. $5x$ est un produit de 5 par $x$."
+    commentaire: "Le signe $\\times$ est sous-entendu entre un nombre et une lettre, ou devant une parenthèse."
+  - enonce: "Écrire « le produit de 6 par la somme de 2 et de 5 », puis « la somme de 6 et du produit de 2 par 5 ». Calculer."
+    solution: "$6 \\times (2 + 5) = 6 \\times 7 = 42$. $6 + 2 \\times 5 = 6 + 10 = 16$."
+    commentaire: "La parenthèse est nécessaire dans le premier cas, car la somme doit être calculée avant le produit."
+contreExemples:
+  - enonce: "« $3x + 2$ est un produit parce qu'il contient $3 \\times x$. »"
+    pourquoiFaux: "La dernière opération n'est pas la multiplication mais l'addition de $3x$ et de 2. C'est une somme de deux termes."
+  - enonce: "« Le produit de 3 et 4 est 7. »"
+    pourquoiFaux: "7 est la somme de 3 et 4. Le produit de 3 et 4 est $3 \\times 4 = 12$."
+erreursFrequentes:
+  - erreur: "Confondre somme et produit (« le produit de 5 et 3 vaut 8 »)."
+    cause: "Les deux mots se ressemblent et l'élève n'a pas encore fixé leur sens."
+    commentAider: "Associer chaque mot à une action : « somme » comme « additionner (sommer) », « produit » comme « multiplier ». Faire dire le calcul à voix haute avant le résultat."
+  - erreur: "Dire que $2(x + 1)$ est une somme à cause du signe + dans la parenthèse."
+    cause: "L'élève regarde les signes au lieu de chercher la dernière opération."
+    commentAider: "Demander : « Si je remplace $x$ par 4, que calcule-t-on en dernier ? » On calcule $4 + 1$ puis on multiplie par 2 : c'est un produit."
+expliquer:
+  - "Faire un tableau à deux colonnes : « opération », « résultat s'appelle », « nombres s'appellent ». L'élève le complète avec des exemples numériques (7 + 5, 7 × 5, 7 − 5, 35 ÷ 5)."
+  - "Pour une expression littérale, remplacer la lettre par un nombre simple (par exemple 4) et demander ce qu'on calcule en dernier : on voit tout de suite si c'est une somme ou un produit."
+  - "Donner un code couleur : termes d'une somme en bleu, facteurs d'un produit en rouge. L'élève colorie sur une expression comme $5 + 3 \\times 2$."
+questions:
+  - question: "Quelle est la somme de 8 et de 3 ? Quel est leur produit ?"
+    reponseAttendue: "La somme est 11 et le produit est 24."
+  - question: "Quels sont les termes de $4 + 3 \\times 2$ ?"
+    reponseAttendue: "4 et $3 \\times 2$ : c'est une somme."
+  - question: "$2(x + 5)$ est-il une somme ou un produit ? Et $2x + 5$ ?"
+    reponseAttendue: "$2(x + 5)$ est un produit (facteurs 2 et $x + 5$) ; $2x + 5$ est une somme (termes $2x$ et 5)."
+  - question: "Comment écrire « le produit de 3 par la somme de 4 et de 5 » ?"
+    reponseAttendue: "$3 \\times (4 + 5)$, qui vaut 27."
+vocabulaire:
+  - terme: "somme"
+    definition: "Résultat d'une addition. Les nombres additionnés sont les termes."
+  - terme: "produit"
+    definition: "Résultat d'une multiplication. Les nombres multipliés sont les facteurs."
+  - terme: "différence"
+    definition: "Résultat d'une soustraction."
+  - terme: "quotient"
+    definition: "Résultat d'une division."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

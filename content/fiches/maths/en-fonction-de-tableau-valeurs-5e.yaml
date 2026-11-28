@@ -1,0 +1,93 @@
+id: maths/en-fonction-de-tableau-valeurs-5e
+titre: "« En fonction de » et tableaux de valeurs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.en-fonction-de
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.tableau-de-valeurs
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.tableau-de-valeurs-lecture
+prerequis: [maths/statistiques-recueillir-representer-5e]
+voirAussi: [maths/graphique-cartesien-points-5e, maths/formule-dependance-5e]
+dureeLecture: 4
+enBref: >
+  Dire qu'une grandeur dépend d'une autre, c'est la décrire « en fonction de » cette autre. Un tableau de valeurs
+  met en regard les valeurs de la première grandeur et celles de la seconde. On le produit à partir d'une situation
+  ou de mesures, puis on le lit pour répondre à des questions.
+programme:
+  attendus:
+    - "Utiliser l'expression « en fonction de » dans des contextes concrets ou mathématiques."
+    - "Produire un tableau de valeurs à partir d'une situation (mesures, calculs de grandeurs)."
+    - "Lire et interpréter un tableau de valeurs : retrouver une valeur, repérer ce qui augmente, diminue, le plus grand, le plus petit."
+  horsProgramme:
+    - "La notation $f(x)$, les mots « image » et « antécédent » : niveaux suivants. À ce niveau, on dit « en fonction de »."
+    - "Les tableaux obtenus à partir d'une formule : voir la fiche sur la formule de dépendance."
+comprendre: |
+  Dans la vie courante, de nombreuses grandeurs dépendent d'autres grandeurs. La température dépend de l'heure, le
+  prix à payer dépend du nombre d'objets, l'aire d'un carré dépend de la longueur de son côté. On dit alors qu'on
+  étudie la température **en fonction de** l'heure, ou l'aire **en fonction de** la longueur du côté.
+  Le mot « en fonction de » indique l'ordre : la grandeur qui dépend (la température) est exprimée selon l'autre (l'heure).
+  Pour y voir clair, on construit un **tableau de valeurs** : une ligne pour la grandeur choisie (le côté), une
+  ligne pour la grandeur qui en dépend (l'aire). Par exemple : côté 1, 2, 3, 4 cm ; aire 1, 4, 9, 16 cm².
+  On peut produire un tableau en faisant des mesures (température relevée à chaque heure) ou des calculs.
+  Lire un tableau, c'est d'abord repérer ce que représentent les lignes, avec leurs unités. Puis on répond à des questions :
+  « quelle est la valeur à tel moment ? », « à quel moment la valeur est-elle la plus grande ? », « la grandeur
+  augmente-t-elle toujours ? ». Il faut toujours donner le sens de la valeur trouvée, avec l'unité.
+methode:
+  etapes:
+    - "Identifier les deux grandeurs et dire laquelle dépend de l'autre : « … en fonction de … »."
+    - "Choisir les valeurs de la première grandeur, calculer ou relever les valeurs de la seconde, et les ranger dans un tableau avec les unités."
+    - "Pour lire le tableau : repérer la colonne de la valeur connue, lire la valeur correspondante."
+    - "Répondre par une phrase, avec les unités, et interpréter (ça augmente, ça diminue, valeur maximale…)."
+  redaction: "Sur la copie : « Aire du carré en fonction de la longueur du côté : côté (cm) : 1 ; 2 ; 3 ; 4 — aire (cm²) : 1 ; 4 ; 9 ; 16. »"
+exemples:
+  - enonce: "On étudie l'aire d'un carré en fonction de la longueur de son côté. Produire un tableau pour des côtés de 1, 2, 3 et 4 cm."
+    solution: "Côté (cm) : 1 ; 2 ; 3 ; 4. Aire (cm²) : 1 ; 4 ; 9 ; 16."
+    commentaire: "Chaque aire se calcule par côté × côté : $1 \\times 1 = 1$, $2 \\times 2 = 4$, $3 \\times 3 = 9$, $4 \\times 4 = 16$."
+  - enonce: "Températures relevées dans une serre : à 8 h : 12 °C ; 10 h : 15 °C ; 12 h : 19 °C ; 14 h : 21 °C ; 16 h : 18 °C. Quelle est la température à 12 h ? À quelle heure est-elle maximale ?"
+    solution: "À 12 h : 19 °C. La température est maximale à 14 h (21 °C)."
+    commentaire: "La température dépend de l'heure : on parle de la température en fonction de l'heure."
+  - enonce: "Dans le même tableau, entre quelles heures la température diminue-t-elle ? De combien ?"
+    solution: "Entre 14 h et 16 h : elle passe de 21 °C à 18 °C, soit une baisse de $21 - 18 = 3$ °C."
+    commentaire: "Lire un tableau, c'est aussi comparer deux colonnes et calculer l'écart."
+contreExemples:
+  - enonce: "Dans « le prix en fonction du nombre de cahiers », le nombre de cahiers dépend du prix. (faux)"
+    pourquoiFaux: "C'est l'inverse : « en fonction de » désigne la grandeur dont l'autre dépend. Ici le prix à payer dépend du nombre de cahiers achetés."
+  - enonce: "Le tableau côté : 1, 2, 3, 4 et aire : 1, 4, 9, 16 montre que l'aire augmente de 1 à chaque fois. (faux)"
+    pourquoiFaux: "L'aire augmente de 3, puis de 5, puis de 7 : elle augmente de plus en plus. Il faut lire attentivement les valeurs, pas seulement la première variation."
+erreursFrequentes:
+  - erreur: "Inverser les deux grandeurs (parler du temps en fonction de la température au lieu de la température en fonction de l'heure)."
+    cause: "L'élève ne distingue pas laquelle des deux grandeurs on choisit librement et laquelle en résulte."
+    commentAider: "Demander : « Si je change l'heure, que se passe-t-il pour la température ? » C'est la grandeur qui change en conséquence qui est « en fonction de » l'autre."
+  - erreur: "Oublier les unités ou lire la mauvaise ligne du tableau."
+    cause: "Lecture trop rapide, sans repérer ce que représente chaque ligne."
+    commentAider: "Faire commencer par lire à voix haute les titres et unités des lignes, puis poser le doigt sur la colonne cherchée avant de lire la réponse."
+expliquer:
+  - "Partir de situations familières et faire dire la phrase complète : « Le prix des photocopies dépend du nombre de pages » ; « la distance parcourue dépend du temps de marche ». L'élève s'approprie ainsi « en fonction de »."
+  - "Faire construire un tableau à partir d'une expérience simple : mesurer la hauteur d'une pile de 1, 2, 3, 4 livres identiques. L'élève voit les deux lignes se remplir."
+  - "Demander de lire un tableau de notes ou un emploi du temps : « Trouve la valeur en face de… ». La lecture se fait toujours dans les deux sens (de la première ligne vers la seconde, et inversement)."
+questions:
+  - question: "Complète : « Le prix du pain dépend du nombre de baguettes : on étudie le prix … »"
+    reponseAttendue: "« … en fonction du nombre de baguettes »."
+  - question: "Un tableau donne la taille d'une plante : jour 1 : 2 cm ; jour 2 : 3 cm ; jour 3 : 5 cm. Quelle est la taille au jour 3 ?"
+    reponseAttendue: "5 cm."
+  - question: "Dans ce même tableau, de combien la plante a-t-elle grandi entre le jour 1 et le jour 3 ?"
+    reponseAttendue: "$5 - 2 = 3$ cm."
+  - question: "Produis un tableau de valeurs pour le périmètre d'un carré de côté 1, 2, 3 et 5 cm."
+    reponseAttendue: "Côté : 1 ; 2 ; 3 ; 5 — périmètre : 4 ; 8 ; 12 ; 20 (en cm)."
+vocabulaire:
+  - terme: "en fonction de"
+    definition: "Se dit d'une grandeur qui dépend d'une autre : « l'aire en fonction du côté »."
+  - terme: "tableau de valeurs"
+    definition: "Un tableau qui associe, à chaque valeur d'une grandeur, la valeur correspondante de l'autre."
+  - terme: "grandeur"
+    definition: "Quelque chose qu'on peut mesurer ou compter : une longueur, une durée, un prix, une température."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois rattachements (en fonction de, produire un tableau, lire et interpréter un tableau) sont couverts dans le cœur de la fiche."
+      - "Exemples et questions recalculés (aires 1, 4, 9, 16 ; écarts 3, 5, 7 ; 21 − 18 = 3 ; périmètres 4, 8, 12, 20) : exacts."
+      - "Mineur : « toujours » dans comprendre et expliquer, sans conséquence factuelle."
+  majLe: 2026-11-28

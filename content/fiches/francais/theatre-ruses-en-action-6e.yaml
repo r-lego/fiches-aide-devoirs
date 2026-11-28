@@ -1,0 +1,96 @@
+id: francais/theatre-ruses-en-action-6e
+titre: "Se masquer, jouer, déjouer : ruses en action (théâtre)"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.culture-litteraire.theatre-ruses-en-action
+prerequis: []
+voirAussi: [francais/reconnaitre-genre-texte-6e, francais/lire-a-voix-haute-fluidite-6e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait découvrir des pièces de théâtre où des personnages trompent les autres : déguisements, mensonges,
+  stratagèmes. Au théâtre, on joue avec l'illusion et la réalité, l'artifice et la vérité, l'être et le paraître.
+  L'élève lit, met en voix, joue des scènes et repère qui trompe qui, et comment.
+programme:
+  attendus:
+    - "Découvrir des pièces ou des extraits de théâtre où les ruses sont au cœur de l'action."
+    - "Comprendre le rapport complexe, au théâtre, entre l'illusion et le réel, l'artifice et la vérité, l'être et le paraître."
+    - "Repérer qui trompe qui, par quel moyen (déguisement, mensonge, quiproquo), et ce que le spectateur sait."
+    - "Mettre en voix, jouer de courtes scènes, et écrire pour imaginer une ruse."
+  horsProgramme:
+    - "L'histoire du théâtre et les règles de la comédie classique (les trois unités, etc.) : on lit des scènes, on ne fait pas un cours d'histoire."
+    - "La mise en scène professionnelle : on essaie de dire et jouer, sans exiger de qualité de comédien."
+    - "Exiger la connaissance d'une pièce précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Une pièce de théâtre est faite pour être **jouée** devant des spectateurs. Le texte contient les **répliques** (ce que disent les personnages) et les **didascalies**
+  (indications sur le ton, le geste, le décor). Dans les pièces où il y a des **ruses**, un personnage trompe un autre : il se déguise, ment, imite une voix,
+  ou prépare un piège.
+  Le plaisir du spectateur vient souvent de ce qu'il sait quelque chose que certains personnages ignorent. Quand un personnage croit une chose fausse
+  à cause de la ruse, on parle de **dupe**. Un malentendu qui fait que deux personnages se comprennent de travers est un **quiproquo**.
+  Le thème rappelle une idée forte : au théâtre, tout est faux (des acteurs jouent) et pourtant le spectateur croit à l'histoire. L'**illusion** théâtrale est elle-même
+  une ruse. Les personnages « se masquent » et « jouent » : ils paraissent autre chose que ce qu'ils sont.
+  Pour l'adulte qui aide : lire une scène à deux voix, à voix haute, est le meilleur moyen de la comprendre. On peut ensuite demander : qui trompe qui ? comment ? que sait le spectateur ?
+methode:
+  etapes:
+    - "Lire la scène à voix haute, à plusieurs voix, en tenant compte des didascalies."
+    - "Se demander qui parle, à qui, et ce que chacun veut obtenir."
+    - "Repérer la ruse : qui trompe qui, par quel moyen (déguisement, mensonge, imitation) ?"
+    - "Se demander ce que sait le spectateur et ce que le personnage dupé ignore."
+    - "Rédiger un court paragraphe : j'affirme qui trompe qui, je cite une réplique, j'explique en quoi c'est une ruse."
+  redaction: "Modèle : « Dans cette scène, … trompe … en … . Il dit : « … ». Cela montre que … , alors que le spectateur sait que … . »"
+exemples:
+  - enonce: "*La Farce de maître Pathelin* (auteur inconnu, XVe siècle) : un avocat sans le sou trompe un drapier ; puis un berger le trompe à son tour."
+    solution: "Une farce : Pathelin obtient du tissu en flattant le drapier et en promettant de le payer chez lui, puis fait semblant d'être malade pour ne pas payer. Plus tard, le berger défendu par Pathelin ne répond que « bée » à toutes les questions, et Pathelin n'est pas payé : le trompeur est trompé."
+    commentaire: "Pièce souvent proposée en 6e pour son rythme et son humour. Souvent étudiée, à confirmer avec le choix de l'enseignant."
+  - enonce: "Molière, *Les Fourberies de Scapin* (1671) : un valet astucieux aide deux jeunes gens en trompant leurs pères, Argante et Géronte."
+    solution: "Scapin invente des histoires pour obtenir de l'argent. Dans la scène célèbre du sac, il fait entrer Géronte dans un sac et lui fait croire qu'il est poursuivi, tout en le battant. Les spectateurs rient car ils comprennent la ruse."
+    commentaire: "L'une des pièces de ruses les plus étudiées. À confirmer avec le choix de l'enseignant."
+  - enonce: "Beaumarchais, *Le Barbier de Séville* (1775) : le comte Almaviva se déguise pour approcher Rosine, surveillée par Bartholo, avec l'aide du barbier Figaro."
+    solution: "Le comte prend plusieurs déguisements (soldat, maître de musique). Figaro imagine les stratagèmes. La ruse est un moyen d'échapper à la surveillance et de tromper le tuteur."
+    commentaire: "Souvent étudiée par extraits, car on y repère facilement les déguisements."
+  - enonce: "Marivaux, *Le Jeu de l'amour et du hasard* (1730) : Silvia et Dorante échangent leur rôle avec leur valet et leur servante."
+    solution: "Chacun se fait passer pour un domestique, et le spectateur sait ce que les amoureux ignorent. L'amour naît malgré le déguisement : l'être s'impose à travers le paraître."
+contreExemples:
+  - enonce: "« Au théâtre, le spectateur est trompé comme les personnages. »"
+    pourquoiFaux: "Souvent, le spectateur en sait plus que les personnages dupés : il connaît la ruse, et c'est ce qui fait le plaisir et le rire. Le spectateur n'est pas dupe du jeu théâtral : il sait que les acteurs jouent."
+  - enonce: "« Une didascalie est une réplique que le personnage dit à voix haute. »"
+    pourquoiFaux: "La didascalie est une indication pour le jeu (geste, ton, décor). Elle n'est pas dite par le personnage : elle s'adresse aux acteurs et au metteur en scène."
+erreursFrequentes:
+  - erreur: "Lire une pièce comme un roman, à voix basse et sans prendre en compte les répliques."
+    cause: "L'élève lit le texte en silence, sans penser à la voix ni à la scène."
+    commentAider: "Lire à deux, chacun un rôle. Demander de lire une didascalie dans son effet : « Comment dirais-tu cette phrase si le personnage est fâché ? »"
+  - erreur: "Ne pas comprendre qui trompe qui, et rire sans comprendre la ruse."
+    cause: "Les répliques se succèdent vite et l'élève perd le fil des identités et des déguisements."
+    commentAider: "Faire un schéma : une flèche de celui qui trompe vers le dupé, avec le moyen (déguisement, mensonge) écrit dessus."
+expliquer:
+  - "Comparer le théâtre à un jeu de cache-cache : les personnages se cachent derrière des masques, le spectateur voit tout. L'artifice est visible, c'est ce qui donne le plaisir."
+  - "Faire jouer une mini-ruse : un élève doit convaincre l'adulte de lui donner un objet en se faisant passer pour quelqu'un d'autre. On observe ensuite quels moyens ont été utilisés (voix, geste, mensonge)."
+  - "Lire une scène une première fois « platement », puis une deuxième fois en jouant : on voit que le texte change de sens avec le ton."
+  - "Demander à l'élève de réécrire une scène en changeant la ruse (le valet se déguise en fantôme au lieu de mentir), pour comprendre ce qui fait fonctionner la scène."
+questions:
+  - question: "Qui trompe qui dans cette scène, et comment ?"
+    reponseAttendue: "Le personnage qui trompe, la personne dupée et le moyen (déguisement, mensonge, imitation), appuyés sur une réplique."
+  - question: "Que sait le spectateur que le personnage ignore ?"
+    reponseAttendue: "La ruse ou la vérité cachée au personnage dupé, ce qui explique l'effet comique."
+  - question: "Quelle différence entre une réplique et une didascalie ?"
+    reponseAttendue: "La réplique est dite par le personnage ; la didascalie est une indication pour le jeu (geste, ton, décor)."
+  - question: "Comment dirais-tu cette réplique pour faire croire à ce mensonge ?"
+    reponseAttendue: "Avec un ton adapté (sérieux, plaintif, assuré) justifié par ce que le personnage veut faire croire."
+  - question: "Pourquoi dit-on qu'au théâtre l'illusion est elle-même une ruse ?"
+    reponseAttendue: "Parce que des acteurs font croire à une histoire fausse, et que le spectateur accepte d'y croire."
+vocabulaire:
+  - terme: "réplique"
+    definition: "Ce que dit un personnage avant qu'un autre ne lui réponde."
+  - terme: "didascalie"
+    definition: "Indication, dans le texte d'une pièce, sur le geste, le ton, le décor ou l'entrée des personnages."
+  - terme: "quiproquo"
+    definition: "Malentendu où l'on prend une personne ou une chose pour une autre."
+  - terme: "dupe"
+    definition: "Personne qui se laisse tromper."
+pourAllerPlusLoin: |
+  Facultatif : on peut remarquer que le valet rusé est un personnage fréquent du théâtre comique (Scapin, Figaro). Comparer deux valets est un beau
+  sujet, mais n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,78 @@
+id: maths/decimaux-multiplier-diviser-10-100-1000-6e
+titre: "Multiplier par 0,1 ; 0,01 ; 0,001 et lien avec la division par 10, 100, 1 000"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.multiplier-par-0-1
+  - college-c3-2025.maths.6e.nombres-calcul.lien-division-10-100-1000
+prerequis: [maths/automatismes-decimaux-6e, maths/numeration-rang-unites-6e]
+voirAussi: [maths/decimaux-multiplication-6e, maths/decimaux-division-6e]
+dureeLecture: 4
+enBref: >
+  Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. De même, multiplier
+  par 0,01 revient à diviser par 100, et par 0,001 à diviser par 1 000. Les chiffres se décalent
+  vers la droite de 1, 2 ou 3 rangs.
+programme:
+  attendus:
+    - "Multiplier un entier ou un décimal par 0,1, 0,01 ou 0,001."
+    - "Connaître le lien : multiplier par 0,1 revient à diviser par 10, par 0,01 à diviser par 100, par 0,001 à diviser par 1 000."
+    - "Justifier ce lien avec la numération (0,1 = 1/10, 0,01 = 1/100, 0,001 = 1/1 000)."
+  horsProgramme:
+    - "Les puissances de 10 d'exposant négatif (10⁻¹, 10⁻²) : notion de cycle 4."
+comprendre: |
+  Multiplier un nombre par 0,1, c'est en prendre un dixième, puisque 0,1 = $\frac{1}{10}$. Prendre un dixième d'un nombre, c'est le partager en 10 parts égales et garder une part : c'est le diviser par 10. On a donc $48 \times 0{,}1 = 48 \div 10 = 4{,}8$.
+  Le même raisonnement donne : multiplier par 0,01 revient à diviser par 100, et multiplier par 0,001 revient à diviser par 1 000. On le voit avec la numération : chaque chiffre prend une valeur 10, 100 ou 1 000 fois plus petite, il se décale de 1, 2 ou 3 rangs vers la droite.
+  Ce lien s'appuie sur ce que l'on sait déjà de $\times 10$ et de $\div 10$ : ce sont des opérations inverses. De la même façon, multiplier par 0,1 puis par 10 redonne le nombre de départ.
+  Attention : multiplier par un nombre inférieur à 1 donne un résultat plus petit que le nombre de départ. C'est une surprise pour l'élève qui pense que « multiplier fait toujours grandir ».
+methode:
+  etapes:
+    - "Repérer le facteur : 0,1 (un dixième), 0,01 (un centième) ou 0,001 (un millième)."
+    - "Le remplacer par la division correspondante : par 10, par 100 ou par 1 000."
+    - "Décaler chaque chiffre vers la droite de 1, 2 ou 3 rangs, en ajoutant des zéros si besoin."
+    - "Vérifier : le résultat doit être plus petit que le nombre de départ."
+  redaction: "On écrit : $48 \\times 0{,}1 = 48 \\div 10 = 4{,}8$."
+exemples:
+  - enonce: "Calculer $48 \\times 0{,}1$ puis $48 \\div 10$. Que remarque-t-on ?"
+    solution: "$48 \\times 0{,}1 = 4{,}8$ et $48 \\div 10 = 4{,}8$. Multiplier par 0,1 revient à diviser par 10."
+  - enonce: "Calculer $325 \\times 0{,}01$ et $7{,}5 \\times 0{,}1$."
+    solution: "$325 \\times 0{,}01 = 325 \\div 100 = 3{,}25$ ; $7{,}5 \\times 0{,}1 = 7{,}5 \\div 10 = 0{,}75$."
+  - enonce: "Calculer $23 \\times 0{,}001$ et $0{,}6 \\times 0{,}01$."
+    solution: "$23 \\times 0{,}001 = 23 \\div 1\\,000 = 0{,}023$ ; $0{,}6 \\times 0{,}01 = 0{,}6 \\div 100 = 0{,}006$."
+    commentaire: "On ajoute des zéros après la virgule pour que chaque chiffre arrive à son rang."
+  - enonce: "Compléter : $9 \\times \\dots = 0{,}9$ ; $42 \\times \\dots = 0{,}042$."
+    solution: "$9 \\times 0{,}1 = 0{,}9$ ; $42 \\times 0{,}001 = 0{,}042$."
+contreExemples:
+  - enonce: "$48 \\times 0{,}1 = 480$"
+    pourquoiFaux: "On a multiplié par 10 au lieu de multiplier par 0,1. Un dixième de 48 est plus petit que 48 : $48 \\times 0{,}1 = 4{,}8$."
+  - enonce: "$5 \\times 0{,}01 = 0{,}5$"
+    pourquoiFaux: "0,01 est un centième, pas un dixième : $5 \\times 0{,}01 = 5 \\div 100 = 0{,}05$. Le résultat 0,5 serait celui de $5 \\times 0{,}1$."
+erreursFrequentes:
+  - erreur: "Croire que multiplier agrandit toujours le nombre (écrire $12 \\times 0{,}1 = 120$)."
+    cause: "Avec les entiers, multiplier par un nombre au moins égal à 2 augmente le résultat ; l'élève généralise."
+    commentAider: "Demander : « Combien de fois la moitié de 12 ? Et un dixième de 12 ? » Faire voir que « fois 0,1 » veut dire « un dixième de »."
+  - erreur: "Se tromper de nombre de rangs (multiplier par 0,01 et décaler d'un seul rang)."
+    cause: "L'élève confond le nombre de zéros de 0,01 et le nombre de chiffres après la virgule."
+    commentAider: "Associer : 0,1 → 1 rang ; 0,01 → 2 rangs ; 0,001 → 3 rangs, avec le dernier chiffre après la virgule."
+expliquer:
+  - "Utiliser la notion de « fraction de » : multiplier par 0,1, c'est prendre un dixième. Un dixième de 48 € est 4,80 €, parce qu'on partage 48 € en 10 parts égales."
+  - "Recourir au tableau de numération : écrire 48 dans les colonnes, puis décaler les deux chiffres d'une colonne vers la droite pour obtenir 4,8. C'est aussi le même geste que pour diviser par 10."
+  - "Faire remarquer l'enchaînement : multiplier par 0,1 puis par 10 redonne le nombre de départ, comme diviser par 10 puis multiplier par 10."
+questions:
+  - question: "Calculer 64 × 0,1."
+    reponseAttendue: "6,4."
+  - question: "Calculer 2 450 × 0,01."
+    reponseAttendue: "24,5."
+  - question: "Calculer 8 × 0,001."
+    reponseAttendue: "0,008."
+  - question: "Par quel nombre faut-il diviser pour obtenir le même résultat que × 0,01 ?"
+    reponseAttendue: "Par 100."
+  - question: "Pourquoi 120 × 0,1 est-il plus petit que 120 ?"
+    reponseAttendue: "Parce que multiplier par 0,1, c'est prendre seulement un dixième de 120, soit 12."
+vocabulaire:
+  - terme: "dixième, centième, millième"
+    definition: "Un dixième vaut 0,1 ; un centième vaut 0,01 ; un millième vaut 0,001."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

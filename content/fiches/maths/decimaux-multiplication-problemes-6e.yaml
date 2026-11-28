@@ -1,0 +1,75 @@
+id: maths/decimaux-multiplication-problemes-6e
+titre: "Problèmes de multiplication avec des décimaux et contrôle par ordre de grandeur"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.multiplication-decimaux-problemes
+  - college-c3-2025.maths.6e.nombres-calcul.ordres-de-grandeur
+prerequis: [maths/decimaux-multiplication-6e, maths/decimaux-arrondir-6e]
+voirAussi: [maths/decimaux-division-6e, maths/decimaux-addition-soustraction-6e]
+dureeLecture: 5
+enBref: >
+  Avant de calculer, on estime le résultat avec des nombres simples : c'est l'ordre de grandeur.
+  Il permet de vérifier la virgule d'un produit. Dans un problème, on repère la quantité qui se
+  répète (prix d'un kilo, longueur d'un côté) et on multiplie.
+programme:
+  attendus:
+    - "Résoudre des problèmes de prix, de longueur, d'aire ou de proportionnalité qui se résolvent par une multiplication de décimaux."
+    - "Contrôler un résultat en calculant un ordre de grandeur avec des nombres arrondis."
+    - "Rédiger la solution : calcul, résultat avec l'unité, phrase de conclusion."
+  horsProgramme:
+    - "La notation scientifique pour les très grands ou très petits nombres : notion de cycle 4."
+comprendre: |
+  Dans un problème, il faut d'abord comprendre la situation avant de calculer. Quand une même quantité se répète (le prix d'un kilo, la longueur d'un côté, une durée), on la multiplie : 3,2 kg à 2,35 € le kilo coûtent $3{,}2 \times 2{,}35$. Pour une aire de rectangle, on multiplie la longueur par la largeur, avec la même unité.
+  Le calcul de l'ordre de grandeur est la meilleure protection contre les erreurs de virgule. On remplace chaque nombre par un nombre proche et simple (3,2 par 3 ; 2,35 par 2) et l'on calcule de tête : $3 \times 2 = 6$. Le résultat exact doit être proche de 6. Si l'on trouve 75,2 ou 0,752, il y a une faute.
+  Le contrôle ne donne pas le résultat exact. Il indique l'ordre de grandeur et permet de détecter un résultat absurde. On le fait avant le calcul (pour savoir où l'on va) ou après (pour vérifier).
+methode:
+  etapes:
+    - "Lire l'énoncé, repérer ce qui se répète ou se multiplie, et les unités."
+    - "Estimer le résultat avec des nombres arrondis."
+    - "Poser et effectuer la multiplication des décimaux."
+    - "Comparer avec l'estimation : le résultat doit être du même ordre de grandeur."
+    - "Rédiger une phrase de réponse avec l'unité."
+  redaction: "On écrit : « Ordre de grandeur : $3 \\times 2 = 6$. Calcul : $3{,}2 \\times 2{,}35 = 7{,}52$. Le prix est 7,52 €. »"
+exemples:
+  - enonce: "Un kilo de pommes coûte 2,35 €. Quel est le prix de 3,2 kg ?"
+    solution: "Ordre de grandeur : $3 \\times 2 = 6$. Calcul : $3{,}2 \\times 2{,}35 = 7{,}52$. Le prix est 7,52 €."
+    commentaire: "$32 \\times 235 = 7\\,520$ avec trois chiffres après la virgule : 7,520 = 7,52. Le résultat est proche de 6."
+  - enonce: "Une pièce rectangulaire mesure 4,5 m de long et 2,8 m de large. Quelle est son aire ?"
+    solution: "Ordre de grandeur : $5 \\times 3 = 15$. Calcul : $4{,}5 \\times 2{,}8 = 12{,}6$. L'aire est 12,6 m²."
+  - enonce: "Un élève a trouvé $12{,}3 \\times 0{,}5 = 61{,}5$. Que penser de ce résultat ?"
+    solution: "Ordre de grandeur : $12 \\times 0{,}5 = 6$. Le résultat 61,5 est dix fois trop grand, la virgule est mal placée. Le bon résultat est 6,15."
+  - enonce: "Une bouteille contient 0,75 L. Combien de litres dans 12 bouteilles ?"
+    solution: "Ordre de grandeur : $0{,}75 \\approx 1$ donc $12 \\times 1 = 12$. Calcul : $12 \\times 0{,}75 = 9$. Il y a 9 L."
+    commentaire: "Le résultat est un peu plus petit que 12 car 0,75 est un peu plus petit que 1."
+contreExemples:
+  - enonce: "$4{,}9 \\times 2{,}1 = 1{,}029$"
+    pourquoiFaux: "L'ordre de grandeur $5 \\times 2 = 10$ montre que le résultat doit être proche de 10. Le calcul correct est $4{,}9 \\times 2{,}1 = 10{,}29$."
+erreursFrequentes:
+  - erreur: "Ne pas vérifier le résultat par un ordre de grandeur et donner une réponse absurde (un prix de 75,2 € pour 3,2 kg à 2,35 € le kilo)."
+    cause: "L'élève fait confiance à la calculatrice ou à son calcul posé, sans se poser la question « est-ce plausible ? »."
+    commentAider: "Prendre l'habitude de demander avant le calcul : « Environ combien ? » et de comparer à la fin."
+  - erreur: "Arrondir tous les nombres vers le haut ou vers le bas sans réfléchir, et trouver un ordre de grandeur trop éloigné."
+    cause: "Pour 2,35 × 3,2, remplacer 2,35 par 3 et 3,2 par 4 donne 12, alors que le résultat exact est 7,52 : l'estimation est trop grossière."
+    commentAider: "Arrondir à l'unité ou à la dizaine la plus proche. Chercher des nombres « faciles » mais proches."
+expliquer:
+  - "Faire un « calcul de coin de table » avant tout calcul posé : « Un peu plus de 3 kg à un peu plus de 2 € : à peu près 6 €. » L'adulte joue au commerçant qui veut vérifier la note."
+  - "Associer les erreurs possibles à des ordres de grandeur très différents : si le résultat est dix fois trop grand ou trop petit, le défaut vient presque toujours de la virgule."
+  - "Dessiner la situation : un rectangle avec ses dimensions, ou une ligne de prix répétés. Le schéma aide à décider quelle opération employer."
+questions:
+  - question: "Donner un ordre de grandeur de 5,9 × 3,1."
+    reponseAttendue: "$6 \\times 3 = 18$, donc environ 18 (le résultat exact est 18,29)."
+  - question: "Un livre coûte 8,90 €. Combien coûtent 4 livres ? Estimer d'abord."
+    reponseAttendue: "Environ $9 \\times 4 = 36$ € ; le prix exact est 35,60 €."
+  - question: "Un carré de côté 3,5 cm : quelle est son aire ?"
+    reponseAttendue: "$3{,}5 \\times 3{,}5 = 12{,}25$ cm²."
+  - question: "Le résultat 0,48 est-il plausible pour 6,9 × 7,1 ?"
+    reponseAttendue: "Non : $7 \\times 7 = 49$ ; le résultat exact est 48,99."
+vocabulaire:
+  - terme: "ordre de grandeur"
+    definition: "Un résultat approximatif, obtenu avec des nombres arrondis, qui sert à repérer un résultat absurde."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

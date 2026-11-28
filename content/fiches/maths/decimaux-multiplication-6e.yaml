@@ -1,0 +1,79 @@
+id: maths/decimaux-multiplication-6e
+titre: "Multiplier deux nombres décimaux : sens et calcul"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.multiplication-decimaux-sens
+  - college-c3-2025.maths.6e.nombres-calcul.multiplication-decimaux-produit
+prerequis: [maths/decimaux-multiplier-diviser-10-100-1000-6e, maths/automatismes-decimaux-6e]
+voirAussi: [maths/decimaux-multiplication-problemes-6e, maths/decimaux-addition-soustraction-6e]
+dureeLecture: 5
+enBref: >
+  Pour multiplier deux décimaux, on multiplie comme des entiers (sans virgule), puis on place la
+  virgule : le résultat a autant de chiffres après la virgule que les deux facteurs réunis.
+  Le sens vient de l'aire d'un rectangle : 2,5 m sur 1,5 m, c'est une aire de 3,75 m².
+programme:
+  attendus:
+    - "Comprendre ce que signifie multiplier deux décimaux (aire d'un rectangle, fraction d'une fraction : 0,3 × 0,4)."
+    - "Calculer le produit de deux décimaux, en posant l'opération ou en s'appuyant sur le calcul mental pour les cas simples."
+    - "Placer correctement la virgule du produit."
+  horsProgramme:
+    - "Les produits de relatifs : non étudiés en 6e."
+comprendre: |
+  Avec les entiers, multiplier signifie « répéter une addition » : $4 \times 3$ = 3 + 3 + 3 + 3. Avec les décimaux, cette image ne suffit plus : que veut dire $0{,}3 \times 0{,}4$ ? On peut le comprendre comme un dixième partagé : 0,3 de 0,4, c'est 3 dixièmes de 4 dixièmes, soit 12 centièmes = 0,12. Autre image : l'aire d'un rectangle de 2,5 m sur 1,5 m, qui se calcule par $2{,}5 \times 1{,}5 = 3{,}75$ m².
+  Pour calculer, on remplace chaque décimal par un entier en décalant la virgule : $2{,}4 \times 3{,}5$ devient $24 \times 35 = 840$. Chaque facteur a été multiplié par 10 (un chiffre après la virgule chacun), donc le produit a été multiplié par 100 : on le divise par 100 pour revenir au bon résultat : 8,40 = 8,4.
+  La règle pratique : le produit a autant de chiffres après la virgule que les deux facteurs réunis (1 + 1 = 2 ici). On peut ensuite supprimer les zéros inutiles à droite.
+methode:
+  etapes:
+    - "Estimer le résultat avec des nombres arrondis (2,4 × 3,5 : proche de 2 × 4 = 8)."
+    - "Compter le nombre total de chiffres après la virgule dans les deux facteurs."
+    - "Poser la multiplication comme pour des entiers, sans tenir compte des virgules."
+    - "Placer la virgule dans le résultat pour avoir autant de chiffres après la virgule que le total compté, puis comparer avec l'estimation."
+  redaction: "On écrit : $2{,}4 \\times 3{,}5$ : $24 \\times 35 = 840$ ; il y a deux chiffres après la virgule dans les facteurs, donc $2{,}4 \\times 3{,}5 = 8{,}40 = 8{,}4$."
+exemples:
+  - enonce: "Calculer $0{,}3 \\times 0{,}4$ en expliquant le sens."
+    solution: "3 dixièmes de 4 dixièmes : $3 \\times 4 = 12$ centièmes. Donc $0{,}3 \\times 0{,}4 = 0{,}12$."
+    commentaire: "Le produit de deux nombres inférieurs à 1 est plus petit que chacun d'eux."
+  - enonce: "Calculer $2{,}4 \\times 3{,}5$."
+    solution: "$24 \\times 35 = 840$. Deux chiffres après la virgule : $2{,}4 \\times 3{,}5 = 8{,}40 = 8{,}4$."
+    commentaire: "Estimation : $2 \\times 4 = 8$, le résultat est cohérent."
+  - enonce: "Calculer $12{,}5 \\times 0{,}8$."
+    solution: "$125 \\times 8 = 1\\,000$. Deux chiffres après la virgule : $12{,}5 \\times 0{,}8 = 10{,}00 = 10$."
+  - enonce: "Calculer $0{,}25 \\times 0{,}06$."
+    solution: "$25 \\times 6 = 150$. Quatre chiffres après la virgule : $0{,}25 \\times 0{,}06 = 0{,}0150 = 0{,}015$."
+    commentaire: "Il faut ajouter un zéro dans le résultat pour que le chiffre 1 arrive au rang des millièmes."
+contreExemples:
+  - enonce: "$0{,}3 \\times 0{,}4 = 1{,}2$"
+    pourquoiFaux: "On a calculé 3 × 4 = 12 en plaçant la virgule après le 1, comme dans l'addition. Il y a deux chiffres après la virgule dans les facteurs, donc dans le produit : $0{,}3 \\times 0{,}4 = 0{,}12$."
+  - enonce: "« Multiplier deux nombres donne toujours un résultat plus grand que chacun d'eux. »"
+    pourquoiFaux: "Pour deux nombres inférieurs à 1, le produit est plus petit que chacun d'eux : $0{,}5 \\times 0{,}4 = 0{,}2$."
+erreursFrequentes:
+  - erreur: "Aligner les virgules comme pour une addition."
+    cause: "L'élève applique la règle de l'addition posée, vue juste avant."
+    commentAider: "Rappeler que l'addition regroupe des quantités de même rang, alors que la multiplication « change d'unité » : on calcule sans virgule, puis on place la virgule avec le nombre de chiffres décimaux."
+  - erreur: "Oublier un zéro dans le produit (0,25 × 0,06 = 0,150)."
+    cause: "L'élève compte mal les chiffres après la virgule, ou oublie de compléter avec un zéro à gauche."
+    commentAider: "Demander d'écrire le produit entier (150), de compter quatre chiffres vers la gauche en comptant les zéros nécessaires, puis de vérifier avec l'estimation (0,25 × 0,06 est très petit)."
+expliquer:
+  - "Partir de l'aire : un rectangle de 2,5 m sur 1,5 m peut se découper en un rectangle de 2 m sur 1 m (2 m²), un rectangle de 2 m sur 0,5 m (1 m²), un rectangle de 0,5 m sur 1 m (0,5 m²) et un petit carré 0,5 m × 0,5 m (0,25 m²). Le total est 3,75 m²."
+  - "Utiliser la « fraction d'une fraction » : la moitié de la moitié, c'est un quart ; de la même façon 0,5 × 0,5 = 0,25. L'élève voit que le résultat peut être plus petit que les facteurs."
+  - "Faire remarquer que décaler les virgules revient à multiplier chaque facteur par 10 ou 100, d'où la division du produit à la fin. On peut le montrer avec 2,4 × 3,5 = (24 ÷ 10) × (35 ÷ 10)."
+questions:
+  - question: "Combien font 0,2 × 0,3 ? Explique avec des dixièmes."
+    reponseAttendue: "0,06 : 2 dixièmes de 3 dixièmes font 6 centièmes."
+  - question: "Calculer 1,5 × 4."
+    reponseAttendue: "6 (15 × 4 = 60 avec un chiffre après la virgule, soit 6,0)."
+  - question: "Calculer 3,2 × 1,5."
+    reponseAttendue: "4,8 (32 × 15 = 480, deux chiffres après la virgule : 4,80)."
+  - question: "Combien de chiffres après la virgule dans 0,12 × 0,5 avant de simplifier ?"
+    reponseAttendue: "Trois : 12 × 5 = 60, donc 0,060 = 0,06."
+vocabulaire:
+  - terme: "facteur"
+    definition: "Un des nombres que l'on multiplie."
+  - terme: "produit"
+    definition: "Le résultat d'une multiplication."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

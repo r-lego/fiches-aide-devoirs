@@ -1,0 +1,95 @@
+id: maths/boucle-inconditionnelle-5e
+titre: "Répéter une séquence avec une boucle (nombre de répétitions connu)"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.pensee-informatique.boucle-inconditionnelle
+prerequis: [maths/programme-sequence-entrees-sorties-5e]
+voirAussi: [maths/programme-formules-expressions-5e]
+dureeLecture: 4
+enBref: >
+  Une boucle répète un groupe d'instructions un nombre de fois précis, écrit à l'avance (« répéter 4 fois »). Elle
+  évite de recopier les mêmes blocs. Pour comprendre ce qu'elle fait, on la déroule : on écrit une par une les
+  répétitions.
+programme:
+  attendus:
+    - "Utiliser une boucle simple, avec un nombre de répétitions connu à l'avance, pour répéter une séquence linéaire d'instructions."
+    - "Prévoir ce que fait une boucle en la déroulant à la main, et écrire un programme court avec une boucle (dessin de polygones, calculs répétés)."
+  horsProgramme:
+    - "Les boucles « tant que » ou « répéter jusqu'à » (avec condition d'arrêt) : non demandées par cet item."
+    - "Les boucles imbriquées (une boucle dans une boucle)."
+comprendre: |
+  Pour tracer un carré avec un robot, on peut écrire quatre fois de suite « avancer de 50 pas, tourner de 90 degrés ».
+  C'est long et on risque de se tromper. Avec une **boucle**, on écrit une seule fois ces deux instructions et on les
+  place dans un bloc « répéter 4 fois ».
+  La boucle de ce niveau est dite **inconditionnelle** : le nombre de répétitions est fixé à l'avance et ne dépend d'aucune
+  condition. Le bloc « répéter » contient une **séquence** d'instructions simples, qui est répétée entièrement à
+  chaque tour.
+  Pour prévoir le résultat, on **déroule** la boucle : « avancer, tourner, avancer, tourner, avancer, tourner, avancer,
+  tourner ». On peut aussi suivre une variable. Départ : total vaut 0. La boucle « répéter 5 fois : ajouter 3 à
+  total » donne 3, 6, 9, 12, puis 15.
+  Pour dessiner un polygone régulier (un carré, un triangle équilatéral), l'angle dont on tourne n'est pas l'angle
+  intérieur de la figure : il faut faire un tour complet de 360 degrés en tout. Pour 4 côtés, on tourne de 90 degrés
+  ($360 \div 4$) ; pour 3 côtés, de 120 degrés ($360 \div 3$).
+methode:
+  etapes:
+    - "Repérer le motif à répéter : la plus petite suite d'instructions qui, recopiée plusieurs fois, donne le résultat voulu."
+    - "Compter le nombre de répétitions et le noter dans le bloc « répéter … fois »."
+    - "Placer uniquement le motif dans la boucle ; les instructions avant ou après la boucle ne sont exécutées qu'une seule fois."
+    - "Dérouler la boucle à la main pour vérifier, puis tester le programme."
+  redaction: "Sur la copie : « répéter 4 fois [avancer de 50 ; tourner de 90] » donne les 4 côtés d'un carré de 50 pas de côté."
+exemples:
+  - enonce: "Écrire un programme avec une boucle qui dessine un carré de 50 pas de côté."
+    solution: "répéter 4 fois : avancer de 50 pas ; tourner de 90 degrés. On tourne de 90 car $4 \\times 90 = 360$, un tour complet."
+    commentaire: "Le motif répété est « avancer puis tourner »."
+  - enonce: "Au départ, la variable total vaut 0. On exécute : répéter 5 fois [ajouter 3 à total]. Quelle est la valeur finale de total ?"
+    solution: "Après chaque tour : 3, 6, 9, 12, 15. Valeur finale : 15."
+    commentaire: "On retrouve $5 \\times 3 = 15$ : répéter une addition revient à une multiplication."
+  - enonce: "Écrire un programme avec une boucle qui dessine un triangle équilatéral de 60 pas de côté."
+    solution: "répéter 3 fois : avancer de 60 pas ; tourner de 120 degrés. Car $3 \\times 120 = 360$."
+    commentaire: "Les angles d'un triangle équilatéral valent 60 degrés, mais on tourne de 120 degrés à chaque sommet."
+contreExemples:
+  - enonce: "Pour dessiner un triangle équilatéral, on tourne de 60 degrés à chaque sommet. (faux)"
+    pourquoiFaux: "Avec 3 tours de 60 degrés, on ne tourne que de 180 degrés au total : le tracé ne se referme pas. Il faut tourner de 120 degrés, car $3 \\times 120 = 360$."
+  - enonce: "« répéter 3 fois [mettre n à 2 ; ajouter 1 à n] » donne n = 2 + 3 = 5. (faux)"
+    pourquoiFaux: "L'instruction « mettre n à 2 » est dans la boucle : à chaque tour, n repart de 2 puis augmente de 1. La valeur finale est 3. Pour obtenir 5, il faut mettre n à 2 avant la boucle."
+erreursFrequentes:
+  - erreur: "Mettre dans la boucle une instruction qui ne doit être exécutée qu'une fois (initialiser une variable), ou en laisser une dehors."
+    cause: "L'élève ne distingue pas ce qui se répète et ce qui se fait une seule fois."
+    commentAider: "Faire dérouler la boucle sur papier : si une instruction est recopiée à chaque tour, est-ce voulu ?"
+  - erreur: "Se tromper de nombre de répétitions d'un tour (mettre 3 pour le carré, ou 5 pour le triangle)."
+    cause: "L'élève compte les instructions au lieu de compter les répétitions du motif."
+    commentAider: "Demander : « Combien de côtés a la figure ? » C'est le nombre de répétitions de « avancer puis tourner »."
+  - erreur: "Confondre l'angle de la figure et l'angle dont on tourne le robot."
+    cause: "L'élève imagine l'angle qu'il voit à l'écran, pas la rotation que le robot effectue."
+    commentAider: "Faire jouer le robot dans la pièce : après avoir avancé, de combien tourne-t-on pour repartir ? Faire constater qu'on finit par faire un tour complet."
+expliquer:
+  - "Faire dérouler physiquement la boucle : l'élève fait le tour d'une table carrée en comptant « avancer, tourner » quatre fois. Il voit alors que le nombre de côtés donne le nombre de tours de boucle."
+  - "Comparer à un refrain ou à une consigne d'entrainement : « fais 5 fois 10 sauts » est dit une fois, répété cinq fois. Le programme se lit de même, avec un compteur de tours."
+  - "Pour le calcul de total : faire un tableau « tour, total » où l'élève note la valeur après chaque tour. La boucle devient une ligne du tableau répétée."
+questions:
+  - question: "Combien de fois faut-il répéter « avancer de 40 ; tourner de 90 » pour tracer un carré ?"
+    reponseAttendue: "4 fois."
+  - question: "Au départ, n vaut 1. Après « répéter 4 fois [ajouter 2 à n] », que vaut n ?"
+    reponseAttendue: "9 : 1 puis 3, 5, 7, 9."
+  - question: "De quel angle tourne-t-on à chaque côté pour dessiner un hexagone régulier (6 côtés) ?"
+    reponseAttendue: "$360 \\div 6 = 60$ degrés."
+  - question: "Pourquoi utiliser une boucle plutôt que recopier les blocs ?"
+    reponseAttendue: "Le programme est plus court, plus lisible, et il est plus facile de changer le nombre de répétitions."
+vocabulaire:
+  - terme: "boucle"
+    definition: "Un bloc qui répète une séquence d'instructions."
+  - terme: "boucle inconditionnelle"
+    definition: "Une boucle dont le nombre de répétitions est fixé à l'avance."
+  - terme: "dérouler une boucle"
+    definition: "Écrire à la main, une par une, toutes les répétitions pour prévoir le résultat."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement unique couvert dans le cœur de la fiche (boucle à nombre de répétitions connu, séquence linéaire répétée, déroulage)."
+      - "Calculs et angles recalculés (5 × 3 = 15 ; 1 + 4 × 2 = 9 ; 360 ÷ 3 = 120 ; 360 ÷ 4 = 90 ; 360 ÷ 6 = 60 ; n = 3 dans le contre-exemple) : exacts. Contre-exemples réellement faux."
+      - "horsProgramme (boucles conditionnelles, imbriquées) non exigé par l'item."
+  majLe: 2026-11-28

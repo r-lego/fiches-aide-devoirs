@@ -1,0 +1,78 @@
+id: maths/motifs-evolutifs-6e
+titre: "Motifs évolutifs : repérer la régularité et la structure"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.algebre-motif-evolutif
+prerequis: [maths/decimaux-addition-soustraction-6e]
+voirAussi: [maths/pre-algebre-modeles-6e]
+dureeLecture: 4
+enBref: >
+  Un motif évolutif est une suite de figures qui grandissent selon une règle (allumettes,
+  carrés, points). Pour prévoir la figure suivante ou lointaine, on cherche ce qui reste
+  pareil et ce qui s'ajoute à chaque étape, puis on décrit la structure.
+programme:
+  attendus:
+    - "Repérer une régularité dans une suite de figures (ce qui change, ce qui reste identique)."
+    - "Identifier une structure qui explique la régularité (un groupe qui se répète, une partie fixe et une partie qui augmente)."
+    - "Utiliser cette structure pour prévoir le nombre d'éléments d'une figure éloignée, et justifier par un calcul."
+  horsProgramme:
+    - "L'écriture d'une formule avec une lettre (3n + 1) : on décrit la structure avec des mots et des calculs."
+comprendre: |
+  Un motif évolutif est une série de figures, numérotées 1, 2, 3, qui grandissent selon une règle. Un exemple classique : des carrés d'allumettes collés côte à côte. La figure 1 a un carré (4 allumettes), la figure 2 en a deux (7 allumettes), la figure 3 en a trois (10 allumettes).
+  Repérer la régularité, c'est voir ce qui change et ce qui ne change pas : ici, on ajoute 3 allumettes à chaque étape. Identifier la structure, c'est aller plus loin et expliquer pourquoi : il y a 1 allumette au départ, puis chaque carré ajoute 3 allumettes (haut, bas, droite).
+  La structure permet de prévoir loin sans dessiner : pour la figure 10, on compte 1 allumette plus 10 groupes de 3, soit $1 + 10 \times 3 = 31$ allumettes.
+  Attention : ajouter 3 « à chaque étape » ne veut pas dire multiplier par le rang. Il faut tenir compte de la partie fixe (ici 1 allumette). Une même structure peut être vue de plusieurs façons, qui donnent le même résultat.
+methode:
+  etapes:
+    - "Observer plusieurs figures et compter les éléments de chacune (tableau : numéro de la figure, nombre d'éléments)."
+    - "Chercher ce qui est ajouté d'une figure à la suivante, et ce qui reste fixe."
+    - "Décrire la structure par une phrase et un calcul (« 1 allumette + 3 par carré »)."
+    - "Utiliser ce calcul pour une figure éloignée, puis le vérifier sur une figure dessinée."
+  redaction: "Figure n : 1 allumette de départ et 3 allumettes par carré. Pour la figure 10 : $1 + 10 \\times 3 = 31$ allumettes."
+exemples:
+  - enonce: "Des carrés d'allumettes sont alignés : 4 allumettes (1 carré), 7 (2 carrés), 10 (3 carrés). Combien d'allumettes pour 5 carrés ?"
+    solution: "On ajoute 3 à chaque carré : 13 (4 carrés), 16 (5 carrés). Autre calcul : $1 + 5 \\times 3 = 16$."
+  - enonce: "Des triangles d'allumettes sont alignés : 3 allumettes (1 triangle), 5 (2 triangles), 7 (3 triangles). Combien d'allumettes pour 10 triangles ?"
+    solution: "Structure : 1 allumette de départ et 2 allumettes par triangle. Pour 10 triangles : $1 + 10 \\times 2 = 21$ allumettes."
+    commentaire: "Vérifier sur les premières figures : $1 + 1 \\times 2 = 3$ ; $1 + 2 \\times 2 = 5$."
+  - enonce: "Dans le motif des carrés, combien de carrés peut-on faire avec 25 allumettes ?"
+    solution: "On cherche le nombre de carrés $c$ tel que $1 + c \\times 3 = 25$. On calcule : $25 - 1 = 24$ ; $24 \\div 3 = 8$. On peut faire 8 carrés."
+contreExemples:
+  - enonce: "Dans le motif des carrés, la figure 10 contient $10 \\times 4 = 40$ allumettes."
+    pourquoiFaux: "Chaque carré supplémentaire partage un côté avec le précédent : il n'ajoute que 3 allumettes, pas 4. La figure 10 a $1 + 10 \\times 3 = 31$ allumettes."
+  - enonce: "La figure 10 contient $4 + 10 \\times 3 = 34$ allumettes."
+    pourquoiFaux: "La première figure contient déjà 4 allumettes : on ajoute 3 allumettes seulement 9 fois pour passer de la figure 1 à la figure 10 : $4 + 9 \\times 3 = 31$."
+erreursFrequentes:
+  - erreur: "Multiplier le rang par le nombre d'allumettes de la première figure (proportionnalité à tort)."
+    cause: "L'élève suppose que le nombre d'éléments est proportionnel au numéro de la figure."
+    commentAider: "Faire vérifier sur la figure 2 : 2 × 4 = 8, mais on compte 7 allumettes. Chercher ce qui est ajouté à chaque étape."
+  - erreur: "Oublier la partie fixe de la structure (écrire que la figure 10 a 10 × 3 = 30 allumettes)."
+    cause: "L'élève ne voit que ce qui se répète et oublie l'allumette de départ."
+    commentAider: "Demander de colorier la partie qui ne change jamais, puis les groupes qui se répètent, avec deux couleurs."
+expliquer:
+  - "Faire dessiner les trois premières figures par l'élève, puis le laisser dessiner la quatrième avant de lui demander la dixième : il constate qu'il faut une méthode de calcul pour aller loin."
+  - "Colorier chaque figure en deux couleurs : une couleur pour ce qui reste fixe, l'autre pour ce qui se répète. La structure devient visible."
+  - "Comparer plusieurs façons de compter la même figure (par exemple 4 + 3 + 3 ou 1 + 3 × 3) et montrer qu'elles donnent le même résultat."
+questions:
+  - question: "Dans le motif des carrés d'allumettes, combien d'allumettes à la figure 6 ?"
+    reponseAttendue: "$1 + 6 \\times 3 = 19$ allumettes."
+  - question: "Une suite de figures contient 5, 8, 11, 14 points. Que remarque-t-on ? Combien de points à la figure 6 ?"
+    reponseAttendue: "On ajoute 3 à chaque figure : 17 (figure 5), 20 (figure 6)."
+  - question: "Pour 12 triangles d'allumettes (3, 5, 7…), combien d'allumettes ?"
+    reponseAttendue: "$1 + 12 \\times 2 = 25$ allumettes."
+  - question: "Pourquoi la figure 10 des carrés n'a-t-elle pas 40 allumettes ?"
+    reponseAttendue: "Parce que les carrés se partagent des côtés : chaque nouveau carré n'ajoute que 3 allumettes."
+vocabulaire:
+  - terme: "motif évolutif"
+    definition: "Une suite de figures numérotées qui grandissent selon une règle."
+  - terme: "régularité"
+    definition: "Ce qui se répète ou change de la même façon d'une figure à l'autre."
+  - terme: "structure"
+    definition: "L'organisation d'une figure : une partie fixe et des groupes qui se répètent."
+pourAllerPlusLoin: |
+  Plus tard, on décrit la structure avec une lettre (3 × n + 1 pour n carrés). Cette écriture n'est pas exigée en 6e : une phrase et un calcul avec des nombres suffisent.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

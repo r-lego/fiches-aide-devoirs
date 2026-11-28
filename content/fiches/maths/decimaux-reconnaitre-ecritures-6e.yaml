@@ -1,0 +1,83 @@
+id: maths/decimaux-reconnaitre-ecritures-6e
+titre: "Nombres décimaux : les reconnaître et passer d'une écriture à l'autre"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.decimal-reconnaitre
+  - college-c3-2025.maths.6e.nombres-calcul.decimal-ecritures
+prerequis: [maths/numeration-rang-unites-6e, maths/automatismes-decimaux-6e]
+voirAussi: [maths/pourcentages-6e, maths/fractions-sens-quotient-6e]
+dureeLecture: 5
+enBref: >
+  Un nombre décimal est un nombre qui s'écrit avec un nombre fini de chiffres après la virgule,
+  ou comme une fraction de dénominateur 10, 100, 1 000… Un même nombre peut s'écrire de plusieurs
+  façons : 0,75 = 75/100 = 75 % ; 4,7 = 47/10 = 4 + 7/10.
+programme:
+  attendus:
+    - "Reconnaître qu'un nombre est décimal : entier, écriture à virgule avec un nombre fini de chiffres, ou fraction décimale."
+    - "Passer d'une écriture à virgule à une fraction décimale, à une somme « entier + fraction », et inversement."
+    - "Associer un pourcentage à son écriture décimale ou fractionnaire (25 % = 25/100 = 0,25)."
+  horsProgramme:
+    - "Démontrer qu'un nombre comme 1/3 n'est pas décimal : on admet à ce niveau qu'il n'a pas d'écriture décimale exacte."
+comprendre: |
+  Un nombre décimal est un nombre qu'on peut écrire avec un nombre fini de chiffres après la virgule : 5 (soit 5,0), 2,06 ou 0,125. C'est aussi un nombre qui s'écrit comme une fraction décimale, c'est-à-dire de dénominateur 10, 100, 1 000 : $0{,}125 = \frac{125}{1\,000}$. Tous les entiers sont donc décimaux.
+  Un même nombre a plusieurs écritures. Selon ce qu'on veut faire, on choisit la plus pratique : l'écriture à virgule pour comparer ou calculer, la fraction pour exprimer un partage, la somme « entier + fraction » (nombre mixte) pour voir la partie entière, le pourcentage pour parler d'une proportion.
+  Le passage de l'une à l'autre repose sur la numération : $4{,}7$ c'est 4 unités et 7 dixièmes, donc $4 + \frac{7}{10} = \frac{47}{10}$. Un pourcentage est une fraction de dénominateur 100 : $25\ \% = \frac{25}{100} = 0{,}25$.
+  Tous les nombres ne sont pas décimaux : $\frac{1}{3}$ n'a pas d'écriture à virgule exacte (0,333… ne s'arrête jamais). À ce niveau, il suffit de savoir que cela existe.
+methode:
+  etapes:
+    - "Pour savoir si un nombre est décimal : est-il entier ? A-t-il un nombre fini de chiffres après la virgule ? Peut-on l'écrire avec 10, 100 ou 1 000 au dénominateur ?"
+    - "Écriture à virgule vers fraction décimale : écrire tous les chiffres au numérateur, et au dénominateur 1 suivi d'autant de zéros que de chiffres après la virgule."
+    - "Fraction décimale vers écriture à virgule : placer le dernier chiffre du numérateur au rang indiqué par le dénominateur (dixièmes, centièmes…)."
+    - "Pourcentage : le nombre devant % est le numérateur, le dénominateur est 100."
+  redaction: "On écrit par exemple : $2{,}35 = \\frac{235}{100} = 2 + \\frac{35}{100}$."
+exemples:
+  - enonce: "Parmi 5 ; 2,06 ; $\\frac{7}{10}$ ; $\\frac{1}{3}$ ; $\\frac{3}{4}$, lesquels sont des nombres décimaux ?"
+    solution: "5, 2,06 et $\\frac{7}{10}$ le sont, ainsi que $\\frac{3}{4} = 0{,}75$. Seul $\\frac{1}{3}$ ne l'est pas."
+    commentaire: "On sait que $\\frac{3}{4} = 0{,}75$ (automatisme) ; pour $\\frac{1}{3}$, on admet qu'il n'a pas d'écriture décimale exacte."
+  - enonce: "Écrire 2,35 sous forme de fraction décimale, puis comme somme d'un entier et d'une fraction."
+    solution: "$2{,}35 = \\frac{235}{100}$ et $2{,}35 = 2 + \\frac{35}{100}$."
+  - enonce: "Écrire $\\frac{47}{10}$ à virgule et comme somme d'un entier et d'une fraction."
+    solution: "$\\frac{47}{10} = 4{,}7 = 4 + \\frac{7}{10}$."
+    commentaire: "47 dixièmes, c'est 4 unités (40 dixièmes) et 7 dixièmes."
+  - enonce: "Écrire en écriture à virgule : 60 % ; 8 %. Écrire 0,45 en pourcentage."
+    solution: "$60\\ \\% = \\frac{60}{100} = 0{,}6$ ; $8\\ \\% = \\frac{8}{100} = 0{,}08$ ; $0{,}45 = \\frac{45}{100} = 45\\ \\%$."
+contreExemples:
+  - enonce: "$7\\ \\% = 0{,}7$"
+    pourquoiFaux: "7 % signifie 7 sur 100, soit 0,07. Le nombre 0,7 est égal à 70 %."
+  - enonce: "$\\frac{1}{3} = 0{,}3$"
+    pourquoiFaux: "0,3 est égal à $\\frac{3}{10}$, qui est un peu plus petit que $\\frac{1}{3}$ (3 dixièmes contre un tiers : $\\frac{9}{30} < \\frac{10}{30}$). Le nombre $\\frac{1}{3}$ n'a pas d'écriture décimale exacte."
+erreursFrequentes:
+  - erreur: "Écrire $\\frac{47}{10} = 47{,}10$ ou $2{,}35 = \\frac{2}{35}$."
+    cause: "L'élève traite la fraction ou la virgule comme une simple séparation entre deux nombres."
+    commentAider: "Revenir à la numération : la virgule sépare les unités des parties de l'unité. Demander : « 47 dixièmes, est-ce plus ou moins de 10 unités ? »"
+  - erreur: "Croire qu'un nombre avec une virgule est forcément « différent » d'un entier (5,0 n'est pas 5)."
+    cause: "L'élève associe la virgule à un nombre « compliqué »."
+    commentAider: "Montrer 5, 5,0 et 5,00 sur une règle graduée : ce sont trois écritures du même point."
+expliquer:
+  - "Comparer avec les heures : 1 h 30 se dit « une heure et demie », « 1,5 heure » ou « $1 + \\frac{1}{2}$ heures ». Même durée, trois écritures ; on choisit selon l'usage."
+  - "Partager une tablette de 100 carrés : 25 carrés, c'est un quart de la tablette, 0,25 de la tablette et 25 % de la tablette. Le dessin fait voir que ces écritures désignent la même quantité."
+  - "Faire écrire un même nombre dans un tableau à quatre colonnes (à virgule, fraction, entier + fraction, pourcentage) pour s'entraîner à passer de l'une à l'autre."
+questions:
+  - question: "0,125 est-il un nombre décimal ? Comment l'écrire en fraction ?"
+    reponseAttendue: "Oui : $\\frac{125}{1\\,000}$."
+  - question: "Écrire $\\frac{9}{10}$ et $\\frac{9}{100}$ à virgule."
+    reponseAttendue: "0,9 et 0,09."
+  - question: "Écrire 3,6 comme somme d'un entier et d'une fraction décimale."
+    reponseAttendue: "$3 + \\frac{6}{10}$."
+  - question: "Quel pourcentage correspond à 0,3 ?"
+    reponseAttendue: "$0{,}3 = \\frac{30}{100} = 30\\ \\%$."
+  - question: "Le nombre 12 est-il décimal ?"
+    reponseAttendue: "Oui : tout entier est décimal (12 = 12,0 = 120/10)."
+vocabulaire:
+  - terme: "nombre décimal"
+    definition: "Nombre qui peut s'écrire avec un nombre fini de chiffres après la virgule, ou comme une fraction de dénominateur 10, 100, 1 000…"
+  - terme: "nombre mixte"
+    definition: "Écriture d'un nombre comme somme d'un entier et d'une fraction inférieure à 1, par exemple $4 + \\frac{7}{10}$."
+  - terme: "pourcentage"
+    definition: "Une fraction de dénominateur 100, écrite avec le signe %."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,90 @@
+id: francais/reperes-litteraires-culturels-5e
+titre: "Se constituer des connaissances littéraires : mots, passages mémorisés, repères dans le temps, mises en relation"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.lecture.connaissances-litteraires-culturelles
+prerequis: []
+voirAussi: [francais/apprehender-une-oeuvre-5e, francais/lire-reciter-voix-corps-5e]
+dureeLecture: 5
+enBref: >
+  Lire ne s'arrête pas au livre fini : on retient les mots importants de l'œuvre, on mémorise un passage
+  d'une dizaine de lignes ou de vers, on place les œuvres sur une frise du temps et on relie les textes
+  nouveaux à ceux déjà lus. Ces habitudes construisent une culture personnelle.
+programme:
+  attendus:
+    - "S'approprier les mots importants de l'univers de l'œuvre étudiée."
+    - "Mémoriser, pour une œuvre intégrale étudiée, un passage choisi d'une dizaine de lignes ou de vers."
+    - "Se constituer des repères dans l'histoire littéraire (grandes périodes, quelques auteurs et œuvres)."
+    - "Mettre en relation les textes nouveaux avec ceux lus ou étudiés précédemment."
+  horsProgramme:
+    - "Une histoire littéraire détaillée (courants, polémiques, biographies complètes) : quelques repères suffisent."
+    - "Une liste d'œuvres obligatoires : les œuvres citées ci-dessous sont des exemples souvent étudiés, à confirmer avec le choix de l'enseignant."
+comprendre: |
+  Pour qu'une lecture laisse des traces, on peut s'appuyer sur quatre habitudes simples.
+  Les **mots de l'univers de l'œuvre** : chaque livre a son vocabulaire (la mer, la chevalerie, le théâtre…). On
+  repère les mots qui reviennent, on en comprend le sens et on les range, par exemple dans un carnet ou une liste par
+  thème.
+  La **mémorisation** d'un passage : pour une œuvre lue en entier, on apprend une dizaine de lignes ou de vers choisis
+  (un début, une réplique, un poème). On comprend d'abord le passage, on l'apprend par petites parties et on le récite.
+  Les **repères dans le temps** : on place les œuvres sur une frise, par grandes périodes : Antiquité, Moyen Âge, XVIe siècle
+  (Renaissance), XVIIe, XVIIIe (Lumières), XIXe, XXe et XXIe siècles. Il ne s'agit pas de tout savoir, mais de
+  situer une œuvre : par exemple, Molière écrit au XVIIe siècle, Victor Hugo au XIXe.
+  Enfin, la **mise en relation** : un nouveau texte rappelle un texte déjà lu (même thème, même personnage, même forme).
+  Relier aide à comprendre et à retenir. Un adulte peut demander : « Ça te fait penser à quel autre texte ? »
+methode:
+  etapes:
+    - "Pendant la lecture, noter dix mots importants de l'œuvre avec leur sens et une phrase."
+    - "Choisir le passage à mémoriser, le comprendre, puis l'apprendre par petites parties."
+    - "Placer l'œuvre sur une frise du temps (siècle, auteur, titre) en s'aidant du livre ou d'un manuel."
+    - "Se demander à quel texte déjà lu celui-ci fait penser, et noter ce qui est pareil ou différent."
+  redaction: "Modèle de lien entre deux textes : « Ce texte fait penser à … parce que dans les deux, … Mais il diffère car … »"
+exemples:
+  - enonce: "Placer sur une frise : Molière, *Le Bourgeois gentilhomme* (1670) ; Victor Hugo, *Les Misérables* (1862) ; Antoine de Saint-Exupéry, *Le Petit Prince* (1943)."
+    solution: "XVIIe siècle (Molière), XIXe siècle (Hugo), XXe siècle (Saint-Exupéry)."
+    commentaire: "Des repères simples suffisent : le siècle et l'ordre dans lequel les œuvres se suivent."
+  - enonce: "Mots importants d'une œuvre sur la mer (par exemple un récit de voyage en bateau) : lesquels noter ?"
+    solution: "Par exemple : la houle, le cap, l'équipage, la voile, le port. On note le sens et une phrase pour chacun."
+    commentaire: "Ces mots forment le champ lexical de l'œuvre : ils permettent de la raconter avec précision."
+  - enonce: "Mettre en relation : un poème de Baudelaire (« L'Invitation au voyage ») et un récit d'aventures en mer."
+    solution: "Dans les deux, le voyage est un rêve de liberté, mais le poème l'évoque par des images et des sons, le récit par une suite d'événements."
+    commentaire: "On compare le thème (voyage) et la forme (poème, récit)."
+contreExemples:
+  - enonce: "« Mémoriser un passage, c'est le réciter sans le comprendre. »"
+    pourquoiFaux: "Un passage compris se retient mieux et se dit avec expression. Réciter sans comprendre donne une récitation monotone, vite oubliée."
+  - enonce: "« Il faut connaitre la date exacte de chaque œuvre. »"
+    pourquoiFaux: "Au niveau 5e, on situe les œuvres par siècle ou par grande période. Les dates exactes ne sont pas exigées."
+erreursFrequentes:
+  - erreur: "Mélanger les époques (placer Molière au XIXe siècle)."
+    cause: "L'élève n'a pas de frise de repères visuelle."
+    commentAider: "Réaliser une frise avec trois ou quatre auteurs étudiés, à relire régulièrement."
+  - erreur: "Apprendre le passage à la dernière minute."
+    cause: "L'élève sous-estime le temps nécessaire à la mémorisation."
+    commentAider: "Découper le passage en quatre parties et en apprendre une par jour, en le disant à voix haute."
+expliquer:
+  - "Comparer la culture littéraire à un album de photos : chaque œuvre est une photo qu'on colle à une date, et on peut montrer les liens entre elles."
+  - "Faire un affichage avec les œuvres étudiées dans l'année sur une grande frise : l'élève voit où elles se placent."
+  - "Proposer un « jeu des liens » : à chaque nouveau texte, trouver un point commun avec un texte lu plus tôt (personnage, thème, forme)."
+questions:
+  - question: "Quels sont les dix mots importants de l'œuvre que tu viens de lire ?"
+    reponseAttendue: "Une liste de mots liés au thème, avec leur sens expliqué."
+  - question: "Récite le passage appris. Quel effet veux-tu produire ?"
+    reponseAttendue: "Une récitation fluide et expressive, avec l'intention du passage (peur, joie, émotion)."
+  - question: "À quel siècle a vécu l'auteur ? Quelles œuvres de la même époque connais-tu ?"
+    reponseAttendue: "Un siècle et une autre œuvre ou un autre auteur de la même période."
+  - question: "À quel texte déjà lu ce passage te fait-il penser ? Pourquoi ?"
+    reponseAttendue: "Un texte cité avec un point commun (thème, personnage, forme) justifié."
+vocabulaire:
+  - terme: "champ lexical"
+    definition: "Ensemble de mots qui se rapportent à un même thème dans une œuvre."
+  - terme: "repère chronologique"
+    definition: "Siècle ou période qui permet de situer une œuvre dans le temps."
+  - terme: "mise en relation"
+    definition: "Rapprochement entre deux textes pour voir ce qu'ils ont en commun ou ce qui les distingue."
+pourAllerPlusLoin: |
+  On peut réaliser une frise numérique ou une carte mentale des lectures de l'année pour garder une trace de sa culture.
+  Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

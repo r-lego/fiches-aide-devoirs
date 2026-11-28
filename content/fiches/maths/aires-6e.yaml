@@ -1,0 +1,87 @@
+id: maths/aires-6e
+titre: "Les aires : comparer, unités, conversions, carré et rectangle"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.grandeurs-mesures.automatismes-aires
+  - college-c3-2025.maths.6e.grandeurs-mesures.aires
+prerequis: [maths/longueurs-conversions-perimetre-6e]
+voirAussi: [maths/volumes-6e]
+dureeLecture: 5
+enBref: >
+  L'aire mesure la taille d'une surface : combien de carrés unités la recouvrent. Pour un
+  rectangle, aire = longueur × largeur ; pour un carré, côté × côté. Les unités d'aire sont des
+  carrés : 1 m² = 100 dm² et 1 dm² = 100 cm² (et non 10).
+programme:
+  attendus:
+    - "Comparer des aires sans les mesurer, par superposition ou par découpage et recollement."
+    - "Savoir que 1 cm² est l'aire d'un carré de 1 cm de côté (idem pour dm² et m²) et déterminer une aire en comptant des carreaux d'un quadrillage de 1 cm de côté."
+    - "Connaître les relations 1 m² = 100 dm², 1 dm² = 100 cm², 1 cm² = 0,01 dm² et 1 dm² = 0,01 m², et effectuer des conversions d'aire."
+    - "Connaître la formule de l'aire d'un carré et d'un rectangle et l'utiliser pour calculer une aire."
+  horsProgramme:
+    - "Les formules d'aire d'autres figures (triangle, parallélogramme, disque) ne figurent pas dans les attendus de cette fiche : on ne les exige pas ici."
+    - "Les unités agraires (are, hectare) et les unités de grande taille (km²) ne sont pas à travailler dans cette fiche."
+comprendre: |
+  Une aire se mesure en comptant des carrés. Le carré de 1 cm de côté a pour aire **1 cm²** (un centimètre carré). Un
+  rectangle de 4 cm sur 3 cm contient 3 rangées de 4 carreaux, donc 12 cm². On retrouve la formule :
+  **aire d'un rectangle = longueur × largeur**, et pour un carré **côté × côté**.
+  On peut aussi comparer deux surfaces sans mesurer : on les superpose, ou on les découpe et on recolle les morceaux
+  pour obtenir une forme plus simple (une surface découpée puis recollée garde la même aire).
+  Pour les unités, il y a un piège : un carré de 1 m de côté, c'est 10 dm sur 10 dm, soit 10 × 10 = 100 carreaux de
+  1 dm². Donc **1 m² = 100 dm²**, et de même **1 dm² = 100 cm²**. Entre deux unités d'aire successives, on multiplie ou
+  on divise par **100**, et non par 10. Ainsi 1 m² = 10 000 cm². Dans l'autre sens, 1 cm² = 0,01 dm².
+  Pour convertir, on peut utiliser un tableau de conversion où chaque unité occupe **deux colonnes**.
+methode:
+  etapes:
+    - "Repérer la figure (carré ou rectangle) et les dimensions données."
+    - "Convertir les dimensions dans la même unité si besoin."
+    - "Écrire la formule : aire = longueur × largeur (ou côté × côté), puis remplacer par les valeurs."
+    - "Calculer, puis écrire l'unité d'aire (cm², m²…)."
+    - "Si on convertit une aire : passer d'une unité à la voisine en multipliant ou divisant par 100 (deux colonnes par unité dans le tableau)."
+  redaction: "« L'aire du rectangle est $\\mathcal{A} = 7 \\times 4 = 28$ cm². »"
+exemples:
+  - enonce: "Quelle est l'aire d'un rectangle de 7 cm sur 4 cm ?"
+    solution: "Aire = 7 × 4 = 28 cm²."
+    commentaire: "Cela revient à compter 4 rangées de 7 carreaux de 1 cm de côté."
+  - enonce: "Quelle est l'aire d'un carré de 1,5 m de côté ?"
+    solution: "Aire = 1,5 × 1,5 = 2,25 m²."
+  - enonce: "Convertir 3,4 m² en dm², puis 560 cm² en dm²."
+    solution: "3,4 m² = 340 dm² (on multiplie par 100). 560 cm² = 5,6 dm² (on divise par 100)."
+  - enonce: "Quelle est l'aire d'un rectangle de 2 m sur 50 cm, en m² puis en cm² ?"
+    solution: "50 cm = 0,5 m ; aire = 2 × 0,5 = 1 m². En cm² : 1 m² = 10 000 cm²."
+    commentaire: "On convertit les longueurs avant de multiplier. En calculant 2 × 50 = 100, on obtiendrait un nombre sans unité cohérente."
+contreExemples:
+  - enonce: "« 1 m² = 10 dm² »"
+    pourquoiFaux: "Un carré de 1 m de côté mesure 10 dm sur 10 dm : il contient 10 × 10 = 100 carrés de 1 dm². Donc 1 m² = 100 dm²."
+  - enonce: "« Un rectangle de 5 cm sur 3 cm a une aire de 16 cm. »"
+    pourquoiFaux: "16 = 2 × (5 + 3) est le périmètre, en cm. L'aire est 5 × 3 = 15 cm² : elle se mesure en cm², pas en cm."
+erreursFrequentes:
+  - erreur: "Multiplier ou diviser par 10 pour convertir des aires."
+    cause: "L'élève applique la règle des longueurs sans voir que les unités d'aire sont des carrés."
+    commentAider: "Dessiner un carré de 10 cm sur 10 cm sur papier quadrillé et compter les 100 carreaux de 1 cm²."
+  - erreur: "Confondre aire et périmètre."
+    cause: "Les deux se calculent à partir des mêmes longueurs, et l'élève retient seulement qu'il faut « additionner » ou « multiplier »."
+    commentAider: "Demander : « Tu mesures le tour ou la surface ? » et relier : tour → cm, surface → cm²."
+expliquer:
+  - "Faire paver un rectangle avec des carrés de papier de 1 cm de côté : l'élève compte les carreaux, puis constate qu'il s'agit de rangées × carreaux par rangée."
+  - "Pour comparer deux surfaces : découper un morceau d'un côté et le recoller de l'autre (un parallélogramme de papier devient un rectangle) et constater que l'aire ne change pas."
+  - "Représenter 1 m² avec du papier journal (carré de 1 m de côté), puis le quadriller en carrés de 1 dm : on compte 10 × 10 carreaux."
+questions:
+  - question: "Quelle est l'aire d'un carré de 9 cm de côté ?"
+    reponseAttendue: "9 × 9 = 81 cm²."
+  - question: "Combien de dm² y a-t-il dans 2 m² ?"
+    reponseAttendue: "200 dm² (2 × 100)."
+  - question: "Convertir 25 cm² en dm²."
+    reponseAttendue: "25 cm² = 0,25 dm² (on divise par 100)."
+  - question: "Deux rectangles ont le même périmètre : ont-ils forcément la même aire ?"
+    reponseAttendue: "Non : par exemple 6 sur 2 (périmètre 16, aire 12 cm²) et 5 sur 3 (périmètre 16, aire 15 cm²)."
+vocabulaire:
+  - terme: "aire"
+    definition: "Mesure de la surface d'une figure, exprimée en unités d'aire (cm², m²…)."
+  - terme: "centimètre carré (cm²)"
+    definition: "Aire d'un carré de 1 cm de côté."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,98 @@
+id: francais/fonctions-grammaticales-de-base-5e
+titre: "Les fonctions de base : sujet, COD, COI, attribut du sujet, compléments circonstanciels"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.fonctions-grammaticales-de-base
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e]
+voirAussi: [francais/attribut-du-sujet-5e, francais/accord-participe-passe-5e]
+dureeLecture: 5
+enBref: >
+  Pour trouver la fonction d'un groupe de mots, on utilise des manipulations : « c'est… qui » pour le sujet, la question
+  « quoi ? / qui ? » (ou le pronom le, la, les) pour le COD, la préposition « à » ou « de » pour le COI, le verbe « être »
+  pour l'attribut, le déplacement et la suppression pour les compléments circonstanciels (lieu, cause, temps, manière).
+programme:
+  attendus:
+    - "Identifier le sujet, le complément d'objet direct (COD), le complément d'objet indirect (COI), l'attribut du sujet."
+    - "Identifier les compléments circonstanciels de lieu, de cause, de temps et de manière."
+    - "Utiliser des manipulations syntaxiques (encadrement, pronominalisation, déplacement, suppression) pour justifier la fonction."
+    - "Verbaliser son raisonnement, à l'oral ou à l'écrit."
+  horsProgramme:
+    - "Les autres compléments circonstanciels (but, moyen, conséquence, concession…) et le complément d'agent : à ne pas exiger."
+    - "Les cas délicats où un complément de lieu est un complément du verbe (« Il habite à Lyon ») : on reste sur les cas simples."
+comprendre: |
+  La **fonction** d'un groupe de mots dit son rôle dans la phrase. On ne la devine pas : on la **prouve** avec des manipulations.
+  Le **sujet** s'encadre par « c'est… qui » : « **C'est Tom qui** lit un roman. »
+  Le **COD** (complément d'objet direct) suit le verbe sans préposition. On le trouve en posant « quoi ? » ou « qui ? » après le verbe, et on peut le remplacer par
+  « le », « la », « les » : « Tom lit un roman » → « Tom **le** lit ».
+  Le **COI** (complément d'objet indirect) est relié au verbe par une préposition (« à », « de »). On le remplace par « lui », « leur », « y », « en » ou
+  « à elle » : « Elle parle à sa voisine » → « Elle **lui** parle ».
+  L'**attribut du sujet** suit un verbe attributif (être, devenir, paraitre, rester…) et dit comment est le sujet ou ce qu'il est : « Mon frère est
+  devenu **cuisinier**. »
+  Les **compléments circonstanciels** (lieu, temps, manière, cause) sont facultatifs et déplaçables : on les supprime, on les déplace, on pose
+  « où ? », « quand ? », « comment ? », « pourquoi ? ». Les compléments d'objet et l'attribut, eux, ne se déplacent pas librement.
+methode:
+  etapes:
+    - "Repérer le verbe conjugué, puis le sujet avec « c'est… qui »."
+    - "Chercher ce qui reste dans le groupe verbal : un complément placé juste après le verbe sans préposition ? Poser « quoi ? » / « qui ? » et essayer le pronom « le, la, les » : c'est un COD."
+    - "S'il y a une préposition « à » ou « de », essayer « lui », « leur », « y », « en » : c'est un COI."
+    - "Si le verbe est attributif (on peut le remplacer par « être »), le complément qui qualifie le sujet est l'attribut du sujet."
+    - "Pour un groupe facultatif et déplaçable : poser « où ? », « quand ? », « comment ? », « pourquoi ? » pour nommer le complément circonstanciel."
+  redaction: "À l'oral : « « À sa voisine » est relié au verbe par la préposition « à », et je peux dire « elle lui parle » : c'est un COI. »"
+exemples:
+  - enonce: "Donner la fonction du groupe en gras : « Tom lit **un roman**. »"
+    solution: "COD du verbe « lit »."
+    commentaire: "« Tom lit quoi ? Un roman. » On peut dire « Tom le lit »."
+  - enonce: "Donner la fonction du groupe en gras : « Elle parle **à sa voisine**. »"
+    solution: "COI du verbe « parle »."
+    commentaire: "Le groupe est introduit par « à » et se remplace par « lui » : « Elle lui parle. »"
+  - enonce: "Donner la fonction du groupe en gras : « Mon frère est devenu **cuisinier**. »"
+    solution: "Attribut du sujet « mon frère »."
+    commentaire: "« Devenir » est un verbe attributif, qu'on peut remplacer par « être » : « Mon frère est cuisinier. »"
+  - enonce: "Donner les fonctions des groupes en gras : « **À cause de la pluie**, **nous** sommes restés **à la maison**. »"
+    solution: "« À cause de la pluie » : complément circonstanciel de cause ; « nous » : sujet ; « à la maison » : complément circonstanciel de lieu."
+    commentaire: "Les deux compléments circonstanciels se déplacent et se suppriment : « Nous sommes restés. »"
+contreExemples:
+  - enonce: "(Affirmation fausse) Dans « Elle parle à sa voisine », « à sa voisine » est un COD parce qu'il répond à la question « à qui ? »."
+    pourquoiFaux: "Le COD n'a pas de préposition. « À sa voisine » est introduit par « à » : c'est un COI, et il se remplace par « lui »."
+  - enonce: "(Affirmation fausse) Dans « Elle est restée calme », « calme » est un COD."
+    pourquoiFaux: "« Rester » est ici un verbe attributif et « calme » dit comment est le sujet « elle » : c'est un attribut du sujet. Il n'y a pas de COD."
+erreursFrequentes:
+  - erreur: "Confondre COD et COI parce que les deux répondent à « qui ? » ou « quoi ? »."
+    cause: "L'élève retient les questions mais oublie la préposition."
+    commentAider: "Faire chercher d'abord la préposition : sans préposition, COD ; avec « à » ou « de », COI. Faire essayer « le, la, les » puis « lui, leur »."
+  - erreur: "Prendre l'attribut du sujet pour un COD."
+    cause: "Le groupe est placé juste après le verbe, comme un COD."
+    commentAider: "Faire remplacer le verbe par « être » : si la phrase garde son sens, le groupe qualifie le sujet. C'est un attribut."
+  - erreur: "Dire que tout groupe placé après le verbe est un complément circonstanciel."
+    cause: "L'élève retient qu'un complément circonstanciel suit le verbe."
+    commentAider: "Faire déplacer ou supprimer le groupe : s'il ne peut ni l'un ni l'autre, c'est un complément du verbe."
+expliquer:
+  - "Utiliser l'image d'un test de laboratoire : chaque fonction a son « test ». Pour le sujet, « c'est… qui » ; pour le COD, « quoi ? » et « le » ; pour le COI, « à » et « lui » ; pour l'attribut, « être » ; pour le complément circonstanciel, le déplacement. L'élève choisit le test et conclut."
+  - "Faire verbaliser le raisonnement à voix haute, phrase par phrase, avec le modèle « Je pose la question…, la réponse est…, donc… ». L'élève apprend à justifier plutôt qu'à deviner."
+  - "Pour distinguer COD et COI, jouer au jeu des pronoms : l'élève remplace chaque complément par un pronom et regarde lequel marche (« le, la, les » ou « lui, leur »)."
+questions:
+  - question: "Quel est le COD dans « Le boulanger prépare des baguettes » ? Comment le trouves-tu ?"
+    reponseAttendue: "« Des baguettes » : « le boulanger prépare quoi ? » et on peut dire « il les prépare »."
+  - question: "« Il téléphone à son oncle » : quelle est la fonction de « à son oncle » ?"
+    reponseAttendue: "COI : introduit par « à », remplaçable par « lui » (« Il lui téléphone »)."
+  - question: "Dans « Ce soir, les élèves chantent joyeusement dans la cour », quels sont les compléments circonstanciels ? Quels sont leur sens ?"
+    reponseAttendue: "« Ce soir » (temps), « joyeusement » (manière), « dans la cour » (lieu)."
+  - question: "Pourquoi « malade » est-il un attribut du sujet dans « Elle semble malade » ?"
+    reponseAttendue: "Le verbe « sembler » est attributif (on peut dire « elle est malade ») et « malade » dit comment est le sujet."
+vocabulaire:
+  - terme: "COD (complément d'objet direct)"
+    definition: "Complément du verbe construit sans préposition, qui répond à « quoi ? » ou « qui ? » après le verbe."
+  - terme: "COI (complément d'objet indirect)"
+    definition: "Complément du verbe relié par une préposition, le plus souvent « à » ou « de »."
+  - terme: "attribut du sujet"
+    definition: "Fonction d'un mot ou d'un groupe qui qualifie le sujet par l'intermédiaire d'un verbe attributif."
+  - terme: "complément circonstanciel"
+    definition: "Complément facultatif et déplaçable qui précise le lieu, le temps, la cause ou la manière."
+pourAllerPlusLoin: |
+  Un verbe peut avoir à la fois un COD et un complément introduit par « à » (« Il donne un livre à son ami »). Dans ce cas, le groupe « un livre » est COD et « à son ami » est COI : on applique simplement les deux tests, l'un après l'autre. Les
+  cas plus délicats ne sont pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

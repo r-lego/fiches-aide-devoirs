@@ -1,0 +1,88 @@
+id: francais/coherence-textuelle-6e
+titre: "Veiller à la cohérence d'un texte"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-coherence-textuelle
+prerequis: []
+voirAussi: [francais/explicite-implicite-liens-reprises-6e, francais/reviser-ameliorer-texte-6e]
+dureeLecture: 5
+enBref: >
+  Un texte cohérent se suit sans se perdre : on comprend toujours de qui ou de quoi on parle, les idées s'enchaînent
+  avec des liens clairs, et les temps des verbes restent logiques. En 6e, on apprend à repérer les ruptures de sens,
+  les répétitions maladroites et les changements de temps injustifiés.
+programme:
+  attendus:
+    - "Veiller à la cohérence textuelle dans ses écrits : reprises, connecteurs, temps verbaux."
+    - "Éviter les répétitions inutiles en reprenant un personnage ou un objet par un pronom ou un autre nom."
+    - "Utiliser des mots de liaison pour montrer l'enchaînement des idées."
+    - "Garder une cohérence des temps dans un récit."
+  horsProgramme:
+    - "La classification complète des connecteurs et des types de reprises : on emploie les mots utiles sans en faire la liste savante."
+    - "La concordance des temps complexe (subjonctif, conditionnel dans les subordonnées) : à ce niveau, on garde simplement un temps de base cohérent."
+comprendre: |
+  Un texte est **cohérent** quand le lecteur le comprend d'un bout à l'autre sans effort. Trois éléments y contribuent.
+  **Les reprises** : quand on parle d'un personnage plusieurs fois, on le désigne de façons variées pour éviter de répéter : « Tom », puis « il », puis « le garçon ». Il faut que le lecteur sache toujours qui est désigné :
+  si « il » peut désigner deux personnages, le texte devient confus.
+  **Les liens logiques (connecteurs)** : des petits mots qui montrent comment les phrases s'enchaînent : *d'abord, ensuite, puis, parce que, donc, mais, pourtant, enfin*. Sans eux, les phrases semblent posées côte à côte.
+  **Les temps des verbes** : dans un récit au passé, on choisit un temps de base (par exemple l'imparfait pour décrire, le passé composé ou le passé simple pour les actions) et on ne passe au présent que s'il y a une raison.
+  Changer de temps sans raison au milieu d'un récit désoriente le lecteur.
+  Pour l'adulte qui aide : la meilleure vérification est de **relire à voix haute**. L'oreille repère souvent un « il » qui ne sait plus qui il désigne, un saut d'idée ou un temps qui change.
+methode:
+  etapes:
+    - "Relire son texte en se demandant : de qui ou de quoi parle-t-on dans chaque phrase ?"
+    - "Vérifier chaque « il », « elle », « ils » : le lecteur sait-il à qui il renvoie ? Sinon, nommer le personnage."
+    - "Repérer les répétitions du même mot ou du même nom, et les remplacer par un pronom ou un autre nom."
+    - "Ajouter ou corriger les mots de liaison pour que l'ordre des idées soit clair."
+    - "Vérifier les temps : quel est le temps de base ? Un verbe change-t-il de temps sans raison ?"
+  redaction: null
+exemples:
+  - enonce: "Corriger le manque de cohérence des temps : « Hier, je marche dans la rue et je vois un chien. Il avait peur. »"
+    solution: "« Hier, je marchais dans la rue et j'ai vu un chien. Il avait peur. » Le texte est au passé : imparfait pour la situation, passé composé pour l'événement."
+    commentaire: "Le présent « marche », « vois » ne convient pas avec « Hier »."
+  - enonce: "Éviter les répétitions : « Léa a pris son vélo. Léa est partie. Léa a roulé jusqu'au parc. »"
+    solution: "« Léa a pris son vélo. Elle est partie et a roulé jusqu'au parc. » Ou « La fillette a roulé jusqu'au parc. »"
+    commentaire: "On remplace par un pronom ou par un autre nom (« la fillette »), mais en gardant un sens clair."
+  - enonce: "Clarifier une reprise : « Tom a prêté son vélo à Max. Il l'a cassé. » Que corriger ?"
+    solution: "On ne sait pas qui a cassé le vélo. On écrit : « Tom a prêté son vélo à Max. Max l'a cassé. »"
+    commentaire: "Le pronom « il » pouvait désigner Tom ou Max : on nomme le personnage."
+  - enonce: "Ajouter un lien logique : « Elle avait oublié sa clé. Elle a sonné chez la voisine. »"
+    solution: "« Elle avait oublié sa clé, alors elle a sonné chez la voisine. » Ou « donc ». Le lien montre la conséquence."
+contreExemples:
+  - enonce: "« Il pleuvait. Ce matin-là, nous partons en promenade. Nous avons pris nos bottes. »"
+    pourquoiFaux: "Le texte passe de l'imparfait au présent, puis au passé composé, sans raison. Il faut garder un temps de base : « Il pleuvait. Ce matin-là, nous sommes partis en promenade. Nous avions pris nos bottes. »"
+  - enonce: "« Tom parle à Max. Il rit. Il répond. Il se fâche. »"
+    pourquoiFaux: "On ne sait plus qui est désigné par chaque « il ». Le texte n'est pas faux grammaticalement, mais il est incohérent pour le lecteur."
+erreursFrequentes:
+  - erreur: "Mélanger les temps dans un récit (présent et passé)."
+    cause: "À l'oral, on mélange facilement ; à l'écrit, l'élève ne vérifie pas ses verbes."
+    commentAider: "Faire souligner tous les verbes en une couleur, puis lire à voix haute : « Est-ce que tout se passe au même moment ? »"
+  - erreur: "Répéter plusieurs fois le même nom, ou, à l'inverse, ne jamais nommer le personnage."
+    cause: "L'élève ne sait pas encore jongler entre le nom, le pronom et un autre groupe nominal."
+    commentAider: "Proposer un petit tableau avec le nom, le pronom et deux autres façons de désigner le personnage, à utiliser tour à tour."
+expliquer:
+  - "Comparer un texte cohérent à un fil : les phrases sont les perles, les liens logiques et les reprises sont le fil. Sans fil, les perles tombent."
+  - "Faire un jeu de piste : demander à l'élève de colorier en rouge tout ce qui désigne un même personnage, puis de vérifier qu'on sait toujours qui c'est."
+  - "Faire lire le texte à voix haute à quelqu'un d'autre, puis lui demander de redire l'histoire : s'il se trompe sur qui fait quoi, il y a un problème de reprises."
+  - "Proposer de réécrire la même histoire au présent, puis au passé : on voit quels verbes doivent changer ensemble."
+questions:
+  - question: "Qui est désigné par « il » dans cette phrase ?"
+    reponseAttendue: "Un seul personnage identifiable ; sinon, on remplace « il » par un nom."
+  - question: "Quel est le temps de base de ton récit ?"
+    reponseAttendue: "Un temps du passé (imparfait, passé composé ou passé simple) ou le présent, tenu de bout en bout sauf raison justifiée."
+  - question: "Quel mot de liaison peut relier ces deux phrases, et que montre-t-il ?"
+    reponseAttendue: "Par exemple « parce que » (cause), « donc » (conséquence), « mais » (opposition), « puis » (suite)."
+  - question: "Comment éviter de répéter trois fois le même nom ?"
+    reponseAttendue: "En utilisant un pronom (il, elle) ou un autre nom qui désigne le même personnage, tout en restant clair."
+vocabulaire:
+  - terme: "cohérence"
+    definition: "Qualité d'un texte dont les idées s'enchaînent clairement et où l'on comprend toujours de qui ou de quoi on parle."
+  - terme: "reprise"
+    definition: "Mot ou groupe de mots (nom, pronom) qui désigne de nouveau une personne ou une chose déjà évoquée."
+  - terme: "connecteur"
+    definition: "Petit mot ou groupe de mots qui relie des phrases ou des idées (d'abord, donc, mais…)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

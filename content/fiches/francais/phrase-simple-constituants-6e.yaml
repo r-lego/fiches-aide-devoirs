@@ -1,0 +1,94 @@
+id: francais/phrase-simple-constituants-6e
+titre: "La phrase simple : reconnaître ses constituants avec des manipulations"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-consolider-acquis
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-constituants-syntaxiques
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-manipulations-syntaxiques
+prerequis: []
+voirAussi: [francais/complements-du-verbe-6e, francais/complement-circonstanciel-6e]
+dureeLecture: 5
+enBref: >
+  Une phrase simple s'organise autour d'un verbe : un groupe sujet, un groupe verbal (le verbe et ses compléments) et,
+  parfois, un complément circonstanciel. Pour les reconnaître, on manipule la phrase : on supprime, on déplace, on
+  remplace, on pose une question.
+programme:
+  attendus:
+    - "Consolider les acquis des années précédentes sur des phrases de plus en plus longues."
+    - "Identifier les constituants de la phrase simple : groupe sujet, groupe verbal, compléments du verbe (COD, COI, attribut du sujet), compléments circonstanciels."
+    - "Utiliser les manipulations syntaxiques (suppression, déplacement, remplacement, encadrement, question) pour reconnaître les constituants."
+    - "Observer la construction du verbe (avec COD, avec COI, avec attribut, sans complément) pour aider à l'analyse."
+  horsProgramme:
+    - "Phrases complexes (plusieurs verbes conjugués) : voir la fiche sur les propositions."
+    - "Analyses très fines de cas ambigus ou de constructions rares."
+comprendre: |
+  Une phrase simple se construit autour d'**un seul verbe conjugué**. On la découpe en groupes appelés
+  **constituants**. Le **groupe sujet** dit de qui ou de quoi l'on parle ; le **groupe verbal** contient le verbe et
+  ses compléments (COD, COI, attribut du sujet) ; un **complément circonstanciel** facultatif précise le lieu, le temps,
+  la cause. Exemple : « Ce matin, / mes cousins / construisent une cabane / dans le jardin. »
+  Pour reconnaître chaque constituant, on **manipule** la phrase. On encadre le sujet avec « c'est… qui »
+  (« **Ce sont** mes cousins **qui** construisent… »). On remplace un groupe par un pronom (« mes cousins » → « ils »,
+  « une cabane » → « la »). On supprime ou déplace un groupe : s'il disparaît ou bouge sans problème, c'est un
+  circonstanciel. On pose les questions « qui ? », « quoi ? », « à qui ? », « de quoi ? ».
+  Ces manipulations remplacent les devinettes : elles permettent à l'élève de **justifier** son analyse.
+  La construction du verbe guide aussi : « construire » attend un COD, « parler » un COI, « être » un attribut.
+methode:
+  etapes:
+    - "Trouver le verbe conjugué et vérifier qu'il n'y en a qu'un."
+    - "Trouver le groupe sujet (« c'est… qui », remplacement par « il / elle / ils / elles »)."
+    - "Chercher les compléments du verbe : poser « qui ? / quoi ? » (COD), « à qui ? / de quoi ? » (COI), ou remplacer le verbe par « est » (attribut du sujet)."
+    - "Repérer les groupes qui se suppriment et se déplacent : ce sont des compléments circonstanciels (lieu, temps, cause)."
+    - "Vérifier chaque constituant avec une manipulation et formuler la justification à voix haute."
+  redaction: "« Dans « Ce matin, mes cousins construisent une cabane dans le jardin », le sujet est « mes cousins » (c'est… qui) ; « une cabane » est le COD (« ils la construisent ») ; « ce matin » et « dans le jardin » se déplacent et se suppriment : compléments circonstanciels. »"
+exemples:
+  - enonce: "Analyser « Le chat dort. »"
+    solution: "« Le chat » : groupe sujet. « dort » : groupe verbal (verbe seul)."
+    commentaire: "Phrase minimale : un sujet et un verbe, sans complément."
+  - enonce: "Analyser « Mon frère lit un livre. »"
+    solution: "Groupe sujet : « mon frère ». Groupe verbal : « lit un livre ». COD : « un livre » (« il le lit »)."
+  - enonce: "Analyser « Hier, mes amis ont gagné le match dans la cour. »"
+    solution: "Sujet : « mes amis ». Verbe : « ont gagné ». COD : « le match ». Compléments circonstanciels : « hier » (temps) et « dans la cour » (lieu)."
+    commentaire: "Les deux circonstanciels se suppriment et se déplacent."
+  - enonce: "Analyser « Cette tarte semble délicieuse. »"
+    solution: "Sujet : « cette tarte ». Verbe attributif : « semble ». Attribut du sujet : « délicieuse »."
+    commentaire: "« Semble » peut être remplacé par « est » : « délicieuse » est donc un attribut qui s'accorde avec « tarte »."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Mon frère lit un livre », « lit un livre » est le sujet. »"
+    pourquoiFaux: "Le sujet est « mon frère » (« c'est mon frère qui lit »). « Lit un livre » est le groupe verbal."
+  - enonce: "(Analyse fausse) « Dans « Il habite à Paris et il travaille à Lyon », il y a une seule phrase simple. »"
+    pourquoiFaux: "Il y a deux verbes conjugués, donc deux propositions : c'est une phrase complexe."
+erreursFrequentes:
+  - erreur: "Prendre le premier mot de la phrase pour le sujet."
+    cause: "Le sujet est souvent en tête, mais un circonstanciel peut être placé avant (« Hier, mon frère… »)."
+    commentAider: "Faire utiliser « c'est… qui » : « Hier, c'est mon frère qui lit »."
+  - erreur: "Analyser sans manipuler, à l'intuition."
+    cause: "L'élève veut aller vite et se fie à son « ressenti »."
+    commentAider: "Demander à chaque fois : « Quelle manipulation te le prouve ? » (suppression, déplacement, pronom)."
+expliquer:
+  - "Dessiner la phrase en briques de couleurs : une brique « sujet », une brique « verbe » et ses compléments, des briques « circonstanciel » détachables. Les manipulations permettent de vérifier quelles briques sont collées au verbe."
+  - "Utiliser les questions comme une enquête : « qui fait l'action ? » (sujet), « elle porte sur quoi ? » (COD), « où, quand, pourquoi ? » (circonstanciels)."
+  - "Faire réécrire une même phrase avec des pronoms (« Ils la construisent ») pour montrer la solidité de la découpe en groupes."
+questions:
+  - question: "Comment trouver le sujet de « Ce soir, ma sœur prépare le dîner » ?"
+    reponseAttendue: "« C'est ma sœur qui prépare » : le sujet est « ma sœur »."
+  - question: "Quel est le COD de « Les élèves rangent leurs affaires » ?"
+    reponseAttendue: "« Leurs affaires » : « les élèves rangent quoi ? leurs affaires » ; on peut dire « ils les rangent »."
+  - question: "Quels groupes peut-on supprimer dans « Hier, Lina a couru dans le parc » ?"
+    reponseAttendue: "« Hier » et « dans le parc » : ce sont des compléments circonstanciels."
+  - question: "Combien de verbes conjugués y a-t-il dans une phrase simple ?"
+    reponseAttendue: "Un seul."
+vocabulaire:
+  - terme: "groupe sujet"
+    definition: "Groupe de mots qui dit de qui ou de quoi l'on parle ; il commande l'accord du verbe."
+  - terme: "groupe verbal"
+    definition: "Le verbe et ses compléments (COD, COI, attribut du sujet)."
+  - terme: "manipulation syntaxique"
+    definition: "Essai sur la phrase (supprimer, déplacer, remplacer, encadrer, poser une question) pour reconnaître un constituant."
+pourAllerPlusLoin: |
+  Certaines phrases ont plusieurs compléments circonstanciels ou un sujet éloigné du verbe : même méthode, à répéter
+  sur des phrases de plus en plus longues.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

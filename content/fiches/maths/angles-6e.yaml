@@ -1,0 +1,89 @@
+id: maths/angles-6e
+titre: "Les angles : lexique, mesure au rapporteur, construction"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.angles
+prerequis: [maths/lexique-codage-figures-6e]
+voirAussi: [maths/bissectrice-6e, maths/triangles-angles-6e]
+dureeLecture: 5
+enBref: >
+  Un angle se mesure en degrés avec un rapporteur : droit 90°, plat 180°, plein 360°, nul 0°, aigu
+  entre 0° et 90°, obtus entre 90° et 180°. Deux angles supplémentaires ont une somme de 180°. On note un angle
+  avec trois points, le sommet au milieu.
+programme:
+  attendus:
+    - "Connaître le lexique des angles : droit, plat, plein, nul, aigu, obtus, opposés par le sommet, adjacents, supplémentaires, avec leurs notations."
+    - "Mesurer un angle au rapporteur."
+    - "Construire un angle de mesure donnée."
+  horsProgramme:
+    - "Les angles supérieurs à 180° (rentrants) ne sont pas à travailler au rapporteur ; on se limite à l'angle plein comme repère."
+    - "Les angles formés par une sécante et deux parallèles ne sont pas au programme de cette fiche."
+comprendre: |
+  Un angle est formé par deux demi-droites de même origine (le **sommet**). Son ouverture se mesure en **degrés** (°).
+  On le note avec trois lettres, le sommet au milieu : $\widehat{ABC}$ est l'angle de sommet B.
+  Repères : un angle **droit** mesure 90° (coin d'équerre), un angle **plat** 180° (une droite), un angle **plein**
+  360° (un tour complet), un angle **nul** 0°. Un angle **aigu** mesure entre 0° et 90°, un angle **obtus** entre 90° et 180°.
+  Deux angles sont **adjacents** s'ils ont le même sommet, un côté commun, et sont de part et d'autre de ce côté.
+  Deux angles sont **supplémentaires** si la somme de leurs mesures est 180°. Deux droites qui se coupent forment des
+  angles **opposés par le sommet** : ils sont égaux.
+  Pour **mesurer** : poser le centre du rapporteur sur le sommet, faire coïncider un côté avec le zéro d'une graduation,
+  lire l'autre côté sur la **même graduation** (à partir du zéro utilisé). Pour **construire** un angle de 50° : tracer
+  un côté, poser le rapporteur, repérer 50° sur la graduation partant du zéro de ce côté, marquer le point, tracer le second côté.
+methode:
+  etapes:
+    - "Poser le centre du rapporteur sur le sommet de l'angle."
+    - "Aligner un côté de l'angle avec la ligne de zéro du rapporteur (le côté doit passer par une graduation 0)."
+    - "Lire la mesure sur l'échelle qui part du zéro choisi (vérifier avec l'ordre de grandeur : aigu ou obtus ?)."
+    - "Pour construire : tracer un côté, placer le rapporteur, marquer un point à la mesure demandée, tracer le second côté depuis le sommet."
+    - "Coder la mesure sur la figure."
+  redaction: "« L'angle $\\widehat{ABC}$ mesure 35° : c'est un angle aigu. »"
+exemples:
+  - enonce: "Un angle $\\widehat{EFG}$ mesure 130°. Quelle est sa nature ?"
+    solution: "130° est compris entre 90° et 180° : c'est un angle obtus."
+  - enonce: "Quel est le supplémentaire d'un angle de 65° ?"
+    solution: "180° − 65° = 115°."
+  - enonce: "Deux droites sécantes forment un angle de 40°. Quelles sont les mesures des trois autres angles ?"
+    solution: "L'angle opposé par le sommet mesure aussi 40°. Les deux autres sont supplémentaires de 40° : 180° − 40° = 140° chacun."
+    commentaire: "On obtient 40° + 140° + 40° + 140° = 360° : un tour complet."
+  - enonce: "Construire un angle $\\widehat{AOB}$ de 50°."
+    solution: "On trace [OA), on place le centre du rapporteur en O avec [OA) sur la graduation 0, on marque le point B à 50° sur l'échelle qui part de 0, puis on trace [OB)."
+contreExemples:
+  - enonce: "« Cet angle ressemble à un angle droit, donc il mesure 90°. »"
+    pourquoiFaux: "Seul le codage (ou une mesure à l'équerre ou au rapporteur) permet d'affirmer qu'un angle est droit."
+  - enonce: "« Deux angles adjacents sont toujours supplémentaires. »"
+    pourquoiFaux: "Ils ne le sont que si leur somme est 180°. Deux angles adjacents de 30° et 50° ne sont pas supplémentaires."
+erreursFrequentes:
+  - erreur: "Lire la mauvaise graduation du rapporteur (130° au lieu de 50°)."
+    cause: "Il y a deux échelles, et l'élève prend celle qui ne part pas du zéro choisi."
+    commentAider: "Demander : « Cet angle est-il aigu ou obtus ? » Cela élimine l'une des deux lectures."
+  - erreur: "Ne pas placer le centre du rapporteur sur le sommet."
+    cause: "L'élève aligne le bord du rapporteur avec un côté, sans repérer le petit repère central."
+    commentAider: "Montrer le centre du rapporteur (petite croix ou trait) et vérifier qu'il est exactement sur le sommet."
+expliquer:
+  - "Utiliser une horloge : un tour complet = 360°, un quart de tour (de 12 h à 3 h) = 90° (angle droit), un demi-tour = 180° (angle plat)."
+  - "Faire ouvrir une porte ou un compas pour illustrer des angles aigus, droits, obtus."
+  - "Découper un angle dans du papier et le superposer à un autre pour comparer sans mesurer."
+questions:
+  - question: "Combien mesure un angle plat ? Un angle plein ?"
+    reponseAttendue: "180° ; 360°."
+  - question: "Un angle de 72° est-il aigu ou obtus ?"
+    reponseAttendue: "Aigu : il est inférieur à 90°."
+  - question: "Quel est le supplémentaire d'un angle de 100° ?"
+    reponseAttendue: "80°."
+  - question: "Deux droites sécantes forment un angle de 25°. Que mesure l'angle opposé par le sommet ?"
+    reponseAttendue: "25° : les angles opposés par le sommet sont égaux."
+vocabulaire:
+  - terme: "angle droit"
+    definition: "Angle de 90°, comme le coin d'une feuille."
+  - terme: "angles supplémentaires"
+    definition: "Deux angles dont la somme des mesures est 180°."
+  - terme: "angles opposés par le sommet"
+    definition: "Angles de même sommet formés par deux droites sécantes, de part et d'autre du sommet ; ils sont égaux."
+  - terme: "angles adjacents"
+    definition: "Angles de même sommet qui ont un côté commun et qui sont de part et d'autre de ce côté."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

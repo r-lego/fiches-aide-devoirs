@@ -1,0 +1,88 @@
+id: francais/ecrire-pour-apprendre-memoriser-5e
+titre: "Écrire pour réfléchir, apprendre et mémoriser : écrits de travail et idée principale"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.ecriture.ecrire-pour-reflechir-apprendre-memoriser
+prerequis: []
+voirAussi: [francais/lire-comprendre-interpreter-apprecier-5e, francais/memoriser-reemployer-mots-5e]
+dureeLecture: 5
+enBref: >
+  Écrire n'est pas seulement produire un texte à rendre : c'est aussi un outil pour réfléchir et retenir.
+  L'élève apprend à repérer l'idée principale d'un message, à choisir un support adapté (cahier, fiche,
+  schéma) et à produire des écrits de travail : listes, synthèses, brouillons d'oral.
+programme:
+  attendus:
+    - "Utiliser différents supports pour écrire, apprendre et mémoriser (cahier, fiches, cartes mentales, tableaux, outils numériques)."
+    - "Repérer l'idée principale d'un message écrit ou oral."
+    - "Produire des écrits de travail : listes, synthèses, brouillons d'oral, etc."
+  horsProgramme:
+    - "Une prise de notes rapide et complète d'un cours : on s'exerce progressivement, avec un adulte ou un modèle."
+    - "Exiger un résumé parfait : un écrit de travail est fait pour l'élève, il n'a pas à être beau."
+comprendre: |
+  On écrit pour communiquer, mais aussi pour **penser**. Une liste aide à organiser ses idées, un schéma à voir les liens
+  entre elles, une fiche à retenir l'essentiel, un brouillon à préparer un exposé. Ces textes sont des **écrits de travail** :
+  ils sont destinés à l'élève, ne sont pas notés pour leur orthographe, et doivent être utiles.
+  Le premier réflexe est de trouver l'**idée principale** d'un message, qu'il soit lu ou écouté : ce que l'auteur ou
+  la personne veut surtout dire. Pour la trouver, on se demande : de quoi parle-t-on ? Que dit-on de plus important à
+  ce sujet ? On peut la reconnaitre aux mots qui reviennent, au titre, à la phrase d'introduction ou de conclusion. Les
+  détails (exemples, chiffres, anecdotes) servent à illustrer cette idée.
+  Selon l'usage, on choisit un **support** : le cahier pour garder une trace, des fiches pour réviser, une carte mentale
+  pour relier les idées, un tableau pour comparer, une liste pour ne rien oublier, un document numérique pour
+  retravailler facilement. Le support n'est jamais obligatoire : on choisit le plus adapté pour soi.
+methode:
+  etapes:
+    - "Lire ou écouter le message en entier, sans noter."
+    - "Chercher l'idée principale : de quoi s'agit-il ? Quel est le point le plus important ?"
+    - "Choisir un support adapté (liste, fiche, schéma, tableau) selon l'usage."
+    - "Écrire l'essentiel avec ses propres mots, avec des mots-clés et des abréviations."
+    - "Relire pour vérifier que l'écrit permet de retrouver le contenu sans le texte d'origine."
+  redaction: "Modèle de fiche : le titre, l'idée principale en une phrase, trois mots-clés, un exemple, une question à se poser pour réviser."
+exemples:
+  - enonce: "Trouver l'idée principale : « Les hirondelles quittent la France à l'automne pour passer l'hiver en Afrique, où elles trouvent des insectes à manger. Elles reviennent au printemps. »"
+    solution: "Les hirondelles migrent vers l'Afrique en automne pour trouver de la nourriture, et reviennent au printemps."
+    commentaire: "L'idée principale répond à « de quoi parle-t-on ? » (la migration des hirondelles). Le détail « des insectes » en explique la raison."
+  - enonce: "Faire une liste de travail pour préparer un exposé sur les hirondelles."
+    solution: "Quelques mots-clés : migration, automne, Afrique, insectes, retour au printemps. Puis un ordre : pourquoi elles partent, où elles vont, quand elles reviennent."
+    commentaire: "Une liste de mots-clés suffit : elle sert de brouillon d'oral."
+  - enonce: "Choisir un support pour retenir les relations entre les personnages d'un roman."
+    solution: "Une carte mentale : le nom du personnage principal au centre, des flèches vers les autres avec la nature du lien (ami, ennemi, famille)."
+    commentaire: "Le schéma montre les relations que le texte linéaire cache."
+contreExemples:
+  - enonce: "« L'idée principale, c'est la première phrase du texte. »"
+    pourquoiFaux: "Parfois, la première phrase donne l'idée principale, mais pas toujours : elle peut être dans la conclusion, ou n'être écrite nulle part et se déduire. Il faut se demander de quoi on parle et ce qu'on en dit de plus important."
+  - enonce: "« Recopier le texte en entier, c'est faire une synthèse. »"
+    pourquoiFaux: "Une synthèse réduit le texte à l'essentiel avec ses propres mots. Recopier ne demande aucun tri, donc ne fait pas apprendre."
+erreursFrequentes:
+  - erreur: "Noter trop de détails et perdre l'idée principale."
+    cause: "L'élève ne sait pas encore trier l'essentiel du secondaire."
+    commentAider: "Faire raconter le message en une phrase avant de noter. Puis ne noter que ce qui sert cette phrase."
+  - erreur: "Écrire une fiche qu'on ne peut plus relire."
+    cause: "Les notes sont trop abrégées ou désorganisées."
+    commentAider: "Relire la fiche le lendemain : si on ne comprend plus, on ajoute des mots, des flèches ou un titre."
+expliquer:
+  - "Comparer l'idée principale au titre d'un article de journal : en quelques mots, il dit l'essentiel. L'élève trouve le titre de ce qu'il vient de lire."
+  - "Montrer plusieurs supports (liste, carte mentale, tableau) pour un même contenu et demander lequel l'aide le plus. Chaque élève a ses préférences."
+  - "Faire un test : l'élève écrit une fiche, puis la lit à voix haute le lendemain en cachant le texte d'origine. S'il retrouve l'essentiel, la fiche est bonne."
+questions:
+  - question: "De quoi parle ce message ? Que dit-il de plus important ?"
+    reponseAttendue: "Le sujet et l'idée principale en une phrase."
+  - question: "Quel support choisirais-tu pour retenir ce cours, et pourquoi ?"
+    reponseAttendue: "Un support justifié par l'usage (fiche pour réviser, schéma pour les liens, tableau pour comparer)."
+  - question: "Écris trois mots-clés de ce texte."
+    reponseAttendue: "Des mots importants du texte qui permettent de retrouver son contenu."
+  - question: "À quoi sert un brouillon d'oral ?"
+    reponseAttendue: "À organiser ses idées et ses mots-clés avant de parler, sans écrire le texte entier."
+vocabulaire:
+  - terme: "écrit de travail"
+    definition: "Écrit pour soi (liste, fiche, brouillon) qui sert à penser, apprendre ou préparer un autre écrit ou un oral."
+  - terme: "idée principale"
+    definition: "Ce qu'il y a de plus important à retenir dans un message écrit ou oral."
+  - terme: "carte mentale"
+    definition: "Schéma qui relie des idées autour d'un mot central."
+pourAllerPlusLoin: |
+  Des techniques de prise de notes plus élaborées existent (colonnes, abréviations). Elles ne sont pas exigées en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

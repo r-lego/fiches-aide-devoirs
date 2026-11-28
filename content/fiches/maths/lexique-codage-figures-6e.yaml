@@ -1,0 +1,85 @@
+id: maths/lexique-codage-figures-6e
+titre: "Lexique et codage des figures planes, axes de symétrie"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.automatismes-configurations-planes
+prerequis: []
+voirAussi: [maths/symetrie-axiale-6e, maths/triangles-angles-6e]
+dureeLecture: 4
+enBref: >
+  Sur une figure, des codes indiquent ce qu'on sait : un petit carré marque un angle droit, des
+  traits identiques marquent des longueurs égales, des arcs identiques des angles égaux. Il faut aussi
+  reconnaître carré, rectangle, triangle et savoir combien d'axes de symétrie a une figure.
+programme:
+  attendus:
+    - "Connaître le lexique et le codage de l'angle droit, de l'égalité de longueurs et de l'égalité d'angles."
+    - "Reconnaître un carré, un rectangle, un triangle."
+    - "Reconnaître si une figure possède un ou plusieurs axes de symétrie."
+    - "Coder des angles droits et des longueurs égales sur une figure."
+  horsProgramme:
+    - "Les démonstrations à partir du codage ne sont pas demandées : le codage sert d'abord à lire et à tracer."
+    - "La construction du symétrique d'une figure fait l'objet d'une autre fiche."
+comprendre: |
+  Une figure de géométrie « parle » grâce à son codage. Un petit **carré** dessiné dans un coin signale un angle droit.
+  Des **petits traits identiques** sur deux segments (un trait sur chacun, ou deux traits sur chacun…) indiquent
+  qu'ils ont la même longueur. Des **arcs de cercle identiques** dans deux angles indiquent qu'ils ont la même mesure.
+  Le codage donne une information sûre, alors qu'une mesure ou une impression visuelle peut tromper.
+  Reconnaître une figure : un **triangle** a trois côtés ; un **rectangle** a quatre angles droits (côtés opposés de
+  même longueur) ; un **carré** a quatre angles droits et quatre côtés de même longueur. Un carré est donc un
+  rectangle particulier.
+  Un **axe de symétrie** partage la figure en deux moitiés qui se superposent par pliage. Un rectangle (qui n'est pas
+  un carré) a 2 axes, un carré en a 4, un triangle équilatéral 3, un triangle isocèle (non équilatéral) 1, un triangle
+  quelconque aucun. Pour le vérifier, on peut plier un calque ou imaginer le pliage.
+methode:
+  etapes:
+    - "Lire le codage de la figure : angles droits, côtés égaux, angles égaux."
+    - "Pour nommer la figure, compter les côtés, puis repérer les angles droits et les côtés égaux."
+    - "Pour coder : marquer chaque angle droit par un petit carré, chaque groupe de côtés égaux par le même nombre de traits."
+    - "Pour chercher des axes de symétrie : plier un calque ou chercher les droites qui partagent la figure en deux moitiés qui se superposent."
+    - "Compter les axes trouvés (zéro, un ou plusieurs)."
+exemples:
+  - enonce: "Un quadrilatère a quatre angles droits codés et quatre côtés portant chacun un trait identique. Quelle est sa nature ?"
+    solution: "C'est un carré : quatre angles droits et quatre côtés de même longueur."
+  - enonce: "Un quadrilatère a quatre angles droits ; les côtés opposés portent des traits identiques (un trait sur la longueur, deux sur la largeur). Quelle est sa nature ?"
+    solution: "C'est un rectangle (et pas un carré : les côtés voisins n'ont pas la même longueur)."
+  - enonce: "Combien d'axes de symétrie ont un carré, un rectangle non carré et un triangle équilatéral ?"
+    solution: "Carré : 4 axes (les 2 diagonales et les 2 droites qui passent par les milieux de côtés opposés). Rectangle : 2 axes (les droites qui passent par les milieux des côtés opposés). Triangle équilatéral : 3 axes."
+    commentaire: "Les diagonales d'un rectangle (non carré) ne sont pas des axes de symétrie."
+  - enonce: "Un triangle ABC a deux côtés de même longueur [AB] et [AC]. Comment le coder ?"
+    solution: "On met le même nombre de traits sur [AB] et sur [AC]. Cette figure a un axe de symétrie : la droite qui passe par A et le milieu de [BC]."
+contreExemples:
+  - enonce: "« Un rectangle (non carré) a 4 axes de symétrie. »"
+    pourquoiFaux: "Il en a seulement 2. Plier un rectangle de 6 cm sur 4 cm suivant une diagonale ne fait pas se superposer les deux moitiés."
+  - enonce: "« Deux côtés qui ont l'air égaux sur le dessin sont égaux. »"
+    pourquoiFaux: "Seul le codage (ou une mesure faite à la règle) permet de l'affirmer : un dessin à main levée n'est pas à l'échelle."
+erreursFrequentes:
+  - erreur: "Coder des côtés égaux avec des traits différents (un trait sur l'un, deux sur l'autre)."
+    cause: "L'élève marque « qu'il y a quelque chose » sans comprendre que le nombre de traits sert de code commun."
+    commentAider: "Expliquer : même nombre de traits = même longueur ; un nouveau groupe de longueurs égales utilise un nouveau nombre de traits."
+  - erreur: "Dire qu'un carré n'est pas un rectangle."
+    cause: "Dans le langage courant, on distingue les deux formes."
+    commentAider: "Demander : « Un carré a-t-il quatre angles droits ? » Oui : il est donc aussi un rectangle, avec en plus quatre côtés égaux."
+expliquer:
+  - "Faire plier un rectangle de papier de toutes les façons possibles : l'élève voit que seules deux pliures superposent les moitiés."
+  - "Faire dessiner à main levée un rectangle, puis demander à un autre élève d'en comprendre les propriétés uniquement grâce au codage."
+  - "Comparer le codage à un code de la route : un symbole = une information que tout le monde lit de la même façon."
+questions:
+  - question: "Comment coder un angle droit ? Et deux côtés de même longueur ?"
+    reponseAttendue: "Angle droit : un petit carré dans l'angle. Côtés égaux : le même nombre de petits traits sur chacun."
+  - question: "Quelle différence entre un carré et un rectangle ?"
+    reponseAttendue: "Les deux ont quatre angles droits ; le carré a en plus quatre côtés de même longueur."
+  - question: "Combien d'axes de symétrie a un triangle quelconque ?"
+    reponseAttendue: "Aucun."
+  - question: "Combien d'axes de symétrie a un carré ?"
+    reponseAttendue: "4."
+vocabulaire:
+  - terme: "axe de symétrie"
+    definition: "Droite qui partage une figure en deux moitiés qui se superposent par pliage."
+  - terme: "codage"
+    definition: "Marques portées sur une figure pour indiquer des angles droits, des longueurs égales ou des angles égaux."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

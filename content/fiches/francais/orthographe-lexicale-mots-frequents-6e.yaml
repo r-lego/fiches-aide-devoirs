@@ -1,0 +1,85 @@
+id: francais/orthographe-lexicale-mots-frequents-6e
+titre: "Mémoriser l'orthographe des mots fréquents"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.memoriser-l-orthographe-des-mots
+prerequis: []
+voirAussi: [francais/formation-des-mots-6e]
+dureeLecture: 4
+enBref: >
+  Pour écrire correctement les mots fréquents sans aide, il faut les mémoriser : observer le mot, repérer la difficulté,
+  s'aider de la famille de mots, puis s'entraîner à l'écrire de mémoire. Un mot s'apprend en le regardant, en l'écrivant
+  et en le réutilisant.
+programme:
+  attendus:
+    - "Écrire correctement, en situation autonome, les mots fréquents (dictée, rédaction, exercices)."
+    - "Repérer la difficulté d'un mot (lettre muette, double consonne, accent, finale) et s'appuyer sur des mots de la même famille."
+    - "Utiliser des stratégies de mémorisation et s'auto-corriger (dictionnaire, carnet de mots)."
+  horsProgramme:
+    - "Orthographe de mots rares ou très spécialisés : on vise les mots fréquents."
+    - "Apprentissage de toutes les exceptions : on retient d'abord les plus courantes."
+comprendre: |
+  L'**orthographe lexicale** est l'orthographe des mots eux-mêmes (« ami », « souvent », « apprendre »), par opposition
+  à l'orthographe grammaticale (les accords). Les mots fréquents doivent finir par s'écrire **sans hésiter**, dans une
+  dictée comme dans une rédaction.
+  Plusieurs repères aident. La **famille de mots** : le « t » final de « chant » s'entend dans « chanter » ; le « d » de
+  « grand » dans « grande » ou « grandir ». Les **préfixes** et **suffixes** : « apprendre » commence par « ap- » comme
+  « apporter ». Les **règles régulières** : on écrit « m » devant « m », « b », « p » (« emmener », « tomber », « lampe »).
+  Les mots invariables fréquents (« souvent », « beaucoup », « toujours ») doivent être appris par cœur.
+  Pour mémoriser, il vaut mieux de **courtes séances répétées** qu'une longue : regarder le mot, le cacher, l'écrire,
+  vérifier, corriger. Les mots d'une dictée ratée forment un carnet personnel à relire.
+  L'adulte peut aider en faisant pointer la **difficulté** (« où est la lettre qu'on n'entend pas ? ») plutôt qu'en
+  faisant simplement recopier le mot.
+methode:
+  etapes:
+    - "Regarder le mot et repérer la difficulté (lettre muette, double consonne, accent…)."
+    - "Chercher un mot de la même famille qui explique la lettre (« chant » → « chanter »)."
+    - "Cacher le mot, l'écrire de mémoire, puis comparer avec le modèle et corriger."
+    - "Noter le mot dans un carnet personnel, avec sa difficulté soulignée, et le relire régulièrement."
+    - "Réemployer le mot dans une phrase à soi pour le fixer."
+  redaction: null
+exemples:
+  - enonce: "Comment retenir la lettre finale de « **grand** » ?"
+    solution: "En pensant au féminin « grande » ou au verbe « grandir » : on entend le « d »."
+    commentaire: "La famille de mots rend audible la lettre muette."
+  - enonce: "Comment retenir « **apprendre** », qui s'écrit avec deux « p » ?"
+    solution: "Par le préfixe « ap- » et le radical « prendre » : « ap- » + « prendre » ; on peut aussi le rapprocher de « apporter »."
+    commentaire: "Le doublement du « p » se retient grâce au préfixe, ce qui évite d'apprendre une lettre au hasard."
+  - enonce: "Comment apprendre l'orthographe de « **souvent** » ?"
+    solution: "C'est un mot invariable fréquent : on l'apprend tel quel, en le regardant, en l'écrivant de mémoire et en le réutilisant."
+contreExemples:
+  - enonce: "(Orthographe fausse) « un chan » pour désigner un chant."
+    pourquoiFaux: "Le mot s'écrit « chant », avec un « t » final qu'on retrouve dans « chanter » ; « chan » ne s'écrit pas ainsi."
+erreursFrequentes:
+  - erreur: "Écrire les mots comme on les entend (« bocou » pour « beaucoup »)."
+    cause: "L'élève ne connaît pas encore l'image du mot et se fie uniquement au son."
+    commentAider: "Faire regarder, cacher puis écrire le mot, et relire le carnet de mots chaque jour quelques minutes."
+  - erreur: "Recopier trois fois le mot sans y penser."
+    cause: "La copie passive ne demande pas de mémoriser."
+    commentAider: "Faire écrire le mot de mémoire, après l'avoir caché, puis vérifier."
+expliquer:
+  - "Proposer la technique « regarder, cacher, écrire, vérifier » : elle oblige à rappeler le mot de mémoire."
+  - "Faire inventer une astuce personnelle pour une difficulté (« il y a deux « p » à « apprendre », comme dans « apporter »)."
+  - "Établir un carnet de mots où l'on classe les mots par difficulté et que l'on relit de façon espacée sur plusieurs jours."
+questions:
+  - question: "Comment retrouver la lettre finale muette de « chant » ?"
+    reponseAttendue: "En pensant à un mot de la même famille, « chanter »."
+  - question: "Quelle est la difficulté de « apprendre » ?"
+    reponseAttendue: "Les deux « p » et le « -endre » final ; on s'aide de « prendre »."
+  - question: "Écris de mémoire « beaucoup » et « souvent »."
+    reponseAttendue: "« beaucoup » et « souvent » ; ce sont des mots invariables à apprendre par cœur."
+  - question: "Que faire des mots ratés dans une dictée ?"
+    reponseAttendue: "Les corriger, les noter dans un carnet avec la difficulté et les relire plusieurs jours de suite."
+vocabulaire:
+  - terme: "orthographe lexicale"
+    definition: "Orthographe propre à chaque mot (ses lettres), à distinguer des accords."
+  - terme: "famille de mots"
+    definition: "Mots qui ont le même radical et aident à retrouver une lettre muette."
+  - terme: "mot invariable"
+    definition: "Mot qui ne change pas de forme (« souvent », « beaucoup »)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

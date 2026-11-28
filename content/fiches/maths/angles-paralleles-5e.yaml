@@ -1,0 +1,86 @@
+id: maths/angles-paralleles-5e
+titre: "Parallélisme et angles : alternes-internes et correspondants"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.parallelisme-angles
+prerequis: [maths/automatismes-angles-5e, maths/droites-paralleles-6e]
+voirAussi: [maths/somme-angles-triangle-5e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Deux droites coupées par une sécante forment des angles alternes-internes et des angles correspondants. Si les
+  droites sont parallèles, ces angles sont égaux. Réciproquement, si ces angles sont égaux, les droites sont parallèles.
+programme:
+  attendus:
+    - "Reconnaître des angles alternes-internes et des angles correspondants sur une figure."
+    - "Savoir que, si deux droites sont parallèles, les angles alternes-internes (et les correspondants) sont égaux."
+    - "Savoir que, si les angles alternes-internes (ou correspondants) sont égaux, les droites sont parallèles."
+  horsProgramme:
+    - "Les angles alternes-externes et les notions de lycée : non cités dans l'item."
+    - "Démontrer ces propriétés avec les axiomes de la géométrie : hors niveau."
+comprendre: |
+  Deux droites (d₁) et (d₂) sont coupées par une troisième droite (s) appelée **sécante**. Cela forme huit angles.
+  Deux types sont à connaître.
+  Les **angles correspondants** sont placés « au même endroit » sur chaque droite, du même côté de la sécante : par
+  exemple, chacun est au-dessus de sa droite et à droite de la sécante.
+  Les **angles alternes-internes** sont entre les deux droites, de part et d'autre de la sécante : en forme de Z ou de N.
+  **Propriété** : si (d₁) et (d₂) sont parallèles, alors les angles alternes-internes sont égaux, et les angles
+  correspondants sont égaux.
+  **Réciproque** : si deux angles alternes-internes (ou correspondants) sont égaux, alors les droites sont parallèles.
+  C'est ce qui permet de **prouver** que deux droites sont parallèles à partir de mesures d'angles, ou de calculer un
+  angle quand on sait que deux droites sont parallèles.
+  Si les angles ne sont pas égaux, les droites ne sont pas parallèles.
+methode:
+  etapes:
+    - "Repérer la sécante et les deux droites concernées."
+    - "Repérer le type d'angles : en Z (alternes-internes) ou au même endroit des deux côtés (correspondants)."
+    - "Si l'on sait que les droites sont parallèles : écrire que les angles sont égaux et en déduire la mesure cherchée."
+    - "Si l'on veut montrer le parallélisme : comparer les mesures de deux angles alternes-internes ou correspondants ; si elles sont égales, conclure que les droites sont parallèles."
+    - "Conclure par une phrase qui cite la propriété utilisée."
+  redaction: "« Les droites (d₁) et (d₂) sont parallèles. Les angles $\\widehat{A}$ et $\\widehat{B}$ sont alternes-internes, donc égaux : $\\widehat{B} = 52°$. » Pour le parallélisme : « Les angles alternes-internes mesurent tous les deux 65°, donc (d₁) et (d₂) sont parallèles. »"
+exemples:
+  - enonce: "Les droites (d₁) et (d₂) sont parallèles et coupées par une sécante. Un angle de 52° est formé par (d₁) et la sécante. Quel est son angle alterne-interne par rapport à (d₂) ?"
+    solution: "Les droites sont parallèles, donc les angles alternes-internes sont égaux : l'angle cherché mesure 52°."
+  - enonce: "(d₁) et (d₂) sont coupées par une sécante. Deux angles alternes-internes mesurent 65° et 65°. Que peut-on dire de (d₁) et (d₂) ?"
+    solution: "Deux angles alternes-internes sont égaux, donc (d₁) et (d₂) sont parallèles."
+  - enonce: "(d₁) et (d₂) sont coupées par une sécante. Deux angles correspondants mesurent 70° et 110°. Les droites sont-elles parallèles ?"
+    solution: "Les angles correspondants sont différents ($70° \\neq 110°$), donc (d₁) et (d₂) ne sont pas parallèles."
+  - enonce: "(d₁) et (d₂) sont parallèles. Un angle de 52° est formé par (d₁) et la sécante. Quelle est la mesure de l'angle adjacent à ce correspondant, formé par (d₂) et la sécante, de l'autre côté de (d₂) ?"
+    solution: "Le correspondant mesure 52°. Ces deux angles forment un angle plat ; l'angle adjacent est donc supplémentaire : $180° - 52° = 128°$."
+contreExemples:
+  - enonce: "« Les droites sont sécantes, donc les angles alternes-internes sont égaux. »"
+    pourquoiFaux: "L'égalité des angles alternes-internes n'a lieu que si les deux droites coupées par la sécante sont parallèles. En général, les deux angles sont différents."
+  - enonce: "« Des angles correspondants mesurent 70° et 110°, donc (d₁) // (d₂) car la somme fait 180°. »"
+    pourquoiFaux: "Le critère est l'égalité des angles correspondants ou alternes-internes, pas une somme de 180°. Ici 70° ≠ 110° donc les droites ne sont pas parallèles."
+erreursFrequentes:
+  - erreur: "Confondre alternes-internes et correspondants, ou ne pas repérer la sécante."
+    cause: "Le vocabulaire est nouveau et l'élève ne repère pas les « Z » et les « F » dans la figure."
+    commentAider: "Faire repasser en couleur la sécante, puis tracer les Z et les F à la règle sur la figure."
+  - erreur: "Appliquer la propriété sans savoir que les droites sont parallèles."
+    cause: "L'élève lit « angles égaux » sans vérifier la condition de départ."
+    commentAider: "Demander : « comment sais-tu que les droites sont parallèles ? » avant d'écrire l'égalité."
+expliquer:
+  - "Dessiner deux droites parallèles sur une feuille, tracer une sécante, puis découper un des angles et le déplacer par glissement le long de la sécante : il se superpose exactement à son correspondant."
+  - "Utiliser les lettres Z et F : les angles alternes-internes sont dans un Z (ou un N), les correspondants dans un F."
+  - "Prendre l'exemple de deux rails parallèles croisés par une route : les angles sont les mêmes à chaque croisement."
+questions:
+  - question: "Deux droites parallèles sont coupées par une sécante. Un angle mesure 40°. Que mesure son alterne-interne ?"
+    reponseAttendue: "40°."
+  - question: "Deux angles correspondants mesurent 80° et 80°. Que peut-on conclure ?"
+    reponseAttendue: "Les angles correspondants sont égaux, donc les deux droites sont parallèles."
+  - question: "Deux angles alternes-internes mesurent 60° et 75°. Les droites sont-elles parallèles ?"
+    reponseAttendue: "Non : les angles sont différents."
+  - question: "Comment reconnaît-on deux angles alternes-internes ?"
+    reponseAttendue: "Ils sont entre les deux droites, de part et d'autre de la sécante, en forme de Z."
+vocabulaire:
+  - terme: "sécante"
+    definition: "Droite qui coupe deux autres droites."
+  - terme: "angles alternes-internes"
+    definition: "Angles situés entre les deux droites et de part et d'autre de la sécante."
+  - terme: "angles correspondants"
+    definition: "Angles situés du même côté de la sécante, chacun au même endroit par rapport à sa droite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

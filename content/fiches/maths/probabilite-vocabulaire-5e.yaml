@@ -1,0 +1,95 @@
+id: maths/probabilite-vocabulaire-5e
+titre: "Hasard : expérience aléatoire, issue, évènement"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.hasard-problemes-simples
+  - college-c4-2026.maths.5e.donnees-probabilites.probabilite-vocabulaire
+prerequis: []
+voirAussi: [maths/equiprobabilite-echelle-5e, maths/experience-aleatoire-repetee-5e]
+dureeLecture: 4
+enBref: >
+  Une expérience est aléatoire quand on connait tous les résultats possibles (les issues) mais pas celui qui va
+  arriver. Un évènement est un ensemble d'issues. Il peut être certain, impossible, ou seulement possible.
+  Le hasard n'a pas de mémoire.
+programme:
+  attendus:
+    - "Reconnaitre une expérience aléatoire et en lister les issues (lancer de dé ou de pièce, tirage dans une urne)."
+    - "Utiliser à bon escient les mots expérience aléatoire, issue, évènement, ainsi que certain, impossible, possible."
+    - "Aborder des questions de hasard à partir de problèmes simples (comparer des chances, dire ce qui est plus ou moins probable)."
+  horsProgramme:
+    - "Les expériences à deux épreuves (deux lancers successifs), les arbres et les tableaux à double entrée : niveaux suivants."
+    - "Le calcul de la probabilité d'un évènement contraire ou de la réunion d'évènements : ce n'est pas demandé ici."
+comprendre: |
+  Lancer un dé, tirer une boule dans un sac, tourner une roue : ce sont des **expériences aléatoires**. On les reconnait
+  à deux traits : on sait d'avance quels résultats sont possibles, mais on ne peut pas prévoir lequel arrivera.
+  Chaque résultat possible s'appelle une **issue** : pour un dé à six faces, les issues sont 1, 2, 3, 4, 5 et 6.
+  Un **évènement** est un ensemble d'issues qui ont quelque chose en commun. « Obtenir un nombre pair » est un
+  évènement formé des issues 2, 4 et 6. Il se réalise si le dé donne l'une d'elles.
+  Un évènement est **certain** s'il se réalise à tous les coups (« obtenir un nombre inférieur à 7 » avec ce dé),
+  **impossible** s'il ne se réalise jamais (« obtenir 7 »), et simplement **possible** sinon. Entre l'impossible et
+  le certain, on peut dire qu'un évènement est « plus probable » ou « moins probable » qu'un autre, sans calcul pour
+  l'instant : dans un sac de 9 boules rouges et 1 verte, tirer une rouge est plus probable que tirer la verte.
+  Un point essentiel : le hasard n'a pas de mémoire. Si une pièce équilibrée vient de donner trois fois « pile », la
+  chance d'avoir « pile » au lancer suivant reste la même.
+methode:
+  etapes:
+    - "Identifier l'expérience et vérifier qu'on ne peut pas prévoir son résultat."
+    - "Lister toutes les issues possibles, sans en oublier."
+    - "Pour un évènement donné, repérer les issues qui le réalisent."
+    - "Conclure : l'évènement est certain, impossible, ou possible ; le comparer à un autre si la question le demande."
+  redaction: "Sur la copie : « L'expérience est le lancer d'un dé. Les issues sont 1, 2, 3, 4, 5, 6. L'évènement « obtenir un nombre pair » est réalisé par les issues 2, 4 et 6. »"
+exemples:
+  - enonce: "On lance une pièce de monnaie. Quelles sont les issues ? L'évènement « obtenir pile ou face » est-il certain, impossible ou possible ?"
+    solution: "Les issues sont « pile » et « face ». L'évènement « obtenir pile ou face » est certain, car il se réalise quel que soit le résultat."
+    commentaire: "On suppose que la pièce ne tombe pas sur la tranche."
+  - enonce: "On lance un dé à six faces. Citer les issues qui réalisent l'évènement « obtenir un multiple de 3 ». L'évènement « obtenir 8 » est-il possible ?"
+    solution: "Les issues 3 et 6 réalisent « obtenir un multiple de 3 ». « Obtenir 8 » est impossible : il n'y a pas de face 8."
+    commentaire: "Un évènement peut être réalisé par plusieurs issues."
+  - enonce: "Un sac contient 5 boules rouges, 3 boules bleues et 1 boule verte. On tire une boule au hasard. Quelle couleur est la plus probable ? Le tirage d'une boule jaune est-il possible ?"
+    solution: "Il y a plus de boules rouges que de bleues ou de vertes : tirer une rouge est le plus probable. Le tirage d'une jaune est impossible, car il n'y a pas de boule jaune."
+    commentaire: "Ici, on ne calcule pas encore de probabilité : on compare seulement les nombres de boules."
+contreExemples:
+  - enonce: "On a obtenu « pile » trois fois de suite, donc au quatrième lancer « face » est plus probable. (faux)"
+    pourquoiFaux: "Le hasard n'a pas de mémoire : les lancers précédents n'influencent pas le suivant. Pour une pièce équilibrée, « pile » et « face » restent aussi probables l'un que l'autre."
+  - enonce: "Dans un sac de 9 boules rouges et 1 verte, on tire une boule rouge : donc le sac ne contient pas de boule verte. (faux)"
+    pourquoiFaux: "Un évènement possible n'est pas certain : même s'il y a peu de chances de tirer la verte, elle peut sortir. Un seul tirage ne dit rien sur le contenu exact du sac."
+erreursFrequentes:
+  - erreur: "Penser qu'un évènement « possible » est un évènement qui arrivera."
+    cause: "Dans le langage courant, « possible » est parfois utilisé comme « probable ». En mathématiques, « possible » veut seulement dire « ni impossible ni certain »."
+    commentAider: "Reprendre : « Peut-il arriver ? Est-ce sûr qu'il arrive ? » Classer des phrases en trois colonnes : impossible, possible, certain."
+  - erreur: "Oublier des issues en listant, ou confondre l'issue et l'évènement."
+    cause: "L'élève ne s'organise pas (par exemple, il oublie les boules d'une couleur) ou pense que l'évènement « pair » est une issue."
+    commentAider: "Faire écrire la liste des issues entre accolades dans l'ordre, puis demander « parmi elles, lesquelles réalisent l'évènement ? »"
+expliquer:
+  - "Faire une expérience matérielle : un sac opaque avec des jetons de deux couleurs. Avant chaque tirage, demander : « Peux-tu prévoir la couleur ? Que peux-tu dire sur les couleurs possibles ? »"
+  - "Utiliser des phrases-types classées par l'élève : « Demain, il fera nuit à minuit » (certain), « Je lance un dé et j'obtiens 9 » (impossible), « Je lance un dé et j'obtiens 4 » (possible)."
+  - "Pour montrer que le hasard n'a pas de mémoire, lancer une pièce 10 fois et noter les séries. Une série de « pile » consécutifs arrive parfois ; cela n'oblige pas le lancer suivant à donner « face »."
+questions:
+  - question: "Quelles sont les issues quand on tourne une roue partagée en 4 secteurs égaux colorés en rouge, bleu, vert, jaune ?"
+    reponseAttendue: "Rouge, bleu, vert et jaune (quatre issues)."
+  - question: "On lance un dé. « Obtenir un nombre inférieur à 7 » est-il certain, impossible ou possible ?"
+    reponseAttendue: "Certain : toutes les faces (1 à 6) sont inférieures à 7."
+  - question: "On tire une carte dans un jeu de cartes. « Obtenir un cœur » est-il certain, impossible ou possible ?"
+    reponseAttendue: "Possible : il y a des cœurs dans le jeu, mais d'autres cartes peuvent sortir."
+  - question: "Un dé a donné 6 deux fois de suite. Le prochain lancer a-t-il moins de chances de donner 6 ?"
+    reponseAttendue: "Non : le dé n'a pas de mémoire, les chances restent les mêmes."
+vocabulaire:
+  - terme: "expérience aléatoire"
+    definition: "Une expérience dont on connait tous les résultats possibles, sans pouvoir prévoir lequel arrivera."
+  - terme: "issue"
+    definition: "Un résultat possible d'une expérience aléatoire (par exemple « 3 » avec un dé)."
+  - terme: "évènement"
+    definition: "Un ensemble d'issues, comme « obtenir un nombre pair » (issues 2, 4 et 6)."
+  - terme: "évènement certain / impossible"
+    definition: "Un évènement qui se réalise toujours / qui ne se réalise jamais."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement hasard-problemes-simples (strictement verifie) : l'item (aborder le hasard a partir de problemes simples) est couvert dans le coeur : attendus, exemple 3 (comparer les chances de couleurs), contre-exemples sur l'absence de memoire, questions. Rattachement probabilite-vocabulaire couvert (experience aleatoire, issue, evenement)."
+      - "Exemples et questions verifies ; aucune notion de horsProgramme exigee par un item rattache."
+      - "Mineur : contre-exemple 2 (sac 9 rouges + 1 verte) : la formulation du pourquoiFaux est un peu confuse (le point cle est qu'un tirage ne renseigne pas sur le contenu du sac) mais correcte."
+  majLe: 2026-11-28

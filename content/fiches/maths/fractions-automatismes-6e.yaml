@@ -1,0 +1,81 @@
+id: maths/fractions-automatismes-6e
+titre: "Automatismes : reconnaître et calculer avec des fractions simples"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.automatismes-fractions
+prerequis: [maths/automatismes-decimaux-6e]
+voirAussi: [maths/fractions-sens-quotient-6e, maths/fractions-operateur-6e, maths/fractions-operations-6e]
+dureeLecture: 4
+enBref: >
+  Quelques résultats sur les demis et les quarts doivent être sus sans calcul : 1/2 + 1/2 = 1,
+  1 − 1/4 = 3/4, 1/4 = 0,25, 3/4 = 0,75… On doit aussi reconnaître une fraction sur un dessin
+  et savoir calculer une fraction d'une quantité simple, comme 2/3 de 12.
+programme:
+  attendus:
+    - "Reconnaître une fraction sur des représentations variées (figure partagée en parts égales, demi-droite graduée, bande, disque)."
+    - "Connaître les relations entre 1/4, 1/2, 3/4 et 1 et compléter des égalités à trous (1/2 + 1/2 = … ; 1 − 1/4 = … ; 3/4 − 1/4 = …)."
+    - "Passer de l'écriture fractionnaire à l'écriture décimale et inversement pour 1/4, 1/2, 3/4, 3/2, 4/2, 5/2."
+    - "Réactiver les tables de multiplication, les diviseurs et les multiples, en vue du calcul sur les fractions."
+    - "Calculer une fraction d'une quantité simple (2/3 de 12 œufs, 3/4 de 10 m)."
+  horsProgramme: []
+comprendre: |
+  Ces automatismes s'appuient sur l'image des parts égales. Une fraction $\frac{a}{b}$ représente $a$ parts quand l'unité est partagée en $b$ parts de même taille. Reconnaître une fraction sur un dessin, c'est donc vérifier que les parts sont bien égales, puis compter les parts colorées et les parts de l'unité.
+  Les demis et les quarts sont les fractions les plus courantes. Il faut connaître leurs liens sans calcul : deux demis font un entier, deux quarts font un demi, quatre quarts font un entier, trois quarts valent un entier moins un quart.
+  Leurs écritures à virgule sont à connaître aussi : $\frac{1}{2} = 0{,}5$, $\frac{1}{4} = 0{,}25$, $\frac{3}{4} = 0{,}75$, $\frac{3}{2} = 1{,}5$, $\frac{4}{2} = 2$, $\frac{5}{2} = 2{,}5$.
+  Enfin, calculer une fraction d'une quantité revient à partager puis à prendre : les $\frac{2}{3}$ de 12 œufs, c'est 12 ÷ 3 = 4 œufs par tiers, puis 2 × 4 = 8 œufs. Les tables de multiplication servent à repérer les diviseurs et les multiples.
+methode:
+  etapes:
+    - "Pour reconnaître une fraction : vérifier que les parts sont égales, compter les parts de l'unité (dénominateur) puis les parts prises (numérateur)."
+    - "Pour une égalité à trous avec des quarts : tout exprimer en quarts (1/2 = 2/4 ; 1 = 4/4), puis calculer sur les numérateurs."
+    - "Pour passer à l'écriture à virgule : se souvenir de 1/2 = 0,5 et 1/4 = 0,25, puis ajouter ou multiplier (3/4 = 3 × 0,25 = 0,75)."
+    - "Pour une fraction d'une quantité : diviser la quantité par le dénominateur, puis multiplier par le numérateur."
+  redaction: null
+exemples:
+  - enonce: "Compléter : $\\frac{1}{2} + \\frac{1}{4} = \\dots$ ; $1 - \\frac{1}{4} = \\dots$ ; $\\frac{3}{4} - \\frac{1}{4} = \\dots$ ; $\\frac{3}{4} + \\frac{1}{4} = \\dots$."
+    solution: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$ ; $1 - \\frac{1}{4} = \\frac{3}{4}$ ; $\\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$ ; $\\frac{3}{4} + \\frac{1}{4} = 1$."
+    commentaire: "Pour la première, on pense $\\frac{1}{2} = \\frac{2}{4}$."
+  - enonce: "Écrire à virgule : $\\frac{3}{4}$ ; $\\frac{5}{2}$ ; $\\frac{4}{2}$. Puis écrire 0,25 en fraction."
+    solution: "$\\frac{3}{4} = 0{,}75$ ; $\\frac{5}{2} = 2{,}5$ ; $\\frac{4}{2} = 2$ ; $0{,}25 = \\frac{1}{4}$."
+  - enonce: "Un disque est partagé en 8 parts égales dont 3 sont colorées. Quelle fraction est colorée ?"
+    solution: "$\\frac{3}{8}$ du disque est coloré."
+    commentaire: "Si les 8 parts n'étaient pas égales, on ne pourrait pas écrire cette fraction."
+  - enonce: "Calculer $\\frac{2}{3}$ de 12 œufs, puis $\\frac{3}{4}$ de 10 m."
+    solution: "$12 \\div 3 = 4$ puis $2 \\times 4 = 8$ œufs. $10 \\div 4 = 2{,}5$ puis $3 \\times 2{,}5 = 7{,}5$ m."
+contreExemples:
+  - enonce: "Une bande rectangulaire est coupée en 4 parts de tailles différentes ; l'une d'elles est colorée. On en déduit qu'elle représente $\\frac{1}{4}$ de la bande."
+    pourquoiFaux: "Les parts ne sont pas égales : $\\frac{1}{4}$ suppose un partage en 4 parts de même taille."
+  - enonce: "$\\frac{1}{4} = 0{,}4$"
+    pourquoiFaux: "0,4 est égal à $\\frac{4}{10}$ (presque une moitié). Un quart vaut 0,25 (la moitié de 0,5)."
+erreursFrequentes:
+  - erreur: "Écrire $\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{6}$."
+    cause: "L'élève additionne numérateurs et dénominateurs : il oublie que les parts doivent être de même taille."
+    commentAider: "Montrer sur un dessin : une moitié de gâteau et un quart de gâteau ; demander : « Combien de quarts fait la moitié ? »"
+  - erreur: "Confondre $\\frac{3}{4}$ et 0,34, ou $\\frac{1}{2}$ et 0,2."
+    cause: "L'élève recopie les chiffres de chaque côté du trait de fraction pour construire l'écriture à virgule."
+    commentAider: "Rapprocher de la monnaie : un quart d'euro, c'est 25 centimes, donc 0,25 €. Trois quarts font 75 centimes."
+expliquer:
+  - "Utiliser des pièces ou de la monnaie : 1/2 euro = 50 centimes, 1/4 d'euro = 25 centimes, 3/4 d'euro = 75 centimes. Cette image aide à retenir 0,5 ; 0,25 ; 0,75."
+  - "Dessiner une horloge : un quart d'heure = 15 minutes, une demi-heure = 30 minutes, trois quarts d'heure = 45 minutes. Les égalités « à trous » se lisent alors comme des durées."
+  - "S'entraîner régulièrement à l'oral, quelques minutes : « 1/2 plus 1/4 ? 1 moins 1/2 ? ». C'est la répétition qui rend le calcul automatique."
+questions:
+  - question: "Combien font 1/4 + 1/4 ? Et 1/2 + 1/2 ?"
+    reponseAttendue: "1/4 + 1/4 = 1/2 ; 1/2 + 1/2 = 1."
+  - question: "Écrire 3/2 à virgule."
+    reponseAttendue: "1,5."
+  - question: "Écrire 0,75 en fraction."
+    reponseAttendue: "3/4."
+  - question: "Calculer 3/4 de 12."
+    reponseAttendue: "9 (12 ÷ 4 = 3, puis 3 × 3 = 9)."
+  - question: "Pourquoi peut-on dire que 4/2 vaut 2 ?"
+    reponseAttendue: "Parce que 4 demis, c'est 4 moitiés, soit 2 unités."
+vocabulaire:
+  - terme: "numérateur, dénominateur"
+    definition: "Le numérateur (en haut) compte les parts prises ; le dénominateur (en bas) indique en combien de parts égales l'unité est partagée."
+  - terme: "multiple, diviseur"
+    definition: "24 est un multiple de 6 (6 × 4 = 24) ; 6 est un diviseur de 24."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

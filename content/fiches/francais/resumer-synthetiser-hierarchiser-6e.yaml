@@ -1,0 +1,88 @@
+id: francais/resumer-synthetiser-hierarchiser-6e
+titre: "Résumer, synthétiser et hiérarchiser des idées"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-resumer-synthetiser
+  - college-c3-2025.francais.6e.ecriture.ecrire-situations-resumer-synthetiser
+  - college-c3-2025.francais.6e.ecriture.ecrire-hierarchiser-idees
+prerequis: []
+voirAussi: [francais/comprendre-sens-global-inferences-6e, francais/apprendre-sa-lecon-trace-ecrite-6e]
+dureeLecture: 5
+enBref: >
+  Résumer, c'est dire l'essentiel d'un texte en moins de mots, avec ses propres mots. Synthétiser, c'est
+  rassembler les idées de plusieurs textes ou documents. Dans les deux cas, il faut d'abord trier : repérer
+  les idées principales et les distinguer des détails, puis les mettre dans un ordre logique.
+programme:
+  attendus:
+    - "Écrire pour résumer ou synthétiser un texte ou plusieurs documents."
+    - "Découvrir et expérimenter des situations variées de résumé et de synthèse."
+    - "Hiérarchiser des idées : distinguer l'essentiel du secondaire."
+  horsProgramme:
+    - "La synthèse de nombreux documents, avec plan détaillé : en 6e on s'exerce sur de courts textes ou documents, avec l'aide du professeur."
+    - "Un résumé « au mot près » comptant précisément les mots : on vise la brièveté, pas un nombre exact imposé."
+comprendre: |
+  **Résumer**, c'est raconter ou expliquer l'essentiel d'un texte plus court que l'original, avec ses propres mots. On garde ce qui est indispensable pour comprendre
+  (qui, quoi, pourquoi, comment) et on enlève les détails, les exemples, les décors. Un résumé ne reprend pas de phrases entières du texte et ne donne pas son avis.
+  **Synthétiser**, c'est rassembler les informations de plusieurs textes ou documents sur un même sujet en un seul texte organisé. On compare, on regroupe ce qui va ensemble, on évite les répétitions.
+  Pour résumer ou synthétiser, il faut **hiérarchiser** les idées : repérer l'**idée principale** (celle sans laquelle on ne comprend plus) et les **idées secondaires** (qui l'illustrent ou la précisent).
+  On peut barrer, au crayon, ce qu'on pourrait enlever sans perdre le sens.
+  Un conseil utile : rédiger d'abord une phrase par idée principale, puis relier ces phrases avec des mots de liaison (d'abord, puis, mais, finalement). On vérifie ensuite que le résumé
+  est plus court que l'original et qu'il est compréhensible par quelqu'un qui n'a pas lu le texte.
+methode:
+  etapes:
+    - "Lire le texte en entier et dire de quoi il parle en une phrase."
+    - "Repérer les idées importantes (par paragraphe : une phrase-clé) et barrer les détails, exemples et répétitions."
+    - "Classer les idées : l'essentiel, puis le secondaire seulement si la place le permet."
+    - "Rédiger avec ses propres mots, phrase par phrase, dans l'ordre du texte, en reliant les idées avec des mots de liaison."
+    - "Relire : est-ce plus court ? Est-ce clair pour quelqu'un qui n'a pas lu le texte ? Y a-t-il des phrases recopiées ou un avis personnel à enlever ?"
+  redaction: "Modèle de début : « Ce texte explique que … . D'abord, … . Ensuite, … . Enfin, … . »"
+exemples:
+  - enonce: "Texte : « Ce matin-là, Nina se leva tôt, prit son sac et partit sans prévenir personne vers la gare. Elle voulait voir la mer, qu'elle n'avait jamais vue. Le train était vide. Quand elle arriva, il pleuvait, mais elle resta longtemps sur la plage. » Résumer en une phrase."
+    solution: "Nina part seule en train pour voir la mer pour la première fois et reste sur la plage malgré la pluie."
+    commentaire: "On garde qui, ce qu'elle fait, pourquoi. On enlève le sac, le train vide, l'heure."
+  - enonce: "Hiérarchiser les idées : (1) Le chat est un animal domestique. (2) Il chasse les souris. (3) Le mien s'appelle Plume. (4) Il dort beaucoup. Quelle est l'idée principale, quelle(s) idée(s) secondaire(s) ?"
+    solution: "Idée principale : le chat est un animal domestique. Les idées (2) et (4) précisent ses habitudes (secondaires). L'idée (3) est un détail personnel qu'on ne garde pas dans un résumé."
+  - enonce: "Synthétiser deux textes : l'un dit que les abeilles font du miel ; l'autre qu'elles aident les fleurs à se reproduire. Écrire une phrase de synthèse."
+    solution: "Les abeilles sont utiles : elles font du miel et elles aident les fleurs à se reproduire."
+    commentaire: "On regroupe les deux informations dans une seule phrase, sans répéter ce que chaque texte dit mot pour mot."
+contreExemples:
+  - enonce: "Résumé de l'histoire de Nina : « Nina se leva tôt, prit son sac et partit sans prévenir personne vers la gare, parce qu'elle voulait voir la mer. »"
+    pourquoiFaux: "La phrase recopie presque le texte et ne dit pas la fin de l'histoire (elle reste sur la plage). Un résumé doit être en mots personnels et couvrir tout l'essentiel."
+  - enonce: "Résumé : « Je pense que Nina a eu raison de partir, c'est courageux. »"
+    pourquoiFaux: "C'est un avis, pas un résumé. Un résumé dit ce que dit le texte, sans jugement personnel."
+erreursFrequentes:
+  - erreur: "Recopier des phrases du texte en les raccourcissant."
+    cause: "L'élève a peur de se tromper en changeant les mots ; le copier-coller est plus rassurant."
+    commentAider: "Demander de fermer le texte et de raconter à l'oral ce qu'il a retenu, puis d'écrire ce qu'il vient de dire."
+  - erreur: "Ne pas savoir quoi enlever : tout paraît important."
+    cause: "L'élève n'a pas encore l'habitude de trier les idées."
+    commentAider: "Proposer de barrer les phrases une à une : « Si je l'enlève, est-ce que je comprends encore ? ». Si oui, c'est un détail."
+expliquer:
+  - "Comparer un résumé à une valise : on ne peut pas tout emporter, il faut choisir l'indispensable. Les détails sont les objets qu'on laisse à la maison."
+  - "Demander à l'élève de raconter un film à un ami en une minute, puis en vingt secondes. À chaque réduction, il choisit ce qu'il garde."
+  - "Pour la synthèse, écrire chaque idée sur un petit papier et les regrouper en tas : ce qui va ensemble forme un paragraphe."
+  - "Faire résumer un texte en une phrase, puis en trois mots-clés : cela entraîne à repérer l'essentiel."
+questions:
+  - question: "Quelle est l'idée principale de ce texte ?"
+    reponseAttendue: "Une phrase qui dit ce sans quoi on ne comprend plus le texte, avec les mots de l'élève."
+  - question: "Quels détails peut-on supprimer sans changer le sens ?"
+    reponseAttendue: "Des exemples, des descriptions, des précisions qui ne changent pas l'idée principale."
+  - question: "Pourquoi un résumé ne doit-il pas contenir son avis ?"
+    reponseAttendue: "Parce qu'il rend compte du texte, pas de ce que pense celui qui résume."
+  - question: "Comment fais-tu pour rassembler deux textes sur un même sujet ?"
+    reponseAttendue: "Je repère les informations communes et différentes, je les regroupe, puis je les écris en un seul texte sans répétitions."
+vocabulaire:
+  - terme: "résumé"
+    definition: "Texte plus court qui redit l'essentiel d'un texte avec d'autres mots."
+  - terme: "synthèse"
+    definition: "Texte qui rassemble et organise les informations de plusieurs documents sur un même sujet."
+  - terme: "idée principale"
+    definition: "Idée essentielle d'un texte ou d'un paragraphe, sans laquelle on ne comprend plus."
+  - terme: "idée secondaire"
+    definition: "Idée qui précise, illustre ou complète l'idée principale."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

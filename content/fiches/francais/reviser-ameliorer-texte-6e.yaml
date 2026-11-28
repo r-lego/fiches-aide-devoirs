@@ -1,0 +1,85 @@
+id: francais/reviser-ameliorer-texte-6e
+titre: "Relire, réviser et améliorer son texte en respectant les codes et les normes de l'écrit"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-ameliorer-son-texte
+  - college-c3-2025.francais.6e.ecriture.ecrire-normes-reviser
+  - college-c3-2025.francais.6e.ecriture.ecrire-codes-de-l-ecrit
+prerequis: []
+voirAussi: [francais/ecrire-textes-personnels-6e, francais/coherence-textuelle-6e, francais/ecrire-a-la-main-6e]
+dureeLecture: 5
+enBref: >
+  Un texte se travaille en plusieurs temps : on écrit, puis on relit et on améliore. L'élève apprend à s'autoévaluer,
+  à tenir compte des conseils de l'enseignant et de ses camarades, et à vérifier les codes de l'écrit (majuscules,
+  ponctuation, présentation) et les normes de l'orthographe.
+programme:
+  attendus:
+    - "Améliorer tout ou partie de son texte à partir de son autoévaluation et de pistes données par l'enseignant et ses pairs."
+    - "Prendre en compte les normes de l'écrit (orthographe, accords, ponctuation) pour réviser un texte."
+    - "Respecter les codes de l'écrit (majuscules, ponctuation, présentation, paragraphes)."
+  horsProgramme:
+    - "Une correction parfaite et complète de toutes les erreurs : on corrige ce qui est étudié et ce que l'élève peut repérer, avec des outils (dictionnaire, leçons)."
+    - "Les réécritures stylistiques poussées : à ce niveau, on améliore la clarté, la cohérence et la correction."
+comprendre: |
+  Écrire ne s'arrête pas au dernier point. Un bon texte se **relit** et se **révise**. Réviser, ce n'est pas recopier : c'est chercher ce qui peut être amélioré, puis le changer.
+  On peut le faire à partir de son **autoévaluation** (« Qu'est-ce qui est réussi ? Qu'est-ce qui manque ? ») ou à partir de **pistes** données par l'enseignant ou des camarades (« Ton récit manque de fin », « Précise le lieu »).
+  La relecture se fait en plusieurs passes, une difficulté à la fois : d'abord le **sens** et la cohérence, ensuite les **codes de l'écrit** (majuscule en début de phrase, point final, ponctuation, alinéas, titre, présentation),
+  enfin les **normes** de l'orthographe : accord du verbe avec son sujet, accord dans le groupe nominal, mots difficiles vérifiés dans le dictionnaire, accents.
+  Pour l'adulte : plutôt que de corriger à la place de l'élève, on lui dit « il y a une erreur d'accord dans cette ligne », ou « relis à voix haute, tu verras qu'il manque quelque chose », et c'est lui qui cherche.
+  Un texte retravaillé progresse toujours : on peut comparer la première et la deuxième version pour le constater.
+methode:
+  etapes:
+    - "Laisser reposer le texte quelques minutes, puis le relire à voix haute pour vérifier qu'on comprend bien."
+    - "Première passe, le sens : le texte répond-il à la consigne ? Les idées sont-elles claires et dans l'ordre ?"
+    - "Deuxième passe, les codes de l'écrit : majuscules, points, virgules, alinéas, titre, présentation."
+    - "Troisième passe, l'orthographe : accorder le verbe avec son sujet, vérifier les accords dans les groupes de mots, chercher les mots douteux dans le dictionnaire."
+    - "Réécrire les passages à améliorer (en tenant compte des conseils) puis comparer avec la première version."
+  redaction: null
+exemples:
+  - enonce: "Réviser les codes de l'écrit : « hier nous sommes allés au parc il faisait beau les enfants jouaient »"
+    solution: "« Hier, nous sommes allés au parc. Il faisait beau ; les enfants jouaient. » Majuscule au début, virgule après « Hier », points pour séparer les phrases."
+    commentaire: "On révise les codes de l'écrit avant l'orthographe fine."
+  - enonce: "Réviser les accords : « Les enfant joue dans la cour. »"
+    solution: "« Les enfants jouent dans la cour. » Le nom « enfants » prend un s (accord dans le groupe nominal) ; le verbe s'accorde avec son sujet pluriel."
+  - enonce: "Améliorer à partir d'un conseil : « Ton récit n'a pas de fin. » Comment compléter « Nous avons marché longtemps dans la forêt. »"
+    solution: "On ajoute une fin : « Nous avons marché longtemps dans la forêt. Quand la nuit est tombée, nous sommes enfin arrivés à la cabane, fatigués mais heureux. »"
+    commentaire: "Le conseil porte sur le fond (la fin du récit), pas seulement sur l'orthographe."
+contreExemples:
+  - enonce: "« Réviser son texte, c'est le recopier proprement. »"
+    pourquoiFaux: "Recopier ne change rien au contenu ni aux erreurs. Réviser, c'est relire pour améliorer le sens, la cohérence et la correction, puis modifier."
+  - enonce: "« Une fois le dernier point posé, le texte est terminé. »"
+    pourquoiFaux: "Un premier jet contient presque toujours des oublis ou des maladresses. La relecture et la révision font partie de l'écriture."
+erreursFrequentes:
+  - erreur: "Relire en une seule fois en cherchant tout à la fois."
+    cause: "L'attention ne peut pas suivre le sens, la ponctuation et l'orthographe en même temps."
+    commentAider: "Proposer une relecture par passe, avec une couleur différente pour chaque type de vérification."
+  - erreur: "Ne pas voir ses propres erreurs parce que l'on lit ce que l'on a voulu écrire."
+    cause: "L'œil complète automatiquement ce qui manque."
+    commentAider: "Laisser reposer le texte, le lire à voix haute, ou lire phrase par phrase en partant de la fin."
+expliquer:
+  - "Comparer le texte à un dessin : le premier trait est un brouillon, puis on gomme, on précise, on repasse. La révision est ce travail de gomme et de précision."
+  - "Proposer un échange de textes entre deux élèves (ou entre l'élève et un adulte) : chacun souligne une chose réussie et un point à améliorer."
+  - "Établir avec l'élève une petite liste de contrôle personnelle (majuscule, point, accord du verbe, accents) qu'il garde sous la main à chaque relecture."
+  - "Garder les deux versions d'un même texte pour montrer le progrès : la comparaison motive."
+questions:
+  - question: "Qu'as-tu amélioré entre ta première et ta deuxième version ?"
+    reponseAttendue: "Un point précis (une fin, une précision, une correction) nommé clairement."
+  - question: "As-tu mis la majuscule au début de chaque phrase et le point à la fin ?"
+    reponseAttendue: "L'élève vérifie et corrige si besoin."
+  - question: "Comment as-tu vérifié l'accord entre le verbe et son sujet ?"
+    reponseAttendue: "En trouvant le sujet du verbe, puis en regardant s'il est au singulier ou au pluriel."
+  - question: "Quel conseil de ton camarade ou du professeur as-tu utilisé ?"
+    reponseAttendue: "Un conseil précis, avec la modification correspondante."
+vocabulaire:
+  - terme: "réviser"
+    definition: "Relire son texte pour l'améliorer et le corriger, puis le modifier."
+  - terme: "autoévaluation"
+    definition: "Jugement que l'élève porte lui-même sur son travail."
+  - terme: "codes de l'écrit"
+    definition: "Conventions de l'écrit : majuscules, ponctuation, alinéas, présentation."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

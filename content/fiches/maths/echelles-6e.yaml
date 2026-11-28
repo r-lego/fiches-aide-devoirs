@@ -1,0 +1,78 @@
+id: maths/echelles-6e
+titre: "S'initier aux échelles (plans, cartes, maquettes)"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.proportionnalite.proportionnalite-echelles
+prerequis: [maths/proportionnalite-resoudre-6e, maths/longueurs-conversions-perimetre-6e]
+voirAussi: [maths/equiprobabilite-echelle-5e]
+dureeLecture: 4
+enBref: >
+  Une échelle dit combien de fois la réalité est réduite (ou agrandie) sur un plan, une carte ou une maquette.
+  Une échelle de 1/100 signifie que 1 cm sur le plan représente 100 cm dans la réalité. Les longueurs sur le plan
+  et dans la réalité sont proportionnelles.
+programme:
+  attendus:
+    - "S'initier à la résolution de problèmes d'échelles : calculer une longueur réelle à partir d'une longueur sur un plan ou une carte, et inversement."
+    - "Utiliser la proportionnalité entre longueurs du plan et longueurs réelles, avec conversions d'unités."
+  horsProgramme:
+    - "Les effets d'un agrandissement ou d'une réduction sur les aires ne sont pas exigés."
+    - "Les échelles non entières ou très complexes ne sont pas demandées ; on reste sur des cas simples."
+comprendre: |
+  Un plan de maison ne peut pas avoir la taille de la maison : il est **réduit**. L'**échelle** indique le rapport entre une
+  longueur sur le plan et la longueur réelle correspondante. Une échelle de **1/50 000** (ou « 1 : 50 000 ») signifie que
+  **1 cm sur la carte représente 50 000 cm dans la réalité**, soit 500 m. Une échelle « 1/100 » : 1 cm sur le plan, 100 cm (1 m) en vrai.
+  Les longueurs du plan et les longueurs réelles sont **proportionnelles** : si une distance est 3 fois plus grande sur
+  la carte, elle est aussi 3 fois plus grande dans la réalité. On peut donc se servir d'un tableau de proportionnalité :
+  première ligne = longueur sur la carte (en cm), deuxième ligne = longueur réelle (en cm), puis on convertit en m ou km.
+  Attention aux unités : les deux longueurs doivent être dans la même unité avant de lire l'échelle. Quand on cherche une
+  longueur sur le plan, on **divise** la longueur réelle par le nombre de l'échelle ; quand on cherche une longueur réelle, on **multiplie**.
+methode:
+  etapes:
+    - "Lire l'échelle : 1 cm sur le plan représente combien de cm dans la réalité ?"
+    - "Écrire un tableau de proportionnalité (longueur sur le plan en cm ; longueur réelle en cm)."
+    - "Pour une longueur réelle : multiplier la longueur du plan par le nombre de l'échelle ; pour une longueur sur le plan : diviser la longueur réelle."
+    - "Convertir le résultat dans une unité adaptée (cm en m, en km)."
+    - "Conclure avec l'unité et vérifier la vraisemblance."
+  redaction: "« L'échelle est 1/50 000 : 1 cm sur la carte représente 50 000 cm. 6 cm sur la carte représentent 6 × 50 000 = 300 000 cm, soit 3 km. »"
+exemples:
+  - enonce: "Une carte est à l'échelle 1/50 000. Deux villes sont à 6 cm sur la carte. Quelle distance réelle ?"
+    solution: "6 × 50 000 = 300 000 cm. Or 100 000 cm = 1 km, donc 300 000 cm = 3 km."
+  - enonce: "Sur un plan à l'échelle 1/100, une pièce mesure 5 cm sur 4 cm. Quelles sont ses dimensions réelles ?"
+    solution: "5 × 100 = 500 cm = 5 m et 4 × 100 = 400 cm = 4 m. La pièce mesure 5 m sur 4 m."
+  - enonce: "Une voiture de 4 m de long est reproduite à l'échelle 1/20 pour une maquette. Quelle est la longueur de la maquette ?"
+    solution: "4 m = 400 cm. 400 ÷ 20 = 20 cm."
+    commentaire: "On passe de la réalité à la maquette : on divise."
+contreExemples:
+  - enonce: "Échelle 1/100. « Une pièce de 5 m en vrai mesure 5 × 100 = 500 cm sur le plan. »"
+    pourquoiFaux: "Le plan est plus petit que la réalité : il faut diviser, pas multiplier. 5 m = 500 cm et 500 ÷ 100 = 5 cm sur le plan."
+  - enonce: "« À l'échelle 1/50 000, une longueur de 2 cm sur la carte est une longueur réelle de 2 cm × 50 000 = 100 000 m. »"
+    pourquoiFaux: "Le résultat 100 000 est en cm, pas en m : 100 000 cm = 1 km."
+erreursFrequentes:
+  - erreur: "Oublier de convertir les centimètres en mètres ou en kilomètres."
+    cause: "L'élève s'arrête au résultat du calcul sans lire l'unité."
+    commentAider: "Faire écrire l'unité à chaque étape et se demander : « Est-ce vraisemblable ? 300 000 m, ce serait une distance énorme. »"
+  - erreur: "Diviser quand il faut multiplier, ou inversement."
+    cause: "L'élève ne distingue pas si on passe du plan à la réalité (le résultat est plus grand) ou l'inverse."
+    commentAider: "Demander : « La réalité est-elle plus grande ou plus petite que le plan ? »"
+expliquer:
+  - "Partir d'une carte routière ou d'un plan de la ville : mesurer deux points à la règle et calculer la distance réelle avec l'échelle."
+  - "Faire dessiner le plan de la chambre à l'échelle 1/50 en mesurant les murs."
+  - "Regarder une voiture miniature : l'échelle est souvent écrite sur la boîte (par exemple 1/43) et dit combien de fois le modèle est plus petit que la vraie voiture."
+questions:
+  - question: "Que signifie une échelle de 1/200 ?"
+    reponseAttendue: "1 cm sur le plan représente 200 cm dans la réalité (2 m)."
+  - question: "Sur une carte à l'échelle 1/25 000, une route mesure 8 cm. Quelle est sa longueur réelle ?"
+    reponseAttendue: "8 × 25 000 = 200 000 cm = 2 km."
+  - question: "Un jardin de 20 m sur 10 m est dessiné à l'échelle 1/500. Quelle est sa longueur sur le plan ?"
+    reponseAttendue: "20 m = 2 000 cm ; 2 000 ÷ 500 = 4 cm."
+vocabulaire:
+  - terme: "échelle"
+    definition: "Rapport entre une longueur sur un plan ou une maquette et la longueur réelle correspondante."
+  - terme: "maquette"
+    definition: "Reproduction d'un objet ou d'un lieu à taille réduite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

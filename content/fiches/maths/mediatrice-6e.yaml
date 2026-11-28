@@ -1,0 +1,88 @@
+id: maths/mediatrice-6e
+titre: "La médiatrice d'un segment"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.mediatrice
+prerequis: [maths/distance-milieu-6e, maths/cercle-disque-6e]
+voirAussi: [maths/triangles-cercle-circonscrit-6e, maths/symetrie-axiale-6e]
+dureeLecture: 5
+enBref: >
+  La médiatrice d'un segment est la droite perpendiculaire au segment qui passe par son milieu.
+  Propriété : un point est sur la médiatrice si et seulement s'il est à égale distance des deux extrémités du segment.
+  Elle se construit à la règle et au compas.
+programme:
+  attendus:
+    - "Connaître la définition de la médiatrice d'un segment : droite perpendiculaire au segment en son milieu."
+    - "Comprendre et utiliser la propriété caractéristique : les points de la médiatrice sont exactement ceux qui sont équidistants des extrémités."
+    - "Construire une médiatrice (équerre ou compas) et résoudre des problèmes en s'appuyant sur cette propriété."
+  horsProgramme:
+    - "La démonstration de la propriété caractéristique n'est pas exigée : on la comprend et on l'utilise."
+    - "Le cercle circonscrit et les médiatrices d'un triangle ont leur propre fiche."
+comprendre: |
+  Prenez un segment [AB] de 6 cm. Marquez son milieu M, puis tracez la droite perpendiculaire à (AB) passant par M :
+  c'est la **médiatrice** de [AB]. C'est une droite (elle n'a pas de bout) et non un segment.
+  Elle a une propriété remarquable : **chaque point de la médiatrice est à la même distance de A et de B**, et réciproquement
+  tout point équidistant de A et de B se trouve sur la médiatrice. On dit que c'est la propriété caractéristique : elle
+  sert à la fois à construire et à justifier.
+  Construction au compas : ouvrir le compas à une longueur supérieure à la moitié de AB ; tracer deux arcs de cercle de
+  centre A, puis de centre B, avec **le même rayon** ; ils se coupent en deux points P et Q qui sont chacun à la même
+  distance de A et de B. La droite (PQ) est la médiatrice. Si l'ouverture est trop petite, les arcs ne se coupent pas.
+  Avec l'équerre : on place le milieu M, puis on trace la perpendiculaire en M.
+  Cette propriété permet de résoudre des problèmes de lieu : « où se trouve un point à égale distance de deux
+  villages ? » Réponse : sur la médiatrice du segment qui les joint.
+methode:
+  etapes:
+    - "Pour construire au compas : ouvrir le compas à plus de la moitié de AB."
+    - "Tracer deux arcs de centre A, puis deux arcs de centre B, avec la même ouverture : ils se coupent en deux points P et Q."
+    - "Tracer la droite (PQ) : c'est la médiatrice de [AB]."
+    - "Pour utiliser la propriété : si un point M est sur la médiatrice de [AB], alors MA = MB ; si MA = MB, alors M est sur la médiatrice."
+    - "Rédiger en citant la propriété."
+  redaction: "« M est sur la médiatrice de [AB], donc M est à la même distance de A et de B : MA = MB = 4,2 cm. »"
+exemples:
+  - enonce: "Construire la médiatrice du segment [AB] de 6 cm."
+    solution: "On ouvre le compas à 4 cm (plus que la moitié de AB, qui est 3 cm). On trace des arcs de centre A et de centre B qui se coupent en P et Q. On trace (PQ), qui coupe [AB] en son milieu et lui est perpendiculaire."
+  - enonce: "M est sur la médiatrice de [AB] et MA = 4,2 cm. Que vaut MB ?"
+    solution: "M est sur la médiatrice de [AB], donc MA = MB : MB = 4,2 cm."
+  - enonce: "N est tel que NA = NB = 5 cm, avec AB = 6 cm. Que peut-on dire de N ?"
+    solution: "N est à égale distance de A et de B, donc N est sur la médiatrice de [AB]. Il y a deux tels points (de part et d'autre de [AB])."
+  - enonce: "Deux villages A et B sont distants de 8 km. Une gare doit être à égale distance des deux, sur une route. Où la placer ?"
+    solution: "À l'intersection de la route et de la médiatrice de [AB]. Elle est alors à la même distance de A et de B."
+    commentaire: "On suppose que la route coupe la médiatrice."
+contreExemples:
+  - enonce: "« Toute droite qui passe par le milieu de [AB] est la médiatrice de [AB]. »"
+    pourquoiFaux: "Il en passe une infinité par le milieu M. La médiatrice est la seule qui est, en plus, perpendiculaire à [AB]."
+  - enonce: "« La médiatrice de [AB] est un segment qui s'arrête au point P où se coupent les deux arcs de compas. »"
+    pourquoiFaux: "La médiatrice est une droite entière, pas un segment : tous les points équidistants de A et de B s'y trouvent, aussi loin qu'on aille. P et Q ne servent qu'à la tracer."
+erreursFrequentes:
+  - erreur: "Tracer une droite qui passe par le milieu mais qui n'est pas perpendiculaire."
+    cause: "L'élève retient seulement « passe par le milieu »."
+    commentAider: "Faire vérifier avec l'équerre : la médiatrice fait un angle droit avec le segment. Plier la feuille pour superposer A et B : le pli est la médiatrice."
+  - erreur: "Ouvrir le compas à moins de la moitié de AB, ou changer l'ouverture entre les deux centres."
+    cause: "L'élève ne sait pas pourquoi les deux arcs doivent avoir le même rayon et se couper."
+    commentAider: "Faire constater que les points d'intersection doivent être à la même distance de A et de B : donc même rayon ; et que les arcs ne se rencontrent que si l'ouverture dépasse la moitié de AB."
+expliquer:
+  - "Plier une feuille pour superposer A et B : le pli est la médiatrice. Chaque point du pli est à la même distance des deux points."
+  - "Imaginer deux enfants qui tiennent chacun une ficelle de même longueur : le point où les ficelles se rejoignent est équidistant des deux enfants. Tous ces points forment une droite."
+  - "Utiliser une situation concrète : un point de rencontre équitable entre deux amis qui habitent à des endroits différents."
+questions:
+  - question: "Quelle est la définition de la médiatrice d'un segment ?"
+    reponseAttendue: "La droite perpendiculaire au segment passant par son milieu."
+  - question: "P est sur la médiatrice de [EF], PE = 3 cm. Que vaut PF ?"
+    reponseAttendue: "PF = 3 cm."
+  - question: "Pourquoi les deux arcs de cercle doivent-ils avoir le même rayon ?"
+    reponseAttendue: "Pour que leurs points d'intersection soient à la même distance des deux extrémités."
+  - question: "La médiatrice est-elle un segment ou une droite ?"
+    reponseAttendue: "Une droite."
+vocabulaire:
+  - terme: "médiatrice"
+    definition: "Droite perpendiculaire à un segment en son milieu."
+  - terme: "équidistant"
+    definition: "À la même distance de deux points."
+  - terme: "perpendiculaire"
+    definition: "Se dit de deux droites qui se coupent en formant un angle droit."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

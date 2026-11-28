@@ -1,0 +1,102 @@
+id: maths/pourcentages-proportions-5e
+titre: "Proportions et pourcentages : les calculer et les appliquer"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportions-pourcentages
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.pourcentages-calcul
+prerequis: [maths/effectifs-frequences-5e, maths/proportionnalite-reconnaitre-situations-5e]
+voirAussi: [maths/proportionnalite-coefficient-procedures-5e]
+dureeLecture: 5
+enBref: >
+  Un pourcentage est une proportion exprimée « sur 100 ». Pour trouver la part d'une quantité, on utilise la
+  proportionnalité : 25 % de 60, c'est 25 pour 100, donc le quart de 60. Pour calculer un pourcentage, on divise la
+  partie par le tout, puis on convertit en pourcentage.
+programme:
+  attendus:
+    - "Utiliser des proportions et des pourcentages : exprimer une part d'un tout par une fraction, un nombre décimal ou un pourcentage."
+    - "Calculer un pourcentage d'une quantité, y compris des cas simples (50 %, 25 %, 10 %, 75 %) par des procédures de proportionnalité."
+    - "Appliquer un pourcentage dans un problème (réduction, partie d'un groupe)."
+  horsProgramme:
+    - "Les pourcentages d'évolution avec coefficient multiplicateur (augmentation de 20 %, soit « fois 1,2 ») : niveaux suivants."
+    - "Les pourcentages de pourcentages et les pourcentages dépassant 100 %."
+comprendre: |
+  Dire que 40 % des élèves d'un collège aiment le basket, c'est dire que sur 100 élèves, 40 aiment le basket. Le
+  pourcentage exprime une proportion avec le dénominateur 100 : $40\,\% = \frac{40}{100}$. On le relie à d'autres écritures :
+  $50\,\% = \frac{1}{2}$, $25\,\% = \frac{1}{4}$, $10\,\% = \frac{1}{10}$, $75\,\% = \frac{3}{4}$.
+  Deux types de questions se posent. **Calculer un pourcentage d'une quantité** : combien font 25 % de 60 ? Comme 25 %
+  est un quart, on prend le quart de 60, soit 15. Pour 15 %, on peut décomposer : 10 % de 40 est 4, 5 % est la
+  moitié, 2, donc 15 % de 40 font 6. En général, on multiplie : $\frac{p}{100} \times$ quantité.
+  **Calculer un pourcentage** à partir de deux quantités : sur 24 élèves, 18 sont des filles. La proportion est
+  $\frac{18}{24} = \frac{3}{4} = 75\,\%$.
+  Ces calculs reposent sur la proportionnalité : la partie est proportionnelle au tout. On peut aussi voir un tableau
+  où 100 correspond à 100 %, et chercher la valeur manquante par linéarité.
+  Pour une réduction de 20 % sur un article à 45 €, on calcule d'abord la réduction (20 % de 45 = 9 €), puis on la
+  retranche du prix : 36 €.
+methode:
+  etapes:
+    - "Identifier le tout (la quantité de référence) et la partie."
+    - "Pour trouver une proportion : écrire la fraction partie sur tout, puis la convertir en pourcentage (en dénominateur 100, ou en divisant)."
+    - "Pour appliquer un pourcentage à une quantité : utiliser une fraction simple (50 % : moitié, 25 % : quart, 10 % : dixième) ou multiplier par $\\frac{p}{100}$."
+    - "Conclure par une phrase avec l'unité. Dans un problème de réduction, soustraire la réduction du prix initial."
+  redaction: "Sur la copie : « 20 % de 45 € : $\\frac{20}{100} \\times 45 = 9$ €. Prix après réduction : $45 - 9 = 36$ €. »"
+exemples:
+  - enonce: "Dans une classe de 24 élèves, 18 sont des filles. Quelle est la proportion de filles en pourcentage ?"
+    solution: "$\\frac{18}{24} = \\frac{3}{4} = 0{,}75 = 75\\,\\%$."
+    commentaire: "Le tout est la classe entière (24), la partie est les filles (18)."
+  - enonce: "Calculer 25 % de 60, puis 30 % de 80."
+    solution: "25 % de 60 : un quart de 60, soit 15. 30 % de 80 : 10 % de 80 est 8, donc 30 % font $3 \\times 8 = 24$."
+    commentaire: "On évite de multiplier par 0,25 ou 0,3 à chaque fois quand une fraction simple existe ; mais ces multiplications restent valables."
+  - enonce: "Calculer 15 % de 40."
+    solution: "10 % de 40 : 4. 5 % de 40 : la moitié de 4, soit 2. 15 % de 40 : $4 + 2 = 6$."
+    commentaire: "Vérification : $\\frac{15}{100} \\times 40 = 0{,}15 \\times 40 = 6$."
+  - enonce: "Un article coûte 45 €. Il est soldé à −20 %. Quel est le prix soldé ?"
+    solution: "Réduction : 20 % de 45 € : 10 % de 45 est 4,5, donc 20 % font 9 €. Prix soldé : $45 - 9 = 36$ €."
+    commentaire: "Vérification : 20 % est un cinquième, et $45 \\div 5 = 9$ : on retrouve bien la réduction de 9 €."
+contreExemples:
+  - enonce: "25 % de 60 font 25 ÷ 60 ≈ 0,42. (faux)"
+    pourquoiFaux: "On a divisé le pourcentage par la quantité, ce qui n'a pas de sens. 25 % de 60, c'est le quart de 60, soit 15. Pour calculer une part d'une quantité, on multiplie par la fraction ($\\frac{25}{100} \\times 60$)."
+  - enonce: "Dans un sac de 24 billes dont 18 rouges, le pourcentage de billes rouges est $\\frac{24}{18}$, soit environ 133 %. (faux)"
+    pourquoiFaux: "On a divisé le tout par la partie. Le pourcentage d'une partie ne dépasse jamais 100 % : il faut diviser la partie par le tout, $\\frac{18}{24} = 75\\,\\%$."
+erreursFrequentes:
+  - erreur: "Confondre le tout et la partie dans la fraction."
+    cause: "L'élève ne sait pas à quoi se rapporte le pourcentage (« de quoi ? »)."
+    commentAider: "Faire écrire « ___ % de ___ » : la partie est le pourcentage de la quantité de référence. Le résultat d'un pourcentage inférieur à 100 % est plus petit que le tout."
+  - erreur: "Dans un problème de réduction, donner la valeur de la réduction comme prix final."
+    cause: "L'élève s'arrête au premier calcul (20 % de 45 = 9) et oublie de revenir à la question."
+    commentAider: "Demander : « Que cherche-t-on : la réduction ou le prix à payer ? » Faire relire l'énoncé et la phrase de réponse."
+  - erreur: "Diviser par 100 sans multiplier ensuite par la quantité (écrire que 10 % de 40 vaut 0,1)."
+    cause: "L'élève retient « un pourcentage, c'est divisé par 100 » et oublie que ce nombre est une part qu'il faut appliquer à la quantité."
+    commentAider: "Utiliser l'image « 10 % = un dixième » : prendre le dixième de 40, c'est $40 \\div 10 = 4$. Faire vérifier que le résultat est plus petit que 40."
+expliquer:
+  - "Dessiner une barre de 100 carreaux dont chaque carreau vaut 1 % du tout. Colorier 25 carreaux montre que 25 % occupent un quart de la barre, donc 25 % de 60 correspondent au quart de 60."
+  - "Se constituer des repères : 50 % moitié, 25 % quart, 75 % trois quarts, 10 % dixième, 1 % centième. Les autres pourcentages se construisent en additionnant (15 % = 10 % + 5 %)."
+  - "Pour retrouver un pourcentage à partir de deux nombres, se poser la question : « Si le total était 100, combien aurait-on ? » Ici, 18 sur 24, c'est 75 sur 100."
+questions:
+  - question: "Quelle fraction simple représente 50 % ? 25 % ? 10 % ?"
+    reponseAttendue: "50 % : un demi ; 25 % : un quart ; 10 % : un dixième."
+  - question: "Combien font 10 % de 70 ? 20 % de 70 ?"
+    reponseAttendue: "10 % de 70 : 7 ; 20 % de 70 : 14."
+  - question: "Sur 20 élèves, 5 prennent le bus. Quel est le pourcentage ?"
+    reponseAttendue: "$\\frac{5}{20} = \\frac{1}{4} = 25\\,\\%$."
+  - question: "Un jeu à 60 € est soldé à −25 %. Combien coûte-t-il ?"
+    reponseAttendue: "Réduction : un quart de 60, soit 15 € ; prix : $60 - 15 = 45$ €."
+vocabulaire:
+  - terme: "pourcentage"
+    definition: "Une proportion exprimée avec le dénominateur 100, notée avec le signe %."
+  - terme: "proportion"
+    definition: "La part d'une partie dans un tout, qu'on peut écrire en fraction, en décimal ou en pourcentage."
+  - terme: "quantité de référence (le tout)"
+    definition: "La quantité sur laquelle on calcule le pourcentage (le prix de départ, le nombre total d'élèves)."
+pourAllerPlusLoin: |
+  Une réduction de 20 % revient à payer 80 % du prix, soit à multiplier par 0,8. Cette façon de faire (coefficient
+  multiplicateur) est vue plus tard : à ce niveau, on calcule d'abord la réduction, puis on la soustrait.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle : contre-exemple 1, 25 ÷ 60 = 0,41 corrigé en 25 ÷ 60 ≈ 0,42 (valeur approchée arrondie correctement ; 0,4166…)."
+      - "Rattachements couverts dans le cœur ; l'automatisme 5e (pourcentage de voix de chaque candidat) est repris par l'exemple 1 (proportion de filles)."
+      - "horsProgramme (coefficient multiplicateur) cohérent avec le référentiel : il figure en 4e. Tous les calculs d'exemples et de questions recalculés : exacts."
+  majLe: 2026-11-28

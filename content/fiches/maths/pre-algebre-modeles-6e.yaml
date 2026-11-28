@@ -1,0 +1,76 @@
+id: maths/pre-algebre-modeles-6e
+titre: "Résoudre un problème avec un schéma en barres (pré-algèbre)"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.algebre-modeles-pre-algebriques
+prerequis: [maths/decimaux-addition-soustraction-6e, maths/division-euclidienne-6e]
+voirAussi: [maths/motifs-evolutifs-6e, maths/fractions-operateur-6e]
+dureeLecture: 5
+enBref: >
+  Quand un problème cache un nombre inconnu, on le représente par une barre ou une case, puis on
+  dessine la situation. Le schéma montre quelles opérations faire, souvent en remontant le calcul :
+  ce qu'on a ajouté, on le retire ; ce qu'on a multiplié, on le divise.
+programme:
+  attendus:
+    - "Représenter un nombre inconnu par un symbole (case, barre, point d'interrogation) dans un schéma."
+    - "Utiliser un schéma en barres ou un modèle similaire pour mettre en relation les données d'un problème."
+    - "En déduire les calculs qui permettent de trouver l'inconnue, et vérifier le résultat."
+  horsProgramme:
+    - "La résolution formelle d'équations avec une lettre (opérer sur les deux membres) : non exigée à ce niveau."
+comprendre: |
+  Un problème « algébrique » cache un nombre qu'on cherche : « J'ai pensé à un nombre, je lui ajoute 15, j'obtiens 42. » Sans écrire d'équation, on peut représenter ce nombre inconnu par une barre, et dessiner une barre plus longue qui montre le total.
+  Le schéma en barres montre les liens entre les données : une barre représente le nombre inconnu, une autre barre la valeur ajoutée, et l'ensemble le total. On « lit » alors le calcul à faire : $42 - 15 = 27$.
+  Pour des situations avec plusieurs parts identiques, on dessine plusieurs barres égales : si trois sacs identiques et un paquet de 4 kg pèsent 19 kg, on retire d'abord le paquet (19 − 4 = 15), puis on partage entre les trois sacs (15 ÷ 3 = 5 kg).
+  La méthode consiste à « remonter » le calcul : on défait dans l'ordre inverse ce qui a été fait. Elle prépare à l'algèbre sans exiger de lettre.
+methode:
+  etapes:
+    - "Lire le problème et repérer l'inconnue ; la représenter par une barre ou une case."
+    - "Dessiner les autres données avec des barres de longueurs proportionnelles (plus long = plus grand)."
+    - "Repérer les parts égales, les valeurs ajoutées ou retirées, et le total sur le schéma."
+    - "Écrire le calcul qui en découle (souvent une soustraction, puis une division) et le résoudre."
+    - "Vérifier avec les données de l'énoncé, puis répondre par une phrase."
+  redaction: "On écrit : « Total 19 kg ; sans le paquet : 19 − 4 = 15 kg ; un sac : 15 ÷ 3 = 5 kg. Vérification : 3 × 5 + 4 = 19. »"
+exemples:
+  - enonce: "J'ajoute 15 à un nombre et j'obtiens 42. Quel est ce nombre ?"
+    solution: "On dessine une barre de longueur 42 coupée en deux : une partie de 15 et une partie inconnue. Inconnue : $42 - 15 = 27$. Vérification : $27 + 15 = 42$."
+  - enonce: "La somme de deux nombres est 48. L'un est plus grand que l'autre de 12. Quels sont-ils ?"
+    solution: "On retire 12 du total : $48 - 12 = 36$, qu'on partage en deux parts égales : $36 \\div 2 = 18$. Le petit nombre est 18, le grand nombre est $18 + 12 = 30$. Vérification : $18 + 30 = 48$ et $30 - 18 = 12$."
+    commentaire: "Le schéma montre deux barres : une barre courte, et une barre longue égale à la courte plus 12."
+  - enonce: "Trois sacs identiques et un paquet de 4 kg pèsent 19 kg en tout. Combien pèse un sac ?"
+    solution: "$19 - 4 = 15$ kg pour les trois sacs ; $15 \\div 3 = 5$ kg pour un sac. Vérification : $3 \\times 5 + 4 = 19$."
+  - enonce: "Je pense à un nombre, je le multiplie par 3, puis j'ajoute 5 : j'obtiens 29. Quel est ce nombre ?"
+    solution: "On remonte le calcul : $29 - 5 = 24$, puis $24 \\div 3 = 8$. Vérification : $8 \\times 3 + 5 = 29$."
+contreExemples:
+  - enonce: "J'ajoute 15 à un nombre et j'obtiens 42 : le nombre est $42 + 15 = 57$."
+    pourquoiFaux: "On a refait l'opération dans le même sens au lieu de la défaire. Le nombre de départ est plus petit que 42 : $42 - 15 = 27$. Vérification : $27 + 15 = 42$."
+erreursFrequentes:
+  - erreur: "Additionner toutes les données de l'énoncé sans les relier au schéma."
+    cause: "L'élève cherche à utiliser tous les nombres, dans l'ordre où ils apparaissent."
+    commentAider: "Faire dessiner d'abord : « Qu'est-ce que tu cherches ? Quelle barre représente le total ? » Puis écrire une phrase pour chaque barre."
+  - erreur: "Remonter le calcul dans le mauvais ordre (diviser par 3 avant de soustraire 5)."
+    cause: "L'élève ne distingue pas l'ordre dans lequel les opérations ont été faites."
+    commentAider: "Écrire la chaîne : nombre → × 3 → + 5 → 29. Puis revenir en arrière : 29 → − 5 → ÷ 3."
+expliquer:
+  - "Utiliser une balance à deux plateaux (dessinée) : ce qu'on enlève d'un côté, on l'enlève de l'autre. Cela justifie qu'on retire 5 puis qu'on divise par 3."
+  - "Utiliser des jetons ou des bandes de papier : découper des bandes de même longueur pour les sacs, coller une bande de 4 pour le paquet. L'élève manipule la situation."
+  - "Faire formuler à l'élève, à voix haute, ce que représente chaque barre. S'il sait le dire, il sait quelle opération faire."
+questions:
+  - question: "J'ajoute 18 à un nombre et j'obtiens 50. Quel est ce nombre ?"
+    reponseAttendue: "$50 - 18 = 32$."
+  - question: "Quatre boîtes identiques pèsent 2,8 kg en tout. Quelle est la masse d'une boîte ?"
+    reponseAttendue: "$2{,}8 \\div 4 = 0{,}7$ kg."
+  - question: "Deux nombres ont pour somme 30, l'un est le double de l'autre. Lesquels ?"
+    reponseAttendue: "On dessine trois barres égales (une pour le petit, deux pour le grand) : $30 \\div 3 = 10$ et 20. Les nombres sont 10 et 20."
+  - question: "Je triple un nombre puis je retire 4 : j'obtiens 14. Quel est ce nombre ?"
+    reponseAttendue: "$14 + 4 = 18$ puis $18 \\div 3 = 6$."
+vocabulaire:
+  - terme: "inconnue"
+    definition: "Le nombre qu'on cherche dans un problème."
+  - terme: "schéma en barres"
+    definition: "Un dessin où chaque quantité est représentée par une barre dont la longueur est proportionnelle à sa valeur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

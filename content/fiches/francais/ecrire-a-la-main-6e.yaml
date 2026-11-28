@@ -1,0 +1,81 @@
+id: francais/ecrire-a-la-main-6e
+titre: "Écrire à la main de manière fluide et efficace"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-a-la-main
+prerequis: []
+voirAussi: [francais/reviser-ameliorer-texte-6e, francais/apprendre-sa-lecon-trace-ecrite-6e]
+dureeLecture: 3
+enBref: >
+  En 6e, l'élève doit écrire à la main de façon lisible, régulière et assez rapide pour suivre la classe.
+  Il copie des textes sans erreur d'orthographe ni de ponctuation et soigne la mise en forme de ses productions.
+  Le but est d'être lu facilement et de ne pas se fatiguer.
+programme:
+  attendus:
+    - "Copier des textes de façon lisible, régulière, soignée et sans erreur d'orthographe ou de ponctuation."
+    - "Produire des textes en veillant à leur lisibilité et à leur mise en forme."
+  horsProgramme:
+    - "Une écriture « parfaite » ou calligraphiée : on attend une écriture lisible et régulière, pas un modèle de calligraphie."
+    - "L'imposition d'un seul style de lettres : l'essentiel est que l'écriture soit nette et rapide."
+comprendre: |
+  Écrire à la main reste un outil de travail central au collège : prendre des notes, copier une leçon, écrire une réponse, rédiger un devoir.
+  Une écriture illisible fait perdre des points, mais surtout elle empêche l'élève de se relire. Une écriture trop lente le fait prendre du retard.
+  Une écriture **lisible** : les lettres sont reconnaissables, bien formées, les mots séparés par des espaces. Une écriture **régulière** : la taille et l'inclinaison restent à peu près les mêmes, les lignes sont respectées.
+  Une écriture **soignée** : pas de ratures inutiles, une page propre.
+  Copier **sans erreur** est aussi un exercice d'attention : on lit un groupe de mots, on le garde en tête, on l'écrit, puis on vérifie. Recopier mot à mot, lettre à lettre, est la cause de nombreuses fautes d'inattention.
+  La **mise en forme** aide à lire : un titre souligné, une marge, des retours à la ligne, un alinéa au début d'un paragraphe, un espace entre deux parties.
+  Pour l'adulte qui aide : la posture compte (dos droit, feuille inclinée, stylo tenu sans crispation) et on peut entraîner en copiant un court texte chaque jour, quelques minutes.
+methode:
+  etapes:
+    - "S'installer : dos droit, pieds au sol, feuille légèrement inclinée, stylo tenu sans serrer."
+    - "Lire un groupe de mots entier, puis l'écrire de mémoire, au lieu de copier lettre par lettre."
+    - "Respecter les lignes, la marge et les espaces entre les mots ; terminer chaque mot avant de passer au suivant."
+    - "Relire en comparant avec le modèle : orthographe, accents, majuscules, ponctuation."
+    - "Soigner la mise en forme : titre, alinéa, retour à la ligne, souligner à la règle si c'est demandé."
+  redaction: null
+exemples:
+  - enonce: "Copier la phrase : « Le chat noir dort sur le vieux fauteuil, près de la fenêtre. » Quels pièges d'attention ?"
+    solution: "Les accents (« près »), la virgule après « fauteuil », le point final, la majuscule du début. On copie par groupes : « Le chat noir / dort sur le vieux fauteuil, / près de la fenêtre. »"
+    commentaire: "Copier par groupes de mots évite d'écrire une lettre de travers."
+  - enonce: "Que remarque-t-on dans cette copie : « le chat noir dort sur le vieux fauteuil pres de la fenetre » ?"
+    solution: "La majuscule, la virgule, les accents (« près », « fenêtre ») et le point sont oubliés : la copie n'est pas fidèle."
+    commentaire: "Une copie fidèle respecte les accents et la ponctuation du modèle, pas seulement les lettres."
+  - enonce: "Comment mettre en forme une leçon de français copiée dans le cahier ?"
+    solution: "La date et le titre en haut, soulignés à la règle ; un espace avant chaque paragraphe ; un alinéa au début ; les mots importants soulignés ou en couleur si l'enseignant le demande."
+contreExemples:
+  - enonce: "« Plus on écrit petit, plus c'est soigné. »"
+    pourquoiFaux: "Une écriture trop petite est difficile à lire et fatigante. L'écriture soignée est lisible, de taille raisonnable et régulière."
+  - enonce: "« Si l'on écrit très vite, la copie est forcément bonne. »"
+    pourquoiFaux: "La vitesse ne doit pas faire perdre la lisibilité ni causer des erreurs ou des oublis de ponctuation. On cherche un bon équilibre entre vitesse et soin."
+erreursFrequentes:
+  - erreur: "Écrire trop vite : lettres incomplètes, mots collés, accents et ponctuation oubliés."
+    cause: "Précipitation ou envie d'en finir ; la main va plus vite que l'attention."
+    commentAider: "Faire recopier un court texte en prenant son temps, puis comparer avec le modèle. Montrer que mieux vaut un rythme calme et régulier."
+  - erreur: "Se crisper : stylo serré, poignet douloureux, écriture qui devient illisible au bout de quelques lignes."
+    cause: "Mauvaise posture ou tenue du stylo."
+    commentAider: "Vérifier la tenue du stylo (trois doigts), détendre la main entre deux exercices et faire des petits exercices de lignes et de boucles avant d'écrire."
+expliquer:
+  - "Comparer l'écriture à un chemin : si le chemin est net et régulier, le lecteur le suit sans effort. Si les lettres sont en désordre, il se perd, y compris l'élève quand il se relit."
+  - "Faire un jeu de « message secret » : l'adulte écrit un mot de façon illisible, l'élève essaie de le lire. Puis on recommence en écrivant clairement. L'élève comprend que l'écriture est faite pour être lue."
+  - "Prévoir dix minutes de copie par jour (une phrase de la leçon, un petit poème) plutôt qu'une longue séance qui fatigue."
+  - "Montrer deux copies du même texte, l'une aérée et titrée, l'autre serrée et sans titre, et demander laquelle on a envie de lire : la mise en forme devient évidente."
+questions:
+  - question: "Pourquoi faut-il que ton écriture soit lisible, même pour toi ?"
+    reponseAttendue: "Pour pouvoir se relire, réviser ses leçons et être compris du professeur."
+  - question: "Comment recopies-tu un texte pour ne pas faire d'erreur ?"
+    reponseAttendue: "En lisant un groupe de mots entier, en l'écrivant, puis en relisant et en comparant avec le modèle."
+  - question: "Quels éléments de mise en forme utilises-tu dans ton cahier ?"
+    reponseAttendue: "Date, titre souligné, marge, alinéa, retour à la ligne, mots importants soulignés."
+  - question: "Que fais-tu si tu as mal à la main en écrivant ?"
+    reponseAttendue: "Faire une pause, relâcher la main, vérifier la tenue du stylo et la posture."
+vocabulaire:
+  - terme: "lisible"
+    definition: "Facile à lire : les lettres sont bien formées et les mots bien séparés."
+  - terme: "alinéa"
+    definition: "Léger retrait au début d'un paragraphe."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

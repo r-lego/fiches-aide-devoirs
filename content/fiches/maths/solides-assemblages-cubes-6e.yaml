@@ -1,0 +1,87 @@
+id: maths/solides-assemblages-cubes-6e
+titre: "Reconnaître des solides, voir des assemblages de cubes"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.automatismes-vision-espace
+  - college-c3-2025.maths.6e.espace-geometrie.assemblages-de-cubes
+prerequis: []
+voirAussi: [maths/volumes-6e]
+dureeLecture: 4
+enBref: >
+  On reconnaît un solide à ses faces : cube, pavé, prisme droit, cylindre, pyramide, cône, boule. Pour « voir dans
+  l'espace » un assemblage de cubes, on compte couche par couche, sans oublier les cubes cachés, et on associe vues
+  de dessus, de face, de côté.
+programme:
+  attendus:
+    - "Identifier, dans un ensemble de solides, les pyramides, boules, cubes, cylindres, pavés, cônes et prismes droits."
+    - "Voir dans l'espace des assemblages de cubes : dénombrer les cubes, relier l'assemblage à ses représentations (vues, patrons de couches)."
+  horsProgramme:
+    - "Le calcul du volume par formule et les patrons de solides complexes ne sont pas demandés ici."
+    - "La perspective cavalière n'est pas à exiger."
+comprendre: |
+  Pour reconnaître un solide, on regarde ses **faces** (surfaces planes), ses **arêtes** (bords) et ses **sommets** (coins).
+  Un **cube** a 6 faces carrées égales. Un **pavé** (pavé droit) a 6 faces rectangulaires (un cube est un pavé particulier).
+  Un **prisme droit** a deux faces identiques parallèles (les bases, des polygones) reliées par des faces rectangulaires
+  (une boîte triangulaire de chocolat, par exemple). Une **pyramide** a une base polygonale et des faces triangulaires qui
+  se rejoignent en un sommet. Un **cylindre** a deux bases en forme de disques et une surface courbe. Un **cône** a une
+  base circulaire et se termine en pointe. Une **boule** n'a aucune face plane (un ballon).
+  Un **assemblage de cubes** se lit en couches : on compte les cubes d'une couche, puis ceux de l'étage suivant. Sur un
+  dessin, on ne voit pas tout : il faut penser aux cubes cachés. On peut dessiner chaque étage vu de dessus, avec dans
+  chaque case le nombre de cubes empilés. Les vues de face, de côté et de dessus donnent des silhouettes différentes du même assemblage.
+methode:
+  etapes:
+    - "Pour reconnaître un solide : compter et décrire ses faces (forme, nombre), chercher les surfaces courbes."
+    - "Nommer le solide d'après cette description."
+    - "Pour un assemblage de cubes : imaginer des couches ou des colonnes, et compter les cubes de chacune."
+    - "Compter aussi les cubes cachés (supports sous les cubes visibles)."
+    - "Contrôler en construisant l'assemblage avec de vrais cubes ou en dessinant les vues."
+exemples:
+  - enonce: "Un solide a 6 faces, toutes rectangulaires, dont deux sont des carrés. Quel est-il ?"
+    solution: "C'est un pavé (un pavé droit à base carrée)."
+  - enonce: "Un solide a deux faces circulaires parallèles de même taille et une surface courbe qui les relie. Quel est-il ?"
+    solution: "Un cylindre."
+  - enonce: "Un assemblage a une base de 2 × 2 cubes, un cube de plus empilé sur chacun des deux cubes de gauche. Combien de cubes ?"
+    solution: "Base : 4 cubes. Au-dessus : 2 cubes. Total 6 cubes."
+    commentaire: "Un dessin n'en montre pas forcément toutes les faces : le cube du dessous de la pile n'est pas visible."
+  - enonce: "Vu de dessus, un assemblage montre 3 colonnes de hauteurs 3, 1 et 2 cubes. Combien de cubes ?"
+    solution: "3 + 1 + 2 = 6 cubes."
+contreExemples:
+  - enonce: "« Un solide qui a 6 faces est forcément un cube. »"
+    pourquoiFaux: "Un pavé a aussi 6 faces, rectangulaires non carrées. Un cube a 6 faces carrées égales."
+  - enonce: "« Il y a 5 cubes visibles, donc l'assemblage compte 5 cubes. »"
+    pourquoiFaux: "Des cubes peuvent être cachés derrière ou sous d'autres. Il faut imaginer ou construire l'assemblage pour tous les compter."
+erreursFrequentes:
+  - erreur: "Confondre cône et pyramide, ou cylindre et prisme."
+    cause: "Les formes se ressemblent : les uns ont des faces planes, les autres des bases circulaires."
+    commentAider: "Demander : « Les bases sont-elles des polygones ou des disques ? » Polygones : pyramide ou prisme ; disques : cône ou cylindre."
+  - erreur: "Oublier les cubes cachés dans un assemblage."
+    cause: "L'élève lit le dessin comme une image plate."
+    commentAider: "Faire reconstruire l'assemblage avec de vrais cubes et le faire tourner."
+expliquer:
+  - "Rassembler des objets du quotidien : boîte de céréales (pavé), dé (cube), boîte de conserve (cylindre), entonnoir (cône), ballon (boule), tente de camping (prisme droit)."
+  - "Construire avec des cubes un assemblage, le faire dessiner de face, de côté, de dessus, et comparer les silhouettes."
+  - "Jeu : un élève décrit un assemblage sans le montrer et l'autre le construit."
+questions:
+  - question: "Quel est le nom d'un solide qui a 6 faces carrées ?"
+    reponseAttendue: "Un cube."
+  - question: "Combien de faces a un pavé ? Quelle forme ont-elles ?"
+    reponseAttendue: "6 faces rectangulaires (opposées deux à deux identiques)."
+  - question: "Quelle différence entre un cylindre et un prisme droit ?"
+    reponseAttendue: "Le cylindre a deux bases en forme de disques et une surface courbe ; le prisme droit a des bases polygonales et des faces planes."
+  - question: "Un assemblage contient deux colonnes de 3 cubes. Combien de cubes ?"
+    reponseAttendue: "6 cubes."
+vocabulaire:
+  - terme: "pavé"
+    definition: "Solide à 6 faces rectangulaires."
+  - terme: "prisme droit"
+    definition: "Solide ayant deux bases identiques parallèles (polygones) reliées par des faces rectangulaires."
+  - terme: "pyramide"
+    definition: "Solide ayant une base polygonale et des faces triangulaires qui se rejoignent en un sommet."
+  - terme: "arête"
+    definition: "Segment commun à deux faces d'un solide."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

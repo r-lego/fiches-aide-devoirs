@@ -1,0 +1,95 @@
+id: maths/experience-aleatoire-repetee-5e
+titre: "Répéter une expérience aléatoire : effectifs et fréquences observés"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.experience-aleatoire-repetee
+prerequis: [maths/probabilite-vocabulaire-5e, maths/effectifs-frequences-5e]
+voirAussi: [maths/equiprobabilite-echelle-5e]
+dureeLecture: 4
+enBref: >
+  On peut répéter matériellement une expérience (lancer un dé, une pièce) et noter les résultats dans un tableau
+  d'effectifs et de fréquences. Les fréquences observées varient d'une série à l'autre et ne sont pas exactement
+  les probabilités.
+programme:
+  attendus:
+    - "Répéter matériellement une expérience aléatoire simple (pièce, dé, urne)."
+    - "Enregistrer les résultats observés dans un tableau d'effectifs, puis calculer les fréquences."
+    - "Constater que les fréquences observées varient d'une série à l'autre."
+  horsProgramme:
+    - "La loi des grands nombres énoncée de façon formelle : on se limite à observer."
+    - "La simulation à grande échelle avec un tableur ou un programme : non demandée par cet item."
+comprendre: |
+  Pour connaitre une expérience aléatoire de l'intérieur, rien ne vaut de la jouer. On répète l'expérience un grand
+  nombre de fois (par exemple 20 lancers de pièce), on note chaque résultat, puis on construit un **tableau
+  d'effectifs** : pour chaque issue, combien de fois est-elle sortie ? On calcule ensuite la **fréquence** de chaque
+  issue : l'effectif divisé par le nombre total de répétitions.
+  Sur 20 lancers, on obtient par exemple 12 « pile » et 8 « face » : les fréquences sont $\frac{12}{20} = 0{,}6$ et
+  $\frac{8}{20} = 0{,}4$. Ce n'est pas exactement $\frac{1}{2}$ et $\frac{1}{2}$ : c'est normal. Avec une autre série de
+  20 lancers, on aurait d'autres nombres. C'est la caractéristique du hasard : le résultat d'une série n'est pas
+  prévisible, même si l'expérience est équilibrée.
+  On peut cependant observer une tendance : plus on répète l'expérience, plus les fréquences ont tendance à se
+  rapprocher de la probabilité. On peut mettre en commun les séries de toute la classe pour s'en rendre compte. À ce niveau,
+  on observe et on comprend ; on n'a pas à démontrer cette tendance.
+methode:
+  etapes:
+    - "Choisir l'expérience et le nombre de répétitions, puis noter chaque résultat au fur et à mesure (traits ou liste)."
+    - "Construire le tableau : une colonne par issue, avec les effectifs, et le total."
+    - "Calculer la fréquence de chaque issue (effectif divisé par le total) ; vérifier que leur somme vaut 1."
+    - "Commenter : comparer avec ce qu'on attendait, et avec la série d'un camarade."
+  redaction: "Tableau modèle : lignes « Issue », « Effectif », « Fréquence » ; colonne finale « Total » (effectifs : nombre de lancers ; fréquences : 1)."
+exemples:
+  - enonce: "On lance 40 fois une pièce : on obtient 17 fois « pile ». Donner la fréquence de « pile » et celle de « face »."
+    solution: "« Pile » : $\\frac{17}{40} = 0{,}425 = 42{,}5\\,\\%$. « Face » : $40 - 17 = 23$ fois, soit $\\frac{23}{40} = 0{,}575 = 57{,}5\\,\\%$."
+    commentaire: "Les deux fréquences s'ajoutent : $0{,}425 + 0{,}575 = 1$."
+  - enonce: "On lance un dé 50 fois : 1 sort 7 fois, 2 sort 9 fois, 3 sort 8 fois, 4 sort 10 fois, 5 sort 6 fois et 6 sort 10 fois. Construire le tableau d'effectifs et de fréquences."
+    solution: "Effectif total : $7 + 9 + 8 + 10 + 6 + 10 = 50$. Fréquences : 0,14 ; 0,18 ; 0,16 ; 0,2 ; 0,12 ; 0,2. Leur somme est $0{,}14 + 0{,}18 + 0{,}16 + 0{,}2 + 0{,}12 + 0{,}2 = 1$."
+    commentaire: "Les fréquences sont proches de $\\frac{1}{6}$ (environ 0,17) sans lui être égales."
+  - enonce: "Deux élèves lancent chacun une pièce 10 fois. Léa obtient 7 « pile », Max obtient 4 « pile ». L'un des deux s'est-il trompé ?"
+    solution: "Non. Les fréquences sont 0,7 et 0,4 : les séries courtes varient beaucoup. En réunissant les deux séries, on obtient 11 « pile » sur 20 lancers, soit une fréquence de 0,55."
+    commentaire: "Mettre les séries en commun donne une fréquence plus proche de 0,5."
+contreExemples:
+  - enonce: "Sur 10 lancers d'une pièce équilibrée, on doit obtenir exactement 5 « pile ». (faux)"
+    pourquoiFaux: "L'équilibre de la pièce ne garantit pas ce que donne une série précise. Obtenir 4, 6 ou 7 « pile » est tout à fait normal. La probabilité de « pile » est $\\frac{1}{2}$, mais les fréquences observées fluctuent."
+  - enonce: "On a obtenu 0 fois le 6 en 5 lancers, donc le dé est truqué. (faux)"
+    pourquoiFaux: "Sur une série courte, il est possible de ne jamais obtenir une face. Pour soupçonner un dé truqué, il faudrait beaucoup plus de lancers."
+erreursFrequentes:
+  - erreur: "Calculer la fréquence en divisant par le nombre d'issues possibles au lieu du nombre total de répétitions."
+    cause: "L'élève confond « 6 faces du dé » et « 50 lancers »."
+    commentAider: "Demander : « Combien de fois a-t-on lancé le dé ? » C'est ce nombre qui est au dénominateur. Faire vérifier que la somme des fréquences est 1."
+  - erreur: "Croire que la série observée doit coïncider exactement avec la probabilité."
+    cause: "L'élève pense qu'une expérience « équilibrée » donne forcément des résultats répartis à égalité."
+    commentAider: "Comparer les résultats de plusieurs élèves : ils sont tous différents. Faire constater que cela ne signifie pas qu'il y a une erreur."
+expliquer:
+  - "Organiser un petit jeu en famille : chacun lance 10 fois une pièce, on note les résultats. On compare chaque série avec l'idée « moitié pile, moitié face », puis on additionne les séries de tous les joueurs pour voir ce que donne le total."
+  - "Utiliser un tableau à remplir au fur et à mesure avec des bâtons regroupés par cinq. Cela évite d'oublier un résultat et rend le comptage visible."
+  - "Pour un dé, utiliser une feuille quadrillée et colorier une case par lancer dans la colonne du résultat : les six colonnes obtenues ont des hauteurs proches, mais pas identiques."
+questions:
+  - question: "On lance 20 fois un dé et on obtient 3 fois le 6. Quelle est la fréquence du 6 ?"
+    reponseAttendue: "$\\frac{3}{20} = 0{,}15 = 15\\,\\%$."
+  - question: "Pourquoi les résultats de deux élèves qui ont lancé 10 fois la même pièce sont-ils différents ?"
+    reponseAttendue: "Parce que le hasard rend chaque série imprévisible : les fréquences varient d'une série à l'autre."
+  - question: "Les effectifs d'un tableau sont 5, 7, 8. Quelle est l'effectif total, et la fréquence de la deuxième issue ?"
+    reponseAttendue: "Total 20 ; fréquence $\\frac{7}{20} = 0{,}35$."
+  - question: "Que doit valoir la somme de toutes les fréquences du tableau ?"
+    reponseAttendue: "1 (ou 100 %)."
+vocabulaire:
+  - terme: "effectif"
+    definition: "Le nombre de fois qu'une issue est sortie pendant la série d'expériences."
+  - terme: "fréquence"
+    definition: "L'effectif d'une issue divisé par le nombre total de répétitions."
+  - terme: "série"
+    definition: "Un ensemble de répétitions de la même expérience (par exemple 20 lancers)."
+pourAllerPlusLoin: |
+  Plus on regroupe de lancers, plus les fréquences ont tendance à s'approcher de la probabilité. Les logiciels et les
+  tableurs permettent de simuler des milliers de lancers : c'est une façon d'observer cette tendance, mais ce n'est
+  pas demandé à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item unique couvert dans le coeur : repetition materielle, tableau d'effectifs et de frequences (methode, exemples 1-2, questions). Calculs recalcules (17/40=0,425 ; 23/40=0,575 ; effectifs du de = 50 et frequences de somme 1 ; 11/20=0,55 ; 3/20=0,15 ; 7/20=0,35) : justes."
+      - "La tendance des frequences est presentee comme une observation (pas de loi des grands nombres formelle), conforme a horsProgramme."
+      - "Mineur : le contre-exemple 1 utilise la probabilite 1/2 sans que equiprobabilite-echelle-5e soit en prerequis (elle est en voirAussi)."
+  majLe: 2026-11-28

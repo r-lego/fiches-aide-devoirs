@@ -1,0 +1,85 @@
+id: maths/sequences-instructions-6e
+titre: "Pensée informatique : instructions, séquences et répétitions"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.pensee-informatique.informatique-instruction
+  - college-c3-2025.maths.6e.pensee-informatique.informatique-produire-executer
+  - college-c3-2025.maths.6e.pensee-informatique.informatique-repetition
+prerequis: []
+voirAussi: [maths/lexique-codage-figures-6e]
+dureeLecture: 5
+enBref: >
+  Un programme est une suite d'instructions précises, exécutées dans l'ordre. On apprend à repérer une instruction, à
+  écrire une séquence qui accomplit une tâche, à l'exécuter à la main, et à utiliser une répétition (« répéter n fois »)
+  quand la même suite se reproduit.
+programme:
+  attendus:
+    - "Identifier une instruction ou une séquence d'instructions."
+    - "Produire et exécuter une séquence d'instructions (sur papier, avec un robot ou dans un environnement de programmation par blocs comme Scratch)."
+    - "Répéter à la main une séquence d'instructions pour accomplir une tâche imposée, et reconnaître quand une répétition simplifie l'écriture."
+  horsProgramme:
+    - "Les variables, les conditions (si… alors) et les fonctions ne sont pas demandées dans ces items."
+    - "Un langage particulier n'est pas imposé : tout environnement adapté choisi par l'enseignant convient."
+comprendre: |
+  Une **instruction** est un ordre précis et sans ambiguïté, que l'on peut exécuter sans réfléchir : « avancer de 3 cases »,
+  « tourner d'un quart de tour à droite ». Une **séquence** d'instructions est une suite d'ordres exécutés **dans
+  l'ordre**, un par un. Changer l'ordre change le résultat : avancer puis tourner n'amène pas au même endroit que tourner puis avancer.
+  **Produire** une séquence, c'est décomposer une tâche en instructions simples (déplacer un robot sur un quadrillage,
+  dessiner une figure) ; **exécuter**, c'est suivre pas à pas les instructions, à la main sur le papier ou en lançant le
+  programme. En cas d'erreur, on cherche l'instruction fautive, on la corrige et on relance.
+  Quand la même suite se reproduit, on utilise une **répétition** (boucle) : plutôt que d'écrire quatre fois « avancer de 3,
+  tourner à droite » pour tracer un carré, on écrit « répéter 4 fois : avancer de 3, tourner à droite d'un quart de tour ». Le
+  programme est plus court, plus lisible, et plus facile à modifier.
+methode:
+  etapes:
+    - "Décomposer la tâche en instructions simples et précises."
+    - "Écrire la séquence dans l'ordre."
+    - "Exécuter la séquence à la main (ou sur l'écran) et observer le résultat."
+    - "Si le résultat n'est pas celui attendu, repérer l'instruction à corriger."
+    - "Repérer les groupes d'instructions qui se répètent et les remplacer par « répéter n fois »."
+exemples:
+  - enonce: "Sur un quadrillage, un robot est en bas à gauche, tourné vers la droite. Séquence : avancer de 2 cases, tourner à gauche d'un quart de tour, avancer de 3 cases. Où arrive-t-il ?"
+    solution: "Il avance de 2 cases vers la droite, tourne vers le haut, puis avance de 3 cases : il se trouve à 2 cases à droite et 3 cases au-dessus de son départ."
+  - enonce: "Écrire une séquence qui fait tracer un carré de côté 3 cm."
+    solution: "Avancer de 3 cm ; tourner d'un quart de tour à droite ; avancer de 3 cm ; tourner d'un quart de tour à droite ; avancer de 3 cm ; tourner d'un quart de tour à droite ; avancer de 3 cm."
+  - enonce: "Réécrire la séquence précédente avec une répétition."
+    solution: "Répéter 4 fois : avancer de 3 cm, puis tourner d'un quart de tour à droite."
+    commentaire: "Dans un environnement de blocs, cela correspond à un bloc « répéter 4 fois » contenant deux blocs d'instruction."
+contreExemples:
+  - enonce: "« Pour aller à la porte : traverser la pièce. »"
+    pourquoiFaux: "Ce n'est pas une instruction exécutable à la lettre : « traverser la pièce » ne précise ni la direction ni la distance. Il faut des instructions précises (« avancer de 4 pas »)."
+  - enonce: "« Répéter 3 fois : avancer de 2 cases » est équivalent à « avancer de 2 cases, tourner, avancer de 2 cases, tourner, avancer de 2 cases ». »"
+    pourquoiFaux: "La deuxième séquence contient des rotations que la première n'a pas : elles ne conduisent pas au même endroit."
+erreursFrequentes:
+  - erreur: "Écrire les instructions dans le désordre ou en oublier une."
+    cause: "L'élève décrit le résultat final sans décomposer la tâche."
+    commentAider: "Faire exécuter pas à pas, avec un jouet ou à la main sur un quadrillage, et corriger à l'endroit où on se trompe."
+  - erreur: "Confondre le nombre de répétitions et les instructions répétées."
+    cause: "L'élève ne distingue pas ce qui est répété de combien de fois on le répète."
+    commentAider: "Écrire à voix haute : « Je répète quoi ? Combien de fois ? »."
+expliquer:
+  - "Faire jouer au « robot » : un élève donne des instructions (avancer, tourner) à un autre qui doit les suivre exactement, sans interpréter."
+  - "Utiliser une recette de cuisine comme séquence : l'ordre des instructions compte (casser les œufs avant de les battre)."
+  - "Si possible, faire programmer sur Scratch un lutin qui trace un carré, en plaçant d'abord les blocs un à un, puis en utilisant « répéter 4 fois »."
+questions:
+  - question: "Qu'est-ce qu'une séquence d'instructions ?"
+    reponseAttendue: "Une suite d'instructions exécutées dans l'ordre, l'une après l'autre."
+  - question: "Pourquoi l'ordre des instructions est-il important ?"
+    reponseAttendue: "Parce que changer l'ordre peut changer le résultat (avancer puis tourner n'est pas tourner puis avancer)."
+  - question: "Comment écrire « avancer de 2, tourner à droite » quatre fois à l'aide d'une répétition ?"
+    reponseAttendue: "Répéter 4 fois : avancer de 2, tourner à droite."
+  - question: "Un robot ne fait pas ce qu'on attend. Que fait-on ?"
+    reponseAttendue: "On exécute le programme pas à pas, on repère l'instruction qui pose problème, on la corrige et on recommence."
+vocabulaire:
+  - terme: "instruction"
+    definition: "Ordre précis qu'un robot ou un ordinateur peut exécuter."
+  - terme: "séquence"
+    definition: "Suite d'instructions exécutées l'une après l'autre."
+  - terme: "répétition (boucle)"
+    definition: "Instruction qui fait recommencer plusieurs fois un même groupe d'instructions."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

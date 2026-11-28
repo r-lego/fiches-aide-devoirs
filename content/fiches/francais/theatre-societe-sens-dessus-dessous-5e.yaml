@@ -1,0 +1,98 @@
+id: francais/theatre-societe-sens-dessus-dessous-5e
+titre: "Jouer au théâtre : la société sens dessus dessous"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.culture-litteraire.jouer-au-theatre-societe-sens-dessus-dessous
+prerequis: []
+voirAussi: [francais/lire-reciter-voix-corps-5e, francais/histoires-plaire-instruire-5e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait découvrir des pièces où l'ordre établi est bousculé : un valet plus malin que son
+  maitre, un laquais amoureux d'une reine, des rôles échangés. Le théâtre fait rire ou réfléchir en
+  inversant les places, et l'élève s'exerce aussi à le jouer.
+programme:
+  attendus:
+    - "Lire des pièces de théâtre (ou des extraits) qui mettent en scène des valets, des maitres et des rapports sociaux inversés ou contestés."
+    - "Comprendre comment le théâtre fait rire ou réfléchir en bousculant l'ordre établi."
+    - "Expérimenter le jeu théâtral : dire et jouer une scène, utiliser la voix, le corps, l'espace."
+    - "Écrire une courte scène de dialogue en s'inspirant des pièces lues."
+  horsProgramme:
+    - "Une histoire complète du théâtre (commedia dell'arte, théâtre antique) : on situe seulement les œuvres."
+    - "L'analyse savante des genres (comédie, drame, tragi-comédie) : on distingue simplement ce qui fait rire de ce qui émeut."
+    - "Exiger la connaissance d'une pièce précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Dans la vie, il y a des maitres et des serviteurs, des riches et des pauvres, des puissants et des gens ordinaires. Au
+  théâtre, on peut s'amuser à tout renverser : le valet est plus rusé que son maitre, le serviteur donne des leçons, on
+  échange les habits et les rôles. On dit que la société est « sens dessus dessous ». Le temps d'une représentation,
+  on peut se moquer des puissants, contester des règles injustes ou imaginer un autre monde.
+  Cela peut faire rire : par les malentendus (**quiproquos**), les ruses, les mots d'esprit, les gestes, les poursuites. Cela
+  peut aussi faire réfléchir ou émouvoir : la comédie se moque, mais elle montre des injustices ; certains drames ont une
+  fin triste, quand un personnage de condition modeste aime au-dessus de son rang.
+  Le texte de théâtre est écrit pour être joué : il contient des **répliques** (ce que disent les personnages) et des
+  **didascalies** (les indications de l'auteur : gestes, décor, ton), regroupées en actes et en scènes. Pour comprendre une
+  pièce, on la dit à voix haute et on la joue : cela montre pourquoi une réplique fait rire ou touche.
+methode:
+  etapes:
+    - "Lire la scène à voix haute à deux ou plusieurs, en repérant qui parle à qui."
+    - "Chercher les rapports de force : qui commande ? qui obéit ? qui est le plus malin ?"
+    - "Relever ce qui fait rire (malentendu, ruse, geste) ou émeut, et le justifier par une réplique."
+    - "S'essayer à jouer la scène : placement, voix, gestes, expressions, en suivant les didascalies."
+    - "Rédiger un court paragraphe : j'affirme, je cite une réplique, j'explique l'effet produit."
+  redaction: "Modèle : « Dans cette scène, le valet … car il dit : « … ». Cela fait rire parce que … et montre que … »"
+exemples:
+  - enonce: "Molière, *Les Fourberies de Scapin* (1671) : un valet qui aide de jeunes gens en trompant leurs pères."
+    solution: "Scapin utilise la ruse pour tirer d'embarras Octave et Léandre en trompant les pères Argante et Géronte. Le valet mène l'action et domine ses maitres."
+    commentaire: "Souvent étudiée en extraits : le comique vient des ruses, des gestes et des mots. À confirmer avec le choix de l'enseignant."
+  - enonce: "Marivaux, *Le Jeu de l'amour et du hasard* (1730) : des maitres et des valets échangent leur rôle."
+    solution: "Silvia et Dorante, qui ne se sont jamais vus, décident chacun de se déguiser en valet pour observer l'autre, en échangeant leurs rôles avec leurs valets. Les rôles inversés créent des quiproquos et des révélations sur l'amour."
+    commentaire: "Une pièce qui joue sur l'inversion des places : on ne sait plus qui est qui."
+  - enonce: "Beaumarchais, *Le Mariage de Figaro* (1784) : un valet qui défie le comte, son maitre."
+    solution: "Figaro, valet du comte Almaviva, s'oppose au comte qui veut séduire Suzanne, sa fiancée, et réussit à le tromper. La pièce ridiculise les privilèges de la noblesse."
+    commentaire: "Pièce célèbre pour sa critique sociale : le valet a plus d'esprit que son maitre."
+  - enonce: "Victor Hugo, *Ruy Blas* (1838) : l'amour d'un laquais pour une reine."
+    solution: "Un laquais, Ruy Blas, aime la reine d'Espagne et devient un temps un homme de pouvoir, avant un dénouement tragique. Le renversement des places conduit ici au drame, non au rire."
+    commentaire: "Montre que l'inversion sociale peut aussi émouvoir. Souvent étudiée en extraits."
+contreExemples:
+  - enonce: "« Au théâtre, une pièce qui bouscule l'ordre social est forcément une comédie. »"
+    pourquoiFaux: "*Ruy Blas* de Hugo (1838) renverse aussi les rangs, mais finit tragiquement : on ne rit pas toujours quand l'ordre est bousculé."
+  - enonce: "« Les didascalies sont les paroles que prononcent les acteurs. »"
+    pourquoiFaux: "Les paroles prononcées sont les répliques. Les didascalies sont les indications de l'auteur (gestes, décor, ton) qui ne se disent pas à voix haute."
+erreursFrequentes:
+  - erreur: "Lire une pièce comme un roman, sans penser à la scène."
+    cause: "L'élève ne se représente pas les personnages en train de jouer."
+    commentAider: "Proposer de lire à deux, en jouant, et de dire ce qu'on voit sur scène : où sont-ils ? que font-ils ?"
+  - erreur: "Confondre l'acteur, le personnage et l'auteur."
+    cause: "L'élève mélange la personne qui joue, celle qui est jouée et celle qui a écrit la pièce."
+    commentAider: "Faire un schéma à trois cases : qui a écrit (l'auteur), qui est joué (le personnage), qui joue (l'acteur ou l'actrice)."
+expliquer:
+  - "Partir d'un jeu connu : un jeu de rôles où le plus jeune devient « chef » pour un instant. L'élève sent le plaisir (et l'enjeu) de renverser les places."
+  - "Faire jouer une même scène deux fois : une fois en respectant les rôles sociaux (le valet obéit), une fois en les inversant (le valet commande). L'élève voit ce que l'auteur cherche à montrer."
+  - "Regarder, si possible, un extrait filmé d'une mise en scène : on compare avec le texte et on repère ce que les acteurs ajoutent (gestes, voix)."
+questions:
+  - question: "Qui commande et qui obéit dans cette scène ? Est-ce toujours le cas ?"
+    reponseAttendue: "Une réponse qui décrit les rôles et dit où ils s'inversent, avec une réplique pour preuve."
+  - question: "Qu'est-ce qui fait rire dans cette scène ?"
+    reponseAttendue: "Un malentendu, une ruse, un geste ou un mot d'esprit, justifié par une réplique."
+  - question: "Que veut dire l'auteur en mettant un valet au premier plan ?"
+    reponseAttendue: "Une réponse qui relie le comique à une critique ou une idée (le valet est intelligent, les privilèges sont injustes)."
+  - question: "Comment jouer cette réplique pour la rendre drôle ou touchante ?"
+    reponseAttendue: "On attend des choix de voix, de rythme et de geste justifiés par la situation."
+  - question: "Sujet d'écriture : écris un court dialogue où un serviteur donne une leçon à son maitre."
+    reponseAttendue: "Des répliques alternées, un rapport inversé, quelques didascalies et un effet comique ou critique."
+vocabulaire:
+  - terme: "réplique"
+    definition: "Ce que dit un personnage à son tour de parole dans un dialogue de théâtre."
+  - terme: "didascalie"
+    definition: "Indication de l'auteur (geste, ton, décor) qui n'est pas dite par les acteurs."
+  - terme: "quiproquo"
+    definition: "Malentendu où l'on prend une personne ou une chose pour une autre."
+  - terme: "valet"
+    definition: "Serviteur d'un maitre, personnage fréquent dans la comédie."
+pourAllerPlusLoin: |
+  On peut remarquer que ce type de valet malin vient d'une longue tradition de comédie, jusqu'au théâtre italien. Ce
+  n'est pas à exiger de l'élève.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

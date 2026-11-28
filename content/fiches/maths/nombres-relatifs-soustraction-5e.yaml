@@ -1,0 +1,85 @@
+id: maths/nombres-relatifs-soustraction-5e
+titre: "Soustraire des nombres relatifs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-soustraction
+prerequis: [maths/nombres-relatifs-addition-5e]
+voirAussi: [maths/relatifs-parentheses-ecriture-5e, maths/nombres-relatifs-problemes-5e]
+dureeLecture: 4
+enBref: >
+  Soustraire un nombre relatif revient à ajouter son opposé : a − b = a + (−b). Il suffit donc de
+  transformer la soustraction en addition, puis d'appliquer les règles de l'addition des relatifs.
+  On peut vérifier avec l'addition à trou.
+programme:
+  attendus:
+    - "Soustraire deux nombres décimaux relatifs."
+    - "Savoir que soustraire un nombre revient à ajouter son opposé."
+    - "Vérifier un résultat en revenant à l'addition (a − b = c signifie que b + c = a)."
+  horsProgramme:
+    - "La multiplication et la division de relatifs : elles sont étudiées en 4e."
+    - "La suppression de parenthèses dans des expressions longues est traitée dans une autre fiche."
+comprendre: |
+  Soustraire, c'est enlever, ou chercher l'écart entre deux nombres. Avec des relatifs, on veut un seul mécanisme : on
+  **transforme toute soustraction en addition**. La règle est : soustraire un nombre, c'est ajouter son opposé.
+  Prenons $(+5) - (+8)$. Soustraire $+8$ revient à ajouter $-8$ : $(+5) + (-8) = -3$.
+  Pour $(-4) - (-7)$, soustraire $-7$ revient à ajouter $+7$ : $(-4) + (+7) = +3$.
+  Pourquoi ? Le résultat d'une soustraction est le nombre qui, ajouté à ce qu'on soustrait, redonne le premier. Ici,
+  $(+3) + (-7) = -4$, donc $(-4) - (-7) = +3$. C'est aussi l'écart entre deux points de la droite : pour aller de
+  $-7$ à $-4$, on avance de 3. Avec des températures, l'écart entre $-5$ °C et $+12$ °C est $12 - (-5) = 17$ degrés.
+  Après la transformation, on est ramené à une addition de relatifs, dont les règles sont déjà connues.
+methode:
+  etapes:
+    - "Repérer le nombre qu'on soustrait (celui qui suit le signe −) et écrire son opposé."
+    - "Remplacer la soustraction par l'addition de cet opposé."
+    - "Calculer l'addition avec les règles de l'addition des relatifs."
+    - "Vérifier avec l'opération inverse : (résultat) + (nombre soustrait) doit redonner le premier nombre."
+  redaction: "Sur la copie : $(-4) - (-7) = (-4) + (+7) = +3$."
+exemples:
+  - enonce: "Calculer $(+5) - (+8)$."
+    solution: "$(+5) - (+8) = (+5) + (-8) = -3$."
+    commentaire: "Vérification : $(-3) + (+8) = +5$."
+  - enonce: "Calculer $(-4) - (-7)$."
+    solution: "$(-4) - (-7) = (-4) + (+7) = +3$."
+    commentaire: "Vérification : $(+3) + (-7) = -4$."
+  - enonce: "Calculer $(-2{,}5) - (+1{,}5)$."
+    solution: "$(-2{,}5) - (+1{,}5) = (-2{,}5) + (-1{,}5) = -4$."
+    commentaire: null
+  - enonce: "Quel écart y a-t-il entre $-5$ °C et $+12$ °C ? Calculer aussi $(+3{,}2) - (-1{,}8)$."
+    solution: "Écart : $(+12) - (-5) = (+12) + (+5) = +17$, soit 17 °C. Et $(+3{,}2) - (-1{,}8) = (+3{,}2) + (+1{,}8) = +5$."
+    commentaire: "On soustrait toujours la valeur de départ de la valeur d'arrivée pour obtenir une variation."
+contreExemples:
+  - enonce: "« $(-4) - (-7) = -11$ »"
+    pourquoiFaux: "On a ajouté 4 et 7 sans transformer la soustraction. Soustraire $-7$ revient à ajouter $+7$ : $(-4) + 7 = 3$. Vérification : $-11 + (-7)$ ne redonne pas $-4$."
+  - enonce: "« $(+5) - (+8) = +3$ »"
+    pourquoiFaux: "On a fait 8 − 5 : on a inversé les deux nombres. $5 - 8$ est négatif, puisqu'on enlève plus qu'on n'a : $(+5) - (+8) = -3$."
+erreursFrequentes:
+  - erreur: "Oublier de changer le signe du second nombre (écrire $(-4) - (-7) = (-4) + (-7)$)."
+    cause: "L'élève transforme « − » en « + » mais garde le signe du nombre soustrait."
+    commentAider: "Répéter : « moins, c'est plus l'opposé ». Faire écrire l'opposé à part avant de recopier : l'opposé de $-7$ est $+7$."
+  - erreur: "Inverser les deux nombres pour éviter le résultat négatif."
+    cause: "Avec les nombres sans signe, on apprend qu'on soustrait le petit au grand."
+    commentAider: "Montrer sur la droite graduée qu'en partant de 5 et en reculant de 8, on passe sous zéro."
+expliquer:
+  - "Utiliser la droite graduée : $(-4) - (-7)$ se lit comme « de quel nombre faut-il partir de $-7$ pour arriver à $-4$ ? » On avance de 3."
+  - "Faire un lien avec la monnaie : retirer une dette de 7 € à quelqu'un, c'est lui faire gagner 7 €. Soustraire un nombre négatif revient à ajouter un nombre positif."
+  - "Faire vérifier chaque soustraction avec une addition à trou, comme l'élève l'a déjà fait avec les entiers : $2 + \\dots = 7$ se complète par $7 - 2$."
+questions:
+  - question: "Combien font $(-3) - (-3)$ ?"
+    reponseAttendue: "$(-3) + (+3) = 0$."
+  - question: "Combien font $(+6) - (-2)$ ?"
+    reponseAttendue: "$(+6) + (+2) = +8$."
+  - question: "Combien font $(-5) - (+2)$ ?"
+    reponseAttendue: "$(-5) + (-2) = -7$."
+  - question: "Combien font $(+1) - (+4)$ ? Comment vérifier ?"
+    reponseAttendue: "$(+1) + (-4) = -3$. On vérifie : $(-3) + (+4) = +1$."
+vocabulaire:
+  - terme: "opposé"
+    definition: "Nombre de signe contraire et de même distance à zéro : l'opposé de $-7$ est $+7$."
+  - terme: "différence"
+    definition: "Résultat d'une soustraction."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

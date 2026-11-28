@@ -1,0 +1,85 @@
+id: maths/decimaux-division-6e
+titre: "Diviser un nombre décimal par un entier inférieur à 10, et problèmes"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.division-decimale
+  - college-c3-2025.maths.6e.nombres-calcul.division-decimale-problemes
+prerequis: [maths/division-euclidienne-6e, maths/numeration-rang-unites-6e]
+voirAussi: [maths/decimaux-arrondir-6e, maths/fractions-sens-quotient-6e]
+dureeLecture: 5
+enBref: >
+  Pour diviser un décimal par un entier inférieur à 10, on divise d'abord la partie entière, on
+  place la virgule au quotient, puis on continue la division avec les dixièmes, les centièmes…
+  On peut poursuivre jusqu'à un reste nul, ou s'arrêter à une valeur approchée.
+programme:
+  attendus:
+    - "Poser et effectuer la division d'un décimal par un entier non nul inférieur à 10, jusqu'à obtenir un quotient décimal ou une valeur approchée demandée."
+    - "Résoudre des problèmes de partage équitable ou de prix unitaire qui se résolvent par une division décimale."
+    - "Vérifier un quotient par la multiplication (quotient × diviseur = dividende) ou par un ordre de grandeur."
+  horsProgramme:
+    - "La division par un décimal (diviser par 0,5 ou par 1,2) : non exigée en 6e, car le diviseur est un entier inférieur à 10."
+comprendre: |
+  Diviser, c'est partager équitablement ou chercher combien de fois un nombre « rentre » dans un autre. Avec des entiers, la division euclidienne s'arrête avec un reste. Avec un décimal, on peut continuer le partage : le reste est converti en dixièmes, puis en centièmes.
+  Pour $7{,}5 \div 3$, on partage d'abord les 7 unités : 3 parts de 2, reste 1. On met la virgule au quotient, puis on partage les dixièmes : 1 unité = 10 dixièmes, plus les 5 dixièmes déjà là, soit 15 dixièmes ; $15 \div 3 = 5$. Le quotient est 2,5.
+  La virgule du quotient se place dès qu'on a utilisé le chiffre des unités du dividende. On peut abaisser des zéros à droite du dividende (7,5 = 7,50) pour continuer jusqu'à un reste nul.
+  Certaines divisions ne s'arrêtent jamais (10 ÷ 3 = 3,333…). On s'arrête alors à un rang demandé et l'on donne une valeur arrondie : $10 \div 3 \approx 3{,}33$ au centième.
+  Pour vérifier, on multiplie le quotient par le diviseur : on doit retrouver le dividende.
+methode:
+  etapes:
+    - "Estimer le quotient (par exemple 7,5 ÷ 3 est proche de 6 ÷ 3 = 2 ou 9 ÷ 3 = 3)."
+    - "Diviser la partie entière du dividende, écrire le quotient entier et le reste."
+    - "Placer la virgule au quotient, puis abaisser les dixièmes (puis les centièmes…) et continuer la division."
+    - "S'arrêter quand le reste est nul, ou au rang demandé (quotient arrondi)."
+    - "Vérifier : quotient × diviseur = dividende (ou valeur proche)."
+  redaction: "On écrit : $7{,}5 \\div 3 = 2{,}5$ car $3 \\times 2{,}5 = 7{,}5$."
+exemples:
+  - enonce: "Calculer $7{,}5 \\div 3$ et $8{,}4 \\div 4$."
+    solution: "$7{,}5 \\div 3 = 2{,}5$ (vérification : $3 \\times 2{,}5 = 7{,}5$). $8{,}4 \\div 4 = 2{,}1$ (vérification : $4 \\times 2{,}1 = 8{,}4$)."
+  - enonce: "Calculer $9 \\div 4$ en continuant la division jusqu'à un reste nul."
+    solution: "$9 = 2 \\times 4 + 1$ ; on met la virgule : 10 dixièmes $\\div 4$ = 2 dixièmes, reste 2 dixièmes ; 20 centièmes $\\div 4$ = 5 centièmes. Donc $9 \\div 4 = 2{,}25$."
+    commentaire: "Vérification : $4 \\times 2{,}25 = 9$."
+  - enonce: "Calculer $13{,}6 \\div 5$. Puis donner une valeur arrondie au centième de $10 \\div 3$."
+    solution: "$13{,}6 \\div 5 = 2{,}72$ (vérification : $5 \\times 2{,}72 = 13{,}6$). $10 \\div 3 = 3{,}333\\ldots$, donc $10 \\div 3 \\approx 3{,}33$ au centième."
+  - enonce: "Un ruban de 7,5 m est coupé en 6 morceaux de même longueur. Quelle est la longueur d'un morceau ? Un lot de 4 cahiers coûte 12,60 € : quel est le prix d'un cahier ?"
+    solution: "$7{,}5 \\div 6 = 1{,}25$ : chaque morceau mesure 1,25 m. $12{,}60 \\div 4 = 3{,}15$ : un cahier coûte 3,15 €."
+    commentaire: "On vérifie : $6 \\times 1{,}25 = 7{,}5$ et $4 \\times 3{,}15 = 12{,}60$."
+contreExemples:
+  - enonce: "$9 \\div 4 = 2{,}1$"
+    pourquoiFaux: "On a écrit « 2 reste 1 » comme 2,1. Or $4 \\times 2{,}1 = 8{,}4$ et non 9. Il faut continuer la division : $9 \\div 4 = 2{,}25$."
+  - enonce: "$0{,}6 \\div 3 = 2$"
+    pourquoiFaux: "On a oublié la virgule. $3 \\times 2 = 6$, pas 0,6. Le quotient est 0,2 car $3 \\times 0{,}2 = 0{,}6$."
+erreursFrequentes:
+  - erreur: "Oublier de placer la virgule au quotient, ou la placer au mauvais moment."
+    cause: "L'élève calcule chiffre par chiffre sans relier la virgule à la fin de la partie entière."
+    commentAider: "Faire dire : « J'ai fini avec les unités, donc je mets la virgule avant de descendre les dixièmes. » L'estimation permet de contrôler (7,5 ÷ 3 est proche de 2, pas de 25)."
+  - erreur: "S'arrêter au reste : « 9 ÷ 4 = 2 reste 1 » alors que le programme demande un quotient décimal."
+    cause: "L'élève confond division euclidienne (quotient entier et reste) et division décimale."
+    commentAider: "Demander : « Le problème parle d'un partage de longueur ou d'argent ? Peut-on partager le reste ? » Si oui, on continue avec des dixièmes."
+expliquer:
+  - "Utiliser le partage d'argent : 9 € à partager entre 4 personnes. Chacun reçoit 2 €, il reste 1 €, soit 10 pièces de 10 centimes ; chacun en reçoit 2 (0,2 €) et il reste 2 pièces, soit 20 pièces de 1 centime ; chacun en reçoit 5 (0,05 €). Total : 2,25 € par personne."
+  - "Associer la division à la multiplication à trous : $4 \\times \\dots = 9$. L'élève cherche le nombre manquant, puis vérifie par multiplication."
+  - "Faire remarquer que « 10 ÷ 3 » ne se termine pas : le quotient est alors une valeur approchée, donnée à un rang précis (au dixième, au centième)."
+questions:
+  - question: "Calculer 6,4 ÷ 4."
+    reponseAttendue: "1,6."
+  - question: "Calculer 7 ÷ 2 en continuant la division."
+    reponseAttendue: "3,5."
+  - question: "Calculer 15,3 ÷ 6. S'arrêter au dixième."
+    reponseAttendue: "2,55 exactement ; arrondi au dixième : 2,6."
+  - question: "Trois amis partagent 11,40 € équitablement. Combien chacun donne-t-il ?"
+    reponseAttendue: "$11{,}40 \\div 3 = 3{,}80$ € chacun."
+  - question: "Comment vérifier qu'un quotient est correct ?"
+    reponseAttendue: "On multiplie le quotient par le diviseur et on doit retrouver le dividende."
+vocabulaire:
+  - terme: "dividende"
+    definition: "Le nombre que l'on divise."
+  - terme: "diviseur"
+    definition: "Le nombre par lequel on divise."
+  - terme: "quotient"
+    definition: "Le résultat de la division."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

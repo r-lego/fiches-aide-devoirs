@@ -1,0 +1,83 @@
+id: francais/oral-dire-pour-etre-compris-6e
+titre: "Dire pour être compris : exposé, lecture devant un public, oral réflexif"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.oral.dire-pour-etre-compris
+prerequis: []
+voirAussi: [francais/lire-a-voix-haute-fluidite-6e, francais/participer-echanges-verbaux-6e]
+dureeLecture: 5
+enBref: >
+  Dire pour être compris, c'est préparer ce qu'on veut dire, l'organiser, et le dire clairement en regardant
+  son auditoire : raconter, expliquer, argumenter, partager ce qu'on a appris. L'élève lit aussi à voix haute un
+  texte devant un public, et utilise l'oral pour réfléchir à voix haute.
+programme:
+  attendus:
+    - "Réaliser une production orale, individuelle ou collective, claire et organisée, pour raconter, expliquer, argumenter, justifier ou partager des connaissances."
+    - "Lire devant un public, de manière claire et expressive, un texte littéraire ou documentaire."
+    - "Utiliser l'oral comme outil réflexif : dire à voix haute pour chercher, comprendre, vérifier sa pensée."
+  horsProgramme:
+    - "Un exposé long ou très structuré avec support numérique complexe : en 6e, on prépare un court exposé, avec quelques notes."
+    - "Une diction de comédien : on attend de la clarté et de l'expressivité, pas une performance."
+comprendre: |
+  Parler devant d'autres est une compétence qui se prépare. Pour **être compris**, il faut que le propos soit **clair** (phrases courtes, mots précis, voix audible) et **organisé** (un début qui annonce, un développement, une fin).
+  Selon le but, la production change : **raconter** (dans l'ordre, avec des détails), **expliquer** (étapes, exemples), **argumenter** (une opinion et des raisons), **justifier** (pourquoi on a répondu ainsi), **partager des connaissances** (un exposé sur un sujet).
+  La **lecture devant un public** demande de choisir un texte, de s'entraîner, puis de le lire clairement, avec expressivité, en regardant l'auditoire (voir la fiche sur la lecture à voix haute).
+  L'**oral réflexif** est une autre fonction : on parle pour réfléchir, par exemple en expliquant à voix haute comment on a trouvé une réponse. Dire à voix haute aide à voir ce qu'on a compris et ce qui reste flou.
+  Pour l'adulte : l'entraînement à la maison (se dire le texte à voix haute devant un miroir ou devant un proche) fait gagner énormément en confiance.
+  On rassure : tout le monde est un peu nerveux, et de petites notes (mots-clés, pas phrases entières) suffisent.
+methode:
+  etapes:
+    - "Choisir ce qu'on veut dire (le but) et pour qui (l'auditoire)."
+    - "Noter quelques mots-clés ou un plan en trois temps : annonce, développement, conclusion."
+    - "S'entraîner à voix haute plusieurs fois, en chronométrant et en veillant au volume et au débit."
+    - "Devant le public : se tenir droit, regarder les personnes, parler assez fort, ne pas se précipiter."
+    - "Après : dire ce qui a bien marché et un point à améliorer (voix, clarté, regard)."
+  redaction: "Modèle d'annonce : « Aujourd'hui, je vais vous présenter … . Je vous parlerai d'abord de … , puis de … , et pour finir de … . »"
+exemples:
+  - enonce: "Préparer un court exposé sur le chat. Quel plan en trois temps ?"
+    solution: "Annonce : « Je vais vous parler du chat. » Développement : son corps, ce qu'il mange, comment il vit. Conclusion : « Voilà pourquoi le chat est un animal domestique très apprécié. »"
+    commentaire: "Trois mots-clés sur une fiche (corps, nourriture, vie) suffisent."
+  - enonce: "Raconter un souvenir à l'oral : comment le structurer ?"
+    solution: "Situer (quand, où, avec qui), raconter dans l'ordre les trois moments importants, terminer par ce qui s'est passé à la fin ou ce qu'on a ressenti. On utilise « d'abord, puis, enfin »."
+  - enonce: "Utiliser l'oral pour réfléchir : l'élève explique à voix haute comment il a trouvé le résultat d'un problème. Quel bénéfice ?"
+    solution: "En s'expliquant, il découvre ce qu'il a compris, repère une étape oubliée et peut corriger lui-même une erreur."
+    commentaire: "L'oral réflexif ne sert pas à être évalué, mais à penser."
+contreExemples:
+  - enonce: "« Un bon exposé, c'est un texte entièrement écrit qu'on lit sans lever les yeux. »"
+    pourquoiFaux: "Lire sans regarder l'auditoire coupe le lien avec lui et rend la voix monotone. On s'appuie sur des notes courtes, en les redisant avec ses mots."
+  - enonce: "« Pour être compris, il faut parler très vite pour tout dire. »"
+    pourquoiFaux: "Parler trop vite empêche les autres de suivre. Il vaut mieux dire moins, mais clairement, à un rythme calme."
+erreursFrequentes:
+  - erreur: "Se précipiter, parler à voix basse, regarder ses notes ou le sol."
+    cause: "Le stress ou la peur du regard des autres."
+    commentAider: "S'entraîner d'abord devant un seul proche, puis deux. Demander de lever les yeux à la fin de chaque phrase. Rappeler que respirer et faire une pause rend plus clair."
+  - erreur: "Parler sans plan : passer d'une idée à l'autre sans annoncer ni conclure."
+    cause: "L'élève n'a pas préparé le fil de son propos."
+    commentAider: "Faire écrire trois mots-clés (début, milieu, fin) avant de parler. Entraîner à utiliser « d'abord », « ensuite », « pour finir »."
+expliquer:
+  - "Comparer la préparation d'un exposé à celle d'un voyage : on choisit la destination (le but), on repère les étapes (le plan), puis on part, sans oublier ses bagages (les notes)."
+  - "Enregistrer l'élève ou le filmer avec un téléphone, puis visionner ensemble pour repérer un point fort et un seul point à améliorer."
+  - "Faire jouer à l'adulte l'auditoire qui ne connaît rien au sujet : l'élève doit expliquer en mots simples, ce qui le force à être clair."
+  - "Proposer de dire à voix haute les étapes d'un devoir difficile avant de l'écrire, pour voir où l'on bute."
+questions:
+  - question: "Pour qui parles-tu, et que veux-tu qu'ils retiennent ?"
+    reponseAttendue: "Un auditoire précis et deux ou trois idées principales."
+  - question: "Quel est ton plan en trois temps ?"
+    reponseAttendue: "Annonce, développement en deux ou trois points, conclusion."
+  - question: "Comment fais-tu pour qu'on t'entende bien et qu'on te comprenne ?"
+    reponseAttendue: "Parler assez fort, ni trop vite, faire des pauses, regarder l'auditoire."
+  - question: "Qu'as-tu découvert en t'expliquant à voix haute ?"
+    reponseAttendue: "Une étape oubliée, une confusion ou une précision qui a aidé à comprendre."
+vocabulaire:
+  - terme: "exposé"
+    definition: "Présentation orale d'un sujet devant un public."
+  - terme: "auditoire"
+    definition: "Ensemble des personnes qui écoutent."
+  - terme: "oral réflexif"
+    definition: "Utilisation de la parole pour réfléchir, vérifier ce qu'on a compris et chercher une réponse."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

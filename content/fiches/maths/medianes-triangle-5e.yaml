@@ -1,0 +1,82 @@
+id: maths/medianes-triangle-5e
+titre: "Les médianes d'un triangle et le partage de l'aire"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.medianes
+  - college-c4-2026.maths.5e.espace-geometrie.mediane-aires-egales
+prerequis: [maths/aire-triangle-5e, maths/hauteurs-triangle-5e]
+voirAussi: [maths/mediatrices-cercle-circonscrit-5e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Une médiane d'un triangle est le segment qui joint un sommet au milieu du côté opposé. Elle partage le triangle en deux
+  triangles de même aire : ils ont des bases égales et la même hauteur.
+programme:
+  attendus:
+    - "Définir et tracer les médianes d'un triangle."
+    - "Démontrer qu'une médiane partage un triangle en deux triangles d'aires égales, en utilisant la formule de l'aire d'un triangle."
+  horsProgramme:
+    - "Position du centre de gravité (au tiers de chaque médiane) : au-delà de ce qui est demandé."
+    - "Théorème de la droite des milieux : notion de 4e."
+comprendre: |
+  Dans un triangle ABC, la **médiane issue de A** est le segment [AM], où M est le **milieu** du côté [BC]. On la trace en
+  trouvant d'abord le milieu M avec la règle graduée (la moitié de BC), puis en joignant A à M. Un triangle a trois médianes,
+  une par sommet. (Elles se coupent en un même point, observable sur la figure.)
+  **Propriété** : la médiane [AM] partage le triangle ABC en deux triangles, ABM et ACM, qui ont **la même aire**.
+  **Démonstration.** Soit H le pied de la hauteur issue de A sur (BC). Cette hauteur est commune aux deux triangles ABM et
+  ACM. Leurs bases [BM] et [MC] sont égales puisque M est le milieu de [BC]. L'aire de ABM est
+  $\frac{BM \times AH}{2}$, celle de ACM est $\frac{MC \times AH}{2}$. Comme $BM = MC$, ces deux aires sont égales. Chacune vaut
+  la moitié de l'aire de ABC.
+  Cette preuve n'utilise que la formule de l'aire d'un triangle et le fait que M est le milieu.
+methode:
+  etapes:
+    - "Pour tracer la médiane issue de A : mesurer [BC], placer son milieu M, puis tracer [AM]."
+    - "Pour comparer les aires : repérer la hauteur issue de A relative à (BC), commune à ABM et ACM."
+    - "Écrire l'aire de chaque petit triangle avec la formule base × hauteur ÷ 2."
+    - "Utiliser $BM = MC$ pour conclure que les aires sont égales."
+  redaction: "« M est le milieu de $[BC]$, donc $BM = MC$. Soit H le pied de la hauteur issue de A. $\\mathcal{A}_{ABM} = \\dfrac{BM \\times AH}{2}$ et $\\mathcal{A}_{ACM} = \\dfrac{MC \\times AH}{2}$. Comme $BM = MC$, on a $\\mathcal{A}_{ABM} = \\mathcal{A}_{ACM}$. »"
+exemples:
+  - enonce: "Dans le triangle ABC, $BC = 10$ cm. Quelle est la longueur de BM, où M est le milieu de [BC] ?"
+    solution: "$BM = 10 \\div 2 = 5$ cm."
+  - enonce: "ABC a pour base $BC = 10$ cm et pour hauteur issue de A la longueur 6 cm. M est le milieu de [BC]. Calculer les aires de ABC, ABM et ACM."
+    solution: "$\\mathcal{A}_{ABC} = \\dfrac{10 \\times 6}{2} = 30$ cm². Avec $BM = MC = 5$ cm : $\\mathcal{A}_{ABM} = \\dfrac{5 \\times 6}{2} = 15$ cm² et $\\mathcal{A}_{ACM} = 15$ cm². Chacune est la moitié de 30 cm²."
+  - enonce: "Rédiger la démonstration que la médiane [AM] partage ABC en deux triangles de même aire."
+    solution: "Soit H le pied de la hauteur issue de A. $\\mathcal{A}_{ABM} = \\dfrac{BM \\times AH}{2}$ et $\\mathcal{A}_{ACM} = \\dfrac{MC \\times AH}{2}$. Or M est le milieu de [BC], donc $BM = MC$. Les deux aires sont donc égales."
+    commentaire: "L'idée est de partager une hauteur commune entre deux triangles de bases égales."
+contreExemples:
+  - enonce: "« La médiane issue de A est perpendiculaire à (BC). »"
+    pourquoiFaux: "C'est la hauteur qui est perpendiculaire. La médiane passe par le milieu de [BC] ; elle n'est perpendiculaire à (BC) que dans des cas particuliers (par exemple triangle isocèle en A)."
+  - enonce: "« La médiane issue de A partage l'angle $\\widehat{A}$ en deux angles égaux. »"
+    pourquoiFaux: "C'est la bissectrice qui partage l'angle en deux angles égaux. La médiane partage le côté opposé en deux parties égales."
+erreursFrequentes:
+  - erreur: "Confondre médiane, médiatrice et hauteur."
+    cause: "Trois mots proches, trois droites remarquables différentes."
+    commentAider: "Médiane : sommet + milieu du côté opposé. Médiatrice : milieu + perpendiculaire. Hauteur : sommet + perpendiculaire."
+  - erreur: "Croire que les deux triangles formés par la médiane sont identiques (superposables)."
+    cause: "Même aire est confondu avec même forme."
+    commentAider: "Dessiner un triangle quelconque : les deux triangles ont la même aire, mais pas la même forme."
+expliquer:
+  - "Découper un triangle en papier, tracer une médiane et peser les deux morceaux sur une balance de cuisine : ils ont la même masse, donc la même aire."
+  - "Dessiner un triangle sur papier quadrillé et compter les carreaux dans chaque moitié."
+  - "Pour la démonstration : faire colorier la hauteur commune, puis comparer les deux bases."
+questions:
+  - question: "Qu'est-ce que la médiane issue de B dans le triangle ABC ?"
+    reponseAttendue: "Le segment qui joint B au milieu du côté [AC]."
+  - question: "Combien de médianes a un triangle ?"
+    reponseAttendue: "Trois, une par sommet."
+  - question: "Un triangle a une aire de 24 cm². Une médiane le partage en deux triangles. Quelle est l'aire de chacun ?"
+    reponseAttendue: "12 cm² chacun."
+  - question: "Pourquoi les deux petits triangles ont-ils la même hauteur ?"
+    reponseAttendue: "Parce qu'ils ont le même sommet A et que leurs bases sont sur la même droite (BC) : la hauteur issue de A est commune."
+vocabulaire:
+  - terme: "médiane"
+    definition: "Segment qui joint un sommet d'un triangle au milieu du côté opposé."
+  - terme: "pied d'une hauteur"
+    definition: "Point où la hauteur coupe la droite qui porte le côté opposé."
+pourAllerPlusLoin: |
+  Les trois médianes se coupent en un point appelé centre de gravité, situé aux deux tiers de chaque médiane à partir du
+  sommet : ce n'est pas exigé à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

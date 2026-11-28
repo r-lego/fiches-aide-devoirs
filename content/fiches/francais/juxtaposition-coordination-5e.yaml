@@ -1,0 +1,95 @@
+id: francais/juxtaposition-coordination-5e
+titre: "Juxtaposition, coordination et mots coordonnants : les effets de sens"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.juxtaposition-et-coordination-effets-de-sens
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.mots-coordonnants
+prerequis: [francais/relations-entre-propositions-5e]
+voirAussi: [francais/progression-coherence-texte-5e, francais/ponctuation-constituants-phrase-5e]
+dureeLecture: 4
+enBref: >
+  Les mots coordonnants sont au nombre de sept : mais, ou, et, donc, or, ni, car. Ils relient des mots, des groupes ou des
+  propositions de même rang, et chacun exprime un sens (opposition, choix, addition, conséquence, cause). La juxtaposition,
+  sans mot de liaison, donne au contraire un rythme rapide et laisse le lecteur deviner le lien.
+programme:
+  attendus:
+    - "Identifier les mots coordonnants : mais, ou, et, donc, or, ni, car."
+    - "Comprendre leur rôle syntaxique : relier des éléments de même rang (mots, groupes de mots, propositions)."
+    - "Comprendre leur rôle sémantique : dire la nature du lien (opposition, choix, addition, conséquence, cause…)."
+    - "Comprendre l'effet de la juxtaposition (rythme, rapidité, lien non dit) et de la coordination (lien explicite) dans un texte."
+  horsProgramme:
+    - "Les mots subordonnants et les propositions subordonnées : ils relèvent d'une autre fiche."
+    - "Les adverbes de liaison (« puis », « ensuite », « pourtant »…) : ce ne sont pas des mots coordonnants au sens strict, à ne pas exiger ici."
+comprendre: |
+  Sept petits mots ont le rôle de **mots coordonnants** : **mais, ou, et, donc, or, ni, car**. On retient souvent leur liste grâce
+  à la phrase « Mais où est donc Ornicar ? ».
+  Sur le plan de la construction, ils **relient des éléments de même rang** : deux mots (« petit **mais** rapide »), deux groupes
+  (« du thé **ou** du café ») ou deux propositions (« Il pleuvait **mais** nous sommes sortis »). On peut ainsi coordonner des éléments
+  qui ont la même fonction.
+  Sur le plan du sens, chacun apporte une nuance : **mais** oppose, **ou** propose un choix, **et** additionne ou enchaine,
+  **donc** exprime une conséquence, **car** donne une explication, **ni** coordonne deux négations, **or** introduit un
+  argument ou une circonstance nouvelle.
+  La **juxtaposition** fait le choix inverse : pas de mot de liaison, seulement une virgule, un point-virgule ou un deux-points.
+  Le texte avance vite, par petites touches, et le lecteur comprend lui-même le lien. On l'emploie pour accélérer un récit ou
+  énumérer des actions. La coordination, elle, rend le lien clair.
+methode:
+  etapes:
+    - "Repérer les verbes conjugués pour voir s'il s'agit de propositions ; sinon, relever les groupes reliés."
+    - "Chercher un des sept mots coordonnants entre les éléments, ou à défaut un signe de ponctuation (juxtaposition)."
+    - "Nommer le sens du mot : opposition (mais), choix (ou), addition (et), conséquence (donc), cause (car)…"
+    - "Dire l'effet dans le texte : lien explicite (coordination) ou rythme rapide et lien sous-entendu (juxtaposition)."
+  redaction: "Sur la copie : « « Mais » coordonne les deux propositions et marque l'opposition entre ce qu'on attendait et ce qui arrive. »"
+exemples:
+  - enonce: "Quel est l'effet de la juxtaposition : « Le vent **se lève**, les vagues **grossissent**, les bateaux **rentrent**. » ?"
+    solution: "Les propositions, juxtaposées par des virgules, se suivent vite : on a l'impression d'un enchainement rapide d'événements."
+    commentaire: "Aucun mot de liaison : le lecteur comprend de lui-même le lien entre ces événements."
+  - enonce: "Quel mot coordonnant et quel sens : « Il voulait sortir **mais** il pleuvait. » ?"
+    solution: "« Mais » : opposition entre le désir de sortir et la pluie."
+  - enonce: "Quel mot coordonnant, quel sens et que relie-t-il : « Tu veux du thé **ou** du café ? » ?"
+    solution: "« Ou » relie deux groupes nominaux de même rang et exprime un choix."
+  - enonce: "Remplacer « et » par un mot coordonnant plus précis : « Il a étudié et il a raté son examen. »"
+    solution: "Il a étudié **mais** il a raté son examen."
+    commentaire: "« Et » additionne seulement. « Mais » fait sentir que le résultat contredit ce qu'on attendait."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Car » exprime la conséquence et « donc » exprime la cause."
+    pourquoiFaux: "C'est l'inverse : « donc » introduit la conséquence (« Il pleut donc je prends un parapluie ») et « car » introduit la cause (« Je prends un parapluie car il pleut »)."
+  - enonce: "(Affirmation fausse) « Mais » ne peut relier que deux propositions."
+    pourquoiFaux: "Un mot coordonnant peut aussi relier deux mots ou deux groupes de mots, comme dans « petit mais rapide » ou « du thé ou du café »."
+erreursFrequentes:
+  - erreur: "Confondre « donc » et « car » (cause et conséquence)."
+    cause: "Les deux mots donnent un lien logique entre deux faits, et l'élève ne voit pas dans quel sens on lit."
+    commentAider: "Faire poser la question : « Quelle est la cause ? Quelle est la conséquence ? » puis faire réécrire la phrase avec l'autre mot."
+  - erreur: "Relier toutes les phrases d'un récit avec « et »."
+    cause: "« Et » est le mot de liaison le plus familier, utilisé aussi à l'oral."
+    commentAider: "Proposer de varier : une virgule (juxtaposition) pour aller vite, « mais » pour marquer une surprise, « donc » pour une conséquence."
+  - erreur: "Prendre « puis », « ensuite » ou « alors » pour des mots coordonnants."
+    cause: "Ces mots relient aussi des phrases, et l'élève les associe à « et »."
+    commentAider: "Rappeler la liste des sept mots (« Mais où est donc Ornicar ») : si le mot n'y est pas, ce n'est pas un mot coordonnant."
+expliquer:
+  - "Utiliser l'image de panneaux routiers : « mais » est un virage serré (le sens change de direction), « donc » une flèche tout droit (on continue), « ou » une bifurcation (un chemin ou l'autre), « car » un panneau qui indique d'où l'on vient. L'élève devine le chemin du sens."
+  - "Faire réécrire un même court passage sans aucun mot de liaison (juxtaposition) puis avec des mots coordonnants. Comparer le rythme et la clarté, pour voir ce que chaque choix apporte."
+  - "Faire apprendre la liste à l'aide de la phrase « Mais où est donc Ornicar ? » : on y retrouve les sept mots, dans l'ordre (« Ornicar » se découpe en or, ni, car)."
+questions:
+  - question: "Cite les sept mots coordonnants."
+    reponseAttendue: "Mais, ou, et, donc, or, ni, car."
+  - question: "Quel est le sens de « donc » dans « Il fait nuit donc nous rentrons » ?"
+    reponseAttendue: "Il exprime une conséquence : « nous rentrons » est la conséquence de « il fait nuit »."
+  - question: "Quel est l'effet de trois propositions juxtaposées dans un récit ?"
+    reponseAttendue: "Elles donnent du rythme et de la vitesse, et laissent le lecteur deviner le lien entre les faits."
+  - question: "Dans « Elle est gentille mais timide », que relie « mais » ?"
+    reponseAttendue: "Deux adjectifs (« gentille » et « timide ») : il oppose les deux qualités. Ce n'est pas une relation entre propositions."
+vocabulaire:
+  - terme: "mot coordonnant"
+    definition: "Mot qui relie des éléments de même rang. Les sept sont : mais, ou, et, donc, or, ni, car."
+  - terme: "juxtaposition"
+    definition: "Placement côte à côte de propositions, séparées par un signe de ponctuation, sans mot de liaison."
+  - terme: "effet de sens"
+    definition: "Ce que produit un choix d'écriture chez le lecteur (rythme, insistance, surprise, clarté)."
+pourAllerPlusLoin: |
+  On peut remarquer que « or » est rare à l'oral et sert à introduire un fait qui renverse ou éclaire ce qui précède (« Il croyait gagner. Or
+  il avait déjà perdu »). Ce n'est pas à exiger en 5e : l'essentiel est de savoir que « or » est un mot coordonnant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

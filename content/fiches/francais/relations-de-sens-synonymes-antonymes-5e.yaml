@@ -1,0 +1,82 @@
+id: francais/relations-de-sens-synonymes-antonymes-5e
+titre: "Synonymes, antonymes et autres relations de sens entre les mots"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.relations-de-sens-entre-les-mots
+prerequis: []
+voirAussi: [francais/polysemie-variations-de-sens-5e, francais/registres-de-langue-5e]
+dureeLecture: 4
+enBref: >
+  Les mots sont liés entre eux par le sens : les synonymes disent à peu près la même chose, les
+  antonymes s'opposent, d'autres relations existent (un mot plus général, un mot plus précis).
+  Savoir les repérer et les nommer aide à comprendre, à éviter les répétitions et à mieux écrire.
+programme:
+  attendus:
+    - "Reconnaitre des relations de sens entre des mots : synonymie, antonymie, mot plus général et mot plus précis."
+    - "Nommer ces relations avec le bon terme."
+    - "Choisir un synonyme adapté au contexte, pour varier son vocabulaire."
+  horsProgramme:
+    - "Classer finement les types d'antonymes (contraires complémentaires, graduels, réciproques) : la distinction simple « mots contraires » suffit."
+    - "Maitriser les termes savants (hyperonyme, hyponyme) : on peut parler de mot plus général et de mot plus précis."
+comprendre: |
+  Deux mots sont **synonymes** quand ils ont un sens très proche et peuvent se remplacer dans une phrase, par exemple
+  « joli » et « beau ». Un synonyme parfait est rare : « maigre » et « mince » ne disent pas tout à fait la même chose.
+  Deux mots sont **antonymes** quand leur sens s'oppose : « grand » et « petit », « arriver » et « partir ».
+  Une troisième relation est très utile : celle du **mot plus général** et du **mot plus précis**. « Animal » est plus
+  général que « chien », qui est plus général que « caniche ». Pour décrire, on choisit le mot le plus précis possible :
+  « un bouleau » dit plus qu'« un arbre ».
+  Ces relations dépendent du contexte. « Chaud » s'oppose à « froid » pour une boisson, mais à « frais » pour une
+  brise d'été. Pour choisir un synonyme, on le teste dans la phrase : le sens, le registre (familier, courant, soutenu)
+  et la construction doivent convenir. On peut aussi utiliser un dictionnaire de synonymes, en vérifiant ensuite le
+  sens exact du mot choisi.
+methode: null
+exemples:
+  - enonce: "Trouver un synonyme de **courageux** et un antonyme."
+    solution: "Synonyme : brave (ou vaillant). Antonyme : lâche (ou peureux)."
+    commentaire: "On vérifie en remplaçant dans une phrase : « Un soldat courageux » devient « Un soldat brave »."
+  - enonce: "Dans « Il **regarde** le paysage », remplacer « regarde » par un verbe plus précis, selon que l'on observe longuement ou que l'on jette un coup d'œil."
+    solution: "« Il contemple le paysage » (longuement) ; « Il aperçoit le paysage » (rapidement)."
+    commentaire: "Un mot plus précis apporte une nuance. « Regarder » est le mot général."
+  - enonce: "Ranger du plus général au plus précis : « tulipe », « fleur », « plante »."
+    solution: "« plante » → « fleur » → « tulipe »."
+    commentaire: "Chaque mot est un cas particulier du précédent."
+contreExemples:
+  - enonce: "« « Grand » est un synonyme de « gros ». »"
+    pourquoiFaux: "« Grand » parle de la taille, « gros » de la corpulence ou du volume. Un grand garçon peut être mince. Ce sont des mots voisins, pas des synonymes."
+  - enonce: "« L'antonyme de « chaud » est toujours « froid ». »"
+    pourquoiFaux: "Tout dépend du contexte : pour un climat ou une brise, on opposera « chaud » à « frais » ou « tempéré ». « Toujours » est donc inexact."
+erreursFrequentes:
+  - erreur: "Remplacer un mot par un synonyme sans vérifier que la phrase reste correcte."
+    cause: "L'élève pense que deux synonymes sont interchangeables partout."
+    commentAider: "Faire relire la phrase à voix haute avec le synonyme et se demander si le sens, le ton et la construction sont les mêmes."
+  - erreur: "Confondre antonyme et synonyme, ou citer un mot de la même famille comme antonyme."
+    cause: "L'élève retient seulement que les deux mots « vont ensemble »."
+    commentAider: "Proposer une question simple : « Ces deux mots disent-ils la même chose, le contraire, ou autre chose ? »"
+expliquer:
+  - "Utiliser une échelle : « tiède, chaud, brulant ». Les mots proches ne sont pas identiques, ils se placent à des degrés différents."
+  - "Jouer à remplacer « dire » dans un petit récit (murmurer, crier, annoncer, avouer) : l'élève constate que le choix du verbe change la scène."
+  - "Faire un classement à trois colonnes (« même sens », « sens contraire », « plus précis ») avec des étiquettes de mots à ranger."
+questions:
+  - question: "Quel est un synonyme de « bavard » ? Un antonyme ?"
+    reponseAttendue: "Synonyme : loquace, volubile. Antonyme : silencieux, taciturne. Toute réponse proche de ces mots est acceptable si l'élève la justifie."
+  - question: "« Rose » et « fleur » sont-ils synonymes ?"
+    reponseAttendue: "Non : « fleur » est le mot plus général, « rose » est plus précis."
+  - question: "Pourquoi ne remplace-t-on pas « très fatigué » par « un peu las » ?"
+    reponseAttendue: "Parce que l'intensité n'est pas la même : les mots sont proches, mais pas synonymes dans cette phrase."
+  - question: "Comment éviter de répéter « dire » plusieurs fois dans un récit ?"
+    reponseAttendue: "En choisissant des verbes plus précis (murmurer, répondre, s'exclamer) adaptés au contexte."
+vocabulaire:
+  - terme: "synonyme"
+    definition: "Mot qui a un sens très proche d'un autre mot et peut souvent le remplacer."
+  - terme: "antonyme"
+    definition: "Mot dont le sens s'oppose à celui d'un autre mot."
+  - terme: "mot plus général, mot plus précis"
+    definition: "« Animal » est plus général que « chat » ; « chat » est plus précis qu'« animal »."
+pourAllerPlusLoin: |
+  Les linguistes appellent hyperonyme le mot plus général et hyponyme le mot plus précis. Ces termes ne sont pas
+  exigés en 5e : l'important est de savoir passer d'un mot à l'autre.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

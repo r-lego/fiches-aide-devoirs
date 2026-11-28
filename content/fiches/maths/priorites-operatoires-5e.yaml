@@ -1,0 +1,92 @@
+id: maths/priorites-operatoires-5e
+titre: "Priorités opératoires et enchaînement de calculs"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.priorites-operatoires
+  - college-c4-2026.maths.5e.nombres-calcul.enchainer-operations
+prerequis: [maths/priorites-operatoires-6e]
+voirAussi: [maths/traduire-expression-5e, maths/puissances-valeur-numerique-5e]
+dureeLecture: 4
+enBref: >
+  Dans un calcul sans parenthèses, la multiplication et la division se font avant l'addition et la
+  soustraction. Les parenthèses se calculent en premier. À niveau égal, on calcule de gauche à droite.
+  On écrit chaque étape sur une ligne, en recopiant ce qui n'a pas encore été calculé.
+programme:
+  attendus:
+    - "Connaître et appliquer les priorités opératoires : parenthèses, puis multiplications et divisions, puis additions et soustractions."
+    - "À niveau de priorité égal, calculer de gauche à droite."
+    - "Enchaîner plusieurs opérations en écrivant les étapes de calcul, une ligne par étape."
+  horsProgramme:
+    - "Les puissances dans les calculs et les nombres relatifs : ils ont leurs propres fiches."
+    - "Les parenthèses imbriquées complexes (au-delà de deux niveaux) : on reste sur des expressions courtes."
+comprendre: |
+  Une même suite de nombres et d'opérations peut donner plusieurs résultats selon l'ordre de calcul. Pour que tout le
+  monde obtienne le même, les mathématiciens ont convenu de règles. Ce n'est pas une démonstration : c'est une
+  convention, comme le sens de la circulation.
+  Règle 1 : on calcule d'abord ce qui est entre **parenthèses**. Règle 2 : sans parenthèses, les **multiplications et
+  divisions** passent avant les **additions et soustractions**. Règle 3 : quand il n'y a que des opérations de même
+  niveau (par exemple $20 - 8 + 3$, ou $24 \div 4 \times 3$), on calcule de gauche à droite.
+  Dans $3 + 4 \times 5$, on calcule donc $4 \times 5 = 20$ d'abord, puis $3 + 20 = 23$. L'idée sous-jacente : une
+  multiplication est une addition répétée, elle « colle » ses nombres ensemble.
+  À la rédaction, chaque ligne reprend le calcul en n'effectuant qu'une étape (ou plusieurs étapes indépendantes), et
+  recopie le reste tel quel.
+methode:
+  etapes:
+    - "Repérer les parenthèses : on calcule d'abord leur contenu, en appliquant les mêmes règles à l'intérieur."
+    - "Entourer ou souligner les multiplications et divisions et les effectuer (de gauche à droite s'il y en a plusieurs)."
+    - "Effectuer ensuite les additions et soustractions, de gauche à droite."
+    - "Écrire chaque étape sur une ligne, en recopiant ce qui n'est pas encore calculé, puis donner le résultat final."
+  redaction: "Sur la copie : $A = 5 + 2 \\times (7 - 3) - 12 \\div 4$ puis $A = 5 + 2 \\times 4 - 3$ puis $A = 5 + 8 - 3$ puis $A = 10$."
+exemples:
+  - enonce: "Calculer $3 + 4 \\times 5$ puis $(3 + 4) \\times 5$."
+    solution: "$3 + 4 \\times 5 = 3 + 20 = 23$. $(3 + 4) \\times 5 = 7 \\times 5 = 35$."
+    commentaire: "Les mêmes nombres et les mêmes signes donnent deux résultats : les parenthèses changent l'ordre de calcul."
+  - enonce: "Calculer $20 - 8 + 3$ et $24 \\div 4 \\times 3$."
+    solution: "$20 - 8 + 3 = 12 + 3 = 15$. $24 \\div 4 \\times 3 = 6 \\times 3 = 18$."
+    commentaire: "Opérations de même niveau : on va de gauche à droite."
+  - enonce: "Calculer $18 - 6 \\div 3 + 2 \\times 5$."
+    solution: "$18 - 6 \\div 3 + 2 \\times 5 = 18 - 2 + 10 = 16 + 10 = 26$."
+    commentaire: "Les deux opérations prioritaires ($6 \\div 3$ et $2 \\times 5$) peuvent être faites sur la même ligne."
+  - enonce: "Calculer $A = 5 + 2 \\times (7 - 3) - 12 \\div 4$."
+    solution: "$A = 5 + 2 \\times 4 - 12 \\div 4 = 5 + 8 - 3 = 10$."
+    commentaire: "On commence par la parenthèse, puis par les opérations prioritaires, enfin addition et soustraction."
+contreExemples:
+  - enonce: "« $3 + 4 \\times 5 = 7 \\times 5 = 35$ »"
+    pourquoiFaux: "On a fait l'addition avant la multiplication, alors qu'elle n'est pas prioritaire. Le bon résultat est $3 + 20 = 23$."
+  - enonce: "« $24 \\div 4 \\times 3 = 24 \\div 12 = 2$ »"
+    pourquoiFaux: "Il faut aller de gauche à droite : $24 \\div 4 = 6$, puis $6 \\times 3 = 18$. Multiplier d'abord 4 par 3 est une erreur."
+  - enonce: "« $20 - 8 + 3 = 20 - 11 = 9$ »"
+    pourquoiFaux: "On a additionné 8 et 3 avant de les retrancher, alors que l'opération de gauche passe d'abord : $20 - 8 = 12$, puis $12 + 3 = 15$."
+erreursFrequentes:
+  - erreur: "Calculer strictement de gauche à droite, sans tenir compte des priorités ($3 + 4 \\times 5 = 35$)."
+    cause: "C'est le sens de lecture, et certaines calculatrices simples calculent dans l'ordre où on tape."
+    commentAider: "Faire raconter une situation : « 3 euros plus 4 pièces de 5 euros » vaut 23 euros, pas 35. La priorité de la multiplication vient du sens des opérations."
+  - erreur: "Perdre des termes en recopiant : écrire $5 + 8 - 3$ puis $5 + 5$."
+    cause: "À chaque ligne, l'élève calcule plusieurs choses à la fois et oublie ce qu'il n'a pas encore calculé."
+    commentAider: "Demander de recopier tout le calcul à chaque ligne, en ne changeant que la partie calculée. Il peut barrer ce qu'il a fait au fur et à mesure."
+expliquer:
+  - "Faire constater que sans règle, personne ne serait d'accord : demander à l'élève de calculer $3 + 4 \\times 5$ dans l'ordre de lecture puis avec la règle, et de dire lequel correspond à la situation « 3 € plus 4 pièces de 5 € »."
+  - "Imaginer les priorités comme un ordre de passage : les parenthèses sont le « premier guichet », la multiplication et la division le deuxième, l'addition et la soustraction le troisième. Au sein d'un même guichet, on passe dans l'ordre de la file."
+  - "Pour l'enchaînement, proposer une règle de présentation : une ligne = une étape, et le signe « = » est toujours aligné sous le précédent."
+questions:
+  - question: "Combien font $2 + 3 \\times 4$ et $(2 + 3) \\times 4$ ?"
+    reponseAttendue: "$2 + 12 = 14$ et $5 \\times 4 = 20$."
+  - question: "Combien font $18 - 6 \\div 3$ ?"
+    reponseAttendue: "$18 - 2 = 16$ : la division est prioritaire."
+  - question: "Combien font $30 \\div 5 \\times 2$ ?"
+    reponseAttendue: "$6 \\times 2 = 12$ : même niveau, on va de gauche à droite."
+  - question: "Combien font $10 - (4 - 1) \\times 2$ ?"
+    reponseAttendue: "$10 - 3 \\times 2 = 10 - 6 = 4$."
+  - question: "Pourquoi écrit-on $3 + 4 \\times 5 = 23$ et non 35 ?"
+    reponseAttendue: "Parce que la multiplication est prioritaire sur l'addition : on calcule $4 \\times 5 = 20$ avant d'ajouter 3."
+vocabulaire:
+  - terme: "priorité opératoire"
+    definition: "Règle qui dit dans quel ordre effectuer les opérations d'un calcul."
+  - terme: "parenthèses"
+    definition: "Signes qui entourent une partie du calcul à effectuer en premier."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

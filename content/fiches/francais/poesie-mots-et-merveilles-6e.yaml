@@ -1,0 +1,98 @@
+id: francais/poesie-mots-et-merveilles-6e
+titre: "Chanter et enchanter le monde : mots et merveilles (poésie)"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.culture-litteraire.poesie-mots-et-merveilles
+prerequis: []
+voirAussi: [francais/lire-a-voix-haute-fluidite-6e, francais/reconnaitre-genre-texte-6e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait lire des poèmes de différentes époques. Au-delà de la forme (vers, strophes, rimes), la force
+  de la poésie vient de ses images et de son pouvoir d'évocation : les mots font voir, entendre et ressentir
+  le monde autrement. L'élève lit, dit, apprend et écrit des poèmes.
+programme:
+  attendus:
+    - "Lire des poèmes de différentes époques et reconnaître les aspects formels (vers, strophes, rimes)."
+    - "Mesurer que la force de la poésie réside dans ses images et son pouvoir d'évocation, au-delà de la forme."
+    - "Dire des poèmes à voix haute, en en rendant le rythme et les images."
+    - "Écrire à son tour de courts poèmes en jouant avec les mots, les images et les sonorités."
+  horsProgramme:
+    - "Le comptage précis des syllabes, les types de rimes et les formes fixes (sonnet, ballade) : à ce niveau, on repère les vers, les strophes et les rimes sans analyse savante."
+    - "L'histoire des mouvements littéraires (Pléiade, romantisme, surréalisme…) : on situe simplement un poème dans le temps."
+    - "Exiger la connaissance d'une œuvre précise : le choix des poèmes revient à l'enseignant."
+comprendre: |
+  Un poème se reconnaît à son aspect : des **vers** (lignes courtes), regroupés en **strophes** (paragraphes de poésie), souvent avec des **rimes**
+  (des vers qui finissent par le même son). Mais la forme n'est pas l'essentiel : certains poèmes ne riment pas, d'autres sont en prose.
+  Ce qui fait la force d'un poème, ce sont ses **images**. Une **comparaison** rapproche deux choses avec un mot de comparaison
+  (« la lune est comme un pain »). Une **métaphore** les rapproche sans ce mot (« la lune est un pain »). Ces images font voir le monde
+  autrement. Les **sonorités** (répétition de sons) et le **rythme** (longueur des vers, pauses) comptent aussi.
+  Le titre du thème, « Chanter et enchanter le monde », dit le but : le poète chante ce qu'il voit et enchante le lecteur en montrant le monde comme une merveille.
+  Pour l'adulte qui aide : on n'a pas besoin de « tout comprendre ». On peut demander « Qu'est-ce que tu vois quand tu lis ce vers ? » et accepter
+  plusieurs réponses. Lire à voix haute, plusieurs fois, aide beaucoup.
+methode:
+  etapes:
+    - "Lire le poème à voix haute plusieurs fois, en respectant les pauses et le rythme."
+    - "Repérer la forme : combien de strophes, de vers, y a-t-il des rimes ?"
+    - "Relever une ou deux images (comparaison, métaphore) et dire ce qu'elles font imaginer."
+    - "Dire ce que le poème fait ressentir (joie, calme, étonnement, tristesse) et quels mots y contribuent."
+    - "Rédiger un court paragraphe : j'affirme ce que le poème fait ressentir, je cite une image, j'explique son effet."
+  redaction: "Modèle : « Ce poème donne une impression de … . Le poète écrit « … ». Cette image fait imaginer … , ce qui montre que … . »"
+exemples:
+  - enonce: "Pierre de Ronsard, « Mignonne, allons voir si la rose… » (XVIe siècle) : le poète compare une rose qui se fane à la beauté d'une jeune femme."
+    solution: "Une comparaison filée : la rose, belle le matin, est fanée le soir ; la beauté passe de même. Le poème invite à profiter du moment présent."
+    commentaire: "Poème souvent étudié. Il montre qu'une image peut porter une idée (le temps qui passe)."
+  - enonce: "Guillaume Apollinaire, *Calligrammes* (1918) : des poèmes dont les mots dessinent des formes, par exemple la pluie qui coule."
+    solution: "Des calligrammes : la disposition des mots sur la page fait voir ce que le poème évoque, comme des lignes de pluie."
+    commentaire: "Recueil souvent proposé en classe car l'effet est visible. À confirmer avec le choix de l'enseignant."
+  - enonce: "Robert Desnos, *Chantefables* (1944) : de courts poèmes pour enfants, aux rimes simples et aux animaux étonnants."
+    solution: "Des poèmes courts, ludiques, faciles à dire et à apprendre : les sonorités et l'humour comptent autant que le sens."
+  - enonce: "Jacques Prévert, *Paroles* (1946) : des poèmes aux mots simples qui jouent sur l'inattendu."
+    solution: "Une poésie proche du langage de tous les jours, avec des images surprenantes qui font réfléchir ou sourire."
+    commentaire: "Recueil souvent étudié par extraits : à confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un poème, c'est un texte qui rime. »"
+    pourquoiFaux: "Certains poèmes ne riment pas ; d'autres textes riment sans être des poèmes. La rime est un aspect de la forme, pas ce qui définit la poésie."
+  - enonce: "« Dans « la lune est comme un pain », il y a une métaphore. »"
+    pourquoiFaux: "Le mot « comme » signale une comparaison. Il y aurait une métaphore dans « la lune est un pain »."
+erreursFrequentes:
+  - erreur: "Chercher « la bonne réponse » et dire « je ne comprends pas ce que le poète veut dire »."
+    cause: "L'élève croit qu'un poème a un sens unique et caché, comme une devinette."
+    commentAider: "Demander d'abord ce qu'il voit, entend, ressent. Une réponse personnelle appuyée sur un mot du poème est valable."
+  - erreur: "Confondre vers et phrase, ou strophe et paragraphe."
+    cause: "L'élève lit un poème comme un texte en prose, avec la ponctuation comme seul repère."
+    commentAider: "Faire compter les vers et les strophes à voix haute, en marquant la pause à la fin de chaque vers."
+expliquer:
+  - "Comparer le poète à un peintre qui n'a que des mots : une métaphore est un coup de pinceau qui fait voir une chose à travers une autre. Faire dessiner l'image d'un poème montre si elle a fonctionné."
+  - "Faire jouer au jeu « Tel que… » : compléter « La nuit est comme… », « Le vent est… ». L'élève invente des comparaisons et des métaphores avant de les repérer chez les poètes."
+  - "Dire le même poème de trois façons (en murmurant, en chantant, en parlant vite) et se demander laquelle convient : la voix fait sentir le rythme."
+  - "Apprendre un poème court par cœur, quelques vers par jour : cela donne du plaisir et fait entrer les images dans la mémoire."
+questions:
+  - question: "Combien y a-t-il de strophes et de vers ? Y a-t-il des rimes ?"
+    reponseAttendue: "Un décompte exact des strophes et des vers, et les mots qui riment s'il y en a."
+  - question: "Quelle image t'a le plus plu, et que te fait-elle imaginer ?"
+    reponseAttendue: "Une image recopiée avec une explication personnelle, par exemple : « la lune est un pain » fait imaginer une lune ronde et douce."
+  - question: "Où est la comparaison dans ce vers ? Quel mot la signale ?"
+    reponseAttendue: "Les deux éléments rapprochés et le mot de comparaison (comme, tel, pareil à…)."
+  - question: "Qu'est-ce que ce poème te fait ressentir, et quels mots y contribuent ?"
+    reponseAttendue: "Un sentiment précis (joie, calme, étonnement…) justifié par un ou deux mots du poème."
+  - question: "À ton tour : écris deux vers sur le vent avec une comparaison."
+    reponseAttendue: "Deux vers avec une comparaison claire, par exemple : « Le vent passe dans les arbres / comme un peigne dans des cheveux. »"
+vocabulaire:
+  - terme: "vers"
+    definition: "Ligne d'un poème : on passe à la ligne avant d'avoir rempli la largeur de la page."
+  - terme: "strophe"
+    definition: "Groupe de vers séparé des autres par un blanc."
+  - terme: "rime"
+    definition: "Retour du même son à la fin de deux vers."
+  - terme: "comparaison"
+    definition: "Image qui rapproche deux choses avec un mot de comparaison (comme, tel, pareil à…)."
+  - terme: "métaphore"
+    definition: "Image qui rapproche deux choses sans mot de comparaison."
+pourAllerPlusLoin: |
+  Facultatif : on peut observer que certains poèmes jouent avec les sonorités (répétition de sons) pour imiter un bruit, comme le vent ou la pluie. Le
+  nom savant de ce procédé n'est pas à exiger en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

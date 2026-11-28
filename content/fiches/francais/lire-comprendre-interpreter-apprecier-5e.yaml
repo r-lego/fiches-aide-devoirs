@@ -1,0 +1,91 @@
+id: francais/lire-comprendre-interpreter-apprecier-5e
+titre: "Lire un texte : comprendre, interpréter, donner son avis de lecteur"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.lecture.comprendre-interpreter-apprecier
+prerequis: [francais/strategies-mot-inconnu-6e]
+voirAussi: [francais/apprehender-une-oeuvre-5e, francais/ecrire-pour-apprendre-memoriser-5e]
+dureeLecture: 5
+enBref: >
+  Lire, ce n'est pas seulement déchiffrer : c'est comprendre ce que dit le texte, l'interpréter
+  (ce qu'il laisse entendre) et dire ce qu'on en pense en justifiant son avis. En 5e, on s'entraine à la
+  lecture silencieuse, à contrôler sa compréhension et à s'appuyer sur quelques outils d'analyse.
+programme:
+  attendus:
+    - "Pratiquer la lecture silencieuse et utiliser des stratégies de compréhension : relire, anticiper, relier les informations, reformuler."
+    - "Devenir un lecteur autonome : contrôler sa compréhension et repérer ce qui bloque."
+    - "Formuler un jugement de lecteur (émotions, qualités esthétiques, idées et valeurs) et justifier son point de vue."
+    - "Utiliser quelques outils d'analyse simples (narrateur, personnages, champ lexical, comparaison) et rédiger un texte personnel pour rendre compte de sa lecture."
+  horsProgramme:
+    - "Les analyses littéraires savantes (théories du texte, étude détaillée de toutes les figures de style) : à ce niveau, on utilise quelques outils simples."
+    - "Exiger un avis « juste » : un jugement de lecteur est personnel, il doit surtout être justifié par le texte."
+comprendre: |
+  Comprendre un texte se fait à plusieurs niveaux. D'abord le **sens littéral** : qui, quoi, où, quand ? Ensuite
+  l'**interprétation** : ce que le texte laisse entendre sans le dire (une émotion, un secret, une critique). Enfin
+  l'**appréciation** : ce que le lecteur en pense, ce qui lui plait ou non, en le justifiant.
+  Un bon lecteur ne subit pas le texte : il pose des questions pendant la lecture. Il anticipe (« que va-t-il se
+  passer ? »), relit un passage obscur, reformule en quelques mots ce qu'il vient de lire, relie les informations (un
+  mot reprend un nom déjà cité). Il remarque aussi quand il ne comprend plus, et sait quoi faire : relire, chercher un mot,
+  demander de l'aide.
+  Pour interpréter, on s'appuie sur des indices et quelques outils : qui raconte (narrateur), qui parle, quels mots
+  reviennent (champ lexical), quelles images (comparaison). On ne dit pas n'importe quoi : chaque idée s'appuie sur le texte.
+  Pour donner son avis, on peut parler de ses émotions, de la beauté de l'écriture, des idées ou des valeurs du
+  texte, toujours avec une raison : « J'ai aimé… parce que… (preuve) ».
+methode:
+  etapes:
+    - "Lire une première fois en silence, sans s'arrêter, puis dire en une phrase de quoi parle le texte."
+    - "Relire en repérant : qui parle, de qui, où et quand ; relever les mots qui reviennent."
+    - "Se demander ce que le texte laisse entendre sans le dire, avec un indice du texte à l'appui."
+    - "Dire ce qu'on ressent ou pense, et le justifier par un mot, une image ou une phrase."
+    - "Rédiger quelques lignes pour rendre compte de sa lecture : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « Dans ce texte, j'ai ressenti … car l'auteur écrit : « … ». Cela montre que … » Pour le carnet de lecteur : ce que j'ai compris, ce que j'ai aimé ou non, une phrase que je retiens, pourquoi."
+exemples:
+  - enonce: "Lire : « Marcel poussa la porte de la boulangerie. Plus personne. Seule l'odeur du pain chaud flottait encore, comme un souvenir. » Qu'est-ce que le texte laisse entendre ?"
+    solution: "La boulangerie est vide, mais le pain vient d'être cuit : quelqu'un vient de partir. Le mot « souvenir » suggère que Marcel est nostalgique, ou que ce lieu a une importance pour lui."
+    commentaire: "Le sens littéral (boulangerie vide) est dit ; l'interprétation (nostalgie) est suggérée par la comparaison."
+  - enonce: "Contrôler sa compréhension : l'élève ne comprend plus un passage. Quels gestes lui conseiller ?"
+    solution: "Relire le passage plus lentement, repérer le mot ou la phrase qui bloque, reformuler à voix haute, chercher un mot dans le dictionnaire, demander de l'aide si besoin."
+    commentaire: "Un lecteur autonome sait repérer qu'il a perdu le fil, c'est déjà une compétence."
+  - enonce: "Donner un jugement de lecteur justifié sur l'extrait de la boulangerie."
+    solution: "« J'ai trouvé ce passage triste, car l'auteur écrit que l'odeur flottait « comme un souvenir » : cela donne l'impression que quelque chose a disparu. »"
+    commentaire: "Un jugement personnel est accepté s'il s'appuie sur un mot ou une phrase du texte."
+contreExemples:
+  - enonce: "« J'ai aimé ce texte parce que c'est bien. »"
+    pourquoiFaux: "L'avis n'est pas justifié. Il faut dire ce qui plait (une émotion, une image, une idée) et le prouver avec un mot ou une phrase du texte."
+  - enonce: "« Le texte dit que Marcel est riche. » (à propos de l'extrait de la boulangerie)"
+    pourquoiFaux: "Rien dans le texte ne le suggère. Une interprétation doit s'appuyer sur des indices du texte, pas sur une idée inventée."
+erreursFrequentes:
+  - erreur: "Lire en diagonale et passer à côté de détails importants."
+    cause: "L'élève cherche à finir vite ou ne sait pas qu'il a perdu le fil."
+    commentAider: "Proposer de s'arrêter à la fin de chaque paragraphe pour dire en une phrase ce qu'on a compris."
+  - erreur: "Confondre résumer et interpréter."
+    cause: "L'élève répète l'histoire sans dire ce qu'elle suggère."
+    commentAider: "Demander : « Qu'est-ce que l'auteur veut qu'on ressente ? Quel mot te le montre ? »"
+expliquer:
+  - "Comparer la lecture à une enquête : on lit les indices (mots, images), on formule une hypothèse, on cherche des preuves dans le texte avant de conclure."
+  - "Demander à l'élève de raconter l'extrait à un camarade qui ne l'a pas lu : s'il bute, c'est qu'il n'a pas tout compris. Cela aide à contrôler sa compréhension."
+  - "Inviter à tenir un carnet de lecteur : une page par livre, avec ce qu'on a aimé, une phrase qui plait et pourquoi. On y revient pour comparer ses lectures."
+questions:
+  - question: "Peux-tu dire en une phrase de quoi parle ce passage ?"
+    reponseAttendue: "Une phrase qui résume l'essentiel (qui, quoi, où), sans entrer dans tous les détails."
+  - question: "Qu'est-ce que le texte laisse entendre sans le dire ?"
+    reponseAttendue: "Une idée, une émotion ou un secret, appuyé sur un mot ou une image."
+  - question: "Qu'as-tu ressenti en lisant ? Quel mot te le fait ressentir ?"
+    reponseAttendue: "Une émotion personnelle justifiée par un mot ou une phrase."
+  - question: "Que fais-tu quand tu ne comprends plus ?"
+    reponseAttendue: "Relire, repérer ce qui bloque, chercher un mot, reformuler, demander de l'aide."
+vocabulaire:
+  - terme: "interpréter"
+    definition: "Comprendre ce qu'un texte laisse entendre, au-delà de ce qu'il dit directement."
+  - terme: "jugement de lecteur"
+    definition: "Avis personnel sur un texte (émotion, qualité d'écriture, idées), donné avec une raison."
+  - terme: "champ lexical"
+    definition: "Ensemble de mots d'un texte qui se rapportent à un même thème."
+pourAllerPlusLoin: |
+  On peut tenir un carnet de lecture pour garder la trace de ses lectures et comparer ses avis dans le temps. Ce
+  n'est pas exigé, mais cela développe l'autonomie du lecteur.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

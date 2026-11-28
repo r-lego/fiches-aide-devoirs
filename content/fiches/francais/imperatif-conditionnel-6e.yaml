@@ -1,0 +1,90 @@
+id: francais/imperatif-conditionnel-6e
+titre: "L'impératif présent et le conditionnel présent"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-imperatif-conditionnel
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-marques-conditionnel-imperatif
+prerequis: []
+voirAussi: [francais/marques-des-temps-6e, francais/radical-verbes-premier-groupe-6e]
+dureeLecture: 5
+enBref: >
+  L'impératif présent sert à donner un ordre ou un conseil (« Chante ! », « Allons-y ! ») et n'a que trois personnes : tu,
+  nous, vous. Le conditionnel présent se forme sur le radical du futur avec les terminaisons de l'imparfait : -rais, -rais,
+  -rait, -rions, -riez, -raient (« je chanterais »).
+programme:
+  attendus:
+    - "Mémoriser et maîtriser l'impératif présent et le conditionnel présent de être et avoir, des verbes des 1er et 2e groupes, et de quelques verbes du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre."
+    - "Identifier les marques de temps du conditionnel présent (-rais, -rais, -rait, -rions, -riez, -raient) et de l'impératif présent."
+    - "Distinguer conditionnel présent et futur (« je chanterais » / « je chanterai »)."
+  horsProgramme:
+    - "Conditionnel passé et autres valeurs du conditionnel (atténuation, irréel du passé) : seul le conditionnel présent est attendu."
+    - "Impératif passé et cas d'inversion avec pronoms (« donne-le-moi »)."
+comprendre: |
+  L'**impératif présent** exprime un ordre, un conseil, une demande. Il n'a que **trois personnes**, sans pronom
+  sujet : « Chante ! » (tu), « Chantons ! » (nous), « Chantez ! » (vous). Pour les verbes du 1er groupe, la 2e personne du
+  singulier n'a pas de **-s** : « Chante », « mange ». Pour être et avoir : « sois, soyons, soyez » ; « aie, ayons, ayez ».
+  Quelques verbes du 3e groupe : « fais, faisons, faites » ; « va, allons, allez » ; « dis, disons, dites » ; « viens,
+  venons, venez » ; « vois, voyons, voyez » ; « prends, prenons, prenez ». « Vouloir » s'emploie surtout dans « veuillez »,
+  « pouvoir » n'a pas d'impératif usuel.
+  Le **conditionnel présent** se forme à partir du **radical du futur** auquel on ajoute les **terminaisons de l'imparfait** :
+  -rais, -rais, -rait, -rions, -riez, -raient. Exemples : « je serais », « tu aurais », « il chanterait », « nous finirions »,
+  « ils iraient » (aller), « vous feriez » (faire), « elle viendrait », « je pourrais », « tu verrais », « il voudrait ».
+  Piège à connaître : « je chanterai » (futur) se distingue de « je chanterais » (conditionnel) par la terminaison.
+methode:
+  etapes:
+    - "Impératif : conjuguer le verbe au présent (tu, nous, vous) et supprimer le pronom sujet ; retirer le -s de « tu » pour les verbes du 1er groupe (« tu chantes » → « chante »)."
+    - "Pour être et avoir, apprendre les formes par cœur (sois, soyons, soyez ; aie, ayons, ayez)."
+    - "Conditionnel : partir du futur (« je chanterai »), garder le radical en -r- et ajouter les terminaisons de l'imparfait."
+    - "Vérifier la terminaison : -rais, -rais, -rait, -rions, -riez, -raient."
+  redaction: null
+exemples:
+  - enonce: "Conjuguer « manger » à l'impératif présent aux trois personnes."
+    solution: "« Mange ! », « mangeons ! », « mangez ! »"
+    commentaire: "Pas de -s à « mange » (verbe du 1er groupe). À la 1re personne du pluriel, on garde le « e » pour que le « g » se prononce toujours [ʒ] : « mangeons »."
+  - enonce: "Conjuguer « être » et « avoir » à l'impératif présent à la 2e personne du pluriel."
+    solution: "« Soyez » ; « ayez »."
+  - enonce: "Conjuguer « finir » au conditionnel présent à la 3e personne du singulier et à la 3e personne du pluriel."
+    solution: "« Il finirait » ; « ils finiraient »."
+  - enonce: "Conjuguer « aller » et « faire » au conditionnel présent à la 1re personne du singulier."
+    solution: "« J'irais » ; « je ferais »."
+    commentaire: "On part du futur (« j'irai », « je ferai ») et on ajoute la terminaison de l'imparfait."
+contreExemples:
+  - enonce: "(Forme fausse) « Chantes ! » (ordre adressé à un seul enfant)."
+    pourquoiFaux: "À l'impératif, la 2e personne du singulier des verbes du 1er groupe n'a pas de -s : « Chante ! »."
+  - enonce: "(Forme fausse) « Je voudrai un jus d'orange, s'il vous plaît » (poli, conditionnel)."
+    pourquoiFaux: "Au conditionnel, la terminaison est -rais : « Je voudrais ». « Je voudrai » serait du futur."
+erreursFrequentes:
+  - erreur: "Confondre futur et conditionnel (« je mangerai » / « je mangerais »)."
+    cause: "Les deux formes se prononcent presque pareil et ont le même radical."
+    commentAider: "Faire repérer le sens (une possibilité, une politesse) et la terminaison (-rais, -rait… comme l'imparfait)."
+  - erreur: "Écrire « soit », « sois » ou « soi » au hasard à l'impératif de « être »."
+    cause: "Les formes « sois / soit / soi » se prononcent de la même façon."
+    commentAider: "Apprendre par cœur : « sois, soyons, soyez » à l'impératif ; « soit » est le subjonctif ; « soi » est un pronom."
+expliquer:
+  - "Faire jouer l'ordre : l'élève donne des consignes courtes à l'impératif (« Ouvre la fenêtre ! ») sans pronom sujet. On voit que la forme est celle de « tu » sans le pronom."
+  - "Associer le conditionnel à la politesse et à l'hypothèse : « Je voudrais » est plus poli que « Je veux »."
+  - "Montrer le lien avec l'imparfait : « je chantais » et « je chanterais » finissent de la même façon (-ais) ; seul le radical en -r- change."
+questions:
+  - question: "Écris l'impératif présent de « parler » à la 2e personne du singulier et à la 1re du pluriel."
+    reponseAttendue: "« Parle ! » ; « parlons ! »"
+  - question: "Écris l'impératif présent de « prendre » à la 2e personne du pluriel."
+    reponseAttendue: "« Prenez ! »"
+  - question: "Conjugue « être » au conditionnel présent à la 3e personne du pluriel."
+    reponseAttendue: "« Ils seraient »."
+  - question: "Comment former le conditionnel présent de « venir » à la 1re personne du singulier ?"
+    reponseAttendue: "Radical du futur « viendr- » + -ais : « je viendrais »."
+vocabulaire:
+  - terme: "impératif présent"
+    definition: "Temps de l'ordre, du conseil ou de la demande, à trois personnes (tu, nous, vous), sans pronom sujet."
+  - terme: "conditionnel présent"
+    definition: "Temps qui exprime par exemple une demande polie ou une possibilité ; il se forme sur le radical du futur avec les terminaisons de l'imparfait."
+  - terme: "radical du futur"
+    definition: "Partie du verbe avant les terminaisons du futur (par exemple « chanter- » dans « je chanterai »)."
+pourAllerPlusLoin: |
+  Quelques emplois particuliers : « vas-y » (avec un -s devant « y »), « chantes-en ». Ces cas ne sont pas exigés
+  en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

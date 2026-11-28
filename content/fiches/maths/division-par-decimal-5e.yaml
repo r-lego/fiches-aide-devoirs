@@ -1,0 +1,88 @@
+id: maths/division-par-decimal-5e
+titre: "Diviser par un nombre décimal"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.division-par-decimal
+prerequis: [maths/operations-sens-problemes-5e]
+voirAussi: [maths/automatismes-calcul-entiers-decimaux-5e]
+dureeLecture: 4
+enBref: >
+  Pour diviser par un nombre décimal, on multiplie le dividende et le diviseur par le même nombre
+  (10, 100…) afin que le diviseur devienne un entier. Le quotient ne change pas, et on se
+  ramène à une division que l'élève sait déjà faire.
+programme:
+  attendus:
+    - "Diviser un nombre décimal par un nombre décimal (3,6 ÷ 0,4), dans des cas où le quotient est un nombre décimal."
+    - "Savoir que diviser par 0,1 revient à multiplier par 10."
+    - "Contrôler le résultat par un ordre de grandeur ou par la multiplication inverse."
+  horsProgramme:
+    - "Diviser par une fraction ou par un nombre relatif : niveaux suivants."
+    - "Les divisions qui n'ont pas de quotient décimal exact (par exemple par 0,3) avec arrondi demandé : on reste sur des cas où le quotient est exact."
+comprendre: |
+  Diviser 3,6 par 0,4, c'est chercher combien de fois 0,4 rentre dans 3,6. Cette question ne change pas si on prend
+  des unités dix fois plus petites : combien de fois 4 dixièmes rentrent-ils dans 36 dixièmes ? La réponse est la même,
+  et on la lit sur $36 \div 4 = 9$.
+  C'est la propriété à retenir : **le quotient ne change pas quand on multiplie le dividende et le diviseur par le même
+  nombre** (non nul). On choisit 10, 100 ou 1 000 pour que le diviseur devienne un entier. Pour $4{,}2 \div 0{,}06$,
+  on multiplie par 100 : $420 \div 6 = 70$.
+  Cas particulier utile : diviser par 0,1 revient à multiplier par 10, car il y a dix dixièmes dans une unité.
+  Et diviser par 0,5 revient à multiplier par 2.
+  On remarque aussi qu'en divisant par un nombre inférieur à 1, on obtient un résultat plus grand que le dividende.
+methode:
+  etapes:
+    - "Repérer le nombre de décimales du diviseur."
+    - "Multiplier le dividende et le diviseur par 10, 100 ou 1 000 pour que le diviseur devienne un entier (il faut multiplier les deux par le même nombre)."
+    - "Effectuer la division obtenue, de tête ou posée."
+    - "Contrôler : multiplier le quotient par le diviseur de départ, ou estimer le résultat."
+  redaction: "Sur la copie : $3{,}6 \\div 0{,}4 = \\dfrac{3{,}6 \\times 10}{0{,}4 \\times 10} = 36 \\div 4 = 9$."
+exemples:
+  - enonce: "Calculer $8{,}4 \\div 0{,}1$."
+    solution: "$8{,}4 \\div 0{,}1 = 84 \\div 1 = 84$."
+    commentaire: "Diviser par 0,1 revient à multiplier par 10."
+  - enonce: "Calculer $3{,}6 \\div 0{,}4$."
+    solution: "On multiplie par 10 : $3{,}6 \\div 0{,}4 = 36 \\div 4 = 9$."
+    commentaire: "Contrôle : $9 \\times 0{,}4 = 3{,}6$."
+  - enonce: "Calculer $4{,}2 \\div 0{,}06$ et $12 \\div 0{,}25$."
+    solution: "$4{,}2 \\div 0{,}06 = 420 \\div 6 = 70$ (on multiplie par 100). $12 \\div 0{,}25 = 1\\,200 \\div 25 = 48$ (on multiplie par 100)."
+    commentaire: "Contrôle : $70 \\times 0{,}06 = 4{,}2$ et $48 \\times 0{,}25 = 12$."
+  - enonce: "Une bouteille contient 1,5 L. On remplit des verres de 0,25 L. Combien de verres peut-on remplir ?"
+    solution: "$1{,}5 \\div 0{,}25 = 150 \\div 25 = 6$. On peut remplir 6 verres."
+    commentaire: "Vraisemblance : 0,25 L est un quart de litre, il y a 4 verres dans 1 L, donc 6 dans 1,5 L."
+contreExemples:
+  - enonce: "« $3{,}6 \\div 0{,}4 = 0{,}9$ »"
+    pourquoiFaux: "On a divisé 3,6 par 4 sans tenir compte de la virgule du diviseur. Or le diviseur 0,4 est plus petit que 1 : le quotient doit être plus grand que 3,6. Le bon résultat est 9."
+  - enonce: "« Diviser par 0,1 revient à diviser par 10. »"
+    pourquoiFaux: "Il y a dix dixièmes dans 1 : $1 \\div 0{,}1 = 10$. Diviser par 0,1 revient à multiplier par 10."
+erreursFrequentes:
+  - erreur: "Multiplier seulement le diviseur par 10 (écrire $3{,}6 \\div 0{,}4 = 3{,}6 \\div 4$)."
+    cause: "L'élève veut « se débarrasser de la virgule » et oublie que le dividende doit subir la même transformation."
+    commentAider: "Rappeler le sens : on change d'unité pour les deux nombres à la fois. Faire vérifier avec la multiplication : $0{,}9 \\times 0{,}4$ ne fait pas 3,6."
+  - erreur: "Penser qu'une division donne toujours un résultat plus petit que le dividende."
+    cause: "Avec les entiers, c'est vrai pour un diviseur supérieur à 1 ; l'élève généralise."
+    commentAider: "Demander : « Combien de demi-litres dans 3 litres ? » Il constate que la réponse (6) est plus grande que 3."
+expliquer:
+  - "Partir de la monnaie : combien de pièces de 0,10 € dans 8,40 € ? On compte 84 pièces. La division par 0,1 devient un comptage de pièces."
+  - "Utiliser une droite graduée en dixièmes : de 0 à 3,6, on peut placer 9 bonds de 0,4. L'élève voit que le nombre de bonds est le quotient."
+  - "Montrer sur un exemple que multiplier les deux nombres par 10 ne change pas le quotient : $6 \\div 3 = 60 \\div 30 = 2$, comme $6 \\div 3 = 12 \\div 6$ (on double les deux). Le quotient reste 2."
+questions:
+  - question: "Combien font $5{,}2 \\div 0{,}1$ ?"
+    reponseAttendue: "52 : diviser par 0,1, c'est multiplier par 10."
+  - question: "Par quel nombre multiplie-t-on 7,5 et 0,05 pour calculer $7{,}5 \\div 0{,}05$ ? Quel est le résultat ?"
+    reponseAttendue: "Par 100 : $750 \\div 5 = 150$."
+  - question: "Combien font $9{,}1 \\div 0{,}7$ ?"
+    reponseAttendue: "$91 \\div 7 = 13$."
+  - question: "Pourquoi $2 \\div 0{,}5$ est-il plus grand que 2 ?"
+    reponseAttendue: "Parce qu'on cherche combien de demis il y a dans 2 : il y en a 4. Diviser par un nombre inférieur à 1 donne un résultat plus grand."
+vocabulaire:
+  - terme: "dividende"
+    definition: "Le nombre qu'on divise (dans $3{,}6 \\div 0{,}4$, c'est 3,6)."
+  - terme: "diviseur"
+    definition: "Le nombre par lequel on divise (dans $3{,}6 \\div 0{,}4$, c'est 0,4)."
+  - terme: "quotient"
+    definition: "Le résultat d'une division."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,90 @@
+id: francais/marques-du-feminin-6e
+titre: "Les marques du féminin"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.orthographe-marques-du-feminin
+prerequis: []
+voirAussi: [francais/chaine-accords-gn-6e]
+dureeLecture: 4
+enBref: >
+  Le plus souvent, on forme le féminin d'un nom ou d'un adjectif en ajoutant un -e (« un ami, une amie »). Parfois, la
+  terminaison change : doublement de la consonne (« un lion, une lionne »), -eur → -euse, -teur → -trice, -f → -ve,
+  -eux → -euse. Quelques mots ont un féminin particulier.
+programme:
+  attendus:
+    - "Connaître et utiliser les principales marques du féminin des noms et des adjectifs."
+    - "Les employer dans l'orthographe grammaticale (accord dans le groupe nominal, avec l'attribut) et dans l'étude du vocabulaire."
+    - "S'appuyer sur l'oral : le féminin fait souvent entendre une consonne finale (« petit, petite »)."
+  horsProgramme:
+    - "Féminins très rares ou irréguliers de noms peu fréquents (« un dieu, une déesse »), non exigés."
+comprendre: |
+  Les noms et les adjectifs ont un **genre** : masculin ou féminin. Le féminin se marque le plus souvent en ajoutant
+  un **-e** : « un ami, une amie », « petit, petite ». L'ajout du -e peut faire entendre une consonne finale
+  (« petit » → « petite » : on prononce le « t »).
+  Quelques terminaisons changent :
+  - **doublement de la consonne** avant le -e : « un lion, une lionne », « bon, bonne », « cruel, cruelle », « un chat,
+    une chatte » ;
+  - **-er → -ère** : « un boulanger, une boulangère », « léger, légère » ;
+  - **-eur → -euse** : « un chanteur, une chanteuse » ; **-teur → -trice** : « un acteur, une actrice » ;
+  - **-f → -ve** : « actif, active », « neuf, neuve » ;
+  - **-eux → -euse** : « heureux, heureuse ».
+  Quelques mots ont un féminin particulier : « beau, belle », « blanc, blanche », « doux, douce », « roi, reine ».
+  Pour l'adulte : ces régularités sont à relier à l'oral et à la mémorisation du vocabulaire ; elles ont des
+  exceptions, qu'on apprend au fur et à mesure.
+methode:
+  etapes:
+    - "Chercher si le mot s'écrit au féminin en ajoutant simplement -e (« un voisin, une voisine »)."
+    - "Observer la terminaison du masculin : -on, -el, -er, -eur, -f, -eux, etc., et appliquer la transformation correspondante."
+    - "Vérifier à l'oral : prononcer le féminin et repérer la consonne finale qu'on entend."
+    - "Au besoin, vérifier dans un dictionnaire et noter les féminins particuliers dans son carnet de mots."
+  redaction: null
+exemples:
+  - enonce: "Écrire au féminin : « un voisin », « un élève »."
+    solution: "« Une voisine », « une élève »."
+    commentaire: "On ajoute simplement -e. Pour « élève », la forme est la même au masculin et au féminin, seul le déterminant change."
+  - enonce: "Écrire au féminin : « un lion », « un chien », « bon »."
+    solution: "« Une lionne », « une chienne », « bonne »."
+    commentaire: "Doublement de la consonne -n avant le -e."
+  - enonce: "Écrire au féminin : « un chanteur », « un acteur », « actif »."
+    solution: "« Une chanteuse », « une actrice », « active »."
+  - enonce: "Écrire au féminin : « beau », « blanc », « doux »."
+    solution: "« Belle », « blanche », « douce »."
+    commentaire: "Féminins particuliers, à mémoriser."
+contreExemples:
+  - enonce: "(Orthographe fausse) « une chanteure », « une fille heureuze »."
+    pourquoiFaux: "Le féminin de « chanteur » est « chanteuse », et celui de « heureux » est « heureuse » (avec un -s)."
+  - enonce: "(Orthographe fausse) « une lione », « une cruele »."
+    pourquoiFaux: "Après -n et -l, le féminin double la consonne : « lionne », « cruelle »."
+erreursFrequentes:
+  - erreur: "Se contenter d'ajouter -e dans tous les cas."
+    cause: "C'est la règle la plus fréquente et la plus simple."
+    commentAider: "Faire prononcer le féminin : si on entend un autre son (« -euse », « -ive », « -ette »), la terminaison change."
+  - erreur: "Oublier le doublement de consonne (« une chienne » écrit « chiene »)."
+    cause: "L'élève écrit ce qu'il entend sans penser à la règle."
+    commentAider: "Faire un petit tableau de familles (-on / -onne, -el / -elle, -en / -enne) à compléter."
+expliquer:
+  - "Utiliser l'oral : dire « petit / petite », « grand / grande ». Si l'on entend une consonne en plus, elle s'écrit au féminin."
+  - "Faire deux colonnes (masculin, féminin) et ranger les mots par type de changement : -e simple, doublement, -euse, -ive, féminin particulier. Les mots d'un même type se retiennent mieux ensemble."
+  - "Chercher les féminins dans les textes lus (noms de personnages, d'animaux, adjectifs) pour les voir en situation."
+questions:
+  - question: "Écris au féminin : « un ami », « fort »."
+    reponseAttendue: "« Une amie », « forte » (-e simple)."
+  - question: "Écris au féminin : « un boulanger », « léger »."
+    reponseAttendue: "« Une boulangère », « légère » (-er → -ère)."
+  - question: "Écris au féminin : « heureux », « sportif »."
+    reponseAttendue: "« Heureuse » (-eux → -euse), « sportive » (-f → -ve)."
+  - question: "Comment l'oral aide-t-il à savoir si un mot est au féminin ?"
+    reponseAttendue: "Au féminin, on entend souvent une consonne finale (« petit » / « petite »)."
+vocabulaire:
+  - terme: "genre"
+    definition: "Le masculin ou le féminin d'un nom, d'un adjectif ou d'un déterminant."
+  - terme: "marque du féminin"
+    definition: "Lettre(s) ajoutée(s) ou changée(s) pour former le féminin (-e, -ne, -euse, -trice…)."
+pourAllerPlusLoin: |
+  Quelques mots changent de sens selon le genre (« un livre, une livre » ; « un tour, une tour »). Ces cas relèvent
+  du vocabulaire.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

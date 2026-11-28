@@ -1,0 +1,83 @@
+id: maths/volumes-6e
+titre: "Les volumes : le centimètre cube, comparer et déterminer un volume"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.grandeurs-mesures.volumes
+prerequis: [maths/aires-6e]
+voirAussi: [maths/solides-assemblages-cubes-6e]
+dureeLecture: 4
+enBref: >
+  Le volume mesure la place occupée par un solide. Avec une même unité, le centimètre cube (cm³,
+  volume d'un cube de 1 cm d'arête), on compare ou on détermine des volumes en comptant des cubes unités.
+programme:
+  attendus:
+    - "Connaître l'unité centimètre cube : volume d'un cube de 1 cm d'arête."
+    - "Comparer des volumes (par exemple en comptant des cubes unités ou par transvasement)."
+    - "Déterminer le volume d'un solide, notamment un assemblage de cubes ou de pavés, en comptant les cubes."
+  horsProgramme:
+    - "La formule du volume d'un pavé n'est pas dans les attendus transcrits : on ne l'exige pas ; compter par couches suffit."
+    - "Les conversions entre unités de volume (m³, dm³, cm³) et la contenance en litres ne sont pas travaillées ici."
+comprendre: |
+  Pour mesurer une aire, on compte des carrés. Pour un volume, on compte des **cubes**. L'unité de base à ce niveau est
+  le **centimètre cube** (cm³) : le volume d'un petit cube dont chaque arête mesure 1 cm. Un solide qui peut être
+  rempli exactement avec 12 de ces cubes a un volume de 12 cm³.
+  Pour comparer deux volumes, il suffit de compter les cubes unités (à condition que les cubes soient identiques).
+  On peut aussi comparer en versant de l'eau d'un récipient dans un autre.
+  Pour déterminer un volume, on compte les cubes. Pour un assemblage, on compte **couche par couche** : par exemple 3
+  cubes par rangée, 2 rangées par couche, 2 couches : 3 × 2 = 6 cubes par couche, donc 6 × 2 = 12 cubes. Attention aux
+  cubes cachés derrière ou dessous : on les compte aussi.
+  Deux solides de formes très différentes peuvent avoir le même volume ; deux solides de même hauteur peuvent aussi
+  avoir des volumes différents.
+methode:
+  etapes:
+    - "Repérer l'unité de volume : le cube de 1 cm d'arête (1 cm³)."
+    - "Compter les cubes couche par couche (ou rangée par rangée), sans oublier les cubes cachés."
+    - "Additionner les nombres de cubes de chaque couche."
+    - "Conclure par une phrase avec l'unité cm³."
+    - "Pour comparer deux volumes : comparer les nombres de cubes, ou utiliser un récipient et du transvasement."
+  redaction: "« Le solide est formé de 6 + 3 + 1 = 10 cubes de 1 cm³, donc son volume est de 10 cm³. »"
+exemples:
+  - enonce: "Un pavé est formé de 3 cubes en longueur, 2 en largeur et 2 en hauteur (cubes de 1 cm d'arête). Quel est son volume ?"
+    solution: "Une couche contient 3 × 2 = 6 cubes ; il y a 2 couches, donc 6 × 2 = 12 cubes : le volume est 12 cm³."
+  - enonce: "Un escalier à 3 marches est fait de cubes de 1 cm³ : 1 cube sur la première marche, 2 sur la deuxième, 3 sur la troisième. Quel est son volume ?"
+    solution: "1 + 2 + 3 = 6 cubes, soit 6 cm³."
+    commentaire: "On compte chaque colonne de cubes séparément."
+  - enonce: "Le solide A contient 10 cubes de 1 cm³ et le solide B en contient 12. Lequel a le plus grand volume ?"
+    solution: "Le solide B : 12 cm³ est supérieur à 10 cm³."
+    commentaire: "La forme n'a pas d'importance : seuls comptent le nombre de cubes et la taille du cube unité."
+contreExemples:
+  - enonce: "« Ce solide est plus haut, donc son volume est plus grand. »"
+    pourquoiFaux: "Le volume dépend de toutes les dimensions. Une tour mince de 5 cubes (5 cm³) est plus haute qu'un pavé de 2 couches de 4 cubes (8 cm³), mais son volume est plus petit."
+  - enonce: "« Le volume d'un cube de 1 cm d'arête est 1 cm. »"
+    pourquoiFaux: "Un volume ne s'exprime pas en cm (unité de longueur) mais en cm³ : c'est le volume du cube d'arête 1 cm."
+erreursFrequentes:
+  - erreur: "Ne compter que les cubes visibles."
+    cause: "L'élève lit le dessin comme une image plate et oublie ce qu'on ne voit pas."
+    commentAider: "Faire construire l'assemblage avec de vrais cubes, ou dessiner chaque couche séparément vue de dessus."
+  - erreur: "Confondre volume (cm³), aire (cm²) et longueur (cm)."
+    cause: "Les trois utilisent le centimètre, et l'élève ne se demande pas ce qu'il mesure."
+    commentAider: "Associer chaque grandeur à ce qu'on compte : des segments (cm), des carrés (cm²), des cubes (cm³)."
+expliquer:
+  - "Faire construire avec des cubes un pavé de 2 × 3 × 2, puis le défaire couche par couche pour compter."
+  - "Comparer deux boîtes en les remplissant avec les mêmes cubes (ou avec du riz versé dans le même verre) : celle qui en contient le plus a le plus grand volume."
+  - "Dessiner chaque couche d'un assemblage vue de dessus, avec le nombre de cubes dans chaque case."
+questions:
+  - question: "Que représente 1 cm³ ?"
+    reponseAttendue: "Le volume d'un cube dont l'arête mesure 1 cm."
+  - question: "Combien de cubes de 1 cm³ faut-il pour remplir un pavé de 4 cm sur 2 cm sur 2 cm ?"
+    reponseAttendue: "4 × 2 × 2 = 16 cubes : 16 cm³."
+  - question: "Deux solides ont le même nombre de cubes unités. Ont-ils le même volume ?"
+    reponseAttendue: "Oui, si les cubes unités sont identiques : la forme des solides n'importe pas."
+vocabulaire:
+  - terme: "volume"
+    definition: "Mesure de l'espace occupé par un solide."
+  - terme: "centimètre cube (cm³)"
+    definition: "Volume d'un cube de 1 cm d'arête."
+pourAllerPlusLoin: |
+  Quand les cubes sont rangés régulièrement, le nombre de cubes se calcule par une multiplication
+  (longueur × largeur × hauteur). C'est une façon rapide de compter, sans qu'il faille l'exiger à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

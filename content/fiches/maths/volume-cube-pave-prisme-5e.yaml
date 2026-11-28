@@ -1,0 +1,87 @@
+id: maths/volume-cube-pave-prisme-5e
+titre: "Calculer le volume d'un cube, d'un pavé droit, d'un prisme droit"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.volume-cube-pave-prisme
+prerequis: [maths/volume-pave-6e, maths/aire-rectangle-6e]
+voirAussi: [maths/unites-volume-capacite-5e, maths/aire-triangle-5e, maths/aire-disque-volume-cylindre-5e]
+dureeLecture: 4
+enBref: >
+  Le volume mesure la place occupée par un solide. Pour un cube d'arête a : a × a × a. Pour un pavé droit :
+  longueur × largeur × hauteur. Pour un prisme droit : aire de la base × hauteur. L'unité est un cube : cm³, m³…
+programme:
+  attendus:
+    - "Calculer le volume d'un cube, d'un pavé droit, d'un prisme droit."
+    - "Utiliser « aire de la base × hauteur » pour un prisme droit, dont la base est un polygone dont on sait calculer l'aire."
+  horsProgramme:
+    - "Le volume du cylindre fait l'objet d'un autre item (fiche sur l'aire du disque et le volume du cylindre)."
+    - "Pyramides, cônes, boules : hors niveau."
+comprendre: |
+  Le **volume** d'un solide mesure l'espace qu'il occupe. On le compte en nombre de petits cubes unités. Un cube de
+  1 cm d'arête a pour volume 1 cm³.
+  **Pavé droit** : on remplit la base avec des cubes (longueur × largeur cubes par couche), puis on empile autant de
+  couches que la hauteur : $V = L \times l \times h$. Un **cube** est un pavé particulier dont les trois dimensions
+  sont égales : $V = a \times a \times a$.
+  **Prisme droit** : le même raisonnement se généralise. Un prisme est « une base empilée sur une certaine hauteur ». Le
+  volume est donc l'**aire de la base** multipliée par la **hauteur** du prisme (la longueur de l'arête qui relie les
+  deux bases) : $V = \mathcal{A}_{\text{base}} \times h$. Pour un pavé, l'aire de la base est $L \times l$ : on retrouve
+  la formule précédente.
+  Les dimensions doivent être **dans la même unité** avant de multiplier. Le résultat est en unité de longueur
+  « au cube ».
+methode:
+  etapes:
+    - "Identifier le solide (cube, pavé droit, prisme droit) et repérer ses dimensions ; pour un prisme, repérer la base et la hauteur."
+    - "Convertir les dimensions dans une même unité si besoin."
+    - "Pour un prisme : calculer d'abord l'aire de la base."
+    - "Écrire la formule, remplacer par les valeurs, calculer."
+    - "Conclure avec l'unité de volume (cm³, m³…) et vérifier l'ordre de grandeur."
+  redaction: "« Le volume du pavé droit est $V = L \\times l \\times h = 5 \\times 4 \\times 3 = 60$ cm³. » Pour un prisme : « L'aire de la base est $6$ cm², la hauteur du prisme est $10$ cm, donc $V = 6 \\times 10 = 60$ cm³. »"
+exemples:
+  - enonce: "Calculer le volume d'un cube de 3 cm d'arête."
+    solution: "$V = 3 \\times 3 \\times 3 = 27$ cm³."
+    commentaire: "Ne pas confondre avec $3 \\times 3 = 9$, qui serait l'aire d'une face."
+  - enonce: "Calculer le volume d'un pavé droit de 5 cm de long, 4 cm de large et 3 cm de haut."
+    solution: "$V = 5 \\times 4 \\times 3 = 60$ cm³."
+  - enonce: "Un prisme droit a pour base un triangle rectangle dont les côtés de l'angle droit mesurent 3 cm et 4 cm, et pour hauteur 10 cm. Calculer son volume."
+    solution: "Aire de la base : $\\dfrac{3 \\times 4}{2} = 6$ cm². Volume : $6 \\times 10 = 60$ cm³."
+    commentaire: "La hauteur du prisme est la distance entre les deux triangles, pas une hauteur du triangle."
+  - enonce: "Une boîte en forme de pavé mesure 2 m de long, 50 cm de large et 40 cm de haut. Quel est son volume en cm³ ?"
+    solution: "On convertit : 2 m = 200 cm. $V = 200 \\times 50 \\times 40 = 400\\,000$ cm³."
+contreExemples:
+  - enonce: "Pour un cube de 2 cm d'arête, un élève écrit : « $V = 2 \\times 3 = 6$ cm³ »."
+    pourquoiFaux: "Le volume d'un cube est le produit de trois dimensions : $2 \\times 2 \\times 2 = 8$ cm³. Multiplier par 3 revient à tripler le côté, pas à calculer un volume."
+  - enonce: "Pour un prisme à base triangulaire de hauteur 10 cm, un élève calcule « $V = 3 \\times 4 \\times 10 = 120$ cm³ » avec un triangle rectangle de côtés 3 cm et 4 cm."
+    pourquoiFaux: "$3 \\times 4$ est l'aire du rectangle de côtés 3 et 4, pas celle du triangle : l'aire du triangle est la moitié, 6 cm². Le volume correct est $6 \\times 10 = 60$ cm³."
+erreursFrequentes:
+  - erreur: "Multiplier des dimensions exprimées dans des unités différentes (mètres et centimètres)."
+    cause: "L'élève applique la formule sans regarder les unités."
+    commentAider: "Faire écrire toutes les dimensions dans la même unité avant de commencer."
+  - erreur: "Confondre aire et volume : écrire cm² au lieu de cm³, ou oublier une dimension."
+    cause: "Les formules d'aire (deux dimensions) sont plus familières."
+    commentAider: "Demander : « combien de dimensions as-tu multiplié ? ». Un volume en demande trois (ou une aire × une longueur)."
+expliquer:
+  - "Remplir une boîte avec des petits cubes (ou des cubes en sucre) : une couche, puis deux, puis trois. L'élève compte les cubes d'une couche (L × l), puis le nombre de couches (h)."
+  - "Pour le prisme : une pile de feuilles identiques (par exemple des feuilles triangulaires découpées) forme un prisme. Le volume est l'aire d'une feuille multipliée par le nombre de feuilles (la hauteur de la pile)."
+  - "Associer chaque unité à un objet : 1 cm³ est un petit dé, 1 dm³ une brique de lait, 1 m³ un grand carton de déménagement."
+questions:
+  - question: "Quel est le volume d'un cube de 5 cm d'arête ?"
+    reponseAttendue: "$5 \\times 5 \\times 5 = 125$ cm³."
+  - question: "Quel est le volume d'un pavé droit de 10 cm sur 6 cm sur 2 cm ?"
+    reponseAttendue: "$10 \\times 6 \\times 2 = 120$ cm³."
+  - question: "Un prisme droit a une base de 8 cm² d'aire et une hauteur de 5 cm. Quel est son volume ?"
+    reponseAttendue: "$8 \\times 5 = 40$ cm³."
+  - question: "Pourquoi le volume d'un pavé est-il un cas particulier du volume d'un prisme ?"
+    reponseAttendue: "Un pavé est un prisme dont la base est un rectangle, d'aire $L \\times l$ ; on multiplie ensuite par la hauteur."
+vocabulaire:
+  - terme: "volume"
+    definition: "Mesure de l'espace occupé par un solide."
+  - terme: "arête"
+    definition: "Segment commun à deux faces d'un solide."
+  - terme: "base d'un prisme"
+    definition: "Chacune des deux faces identiques et parallèles du prisme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

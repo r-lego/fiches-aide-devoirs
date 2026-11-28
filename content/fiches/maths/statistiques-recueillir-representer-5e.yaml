@@ -1,0 +1,103 @@
+id: maths/statistiques-recueillir-representer-5e
+titre: "Recueillir, organiser, lire et représenter des données"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.stat-recueillir-organiser
+  - college-c4-2026.maths.5e.donnees-probabilites.lire-tableaux-diagrammes
+  - college-c4-2026.maths.5e.donnees-probabilites.representer-donnees
+  - college-c4-2026.maths.5e.donnees-probabilites.choisir-representation
+prerequis: [maths/lire-tableaux-diagrammes-6e]
+voirAussi: [maths/effectifs-frequences-5e, maths/graphique-cartesien-points-5e]
+dureeLecture: 5
+enBref: >
+  Des données brutes (une liste de réponses, de mesures) deviennent lisibles quand on les range dans un tableau,
+  puis qu'on les dessine. Le choix du dessin dépend du message : diagramme en barres pour comparer, diagramme
+  circulaire pour une répartition, graphique cartésien pour une évolution.
+programme:
+  attendus:
+    - "Recueillir des données (enquête, mesures, relevés) et les organiser dans un tableau d'effectifs."
+    - "Lire et interpréter des informations données sous forme de tableaux, de diagrammes (en barres, circulaires) et de graphiques."
+    - "Représenter des données sur papier ou avec un tableur-grapheur : tableau, diagramme en barres, diagramme circulaire, graphique cartésien."
+    - "Choisir la représentation qui met en avant ce qu'on veut montrer (comparaison, répartition, évolution)."
+  horsProgramme:
+    - "Les indicateurs de position et de dispersion autres que la moyenne simple : ils ne sont pas demandés par ces items."
+    - "Les statistiques sur des données regroupées en classes (histogrammes) : niveaux suivants."
+comprendre: |
+  Une enquête donne d'abord une liste en vrac : « bleu, vert, bleu, rouge… ». Pour y voir clair, on trie : on compte
+  combien de fois chaque réponse apparait. Ce nombre s'appelle l'**effectif** ; le total des effectifs est le nombre
+  de personnes interrogées. Le tableau d'effectifs est la base de tout le reste.
+  Ensuite on peut dessiner. Le **diagramme en barres** : une barre par réponse, dont la hauteur est proportionnelle
+  à l'effectif ; il sert à comparer. Le **diagramme circulaire** : un disque partagé en secteurs, dont la taille est
+  proportionnelle à l'effectif ; il montre la part de chacun dans le tout. Le **graphique cartésien** : des points
+  placés dans un repère (par exemple l'heure en abscisse et la température en ordonnée) ; il sert à suivre une
+  évolution.
+  Lire un graphique, c'est d'abord lire son titre, ses axes et ses unités, puis chercher une valeur, puis dire ce
+  qu'elle signifie dans la situation. Une bonne habitude : se demander « quelle est la phrase que je veux faire
+  comprendre ? » avant de choisir le dessin.
+methode:
+  etapes:
+    - "Lire la question posée ou le message à faire passer (comparer, partager, suivre une évolution)."
+    - "Trier les données et compter les effectifs ; vérifier que leur somme est le nombre total de réponses."
+    - "Choisir la représentation : barres pour comparer des catégories, circulaire pour une répartition, graphique cartésien pour une évolution dans le temps."
+    - "Construire : titre, axes nommés avec leurs unités, graduations régulières (ou, au tableur, sélectionner le tableau puis insérer le diagramme)."
+    - "Lire le résultat et répondre par une phrase qui cite les nombres."
+  redaction: "Un tableau d'effectifs se présente ainsi : première ligne = les réponses, deuxième ligne = les effectifs, dernière colonne = « Total »."
+exemples:
+  - enonce: "Douze élèves citent leur couleur préférée : bleu, vert, bleu, rouge, vert, bleu, rouge, bleu, vert, vert, bleu, rouge. Organiser ces données dans un tableau."
+    solution: "Bleu : 5 ; vert : 4 ; rouge : 3 ; total : 12."
+    commentaire: "Compter en barrant chaque réponse au fur et à mesure évite les oublis. Le total 5 + 4 + 3 = 12 confirme que toutes les réponses sont comptées."
+  - enonce: "Un diagramme en barres montre le mode de transport de 20 élèves : bus 8, vélo 4, à pied 5, voiture 3. Quel est le mode le plus utilisé ? Combien d'élèves ne viennent ni en bus ni en voiture ?"
+    solution: "Le bus (la barre la plus haute, 8 élèves). Ni en bus ni en voiture : 4 + 5 = 9 élèves."
+    commentaire: "On lit la hauteur de chaque barre sur l'axe gradué, puis on répond par une phrase."
+  - enonce: "On veut montrer (a) l'évolution de la température d'une serre au cours d'une journée, (b) la répartition des 20 élèves selon leur mode de transport, (c) quelle activité a eu le plus de succès parmi quatre propositions. Quelle représentation choisir pour chaque cas ?"
+    solution: "(a) Graphique cartésien, car on suit une évolution au fil des heures. (b) Diagramme circulaire, car on veut voir la part de chaque mode dans le tout. (c) Diagramme en barres, car on compare des effectifs."
+    commentaire: "Un autre choix peut se défendre si on le justifie ; l'important est de relier le dessin au message."
+contreExemples:
+  - enonce: "Dans un diagramme en barres, la barre « bus » est deux fois plus haute que la barre « vélo », donc 2 élèves de plus prennent le bus. (faux)"
+    pourquoiFaux: "Une barre deux fois plus haute représente un effectif deux fois plus grand, pas 2 de plus. Si le bus a 8 élèves et le vélo 4, l'écart est de 4 élèves. Il faut lire les graduations."
+  - enonce: "On peut relier par une ligne les points « nombre d'élèves par classe » (classe A, classe B, classe C) pour montrer l'évolution d'une classe à l'autre. (faux)"
+    pourquoiFaux: "Passer de la classe A à la classe B n'est pas une évolution dans le temps : relier les points suggèrerait des valeurs intermédiaires sans signification. Pour comparer des catégories, on utilise des barres."
+erreursFrequentes:
+  - erreur: "Oublier le titre, les unités ou la graduation régulière sur les axes."
+    cause: "L'élève pense que le dessin parle de lui-même et ne voit pas qu'un lecteur extérieur ne pourra pas le comprendre."
+    commentAider: "Demander : « Si quelqu'un voit ton dessin sans toi, saura-t-il ce que veut dire la barre la plus haute ? » Faire vérifier trois points : titre, axes nommés, graduations égales."
+  - erreur: "Compter plusieurs fois la même réponse ou en oublier dans la liste brute."
+    cause: "Comptage de tête sans marquer les données déjà traitées."
+    commentAider: "Faire barrer chaque donnée comptée, puis vérifier que la somme des effectifs égale le nombre de réponses."
+  - erreur: "Choisir un diagramme circulaire pour une évolution dans le temps."
+    cause: "L'élève retient « un joli diagramme » sans se demander ce qu'il veut montrer."
+    commentAider: "Poser la question : « Je veux montrer une part du total ou une évolution ? » et faire reformuler le message en une phrase."
+expliquer:
+  - "Faire une mini-enquête à la maison (couleur des voitures du quartier, plat préféré de la famille) : la liste en vrac donne tout de suite l'envie de la trier. L'élève invente lui-même le tableau d'effectifs."
+  - "Pour le diagramme circulaire, partager une pizza : chaque convive a une part dont la taille représente son effectif. On voit sans calcul qui en a le plus."
+  - "Demander la phrase d'abord : « Je veux montrer que le bus domine » mène aux barres ; « je veux montrer comment la température change » mène au graphique cartésien."
+questions:
+  - question: "Sur une liste de 10 réponses « oui » ou « non », on a 7 « oui ». Que vaut l'effectif des « non » ?"
+    reponseAttendue: "3, car la somme des effectifs doit être égale à 10."
+  - question: "Quelle représentation choisir pour montrer la taille d'un arbre mesurée chaque année pendant 5 ans ?"
+    reponseAttendue: "Un graphique cartésien : l'année en abscisse, la taille en ordonnée, car on suit une évolution."
+  - question: "Dans un diagramme en barres gradué de 2 en 2, une barre monte à mi-chemin entre 6 et 8. Quel est l'effectif ?"
+    reponseAttendue: "7."
+  - question: "Pourquoi écrit-on un titre et les unités sur un graphique ?"
+    reponseAttendue: "Pour qu'une personne qui ne connait pas l'enquête comprenne ce que représentent les barres ou les points."
+vocabulaire:
+  - terme: "effectif"
+    definition: "Le nombre de fois où une valeur ou une réponse apparait dans les données."
+  - terme: "effectif total"
+    definition: "Le nombre total de données (la somme de tous les effectifs)."
+  - terme: "abscisse et ordonnée"
+    definition: "Les deux nombres qui repèrent un point : l'abscisse se lit sur l'axe horizontal, l'ordonnée sur l'axe vertical."
+  - terme: "tableur-grapheur"
+    definition: "Un logiciel dans lequel on saisit un tableau de données et qui trace automatiquement le diagramme demandé."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachements (4 items) tous couverts dans le coeur : tableau d'effectifs (exemple 1), lecture (exemple 2, questions), representations barres, circulaire, graphique cartesien et tableur (attendus, methode), choix de la representation (exemple 3, erreurs). Aucun item Automatismes 5e ne concerne cette notion."
+      - "Exemples recalcules (5+4+3=12 ; 8+4+5+3=20 ; 4+5=9) : justes."
+      - "Mineur : prerequis maths/lire-tableaux-diagrammes-6e n'existe pas encore (avertissement content:check)."
+      - "Mineur : la piste expliquer 3 reprend en partie la derniere phrase de comprendre."
+  majLe: 2026-11-28

@@ -1,0 +1,84 @@
+id: maths/unites-volume-capacite-5e
+titre: "Unités de volume et de capacité : connaître et convertir"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.unites-volume-capacite
+prerequis: [maths/volume-cube-pave-prisme-5e, maths/conversions-longueurs-6e]
+voirAussi: [maths/conversions-longueurs-aires-5e]
+dureeLecture: 4
+enBref: >
+  Le volume se mesure en m³, dm³, cm³ : on passe d'une unité à la suivante en multipliant ou en divisant par 1 000.
+  La capacité (contenance) se mesure en litres, et 1 L = 1 dm³. Un tableau de conversion évite les erreurs.
+programme:
+  attendus:
+    - "Connaître les unités usuelles de volume (m³, dm³, cm³) et de capacité (L, dL, cL, mL)."
+    - "Convertir des volumes et des capacités d'une unité à une autre, en utilisant l'égalité 1 L = 1 dm³."
+  horsProgramme:
+    - "Conversions de volumes avec les préfixes peu usuels (mm³, km³, hL) : au-delà de l'usage courant."
+    - "Conversions d'unités composées (vitesse, débit) : hors de cet item."
+comprendre: |
+  Une unité de volume est un cube. 1 cm³ est un cube de 1 cm d'arête, 1 dm³ un cube de 1 dm (10 cm) d'arête, 1 m³ un
+  cube de 1 m (10 dm) d'arête. Dans 1 dm³ il y a donc $10 \times 10 \times 10 = 1\,000$ cm³. De même, 1 m³ contient
+  1 000 dm³. **D'une unité de volume à la suivante, on multiplie ou divise par 1 000** ; c'est pourquoi chaque unité
+  occupe **trois colonnes** dans un tableau de conversion.
+  La **capacité** est le volume de liquide qu'un récipient peut contenir. L'unité est le litre (L). Le lien à retenir :
+  **1 L = 1 dm³**, donc 1 mL = 1 cm³ et 1 m³ = 1 000 L. Pour la capacité, on passe d'une unité à la suivante (L, dL,
+  cL, mL) en multipliant ou divisant par 10, comme pour les longueurs.
+  Pour convertir, on place le chiffre des unités dans la dernière colonne de l'unité donnée, on complète par des zéros,
+  puis on lit le nombre en mettant la virgule après la dernière colonne de l'unité demandée. Ne pas confondre avec les
+  aires, où l'on passe d'une unité à la suivante en multipliant ou divisant par 100.
+methode:
+  etapes:
+    - "Écrire la mesure donnée dans un tableau : 3 colonnes par unité de volume (m³, dm³, cm³) ou 1 colonne par unité de capacité (L, dL, cL, mL), en faisant coïncider 1 dm³ et 1 L."
+    - "Placer le chiffre des unités de la mesure dans la colonne de l'unité donnée, un chiffre par colonne, avec des zéros si besoin."
+    - "Lire le nombre en plaçant la virgule après la colonne de l'unité demandée."
+    - "Vérifier l'ordre de grandeur : passer à une unité plus petite donne un nombre plus grand."
+  redaction: "« $2{,}5$ L $= 2{,}5$ dm³ $= 2\\,500$ cm³. »"
+exemples:
+  - enonce: "Convertir 3,2 dm³ en cm³."
+    solution: "$3{,}2 \\times 1\\,000 = 3\\,200$ cm³."
+    commentaire: "On passe d'une grande unité à une petite : le nombre augmente."
+  - enonce: "Convertir 2 500 cm³ en litres."
+    solution: "$2\\,500$ cm³ $= 2{,}5$ dm³ $= 2{,}5$ L."
+    commentaire: "On divise par 1 000 pour passer des cm³ aux dm³, puis 1 dm³ = 1 L."
+  - enonce: "Convertir 0,75 m³ en litres."
+    solution: "$0{,}75$ m³ $= 750$ dm³ $= 750$ L."
+  - enonce: "Un aquarium a pour dimensions 50 cm, 30 cm et 40 cm. Combien de litres d'eau contient-il quand il est plein ?"
+    solution: "Volume : $50 \\times 30 \\times 40 = 60\\,000$ cm³ $= 60$ dm³ $= 60$ L."
+    commentaire: "On calcule le volume d'abord, puis on convertit."
+contreExemples:
+  - enonce: "« 3 m³ = 300 dm³ »."
+    pourquoiFaux: "Un cube de 1 m d'arête contient $10 \\times 10 \\times 10 = 1\\,000$ cubes de 1 dm d'arête. Donc 3 m³ = 3 000 dm³. Il faut multiplier par 1 000, comme pour toute unité de volume, pas par 100."
+  - enonce: "« 1 L = 1 cm³ »."
+    pourquoiFaux: "1 L = 1 dm³ = 1 000 cm³. C'est 1 mL qui vaut 1 cm³."
+erreursFrequentes:
+  - erreur: "Passer d'une unité de volume à une autre en multipliant par 10 ou 100."
+    cause: "L'élève applique le facteur des longueurs (10) ou des aires (100) à un volume."
+    commentAider: "Refaire le raisonnement avec un cube : 10 cm × 10 cm × 10 cm = 1 000 cm³. Utiliser le tableau à trois colonnes par unité."
+  - erreur: "Oublier le zéro dans un tableau de conversion ou mal placer la virgule."
+    cause: "L'élève ne comble pas les colonnes vides avec des zéros."
+    commentAider: "Faire écrire un chiffre par colonne et rayer les colonnes vides en zéros avant de lire."
+expliquer:
+  - "Montrer un récipient d'un litre (brique de lait) et un cube de 10 cm d'arête (en carton) : le cube pleine d'eau contient exactement 1 litre. L'élève voit que 1 L = 1 dm³."
+  - "Pour 1 dm³ = 1 000 cm³ : empiler des couches de 10 × 10 cubes d'un centimètre, sur 10 étages."
+  - "Pour retenir que les volumes vont de 1 000 en 1 000 : dans le tableau, chaque unité occupe trois colonnes (centaines, dizaines, unités), alors qu'une unité de capacité n'en occupe qu'une."
+questions:
+  - question: "Convertir 4 dm³ en cm³."
+    reponseAttendue: "$4 \\times 1\\,000 = 4\\,000$ cm³."
+  - question: "Combien de litres dans 1 m³ ?"
+    reponseAttendue: "1 000 litres (1 m³ = 1 000 dm³ = 1 000 L)."
+  - question: "Convertir 350 cL en litres."
+    reponseAttendue: "$350 \\div 100 = 3{,}5$ L."
+  - question: "Un pavé de 20 cm sur 10 cm sur 5 cm : quelle capacité en litres ?"
+    reponseAttendue: "$20 \\times 10 \\times 5 = 1\\,000$ cm³ $= 1$ dm³ $= 1$ L."
+vocabulaire:
+  - terme: "capacité"
+    definition: "Volume de liquide qu'un récipient peut contenir, mesuré en litres."
+  - terme: "dm³ (décimètre cube)"
+    definition: "Volume d'un cube de 1 dm d'arête, c'est-à-dire 1 litre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,79 @@
+id: maths/bissectrice-6e
+titre: "La bissectrice d'un angle"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.bissectrice
+prerequis: [maths/angles-6e]
+voirAussi: [maths/mediatrice-6e, maths/symetrie-axiale-6e]
+dureeLecture: 4
+enBref: >
+  La bissectrice d'un angle (saillant) est la demi-droite qui partage cet angle en deux angles de même
+  mesure. On la construit au rapporteur (en divisant la mesure par 2) ou au compas.
+programme:
+  attendus:
+    - "Connaître la définition de la bissectrice d'un angle saillant : demi-droite issue du sommet qui partage l'angle en deux angles égaux."
+    - "Utiliser cette définition pour construire une bissectrice et résoudre des problèmes (calculer une mesure d'angle)."
+  horsProgramme:
+    - "Les propriétés de la bissectrice liées aux distances (point équidistant des côtés) ne sont pas exigées."
+    - "Les bissectrices d'un triangle et le cercle inscrit ne sont pas à ce niveau."
+comprendre: |
+  Un angle **saillant** est un angle dont la mesure est comprise entre 0° et 180° (un angle « pointu » ou « ouvert »,
+  mais pas rentrant). Sa **bissectrice** est la demi-droite qui part de son sommet et le coupe en **deux angles de même
+  mesure**. Si l'angle $\widehat{xOy}$ mesure 70°, sa bissectrice $[Oz)$ forme deux angles de 35°.
+  On peut la construire de deux façons. **Au rapporteur** : on mesure l'angle, on divise sa mesure par 2, puis on
+  construit l'angle moitié. **Au compas** : on trace un arc de centre O qui coupe les deux côtés en P et Q ; on trace
+  ensuite deux arcs de même rayon centrés en P et en Q, qui se coupent en R ; la demi-droite $[OR)$ est la bissectrice.
+  Le pliage donne aussi la bissectrice : si on plie la feuille pour superposer les deux côtés de l'angle, le pli est
+  la bissectrice. Ne pas la confondre avec la médiatrice, qui concerne un segment (c'est une droite perpendiculaire au
+  segment en son milieu).
+methode:
+  etapes:
+    - "Mesurer l'angle avec le rapporteur."
+    - "Diviser sa mesure par 2."
+    - "Construire un angle de cette mesure, avec le même sommet et un des côtés de l'angle de départ."
+    - "Tracer la demi-droite obtenue et la coder (deux arcs identiques)."
+    - "Au compas : arc de centre O coupant les côtés en P et Q, puis arcs de même rayon centrés en P et Q, qui se coupent en R ; tracer [OR)."
+  redaction: "« $[Oz)$ est la bissectrice de l'angle $\\widehat{xOy}$ donc $\\widehat{xOz} = \\widehat{zOy} = 70° \\div 2 = 35°$. »"
+exemples:
+  - enonce: "L'angle $\\widehat{xOy}$ mesure 70°. Quelle est la mesure des angles formés par sa bissectrice ?"
+    solution: "Chacun mesure 70° ÷ 2 = 35°."
+  - enonce: "$[Oz)$ est la bissectrice de l'angle $\\widehat{xOy}$ et $\\widehat{xOz} = 28°$. Quelle est la mesure de $\\widehat{xOy}$ ?"
+    solution: "$\\widehat{xOy} = 2 \\times 28° = 56°$."
+  - enonce: "Construire la bissectrice d'un angle de 110°."
+    solution: "110° ÷ 2 = 55°. On construit au rapporteur, à partir d'un côté, un angle de 55° : la demi-droite obtenue est la bissectrice."
+contreExemples:
+  - enonce: "« Une demi-droite qui sépare un angle de 80° en deux angles de 30° et 50° est la bissectrice. »"
+    pourquoiFaux: "Les deux angles ne sont pas égaux (30° ≠ 50°). La bissectrice formerait deux angles de 40°."
+  - enonce: "« La bissectrice de l'angle $\\widehat{AOB}$ coupe le segment [AB] en son milieu. »"
+    pourquoiFaux: "La bissectrice partage l'angle en deux angles égaux, mais elle ne coupe pas forcément [AB] en son milieu (c'est vrai seulement si OA = OB)."
+erreursFrequentes:
+  - erreur: "Tracer la bissectrice « à l'œil », sans calcul ni compas."
+    cause: "L'élève fait confiance à son impression visuelle."
+    commentAider: "Faire vérifier au rapporteur que les deux angles formés sont égaux."
+  - erreur: "Confondre bissectrice et médiatrice."
+    cause: "Les deux mots se ressemblent et les deux sont liées à un partage « en deux »."
+    commentAider: "Poser la question : « Je partage quoi en deux : un angle (bissectrice) ou un segment (médiatrice) ? »"
+expliquer:
+  - "Plier un angle de papier pour superposer ses deux côtés : le pli est la bissectrice."
+  - "Comparer avec un partage équitable : la bissectrice partage « la part de gâteau » en deux parts égales."
+  - "Utiliser l'ouverture d'un compas ou d'une porte : le point qui est exactement au milieu de l'ouverture."
+questions:
+  - question: "Comment définit-on la bissectrice d'un angle ?"
+    reponseAttendue: "La demi-droite issue du sommet qui partage l'angle en deux angles de même mesure."
+  - question: "Un angle mesure 90°. Que mesurent les angles formés par sa bissectrice ?"
+    reponseAttendue: "45° chacun."
+  - question: "La bissectrice d'un angle forme deux angles de 36°. Quelle est la mesure de l'angle ?"
+    reponseAttendue: "72°."
+  - question: "Quelle est la différence entre bissectrice et médiatrice ?"
+    reponseAttendue: "La bissectrice partage un angle en deux angles égaux ; la médiatrice est la droite perpendiculaire à un segment en son milieu."
+vocabulaire:
+  - terme: "bissectrice"
+    definition: "Demi-droite qui partage un angle en deux angles égaux."
+  - terme: "angle saillant"
+    definition: "Angle dont la mesure est comprise entre 0° et 180°."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

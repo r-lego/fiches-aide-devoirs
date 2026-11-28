@@ -1,0 +1,90 @@
+id: francais/proposition-phrase-complexe-6e
+titre: "La proposition : phrase simple ou phrase complexe"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-complexe-proposition
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-simple-ou-complexe
+prerequis: [francais/phrase-simple-constituants-6e]
+voirAussi: [francais/juxtaposition-coordination-subordination-6e]
+dureeLecture: 4
+enBref: >
+  Une proposition est un groupe de mots organisé autour d'un verbe conjugué. Une phrase simple contient une seule
+  proposition (un seul verbe conjugué) ; une phrase complexe en contient au moins deux. Pour les compter, on repère
+  les verbes conjugués.
+programme:
+  attendus:
+    - "Comprendre la notion de proposition : un groupe de mots organisé autour d'un verbe conjugué."
+    - "Repérer les verbes conjugués d'une phrase et en déduire le nombre de propositions."
+    - "Distinguer phrase simple (une proposition) et phrase complexe (plusieurs propositions)."
+  horsProgramme:
+    - "Classement détaillé des propositions subordonnées (relative, complétive, circonstancielle) et de leur fonction."
+    - "Phrases avec ellipses ou propositions sans verbe : cas discutés."
+comprendre: |
+  Une **proposition** est un groupe de mots qui s'organise autour d'**un verbe conjugué**. Elle a (le plus souvent) un
+  sujet et un verbe : « Le chat dort » est une proposition.
+  Une **phrase simple** ne contient qu'**une seule proposition**, donc un seul verbe conjugué : « Le chat dort sur le
+  canapé. » Une **phrase complexe** contient **au moins deux propositions**, donc plusieurs verbes conjugués : « Le chat
+  dort **pendant que** je travaille. »
+  Pour décider, on **compte les verbes conjugués**. Attention aux pièges : un verbe à l'infinitif n'est pas conjugué
+  (« Je veux partir » : un seul verbe conjugué, « veux »), et un temps composé (« j'ai mangé », « elle est partie »)
+  compte pour **un seul** verbe, même s'il comporte un auxiliaire et un participe passé.
+  Pour l'adulte : on ne demande pas encore de nommer chaque type de proposition ; on apprend d'abord à repérer
+  les propositions et à dire si la phrase est simple ou complexe.
+methode:
+  etapes:
+    - "Souligner tous les verbes conjugués de la phrase (en repérant les temps composés comme un seul verbe)."
+    - "Compter : un seul verbe conjugué, c'est une phrase simple ; plusieurs, c'est une phrase complexe."
+    - "Délimiter chaque proposition : le verbe, son sujet, ses compléments."
+    - "Vérifier qu'on n'a pas compté un infinitif ou un participe seul comme un verbe conjugué."
+  redaction: "« Cette phrase contient deux verbes conjugués, « dort » et « travaille » : elle comporte deux propositions, c'est une phrase complexe. »"
+exemples:
+  - enonce: "La phrase « Léa ferme la porte » est-elle simple ou complexe ?"
+    solution: "Simple : un seul verbe conjugué (« ferme »), donc une proposition."
+  - enonce: "La phrase « Je veux partir » est-elle simple ou complexe ?"
+    solution: "Simple : « veux » est le seul verbe conjugué ; « partir » est à l'infinitif."
+    commentaire: "Piège classique : deux verbes, mais un seul conjugué."
+  - enonce: "La phrase « Il pleut et nous restons à la maison » est-elle simple ou complexe ?"
+    solution: "Complexe : deux verbes conjugués (« pleut » et « restons »), donc deux propositions."
+  - enonce: "Combien de propositions dans « Quand elle est arrivée, nous avons mangé » ?"
+    solution: "Deux : « elle est arrivée » (temps composé) et « nous avons mangé » (temps composé). C'est une phrase complexe."
+    commentaire: "Chaque temps composé compte pour un seul verbe."
+contreExemples:
+  - enonce: "(Analyse fausse) « « J'ai mangé une pomme » est une phrase complexe : il y a deux verbes, « ai » et « mangé ». »"
+    pourquoiFaux: "« Ai mangé » est un seul verbe, au passé composé (auxiliaire + participe passé). Il n'y a qu'un verbe conjugué : la phrase est simple."
+  - enonce: "(Analyse fausse) « « Elle aime chanter » contient deux propositions. »"
+    pourquoiFaux: "« Chanter » est un infinitif, pas un verbe conjugué : il n'y a qu'une proposition."
+erreursFrequentes:
+  - erreur: "Compter chaque verbe, même à l'infinitif ou au participe."
+    cause: "L'élève retient « un verbe = une proposition » sans distinguer conjugué et non conjugué."
+    commentAider: "Demander : « Peux-tu mettre ce verbe à une autre personne (je, tu, il) ? » Si oui, il est conjugué."
+  - erreur: "Compter l'auxiliaire et le participe passé séparément."
+    cause: "L'élève voit deux mots et croit à deux verbes."
+    commentAider: "Rappeler qu'un temps composé est un seul verbe à deux mots, et faire souligner les deux mots d'un seul trait."
+expliquer:
+  - "Comparer les verbes conjugués à des « moteurs » : chaque proposition a son moteur. S'il y a un moteur, la phrase est simple ; deux ou plus, elle est complexe."
+  - "Proposer un test de conjugaison : changer le sujet (« je », « nous », « ils ») ; seuls les verbes conjugués changent de forme."
+  - "Faire entourer les verbes d'un court texte, puis découper les phrases en propositions avec des barres."
+questions:
+  - question: "Combien de verbes conjugués y a-t-il dans « Les enfants jouent dans la cour » ?"
+    reponseAttendue: "Un seul : « jouent ». Phrase simple."
+  - question: "La phrase « Je crois qu'il a raison » est-elle simple ou complexe ?"
+    reponseAttendue: "Complexe : deux verbes conjugués, « crois » et « a »."
+  - question: "Pourquoi « J'ai fini mes devoirs » est-elle une phrase simple ?"
+    reponseAttendue: "Parce que « ai fini » est un temps composé, qui compte pour un seul verbe conjugué."
+  - question: "Comment vérifier qu'un verbe est conjugué ?"
+    reponseAttendue: "On peut changer la personne (« je, tu, il ») : sa forme change ; l'infinitif, lui, ne change pas."
+vocabulaire:
+  - terme: "proposition"
+    definition: "Groupe de mots organisé autour d'un verbe conjugué."
+  - terme: "phrase simple"
+    definition: "Phrase qui ne contient qu'une seule proposition."
+  - terme: "phrase complexe"
+    definition: "Phrase qui contient au moins deux propositions."
+pourAllerPlusLoin: |
+  Les propositions peuvent être reliées de différentes façons (ponctuation, conjonction de coordination, conjonction
+  de subordination) : c'est l'objet de la fiche suivante.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

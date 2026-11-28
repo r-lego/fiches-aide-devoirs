@@ -1,0 +1,92 @@
+id: maths/puissances-carre-cube-5e
+titre: "Carré et cube d'un nombre : découvrir les puissances"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.puissance-carre-cube
+  - college-c4-2026.maths.5e.nombres-calcul.ecrire-puissance-2-ou-3
+  - college-c4-2026.maths.5e.nombres-calcul.cube-de-10
+prerequis: [maths/operations-sens-6e]
+voirAussi: [maths/automatismes-tables-carres-unites-5e, maths/puissances-valeur-numerique-5e]
+dureeLecture: 4
+enBref: >
+  Le carré d'un nombre est ce nombre multiplié par lui-même (5² = 5 × 5 = 25), son cube est ce nombre
+  multiplié deux fois par lui-même (3³ = 3 × 3 × 3 = 27). L'exposant 2 ou 3 écrit en haut à droite indique
+  combien de fois le nombre est un facteur. Le cube de 10 est 1 000.
+programme:
+  attendus:
+    - "Découvrir la notion de puissance et sa notation dans le cas du carré (exposant 2) et du cube (exposant 3)."
+    - "Savoir que 10³ = 1 000 (cube de 10)."
+    - "Écrire un nombre sous la forme d'une puissance 2 ou 3 (49 = 7², 27 = 3³)."
+  horsProgramme:
+    - "Les exposants autres que 2 et 3, les puissances de 10 à exposant négatif et l'écriture scientifique : ils viennent plus tard."
+    - "Les règles de calcul sur les puissances (produit, quotient) : elles ne sont pas au programme de la 5e."
+comprendre: |
+  Une multiplication répétée, comme $5 \times 5$, s'écrit plus court avec un **exposant** : $5^2$. On lit « 5 au carré »
+  et on calcule $5 \times 5 = 25$. Le mot « carré » vient de la figure : un carré de côté 5 a pour aire $5 \times 5 = 25$.
+  De même, $3^3$ se lit « 3 au cube » et vaut $3 \times 3 \times 3 = 27$ : c'est le volume d'un cube de côté 3.
+  L'exposant dit **combien de fois** le nombre est écrit dans la multiplication. Il ne se multiplie pas : $2^3$ vaut
+  $2 \times 2 \times 2 = 8$, et non $2 \times 3 = 6$.
+  Pour 10, le cube est facile à retenir : $10^3 = 10 \times 10 \times 10 = 1\,000$, et $10^2 = 100$ : le nombre de
+  zéros est égal à l'exposant.
+  Écrire un nombre « sous la forme d'une puissance 2 ou 3 », c'est chercher quel nombre multiplié par lui-même (une fois
+  ou deux) redonne ce nombre : $49 = 7 \times 7 = 7^2$ et $27 = 3 \times 3 \times 3 = 3^3$.
+methode:
+  etapes:
+    - "Lire la puissance : « a au carré » pour $a^2$, « a au cube » pour $a^3$."
+    - "Écrire la multiplication répétée : $a \\times a$ pour $a^2$, $a \\times a \\times a$ pour $a^3$."
+    - "Calculer étape par étape ($3 \\times 3 = 9$ puis $9 \\times 3 = 27$)."
+    - "Pour écrire un nombre sous forme de puissance, essayer les carrés et les cubes connus (4, 9, 16, 25… et 8, 27, 64, 125…) ; vérifier en multipliant."
+  redaction: "Sur la copie : $3^3 = 3 \\times 3 \\times 3 = 27$."
+exemples:
+  - enonce: "Calculer $5^2$ et $3^3$."
+    solution: "$5^2 = 5 \\times 5 = 25$. $3^3 = 3 \\times 3 \\times 3 = 9 \\times 3 = 27$."
+    commentaire: "$5^2$ est l'aire d'un carré de côté 5 ; $3^3$ le volume d'un cube de côté 3."
+  - enonce: "Calculer $10^2$ et $10^3$."
+    solution: "$10^2 = 10 \\times 10 = 100$. $10^3 = 10 \\times 10 \\times 10 = 1\\,000$."
+    commentaire: "Le cube de 10 est à connaître : 1 000."
+  - enonce: "Écrire 49, 27 et 100 sous la forme d'une puissance 2 ou 3."
+    solution: "$49 = 7 \\times 7 = 7^2$. $27 = 3 \\times 3 \\times 3 = 3^3$. $100 = 10 \\times 10 = 10^2$."
+    commentaire: null
+  - enonce: "Écrire 64 de deux façons, sous la forme d'une puissance 2 puis d'une puissance 3."
+    solution: "$64 = 8 \\times 8 = 8^2$ et $64 = 4 \\times 4 \\times 4 = 4^3$."
+    commentaire: "Un même nombre peut être à la fois un carré et un cube."
+contreExemples:
+  - enonce: "« $2^3 = 6$ »"
+    pourquoiFaux: "On a calculé $2 \\times 3$. L'exposant indique le nombre de facteurs : $2^3 = 2 \\times 2 \\times 2 = 8$."
+  - enonce: "« $5^2 = 10$ »"
+    pourquoiFaux: "On a doublé 5 au lieu de le multiplier par lui-même : $5^2 = 5 \\times 5 = 25$. Un carré de côté 5 a pour aire 25, pas 10."
+  - enonce: "« $10^3 = 30$ »"
+    pourquoiFaux: "$10^3 = 10 \\times 10 \\times 10 = 1\\,000$. L'exposant n'est pas un facteur : il compte les facteurs."
+erreursFrequentes:
+  - erreur: "Multiplier la base par l'exposant ($4^3 = 12$)."
+    cause: "L'exposant ressemble à un nombre qu'on multiplie, et l'élève n'a pas encore le sens de « répéter une multiplication »."
+    commentAider: "Faire écrire la multiplication répétée avant de calculer : $4^3 = 4 \\times 4 \\times 4 = 64$."
+  - erreur: "Confondre le carré d'un nombre avec son double ($6^2 = 12$)."
+    cause: "Pour 2, le carré et le double coïncident ($2 \\times 2 = 2 + 2 = 4$) : l'élève généralise à tous les nombres."
+    commentAider: "Tester avec 3 : le carré de 3 est 9, son double est 6. Associer le carré à une aire de carré : 6 rangées de 6 carreaux font 36."
+expliquer:
+  - "Dessiner un carré de côté 5 sur du papier quadrillé : il contient 5 rangées de 5 carreaux, soit 25. Le mot « carré » devient visible."
+  - "Pour le cube, utiliser des petits cubes : un grand cube de côté 3 est fait de 3 étages de 9 petits cubes, soit 27 petits cubes."
+  - "Faire un tableau des premiers carrés et cubes que l'élève complète lui-même : cela l'aide à reconnaître 49, 64 ou 125 quand il faut écrire un nombre sous forme de puissance."
+questions:
+  - question: "Combien font $6^2$ et $4^3$ ?"
+    reponseAttendue: "$6^2 = 36$ et $4^3 = 4 \\times 4 \\times 4 = 64$."
+  - question: "Quel est le cube de 10 ?"
+    reponseAttendue: "$10^3 = 1\\,000$."
+  - question: "Écrire 125 sous la forme d'une puissance de 5."
+    reponseAttendue: "$125 = 5 \\times 5 \\times 5 = 5^3$."
+  - question: "Quel est le carré de 9 ?"
+    reponseAttendue: "$9^2 = 9 \\times 9 = 81$."
+vocabulaire:
+  - terme: "carré (d'un nombre)"
+    definition: "Le nombre multiplié par lui-même : le carré de 5 est $5^2 = 25$."
+  - terme: "cube (d'un nombre)"
+    definition: "Le nombre multiplié deux fois par lui-même : le cube de 3 est $3^3 = 27$."
+  - terme: "exposant"
+    definition: "Petit nombre écrit en haut à droite, qui indique combien de fois le nombre est multiplié par lui-même."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

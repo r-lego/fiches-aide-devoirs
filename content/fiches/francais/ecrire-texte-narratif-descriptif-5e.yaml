@@ -1,0 +1,92 @@
+id: francais/ecrire-texte-narratif-descriptif-5e
+titre: "Écrire un texte narratif ou descriptif : planifier, inventer, décrire"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.ecriture.ecrire-textes-invention-reflexion
+prerequis: []
+voirAussi: [francais/evaluer-reecrire-son-ecrit-5e, francais/ecrire-texte-argumentatif-5e]
+dureeLecture: 5
+enBref: >
+  Pour écrire un récit ou une description, on planifie d'abord (qui, où, quel problème, quelle fin),
+  on choisit ses mots et ses temps, puis on rédige et on relit. Écrire de façon créative, seul ou avec
+  d'autres, s'apprend par petites étapes, avec l'aide d'un adulte.
+programme:
+  attendus:
+    - "Planifier un écrit en étant accompagné dans sa démarche."
+    - "S'initier à une pratique artistique et créative de l'écriture, seul ou avec ses pairs."
+    - "Écrire des textes narratifs et descriptifs."
+  horsProgramme:
+    - "Les textes argumentatifs : voir la fiche dédiée (écrire un texte à visée argumentative)."
+    - "Les techniques littéraires avancées (focalisation, ellipses, récit enchâssé) : on s'en tient à un récit simple et cohérent."
+comprendre: |
+  Un **récit** raconte une histoire : des personnages, un lieu, un moment, et des événements qui se suivent. On peut en
+  planifier les étapes : la **situation initiale** (qui, où, quand), l'**élément déclencheur** (ce qui change), les
+  **péripéties** (ce qui arrive ensuite), le **dénouement** (la fin). Une **description** montre un lieu, un personnage ou
+  un objet : on choisit un ordre (du général au détail, de haut en bas…), on utilise les sens (vue, ouïe, odorat) et des
+  comparaisons.
+  Pour le temps des verbes, on choisit un temps de base et on s'y tient. Dans un récit au passé, le passé simple (ou le
+  passé composé à l'oral) raconte les actions, et l'imparfait décrit le décor ou ce qui dure. Un récit peut être à la
+  première personne (« je ») ou à la troisième (« il », « elle »).
+  Écrire de façon créative, c'est se donner des contraintes pour inventer : partir d'un mot, d'une image, d'un début de
+  phrase, d'une règle (écrire sans la lettre e, par exemple), ou écrire à plusieurs en se passant le texte. Écrire est un
+  jeu qui s'apprend.
+methode:
+  etapes:
+    - "Planifier : noter les personnages, le lieu, le problème, les événements principaux et la fin."
+    - "Choisir le point de vue (« je » ou « il ») et le temps de base (passé simple et imparfait)."
+    - "Rédiger en s'appuyant sur le plan, avec des mots précis et des détails de description."
+    - "Relire à voix haute, corriger les répétitions et vérifier la cohérence des temps."
+    - "Relire à la recherche des erreurs d'orthographe, avec l'aide d'un adulte si besoin."
+  redaction: "Plan type d'un récit court : 1. situation de départ ; 2. événement qui change tout ; 3. deux ou trois péripéties ; 4. fin ; avec une description d'un lieu ou d'un personnage au début ou au milieu."
+exemples:
+  - enonce: "Planifier un récit à partir de : « Léa trouve une clé dans le jardin. »"
+    solution: "Situation initiale : Léa joue dans le jardin de sa grand-mère. Événement : elle trouve une clé. Péripéties : elle cherche la serrure, découvre une cabane. Dénouement : elle y trouve une lettre de sa grand-mère."
+    commentaire: "Un plan en quatre lignes suffit : il garde le fil et évite les oublis."
+  - enonce: "Décrire en trois phrases un lieu de ton choix en utilisant deux sens."
+    solution: "« La cuisine sentait la cannelle et le pain chaud. Le four ronronnait doucement. Sur la table, une nappe à carreaux rouges brillait sous la lampe. » (odorat, ouïe, vue)"
+    commentaire: "Chaque phrase apporte un détail. Ordre : l'odeur, le bruit, ce que l'on voit."
+  - enonce: "Compléter avec les bons temps : « Le soir tomber. Léa (pousser) la porte et (entrer). »"
+    solution: "« Le soir tombait. Léa poussa la porte et entra. »"
+    commentaire: "Imparfait pour le décor (le soir tombait), passé simple pour les actions qui se succèdent."
+contreExemples:
+  - enonce: "« Hier, Léa pousse la porte et elle entra dans la cabane. »"
+    pourquoiFaux: "Les temps sont mélangés : « pousse » est au présent, « entra » au passé simple. Il faut choisir un temps de base (« Léa poussa la porte et entra »)."
+  - enonce: "« Pour écrire un bon récit, il faut commencer à écrire tout de suite sans réfléchir. »"
+    pourquoiFaux: "Un récit sans plan se perd souvent en route. Quelques minutes de planification aident à garder le fil, même si l'on peut changer d'idée en écrivant."
+erreursFrequentes:
+  - erreur: "Écrire une succession d'événements sans description ni sentiments."
+    cause: "L'élève veut aller vite à la fin et oublie de montrer où et comment."
+    commentAider: "Demander : « Qu'est-ce qu'on voit, entend, ressent à cet endroit ? » et faire ajouter deux phrases."
+  - erreur: "Mélanger les temps ou changer de personne en cours de récit."
+    cause: "L'élève n'a pas fixé son point de vue et son temps de base."
+    commentAider: "Avant d'écrire, faire noter « je » ou « il » et le temps de base, et relire en soulignant les verbes."
+expliquer:
+  - "Comparer l'écriture d'un récit à la construction d'un jeu : on prépare les personnages, le décor, les règles (le plan), puis on joue (on rédige). Un plan, c'est la règle du jeu."
+  - "Proposer un jeu d'écriture à deux : chacun écrit une phrase puis passe la feuille ; à la fin, on lit l'histoire. Les élèves voient qu'écrire est aussi un plaisir."
+  - "Faire décrire une photo ou un lieu connu en cachant le nom : un autre doit deviner. Cela montre l'importance des détails précis."
+questions:
+  - question: "Quelles sont les étapes d'un récit ?"
+    reponseAttendue: "Situation initiale, élément déclencheur, péripéties, dénouement."
+  - question: "Comment rendre une description vivante ?"
+    reponseAttendue: "En utilisant les sens (vue, ouïe, odorat…), des mots précis et des comparaisons."
+  - question: "À quels temps raconte-t-on un récit au passé ? Quel temps pour le décor ?"
+    reponseAttendue: "Le passé simple pour les actions, l'imparfait pour le décor ou ce qui dure."
+  - question: "Écris le début d'un récit en trois phrases à partir d'un mot que tu choisis."
+    reponseAttendue: "Une situation de départ claire, des personnages et un lieu, avec des temps cohérents."
+vocabulaire:
+  - terme: "situation initiale"
+    definition: "Début du récit qui présente les personnages, le lieu et le moment."
+  - terme: "péripétie"
+    definition: "Événement qui arrive au cours du récit et fait avancer l'histoire."
+  - terme: "dénouement"
+    definition: "Fin du récit, où le problème trouve sa solution."
+  - terme: "description"
+    definition: "Texte qui décrit un lieu, un personnage ou un objet pour le faire voir."
+pourAllerPlusLoin: |
+  Les élèves qui aiment écrire peuvent essayer des contraintes d'écriture (écrire sans une lettre, partir d'un proverbe,
+  écrire un récit à partir d'une photographie). Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

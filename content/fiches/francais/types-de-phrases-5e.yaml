@@ -1,0 +1,95 @@
+id: francais/types-de-phrases-5e
+titre: "Les trois types de phrases et leurs effets dans un texte"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.types-de-phrases-effets
+prerequis: []
+voirAussi: [francais/formes-de-phrases-exclamative-negative-5e, francais/modes-indicatif-imperatif-5e]
+dureeLecture: 4
+enBref: >
+  Une phrase est d'un des trois types : déclaratif (elle informe), interrogatif (elle pose une question)
+  ou impératif (elle donne un ordre, un conseil, une consigne). Au-delà de l'étiquette, l'élève doit dire
+  ce que le choix du type produit dans un texte : informer, interpeller, guider.
+programme:
+  attendus:
+    - "Identifier les trois types de phrases : déclaratif, interrogatif, impératif (le type impératif est parfois appelé injonctif)."
+    - "Reconnaitre les marques de chaque type : ponctuation, construction de la phrase, verbe à l'impératif sans sujet exprimé."
+    - "Analyser l'effet d'un type de phrase dans un texte : informer, questionner le lecteur, guider ou presser."
+    - "Utiliser le type adapté dans ses écrits selon l'intention."
+  horsProgramme:
+    - "La distinction entre interrogation totale et partielle, ou les structures d'interrogation complexes : à ne pas exiger."
+    - "Les formes exclamative et négative : elles font l'objet d'une autre fiche, car ce sont des formes de phrase et non des types."
+comprendre: |
+  Pour savoir de quel **type** est une phrase, on se demande **ce qu'elle fait** : elle dit quelque chose, elle demande
+  quelque chose, ou elle fait faire quelque chose.
+  La phrase **déclarative** donne une information ou raconte (« Le train part à huit heures. »). Elle finit en général par un point.
+  La phrase **interrogative** pose une question. Elle porte une ou plusieurs marques : le point d'interrogation à l'écrit, un mot
+  interrogatif (qui, où, quand, pourquoi…), « est-ce que », ou l'inversion du sujet et du verbe (« Viens-tu ? »).
+  La phrase **impérative** exprime un ordre, un conseil, une consigne ou une demande. Son verbe est à l'impératif, sans sujet
+  exprimé (« Ferme la porte. »).
+  Dans un texte, le choix du type n'est pas neutre. Les déclaratives installent les faits ; les interrogatives font
+  réfléchir ou interpellent le lecteur, parfois sans attendre de réponse ; les impératives guident, pressent ou exhortent,
+  comme dans une recette ou un discours. On analyse donc l'**effet** produit, pas seulement le nom du type.
+methode:
+  etapes:
+    - "Lire la phrase en se demandant : elle informe, elle demande, ou elle fait faire quelque chose ?"
+    - "Chercher les marques : point d'interrogation, mot interrogatif, inversion, verbe à l'impératif sans sujet."
+    - "Nommer le type : déclaratif, interrogatif ou impératif."
+    - "Dans un texte, relever les types qui se suivent et dire ce que le choix produit chez le lecteur (informer, interpeller, guider, presser)."
+  redaction: "Sur la copie : « Cette phrase est de type interrogatif : elle se termine par un point d'interrogation. Elle interpelle le lecteur. »"
+exemples:
+  - enonce: "Donner le type de : « Le **chat dort** sur le canapé. »"
+    solution: "Type déclaratif."
+    commentaire: "La phrase donne une information et se termine par un point."
+  - enonce: "Donner le type de : « **Viens-tu** au cinéma ce soir ? »"
+    solution: "Type interrogatif."
+    commentaire: "Marques : le point d'interrogation et l'inversion du sujet « tu » après le verbe."
+  - enonce: "Donner le type de : « **Ferme** la porte, s'il te plait. »"
+    solution: "Type impératif."
+    commentaire: "Le verbe est à l'impératif et n'a pas de sujet exprimé. La phrase demande une action, même polie."
+  - enonce: "Dans « Tu es perdu ? **Suis** ce chemin. La ville est à deux kilomètres. », quel est l'effet des types de phrases ?"
+    solution: "La question interpelle le lecteur, l'ordre le guide, et la phrase déclarative apporte l'information finale."
+    commentaire: "Les trois types se succèdent : on passe de la situation du lecteur à une consigne, puis à un fait."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Il me demande si tu viens. » est une phrase interrogative."
+    pourquoiFaux: "La phrase rapporte une question mais ne pose pas elle-même de question : elle informe et se termine par un point. C'est une phrase déclarative."
+  - enonce: "(Affirmation fausse) « Quelle belle journée ! » est une phrase exclamative, donc un quatrième type de phrase."
+    pourquoiFaux: "L'exclamation n'est pas un type mais une forme de phrase, qui peut se combiner avec un type (ici, une phrase déclarative). Il n'y a que trois types."
+erreursFrequentes:
+  - erreur: "Se fier uniquement à la ponctuation (« une phrase avec un point d'exclamation est impérative »)."
+    cause: "L'élève retient « un signe = un type » et confond le type avec les marques de ton."
+    commentAider: "Demander : « Que fait la phrase : elle informe, elle questionne, elle ordonne ? » puis chercher les autres marques (verbe à l'impératif, inversion)."
+  - erreur: "Dire qu'une phrase qui contient le mot « demander » est interrogative."
+    cause: "L'élève repère le vocabulaire de la question, pas la structure de la phrase."
+    commentAider: "Faire poser la vraie question : « La phrase pose-t-elle une question ou raconte-t-elle qu'on en a posé une ? »"
+  - erreur: "Nommer le type sans dire son effet dans le texte."
+    cause: "L'élève croit que l'analyse s'arrête à l'étiquette."
+    commentAider: "Ajouter la question « Qu'est-ce que cela change pour celui qui lit ? » et faire rédiger une phrase qui commence par « Ce type de phrase permet de… »."
+expliquer:
+  - "Faire correspondre les trois types à trois gestes : montrer du doigt (je dis ce qui est), tendre la main ouverte (je demande une réponse), pousser vers l'avant (je demande une action). L'élève relie le type à l'intention de celui qui parle."
+  - "Prendre un petit texte publicitaire ou un mode d'emploi et le réécrire en changeant tous les types : « Mélangez les œufs » devient « Les œufs sont mélangés » puis « Faut-il mélanger les œufs ? ». L'élève voit l'effet changer."
+  - "Pour repérer l'impératif, chercher un verbe sans sujet exprimé que l'on pourrait dire en s'adressant à quelqu'un (« Range ! », « Écoutez ! »). Si on peut ajouter un nom ou un pronom sujet devant le verbe sans changer la tournure (« Tu ranges la chambre »), on est devant une déclarative."
+questions:
+  - question: "Quel est le type de « Range ta chambre avant le dîner. » ? Comment le sais-tu ?"
+    reponseAttendue: "Type impératif : le verbe « range » est à l'impératif, sans sujet exprimé, et la phrase demande une action."
+  - question: "Quel est le type de « Pourquoi pars-tu si tôt ? » ? Quelles sont les marques ?"
+    reponseAttendue: "Type interrogatif : mot interrogatif « pourquoi », inversion du sujet « tu », point d'interrogation."
+  - question: "Pourquoi un auteur commence-t-il parfois un texte par une question ?"
+    reponseAttendue: "Pour interpeller le lecteur, éveiller sa curiosité ou l'amener à réfléchir au sujet."
+  - question: "Dans une recette, quel type de phrases trouve-t-on le plus souvent et pourquoi ?"
+    reponseAttendue: "Le type impératif : la recette guide le lecteur étape par étape."
+vocabulaire:
+  - terme: "type de phrase"
+    definition: "Classement d'une phrase selon son intention : déclarative, interrogative ou impérative."
+  - terme: "inversion du sujet"
+    definition: "Placement du pronom sujet après le verbe, relié par un trait d'union (« Viens-tu ? »)."
+  - terme: "impératif"
+    definition: "Mode du verbe utilisé pour donner un ordre, un conseil ou une consigne, sans sujet exprimé."
+pourAllerPlusLoin: |
+  On peut observer que le type ne dit pas tout de l'intention : « Pourriez-vous fermer la fenêtre ? » est interrogative par sa forme,
+  mais demande en réalité une action, comme une phrase impérative polie. Ce n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

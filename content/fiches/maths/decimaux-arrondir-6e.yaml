@@ -1,0 +1,81 @@
+id: maths/decimaux-arrondir-6e
+titre: "Arrondir un nombre (à l'unité, au dixième, au centième)"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.decimal-arrondir
+  - college-c3-2025.maths.6e.nombres-calcul.arrondi-non-decimaux
+prerequis: [maths/decimaux-comparer-ordonner-6e, maths/numeration-rang-unites-6e]
+voirAussi: [maths/decimaux-multiplication-problemes-6e, maths/fractions-sens-quotient-6e]
+dureeLecture: 5
+enBref: >
+  Arrondir, c'est remplacer un nombre par le nombre le plus proche ayant moins de chiffres après
+  la virgule. On regarde le chiffre juste à droite du rang demandé : 0 à 4, on garde ; 5 à 9,
+  on ajoute 1. On arrondit aussi des nombres non décimaux comme 1/3 ou π.
+programme:
+  attendus:
+    - "Donner la valeur arrondie d'un nombre décimal à l'unité, au dixième ou au centième."
+    - "Savoir qu'une valeur arrondie est une valeur approchée, pas une égalité."
+    - "Déterminer ou connaître la valeur arrondie de certains nombres non décimaux (par exemple 1/3 ≈ 0,33 au centième, π ≈ 3,14 au centième)."
+  horsProgramme:
+    - "Les valeurs approchées par défaut et par excès, la troncature et les chiffres significatifs : non exigés en 6e."
+comprendre: |
+  Arrondir un nombre, c'est donner un nombre « presque égal » mais plus simple, avec moins de chiffres. On l'utilise pour une mesure, un prix, ou pour contrôler un calcul.
+  On choisit d'abord le rang d'arrondi (unité, dixième, centième). Ensuite, on cherche les deux valeurs possibles entre lesquelles se trouve le nombre, par exemple 7,3 et 7,4 pour 7,382 au dixième. Le plus proche est la valeur arrondie. En pratique, on regarde le chiffre juste à droite du rang d'arrondi : si c'est 0, 1, 2, 3 ou 4, on garde le chiffre du rang ; si c'est 5, 6, 7, 8 ou 9, on l'augmente de 1.
+  Attention : arrondir n'est pas « couper » les chiffres. 7,382 arrondi au dixième donne 7,4, pas 7,3. On écrit « environ » ou le signe $\approx$, jamais le signe =.
+  Certains nombres n'ont pas d'écriture décimale exacte : $\frac{1}{3}$ ou $\pi$. On donne alors une valeur arrondie, par exemple $\frac{1}{3} \approx 0{,}33$ au centième et $\pi \approx 3{,}14$ au centième.
+methode:
+  etapes:
+    - "Repérer le rang d'arrondi demandé (unité, dixième, centième)."
+    - "Encadrer le nombre entre deux valeurs consécutives à ce rang (7,3 et 7,4 pour un arrondi au dixième)."
+    - "Regarder le chiffre juste à droite du rang d'arrondi : 0 à 4, on garde ; 5 à 9, on ajoute 1 au chiffre du rang."
+    - "Écrire le résultat avec le signe $\\approx$ et préciser le rang (« arrondi au dixième »)."
+  redaction: "Pour arrondir 7,382 au dixième : $7{,}3 < 7{,}382 < 7{,}4$ ; le chiffre des centièmes est 8, donc on arrondit à 7,4. On écrit $7{,}382 \\approx 7{,}4$ (arrondi au dixième)."
+exemples:
+  - enonce: "Arrondir 7,382 à l'unité, au dixième et au centième."
+    solution: "À l'unité : 7. Au dixième : 7,4. Au centième : 7,38."
+    commentaire: "À l'unité, on regarde les dixièmes (3) ; au dixième, les centièmes (8) ; au centième, les millièmes (2)."
+  - enonce: "Arrondir 4,95 au dixième puis à l'unité."
+    solution: "Au dixième : $4{,}95 \\approx 5{,}0$ (le chiffre des centièmes est 5). À l'unité : $4{,}95 \\approx 5$."
+    commentaire: "On écrit 5,0 pour montrer que l'arrondi est fait au dixième ; 5,0 et 5 désignent le même nombre."
+  - enonce: "Arrondir 12,499 à l'unité et au dixième."
+    solution: "À l'unité : 12. Au dixième : 12,5."
+    commentaire: "À l'unité, on regarde le chiffre des dixièmes : 4, donc on garde 12. Au dixième, le chiffre des centièmes est 9, on passe de 12,4 à 12,5."
+  - enonce: "Donner une valeur arrondie de $\\frac{1}{3}$ au centième, et de $\\pi$ au dixième."
+    solution: "$\\frac{1}{3} \\approx 0{,}33$ ; $\\pi \\approx 3{,}1$."
+    commentaire: "$\\pi$ vaut environ 3,14159… : au dixième, on regarde le chiffre des centièmes (4), donc 3,1."
+contreExemples:
+  - enonce: "7,382 arrondi au dixième donne 7,3."
+    pourquoiFaux: "7,3 est le nombre obtenu en supprimant les chiffres. Comme le chiffre des centièmes est 8, la valeur la plus proche est 7,4 : 7,382 est à 0,018 de 7,4 et à 0,082 de 7,3."
+  - enonce: "$\\frac{1}{3} = 0{,}33$"
+    pourquoiFaux: "0,33 est seulement une valeur arrondie de $\\frac{1}{3}$ : 0,33 × 3 = 0,99 et non 1. On écrit $\\frac{1}{3} \\approx 0{,}33$."
+erreursFrequentes:
+  - erreur: "Couper le nombre sans regarder le chiffre suivant (5,68 arrondi au dixième = 5,6)."
+    cause: "L'élève confond arrondir et supprimer les chiffres en trop."
+    commentAider: "Faire encadrer d'abord (5,6 < 5,68 < 5,7) puis placer 5,68 sur une demi-droite : il est plus près de 5,7."
+  - erreur: "Regarder le mauvais chiffre (arrondir 3,46 à l'unité en regardant le chiffre 6)."
+    cause: "L'élève regarde le dernier chiffre du nombre et non le chiffre juste après le rang d'arrondi."
+    commentAider: "Souligner le chiffre du rang demandé (3), puis entourer le chiffre qui le suit (4) : c'est lui qui décide."
+expliquer:
+  - "Utiliser la vie courante : on dit « c'est à peu près 3 euros » pour un article à 2,95 €. Arrondir, c'est choisir la valeur ronde la plus proche, pas supprimer des centimes."
+  - "Sur une demi-droite graduée, placer 7,382 entre 7,3 et 7,4 et regarder de quel côté il est le plus proche : il est plus proche de 7,4 que de 7,3, donc l'arrondi est 7,4."
+  - "Demander ce qui se passe au milieu : 7,35 est à égale distance de 7,3 et 7,4 ; par convention, on arrondit vers le haut (7,4)."
+questions:
+  - question: "Arrondir 8,64 au dixième."
+    reponseAttendue: "8,6 (le chiffre des centièmes est 4)."
+  - question: "Arrondir 2,5 à l'unité."
+    reponseAttendue: "3 (le chiffre des dixièmes est 5, on arrondit vers le haut)."
+  - question: "Arrondir 0,996 au centième."
+    reponseAttendue: "1,00 (le chiffre des millièmes est 6 : 0,99 devient 1,00)."
+  - question: "Pourquoi écrit-on $\\pi \\approx 3{,}14$ et non $\\pi = 3{,}14$ ?"
+    reponseAttendue: "Parce que 3,14 n'est qu'une valeur arrondie : $\\pi$ a une écriture à virgule qui ne s'arrête jamais."
+vocabulaire:
+  - terme: "valeur arrondie"
+    definition: "Le nombre le plus proche du nombre donné, ayant le nombre de chiffres demandé après la virgule."
+  - terme: "valeur approchée"
+    definition: "Un nombre proche d'un autre mais qui ne lui est pas égal. Une valeur arrondie est une valeur approchée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

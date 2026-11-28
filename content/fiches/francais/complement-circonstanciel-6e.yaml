@@ -1,0 +1,91 @@
+id: francais/complement-circonstanciel-6e
+titre: "Le complément circonstanciel de lieu, de temps ou de cause"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.complement-circonstanciel
+prerequis: [francais/phrase-simple-constituants-6e]
+voirAussi: [francais/complements-du-verbe-6e]
+dureeLecture: 4
+enBref: >
+  Le complément circonstanciel apporte une précision sur les circonstances de l'action : où (lieu), quand (temps),
+  pourquoi (cause). On peut le supprimer ou le déplacer sans que la phrase devienne incorrecte :
+  « **Hier**, Lina a visité le musée. »
+programme:
+  attendus:
+    - "Identifier un complément circonstanciel de lieu, de temps ou de cause dans une phrase simple."
+    - "Utiliser les manipulations (suppression, déplacement) et les questions « où ? », « quand ? », « pourquoi ? » pour le reconnaître."
+    - "Distinguer le complément circonstanciel des compléments du verbe (COD, COI)."
+    - "Maîtrise visée en fin de cycle 3 : la notion se construit à partir du CM2."
+  horsProgramme:
+    - "Autres circonstances (manière, but, conséquence, concession…) : l'item cite le lieu, le temps et la cause."
+    - "Compléments de lieu ou de temps indispensables au verbe (cas discutés) : on s'en tient à des cas clairs."
+comprendre: |
+  Dans une phrase, il y a le groupe sujet et le groupe verbal, qui forment le cœur de la phrase. On peut y ajouter un
+  **complément circonstanciel** : il précise **dans quelles circonstances** l'action se passe.
+  Il en existe plusieurs sortes. À ce niveau, on en retient trois :
+  - le **lieu** (« où ? ») : « Les élèves jouent **dans la cour**. »
+  - le **temps** (« quand ? ») : « **Ce matin**, Lina a visité le musée. »
+  - la **cause** (« pourquoi ? ») : « Le match est annulé **à cause de la pluie**. »
+  Pour le reconnaître, on s'appuie sur deux manipulations : on peut le **supprimer** (« Les élèves jouent. » reste une
+  phrase correcte) et on peut le **déplacer** (« Dans la cour, les élèves jouent. »). En général, un COD ou un COI ne se
+  déplace pas ainsi.
+  Le complément circonstanciel est le plus souvent introduit par une préposition (« dans », « à cause de ») ou est un
+  groupe de mots exprimant le temps (« ce matin »).
+methode:
+  etapes:
+    - "Repérer le sujet et le verbe, puis les compléments du verbe (COD, COI) s'il y en a."
+    - "Chercher les groupes qui restent : peut-on les supprimer sans rendre la phrase incorrecte ?"
+    - "Essayer de les déplacer (début de phrase, fin de phrase) : la phrase reste-t-elle correcte ?"
+    - "Poser la question « où ? », « quand ? » ou « pourquoi ? » pour dire s'il s'agit d'un lieu, d'un temps ou d'une cause."
+  redaction: "« Dans « Hier, Lina a visité le musée », « Hier » répond à « quand ? » et peut être supprimé ou déplacé : c'est un complément circonstanciel de temps. »"
+exemples:
+  - enonce: "Dans « Les enfants jouent **dans le jardin** », quelle est la fonction du groupe en gras ?"
+    solution: "Complément circonstanciel de lieu."
+    commentaire: "« Où jouent-ils ? dans le jardin » ; on peut supprimer le groupe ou le mettre au début."
+  - enonce: "Dans « **Le soir**, mon père lit un journal », quelle est la fonction du groupe en gras ?"
+    solution: "Complément circonstanciel de temps."
+    commentaire: "« Quand ? le soir » ; le groupe est déplaçable (« Mon père lit un journal le soir »)."
+  - enonce: "Dans « Le train est en retard **à cause de la neige** », quelle est la fonction du groupe en gras ?"
+    solution: "Complément circonstanciel de cause."
+    commentaire: "« Pourquoi ? à cause de la neige » ; c'est une précision qui peut être supprimée."
+  - enonce: "Dans « **Hier**, Paul a rangé sa chambre **avec soin** », peut-on supprimer chaque groupe en gras ? Quel est le COD ?"
+    solution: "Oui : « Paul a rangé sa chambre » reste correct. « Hier » est un complément circonstanciel de temps ; « avec soin » est aussi un complément circonstanciel, mais de manière, type non étudié en 6e. Le COD est « sa chambre »."
+    commentaire: "Cet exemple montre qu'il existe d'autres circonstances que le lieu, le temps et la cause."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Il pense à son voyage », « à son voyage » est un complément circonstanciel de lieu. »"
+    pourquoiFaux: "« À son voyage » ne répond pas à « où ? » et ne peut pas être supprimé : « Il pense » est incomplet. C'est un COI du verbe « penser »."
+  - enonce: "(Analyse fausse) « Dans « Il mange une pomme », « une pomme » est un complément circonstanciel. »"
+    pourquoiFaux: "« Il mange quoi ? une pomme » : la réponse suit le verbe directement, sans préposition. C'est un COD, un complément du verbe, qu'on peut remplacer par « la » (« il la mange »)."
+erreursFrequentes:
+  - erreur: "Dire que tout groupe commençant par une préposition est un complément circonstanciel."
+    cause: "L'élève retient « préposition = circonstanciel », alors que le COI est aussi introduit par une préposition."
+    commentAider: "Faire essayer la suppression : si la phrase reste correcte, c'est un circonstanciel ; sinon, c'est probablement un COI."
+  - erreur: "Confondre cause et temps (« depuis la pluie »)."
+    cause: "Les deux compléments se placent souvent au début de la phrase et commencent par un petit mot."
+    commentAider: "Poser les deux questions : « pourquoi ? » pour la cause, « quand ? » pour le temps."
+expliquer:
+  - "Comparer la phrase à une scène de film : le sujet et le verbe sont l'action, les compléments circonstanciels sont les informations de décor, qu'on peut retirer sans effacer l'action, mais qui disent où, quand ou pourquoi."
+  - "Faire jouer au « jeu de la phrase qui bouge » : écrire chaque groupe sur une étiquette et déplacer les étiquettes. Celles qui peuvent changer de place librement sont des circonstanciels."
+  - "Faire inventer une phrase minimale (« Léa chante ») puis y ajouter un lieu, un temps, une cause, un par un."
+questions:
+  - question: "Dans « Ce matin, il pleut sur la ville », trouve les compléments circonstanciels et dis leur type."
+    reponseAttendue: "« Ce matin » (temps, « quand ? ») et « sur la ville » (lieu, « où ? »)."
+  - question: "Comment vérifier qu'un groupe est un complément circonstanciel ?"
+    reponseAttendue: "On essaie de le supprimer et de le déplacer : la phrase reste correcte ; puis on pose « où ? », « quand ? » ou « pourquoi ? »."
+  - question: "Dans « Elle est restée à la maison à cause de la fièvre », quel est le complément circonstanciel de cause ?"
+    reponseAttendue: "« À cause de la fièvre » (pourquoi ? à cause de la fièvre)."
+  - question: "« Il parle à son frère » : « à son frère » est-il un circonstanciel ?"
+    reponseAttendue: "Non, c'est un COI : on ne peut pas le supprimer sans rendre la phrase incomplète."
+vocabulaire:
+  - terme: "complément circonstanciel"
+    definition: "Groupe de mots qui indique les circonstances de l'action (lieu, temps, cause…) et qu'on peut le plus souvent supprimer ou déplacer."
+  - terme: "manipulation"
+    definition: "Essai sur la phrase (supprimer, déplacer, remplacer) pour reconnaître une fonction."
+pourAllerPlusLoin: |
+  Il existe d'autres circonstances (la manière, le but, la conséquence…) que l'on rencontre plus tard. Ce n'est pas
+  un attendu de cet item en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

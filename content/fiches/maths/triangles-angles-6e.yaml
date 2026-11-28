@@ -1,0 +1,86 @@
+id: maths/triangles-angles-6e
+titre: "Triangles : construction, triangles particuliers et somme des angles"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.triangles
+prerequis: [maths/angles-6e, maths/cercle-disque-6e]
+voirAussi: [maths/triangles-cercle-circonscrit-6e, maths/lexique-codage-figures-6e]
+dureeLecture: 5
+enBref: >
+  Dans tout triangle, la somme des trois angles vaut 180°. Le triangle isocèle a deux côtés et deux angles
+  égaux, l'équilatéral a trois côtés égaux et trois angles de 60°, le rectangle a un angle droit. On construit un
+  triangle avec la règle, le compas et le rapporteur.
+programme:
+  attendus:
+    - "Construire des triangles à partir de longueurs et d'angles donnés."
+    - "Connaître et utiliser les propriétés angulaires des triangles rectangle, isocèle et équilatéral."
+    - "Connaître la somme des angles d'un triangle (180°) et l'utiliser pour calculer un angle, construire ou résoudre un problème."
+  horsProgramme:
+    - "Les cas d'égalité ou de similitude de triangles ne sont pas au programme."
+    - "Le cercle circonscrit et les médiatrices du triangle ont leur propre fiche."
+comprendre: |
+  La première propriété à connaître : dans **n'importe quel triangle**, la somme des mesures des trois angles est
+  **180°**. On peut le constater en découpant les trois coins d'un triangle de papier et en les mettant bout à bout : ils
+  forment un angle plat. Ainsi, quand on connaît deux angles, le troisième vaut 180° moins leur somme.
+  Les triangles particuliers ont des propriétés en plus. Un **triangle rectangle** a un angle de 90° : ses deux autres
+  angles ont donc pour somme 90°. Un **triangle isocèle** a deux côtés de même longueur ; les deux angles à la base (en
+  face de ces côtés égaux) sont égaux. Un **triangle équilatéral** a trois côtés égaux et trois angles de 60° (180° ÷ 3).
+  Pour **construire** un triangle, il faut assez d'informations : trois longueurs (au compas, avec deux arcs de cercle) ;
+  deux longueurs et l'angle compris entre elles (au rapporteur, puis on relie) ; une longueur et les deux angles
+  situés à ses extrémités. Attention : on ne peut pas toujours construire un triangle avec trois longueurs, par exemple
+  2 cm, 3 cm et 6 cm : les arcs ne se coupent pas, car un côté doit toujours être plus petit que la somme des deux autres.
+methode:
+  etapes:
+    - "Repérer la nature du triangle (rectangle, isocèle, équilatéral, quelconque) grâce aux données et au codage."
+    - "Pour calculer un angle : écrire que la somme des trois angles est 180°, puis soustraire les angles connus."
+    - "Triangle isocèle : les deux angles à la base sont égaux ; triangle rectangle : les deux angles aigus ont pour somme 90° ; triangle équilatéral : chaque angle vaut 60°."
+    - "Pour construire : tracer le côté connu, puis reporter les angles au rapporteur ou les longueurs au compas, et relier."
+    - "Conclure par une phrase avec les unités (° pour les angles)."
+  redaction: "« Dans le triangle ABC, la somme des angles est 180°. Donc $\\widehat{C} = 180° - 50° - 60° = 70°$. »"
+exemples:
+  - enonce: "Dans un triangle ABC, $\\widehat{A} = 50°$ et $\\widehat{B} = 60°$. Que vaut $\\widehat{C}$ ?"
+    solution: "$\\widehat{C} = 180° - (50° + 60°) = 70°$."
+  - enonce: "Un triangle isocèle en A a un angle au sommet $\\widehat{A} = 40°$. Que valent les angles à la base ?"
+    solution: "Il reste 180° − 40° = 140° à partager en deux angles égaux : 140° ÷ 2 = 70° chacun."
+  - enonce: "Un triangle ABC est rectangle en A et $\\widehat{B} = 35°$. Que vaut $\\widehat{C}$ ?"
+    solution: "$\\widehat{C} = 180° - 90° - 35° = 55°$ (les deux angles aigus ont pour somme 90°)."
+  - enonce: "Peut-on construire un triangle de côtés 5 cm, 4 cm et 3 cm ? Et de côtés 2 cm, 3 cm et 6 cm ?"
+    solution: "Oui pour 5, 4 et 3 : on trace le côté de 5 cm, puis deux arcs de rayons 4 cm et 3 cm qui se coupent. Non pour 2, 3 et 6 : les arcs de rayons 2 et 3 centrés aux extrémités d'un segment de 6 cm ne se coupent pas (2 + 3 = 5 < 6)."
+contreExemples:
+  - enonce: "« Un triangle a des angles de 90°, 60° et 40°. »"
+    pourquoiFaux: "90° + 60° + 40° = 190° ≠ 180° : ce triangle n'existe pas."
+  - enonce: "« Un triangle équilatéral a des angles de 90°. »"
+    pourquoiFaux: "Les trois angles sont égaux et leur somme est 180° : chacun mesure 180° ÷ 3 = 60°."
+erreursFrequentes:
+  - erreur: "Oublier de soustraire un des angles ou dire que la somme des angles vaut 360° (confusion avec un quadrilatère ou un tour complet)."
+    cause: "L'élève mélange les sommes des angles de différentes figures."
+    commentAider: "Refaire l'expérience du triangle de papier dont on met les trois coins bout à bout : ils forment un angle plat, 180°."
+  - erreur: "Dans un triangle isocèle, dire que l'angle au sommet est égal aux angles à la base."
+    cause: "L'élève retient « angles égaux » sans identifier lesquels."
+    commentAider: "Faire repérer les côtés égaux : les angles égaux sont ceux situés à leurs extrémités, à la base."
+expliquer:
+  - "Faire découper les trois coins d'un triangle en papier et les assembler : ils forment toujours un angle plat. Recommencer avec un triangle différent."
+  - "Utiliser le pliage d'un triangle isocèle : l'axe de symétrie superpose les deux angles à la base."
+  - "Pour la construction à partir de trois longueurs, faire tracer les deux arcs au compas et montrer l'intersection."
+questions:
+  - question: "Quelle est la somme des angles d'un triangle ?"
+    reponseAttendue: "180°."
+  - question: "Un triangle a deux angles de 45° et 65°. Quel est le troisième ?"
+    reponseAttendue: "180° − 110° = 70°."
+  - question: "Quelles sont les mesures des angles d'un triangle équilatéral ?"
+    reponseAttendue: "60° chacun."
+  - question: "Un triangle isocèle a un angle à la base de 50°. Quel est l'angle au sommet ?"
+    reponseAttendue: "Les deux angles à la base valent 50°, donc l'angle au sommet est 180° − 100° = 80°."
+vocabulaire:
+  - terme: "triangle isocèle"
+    definition: "Triangle qui a deux côtés de même longueur."
+  - terme: "triangle équilatéral"
+    definition: "Triangle qui a trois côtés de même longueur."
+  - terme: "triangle rectangle"
+    definition: "Triangle qui a un angle droit."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

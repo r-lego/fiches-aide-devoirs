@@ -1,0 +1,96 @@
+id: maths/reperage-droite-plan-5e
+titre: "Se repérer sur une droite graduée et dans le plan"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.reperage-automatismes
+  - college-c4-2026.maths.5e.espace-geometrie.reperage-droite-graduee
+  - college-c4-2026.maths.5e.espace-geometrie.reperage-plan
+prerequis: [maths/nombres-decimaux-6e, maths/reperage-droite-6e]
+voirAussi: [maths/nombres-relatifs-droite-graduee-5e, maths/proportionnalite-graphique-5e]
+dureeLecture: 4
+enBref: >
+  Sur une droite graduée, un point est repéré par un nombre, son abscisse. Dans le plan muni d'un repère orthogonal,
+  il l'est par deux nombres, ses coordonnées, écrites dans l'ordre : abscisse (horizontal) puis ordonnée (vertical).
+programme:
+  attendus:
+    - "Sur une droite graduée : lire l'abscisse d'un point donné et placer un point d'abscisse donnée."
+    - "Dans le plan muni d'un repère orthogonal : lire les coordonnées d'un point donné et placer un point de coordonnées données."
+    - "Automatismes : placer sur une demi-droite graduée un point dont l'abscisse est un nombre décimal, et repérer un nombre décimal sur une demi-droite graduée."
+  horsProgramme:
+    - "Les repères où les quatre zones du plan sont utilisées avec des coordonnées négatives : l'item ne les demande pas explicitement ; ne pas les exiger si la classe ne les a pas travaillés."
+    - "Distances et milieux calculés avec des formules : hors niveau."
+comprendre: |
+  Repérer un point, c'est le désigner par un ou plusieurs nombres, comme on repère une place de cinéma par une rangée et
+  un numéro.
+  **Sur une droite graduée**, on choisit une origine (le point O, de nombre 0) et une unité de longueur. Chaque point a
+  alors un nombre, son **abscisse**. Le point situé à trois graduations de l'origine, avec une graduation valant 0,5, a
+  pour abscisse 1,5. Pour lire, on compte d'abord la valeur d'**une** graduation (écart entre deux traits, divisé en
+  parts égales). Pour placer, on fait le chemin inverse.
+  **Dans le plan**, on utilise deux droites graduées perpendiculaires qui se coupent en O : l'axe horizontal (axe des
+  abscisses) et l'axe vertical (axe des ordonnées). Le repère est **orthogonal** (axes perpendiculaires). Un point M a
+  deux coordonnées écrites entre parenthèses, séparées par un point-virgule : $M(3\,;\,2)$. Le premier nombre est
+  l'abscisse (combien on avance horizontalement), le second l'ordonnée (combien on monte). L'ordre compte : $(3\,;\,2)$
+  et $(2\,;\,3)$ désignent deux points différents.
+  Les unités des deux axes ne sont pas forcément les mêmes ; il faut regarder chaque graduation séparément.
+methode:
+  etapes:
+    - "Repérer l'origine, puis l'axe (ou les axes) et leur sens."
+    - "Calculer la valeur d'une graduation : écart entre deux nombres voisins gradués, divisé par le nombre de parts entre les deux."
+    - "Pour lire : partir de l'origine (ou du dernier nombre écrit) et compter les graduations. Dans le plan, descendre ou monter verticalement jusqu'à l'axe horizontal pour l'abscisse, puis aller horizontalement jusqu'à l'axe vertical pour l'ordonnée."
+    - "Pour placer : faire le chemin inverse, en traçant au besoin un trait léger horizontal et un trait vertical ; le point est à leur croisement."
+    - "Vérifier : le point est-il à l'endroit attendu (plus à droite si le nombre est plus grand) ? A-t-on respecté l'ordre abscisse puis ordonnée ?"
+  redaction: "« Sur la droite graduée, entre 0 et 1 il y a 4 parts égales : une graduation vaut $0{,}25$. Le point A est à 5 graduations de l'origine, donc son abscisse est $5 \\times 0{,}25 = 1{,}25$. » Dans le plan : « Le point B a pour abscisse 4 et pour ordonnée 1 ; on note $B(4\\,;\\,1)$. »"
+exemples:
+  - enonce: "Sur une demi-droite graduée, il y a 5 parts égales entre 0 et 1. Le point A est à la 3e graduation après 0. Quelle est son abscisse ?"
+    solution: "Une graduation vaut $1 \\div 5 = 0{,}2$. Le point A est à 3 graduations de l'origine : son abscisse est $3 \\times 0{,}2 = 0{,}6$."
+    commentaire: "Ce type de question fait partie des automatismes du niveau : repérer un nombre décimal sur une demi-droite graduée."
+  - enonce: "Sur une demi-droite graduée, un trait est marqué 2 et le trait suivant marqué 3, avec 10 parts égales entre les deux. Où placer le point d'abscisse 2,7 ?"
+    solution: "Une graduation vaut $1 \\div 10 = 0{,}1$. De 2 à 2,7 il y a 7 graduations : le point est au 7e trait après le trait marqué 2, soit 3 traits avant le trait marqué 3."
+    commentaire: "Placer un point d'abscisse décimale : on repart du dernier nombre entier marqué."
+  - enonce: "Dans un repère orthogonal, le point M est à 3 carreaux à droite de l'origine et 2 carreaux au-dessus (1 carreau = 1 unité sur chaque axe). Quelles sont ses coordonnées ?"
+    solution: "L'abscisse est 3 (horizontal) et l'ordonnée est 2 (vertical) : $M(3\\,;\\,2)$."
+  - enonce: "Dans un repère orthogonal où 1 carreau vaut 1 unité, placer le point $N(1\\,;\\,4)$. Où se trouve-t-il par rapport au point $P(4\\,;\\,1)$ ?"
+    solution: "N : 1 vers la droite, 4 vers le haut. P : 4 vers la droite, 1 vers le haut. Les deux points sont différents."
+    commentaire: "L'exemple montre pourquoi l'ordre abscisse puis ordonnée compte."
+contreExemples:
+  - enonce: "Sur une demi-droite où une unité est partagée en 4 parts égales, un élève lit « 0,1 » pour le point situé à la 1re graduation après 0."
+    pourquoiFaux: "Une graduation vaut $1 \\div 4 = 0{,}25$. Le point a pour abscisse 0,25. Il ne faut pas lire « 0,1 » (un dixième) par habitude : il n'y a pas 10 parts par unité."
+  - enonce: "Le point $A(2\\,;\\,5)$ est placé 2 carreaux au-dessus et 5 carreaux à droite de l'origine."
+    pourquoiFaux: "L'abscisse (2) se lit sur l'axe horizontal : le point est à 2 carreaux à droite et 5 carreaux au-dessus."
+erreursFrequentes:
+  - erreur: "Inverser abscisse et ordonnée dans le plan."
+    cause: "L'ordre « horizontal puis vertical » n'est pas mémorisé, ou l'élève lit « en montant d'abord »."
+    commentAider: "Proposer une phrase : « on avance dans le couloir (horizontalement) avant de monter l'escalier (verticalement) »."
+  - erreur: "Compter les traits au lieu des intervalles, ou ne pas calculer la valeur d'une graduation."
+    cause: "L'élève lit les nombres affichés et compte les traits à partir de 1 au lieu de 0 ; il oublie que la graduation n'est pas toujours égale à 1."
+    commentAider: "Faire écrire d'abord : « une graduation vaut… ». Faire ensuite repasser au crayon les intervalles (pas les traits)."
+expliquer:
+  - "Faire jouer à la bataille navale simplifiée sur papier quadrillé : on annonce deux nombres (« 3 ; 2 ») et l'élève trace le point. L'échange d'ordre fait comprendre pourquoi l'ordre compte."
+  - "Pour la droite graduée, utiliser une règle ou un mètre ruban : l'origine est le 0 de la règle, l'abscisse est la lecture. On peut aussi dessiner une règle de 1 cm avec 4 parts pour obtenir des quarts."
+  - "Utiliser un plan de ville ou une grille de jeu (échecs, bataille navale) pour montrer que deux nombres sont nécessaires pour désigner une case."
+questions:
+  - question: "Sur une demi-droite graduée, il y a 4 parts égales entre 0 et 1. Quelle est l'abscisse du point à 3 graduations de 0 ?"
+    reponseAttendue: "Une graduation vaut 0,25, donc l'abscisse est $3 \\times 0{,}25 = 0{,}75$."
+  - question: "Où placer le point d'abscisse 4,5 sur une demi-droite graduée de 1 en 1 avec des demi-graduations ?"
+    reponseAttendue: "Au milieu entre 4 et 5, sur la demi-graduation."
+  - question: "Quelles sont les coordonnées du point situé à 5 carreaux à droite et 3 carreaux au-dessus de l'origine (1 carreau = 1 unité) ?"
+    reponseAttendue: "$(5\\,;\\,3)$ : abscisse 5, ordonnée 3."
+  - question: "Les points $A(2\\,;\\,6)$ et $B(6\\,;\\,2)$ sont-ils au même endroit ? Pourquoi ?"
+    reponseAttendue: "Non : l'abscisse et l'ordonnée sont échangées, donc ce sont deux points différents."
+vocabulaire:
+  - terme: "abscisse"
+    definition: "Nombre qui repère un point sur une droite graduée, ou sur l'axe horizontal d'un repère."
+  - terme: "ordonnée"
+    definition: "Nombre qui repère un point sur l'axe vertical d'un repère."
+  - terme: "coordonnées"
+    definition: "Le couple (abscisse ; ordonnée) qui désigne un point du plan."
+  - terme: "repère orthogonal"
+    definition: "Deux axes gradués perpendiculaires qui se coupent en un point appelé origine."
+pourAllerPlusLoin: |
+  Quand on aura étudié les nombres relatifs, les coordonnées pourront être négatives : le plan se découpe alors en
+  quatre zones autour de l'origine. Cela n'est pas à exiger dans cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

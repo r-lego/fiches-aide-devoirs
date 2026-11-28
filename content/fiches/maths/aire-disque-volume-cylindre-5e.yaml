@@ -1,0 +1,85 @@
+id: maths/aire-disque-volume-cylindre-5e
+titre: "Aire d'un disque et volume d'un cylindre de révolution"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.aire-disque-volume-cylindre
+prerequis: [maths/perimetre-cercle-6e, maths/volume-cube-pave-prisme-5e]
+voirAussi: [maths/unites-volume-capacite-5e, maths/perspective-cavaliere-patron-5e]
+dureeLecture: 4
+enBref: >
+  L'aire d'un disque de rayon r est π × r × r. Le volume d'un cylindre de révolution est l'aire de sa base (un
+  disque) multipliée par sa hauteur : π × r × r × h. On donne la valeur exacte avec π, puis une valeur approchée.
+programme:
+  attendus:
+    - "Calculer l'aire d'un disque de rayon donné, en valeur exacte (avec π) ou en valeur approchée."
+    - "Calculer le volume d'un cylindre de révolution : aire de la base × hauteur."
+  horsProgramme:
+    - "Aire latérale ou totale du cylindre avec formule : non demandée par l'intitulé de l'item."
+    - "Volume du cône ou de la sphère : hors niveau."
+comprendre: |
+  Un **disque** est la surface intérieure d'un cercle. Son **rayon** $r$ est la distance du centre à un point du cercle,
+  son diamètre vaut $2r$.
+  L'aire d'un disque se calcule avec le nombre $\pi$ (pi, environ 3,14) : $\mathcal{A} = \pi \times r \times r$,
+  ce qu'on note aussi $\pi r^2$. Attention : on multiplie le rayon **par lui-même** ; ce n'est pas $\pi \times r \times 2$.
+  Le résultat est en unité d'aire (cm², m²…).
+  Le **cylindre de révolution** est comme un prisme droit dont la base serait un disque. Son volume suit le même
+  principe : $V = \mathcal{A}_{\text{base}} \times h = \pi \times r \times r \times h$ (en cm³, m³…).
+  On peut donner un **résultat exact**, par exemple $12\pi$ cm², ou une **valeur approchée** avec la touche $\pi$ de la
+  calculatrice, par exemple 37,70 cm² arrondi au centième. L'énoncé précise ce qui est attendu.
+  Quand l'énoncé donne le diamètre, il faut d'abord le diviser par 2 pour obtenir le rayon.
+methode:
+  etapes:
+    - "Repérer si l'énoncé donne le rayon ou le diamètre ; si c'est le diamètre, le diviser par 2."
+    - "Écrire la formule : $\\mathcal{A} = \\pi \\times r \\times r$ ou $V = \\pi \\times r \\times r \\times h$."
+    - "Remplacer par les valeurs et calculer (valeur exacte avec π, puis valeur approchée à la calculatrice si demandée)."
+    - "Conclure avec l'unité : cm² pour une aire, cm³ pour un volume."
+  redaction: "« Le rayon du disque est $5$ cm. $\\mathcal{A} = \\pi \\times 5 \\times 5 = 25\\pi \\approx 78{,}54$ cm² (arrondi au centième). »"
+exemples:
+  - enonce: "Calculer l'aire d'un disque de rayon 3 cm : valeur exacte, puis valeur approchée au centième."
+    solution: "$\\mathcal{A} = \\pi \\times 3 \\times 3 = 9\\pi$ cm², soit environ 28,27 cm²."
+  - enonce: "Calculer l'aire d'un disque de diamètre 10 cm (valeur approchée au centième)."
+    solution: "Le rayon est $10 \\div 2 = 5$ cm. $\\mathcal{A} = \\pi \\times 5 \\times 5 = 25\\pi \\approx 78{,}54$ cm²."
+    commentaire: "On commence toujours par le rayon."
+  - enonce: "Calculer le volume d'un cylindre de révolution de rayon 2 cm et de hauteur 5 cm (valeur exacte, puis approchée au centième)."
+    solution: "$V = \\pi \\times 2 \\times 2 \\times 5 = 20\\pi$ cm³, soit environ 62,83 cm³."
+  - enonce: "Une canette cylindrique a un rayon de 3 cm et une hauteur de 12 cm. Quelle est sa capacité en centilitres, arrondie à l'unité ?"
+    solution: "$V = \\pi \\times 3 \\times 3 \\times 12 = 108\\pi \\approx 339{,}29$ cm³. Or 1 cm³ = 1 mL, donc la capacité est environ 339 mL, soit environ 34 cL."
+    commentaire: "1 cL = 10 mL, donc 339 mL ≈ 33,9 cL, soit 34 cL à l'unité."
+contreExemples:
+  - enonce: "Un élève écrit : « L'aire d'un disque de rayon 4 cm est $\\pi \\times 4 \\times 2 = 8\\pi$ cm² »."
+    pourquoiFaux: "Il multiplie le rayon par 2 au lieu de le multiplier par lui-même. L'aire correcte est $\\pi \\times 4 \\times 4 = 16\\pi$ cm²."
+  - enonce: "Un élève écrit : « Un disque de diamètre 6 cm a pour aire $\\pi \\times 6 \\times 6 = 36\\pi$ cm² »."
+    pourquoiFaux: "6 cm est le diamètre ; le rayon est 3 cm. L'aire est $\\pi \\times 3 \\times 3 = 9\\pi$ cm²."
+erreursFrequentes:
+  - erreur: "Utiliser le diamètre à la place du rayon."
+    cause: "L'élève prend la première longueur de l'énoncé sans vérifier ce qu'elle représente."
+    commentAider: "Faire écrire « rayon = … » avant tout calcul, et vérifier avec un dessin."
+  - erreur: "Écrire l'unité cm au lieu de cm² (ou cm³)."
+    cause: "L'élève oublie que le résultat est une aire ou un volume."
+    commentAider: "Demander : « combien de dimensions as-tu multipliées ? » : deux (r × r) donne une aire, trois donne un volume."
+expliquer:
+  - "Découper un disque en quartiers (comme une pizza) et les réarranger en une forme presque rectangulaire : la hauteur est le rayon, la largeur est la moitié du périmètre. Cette image rend crédible une formule avec le rayon seul, sans prétendre la démontrer."
+  - "Pour le cylindre, empiler des disques de carton identiques : le volume est l'aire d'un disque multipliée par le nombre de disques (la hauteur de la pile)."
+  - "Faire vérifier un résultat approché en encadrant π entre 3 et 4 : l'aire d'un disque de rayon 3 est entre $27$ et $36$ cm², et 28,27 s'y trouve."
+questions:
+  - question: "Quelle est l'aire d'un disque de rayon 4 cm (valeur exacte) ?"
+    reponseAttendue: "$\\pi \\times 4 \\times 4 = 16\\pi$ cm²."
+  - question: "Un disque a un diamètre de 12 cm. Quel est son rayon ?"
+    reponseAttendue: "6 cm."
+  - question: "Quel est le volume d'un cylindre de rayon 1 cm et de hauteur 10 cm (valeur exacte) ?"
+    reponseAttendue: "$\\pi \\times 1 \\times 1 \\times 10 = 10\\pi$ cm³, soit environ 31,42 cm³."
+  - question: "Quelle unité de volume utilise-t-on si le rayon et la hauteur sont en mètres ?"
+    reponseAttendue: "Le mètre cube (m³)."
+vocabulaire:
+  - terme: "rayon"
+    definition: "Distance entre le centre d'un cercle et un point du cercle."
+  - terme: "diamètre"
+    definition: "Distance entre deux points d'un cercle en passant par son centre ; il vaut deux fois le rayon."
+  - terme: "π"
+    definition: "Nombre (environ 3,14) lié au cercle ; la touche π de la calculatrice en donne une valeur approchée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

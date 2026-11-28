@@ -1,0 +1,86 @@
+id: maths/parallelogramme-proprietes-5e
+titre: "Propriétés du parallélogramme : côtés opposés et diagonales"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogramme-proprietes-cotes-diagonales
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogramme-nature-quadrilatere
+prerequis: [maths/parallelogramme-definition-construction-5e, maths/symetrie-centrale-demi-tour-5e]
+voirAussi: [maths/parallelogrammes-particuliers-5e, maths/aire-parallelogramme-5e]
+dureeLecture: 5
+enBref: >
+  Un parallélogramme a ses côtés opposés de même longueur et ses diagonales qui se coupent en leur milieu. Ces propriétés sont
+  caractéristiques : un quadrilatère qui les possède est un parallélogramme. On s'en sert pour construire ou pour justifier une nature.
+programme:
+  attendus:
+    - "Connaître les propriétés du parallélogramme : côtés opposés égaux, diagonales de même milieu (centre de symétrie)."
+    - "Savoir qu'elles sont caractéristiques : un quadrilatère non croisé dont les côtés opposés sont égaux deux à deux (ou dont les diagonales ont même milieu, ou qui a deux côtés opposés parallèles et égaux) est un parallélogramme."
+    - "Utiliser ces propriétés pour construire un parallélogramme ou justifier la nature d'un quadrilatère."
+  horsProgramme:
+    - "Les propriétés des parallélogrammes particuliers (rectangle, losange, carré) : voir la fiche suivante."
+    - "Démonstrations de ces propriétés par les transformations ou les triangles égaux : hors niveau."
+comprendre: |
+  **Propriétés du parallélogramme ABCD.**
+  1. Les côtés opposés ont la **même longueur** : $AB = DC$ et $AD = BC$.
+  2. Les **diagonales se coupent en leur milieu** : si O est le point d'intersection de [AC] et [BD], alors O est le milieu de
+  [AC] et de [BD]. Le point O est le centre de symétrie du parallélogramme (demi-tour : A ↔ C et B ↔ D).
+  **Propriétés caractéristiques** (elles marchent dans les deux sens) : un quadrilatère est un parallélogramme **si** :
+  - il a ses côtés opposés de même longueur deux à deux (et n'est pas croisé) ;
+  - ou ses diagonales ont le même milieu ;
+  - ou il a deux côtés opposés parallèles et de même longueur.
+  Elles servent à **construire** un parallélogramme (par exemple à partir de ses diagonales : on trace deux segments de même
+  milieu) et à **justifier la nature** d'un quadrilatère : on cite la propriété vérifiée, puis on conclut « donc c'est un
+  parallélogramme ».
+  Attention : avoir **un seul** couple de côtés égaux ne suffit pas, et il faut que le quadrilatère ne soit pas croisé.
+methode:
+  etapes:
+    - "Identifier le quadrilatère et ses côtés opposés, ses diagonales."
+    - "Pour utiliser une propriété : citer « ABCD est un parallélogramme, donc ses côtés opposés ont la même longueur / ses diagonales ont même milieu »."
+    - "Pour justifier la nature : vérifier une propriété caractéristique complète (par exemple les deux paires de côtés opposés égaux)."
+    - "Conclure par une phrase : « donc ABCD est un parallélogramme »."
+    - "Pour construire à partir des diagonales : tracer deux segments de même milieu O ; relier les extrémités dans l'ordre."
+  redaction: "« Dans le quadrilatère ABCD, $AB = DC = 4$ cm et $AD = BC = 2{,}5$ cm. Le quadrilatère a ses côtés opposés égaux deux à deux, donc c'est un parallélogramme. »"
+exemples:
+  - enonce: "ABCD est un parallélogramme avec $AB = 5$ cm et $BC = 3$ cm. Que valent DC et AD ? Quel est le périmètre ?"
+    solution: "Les côtés opposés sont égaux : $DC = 5$ cm et $AD = 3$ cm. Périmètre : $5 + 3 + 5 + 3 = 16$ cm."
+  - enonce: "ABCD est un parallélogramme de diagonales [AC] et [BD] qui se coupent en O. $AC = 8$ cm et $BD = 6$ cm. Que valent OA, OB, OC, OD ?"
+    solution: "O est le milieu de [AC] : $OA = OC = 4$ cm. O est le milieu de [BD] : $OB = OD = 3$ cm."
+  - enonce: "EFGH est un quadrilatère non croisé avec $EF = GH = 4$ cm et $FG = HE = 2{,}5$ cm. Quelle est sa nature ?"
+    solution: "Ses côtés opposés sont égaux deux à deux, donc c'est un parallélogramme."
+  - enonce: "Construire un parallélogramme ABCD de diagonales [AC] = 8 cm et [BD] = 6 cm."
+    solution: "On trace [AC] de 8 cm et on place son milieu O. On trace un segment [BD] de 6 cm de milieu O (non porté par (AC)). Les diagonales ont le même milieu, donc ABCD est un parallélogramme."
+contreExemples:
+  - enonce: "« Le quadrilatère ABCD a $AB = DC$, donc c'est un parallélogramme. »"
+    pourquoiFaux: "Un seul couple de côtés opposés égaux ne suffit pas : un trapèze isocèle a aussi deux côtés opposés égaux (les côtés non parallèles) sans être un parallélogramme."
+  - enonce: "« Le quadrilatère ABCD a des diagonales de même longueur ($AC = BD$), donc c'est un parallélogramme. »"
+    pourquoiFaux: "Des diagonales de même longueur ne suffisent pas : le trapèze isocèle a des diagonales de même longueur. Ce qui est caractéristique est le même milieu des diagonales."
+erreursFrequentes:
+  - erreur: "Conclure qu'un quadrilatère est un parallélogramme avec une seule propriété incomplète."
+    cause: "L'élève ne vérifie qu'un couple de côtés égaux ou parallèles."
+    commentAider: "Faire écrire la propriété complète : « les deux paires de côtés opposés égaux »."
+  - erreur: "Confondre diagonales de même milieu et diagonales de même longueur."
+    cause: "Les deux idées sont proches mais différentes."
+    commentAider: "Sur un dessin, faire marquer le milieu de chaque diagonale ; on constate que dans un parallélogramme quelconque, les diagonales n'ont pas la même longueur."
+expliquer:
+  - "Construire un parallélogramme articulé avec quatre baguettes : en le déformant, les côtés opposés restent égaux, et les deux diagonales se coupent toujours en leur milieu."
+  - "Pour la propriété du milieu, faire plier un parallélogramme découpé en deux pour faire coïncider A avec C : le centre O est le point de pliage commun aux deux diagonales."
+  - "Utiliser le demi-tour : un parallélogramme est envoyé sur lui-même par un demi-tour autour de O."
+questions:
+  - question: "ABCD est un parallélogramme. $AB = 7$ cm. Que vaut DC ?"
+    reponseAttendue: "7 cm : côtés opposés égaux."
+  - question: "Les diagonales d'un quadrilatère ont même milieu. Quelle est sa nature ?"
+    reponseAttendue: "C'est un parallélogramme."
+  - question: "Un quadrilatère a ses côtés opposés égaux deux à deux et n'est pas croisé. Quelle est sa nature ?"
+    reponseAttendue: "Un parallélogramme."
+  - question: "Un quadrilatère a deux côtés opposés égaux. Peut-on affirmer qu'il est un parallélogramme ?"
+    reponseAttendue: "Non : par exemple un trapèze isocèle a deux côtés opposés égaux."
+vocabulaire:
+  - terme: "propriété caractéristique"
+    definition: "Propriété qui permet de reconnaître un objet : si un quadrilatère la possède, c'est forcément un parallélogramme."
+  - terme: "centre de symétrie"
+    definition: "Point tel que le demi-tour autour de lui envoie la figure sur elle-même."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

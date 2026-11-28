@@ -1,0 +1,95 @@
+id: francais/chaines-accord-groupe-nominal-5e
+titre: "Les chaines d'accord dans le groupe nominal"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.chaines-d-accord-groupe-nominal
+prerequis: [francais/groupe-nominal-minimal-etendu-5e]
+voirAussi: [francais/attribut-du-sujet-5e, francais/accord-sujet-verbe-cas-complexes-5e]
+dureeLecture: 5
+enBref: >
+  Dans un groupe nominal, le nom noyau « commande » : le déterminant et les adjectifs épithètes prennent son genre et
+  son nombre. On trouve d'abord le noyau, on décide de son genre et de son nombre, puis on relie chaque mot à ce
+  noyau. Un complément du nom garde son propre nombre : on ne l'accorde pas avec le noyau.
+programme:
+  attendus:
+    - "Accorder le déterminant et les adjectifs épithètes avec le nom noyau, en genre et en nombre."
+    - "Identifier et expliquer la chaine d'accord : quel mot commande quel mot."
+    - "Ne pas accorder l'adjectif avec le nom d'un complément du nom (« des chaussures de sport neuves »)."
+    - "Justifier à l'oral ou à l'écrit les marques d'accord en développant son raisonnement."
+  horsProgramme:
+    - "Les accords des adjectifs de couleur composés ou tirés de noms (« des robes orange », « des yeux bleu clair ») : cas particuliers à ne pas exiger."
+    - "Les pluriels irréguliers rares et les accords de « tout », « demi », « même » : à ne pas exiger sur cette fiche."
+comprendre: |
+  Dans un groupe nominal, le **nom noyau** décide du genre (masculin ou féminin) et du nombre (singulier ou pluriel).
+  Les autres mots qui lui sont liés en prennent les marques : on dit qu'ils forment une **chaine d'accord** (graphie rectifiée de
+  « chaîne » ; les deux graphies sont acceptées).
+  Le **déterminant** s'accorde avec le nom : « un chat », « une chatte », « des chats ».
+  Les **adjectifs épithètes** s'accordent aussi : « de beaux chats noirs », « une jolie maison ancienne ».
+  Pour accorder correctement, on suit un parcours : trouver le noyau, noter son genre et son nombre, puis relier chaque mot au noyau.
+  Il faut donc ignorer le mot voisin : dans « des chaussures de sport neuves », « neuves » s'accorde avec « chaussures » et non avec « sport ».
+  Quand un adjectif se rapporte à deux noms de genres différents, il se met au masculin pluriel (« un chat et une chienne noirs »).
+  Le **complément du nom** (« de sport ») n'est pas accordé avec le noyau : son nombre dépend de ce qu'on veut dire (« des tasses de thé »,
+  « des tasses à café »).
+methode:
+  etapes:
+    - "Repérer le nom noyau du groupe nominal (celui dont dépend tout le reste)."
+    - "Déterminer son genre et son nombre (avec le déterminant, le sens, ou le dictionnaire)."
+    - "Relier d'un trait chaque déterminant et chaque adjectif épithète au noyau."
+    - "Écrire les marques : -e pour le féminin en général, -s ou -x pour le pluriel en général, en vérifiant les cas particuliers."
+    - "Relire en remplaçant le noyau par un nom de l'autre genre ou de l'autre nombre : les marques doivent suivre."
+  redaction: "À l'oral : « Le noyau est « chaussures », féminin pluriel. « Neuves » s'accorde avec « chaussures », pas avec « sport ». »"
+exemples:
+  - enonce: "Accorder : « ces grand… arbre… »"
+    solution: "ces **grands arbres**"
+    commentaire: "Le noyau « arbres » est masculin pluriel : le déterminant « ces » est pluriel et « grand » prend -s."
+  - enonce: "Accorder : « une belle maison ancien… »"
+    solution: "une belle maison **ancienne**"
+    commentaire: "Le noyau « maison » est féminin singulier : l'adjectif « ancien » devient « ancienne »."
+  - enonce: "Accorder : « des chaussures de sport neuf… »"
+    solution: "des chaussures de sport **neuves**"
+    commentaire: "L'adjectif se rapporte à « chaussures » (féminin pluriel), pas à « sport » : c'est le noyau qui commande."
+  - enonce: "Accorder : « un chat et une chienne noir… »"
+    solution: "un chat et une chienne **noirs**"
+    commentaire: "L'adjectif se rapporte à deux noms de genres différents : il se met au masculin pluriel."
+contreExemples:
+  - enonce: "(Phrase fausse) « des chaussures de sport neufs »"
+    pourquoiFaux: "L'adjectif a été accordé avec le mot le plus proche, « sport ». Il se rapporte à « chaussures » (féminin pluriel) : « neuves »."
+  - enonce: "(Phrase fausse) « ces grands arbre »"
+    pourquoiFaux: "Le nom noyau est au pluriel, il porte donc la marque du pluriel : « arbres ». La chaine d'accord doit aller jusqu'au bout."
+erreursFrequentes:
+  - erreur: "Accorder l'adjectif avec le mot le plus proche (« des chaussures de sport neufs »)."
+    cause: "L'élève écrit au fil de l'eau et accorde avec ce qu'il vient d'écrire."
+    commentAider: "Faire entourer le noyau et tracer une flèche vers chaque mot à accorder : on voit que l'adjectif part du noyau, pas du mot voisin."
+  - erreur: "Oublier la marque du pluriel sur le nom alors que le déterminant la porte (« les grands arbre »)."
+    cause: "Le pluriel du déterminant s'entend à l'oral (« les »), pas celui du nom."
+    commentAider: "Demander : « Le déterminant est au pluriel, que se passe-t-il pour le nom ? » La marque du pluriel du nom est silencieuse à l'oral."
+  - erreur: "Ajouter un -s à un nom qui se termine déjà par -s, -x ou -z au singulier (« des gris »)."
+    cause: "L'élève applique machinalement la règle du -s."
+    commentAider: "Rappeler que ces mots ne changent pas au pluriel : « un gris », « des gris »."
+expliquer:
+  - "Comparer la chaine d'accord à un chef d'orchestre et ses musiciens : le nom noyau est le chef, les déterminants et les adjectifs suivent son tempo (son genre et son nombre). Un musicien qui regarde son voisin au lieu du chef joue faux."
+  - "Faire jouer au jeu du changement de noyau : remplacer « chaussures » par « sac » dans « des chaussures de sport neuves » et voir tout ce qui doit changer (« un sac de sport neuf »). L'élève constate la chaine."
+  - "Faire dessiner les flèches d'accord à la main sur une phrase imprimée, de couleur différente selon qu'elles marquent le genre ou le nombre."
+questions:
+  - question: "Accorde : « des histoire… passionnant… »."
+    reponseAttendue: "« Des histoires passionnantes » : noyau féminin pluriel."
+  - question: "Pourquoi écrit-on « des tasses à café noires » et non « des tasses à café noir » ?"
+    reponseAttendue: "« Noires » se rapporte à « tasses » (noyau, féminin pluriel). Si on voulait parler du café, on écrirait « un café noir »."
+  - question: "Accorde : « un manteau et une écharpe chaud… »."
+    reponseAttendue: "« Un manteau et une écharpe chauds » : un masculin et un féminin, donc masculin pluriel."
+  - question: "Accorde : « de grand… fenêtre… ouvert… »."
+    reponseAttendue: "« De grandes fenêtres ouvertes » : le noyau « fenêtres » est féminin pluriel, le déterminant et les deux adjectifs suivent."
+vocabulaire:
+  - terme: "chaine d'accord"
+    definition: "Suite de mots qui prennent le genre et le nombre d'un même nom noyau (graphie traditionnelle : chaîne)."
+  - terme: "genre"
+    definition: "Masculin ou féminin."
+  - terme: "nombre"
+    definition: "Singulier ou pluriel."
+pourAllerPlusLoin: |
+  Certains adjectifs de couleur restent invariables (« des robes orange », « des yeux bleu clair »). Ce n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

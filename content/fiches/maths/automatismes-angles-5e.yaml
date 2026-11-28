@@ -1,0 +1,80 @@
+id: maths/automatismes-angles-5e
+titre: "Automatismes : reconnaître et nommer les angles"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.angles-automatismes
+prerequis: [maths/angles-6e]
+voirAussi: [maths/angles-paralleles-5e, maths/somme-angles-triangle-5e]
+dureeLecture: 4
+enBref: >
+  À savoir reconnaître sur un dessin : angle nul (0°), droit (90°), plat (180°), plein (360°), aigu, obtus, angles
+  opposés par le sommet (égaux), adjacents, supplémentaires (somme 180°), bissectrice, et les angles de l'équerre.
+programme:
+  attendus:
+    - "Reconnaître et citer sur une configuration géométrique des angles : angle plein, plat, nul, droit ; angles opposés par le sommet, adjacents, supplémentaires, aigus, obtus."
+    - "Savoir qu'un angle droit mesure 90°, qu'un angle plat mesure 180°."
+    - "Reconnaître une bissectrice."
+    - "Connaître les mesures des angles de l'équerre dont dispose l'élève (30°, 60°, 90° ou 45°, 45°, 90°)."
+  horsProgramme:
+    - "Angles complémentaires : ils ne sont pas cités dans cet item."
+    - "Démontrer l'égalité des angles opposés par le sommet : l'item ne demande que de les reconnaître et citer."
+comprendre: |
+  Un **angle** est formé de deux demi-droites de même origine (le sommet). Sa mesure s'exprime en degrés à l'aide d'un
+  rapporteur. Quelques angles ont un nom à retenir : l'angle **nul** (0°, les deux demi-droites sont superposées),
+  l'angle **droit** (90°, comme le coin d'une feuille), l'angle **plat** (180°, les deux demi-droites forment une
+  droite), l'angle **plein** (360°, un tour complet).
+  Un angle est **aigu** s'il est plus petit qu'un angle droit, **obtus** s'il est plus grand qu'un angle droit sans
+  atteindre un angle plat.
+  Deux droites qui se coupent forment quatre angles. Deux d'entre eux qui se font face sont **opposés par le sommet** ;
+  ils ont la même mesure. Deux angles qui ont un côté commun et sont de part et d'autre de ce côté sont
+  **adjacents**. Deux angles dont la somme des mesures est 180° sont **supplémentaires**.
+  Une **bissectrice** d'un angle est la demi-droite qui le partage en deux angles égaux.
+  Les équerres : 90°, 45°, 45° (équerre isocèle) ou 90°, 60°, 30° (équerre de dessinateur).
+methode: null
+exemples:
+  - enonce: "Quel est le nom d'un angle de 90° ? de 180° ? de 360° ?"
+    solution: "90° : angle droit ; 180° : angle plat ; 360° : angle plein."
+  - enonce: "Deux droites sécantes forment un angle de 40°. Que mesure l'angle opposé par le sommet ? Que mesurent les deux autres angles ?"
+    solution: "L'angle opposé par le sommet mesure aussi 40°. Un autre angle est adjacent et supplémentaire de celui de 40° : il mesure $180° - 40° = 140°$, et l'angle qui lui est opposé aussi."
+  - enonce: "La demi-droite [Oz) partage l'angle $\\widehat{xOy}$ de 70° en deux angles de 35°. Quel est le nom de [Oz) ?"
+    solution: "C'est la bissectrice de l'angle $\\widehat{xOy}$ : elle le partage en deux angles égaux."
+  - enonce: "Un angle de 110° est-il aigu ou obtus ? Et un angle de 35° ?"
+    solution: "110° est plus grand que 90° et plus petit que 180° : angle obtus. 35° est plus petit que 90° : angle aigu."
+contreExemples:
+  - enonce: "« Deux angles adjacents sont toujours supplémentaires. »"
+    pourquoiFaux: "Deux angles adjacents ont un côté commun, mais leur somme n'est pas forcément 180° : par exemple un angle de 30° et un angle de 40° côte à côte font 70°. Il faut que leur somme soit 180° pour qu'ils soient supplémentaires."
+  - enonce: "« Un angle de 180° est un angle obtus. »"
+    pourquoiFaux: "Un angle de 180° est un angle plat. Un angle obtus est strictement compris entre 90° et 180°."
+erreursFrequentes:
+  - erreur: "Confondre « opposés par le sommet » et « adjacents »."
+    cause: "Les deux mots évoquent des angles voisins ; l'élève ne repère pas qui est face à qui."
+    commentAider: "Faire colorier de la même couleur les deux angles qui se font face (opposés), puis d'une autre couleur deux angles qui partagent un côté (adjacents)."
+  - erreur: "Lire la mauvaise graduation au rapporteur (graduation intérieure ou extérieure)."
+    cause: "Le rapporteur a deux séries de nombres ; l'élève commence du mauvais côté."
+    commentAider: "Demander d'abord si l'angle est aigu ou obtus pour choisir la bonne graduation."
+expliquer:
+  - "Utiliser les aiguilles d'une horloge : à 3 h, angle droit ; à 6 h, angle plat ; à midi, angle nul ; un tour complet donne un angle plein."
+  - "Plier une feuille : un coin de feuille est droit ; la plier en deux sur un angle donne la bissectrice."
+  - "Pour les angles opposés par le sommet, tracer deux droites qui se croisent sur un papier calque, puis faire pivoter d'un demi-tour : l'angle se superpose à son opposé."
+questions:
+  - question: "Deux angles sont supplémentaires. L'un mesure 120°. Que mesure l'autre ?"
+    reponseAttendue: "$180° - 120° = 60°$."
+  - question: "Combien mesurent les angles de l'équerre isocèle ?"
+    reponseAttendue: "90°, 45° et 45°."
+  - question: "Deux droites se coupent en formant un angle de 65°. Que mesure l'angle opposé par le sommet ?"
+    reponseAttendue: "65° : les angles opposés par le sommet sont égaux."
+  - question: "Comment reconnaît-on une bissectrice ?"
+    reponseAttendue: "Elle part du sommet et partage l'angle en deux angles de même mesure."
+vocabulaire:
+  - terme: "angles supplémentaires"
+    definition: "Deux angles dont la somme des mesures est 180°."
+  - terme: "angles opposés par le sommet"
+    definition: "Deux angles formés par deux droites sécantes qui se font face ; ils ont la même mesure."
+  - terme: "bissectrice"
+    definition: "Demi-droite d'origine le sommet qui partage un angle en deux angles égaux."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

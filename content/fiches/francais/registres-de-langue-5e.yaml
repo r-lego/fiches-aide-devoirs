@@ -1,0 +1,89 @@
+id: francais/registres-de-langue-5e
+titre: "Les registres de langue : familier, courant, soutenu"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.registres-de-langue-vocabulaire
+prerequis: []
+voirAussi: [francais/relations-de-sens-synonymes-antonymes-5e]
+dureeLecture: 4
+enBref: >
+  On ne parle pas de la même façon à un ami, à un professeur ou dans une lettre officielle : ce sont
+  les registres de langue. On distingue le registre familier, courant et soutenu. Il s'agit de choisir
+  les mots et les tournures qui conviennent à la situation, à l'écrit comme à l'oral.
+programme:
+  attendus:
+    - "Distinguer le registre familier, courant et soutenu à partir du vocabulaire et de quelques tournures."
+    - "Choisir le registre adapté à la situation (qui parle, à qui, où, pourquoi), à l'écrit comme à l'oral."
+    - "Passer d'un registre à l'autre en remplaçant un mot ou une tournure."
+  horsProgramme:
+    - "Classer finement tous les niveaux de langue (argot, populaire, vulgaire, littéraire) : trois registres suffisent."
+    - "Étudier le registre littéraire (comique, tragique, lyrique) : c'est une autre notion, vue en littérature."
+comprendre: |
+  Un même message peut se dire de plusieurs façons. « Il a une voiture » devient « il a une bagnole » avec des amis, et
+  « il possède une automobile » dans un texte soigné. On parle de **registres de langue**. Les trois principaux :
+  - le **registre familier**, de la conversation entre proches (« bouquin », « bosser ») ; il est vivant à l'oral,
+    mais à éviter dans un écrit scolaire ;
+  - le **registre courant**, de tous les jours, compris par tous (« livre », « travailler »), qui convient à presque
+    toutes les situations ;
+  - le **registre soutenu**, plus recherché, employé dans les écrits soignés et les situations solennelles
+    (« ouvrage », « œuvrer »).
+  On choisit son registre selon la situation : à qui parle-t-on, dans quel cadre, à l'oral ou à l'écrit ? Un mot en lui-même
+  n'est pas « mauvais » : il est ou non adapté. On reconnait aussi un registre à la construction des phrases
+  (« tu viens ? » / « viens-tu ? ») autant qu'au vocabulaire.
+methode:
+  etapes:
+    - "Se demander qui parle, à qui, dans quel cadre, à l'oral ou à l'écrit."
+    - "Repérer les mots ou tournures marqués (familiers ou soutenus) dans le texte ou la phrase."
+    - "Classer : familier, courant ou soutenu (le dictionnaire donne souvent une indication : fam., soutenu)."
+    - "Pour réécrire, remplacer les mots marqués par des mots du registre voulu, puis relire à voix haute."
+  redaction: null
+exemples:
+  - enonce: "Classer : « bagnole », « voiture », « automobile »."
+    solution: "« Bagnole » : familier. « Voiture » : courant. « Automobile » : soutenu (ou plus soutenu)."
+    commentaire: "Le dictionnaire indique la marque : fam., soutenu."
+  - enonce: "Réécrire en registre courant : « Il a fichu le camp avec son bouquin. »"
+    solution: "« Il est parti avec son livre. »"
+    commentaire: "On remplace les mots familiers (« a fichu le camp », « bouquin ») par des mots courants."
+  - enonce: "Réécrire pour une lettre à la directrice du collège : « Je voulais te dire que le voyage était cool. »"
+    solution: "Le registre courant ou soutenu : « Je souhaitais vous dire que le voyage était très agréable. »"
+    commentaire: "On passe du « tu » au « vous » et on remplace « cool » par un mot du registre courant."
+contreExemples:
+  - enonce: "« Le registre soutenu est toujours meilleur que le registre courant. »"
+    pourquoiFaux: "Le bon registre est celui qui convient à la situation. Un registre soutenu avec un camarade peut paraitre ridicule ; le registre courant convient à presque toutes les situations."
+  - enonce: "« Un mot familier est une faute de langue. »"
+    pourquoiFaux: "Le mot familier est correct dans une conversation entre proches. Il n'est pas adapté à une situation formelle ou à une rédaction scolaire."
+erreursFrequentes:
+  - erreur: "Employer des mots familiers dans une rédaction ou une lettre officielle."
+    cause: "L'élève écrit comme il parle et ne pense pas à l'adapter."
+    commentAider: "Demander de relire à voix haute et de se demander : « Dirais-je cela à un directeur d'école ? » Puis proposer de reformuler."
+  - erreur: "Croire qu'un registre soutenu consiste à employer de longs mots rares."
+    cause: "L'élève associe « soutenu » à « compliqué »."
+    commentAider: "Montrer que le registre soutenu repose sur la justesse des mots et des tournures, pas sur leur rareté."
+expliquer:
+  - "Faire le parallèle avec les vêtements : on ne s'habille pas de la même façon pour un anniversaire entre amis, pour l'école ou pour un entretien. Le registre, c'est la tenue de la langue."
+  - "Faire jouer une même demande (« Je voudrais sortir ») dans trois scènes : avec un ami, avec un professeur, avec le maire. L'élève constate que le registre change selon la personne."
+  - "Faire chercher dans le dictionnaire les marques fam. ou soutenu sur quelques mots, pour apprendre à les repérer seul."
+questions:
+  - question: "Quel est le registre de « J'ai la trouille » ? Comment le dire en registre courant ?"
+    reponseAttendue: "Familier. « J'ai peur. »"
+  - question: "Comment dire « Il est très fatigué » dans un registre soutenu ?"
+    reponseAttendue: "Par exemple : « Il est harassé » ou « Il est épuisé »."
+  - question: "Dans quel cas utilise-t-on le registre soutenu ?"
+    reponseAttendue: "Dans une situation solennelle ou un écrit soigné, par exemple une lettre officielle ou un discours."
+  - question: "Pourquoi un même mot n'est-il pas toujours adapté ?"
+    reponseAttendue: "Parce que le registre dépend de la situation : à qui, où, à l'écrit ou à l'oral."
+vocabulaire:
+  - terme: "registre familier"
+    definition: "Façon de parler entre proches, détendue, avec des mots d'usage oral."
+  - terme: "registre courant"
+    definition: "Façon de parler de tous les jours, comprise de tous et adaptée à la plupart des situations."
+  - terme: "registre soutenu"
+    definition: "Façon de parler ou d'écrire plus soignée, dans une situation formelle ou solennelle."
+pourAllerPlusLoin: |
+  On parle aussi de « niveau de langue » dans l'usage scolaire. Il existe encore d'autres termes (argot, langue
+  populaire), qui ne sont pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,91 @@
+id: francais/apprehender-une-oeuvre-5e
+titre: "Appréhender une œuvre : personnages, contexte, adaptations et autres langages"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.lecture.apprehender-une-oeuvre
+prerequis: []
+voirAussi: [francais/lire-comprendre-interpreter-apprecier-5e, francais/reperes-litteraires-culturels-5e]
+dureeLecture: 5
+enBref: >
+  Pour apprécier une œuvre, on peut suivre le parcours de ses personnages (ce qui leur arrive, ce
+  qu'ils découvrent), la situer dans son époque, et la comparer avec une autre version (film, bande
+  dessinée, illustration). On rend compte de sa lecture personnelle en expliquant ce qui nous a marqués.
+programme:
+  attendus:
+    - "Rendre compte de sa lecture personnelle d'une œuvre."
+    - "Comprendre et interpréter le parcours d'un ou de plusieurs personnages pour saisir les enjeux de l'œuvre et la situer dans son contexte."
+    - "Comparer les langages différents d'une œuvre littéraire et d'une œuvre artistique (film, bande dessinée, illustration, peinture, musique)."
+    - "Tirer parti des informations sur le contexte de production (auteur, époque) pour comprendre et interpréter l'œuvre."
+  horsProgramme:
+    - "Une analyse savante de l'histoire du cinéma, de la peinture ou de la musique : on compare simplement les manières de raconter."
+    - "Connaitre une liste d'œuvres imposée : le choix des œuvres revient à l'enseignant, les exemples ci-dessous sont indicatifs."
+comprendre: |
+  Une œuvre se découvre de plusieurs façons. On peut d'abord suivre le **parcours des personnages** : qui est le personnage
+  au début ? Quelles épreuves ou rencontres vit-il ? Qu'est-ce qui change en lui à la fin ? Ce parcours fait comprendre les
+  **enjeux** de l'œuvre, c'est-à-dire ce qui est en jeu : apprendre à grandir, choisir entre le bien et le mal,
+  devenir libre…
+  On peut ensuite situer l'œuvre dans son **contexte** : quand et dans quelles circonstances l'auteur l'a-t-il écrite ?
+  Ces informations aident à comprendre pourquoi certaines choses sont dites ou montrées. Elles ne remplacent pas la lecture
+  du texte : on les utilise pour éclairer ce qu'on lit.
+  Enfin, une œuvre littéraire peut être racontée avec un autre **langage** : un film (images, sons, musique), une bande
+  dessinée (dessins et bulles), une illustration. On compare ce que chacun choisit de montrer, de changer ou de supprimer, et
+  l'effet produit. Ce travail aide à dire ce qu'on a ressenti et à rendre compte de sa lecture personnelle, en justifiant ses
+  choix.
+methode:
+  etapes:
+    - "Résumer l'histoire en quelques lignes, puis dire ce qu'on a ressenti."
+    - "Suivre un personnage : situation de départ, épreuves ou rencontres, situation d'arrivée."
+    - "Chercher une information utile sur l'auteur et l'époque, et dire ce qu'elle éclaire."
+    - "Comparer avec une autre version (film, bande dessinée…) : ce qui est gardé, changé, ajouté, et l'effet."
+    - "Rédiger un court paragraphe de lecture personnelle : j'affirme, je cite ou je décris, j'explique."
+  redaction: "Modèle : « Dans cette œuvre, le personnage de … commence par …, puis … À la fin, il … Cela montre que l'auteur veut … Dans le film, on voit … au lieu de …, ce qui produit … »"
+exemples:
+  - enonce: "Antoine de Saint-Exupéry, *Le Petit Prince* (1943) : suivre le parcours du petit prince et du narrateur."
+    solution: "Le petit prince quitte sa planète, rencontre plusieurs personnages adultes, puis un renard qui lui apprend à « apprivoiser ». Le narrateur, aviateur en panne dans le désert, apprend lui aussi à regarder autrement. Enjeu : l'amitié, ce qui compte vraiment."
+    commentaire: "L'auteur a lui-même dessiné les images : un cas où le texte et le dessin sont du même créateur. Œuvre souvent étudiée ; à confirmer avec le choix de l'enseignant."
+  - enonce: "Charles Perrault, « Cendrillon » (1697) et le film d'animation de Disney (1950) : comparer deux langages."
+    solution: "Le conte écrit raconte l'histoire en quelques pages et se termine par des morales ; le film ajoute des personnages animaux et des chansons, et joue sur les images et la musique pour donner l'émotion."
+    commentaire: "On compare ce que chaque langage peut faire : le mot laisse imaginer, l'image montre."
+  - enonce: "Victor Hugo, *Les Misérables* (1862) : qu'apporte le contexte du XIXe siècle pour comprendre l'histoire ?"
+    solution: "Le roman décrit la pauvreté et la justice du XIXe siècle en France ; savoir cela aide à comprendre pourquoi Jean Valjean est condamné pour un vol de pain et pourquoi il a du mal à reprendre une vie normale."
+    commentaire: "Extraits plus que l'œuvre entière à ce niveau, selon le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Le film est exactement la même chose que le livre. »"
+    pourquoiFaux: "Un film choisit, supprime et ajoute des éléments et utilise des images et des sons. Il raconte la même histoire autrement, parfois avec des différences importantes."
+  - enonce: "« Pour comprendre un livre, il suffit de connaitre la vie de l'auteur. »"
+    pourquoiFaux: "Le contexte éclaire la lecture mais ne la remplace pas : une œuvre se comprend d'abord par son texte. Elle n'est pas la simple copie de la vie de l'auteur."
+erreursFrequentes:
+  - erreur: "Raconter toute l'histoire au lieu de suivre le parcours d'un personnage."
+    cause: "L'élève confond résumer et analyser."
+    commentAider: "Demander de comparer le personnage au début et à la fin : « Qu'est-ce qui a changé pour lui ? »"
+  - erreur: "Affirmer qu'un film est « meilleur » ou « moins bien » sans critère."
+    cause: "L'élève juge sans comparer précisément."
+    commentAider: "Proposer de comparer un passage précis (ce qui est montré, ce qui est dit, ce que l'on ressent) avant de donner un avis."
+expliquer:
+  - "Faire un schéma de parcours en trois cases (au début, pendant, à la fin) pour un personnage : l'élève voit ce qui change."
+  - "Regarder ensemble une courte scène adaptée et relire le passage du livre : deux colonnes, « Dans le livre » et « Dans le film », avec ce qui est pareil et ce qui diffère."
+  - "Chercher en quelques minutes la date de publication et la situation de l'auteur à ce moment-là, puis demander ce que cela change à la lecture."
+questions:
+  - question: "Comment est le personnage au début ? À la fin ? Qu'est-ce qui a changé ?"
+    reponseAttendue: "Une réponse qui compare deux états du personnage et explique le changement par un événement ou une rencontre."
+  - question: "À quelle époque l'œuvre a-t-elle été écrite ? Qu'est-ce que cela explique ?"
+    reponseAttendue: "Une époque (date, siècle) et un élément du texte qu'elle éclaire."
+  - question: "Qu'est-ce qui change entre le livre et le film ? Quel effet cela produit-il ?"
+    reponseAttendue: "Un élément gardé ou changé (personnage ajouté, scène supprimée, musique) et son effet sur le spectateur."
+  - question: "Qu'est-ce qui t'a le plus marqué dans l'œuvre ? Pourquoi ?"
+    reponseAttendue: "Une réponse personnelle justifiée par un passage précis."
+vocabulaire:
+  - terme: "enjeu"
+    definition: "Ce qui est en jeu dans une histoire : ce que le personnage peut gagner, perdre ou comprendre."
+  - terme: "contexte de production"
+    definition: "Les circonstances (époque, lieu, vie de l'auteur) dans lesquelles l'œuvre a été créée."
+  - terme: "adaptation"
+    definition: "Version d'une œuvre dans un autre langage : film, bande dessinée, théâtre."
+pourAllerPlusLoin: |
+  On peut comparer plusieurs adaptations d'une même œuvre (deux films, un film et une bande dessinée) pour voir ce que
+  chaque époque a voulu montrer. Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

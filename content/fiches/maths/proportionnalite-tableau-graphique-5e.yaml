@@ -1,0 +1,98 @@
+id: maths/proportionnalite-tableau-graphique-5e
+titre: "Proportionnalité : tableau, nuage de points et graphique"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-tableau-graphique
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.nuage-de-points-proportionnalite
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-graphique
+prerequis: [maths/proportionnalite-reconnaitre-situations-5e, maths/graphique-cartesien-points-5e]
+voirAussi: [maths/proportionnalite-coefficient-procedures-5e]
+dureeLecture: 5
+enBref: >
+  Une situation de proportionnalité se représente par un tableau puis par des points dans un repère. Ces points sont
+  alignés sur une droite qui passe par l'origine. Si les points ne sont pas alignés, ou si la droite ne passe pas par
+  l'origine, il n'y a pas de proportionnalité.
+programme:
+  attendus:
+    - "Représenter une situation de proportionnalité par un tableau et par un graphique (points placés dans un repère orthogonal)."
+    - "Reconnaitre graphiquement qu'un nuage de points est ou n'est pas associé à une situation de proportionnalité entre données discrètes."
+    - "Caractériser graphiquement la proportionnalité : points alignés avec l'origine du repère."
+  horsProgramme:
+    - "Écrire l'équation d'une droite ou la formule $y = ax$, parler de fonction linéaire et de coefficient directeur : niveaux suivants."
+    - "Lire un graphique de façon précise avec des décimales fines : les lectures attendues sont simples."
+comprendre: |
+  Pour représenter une situation de proportionnalité, on commence par un tableau : par exemple le prix de pains au
+  chocolat à 1,20 € l'unité. Nombre de pains : 1, 2, 3, 4. Prix : 1,20 ; 2,40 ; 3,60 ; 4,80.
+  Chaque colonne donne un point dans un repère orthogonal : le nombre de pains en abscisse (axe horizontal), le prix
+  en ordonnée (axe vertical). Ici les points sont (1 ; 1,2), (2 ; 2,4), (3 ; 3,6) et (4 ; 4,8).
+  Que remarque-t-on ? Les points sont **alignés**, et la droite qui les porte passe par l'**origine** du repère, le
+  point (0 ; 0). C'est la signature graphique de la proportionnalité : avec 0 pain, on paie 0 €.
+  Si les points sont alignés mais que la droite ne passe pas par l'origine (un tarif avec un prix fixe), ou si les points
+  ne sont pas alignés (la taille d'un enfant selon l'âge), alors il n'y a pas proportionnalité.
+  Pour des données discrètes (on ne peut pas acheter 2,5 pains), on ne trace que des points : on les relie
+  seulement avec une droite si la grandeur peut prendre toutes les valeurs (par exemple le prix selon la masse).
+methode:
+  etapes:
+    - "Construire le tableau de la situation (les grandeurs en lignes, les valeurs en colonnes)."
+    - "Choisir les graduations des axes (régulières) et nommer les axes avec leurs unités."
+    - "Placer chaque point : l'abscisse (première ligne) horizontalement, l'ordonnée (deuxième ligne) verticalement."
+    - "Examiner : les points sont-ils alignés ? La droite passe-t-elle par l'origine ? Si oui aux deux questions, on a une situation de proportionnalité ; sinon, non."
+  redaction: "Sur la copie : « Les points sont alignés avec l'origine du repère, donc la situation est de proportionnalité (graphique représentant le prix en fonction du nombre de pains). »"
+exemples:
+  - enonce: "Prix de pains au chocolat à 1,20 € pièce. Compléter le tableau pour 1, 2, 3 et 4 pains, puis dire à quoi ressemble la représentation graphique."
+    solution: "Prix : 1,20 € ; 2,40 € ; 3,60 € ; 4,80 €. Les points (1 ; 1,2), (2 ; 2,4), (3 ; 3,6), (4 ; 4,8) sont alignés avec l'origine (0 ; 0)."
+    commentaire: "On place d'abord l'origine pour voir qu'elle est alignée avec les autres points."
+  - enonce: "Un nuage de points est formé de (1 ; 2), (2 ; 4), (3 ; 6), (5 ; 10). Est-il associé à une situation de proportionnalité ?"
+    solution: "Les points sont alignés avec l'origine : $\\frac{2}{1} = \\frac{4}{2} = \\frac{6}{3} = \\frac{10}{5} = 2$. Oui, le coefficient est 2."
+    commentaire: "On confirme la lecture graphique par le calcul des quotients."
+  - enonce: "Une salle de sport demande 10 € d'inscription plus 2 € par séance. Points : (0 ; 10), (1 ; 12), (2 ; 14), (3 ; 16). Y a-t-il proportionnalité ?"
+    solution: "Les points sont alignés mais la droite ne passe pas par l'origine (0 ; 0) : pour 0 séance on paie 10 €. Il n'y a pas de proportionnalité."
+    commentaire: "Le tableau confirme : $\\frac{12}{1} = 12$ alors que $\\frac{14}{2} = 7$."
+  - enonce: "Taille d'un enfant selon son âge : points (2 ; 85), (4 ; 100), (8 ; 130), (12 ; 150). Y a-t-il proportionnalité ?"
+    solution: "Non : les points ne sont pas alignés avec l'origine (le coefficient serait 42,5 puis 25 puis 16,25 puis 12,5)."
+    commentaire: "Les valeurs correspondent à des moyennes approximatives, uniquement pour s'exercer."
+contreExemples:
+  - enonce: "Les points (1 ; 3), (2 ; 5), (3 ; 7) sont alignés, donc il y a proportionnalité. (faux)"
+    pourquoiFaux: "Ils sont alignés mais sur une droite qui ne passe pas par l'origine : pour 0 on aurait 1, pas 0. De plus $\\frac{3}{1} = 3$ n'est pas égal à $\\frac{5}{2} = 2{,}5$."
+  - enonce: "Dans un graphique de proportionnalité, il suffit que la ligne soit une droite, même si elle part de la hauteur 5 sur l'axe vertical. (faux)"
+    pourquoiFaux: "Une droite qui part de 5 sur l'axe vertical ne passe pas par l'origine : c'est la situation d'un prix fixe de départ, qui n'est pas proportionnelle."
+erreursFrequentes:
+  - erreur: "Inverser l'abscisse et l'ordonnée en plaçant un point, par exemple placer (4 ; 2) au lieu de (2 ; 4)."
+    cause: "L'élève lit les nombres dans l'ordre vertical du tableau, ou se souvient mal de « abscisse d'abord »."
+    commentAider: "Rappeler : « on avance d'abord, puis on monte ». Faire placer deux points inverses l'un de l'autre pour voir qu'ils ne sont pas au même endroit."
+  - erreur: "Relier tous les points d'un nuage discret par une ligne continue (même quand la grandeur ne prend que des valeurs entières)."
+    cause: "L'élève veut « faire joli » sans se demander si les points intermédiaires ont un sens."
+    commentAider: "Demander : « Peut-on acheter 2,5 pains ? » Si non, on laisse seulement les points, et on utilise une règle pour vérifier l'alignement."
+expliquer:
+  - "Pour vérifier l'alignement, poser une règle sur deux points puis regarder si elle passe sur les autres et sur l'origine. L'élève voit le « test » de la proportionnalité avec la règle comme avec les quotients."
+  - "Faire le parallèle entre tableau et graphique : si on double la première valeur, la seconde double aussi ; sur le dessin, on monte deux fois plus haut pour avancer deux fois plus loin."
+  - "Raconter l'histoire de chaque point : « le point (3 ; 3,6) veut dire que 3 pains coûtent 3,60 € ». Cela évite de seulement placer des croix sans sens."
+questions:
+  - question: "Où se trouvent, dans un repère, tous les points associés à une situation de proportionnalité ?"
+    reponseAttendue: "Sur une droite qui passe par l'origine du repère."
+  - question: "On place (1 ; 4), (2 ; 8), (3 ; 12). Sont-ils alignés avec l'origine ? Quel est le coefficient ?"
+    reponseAttendue: "Oui, car $\\frac{4}{1} = \\frac{8}{2} = \\frac{12}{3} = 4$ ; le coefficient est 4."
+  - question: "Les points (0 ; 5), (1 ; 7), (2 ; 9) représentent-ils une situation de proportionnalité ?"
+    reponseAttendue: "Non : la droite ne passe pas par l'origine, pour 0 on a 5."
+  - question: "Le point (3 ; 6) dans une situation de proportionnalité : que représente-t-il si 3 est le nombre de stylos et 6 le prix en euros ?"
+    reponseAttendue: "3 stylos coûtent 6 €, et un stylo coûte 2 €."
+vocabulaire:
+  - terme: "repère orthogonal"
+    definition: "Deux axes perpendiculaires, l'axe des abscisses (horizontal) et l'axe des ordonnées (vertical), qui permettent de placer des points."
+  - terme: "origine"
+    definition: "Le point (0 ; 0), où les deux axes se croisent."
+  - terme: "nuage de points"
+    definition: "Un ensemble de points isolés, placés dans un repère, qui représentent des données."
+  - terme: "données discrètes"
+    definition: "Des données qui ne prennent que des valeurs isolées (nombre d'objets, d'élèves) et non toutes les valeurs d'un intervalle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois rattachements (tableau ou graphique, nuage de points entre données discrètes, caractérisation graphique) sont couverts dans attendus, comprendre, méthode, exemples et questions."
+      - "Exemples recalculés (quotients 2 ; 12 et 7 ; 42,5 / 25 / 16,25 / 12,5) : exacts. Contre-exemples réellement faux."
+      - "horsProgramme (formule y = ax, fonction linéaire) non exigé par les items rattachés."
+  majLe: 2026-11-28

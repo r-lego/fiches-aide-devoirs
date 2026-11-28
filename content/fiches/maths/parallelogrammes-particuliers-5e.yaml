@@ -1,0 +1,88 @@
+id: maths/parallelogrammes-particuliers-5e
+titre: "Rectangle, losange, carré : définitions et propriétés caractéristiques"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogrammes-particuliers
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogrammes-particuliers-proprietes
+prerequis: [maths/parallelogramme-proprietes-5e, maths/quadrilateres-6e]
+voirAussi: [maths/automatismes-quadrilateres-5e, maths/aire-parallelogramme-5e]
+dureeLecture: 5
+enBref: >
+  Le rectangle (4 angles droits), le losange (4 côtés égaux) et le carré (les deux à la fois) sont des parallélogrammes particuliers.
+  Un parallélogramme est un rectangle si ses diagonales ont la même longueur, un losange si ses diagonales sont perpendiculaires.
+programme:
+  attendus:
+    - "Définir le rectangle (quatre angles droits), le losange (quatre côtés de même longueur) et le carré (quatre angles droits et quatre côtés égaux)."
+    - "Savoir qu'ils sont des parallélogrammes et en utiliser les propriétés (diagonales de même milieu)."
+    - "Connaître et utiliser les propriétés caractéristiques sur les côtés, les angles et les diagonales pour justifier la nature d'un quadrilatère."
+  horsProgramme:
+    - "Étudier le cerf-volant ou le trapèze isocèle : non demandé (ils ne servent ici que de contre-exemples)."
+    - "Démontrer toutes les propriétés caractéristiques : on les utilise à ce niveau."
+comprendre: |
+  Trois parallélogrammes ont des propriétés en plus. Voici les définitions.
+  Le **rectangle** a quatre angles droits. Le **losange** a quatre côtés de même longueur. Le **carré** a quatre angles droits
+  **et** quatre côtés de même longueur : c'est à la fois un rectangle et un losange.
+  Chacun est un parallélogramme : ses côtés opposés sont parallèles et de même longueur et ses diagonales ont même milieu.
+  Propriétés supplémentaires, **caractéristiques** (elles servent à reconnaître la figure) :
+  - Un parallélogramme est un **rectangle** si, et seulement si, il a un angle droit, ou si ses diagonales ont la même
+  longueur.
+  - Un parallélogramme est un **losange** si, et seulement si, il a deux côtés consécutifs de même longueur, ou si ses
+  diagonales sont perpendiculaires.
+  - Un quadrilatère est un **carré** si c'est à la fois un rectangle et un losange : par exemple si ses diagonales ont même
+  milieu, même longueur et sont perpendiculaires.
+  Pour justifier la nature d'un quadrilatère, on commence par montrer que c'est un parallélogramme, puis on ajoute la
+  propriété qui le rend particulier.
+methode:
+  etapes:
+    - "Montrer d'abord que le quadrilatère est un parallélogramme (côtés opposés égaux, diagonales de même milieu…)."
+    - "Chercher la propriété supplémentaire : un angle droit, des diagonales de même longueur (rectangle) ; deux côtés consécutifs égaux, des diagonales perpendiculaires (losange)."
+    - "Citer la propriété caractéristique utilisée et conclure."
+    - "Pour un carré : montrer à la fois les propriétés du rectangle et du losange."
+  redaction: "« Le quadrilatère ABCD a ses diagonales de même milieu, donc c'est un parallélogramme. Ses diagonales ont la même longueur, donc c'est un rectangle. Ses diagonales sont aussi perpendiculaires, donc c'est aussi un losange. Il est donc un carré. »"
+exemples:
+  - enonce: "ABCD est un parallélogramme avec $AC = BD = 7$ cm. Quelle est sa nature ?"
+    solution: "C'est un parallélogramme dont les diagonales ont la même longueur : c'est un rectangle."
+  - enonce: "ABCD est un parallélogramme avec $AB = BC = 5$ cm. Quelle est sa nature ?"
+    solution: "Il a deux côtés consécutifs égaux, donc tous ses côtés sont égaux (côtés opposés égaux) : c'est un losange."
+  - enonce: "ABCD est un parallélogramme dont les diagonales sont perpendiculaires et de même longueur. Quelle est sa nature ?"
+    solution: "Diagonales perpendiculaires : losange. Diagonales de même longueur : rectangle. C'est donc un carré."
+  - enonce: "Un losange a un angle droit. Quelle est sa nature ?"
+    solution: "Un losange est un parallélogramme ; avec un angle droit, c'est un rectangle. Étant aussi un losange, c'est un carré."
+contreExemples:
+  - enonce: "« Un quadrilatère dont les diagonales sont perpendiculaires est un losange. »"
+    pourquoiFaux: "Il faut aussi que ce soit un parallélogramme (diagonales de même milieu). Un cerf-volant a des diagonales perpendiculaires mais pas quatre côtés égaux."
+  - enonce: "« Un quadrilatère dont les diagonales ont la même longueur est un rectangle. »"
+    pourquoiFaux: "Il faut aussi que ce soit un parallélogramme : un trapèze isocèle a des diagonales de même longueur sans être un rectangle."
+erreursFrequentes:
+  - erreur: "Dire qu'un carré n'est pas un rectangle (ou pas un losange)."
+    cause: "Les mots évoquent des figures « différentes » dans le langage courant."
+    commentAider: "Faire vérifier les définitions : un carré a quatre angles droits (rectangle) et quatre côtés égaux (losange)."
+  - erreur: "Oublier de montrer d'abord que le quadrilatère est un parallélogramme."
+    cause: "L'élève utilise directement la propriété des diagonales."
+    commentAider: "Écrire la chaîne : parallélogramme, puis rectangle ou losange, puis carré."
+expliquer:
+  - "Faire une famille de figures : le parallélogramme est la grande famille ; en y ajoutant « un angle droit » on obtient le rectangle, « deux côtés consécutifs égaux » le losange, les deux le carré."
+  - "Plier un carré en deux selon une diagonale : les deux triangles se superposent ; plier selon l'autre : même chose. C'est l'idée des diagonales perpendiculaires et de même longueur."
+  - "Utiliser une feuille A4 (rectangle) et la plier pour obtenir un carré ; comparer ses diagonales avec celles d'un losange en carton."
+questions:
+  - question: "Quelle est la définition du losange ?"
+    reponseAttendue: "Un quadrilatère dont les quatre côtés ont la même longueur."
+  - question: "Un parallélogramme a des diagonales de même longueur. Quelle est sa nature ?"
+    reponseAttendue: "Un rectangle."
+  - question: "Un parallélogramme a des diagonales perpendiculaires. Quelle est sa nature ?"
+    reponseAttendue: "Un losange."
+  - question: "Pourquoi un carré est-il à la fois un rectangle et un losange ?"
+    reponseAttendue: "Il a quatre angles droits (rectangle) et quatre côtés égaux (losange)."
+vocabulaire:
+  - terme: "rectangle"
+    definition: "Quadrilatère qui a quatre angles droits."
+  - terme: "losange"
+    definition: "Quadrilatère qui a quatre côtés de même longueur."
+  - terme: "carré"
+    definition: "Quadrilatère qui a quatre angles droits et quatre côtés de même longueur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

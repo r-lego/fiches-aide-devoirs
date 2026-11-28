@@ -1,0 +1,85 @@
+id: francais/reconnaitre-genre-texte-6e
+titre: "Dégager les caractéristiques d'un texte et le rattacher à un genre"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.comprendre-genre-du-texte
+prerequis: []
+voirAussi: [francais/comprendre-sens-global-inferences-6e, francais/recits-des-origines-6e]
+dureeLecture: 4
+enBref: >
+  Un genre regroupe des textes qui se ressemblent par leur forme et leur but : le conte, le roman,
+  le poème, la pièce de théâtre, l'article documentaire… En repérant quelques indices (comment c'est écrit,
+  qui parle, pour quoi faire), on peut rattacher un texte à son genre et mieux le comprendre.
+programme:
+  attendus:
+    - "Dégager les principales caractéristiques d'un texte (forme, voix, but)."
+    - "Rattacher un texte à un genre (par exemple conte, roman, poème, théâtre, texte documentaire)."
+  horsProgramme:
+    - "Les sous-genres fins et les classements d'histoire littéraire (roman picaresque, comédie de mœurs, etc.)."
+    - "Les débats sur les frontières entre genres : à ce niveau, on repère des critères simples et clairs."
+comprendre: |
+  Un **genre** est une famille de textes. Chaque famille a ses habitudes, que l'on repère assez vite.
+  Le **conte** raconte une histoire souvent merveilleuse, avec des personnages types (princesse, ogre, fée), une formule de début
+  (« Il était une fois ») et souvent une fin morale ou heureuse. Le **roman** raconte une histoire plus longue, avec un narrateur, des
+  personnages développés, une intrigue en plusieurs étapes. Le **poème** est écrit en vers ou en prose poétique, avec des
+  strophes, parfois des rimes, et surtout des images. La **pièce de théâtre** est faite de répliques de personnages, de didascalies
+  (indications pour le jeu) et se découpe en actes et en scènes. Un **texte documentaire** donne des informations vraies, sur un sujet, avec un vocabulaire précis.
+  Pour reconnaître le genre, on se pose trois questions : **Comment est-ce écrit ?** (vers, dialogues, paragraphes) **Qui parle ?** (narrateur,
+  personnages, auteur qui informe) **Pour quoi faire ?** (raconter, faire rêver, faire jouer, informer). Un indice seul ne suffit pas toujours : on croise plusieurs indices.
+methode:
+  etapes:
+    - "Observer la présentation : vers courts, dialogues précédés du nom des personnages, titre, sous-titres, illustrations."
+    - "Repérer qui parle : un narrateur (« il », « je »), des personnages qui se répondent, ou un auteur qui informe."
+    - "Se demander le but du texte : raconter, faire rêver, faire jouer, expliquer."
+    - "Croiser les indices et proposer un genre."
+    - "Justifier en une phrase avec deux indices du texte."
+  redaction: "Modèle : « Ce texte est un conte, car il commence par « Il était une fois » et met en scène un ogre et une princesse, personnages typiques des contes. »"
+exemples:
+  - enonce: "« Il était une fois un meunier qui avait trois fils. À sa mort, il ne leur laissa qu'un moulin, un âne et un chat. » Quel genre ?"
+    solution: "Un conte : formule d'ouverture « Il était une fois », personnages typiques, début d'histoire sur un héritage simple."
+  - enonce: "« PAUL, haussant les épaules. — Je n'ai rien vu. / MARIE. — Tu mens ! » Quel genre ?"
+    solution: "Du théâtre : les répliques sont précédées du nom du personnage, et le texte en italique « haussant les épaules » est une didascalie, indication pour le jeu de l'acteur."
+    commentaire: "Même sans le mot « théâtre », la présentation suffit à le reconnaître."
+  - enonce: "« La lune est un grand pain / Posé sur la table du ciel. » Quel genre, et quel indice ?"
+    solution: "Un poème : lignes courtes (des vers) et une image (la lune comparée à un pain)."
+    commentaire: "Texte inventé pour l'exemple. Ce qui compte en poésie, c'est le pouvoir d'évocation autant que la forme."
+  - enonce: "« Le cycle de l'eau comprend l'évaporation, la condensation et les précipitations. » Quel genre ?"
+    solution: "Un texte documentaire : il informe sur un phénomène réel avec un vocabulaire précis, sans histoire ni personnage."
+contreExemples:
+  - enonce: "« Un texte avec des dialogues est forcément du théâtre. »"
+    pourquoiFaux: "Un roman ou un conte contiennent aussi des dialogues. Au théâtre, le texte est surtout fait de répliques précédées du nom du personnage, avec des didascalies, sans narrateur."
+  - enonce: "« Un texte qui rime est forcément un poème. »"
+    pourquoiFaux: "Certaines fables ou chansons riment sans être des poèmes à proprement parler, et beaucoup de poèmes ne riment pas. La rime est un indice parmi d'autres, pas une preuve."
+erreursFrequentes:
+  - erreur: "Se fonder sur un seul indice (par exemple « il y a des dialogues » donc théâtre)."
+    cause: "L'élève cherche une règle simple et ne croise pas les indices."
+    commentAider: "Demander : « Qu'est-ce que tu vois d'autre qui confirme ? ». Faire une liste de trois indices avant de conclure."
+  - erreur: "Confondre le genre du texte et son sujet (« c'est une histoire de monstre » au lieu de « c'est un conte »)."
+    cause: "Les mots « genre » et « thème » sont proches ; l'élève répond sur ce que raconte le texte."
+    commentAider: "Rappeler : le genre répond à « quelle sorte de texte ? », le thème à « de quoi parle-t-il ? »."
+expliquer:
+  - "Comparer les genres aux rayons d'une médiathèque : on ne cherche pas un documentaire au rayon des romans. Chaque rayon donne des attentes sur ce qu'on va trouver."
+  - "Faire un tableau à trois colonnes (comment, qui parle, pour quoi faire) et le remplir avec un texte de chaque genre ; l'élève voit les différences au lieu de les apprendre par cœur."
+  - "Proposer un jeu : l'adulte lit trois lignes de textes variés, l'élève devine le genre et doit donner son indice."
+questions:
+  - question: "À quoi reconnais-tu une pièce de théâtre ?"
+    reponseAttendue: "Aux répliques précédées du nom du personnage, aux didascalies, à la division en actes et en scènes."
+  - question: "Quels indices te font dire qu'un texte est un conte ?"
+    reponseAttendue: "Formule d'ouverture, personnages types, merveilleux, fin souvent morale ou heureuse."
+  - question: "Quelle différence entre un roman et un texte documentaire ?"
+    reponseAttendue: "Le roman raconte une histoire imaginée ; le texte documentaire informe sur des faits réels."
+  - question: "Pourquoi faut-il croiser plusieurs indices avant de donner le genre ?"
+    reponseAttendue: "Parce qu'un seul indice peut tromper (dialogues et rimes existent dans plusieurs genres)."
+vocabulaire:
+  - terme: "genre"
+    definition: "Famille de textes qui ont des caractéristiques communes (forme, but)."
+  - terme: "didascalie"
+    definition: "Indication, dans une pièce de théâtre, sur le ton, le geste ou le décor, qui n'est pas dite par un personnage."
+  - terme: "vers"
+    definition: "Ligne d'un poème : on passe à la ligne avant d'avoir rempli la largeur de la page."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

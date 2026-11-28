@@ -1,0 +1,81 @@
+id: maths/conversions-longueurs-aires-5e
+titre: "Problèmes avec conversions d'unités de longueur et d'aire"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.conversions-longueurs-aires
+prerequis: [maths/conversions-longueurs-6e, maths/aire-rectangle-6e]
+voirAussi: [maths/unites-volume-capacite-5e, maths/aire-parallelogramme-5e]
+dureeLecture: 4
+enBref: >
+  Pour les longueurs, on passe d'une unité à la suivante en multipliant ou divisant par 10. Pour les aires, par 100. 1 m² = 100 dm²
+  = 10 000 cm². Dans un problème, on convertit toutes les données dans une même unité avant de calculer.
+programme:
+  attendus:
+    - "Convertir des unités de longueur (km, m, dm, cm, mm) et d'aire (m², dm², cm², mm²)."
+    - "Résoudre des problèmes qui demandent de convertir des longueurs ou des aires."
+  horsProgramme:
+    - "Conversions de volume et capacité : voir une autre fiche du niveau."
+    - "Unités agraires (are, hectare) : possibles dans des problèmes, mais le tableau d'aires ne les demande pas."
+comprendre: |
+  Pour les **longueurs**, chaque unité vaut 10 fois la suivante : 1 m = 10 dm = 100 cm = 1 000 mm.
+  Pour les **aires**, une unité est un carré : 1 cm² est un carré de 1 cm de côté. Dans 1 dm² (carré de 10 cm de côté), il y a
+  $10 \times 10 = 100$ cm². Donc **d'une unité d'aire à la suivante, on multiplie ou divise par 100**. Cela donne
+  1 m² = 100 dm² = 10 000 cm².
+  Un tableau de conversion à **deux colonnes par unité d'aire** aide : on met le chiffre des unités de la mesure dans la
+  dernière colonne de l'unité de départ, puis on lit en plaçant la virgule après la dernière colonne de l'unité demandée.
+  Dans un problème, il faut d'abord **tout convertir dans la même unité**, calculer l'aire, puis convertir le résultat si besoin.
+  Une erreur courante est de multiplier par 100 pour passer de m² à cm² : il faut multiplier par 100 deux fois, donc par 10 000.
+methode:
+  etapes:
+    - "Lire l'énoncé et noter les unités des données et l'unité demandée."
+    - "Convertir les longueurs dans une même unité (de préférence celle du résultat voulu)."
+    - "Calculer l'aire (ou la longueur) demandée."
+    - "Si besoin, convertir le résultat avec le tableau (deux colonnes par unité d'aire)."
+    - "Conclure par une phrase avec l'unité, et vérifier l'ordre de grandeur."
+  redaction: "« 4,5 m = 450 cm et 3 m = 300 cm. L'aire est $450 \\times 300 = 135\\,000$ cm², soit $13{,}5$ m². »"
+exemples:
+  - enonce: "Convertir 3 m² en cm²."
+    solution: "$3 \\times 10\\,000 = 30\\,000$ cm²."
+  - enonce: "Convertir 2 500 cm² en m²."
+    solution: "$2\\,500 \\div 10\\,000 = 0{,}25$ m²."
+  - enonce: "Une salle rectangulaire mesure 4,5 m sur 3 m. Quelle est son aire en m² ? en cm² ?"
+    solution: "Aire : $4{,}5 \\times 3 = 13{,}5$ m². En cm² : $13{,}5 \\times 10\\,000 = 135\\,000$ cm²."
+  - enonce: "On carrelle la salle de 13,5 m² avec des carreaux carrés de 30 cm de côté, sans perte. Combien de carreaux ?"
+    solution: "Un carreau : $30 \\times 30 = 900$ cm², soit $0{,}09$ m². Nombre de carreaux : $13{,}5 \\div 0{,}09 = 150$."
+    commentaire: "On peut aussi tout convertir en cm² : $135\\,000 \\div 900 = 150$."
+contreExemples:
+  - enonce: "« 1 m² = 100 cm². »"
+    pourquoiFaux: "1 m = 100 cm, mais 1 m² est un carré de 100 cm sur 100 cm, soit $100 \\times 100 = 10\\,000$ cm²."
+  - enonce: "« 5 dm × 40 cm = 200 dm² »."
+    pourquoiFaux: "Il faut convertir avant de multiplier : 40 cm = 4 dm, donc $5 \\times 4 = 20$ dm². Multiplier directement des dm et des cm donne un résultat sans unité cohérente."
+erreursFrequentes:
+  - erreur: "Multiplier par 10 ou 1 000 pour passer d'une unité d'aire à la suivante."
+    cause: "L'élève applique le facteur des longueurs (10) ou des volumes (1 000)."
+    commentAider: "Dessiner un carré de 10 cm de côté : il contient 100 carrés de 1 cm."
+  - erreur: "Mélanger les unités dans un calcul (m et cm)."
+    cause: "L'élève multiplie les nombres sans regarder les unités."
+    commentAider: "Faire entourer les unités avant de calculer et tout convertir d'abord."
+expliquer:
+  - "Dessiner sur du papier quadrillé un carré de 10 cm × 10 cm et le diviser en carrés de 1 cm : 100 carrés, donc 1 dm² = 100 cm²."
+  - "Comparer avec un tapis de 1 m² (un carré de 1 m de côté) : on y poserait 100 × 100 carrés de 1 cm."
+  - "Faire une mini-enquête à la maison : mesurer une pièce, calculer l'aire en m², puis en cm²."
+questions:
+  - question: "Combien de dm² dans 1 m² ?"
+    reponseAttendue: "100."
+  - question: "Convertir 350 mm en cm."
+    reponseAttendue: "$350 \\div 10 = 35$ cm."
+  - question: "Un rectangle mesure 2 m sur 50 cm. Quelle est son aire en m² ?"
+    reponseAttendue: "50 cm = 0,5 m. $2 \\times 0{,}5 = 1$ m²."
+  - question: "Convertir 7 dm² en cm²."
+    reponseAttendue: "$7 \\times 100 = 700$ cm²."
+vocabulaire:
+  - terme: "unité d'aire"
+    definition: "Unité qui mesure une surface : m², dm², cm², mm²."
+  - terme: "tableau de conversion"
+    definition: "Tableau où l'on place les chiffres d'une mesure pour la convertir."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

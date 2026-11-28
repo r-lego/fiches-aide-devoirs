@@ -1,0 +1,87 @@
+id: francais/memoriser-reemployer-mots-5e
+titre: "Retenir l'orthographe des mots nouveaux et les réemployer à l'écrit et à l'oral"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.mobiliser-vocabulaire-nouveau
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.memoriser-orthographe-vocabulaire
+prerequis: []
+voirAussi: [francais/familles-de-mots-5e, francais/derivation-orthographe-5e]
+dureeLecture: 4
+enBref: >
+  Un mot nouveau se retient s'il est vu plusieurs fois, écrit de mémoire, relié à d'autres mots et
+  surtout réutilisé dans de vraies phrases. La méthode « copier, cacher, écrire, vérifier » aide à fixer
+  l'orthographe ; le réemploi en rédaction et à l'oral ancre le sens.
+programme:
+  attendus:
+    - "Mémoriser l'orthographe des mots rencontrés en lecture et en classe."
+    - "Mobiliser le vocabulaire nouveau pour améliorer ses productions écrites et orales (le réemployer à bon escient)."
+  horsProgramme:
+    - "Mémoriser de longues listes sans lien avec les textes lus : la liste vient des lectures et des activités de la classe."
+    - "Exiger un vocabulaire recherché dans toutes les productions : il s'agit de choisir le mot juste, pas le mot rare."
+comprendre: |
+  Un mot ne se retient pas en une fois : il faut le **rencontrer** plusieurs fois, le **comprendre**, le **dire** ou
+  l'écrire, puis le **réemployer**. Pour l'orthographe, une méthode simple donne de bons résultats : on regarde le
+  mot en repérant les difficultés (lettres muettes, doubles lettres, accents), on le copie, on le cache, on l'écrit de
+  mémoire, on vérifie, puis on recommence si besoin.
+  On aide la mémoire en reliant le mot à sa famille (« exceptionnel » avec « exception »), en le découpant en syllabes
+  (bi-blio-thè-que), en l'associant à une image ou à une phrase inventée par l'élève.
+  Pour le **réemploi**, on ne retient pas les mots pour eux-mêmes : on les utilise. Après un texte, on peut demander
+  à l'élève de raconter la scène avec trois mots nouveaux ; en rédaction, de remplacer un mot trop général (« chose »,
+  « faire ») par un mot plus précis appris récemment. Tenir un carnet ou un fichier de mots (avec sens, phrase,
+  famille) permet de revoir régulièrement ce qu'on a appris. Quelques minutes, souvent, valent mieux qu'une longue séance.
+methode:
+  etapes:
+    - "Lire le mot, le prononcer, repérer ses difficultés (lettres muettes, doubles lettres, accents)."
+    - "Chercher son sens et un mot de sa famille ou un synonyme ; écrire une phrase avec ce mot."
+    - "Copier le mot, le cacher, l'écrire de mémoire, puis comparer avec le modèle."
+    - "Revoir le mot deux ou trois jours après, puis une semaine après."
+    - "Réutiliser le mot dans une rédaction ou à l'oral au cours de la semaine."
+  redaction: "Sur le carnet de mots : mot, sens en quelques mots, phrase écrite par l'élève, mots de la même famille, difficulté orthographique soulignée."
+exemples:
+  - enonce: "Retenir l'orthographe de « **exceptionnel** » (deux n)."
+    solution: "On le relie à « exception » : on retrouve la suite -ption, et le suffixe -el devient -nel avec le n doublé. On copie, on cache, on écrit, on vérifie."
+    commentaire: "Mots de la même famille, repères visuels, vérification : trois aides cumulées."
+  - enonce: "Réemployer le mot « **harassé** » après la lecture d'un récit de randonnée."
+    solution: "« Après dix kilomètres, la petite troupe était harassée. » L'élève écrit cette phrase puis la raconte à l'oral avec ses mots."
+    commentaire: "Un mot réemployé plusieurs fois en quelques jours se retient bien mieux que s'il a été lu une fois."
+  - enonce: "Améliorer : « Il a fait une chose dans le jardin. »"
+    solution: "« Il a construit une cabane dans le jardin. » (ou planté, creusé, ramassé…)"
+    commentaire: "On remplace un mot trop général par un mot précis, appris récemment ou trouvé dans le texte."
+contreExemples:
+  - enonce: "« Pour retenir un mot, il suffit de le recopier dix fois à la suite. »"
+    pourquoiFaux: "Copier mécaniquement dix fois ne force pas la mémoire : l'élève recopie sans regarder. Il vaut mieux copier, cacher, écrire de mémoire et vérifier."
+  - enonce: "« Un mot nouveau doit apparaitre dans chaque phrase d'une rédaction pour montrer qu'on le connait. »"
+    pourquoiFaux: "Un mot nouveau doit être utilisé à bon escient, au bon endroit. Le placer partout rend le texte lourd et peut le rendre incorrect."
+erreursFrequentes:
+  - erreur: "Apprendre une liste la veille et l'oublier la semaine suivante."
+    cause: "L'élève a appris sur le court terme, sans revoir ni réutiliser."
+    commentAider: "Prévoir de petites révisions espacées (le lendemain, trois jours après, une semaine après) et un réemploi."
+  - erreur: "Utiliser un mot nouveau avec un sens approximatif ou dans une construction fausse."
+    cause: "L'élève a retenu le mot mais pas la façon de l'employer."
+    commentAider: "Demander une phrase d'exemple écrite à partir du dictionnaire, puis la faire relire."
+expliquer:
+  - "Comparer avec un sport : on retient un geste en le répétant souvent, peu de temps à la fois, et en l'utilisant en match. De même, un mot qu'on ne réutilise jamais s'oublie."
+  - "Faire un jeu de cartes : un mot d'un côté, sa phrase et sa famille de l'autre. On tire cinq cartes par jour, on les écrit de mémoire, on met de côté celles qui sont sues."
+  - "Proposer un « défi de la semaine » : réutiliser trois mots nouveaux dans une rédaction ou en parlant à la maison, et les cocher sur le carnet."
+questions:
+  - question: "Quelle est la méthode pour retenir l'orthographe d'un mot ?"
+    reponseAttendue: "Copier le mot, le cacher, l'écrire de mémoire, vérifier, recommencer si besoin."
+  - question: "Pourquoi revoir le mot quelques jours plus tard ?"
+    reponseAttendue: "Parce qu'une répétition espacée aide la mémoire à long terme."
+  - question: "Remplace le mot « chose » dans « J'ai acheté une chose pour mon frère »."
+    reponseAttendue: "Par exemple : un livre, un jeu, un cadeau. Un mot plus précis convient."
+  - question: "À quoi sert le carnet de mots ?"
+    reponseAttendue: "À noter le sens, une phrase, la famille et à revoir régulièrement les mots appris."
+vocabulaire:
+  - terme: "réemployer"
+    definition: "Utiliser de nouveau un mot appris, dans une nouvelle phrase."
+  - terme: "mot précis"
+    definition: "Mot qui dit exactement ce qu'on veut dire, par opposition à un mot trop général comme « chose » ou « faire »."
+pourAllerPlusLoin: |
+  Des applications de révision espacée existent, mais ce n'est pas nécessaire : un carnet et quelques minutes
+  régulières suffisent à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,89 @@
+id: francais/expansions-du-nom-6e
+titre: "L'épithète et le complément du nom"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.gn-epithete-complement-du-nom
+prerequis: [francais/groupe-nominal-6e]
+voirAussi: [francais/chaine-accords-gn-6e]
+dureeLecture: 4
+enBref: >
+  Une expansion du nom précise le nom dans le groupe nominal. Si c'est un adjectif ou un groupe adjectival qui
+  s'accorde avec le nom, c'est une épithète (« une robe **rouge** »). Si c'est un groupe nominal introduit par une
+  préposition, c'est un complément du nom (« une robe **de soie** »).
+programme:
+  attendus:
+    - "Identifier un adjectif ou un groupe adjectival de fonction épithète."
+    - "Identifier un groupe nominal prépositionnel de fonction complément du nom."
+    - "Différencier sans ambiguïté l'épithète et le complément du nom, à l'aide de la forme (adjectif ou préposition) et de l'accord."
+  horsProgramme:
+    - "Autres expansions du nom (proposition subordonnée relative, apposition) : cas plus complexes, vus plus tard."
+    - "Participe passé ou infinitif employés comme expansion : on s'en tient aux adjectifs et aux groupes nominaux prépositionnels."
+comprendre: |
+  Dans un groupe nominal, on peut ajouter au nom des mots qui le précisent : on les appelle des **expansions du nom**.
+  Deux sont à connaître à ce niveau.
+  L'**épithète** est un **adjectif** (ou un groupe adjectival) qui s'accorde en genre et en nombre avec le nom : « une
+  robe **rouge** », « des robes **rouges** », « un livre **très intéressant** » (« très intéressant » est un groupe
+  adjectival). Il peut se placer avant ou après le nom : « un **beau** jardin », « un jardin **fleuri** ».
+  Le **complément du nom** est un **groupe nominal introduit par une préposition** (« de », « à », « en »…) : « une
+  robe **de soie** », « une tasse **à café** », « un pull **en laine** ». Il ne s'accorde pas avec le nom : on écrit « des
+  robes de soie ».
+  Pour les distinguer : si l'expansion est un adjectif qui s'accorde, c'est une épithète ; si c'est une préposition suivie
+  d'un nom, c'est un complément du nom. Les deux se suppriment sans casser la phrase.
+methode:
+  etapes:
+    - "Repérer le nom noyau du groupe nominal."
+    - "Repérer les mots qui le précisent (à gauche ou à droite)."
+    - "Se demander : est-ce un adjectif (ou groupe adjectival) qui s'accorde avec le nom ? Alors c'est une épithète."
+    - "Sinon : y a-t-il une préposition suivie d'un groupe nominal ? Alors c'est un complément du nom."
+    - "Vérifier par la suppression : le groupe nominal reste correct sans l'expansion."
+  redaction: "« Dans « une robe de soie rouge », « de soie » est un complément du nom (préposition « de » + nom) ; « rouge » est une épithète, adjectif qui s'accorde avec « robe ». »"
+exemples:
+  - enonce: "Dans « un chat **noir** », quelle est la fonction du mot en gras ?"
+    solution: "Épithète du nom « chat » (adjectif)."
+    commentaire: "Il s'accorde avec « chat » : « une chatte noire », « des chats noirs »."
+  - enonce: "Dans « un gâteau **au chocolat** », quelle est la fonction du groupe en gras ?"
+    solution: "Complément du nom « gâteau » (groupe nominal précédé de la préposition « à », ici « au » = « à + le »)."
+    commentaire: "On ne l'accorde pas : « des gâteaux au chocolat »."
+  - enonce: "Dans « une maison **très ancienne** », que sont « très » et « ancienne » ?"
+    solution: "« Très ancienne » est un groupe adjectival de fonction épithète du nom « maison » ; le noyau est « ancienne »."
+  - enonce: "Dans « les chaussures **de sport** neuves », trouver l'épithète et le complément du nom."
+    solution: "« De sport » : complément du nom « chaussures ». « Neuves » : épithète de « chaussures » (accord féminin pluriel)."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « une robe de soie », « de soie » est une épithète. »"
+    pourquoiFaux: "« De soie » est un groupe nominal introduit par la préposition « de » : c'est un complément du nom. Une épithète est un adjectif."
+  - enonce: "(Orthographe fausse) « des robes de soies rouge »."
+    pourquoiFaux: "Le complément du nom « de soie » ne prend pas de -s, et l'épithète « rouge » s'accorde avec « robes » (pluriel) : « des robes de soie rouges »."
+erreursFrequentes:
+  - erreur: "Accorder le complément du nom avec le nom noyau (« des tasses à cafés »)."
+    cause: "L'élève applique la règle de l'accord de l'adjectif à un nom."
+    commentAider: "Demander : « Combien de cafés y a-t-il ? » Dans « tasse à café », on parle du café en général, pas de plusieurs."
+  - erreur: "Ne pas accorder l'épithète éloignée du nom."
+    cause: "Un complément du nom s'est glissé entre le nom et l'adjectif (« des chaussures de sport neuves »)."
+    commentAider: "Faire repérer le nom noyau, puis relier l'adjectif au noyau avec une flèche."
+expliquer:
+  - "Comparer à la description d'un objet : l'épithète est une qualité que l'objet porte sur lui (rouge, neuf, grand) et qui change avec lui ; le complément du nom est une étiquette accrochée par un petit mot de liaison (de, à, en) qui dit de quoi il est fait ou à quoi il sert."
+  - "Faire reformuler : « une robe de soie » = « une robe faite en soie ». Le complément du nom dit de quoi est fait l'objet, à quoi il sert ou à qui il appartient, alors que l'épithète dit comment il est."
+questions:
+  - question: "Dans « des fleurs jaunes », quelle est la fonction de « jaunes » ?"
+    reponseAttendue: "Épithète du nom « fleurs » (adjectif accordé au féminin pluriel)."
+  - question: "Dans « un panier à fruits », quelle est la fonction de « à fruits » ?"
+    reponseAttendue: "Complément du nom « panier » (préposition « à » + nom)."
+  - question: "Comment savoir si une expansion est une épithète ou un complément du nom ?"
+    reponseAttendue: "L'épithète est un adjectif qui s'accorde ; le complément du nom est un groupe nominal introduit par une préposition."
+  - question: "Écris correctement : « des gâteaux (au chocolat / aux chocolats) »."
+    reponseAttendue: "« Des gâteaux au chocolat » : le complément du nom reste au singulier."
+vocabulaire:
+  - terme: "expansion du nom"
+    definition: "Élément qui précise un nom dans un groupe nominal (épithète, complément du nom)."
+  - terme: "épithète"
+    definition: "Adjectif ou groupe adjectival directement lié au nom, dont il reçoit le genre et le nombre."
+  - terme: "complément du nom"
+    definition: "Groupe nominal introduit par une préposition qui précise un nom."
+pourAllerPlusLoin: |
+  Une proposition subordonnée relative (« le chat **qui dort** ») est aussi une expansion du nom : ce sera étudié
+  plus tard.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

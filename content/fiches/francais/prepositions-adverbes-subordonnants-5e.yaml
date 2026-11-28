@@ -1,0 +1,97 @@
+id: francais/prepositions-adverbes-subordonnants-5e
+titre: "Prépositions, adverbes et mots subordonnants"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.prepositions-adverbes-mots-subordonnants
+prerequis: [francais/phrase-simple-complexe-non-verbale-5e]
+voirAussi: [francais/relations-entre-propositions-5e, francais/juxtaposition-coordination-5e]
+dureeLecture: 5
+enBref: >
+  Ces trois sortes de mots sont invariables. La préposition introduit un complément (« dans la cuisine »). L'adverbe
+  précise le sens d'un verbe, d'un adjectif ou d'un autre adverbe (« très vite »). Le mot subordonnant introduit une
+  proposition qui dépend d'une autre (« je pense que… », « quand il pleut… »).
+programme:
+  attendus:
+    - "Identifier les prépositions (à, de, dans, sur, avec, pour, par, en, sans, sous, chez, vers…) et savoir qu'elles introduisent un complément."
+    - "Identifier les adverbes (très, bien, hier, ici, vite, souvent, doucement…) et comprendre qu'ils précisent un verbe, un adjectif ou un autre adverbe."
+    - "Identifier les mots subordonnants (par exemple « que », « quand », « si », « parce que », « comme », « qui »), qui introduisent une proposition subordonnée."
+    - "Distinguer ces trois sortes de mots d'après leur rôle dans la phrase."
+  horsProgramme:
+    - "Les locutions prépositives et adverbiales longues : à ne pas exiger."
+    - "La classification détaillée des subordonnants (conjonction, pronom relatif) et des types de subordonnées : à ne pas exiger sur cette fiche."
+comprendre: |
+  Les prépositions, les adverbes et les mots subordonnants ont un point commun : ils ne s'accordent pas, ils sont **invariables**. Mais
+  leur rôle diffère.
+  La **préposition** introduit un complément et marque un rapport (lieu, but, accompagnement…) : « dans la cuisine », « avec douceur »,
+  « pour la fête », « chez le dentiste ». Elle est suivie d'un groupe de mots ou d'un pronom. Les plus fréquentes sont à, de, dans, sur, avec,
+  pour, par, en, sans, sous, chez, vers.
+  L'**adverbe** modifie le sens d'un verbe (« elle parle **doucement** »), d'un adjectif (« **très** grand ») ou d'un autre adverbe
+  (« **trop** vite »). Il n'introduit rien : il est seul. Beaucoup d'adverbes se terminent par -ment, mais pas tous, et tous les mots en
+  -ment ne sont pas des adverbes (« un moment »).
+  Le **mot subordonnant** introduit une proposition qui dépend d'une autre : « Je pense **que** tu as raison », « Nous sortirons **quand**
+  la pluie s'arrêtera », « Il reste **parce qu'**il est fatigué ».
+  Attention : certains mots, comme « devant » ou « après », peuvent être préposition ou adverbe selon qu'ils sont suivis ou non d'un
+  groupe de mots.
+methode:
+  etapes:
+    - "Constater que le mot est invariable (il ne prend ni marque de genre ni marque de nombre)."
+    - "Regarder ce qui suit le mot : un groupe de mots (groupe nominal) qu'il introduit ? C'est une préposition."
+    - "Regarder ce que le mot modifie : un verbe, un adjectif ou un autre adverbe, sans rien introduire ? C'est un adverbe."
+    - "S'il introduit une proposition (une suite avec un verbe conjugué), c'est un mot subordonnant."
+    - "Vérifier avec la suppression : l'adverbe se supprime souvent sans rendre la phrase incorrecte ; la préposition ne se supprime pas avec son groupe."
+  redaction: "À l'oral : « « Dans » introduit le groupe « la cuisine » : c'est une préposition. « Très » modifie l'adjectif « grand » : c'est un adverbe. »"
+exemples:
+  - enonce: "Relever les prépositions : « Il parle **à** sa voisine **avec** douceur. »"
+    solution: "« À » (introduit « sa voisine ») et « avec » (introduit « douceur »)."
+  - enonce: "Relever les adverbes : « Elle parle **très** **doucement**. »"
+    solution: "« Doucement » modifie le verbe « parle » ; « très » modifie l'adverbe « doucement »."
+  - enonce: "Quelle est la nature de « devant » dans « Il est resté devant. » et dans « Il est resté devant la porte. » ?"
+    solution: "Adverbe dans la première phrase (aucun groupe ne le suit) ; préposition dans la seconde (il introduit « la porte »)."
+    commentaire: "Un même mot peut changer de nature selon son emploi : c'est le rôle dans la phrase qui décide."
+  - enonce: "Relever le mot subordonnant : « Nous sortirons **quand** la pluie s'arrêtera. »"
+    solution: "« Quand » introduit la proposition « la pluie s'arrêtera », qui dépend de « nous sortirons »."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Très » est une préposition parce qu'il est invariable."
+    pourquoiFaux: "Être invariable ne suffit pas : « très » n'introduit aucun complément, il modifie un adjectif ou un adverbe. C'est un adverbe."
+  - enonce: "(Affirmation fausse) Dans « Je pense que tu as raison », « que » est une préposition."
+    pourquoiFaux: "« Que » introduit une proposition avec un verbe conjugué (« tu as raison ») : c'est un mot subordonnant. Une préposition est suivie d'un groupe de mots, pas d'une proposition."
+erreursFrequentes:
+  - erreur: "Confondre préposition et adverbe (« devant », « après », « derrière »)."
+    cause: "Le même mot a deux emplois et l'élève retient une seule étiquette."
+    commentAider: "Faire regarder ce qui suit : un groupe de mots introduit, c'est une préposition ; rien, c'est un adverbe."
+  - erreur: "Dire que tout mot en -ment est un adverbe (« un moment »)."
+    cause: "L'élève retient une astuce de terminaison."
+    commentAider: "Demander à quel mot l'adverbe se rapporte : « moment » a un déterminant, c'est un nom."
+  - erreur: "Prendre un mot subordonnant pour un mot coordonnant."
+    cause: "Tous deux relient des propositions."
+    commentAider: "Rappeler la liste des mots coordonnants (mais, ou, et, donc, or, ni, car). Un autre mot de liaison (que, quand, si, parce que) est un subordonnant."
+expliquer:
+  - "Utiliser l'image de trois outils : la préposition est une pince qui accroche un groupe de mots au reste de la phrase, l'adverbe est un curseur qui règle le sens d'un mot (plus ou moins fort, plus ou moins vite), le mot subordonnant est une porte d'entrée vers une proposition tout entière."
+  - "Faire jouer au jeu du suivi : donner un mot comme « après » et fabriquer deux phrases, l'une où il est suivi d'un groupe (« après le repas »), l'autre où il est seul (« viens après »). L'élève voit que la nature change."
+  - "Faire fabriquer une collection de chaque catégorie sur une affiche, avec une phrase d'exemple pour chaque mot. Les listes servent de repères pour l'identification."
+questions:
+  - question: "Quelles sont les prépositions dans « Nous allons chez ma tante avec nos cousins » ?"
+    reponseAttendue: "« Chez » (introduit « ma tante ») et « avec » (introduit « nos cousins »)."
+  - question: "Quel est l'adverbe dans « Il court vite » ? Que modifie-t-il ?"
+    reponseAttendue: "« Vite » : il modifie le verbe « court »."
+  - question: "Quel est le mot subordonnant dans « Je sais que tu viendras » ?"
+    reponseAttendue: "« Que » : il introduit la proposition « tu viendras »."
+  - question: "Pourquoi « après » n'a-t-il pas la même nature dans « après le film » et dans « Viens après » ?"
+    reponseAttendue: "Dans « après le film », il introduit un groupe de mots : préposition. Dans « viens après », il est seul et précise le verbe : adverbe."
+vocabulaire:
+  - terme: "préposition"
+    definition: "Mot invariable qui introduit un complément, par exemple « à », « de », « dans », « avec »."
+  - terme: "adverbe"
+    definition: "Mot invariable qui précise le sens d'un verbe, d'un adjectif ou d'un autre adverbe, par exemple « très », « hier », « doucement »."
+  - terme: "mot subordonnant"
+    definition: "Mot qui introduit une proposition subordonnée, par exemple « que », « quand », « parce que », « si »."
+  - terme: "invariable"
+    definition: "Qui ne change jamais de forme : sans marque de genre ni de nombre."
+pourAllerPlusLoin: |
+  Les mots subordonnants se répartissent en conjonctions de subordination (« que », « quand », « parce que »…) et en pronoms relatifs
+  (« qui », « que », « dont », « où »). Cette répartition n'est pas à exiger en 5e : l'essentiel est de reconnaitre qu'un mot introduit une proposition.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,98 @@
+id: francais/determinants-pronoms-5e
+titre: "Déterminants et pronoms : les distinguer, reconnaitre les pronoms personnels, démonstratifs et indéfinis"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.determinants-et-pronoms
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.pronoms-personnels-demonstratifs-indefinis
+prerequis: [francais/groupe-nominal-minimal-etendu-5e]
+voirAussi: [francais/progression-coherence-texte-5e, francais/accord-participe-passe-5e]
+dureeLecture: 5
+enBref: >
+  Le déterminant accompagne un nom (« ce chien »). Le pronom remplace ou représente un nom, un groupe nominal ou une
+  idée, et s'emploie seul (« celui-ci », « il », « quelqu'un »). Beaucoup de mots existent dans les deux classes
+  (« le », « leur », « ce ») : seul le rôle dans la phrase permet de trancher.
+programme:
+  attendus:
+    - "Distinguer un déterminant (qui accompagne un nom) d'un pronom (qui remplace ou représente quelque chose)."
+    - "Identifier les pronoms personnels, par exemple je, tu, il, elle, on, nous, vous, ils, elles, me, te, le, la, les, lui, leur, y, en."
+    - "Identifier des pronoms démonstratifs (par exemple celui-ci, celle, ceux, ce, ceci, cela, ça) et indéfinis (par exemple on, quelqu'un, rien, personne, chacun, plusieurs, certains)."
+    - "Employer la terminologie officielle : déterminant possessif, démonstratif, indéfini, numéral, interrogatif, exclamatif, article."
+  horsProgramme:
+    - "Les pronoms possessifs, interrogatifs et relatifs : l'item demande de ne pas chercher l'exhaustivité, on se limite aux personnels, démonstratifs et indéfinis."
+    - "Les listes complètes des pronoms indéfinis et des emplois particuliers : à ne pas exiger."
+comprendre: |
+  Pour distinguer un déterminant d'un pronom, on regarde **ce que le mot fait dans la phrase**.
+  Le **déterminant** est placé devant un nom, qu'il accompagne : « **le** chat », « **mon** cahier », « **ce** chien », « **quelques** élèves », « **trois** livres ». Il en existe plusieurs sortes : les
+  articles (le, un, du…), les déterminants possessifs (mon, leur…), démonstratifs (ce, cette…), indéfinis (chaque, plusieurs…), numéraux
+  (trois…), interrogatifs et exclamatifs (quel…).
+  Le **pronom** remplace un nom ou un groupe nominal, ou représente une personne ou une idée ; il s'emploie seul, avec une fonction (sujet, COD…) :
+  « **Il** dort. », « Je **le** vois. »
+  Trois familles sont à connaitre, sans chercher à être exhaustif. Les **pronoms personnels**, par exemple : je, tu, il, elle, on, nous, vous, ils, elles, me, te, le, la, les, lui, leur, y, en. Les **pronoms
+  démonstratifs**, par exemple : celui-ci, celle-là, ceux, ceci, cela, ça. Les **pronoms indéfinis**, par exemple : on, quelqu'un, rien, personne, chacun, plusieurs.
+  Beaucoup de mots sont tantôt déterminants, tantôt pronoms : « le » dans « le film » (article) et dans « je le vois » (pronom) ; « leur » dans « leur
+  maison » (déterminant) et dans « je leur parle » (pronom).
+methode:
+  etapes:
+    - "Regarder le mot et ce qui l'entoure : est-il juste devant un nom ?"
+    - "Si le mot accompagne un nom, c'est un déterminant : donner sa sorte (article, possessif, démonstratif, indéfini, numéral…)."
+    - "Si le mot est seul et remplace un nom, un groupe nominal ou une idée, c'est un pronom."
+    - "Pour un pronom, chercher ce qu'il remplace en relisant la phrase précédente (« il » = le chat), puis donner sa famille (personnel, démonstratif, indéfini)."
+    - "Vérifier en remplaçant le mot par le groupe de mots qu'il représente, si c'est possible."
+  redaction: "À l'oral : « « Le » est devant le nom « film » : déterminant. Dans « je le vois », « le » est devant le verbe et remplace « le film » : pronom personnel. »"
+exemples:
+  - enonce: "Déterminant ou pronom : « **Ce** chien aboie. » et « **Celui-ci** aboie. » ?"
+    solution: "« Ce » est un déterminant démonstratif (il accompagne le nom « chien »). « Celui-ci » est un pronom démonstratif (il est seul et remplace un nom)."
+  - enonce: "Déterminant ou pronom : « **Le** chat dort. » et « Léa **le** regarde. » ?"
+    solution: "Dans la première phrase, « le » est un article. Dans la seconde, « le » est un pronom personnel, COD du verbe, qui remplace « le chat »."
+    commentaire: "Le même mot a deux natures : seule sa place et son rôle les distinguent."
+  - enonce: "Déterminant ou pronom : « **Leur** voiture est bleue. » et « Je **leur** parle. » ?"
+    solution: "Dans la première phrase, « leur » est un déterminant possessif. Dans la seconde, « leur » est un pronom personnel (il remplace « à eux »)."
+  - enonce: "Déterminant ou pronom : « **Chaque** élève a un livre. » et « **Chacun** a un livre. » ?"
+    solution: "« Chaque » est un déterminant indéfini, car il accompagne le nom « élève ». « Chacun » est un pronom indéfini, car il est seul."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Les » est toujours un article."
+    pourquoiFaux: "Dans « Je les vois », « les » est placé devant le verbe et remplace des personnes ou des choses : c'est un pronom personnel."
+  - enonce: "(Affirmation fausse) « Quelqu'un » est un déterminant indéfini."
+    pourquoiFaux: "« Quelqu'un » n'accompagne pas de nom : il représente une personne et s'emploie seul (« Quelqu'un a sonné »). C'est un pronom indéfini."
+erreursFrequentes:
+  - erreur: "Étiqueter un mot sans regarder la phrase (« « le » est toujours un article »)."
+    cause: "L'élève mémorise des listes de mots plutôt que des rôles."
+    commentAider: "Faire poser chaque fois la question : « Y a-t-il un nom juste derrière ? » Si oui, déterminant ; si non, regarder s'il remplace quelque chose."
+  - erreur: "Ne pas voir que « on » est un pronom."
+    cause: "Le mot est court et familier, et l'élève pense qu'il n'a pas de nature particulière."
+    commentAider: "Montrer qu'on peut le remplacer par un autre pronom sujet : « On part » devient « Nous partons ». C'est un pronom personnel."
+  - erreur: "Dire qu'un pronom est le « remplaçant d'un nom » même quand il représente une idée (« cela »)."
+    cause: "L'élève retient une définition trop étroite."
+    commentAider: "Faire constater que « cela » peut reprendre toute une phrase : « Il pleut. Cela m'ennuie. » Un pronom peut représenter une idée entière."
+expliquer:
+  - "Utiliser l'image du chauffeur et du remplaçant : le déterminant est un copilote assis à côté du nom, il ne roule pas seul. Le pronom est un remplaçant qui conduit à la place d'un nom absent. Un même mot peut jouer l'un ou l'autre rôle selon la phrase."
+  - "Faire écrire deux phrases avec « le », « leur » ou « ce », l'une où le mot accompagne un nom, l'autre où il est seul, sur deux colonnes d'un tableau. L'élève voit que la nature suit le rôle."
+  - "Faire remplacer chaque pronom par le groupe de mots qu'il représente pour vérifier que la phrase reste claire. C'est aussi un entrainement à la cohérence des textes."
+questions:
+  - question: "Quelle est la nature de « mes » dans « Mes amis arrivent » ?"
+    reponseAttendue: "Déterminant possessif : il accompagne le nom « amis »."
+  - question: "Quel est le pronom personnel dans « Je les attends devant l'école » ? Que remplace-t-il ?"
+    reponseAttendue: "« Les » (et aussi « je ») : « les » remplace les personnes ou les choses dont on vient de parler."
+  - question: "« Celle-ci est ma préférée » : quelle est la nature de « celle-ci » ?"
+    reponseAttendue: "Pronom démonstratif : il est seul, il remplace un nom féminin singulier."
+  - question: "Pourquoi « personne » est-il un pronom indéfini dans « Personne n'a répondu » ?"
+    reponseAttendue: "Il est seul, sans nom derrière lui, et représente une personne indéterminée."
+vocabulaire:
+  - terme: "déterminant"
+    definition: "Mot placé devant un nom qu'il accompagne : article, déterminant possessif, démonstratif, indéfini, numéral, interrogatif, exclamatif."
+  - terme: "pronom"
+    definition: "Mot qui remplace un nom, un groupe nominal ou une idée, ou qui représente une personne, et qui s'emploie seul."
+  - terme: "pronom personnel"
+    definition: "Pronom qui désigne les personnes de la conversation ou celles dont on parle, par exemple je, tu, il, elle, on, nous, vous, ils, elles, me, te, le, la, les, lui, leur, y, en."
+  - terme: "pronom démonstratif"
+    definition: "Pronom qui désigne en montrant, par exemple celui-ci, celle-là, ceux, ceci, cela, ça."
+  - terme: "pronom indéfini"
+    definition: "Pronom qui désigne de façon imprécise, par exemple on, quelqu'un, rien, personne, chacun, plusieurs."
+pourAllerPlusLoin: |
+  Les pronoms relatifs (« qui », « que », « dont », « où »), interrogatifs (« qui », « lequel ») et possessifs (« le mien ») complètent la liste
+  des pronoms. Ils ne sont pas demandés en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

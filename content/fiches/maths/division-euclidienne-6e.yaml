@@ -1,0 +1,81 @@
+id: maths/division-euclidienne-6e
+titre: "La division euclidienne et ses problèmes"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.division-euclidienne
+  - college-c3-2025.maths.6e.nombres-calcul.division-euclidienne-problemes
+prerequis: []
+voirAussi: [maths/decimaux-division-6e, maths/fractions-sens-quotient-6e]
+dureeLecture: 5
+enBref: >
+  La division euclidienne de a par b donne un quotient entier q et un reste r, avec
+  a = b × q + r et un reste toujours plus petit que b. Dans un problème, c'est le contexte
+  qui dit s'il faut garder le quotient, le reste, ou ajouter 1 au quotient.
+programme:
+  attendus:
+    - "Effectuer la division euclidienne d'un entier par un entier inférieur à 100, en posant l'opération."
+    - "Écrire l'égalité $a = b \\times q + r$ avec $r < b$ et vérifier le résultat."
+    - "Résoudre des problèmes (partage, regroupement, calendrier…) en interprétant le quotient et le reste."
+  horsProgramme:
+    - "Les nombres premiers et la décomposition en facteurs premiers : notions de cycle 4."
+comprendre: |
+  Diviser 47 par 6 en nombres entiers, c'est chercher combien de paquets de 6 on peut faire avec 47 objets, et combien d'objets il reste. On peut faire 7 paquets (7 × 6 = 42) ; il en reste 5. On écrit $47 = 6 \times 7 + 5$ : 47 est le **dividende**, 6 le **diviseur**, 7 le **quotient**, 5 le **reste**.
+  Le reste est toujours plus petit que le diviseur : sinon on pourrait encore faire un paquet. Ici, 5 < 6. Si le reste est nul, la division « tombe juste » : le dividende est un multiple du diviseur.
+  On pose la division en « potence » : on divise d'abord les chiffres de gauche du dividende, on écrit chaque chiffre du quotient, on soustrait pour trouver le reste partiel, puis on abaisse le chiffre suivant.
+  Dans un problème, il faut se demander ce que représentent le quotient et le reste. Pour répartir 125 élèves dans des minibus de 8 places, le quotient 15 donne les minibus pleins, le reste 5 élèves exige un minibus de plus : il faut 16 minibus.
+methode:
+  etapes:
+    - "Estimer le quotient (47 ÷ 6 : environ 7 ou 8) pour se repérer."
+    - "Poser la division : dividende à gauche, diviseur à droite, et chercher le plus grand nombre de fois que le diviseur « rentre »."
+    - "Écrire chaque chiffre du quotient, soustraire, abaisser le chiffre suivant, et recommencer jusqu'au dernier chiffre."
+    - "Vérifier que le reste est plus petit que le diviseur, et que $b \\times q + r = a$."
+    - "Dans un problème, interpréter le quotient et le reste, puis répondre par une phrase."
+  redaction: "On écrit : $47 = 6 \\times 7 + 5$ avec $5 < 6$. Le quotient est 7 et le reste est 5."
+exemples:
+  - enonce: "Effectuer la division euclidienne de 47 par 6."
+    solution: "$47 = 6 \\times 7 + 5$. Le quotient est 7, le reste est 5."
+    commentaire: "Vérification : $6 \\times 7 = 42$, puis $42 + 5 = 47$, et $5 < 6$."
+  - enonce: "Effectuer la division euclidienne de 1 234 par 12."
+    solution: "$1\\,234 = 12 \\times 102 + 10$. Le quotient est 102, le reste est 10."
+    commentaire: "Vérification : $12 \\times 102 = 1\\,224$ ; $1\\,224 + 10 = 1\\,234$ ; $10 < 12$. Le 0 dans le quotient est facile à oublier."
+  - enonce: "Effectuer la division euclidienne de 5 000 par 37."
+    solution: "$5\\,000 = 37 \\times 135 + 5$. Le quotient est 135, le reste est 5."
+  - enonce: "125 élèves partent en sortie. Chaque minibus a 8 places. Combien de minibus faut-il ?"
+    solution: "$125 = 8 \\times 15 + 5$. 15 minibus sont pleins et 5 élèves restent : il faut 16 minibus."
+    commentaire: "Ici le reste n'est pas « perdu » : il faut un minibus de plus."
+contreExemples:
+  - enonce: "$47 = 6 \\times 6 + 11$ est la division euclidienne de 47 par 6."
+    pourquoiFaux: "L'égalité est exacte, mais le reste 11 est plus grand que le diviseur 6 : on peut encore faire un paquet. Le bon quotient est 7 et le bon reste 5."
+  - enonce: "$47 \\div 6 = 7{,}5$ (« 7 reste 5 »)."
+    pourquoiFaux: "« 7 reste 5 » ne s'écrit pas 7,5. Cela signifie $47 = 6 \\times 7 + 5$. Le nombre 7,5 est un quotient décimal, un autre calcul."
+erreursFrequentes:
+  - erreur: "Trouver un reste supérieur ou égal au diviseur."
+    cause: "L'élève s'arrête trop tôt dans la recherche du quotient."
+    commentAider: "Demander : « Peut-on encore faire un paquet avec ce qui reste ? » Faire comparer le reste au diviseur avant de conclure."
+  - erreur: "Répondre au problème par le quotient seul alors qu'il faut tenir compte du reste (125 élèves, minibus de 8 : répondre 15)."
+    cause: "L'élève applique la division sans relire la question."
+    commentAider: "Relire l'énoncé en se posant la question : « Que fait-on des 5 élèves qui restent ? » Faire dessiner la situation."
+expliquer:
+  - "Utiliser des objets : ranger 47 jetons en paquets de 6 sur la table. On compte 7 paquets complets et 5 jetons isolés. Le reste est ce qui ne suffit pas pour faire un nouveau paquet."
+  - "Faire le lien avec la table de multiplication : pour 47 ÷ 6, on cherche le plus grand multiple de 6 inférieur à 47 (42), puis on calcule la différence."
+  - "Faire inventer des histoires pour interpréter le reste : un calendrier (jours de la semaine : 100 jours après un lundi ?), des paquets, des voyages. Le reste a souvent un sens concret."
+questions:
+  - question: "Division euclidienne de 83 par 9 ?"
+    reponseAttendue: "$83 = 9 \\times 9 + 2$ : quotient 9, reste 2."
+  - question: "Division euclidienne de 2 025 par 9 ?"
+    reponseAttendue: "$2\\,025 = 9 \\times 225 + 0$ : quotient 225, reste 0. 2 025 est un multiple de 9."
+  - question: "Pourquoi le reste d'une division par 7 ne peut-il pas être 8 ?"
+    reponseAttendue: "Parce que le reste est toujours strictement plus petit que le diviseur : avec 8 objets, on pourrait encore faire un paquet de 7."
+  - question: "On répartit 100 bonbons dans des sachets de 7. Combien de sachets pleins ? Combien de bonbons restent ?"
+    reponseAttendue: "$100 = 7 \\times 14 + 2$ : 14 sachets pleins, 2 bonbons restent."
+vocabulaire:
+  - terme: "dividende, diviseur, quotient, reste"
+    definition: "Dans $a = b \\times q + r$ : $a$ est le dividende, $b$ le diviseur, $q$ le quotient, $r$ le reste."
+  - terme: "multiple"
+    definition: "Un nombre est un multiple de $b$ s'il figure dans la table de $b$ (ou si le reste de la division par $b$ est nul)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,79 @@
+id: francais/apprendre-sa-lecon-trace-ecrite-6e
+titre: "S'approprier l'essentiel d'une leçon"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-s-approprier-lecon
+prerequis: []
+voirAussi: [francais/resumer-synthetiser-hierarchiser-6e, francais/ecrire-a-la-main-6e]
+dureeLecture: 4
+enBref: >
+  S'approprier une leçon, c'est la reformuler avec ses mots, repérer l'essentiel et le noter de façon à pouvoir le retrouver
+  et le réviser. L'élève apprend à le faire seul, avec l'aide ponctuelle du professeur et de ses camarades.
+programme:
+  attendus:
+    - "S'approprier individuellement l'essentiel d'une leçon, avec l'aide ponctuelle du professeur et de ses pairs."
+    - "Reformuler, noter l'essentiel, organiser une trace écrite utile pour réviser."
+  horsProgramme:
+    - "Des techniques de prise de notes avancées (abréviations complexes, schémas heuristiques) : en 6e, on vise des notes simples et claires."
+    - "Une méthode unique imposée : plusieurs façons de noter sont acceptables si elles sont efficaces pour l'élève."
+comprendre: |
+  Une leçon n'est pas faite pour être recopiée sans réfléchir, mais pour être comprise puis retenue. S'**approprier** une leçon, c'est la rendre sienne : la lire,
+  la dire avec ses mots, repérer ce qui est important et l'organiser pour pouvoir la réviser.
+  La **trace écrite** est ce que l'élève garde de la séance : titre, définitions, règles, exemples, schémas. Une bonne trace est claire (titre, sous-titres, mots importants soulignés),
+  courte (l'essentiel) et personnelle (l'élève y retrouve ce qu'il a compris).
+  Pour apprendre, il vaut mieux **plusieurs courtes séances** qu'une longue séance la veille. On relit, on cache la leçon, on se la redit, on vérifie.
+  On peut aussi s'aider d'un camarade ou de l'adulte : se poser des questions mutuellement, expliquer à l'autre.
+  L'adulte peut aider en posant des questions plutôt qu'en faisant à la place de l'élève : « Qu'est-ce qui est le plus important dans cette leçon ? Comment le dirais-tu à un ami ? Donne-moi un exemple. »
+methode:
+  etapes:
+    - "Lire la leçon une fois pour comprendre de quoi elle parle ; repérer le titre et les sous-titres."
+    - "Souligner ou surligner l'essentiel (définition, règle) et un exemple par idée, sans tout colorier."
+    - "Reformuler à voix haute avec ses propres mots, en fermant le cahier."
+    - "Noter l'essentiel sur une fiche ou dans le cahier : titre, définition, règle, exemple."
+    - "Vérifier avec la leçon, corriger, puis recommencer le lendemain, quelques minutes."
+  redaction: null
+exemples:
+  - enonce: "Leçon : « Le verbe est le mot qui exprime une action ou un état ; il change selon le temps et la personne. » Comment la reformuler ?"
+    solution: "Le verbe dit ce que fait quelqu'un (ou ce qu'il est) ; sa forme change selon le moment et selon qui fait l'action."
+    commentaire: "Reformuler, c'est vérifier que l'on a compris : l'élève ne recopie pas la définition."
+  - enonce: "Quel plan de fiche de révision pour une leçon sur les récits des origines ?"
+    solution: "Titre. Définition de « mythe » et de « conte étiologique ». Deux exemples avec titre et auteur. Une phrase : ce que ces récits cherchent à expliquer."
+  - enonce: "Un élève a surligné tout le texte de la leçon. Que lui conseiller ?"
+    solution: "De ne garder en couleur que la définition ou la règle et un exemple par idée ; si tout est surligné, rien ne ressort."
+contreExemples:
+  - enonce: "« Pour apprendre une leçon, il suffit de la relire plusieurs fois. »"
+    pourquoiFaux: "Relire donne l'impression de savoir sans l'avoir vérifié. Il faut aussi cacher la leçon, se la redire et s'interroger pour contrôler ce qu'on retient."
+  - enonce: "« Une bonne trace écrite est une trace très longue qui contient tout ce qu'a dit le professeur. »"
+    pourquoiFaux: "Une trace utile garde l'essentiel, organisé, pour pouvoir réviser rapidement. Trop longue, elle ne sera plus relue."
+erreursFrequentes:
+  - erreur: "Apprendre par cœur sans comprendre."
+    cause: "L'élève veut être rassuré en mémorisant les phrases."
+    commentAider: "Demander un exemple, puis de redire la règle avec d'autres mots. Si l'élève ne peut pas, revenir sur le sens."
+  - erreur: "Réviser seulement la veille du contrôle."
+    cause: "Manque d'organisation, ou croyance qu'un long effort concentré suffit."
+    commentAider: "Proposer un planning simple : dix minutes chaque jour, avec un rappel le lendemain et trois jours après."
+expliquer:
+  - "Comparer l'apprentissage à un sac à dos : si on y met tout en vrac, on ne retrouve rien ; si on range par poches (définition, règle, exemple), on retrouve vite ce qu'on cherche."
+  - "Proposer le jeu du « petit professeur » : l'élève explique la leçon à l'adulte, qui joue l'élève et pose des questions naïves."
+  - "Fabriquer des cartes questions-réponses : question d'un côté, réponse de l'autre, à relire en piles."
+  - "Faire un schéma en étoile : le titre au centre, les idées principales autour, et un exemple à côté de chaque idée."
+questions:
+  - question: "Peux-tu me redire la leçon avec tes mots, sans regarder ?"
+    reponseAttendue: "Une reformulation fidèle, avec les mots-clés et au moins un exemple."
+  - question: "Qu'est-ce qui est le plus important à retenir ?"
+    reponseAttendue: "La définition ou la règle principale, expliquée en une phrase."
+  - question: "Donne-moi un exemple qui n'est pas dans ton cahier."
+    reponseAttendue: "Un exemple personnel correct qui illustre bien la règle ou la définition."
+  - question: "Comment as-tu organisé ta fiche de révision ?"
+    reponseAttendue: "Avec un titre, des sous-titres ou des parties, les mots importants soulignés, et des exemples."
+vocabulaire:
+  - terme: "trace écrite"
+    definition: "Ce que l'élève garde par écrit d'une leçon pour la revoir."
+  - terme: "reformuler"
+    definition: "Redire avec ses propres mots."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

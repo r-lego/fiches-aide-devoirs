@@ -1,0 +1,100 @@
+id: francais/heros-destins-romanesques-5e
+titre: "Devenir héroïne ou héros : destins romanesques"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.culture-litteraire.devenir-heroine-heros-destins-romanesques
+prerequis: []
+voirAussi: [francais/histoires-plaire-instruire-5e, francais/apprehender-une-oeuvre-5e]
+dureeLecture: 5
+enBref: >
+  Ce thème s'intéresse aux figures héroïques : des personnages qui dépassent l'humanité moyenne par leur
+  courage et leurs exploits, des récits de la mythologie et de la Bible aux superhéroïnes et superhéros
+  d'aujourd'hui. L'élève apprend à repérer ce qui fait un héros et ce que son destin enseigne.
+programme:
+  attendus:
+    - "Lire des récits qui mettent en scène des figures héroïques (mythologie, Bible, récits d'aventures, fictions modernes)."
+    - "Comprendre ce qui caractérise un héros ou une héroïne : bravoure, exploits extraordinaires, destin qui édifie."
+    - "Comparer des figures héroïques de différentes époques et de différents types de récits."
+    - "Écrire pour raconter un exploit ou le destin d'un personnage hors du commun."
+  horsProgramme:
+    - "Une histoire détaillée de l'épopée et du roman : on situe seulement les œuvres dans le temps."
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Un héros (ou une héroïne) est un personnage qui se distingue des autres hommes et femmes par ses qualités
+  exceptionnelles : la **bravoure**, la force, l'intelligence ou la ruse, la capacité à affronter des dangers que
+  personne d'autre n'ose braver. Il accomplit des **exploits** (vaincre un monstre, sauver un peuple, traverser le
+  monde) et son destin sert d'exemple : on dit qu'il est **édifiant**, c'est-à-dire qu'il donne une leçon, un modèle à admirer ou
+  à ne pas suivre.
+  Les héros apparaissent dans des récits très variés : les mythes antiques (Ulysse, Hercule), des récits de la Bible
+  (David face à Goliath), des romans de chevalerie du Moyen Âge, des romans d'aventures, et aujourd'hui les bandes
+  dessinées, les films et les romans avec des superhéros. Un héros n'est pas parfait : il a des doutes, des peurs, il
+  commet des erreurs, et c'est souvent ce qui le rend attachant.
+  Pour l'adulte qui aide : on peut demander à l'élève ce qui, selon lui, fait d'un personnage un héros (le courage ? la
+  force ? les valeurs ?), puis le faire comparer deux héros de deux époques différentes.
+methode:
+  etapes:
+    - "Identifier le héros ou l'héroïne : qui est-il, que veut-il, quels obstacles rencontre-t-il ?"
+    - "Relever ses qualités et ses faiblesses avec un indice du texte pour chacune."
+    - "Repérer les exploits ou les épreuves, et ce qu'elles montrent de lui."
+    - "Dire ce que son destin enseigne ou ce qu'on admire en lui."
+    - "Rédiger un court paragraphe : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « Dans ce récit, … est un héros car … Le texte dit : « … ». Cela montre que … » Pour un sujet d'écriture : présenter le héros, raconter une épreuve avec les actions successives, dire ce qu'elle montre de lui."
+exemples:
+  - enonce: "Homère, *L'Odyssée* (texte traditionnellement attribué à Homère, vers le VIIIe siècle avant J.-C.) : le retour d'Ulysse chez lui, après la guerre de Troie."
+    solution: "Ulysse affronte des épreuves (le Cyclope, les sirènes) et s'en sort grâce à sa ruse. Il est un héros par son intelligence et son endurance, pas seulement par sa force."
+    commentaire: "Souvent étudiée en extraits ou en version adaptée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Chrétien de Troyes, *Yvain ou le Chevalier au lion* (fin du XIIe siècle) : un chevalier qui accomplit des exploits."
+    solution: "Yvain doit prouver sa valeur et réparer une faute envers sa dame. Le récit montre un destin qui édifie : le courage ne suffit pas, il faut aussi tenir sa parole."
+    commentaire: "Exemple de roman de chevalerie du Moyen Âge, parfois lu en version adaptée."
+  - enonce: "Suzanne Collins, *Hunger Games* (2008) : une héroïne dans un récit d'aujourd'hui."
+    solution: "Katniss Everdeen se porte volontaire pour remplacer sa petite sœur dans des jeux mortels. Sa bravoure vient du sacrifice, ce qui en fait une héroïne moderne."
+    commentaire: "Exemple parmi d'autres de héros de fiction contemporaine, souvent évoqué par les élèves : bon point de départ pour comparer avec des héros plus anciens."
+  - enonce: "Superman, personnage de bande dessinée (créé en 1938) : comparer ce superhéros avec Ulysse."
+    solution: "Superman a des pouvoirs surnaturels et défend les autres. Ulysse est un homme, mais accomplit des exploits grâce à sa ruse. Tous deux sont admirés pour leur courage."
+    commentaire: "On compare ce qui change (les pouvoirs) et ce qui reste (le courage, l'exemple donné)."
+contreExemples:
+  - enonce: "« Un héros est un personnage parfait, sans défaut. »"
+    pourquoiFaux: "Un héros a souvent des peurs, des faiblesses, il se trompe (Ulysse et son orgueil face au Cyclope). Ses défauts le rendent plus humain."
+  - enonce: "« Le héros d'un récit est forcément celui qui raconte l'histoire. »"
+    pourquoiFaux: "Il faut distinguer le héros (le personnage principal), le narrateur (celui qui raconte) et l'auteur (celui qui écrit). Un narrateur peut raconter les exploits d'un autre personnage."
+  - enonce: "« Seuls les hommes peuvent être des héros. »"
+    pourquoiFaux: "Il existe de nombreuses héroïnes dans les mythes, les romans et les films. Le programme parle d'ailleurs d'« héroïne/héros »."
+erreursFrequentes:
+  - erreur: "Confondre héros (personnage principal) et héros au sens de personne admirable."
+    cause: "Le mot « héros » a deux sens : le personnage principal d'un récit, et la personne que l'on admire pour son courage."
+    commentAider: "Demander : « Parle-t-on du personnage principal ou de quelqu'un que l'on admire ? » Faire repérer le sens dans la phrase."
+  - erreur: "Résumer l'histoire sans dire ce qui rend le personnage héroïque."
+    cause: "L'élève raconte les événements sans analyser les qualités."
+    commentAider: "Demander : « Quelle qualité montre-t-il dans cette scène ? Quel mot du texte le prouve ? »"
+expliquer:
+  - "Partir de l'expérience de l'élève : demander quels personnages de films ou de jeux il admire, et pourquoi. On retrouve les critères (courage, ruse, sacrifice) qui servent à analyser les héros de la littérature."
+  - "Dessiner un schéma d'un parcours héroïque en quatre étapes : un départ, des épreuves, un exploit, un retour ou une fin. L'élève y place l'histoire d'un héros connu."
+  - "Faire comparer, dans un tableau, deux héros (Ulysse et un héros moderne) selon trois critères : qualités, épreuves, ce qu'ils enseignent."
+questions:
+  - question: "Qui est le héros de cette histoire ? Que veut-il ?"
+    reponseAttendue: "Le personnage principal, avec son but et les obstacles à surmonter."
+  - question: "Quelles qualités montre-t-il ? Quel passage le prouve ?"
+    reponseAttendue: "Une ou deux qualités (courage, ruse, générosité) appuyées sur une action ou une phrase du texte."
+  - question: "Ce héros a-t-il des faiblesses ? Lesquelles ?"
+    reponseAttendue: "Oui, par exemple la peur, l'orgueil ou le doute, avec un exemple du texte."
+  - question: "Que nous apprend son histoire ?"
+    reponseAttendue: "Une leçon (courage, loyauté, ruse, solidarité) justifiée par le destin du personnage."
+  - question: "Sujet d'écriture : raconte un exploit d'un héros que tu inventes."
+    reponseAttendue: "Un personnage, une épreuve avec plusieurs actions dans l'ordre, et ce que l'exploit montre de lui."
+vocabulaire:
+  - terme: "héros, héroïne"
+    definition: "Personnage principal d'un récit, souvent admiré pour son courage et ses exploits."
+  - terme: "épopée"
+    definition: "Long récit en vers qui raconte les exploits d'un héros (comme *L'Odyssée*)."
+  - terme: "exploit"
+    definition: "Action extraordinaire qui demande du courage."
+  - terme: "édifiant"
+    definition: "Qui donne un exemple, une leçon de conduite."
+pourAllerPlusLoin: |
+  On peut chercher les points communs entre les parcours de héros très différents : un départ, des épreuves, un retour. Des
+  spécialistes ont décrit ce schéma. Ce n'est pas à exiger de l'élève.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

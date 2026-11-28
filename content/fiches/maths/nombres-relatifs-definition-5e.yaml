@@ -1,0 +1,100 @@
+id: maths/nombres-relatifs-definition-5e
+titre: "Les nombres relatifs : positifs, négatifs et situations de la vie courante"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.nombres-relatifs-definition
+  - college-c4-2026.maths.5e.nombres-calcul.positif-negatif
+  - college-c4-2026.maths.5e.nombres-calcul.relatifs-grandeurs
+prerequis: [maths/nombres-decimaux-6e]
+voirAussi: [maths/relatifs-droite-graduee-comparaison-5e, maths/nombres-relatifs-problemes-5e]
+dureeLecture: 4
+enBref: >
+  Un nombre relatif est un nombre accompagné d'un signe + ou −. Les nombres positifs servent à
+  compter « au-dessus de zéro », les nombres négatifs « en dessous » : températures, altitudes, dettes.
+  Zéro est à la fois positif et négatif.
+programme:
+  attendus:
+    - "Définir les nombres relatifs (entiers ou décimaux) : un nombre précédé d'un signe + ou −."
+    - "Définir et utiliser les mots positif, strictement positif, négatif, strictement négatif."
+    - "Utiliser les nombres relatifs pour représenter des grandeurs qui peuvent être inférieures à zéro (température, altitude, temps, solde d'un compte), notamment dans des problèmes."
+  horsProgramme:
+    - "La multiplication et la division des relatifs : elles sont étudiées en 4e."
+    - "Les nombres relatifs en écriture fractionnaire : on reste sur des décimaux relatifs."
+comprendre: |
+  Avec les nombres que l'élève connaît depuis l'école primaire, on ne peut pas dire « il fait 3 degrés de moins que
+  zéro ». On ajoute alors un **signe** devant le nombre : $+3$ pour 3 au-dessus de zéro, $-3$ pour 3 en dessous. Ces
+  nombres signés s'appellent des **nombres relatifs**. Les nombres sans signe, comme 3, sont des nombres positifs :
+  3 et $+3$ désignent le même nombre.
+  Un nombre est **positif** s'il est supérieur ou égal à zéro, **négatif** s'il est inférieur ou égal à zéro.
+  Zéro est donc à la fois positif et négatif. On précise **strictement positif** (plus grand que zéro, sans être zéro)
+  ou **strictement négatif** (plus petit que zéro, sans être zéro) pour exclure zéro.
+  Dans la vie courante, le signe indique un sens : température au-dessus ou en dessous de 0 °C, altitude au-dessus ou
+  au-dessous du niveau de la mer, compte en banque créditeur ou à découvert, date après ou avant un repère.
+  Le signe **−** devant un nombre n'est pas une soustraction : il dit de quel côté de zéro on se trouve.
+methode:
+  etapes:
+    - "Lire la situation et repérer la valeur de référence, le « zéro » (le niveau de la mer, 0 °C, le solde nul)."
+    - "Se demander de quel côté de zéro on se situe : au-dessus (signe +) ou en dessous (signe −)."
+    - "Écrire le nombre avec son signe et son unité."
+    - "Pour qualifier un nombre, le comparer à zéro : strictement positif, strictement négatif, ou égal à zéro."
+  redaction: null
+exemples:
+  - enonce: "Traduire par un nombre relatif : « 5 °C en dessous de zéro » ; « 120 m au-dessus du niveau de la mer » ; « un plongeur à 8 m sous la surface »."
+    solution: "$-5$ °C ; $+120$ m (ou 120 m) ; $-8$ m."
+    commentaire: "Le zéro n'est pas le même dans chaque situation : 0 °C, le niveau de la mer, la surface de l'eau."
+  - enonce: "Le nombre $-3{,}5$ est-il positif, négatif, strictement négatif ? Même question pour 0 et pour $+4{,}2$."
+    solution: "$-3{,}5$ : négatif et strictement négatif. 0 : positif et négatif, mais ni strictement positif ni strictement négatif. $+4{,}2$ : positif et strictement positif."
+    commentaire: null
+  - enonce: "Le solde d'un compte est de $-45$ €. On dépose 60 €. Le nouveau solde est-il positif ou négatif ?"
+    solution: "On a 60 € à ajouter à une dette de 45 € : il reste 15 € en positif. Le nouveau solde est $+15$ €, strictement positif."
+    commentaire: "On peut raisonner avec les mots (dette, argent) avant de connaître les règles de calcul."
+  - enonce: "À 6 h, il fait $-3$ °C. À midi, il fait $+5$ °C. Dans quel sens la température a-t-elle changé ?"
+    solution: "Elle a augmenté : de $-3$ °C à 0 °C, il y a 3 degrés ; de 0 °C à $+5$ °C, il y en a 5. En tout, 8 degrés de plus."
+    commentaire: "La température est passée d'une valeur strictement négative à une valeur strictement positive."
+contreExemples:
+  - enonce: "« 0 est strictement positif. »"
+    pourquoiFaux: "0 n'est pas plus grand que 0. Il est positif (et négatif) mais pas strictement positif."
+  - enonce: "« 3 n'est pas un nombre relatif car il n'a pas de signe. »"
+    pourquoiFaux: "Un nombre écrit sans signe est positif : 3 et $+3$ sont le même nombre relatif."
+  - enonce: "« $-3$ est un nombre positif parce que le chiffre 3 est positif. »"
+    pourquoiFaux: "C'est le signe qui décide : $-3$ est à gauche de zéro, il est strictement négatif."
+erreursFrequentes:
+  - erreur: "Dire que $-5$ est « plus grand » que $-2$ parce que 5 est plus grand que 2."
+    cause: "L'élève ne regarde que le nombre sans signe, comme avec les nombres qu'il connaît depuis l'école primaire."
+    commentAider: "Prendre la température : -5 °C est plus froid que -2 °C. Faire dessiner un thermomètre. La comparaison fait l'objet d'une autre fiche."
+  - erreur: "Confondre le signe du nombre et l'opération (« moins cinq » devient une soustraction)."
+    cause: "Le même symbole − sert à deux choses : la soustraction et le signe d'un nombre négatif."
+    commentAider: "Lire le nombre à voix haute avec « négatif » : « négatif cinq » ou « moins cinq » désigne un point à gauche de zéro, pas un calcul."
+  - erreur: "Oublier que zéro est à la fois positif et négatif."
+    cause: "L'élève imagine deux « camps » séparés, avec zéro dans aucun des deux."
+    commentAider: "Utiliser « strictement » : strictement positif signifie plus grand que zéro, sans zéro ; positif signifie plus grand ou égal à zéro."
+expliquer:
+  - "Prendre un thermomètre ou un ascenseur d'immeuble avec des étages sous-sol (−1, −2) et rez-de-chaussée (0). L'élève lit les nombres et voit qu'on peut être « en dessous de zéro »."
+  - "Parler d'argent : avoir 15 € ou devoir 15 €. Le signe dit dans quel sens va l'argent. Le zéro est le moment où on ne doit rien et on ne possède rien."
+  - "Faire écrire des phrases sur une même situation avec des mots (« au-dessus », « en dessous ») puis avec les nombres relatifs, pour relier langage et nombres."
+questions:
+  - question: "Comment écrire « 4 m sous le niveau de la mer » avec un nombre relatif ?"
+    reponseAttendue: "$-4$ m."
+  - question: "Le nombre 0 est-il positif ? négatif ? strictement positif ?"
+    reponseAttendue: "Il est positif et négatif, mais pas strictement positif."
+  - question: "Parmi $-7$ ; $+2{,}5$ ; 0 ; $-0{,}1$ ; 9, lesquels sont strictement négatifs ?"
+    reponseAttendue: "$-7$ et $-0{,}1$."
+  - question: "Une température passe de $+2$ °C à $-4$ °C. A-t-elle augmenté ou baissé ?"
+    reponseAttendue: "Elle a baissé : on est passé du côté positif au côté négatif de zéro."
+vocabulaire:
+  - terme: "nombre relatif"
+    definition: "Nombre précédé d'un signe + ou −, qui indique de quel côté de zéro il se trouve."
+  - terme: "positif"
+    definition: "Un nombre positif est supérieur ou égal à zéro."
+  - terme: "strictement positif"
+    definition: "Plus grand que zéro, sans être égal à zéro."
+  - terme: "négatif"
+    definition: "Un nombre négatif est inférieur ou égal à zéro."
+  - terme: "strictement négatif"
+    definition: "Plus petit que zéro, sans être égal à zéro."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

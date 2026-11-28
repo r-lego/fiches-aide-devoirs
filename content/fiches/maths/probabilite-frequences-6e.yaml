@@ -1,0 +1,82 @@
+id: maths/probabilite-frequences-6e
+titre: "Comparer des résultats d'expériences répétées à une probabilité"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.donnees-probabilites.probabilite-frequences
+prerequis: [maths/probabilite-calcul-6e]
+voirAussi: [maths/tableaux-filtrer-6e]
+dureeLecture: 4
+enBref: >
+  Quand on répète une expérience aléatoire, les résultats varient d'une série à l'autre. Plus on répète, plus la
+  fréquence observée (résultats obtenus ÷ nombre d'essais) se rapproche de la probabilité calculée, sans jamais être
+  garantie d'être égale.
+programme:
+  attendus:
+    - "Comparer les résultats d'une expérience aléatoire répétée (fréquences) à une probabilité calculée."
+    - "Constater que les résultats varient et que les fréquences se rapprochent de la probabilité quand le nombre d'essais augmente."
+  horsProgramme:
+    - "Les énoncés théoriques (loi des grands nombres) ne sont pas à exiger."
+    - "Les intervalles de fluctuation ne sont pas à ce niveau."
+comprendre: |
+  Si on lance une pièce 10 fois, on n'obtient pas toujours 5 « face ». On peut avoir 3, 6 ou 7 fois « face » : le
+  hasard fait varier les résultats. La **fréquence** d'un résultat est le nombre de fois où il est obtenu divisé par le
+  nombre d'essais. Avec 7 « face » sur 10 lancers, la fréquence est $\frac{7}{10} = 0{,}7$, alors que la probabilité calculée est 0,5.
+  Si on répète beaucoup plus (100, 1 000 lancers, en regroupant les résultats de toute la classe), la fréquence se
+  rapproche de la probabilité, même si elle n'est presque jamais exactement égale. C'est pourquoi on peut utiliser une
+  expérience répétée (ou une simulation sur ordinateur) pour **tester** une probabilité calculée.
+  Deux idées à retenir : (1) sur peu d'essais, les écarts peuvent être grands, sans que la probabilité soit fausse ;
+  (2) chaque essai est indépendant : une pièce n'a pas de mémoire, et sortir « pile » cinq fois de suite ne rend pas « face »
+  plus probable au sixième lancer.
+methode:
+  etapes:
+    - "Calculer la probabilité attendue (nombre d'issues favorables ÷ nombre d'issues, avec équiprobabilité)."
+    - "Répéter l'expérience un grand nombre de fois et noter les résultats dans un tableau."
+    - "Calculer la fréquence : nombre de fois obtenu ÷ nombre d'essais."
+    - "Comparer la fréquence à la probabilité (écart, tendance quand on cumule les essais)."
+    - "Conclure en nuançant : « proche », « s'est rapprochée », et non « égale »."
+exemples:
+  - enonce: "On lance une pièce 20 fois : 13 fois face. Calculer la fréquence de « face » et la comparer à la probabilité."
+    solution: "Fréquence : 13 ÷ 20 = 0,65. Probabilité : 0,5. L'écart est de 0,15 : normal avec seulement 20 lancers."
+  - enonce: "Avec 100 lancers de cette pièce, on obtient 54 fois face. Que constate-t-on ?"
+    solution: "Fréquence : 54 ÷ 100 = 0,54, plus proche de 0,5 que sur 20 lancers."
+    commentaire: "On observe la tendance : avec plus d'essais, la fréquence se rapproche de la probabilité."
+  - enonce: "On lance un dé 60 fois. Le 6 sort 7 fois. Comparer la fréquence à la probabilité."
+    solution: "Fréquence : 7 ÷ 60 ≈ 0,117. Probabilité : 1 ÷ 6 ≈ 0,167. La fréquence est assez éloignée : avec 60 essais, un tel écart n'a rien d'anormal. Sur un nombre d'essais plus grand, on s'attend à une fréquence plus proche de 0,167."
+contreExemples:
+  - enonce: "« On a obtenu pile 5 fois de suite, donc au prochain lancer, face est plus probable. »"
+    pourquoiFaux: "Chaque lancer est indépendant : la probabilité de face reste 0,5 à chaque lancer, quels que soient les résultats précédents."
+  - enonce: "« Sur 10 lancers, on a eu 7 faces, donc la probabilité de face est 0,7. »"
+    pourquoiFaux: "7/10 est une fréquence observée sur peu d'essais. La probabilité (0,5) est calculée à partir des issues équiprobables, pas à partir d'une seule série."
+erreursFrequentes:
+  - erreur: "Croire que la fréquence doit être exactement égale à la probabilité."
+    cause: "L'élève confond « chance » et « certitude » et attend des résultats parfaitement répartis."
+    commentAider: "Faire faire deux séries de 20 lancers : les résultats diffèrent, et c'est normal."
+  - erreur: "Tirer une conclusion avec trop peu d'essais."
+    cause: "L'élève fait confiance à son premier résultat."
+    commentAider: "Regrouper les résultats de plusieurs élèves et calculer la fréquence sur le total."
+expliquer:
+  - "Faire faire l'expérience en classe (ou à la maison) : lancer une pièce 20 fois chacun, puis regrouper les résultats."
+  - "Tracer l'évolution de la fréquence au fil des lancers : elle fluctue beaucoup au début, puis se stabilise vers 0,5."
+  - "Si possible, utiliser un simulateur (tableur, Scratch) pour répéter 1 000 lancers rapidement : seulement si l'enseignant l'a proposé."
+questions:
+  - question: "Comment calcule-t-on la fréquence d'un résultat ?"
+    reponseAttendue: "On divise le nombre de fois où il est obtenu par le nombre d'essais."
+  - question: "Une pièce donne 12 faces sur 25 lancers. Quelle est la fréquence de face ?"
+    reponseAttendue: "12 ÷ 25 = 0,48."
+  - question: "La fréquence observée sur 10 essais est-elle toujours égale à la probabilité ?"
+    reponseAttendue: "Non : sur peu d'essais, elle peut s'en écarter nettement."
+  - question: "Pile est sorti 4 fois de suite. Quelle est la probabilité de pile au lancer suivant ?"
+    reponseAttendue: "0,5 : chaque lancer est indépendant."
+vocabulaire:
+  - terme: "fréquence"
+    definition: "Nombre de fois où un résultat est obtenu divisé par le nombre d'essais."
+  - terme: "expérience aléatoire"
+    definition: "Expérience dont on ne peut pas prévoir le résultat (lancer un dé, tirer une bille)."
+  - terme: "simulation"
+    definition: "Répétition d'une expérience aléatoire par ordinateur ou par un autre moyen pour observer des résultats."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

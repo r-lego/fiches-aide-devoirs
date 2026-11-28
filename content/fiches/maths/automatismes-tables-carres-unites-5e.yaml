@@ -1,0 +1,87 @@
+id: maths/automatismes-tables-carres-unites-5e
+titre: "Automatismes : tables, carrés de 0 à 12 et unités d'aire et de volume"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.puissances-automatismes
+  - college-c4-2026.maths.5e.nombres-calcul.carres-0-12
+prerequis: [maths/operations-sens-6e]
+voirAussi: [maths/puissances-carre-cube-5e, maths/automatismes-calcul-entiers-decimaux-5e]
+dureeLecture: 4
+enBref: >
+  Il faut savoir les tables de multiplication, les carrés des entiers de 0 à 12 (de 0 à 144) et les unités
+  d'aire et de volume. Un carré de 1 m de côté fait 100 dm² car 10 × 10 = 100, et un cube de 1 m
+  de côté fait 1 000 dm³ car 10 × 10 × 10 = 1 000.
+programme:
+  attendus:
+    - "Entretenir les tables de multiplication."
+    - "Connaître les carrés des entiers de 0 à 12."
+    - "Connaître les unités d'aire et de volume (m², dm², cm², mm² ; m³, dm³, cm³) et les relations entre elles."
+  horsProgramme:
+    - "Les conversions entre unités de volume et de capacité (litre) : elles sont traitées avec le volume."
+    - "Les problèmes d'aires avec conversions : ils relèvent des chapitres de géométrie."
+comprendre: |
+  Les **tables** sont la base du calcul mental : sans elles, tout calcul devient lent. Les **carrés** de 0 à 12 en sont un
+  prolongement : $0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144$. Ils sont les cases de la diagonale de la table de
+  multiplication ($7 \times 7 = 49$). On les mémorise par répétition, en les reliant à une image : $7^2$ est l'aire d'un
+  carré de côté 7.
+  Les **unités d'aire** suivent la même logique. Un mètre fait 10 décimètres, donc un carré de 1 m de côté est un carré de
+  10 dm de côté : son aire est $10 \times 10 = 100$ dm². Chaque unité d'aire vaut donc **100 fois** la suivante :
+  $1\ \text{m}^2 = 100\ \text{dm}^2 = 10\,000\ \text{cm}^2$. Pour les **volumes**, il faut trois dimensions : un cube de 1 m de
+  côté vaut $10 \times 10 \times 10 = 1\,000$ dm³, donc chaque unité de volume vaut **1 000 fois** la suivante :
+  $1\ \text{dm}^3 = 1\,000\ \text{cm}^3$.
+methode:
+  etapes:
+    - "Pour une table ou un carré, retrouver le résultat par un fait connu voisin (7 × 8 = 7 × 7 + 7)."
+    - "Pour convertir une aire, passer d'une unité à la suivante en multipliant ou en divisant par 100 à chaque marche (un tableau de conversion à deux colonnes par unité aide)."
+    - "Pour convertir un volume, passer d'une unité à la suivante en multipliant ou en divisant par 1 000 à chaque marche."
+    - "Contrôler : un nombre exprimé dans une plus petite unité est plus grand."
+  redaction: null
+exemples:
+  - enonce: "Calculer $7 \\times 8$, $9 \\times 6$ et $12 \\times 4$."
+    solution: "$7 \\times 8 = 56$ ; $9 \\times 6 = 54$ ; $12 \\times 4 = 48$."
+    commentaire: "Astuce : $7 \\times 8 = 7 \\times 7 + 7 = 49 + 7 = 56$."
+  - enonce: "Donner les carrés de 7, 11 et 12."
+    solution: "$7^2 = 49$ ; $11^2 = 121$ ; $12^2 = 144$."
+    commentaire: "Les carrés de 0 à 12 sont : 0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144."
+  - enonce: "Convertir 3 m² en dm², puis 2 500 cm² en dm²."
+    solution: "$3\\ \\text{m}^2 = 3 \\times 100 = 300\\ \\text{dm}^2$. $2\\,500\\ \\text{cm}^2 = 2\\,500 \\div 100 = 25\\ \\text{dm}^2$."
+    commentaire: "On multiplie par 100 pour passer d'une unité à la plus petite, on divise pour passer à la plus grande."
+  - enonce: "Convertir 2,5 dm³ en cm³, puis 4 000 dm³ en m³."
+    solution: "$2{,}5\\ \\text{dm}^3 = 2{,}5 \\times 1\\,000 = 2\\,500\\ \\text{cm}^3$. $4\\,000\\ \\text{dm}^3 = 4\\,000 \\div 1\\,000 = 4\\ \\text{m}^3$."
+    commentaire: null
+contreExemples:
+  - enonce: "« $1\\ \\text{m}^2 = 10\\ \\text{dm}^2$ »"
+    pourquoiFaux: "1 m = 10 dm, mais un carré de 1 m de côté est un carré de 10 dm de côté, d'aire $10 \\times 10 = 100$ dm². Donc $1\\ \\text{m}^2 = 100\\ \\text{dm}^2$."
+  - enonce: "« $1\\ \\text{m}^3 = 100\\ \\text{dm}^3$ »"
+    pourquoiFaux: "Un cube de 1 m de côté mesure 10 dm sur chacune des trois dimensions : $10 \\times 10 \\times 10 = 1\\,000$ dm³."
+  - enonce: "« $7 \\times 8 = 54$ »"
+    pourquoiFaux: "$7 \\times 8 = 56$. Un moyen de contrôle : le résultat de $7 \\times 8$ doit être un multiple de 7, et 54 n'est pas dans la table de 7."
+erreursFrequentes:
+  - erreur: "Convertir une aire comme une longueur (multiplier par 10 au lieu de 100)."
+    cause: "L'élève retient « 1 mètre = 10 décimètres » et l'applique aux aires et aux volumes."
+    commentAider: "Dessiner un carré de 10 cm de côté, quadrillé en carrés de 1 cm : il contient 100 petits carrés."
+  - erreur: "Confondre les carrés et les doubles ($6^2 = 12$)."
+    cause: "Le carré et le double se confondent pour 2, où $2 \\times 2 = 2 + 2 = 4$."
+    commentAider: "Associer le carré à une aire : 6 rangées de 6 carreaux font 36."
+expliquer:
+  - "Mémoriser les tables par petites séances régulières, en s'aidant d'un tableau à double entrée où l'élève repère les carrés sur la diagonale."
+  - "Pour les unités d'aire, dessiner ensemble un carré de 1 dm de côté sur du papier millimétré : il contient 10 sur 10 carrés de 1 cm, soit 100 cm²."
+  - "Pour les volumes, utiliser un cube de 1 dm de côté fait de 1 000 petits cubes de 1 cm : 10 couches de 100 cubes chacune."
+questions:
+  - question: "Combien font $6 \\times 7$ et $9 \\times 9$ ?"
+    reponseAttendue: "$6 \\times 7 = 42$ et $9 \\times 9 = 81$."
+  - question: "Quel est le carré de 12 ?"
+    reponseAttendue: "$12^2 = 144$."
+  - question: "Convertir 3 dm² en cm²."
+    reponseAttendue: "$3 \\times 100 = 300\\ \\text{cm}^2$."
+  - question: "Convertir 5 000 cm³ en dm³."
+    reponseAttendue: "$5\\,000 \\div 1\\,000 = 5\\ \\text{dm}^3$."
+vocabulaire:
+  - terme: "carré parfait"
+    definition: "Entier qui est le carré d'un autre entier : 49 est un carré parfait car $49 = 7^2$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

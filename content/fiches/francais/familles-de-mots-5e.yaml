@@ -1,0 +1,87 @@
+id: francais/familles-de-mots-5e
+titre: "Familles de mots, relations de forme et organisation du vocabulaire"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.relations-de-forme-entre-les-mots
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.organiser-savoirs-lexicaux
+prerequis: []
+voirAussi: [francais/composition-prefixes-suffixes-5e, francais/derivation-orthographe-5e]
+dureeLecture: 4
+enBref: >
+  Des mots de forme voisine, comme « terre », « terrain », « enterrer », forment une famille : ils
+  partagent un radical et un lien de sens. Repérer ces relations de forme aide à comprendre les mots
+  nouveaux ; classer ses mots en familles ou en collections aide à les retenir.
+programme:
+  attendus:
+    - "Reconnaitre et nommer des relations de forme (morphologie) entre les mots : mots d'une même famille, radical commun."
+    - "Organiser les savoirs lexicaux : familles de mots, collections de mots d'un même thème, portfolio lexical."
+  horsProgramme:
+    - "Analyses morphologiques savantes (bases, thèmes, affixes rares) : on reste sur le radical, le préfixe et le suffixe."
+    - "Constituer une liste exhaustive de la famille d'un mot : quelques mots bien choisis suffisent."
+comprendre: |
+  Les mots d'une même **famille** partagent un morceau commun, le **radical**, et un lien de sens. Autour de « terre » :
+  terrain, terrasse, enterrer, atterrir, souterrain. Un mot de la famille peut aider à comprendre ou à écrire un autre
+  mot : si l'on sait que « terrasse » vient de « terre », on comprend un peu mieux « terrassier ».
+  Attention : la forme ne suffit pas, il faut aussi le sens. « Sol », « solide » et « solitaire » se ressemblent, mais
+  ne sont pas de la même famille. Le radical peut aussi légèrement changer : « fleur », « fleurir », « floral », « florissant ».
+  À l'école, on apprend à **organiser** son vocabulaire pour mieux le retenir et le réemployer. On peut ranger les mots
+  en familles, en **collections** (les mots du voyage, de la mer, du théâtre…) ou les noter dans un **portfolio lexical** :
+  un carnet ou un fichier où l'on garde les mots rencontrés, avec leur sens, une phrase d'exemple, des mots de la même
+  famille, un synonyme. L'adulte peut aider en proposant de relire ce carnet de temps en temps.
+methode:
+  etapes:
+    - "Repérer le radical : la partie commune à plusieurs mots (par exemple « dent » dans dentiste, denture, édenté)."
+    - "Vérifier le lien de sens : les mots parlent-ils de la même chose ?"
+    - "Classer : écrire le mot de base et les mots de la famille en les regroupant (préfixes, suffixes)."
+    - "Noter dans le carnet : le mot, son sens, une phrase, deux ou trois mots de la famille."
+  redaction: null
+exemples:
+  - enonce: "Trouver trois mots de la famille de « **dent** »."
+    solution: "Dentiste, dentaire, denture, édenté."
+    commentaire: "Le radical « dent » se retrouve dans tous ces mots, qui parlent des dents."
+  - enonce: "Parmi « fleur », « fleuriste », « fleuve », « effleurer », lesquels sont de la famille de « **fleur** » ?"
+    solution: "Fleuriste, et « effleurer » (qui vient de toucher à peine, comme on frôle une fleur). « Fleuve » n'en fait pas partie."
+    commentaire: "« Fleuve » ressemble au radical par la forme, mais il n'a aucun lien de sens avec les fleurs."
+  - enonce: "Classer dans une collection du voyage : « valise », « escale », « douane », « bagage », « trottoir »."
+    solution: "Valise, escale, douane, bagage. « Trottoir » est hors collection."
+    commentaire: "On peut ajouter à chaque mot une phrase d'exemple pour le mémoriser."
+contreExemples:
+  - enonce: "« « Mer » et « amer » sont de la même famille. »"
+    pourquoiFaux: "Les mots se ressemblent à l'écrit mais n'ont aucun lien de sens : « amer » désigne un gout désagréable et vient du latin amarus. La forme ne suffit pas, le sens compte aussi."
+  - enonce: "« « Chant » et « champ » sont de la même famille parce qu'ils se prononcent pareil. »"
+    pourquoiFaux: "Ils se prononcent de la même façon, mais ont un sens et une origine sans lien. Ce sont deux mots différents, non une famille."
+erreursFrequentes:
+  - erreur: "Mettre dans la même famille des mots qui se ressemblent seulement par l'orthographe."
+    cause: "L'élève juge sur la forme sans vérifier le sens."
+    commentAider: "Demander : « Est-ce que ces mots parlent de la même chose ? Peux-tu expliquer l'un avec l'autre ? »"
+  - erreur: "Oublier que le radical peut changer légèrement."
+    cause: "L'élève cherche le même enchainement exact de lettres."
+    commentAider: "Montrer des familles comme « fleur, floral, florissant » et expliquer que certains radicaux ont plusieurs formes."
+expliquer:
+  - "Dessiner un arbre généalogique du mot : la racine au centre, des branches pour les mots construits (préfixes, suffixes). L'élève voit que les mots sont « parents »."
+  - "Jouer à « chasse aux cousins » : à partir d'un mot, chacun cherche en deux minutes un maximum de mots de la même famille, puis on vérifie le sens ensemble."
+  - "Montrer un carnet de mots tenu par un lecteur : une ligne par mot, avec un exemple. L'élève voit l'intérêt de retrouver et de réutiliser ses mots."
+questions:
+  - question: "Quel est le radical commun à « montagne », « montagnard » et « montagneux » ?"
+    reponseAttendue: "« Montagne »."
+  - question: "« Lait » et « laitier » sont-ils de la même famille ? Et « laid » ?"
+    reponseAttendue: "« Lait » et « laitier » : oui, ils parlent de la même chose. « Laid » : non, il n'a aucun lien de sens."
+  - question: "Cite trois mots de la famille de « port » (porter)."
+    reponseAttendue: "Par exemple : transporter, portable, porteur, apporter. Plusieurs réponses possibles."
+  - question: "Pourquoi tenir un carnet de mots nouveaux ?"
+    reponseAttendue: "Pour les retrouver, les revoir, les comprendre et les réutiliser dans ses textes."
+vocabulaire:
+  - terme: "famille de mots"
+    definition: "Ensemble de mots construits à partir du même radical et qui ont un lien de sens."
+  - terme: "radical"
+    definition: "Partie commune aux mots d'une même famille, qui porte le sens principal."
+  - terme: "collection de mots"
+    definition: "Liste de mots rassemblés autour d'un même thème (la mer, le théâtre, les émotions…)."
+pourAllerPlusLoin: |
+  On peut chercher les familles avec un dictionnaire des mots de la même famille, ou construire une carte mentale. Ce
+  n'est pas exigé au niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

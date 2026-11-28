@@ -1,0 +1,96 @@
+id: francais/groupes-sujet-verbal-circonstanciel-5e
+titre: "Le groupe sujet, le groupe verbal et le groupe circonstanciel"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.groupe-sujet-groupe-verbal-groupe-circonstanciel
+prerequis: []
+voirAussi: [francais/fonctions-grammaticales-de-base-5e, francais/groupe-nominal-minimal-etendu-5e]
+dureeLecture: 5
+enBref: >
+  Une phrase se découpe en blocs : le groupe sujet (de qui ou de quoi on parle), le groupe verbal (ce qu'on en dit,
+  organisé autour du verbe) et, éventuellement, un ou plusieurs groupes circonstanciels (temps, lieu, manière…),
+  qui sont facultatifs et peuvent se déplacer. Cette structure sert de base à toute l'analyse de la phrase.
+programme:
+  attendus:
+    - "Découper une phrase en groupe sujet, groupe verbal et groupe circonstanciel."
+    - "Analyser les constituants de chaque groupe : le groupe sujet (nom ou pronom, avec ou sans expansion), le groupe verbal (verbe avec ses compléments), le groupe circonstanciel (groupe facultatif)."
+    - "Utiliser les manipulations : déplacer et supprimer le groupe circonstanciel, encadrer le sujet par « c'est… qui »."
+    - "Verbaliser son raisonnement pour justifier son découpage."
+  horsProgramme:
+    - "L'identification précise de chaque fonction du groupe verbal (COD, COI, attribut) : elle est traitée dans la fiche sur les fonctions grammaticales de base."
+    - "Les phrases complexes : on travaille ici sur des phrases simples."
+comprendre: |
+  Toute phrase simple verbale se découpe en deux blocs essentiels : le **groupe sujet** (GS) et le **groupe verbal** (GV).
+  On peut y ajouter un **groupe circonstanciel** (GC), qui est facultatif. On écrit : P = GS + GV (+ GC).
+  Le **groupe sujet** dit de qui ou de quoi on parle. Son noyau est un nom ou un pronom, parfois précisé par des mots qui
+  l'accompagnent : « **Le petit chat de ma voisine** dort. »
+  Le **groupe verbal** dit ce qu'on en dit. Il est organisé autour du verbe, avec ses compléments éventuels : « dort », « mange une pomme »,
+  « est contente ».
+  Le **groupe circonstanciel** apporte une circonstance : le moment, le lieu, la manière, la cause… On peut le **supprimer** sans
+  rendre la phrase incorrecte et le **déplacer** (« Hier soir, mon frère a cuisiné. » / « Mon frère a cuisiné hier soir. »). Il peut y en
+  avoir plusieurs, ou aucun.
+  Le plus sûr est de commencer par le **verbe conjugué**, puis de chercher le sujet (« c'est… qui »), puis ce qui peut être déplacé
+  ou supprimé.
+methode:
+  etapes:
+    - "Repérer le verbe conjugué."
+    - "Trouver le groupe sujet : l'encadrer par « c'est… qui » ou poser « qui est-ce qui ? » devant le verbe."
+    - "Chercher le groupe circonstanciel : ce qu'on peut supprimer et déplacer sans rendre la phrase incorrecte."
+    - "Le reste, autour du verbe, forme le groupe verbal : le verbe et ses compléments."
+    - "Justifier à voix haute : « Je supprime ce groupe, la phrase reste correcte : c'est un groupe circonstanciel. »"
+  redaction: "À l'oral : « Le verbe est « a cuisiné ». « C'est mon frère qui a cuisiné » : groupe sujet. « Hier soir » se déplace et se supprime : groupe circonstanciel. »"
+exemples:
+  - enonce: "Découper : « Les enfants **jouent**. »"
+    solution: "GS : « Les enfants » ; GV : « jouent »."
+  - enonce: "Découper : « Le petit chat de ma voisine dort sur le canapé. »"
+    solution: "GS : « Le petit chat de ma voisine » ; GV : « dort » ; GC : « sur le canapé »."
+    commentaire: "On peut déplacer le GC (« Sur le canapé, le petit chat de ma voisine dort ») et le supprimer (« Le petit chat de ma voisine dort. »)."
+  - enonce: "Découper : « Hier soir, mon frère a préparé un gâteau dans la cuisine. »"
+    solution: "GC : « Hier soir » ; GS : « mon frère » ; GV : « a préparé un gâteau » ; GC : « dans la cuisine »."
+    commentaire: "Deux groupes circonstanciels, un de temps et un de lieu. Le premier est placé en tête de phrase."
+  - enonce: "Découper : « Elle est contente. »"
+    solution: "GS : « Elle » ; GV : « est contente »."
+    commentaire: "Le groupe verbal peut contenir un verbe et un adjectif attribut : « contente » ne se déplace pas et ne se supprime pas."
+contreExemples:
+  - enonce: "(Affirmation fausse) Dans « Hier, Lila a mangé une pomme », « Hier » fait partie du groupe verbal."
+    pourquoiFaux: "« Hier » peut être supprimé et déplacé (« Lila a mangé une pomme hier ») : c'est un groupe circonstanciel, pas un constituant du groupe verbal."
+  - enonce: "(Affirmation fausse) Le groupe sujet est toujours le premier groupe de la phrase."
+    pourquoiFaux: "Un groupe circonstanciel peut être placé avant : dans « Dans la cuisine, Léa chante », le groupe sujet est « Léa », pas « Dans la cuisine »."
+erreursFrequentes:
+  - erreur: "Prendre le premier mot ou le premier groupe de la phrase pour le sujet."
+    cause: "Dans les phrases les plus simples, le sujet est effectivement en tête, et l'élève en fait une règle."
+    commentAider: "Faire encadrer par « c'est… qui » : « C'est dans la cuisine qui chante » ne marche pas, « C'est Léa qui chante » oui."
+  - erreur: "Inclure le groupe circonstanciel dans le groupe verbal."
+    cause: "Le groupe circonstanciel est souvent placé juste après le verbe."
+    commentAider: "Faire déplacer et supprimer : s'il se déplace sans changer le sens, c'est un groupe circonstanciel."
+  - erreur: "Chercher un groupe circonstanciel dans chaque phrase."
+    cause: "L'élève croit que les trois groupes sont obligatoires."
+    commentAider: "Rappeler que le groupe circonstanciel est facultatif : « Les enfants jouent. » est une phrase complète."
+expliquer:
+  - "Utiliser l'image d'une affiche : le groupe sujet est le titre (de quoi on parle), le groupe verbal l'information principale (ce qu'on en dit), et les groupes circonstanciels des étiquettes autocollantes qu'on peut décoller ou déplacer sans abimer l'affiche."
+  - "Faire jouer au jeu des découpages : écrire une phrase sur une bande de papier et la couper en blocs ; l'élève essaie de déplacer chaque bloc. Les blocs qui bougent librement sont des groupes circonstanciels."
+  - "Faire dire à voix haute le raisonnement, en suivant toujours le même ordre (verbe, sujet, circonstanciel). Verbaliser est attendu au niveau et aide à ne pas deviner."
+questions:
+  - question: "Quel est le groupe sujet dans « Demain, mes cousins arrivent par le train. » ? Comment le prouver ?"
+    reponseAttendue: "« Mes cousins » : on peut dire « c'est mes cousins qui arrivent »."
+  - question: "Quels sont les groupes circonstanciels dans « Ce matin, Inès lit un livre au parc. » ?"
+    reponseAttendue: "« Ce matin » (temps) et « au parc » (lieu) : on peut les déplacer et les supprimer."
+  - question: "Quel est le groupe verbal dans « La voisine arrose les fleurs » ?"
+    reponseAttendue: "« Arrose les fleurs » : le verbe et son complément."
+  - question: "Pourquoi peut-on supprimer « le soir » dans « Le soir, Tom range sa chambre » ?"
+    reponseAttendue: "C'est un groupe circonstanciel : il est facultatif et ajoute seulement une précision de temps."
+vocabulaire:
+  - terme: "groupe sujet"
+    definition: "Groupe de mots, organisé autour d'un nom ou d'un pronom, qui dit de qui ou de quoi on parle."
+  - terme: "groupe verbal"
+    definition: "Groupe de mots organisé autour du verbe, avec ses compléments éventuels."
+  - terme: "groupe circonstanciel"
+    definition: "Groupe de mots facultatif et déplaçable qui précise le temps, le lieu, la manière, la cause…"
+pourAllerPlusLoin: |
+  On peut remarquer que certains groupes de lieu ne sont pas déplaçables (« Il habite à Lyon ») : ils sont alors des compléments du
+  verbe et non des groupes circonstanciels. Cette finesse n'est pas à exiger : on reste sur les cas simples du niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

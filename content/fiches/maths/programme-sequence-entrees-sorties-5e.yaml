@@ -1,0 +1,105 @@
+id: maths/programme-sequence-entrees-sorties-5e
+titre: "Programmer par blocs : séquence d'instructions, entrées et sorties"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.pensee-informatique.instructions-sequence
+  - college-c4-2026.maths.5e.pensee-informatique.entrees-sorties
+  - college-c4-2026.maths.5e.pensee-informatique.analyser-modifier-programme
+prerequis: []
+voirAussi: [maths/programme-formules-expressions-5e, maths/boucle-inconditionnelle-5e]
+dureeLecture: 5
+enBref: >
+  Un programme est une suite d'instructions exécutées dans l'ordre. Il reçoit des entrées (des nombres donnés au
+  départ) et produit des sorties (ce qu'il affiche ou dessine). Changer l'ordre des instructions ou un paramètre
+  change le résultat : c'est ainsi qu'on analyse et modifie un programme.
+programme:
+  attendus:
+    - "Manipuler des instructions simples dans un langage de programmation par blocs et les enchainer dans l'ordre."
+    - "Identifier les entrées (données fournies au programme) et les sorties (résultat affiché ou produit)."
+    - "Analyser un programme simple donné, prévoir ce qu'il fait, et modifier ses paramètres pour obtenir un autre résultat."
+  horsProgramme:
+    - "Les tests (si… alors… sinon) et les boucles avec condition d'arrêt : ils ne sont pas demandés par ces items."
+    - "L'écriture de programmes en langage textuel : on reste dans un langage par blocs."
+comprendre: |
+  Un **programme** est une liste d'instructions que l'ordinateur exécute une par une, dans l'ordre, du haut vers le bas.
+  Dans un langage par blocs, chaque instruction est un bloc coloré que l'on emboite sous le précédent : « avancer
+  de 50 pas », « tourner de 90 degrés », « demander un nombre », « dire un résultat ».
+  L'ordre est essentiel : ajouter 2 puis multiplier par 3 ne donne pas le même résultat que multiplier par 3
+  puis ajouter 2. On appelle ce déroulé une **séquence**.
+  Un programme a souvent des **entrées** et des **sorties**. Une entrée est une donnée que l'on fournit au programme :
+  un nombre tapé par l'utilisateur après un bloc « demander », la valeur d'un paramètre comme « avancer de 50 ».
+  Une sortie est ce que le programme produit : un résultat affiché ou un dessin.
+  Un programme de calcul simple : demander un nombre ; le multiplier par 3 ; ajouter 2 ; dire le résultat. Si
+  l'entrée est 4, la sortie est $4 \times 3 + 2 = 14$.
+  Pour **analyser** un programme, on le fait tourner à la main sur un exemple, ligne par ligne. Pour le **modifier**,
+  on change un paramètre (le 3 devient 5, le 90 devient 60) ou l'ordre de deux blocs, puis on vérifie ce qui change.
+methode:
+  etapes:
+    - "Lire le programme du haut vers le bas, bloc par bloc, sans sauter d'instruction."
+    - "Repérer les entrées (ce qu'on donne au programme) et les sorties (ce qui est affiché ou dessiné)."
+    - "Choisir un exemple d'entrée et exécuter le programme à la main, en notant le résultat de chaque bloc."
+    - "Pour modifier : changer un paramètre ou l'ordre d'un bloc, puis recommencer l'exécution à la main pour contrôler le nouveau résultat."
+  redaction: "Sur la copie : « Entrée : 4. Instruction 1 : $4 \\times 3 = 12$. Instruction 2 : $12 + 2 = 14$. Sortie : 14. »"
+exemples:
+  - enonce: "Un programme par blocs : (1) demander un nombre ; (2) multiplier ce nombre par 3 ; (3) ajouter 2 ; (4) dire le résultat. Quelles sont l'entrée et la sortie ? Quel résultat si l'on donne 4 ?"
+    solution: "L'entrée est le nombre demandé ; la sortie est le résultat dit à la fin. Pour 4 : $4 \\times 3 = 12$, puis $12 + 2 = 14$. Le programme dit 14."
+    commentaire: "On exécute à la main : on note la valeur après chaque instruction."
+  - enonce: "On inverse les deux instructions de calcul : (1) demander un nombre ; (2) ajouter 2 ; (3) multiplier par 3 ; (4) dire le résultat. Que dit le programme pour 4 ?"
+    solution: "$4 + 2 = 6$, puis $6 \\times 3 = 18$. Le programme dit 18, au lieu de 14."
+    commentaire: "L'ordre des instructions change le résultat."
+  - enonce: "Un programme dessine un chemin : avancer de 50 pas, tourner de 90 degrés, avancer de 50 pas. On change « 90 » en « 60 ». Que change-t-on ?"
+    solution: "Le chemin garde deux segments de 50 pas, mais l'angle entre eux change : le deuxième segment part dans une autre direction. Seul le paramètre a changé, pas la séquence."
+    commentaire: "Modifier un paramètre est la manière la plus simple de modifier un programme."
+  - enonce: "Dans le programme de calcul du premier exemple, on remplace « multiplier par 3 » par « multiplier par 5 ». Quelle sortie pour l'entrée 4 ?"
+    solution: "$4 \\times 5 = 20$, puis $20 + 2 = 22$. La sortie est 22."
+    commentaire: "Seul le paramètre 3 a été remplacé : on refait le calcul à la main pour vérifier."
+contreExemples:
+  - enonce: "Dans le programme « demander un nombre ; multiplier par 3 ; ajouter 2 », on peut intervertir les deux dernières instructions sans changer le résultat. (faux)"
+    pourquoiFaux: "Avec l'entrée 4 : dans l'ordre d'origine, $4 \\times 3 + 2 = 14$ ; avec l'ordre inversé, $(4 + 2) \\times 3 = 18$. Les deux résultats diffèrent."
+  - enonce: "L'entrée d'un programme est le résultat qu'il affiche à la fin. (faux)"
+    pourquoiFaux: "Ce que le programme affiche est la sortie. L'entrée est la donnée fournie au départ (par exemple le nombre demandé)."
+erreursFrequentes:
+  - erreur: "Exécuter les instructions dans le désordre, ou en sauter une."
+    cause: "L'élève lit le programme « en gros », sans suivre l'ordre."
+    commentAider: "Faire écrire sur une feuille la valeur obtenue après chaque bloc, ou barrer chaque instruction une fois exécutée."
+  - erreur: "Confondre entrée et sortie, ou penser que le programme « devine » les valeurs."
+    cause: "L'élève ne voit pas que le programme a besoin d'une donnée de départ pour travailler."
+    commentAider: "Demander : « Qu'est-ce qu'on donne au programme au début ? Qu'est-ce qu'il nous rend à la fin ? » Faire dessiner une boite avec une flèche qui entre et une flèche qui sort."
+  - erreur: "En modifiant un paramètre, changer sans le vouloir autre chose (par exemple l'ordre des blocs)."
+    cause: "Les blocs se déplacent facilement à l'écran."
+    commentAider: "Modifier une seule chose à la fois, puis refaire l'exécution à la main pour savoir ce qui a changé."
+expliquer:
+  - "Comparer à une recette : les étapes se font dans l'ordre (casser les œufs avant de les battre), les ingrédients de départ sont les entrées, le plat final est la sortie. Changer l'ordre ou une quantité change le résultat."
+  - "Jouer le robot : l'adulte lit à voix haute « avancer de 3 pas, tourner à droite, avancer de 2 pas » et l'élève exécute les instructions dans la pièce, sans improviser. Il constate que l'ordre compte."
+  - "Faire écrire sur papier les blocs d'un programme de calcul, puis tester avec 2 ou 3 entrées différentes avant de passer à l'ordinateur."
+questions:
+  - question: "Dans un programme « demander un nombre ; ajouter 5 ; dire le résultat », quelle est l'entrée ? la sortie ?"
+    reponseAttendue: "L'entrée est le nombre demandé ; la sortie est le résultat dit à la fin."
+  - question: "Que dit ce programme pour l'entrée 7 ?"
+    reponseAttendue: "$7 + 5 = 12$ : il dit 12."
+  - question: "Pour « demander un nombre ; multiplier par 2 ; ajouter 1 », quel résultat avec 5 ? Et si on échange les deux dernières instructions ?"
+    reponseAttendue: "Dans l'ordre d'origine : $5 \\times 2 + 1 = 11$. Avec l'ordre échangé : $(5 + 1) \\times 2 = 12$."
+  - question: "Comment modifier le programme « avancer de 50 pas » pour avancer deux fois plus loin ?"
+    reponseAttendue: "Remplacer le paramètre 50 par 100."
+vocabulaire:
+  - terme: "instruction"
+    definition: "Un ordre simple donné à l'ordinateur, représenté par un bloc (avancer, tourner, dire, demander…)."
+  - terme: "séquence"
+    definition: "Une suite d'instructions exécutées l'une après l'autre dans l'ordre."
+  - terme: "entrée"
+    definition: "Une donnée fournie au programme au départ."
+  - terme: "sortie"
+    definition: "Le résultat que le programme produit (affichage, dessin)."
+  - terme: "paramètre"
+    definition: "Un nombre que l'on peut modifier dans un bloc (le 50 de « avancer de 50 pas »)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Règle des rattachements vérifiée item par item : instructions-sequence (comprendre, méthode, exemples 1-3), entrees-sorties (attendus, comprendre, exemple 1, questions 1-2) et analyser-modifier-programme (attendu 3, méthode étape 4, exemples 3 et 4 : modification de paramètres, questions 3-4) sont tous traités dans le cœur de la fiche, pas seulement en pourAllerPlusLoin."
+      - "Calculs recalculés (14, 18, 22, 12, 11) : exacts. horsProgramme (tests, boucles conditionnelles, langage textuel) non exigé par les items rattachés."
+      - "Mineur : les paramètres d'un bloc sont cités à la fois comme exemples d'entrées (comprendre) et comme paramètres à modifier ; la distinction pourrait être précisée, sans erreur factuelle."
+  majLe: 2026-11-28

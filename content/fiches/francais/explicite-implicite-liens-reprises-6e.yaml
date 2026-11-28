@@ -1,0 +1,88 @@
+id: francais/explicite-implicite-liens-reprises-6e
+titre: "Repérer l'explicite et l'implicite, les liens logiques et les reprises nominales"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.lecture.comprendre-explicite-implicite
+prerequis: []
+voirAussi: [francais/comprendre-sens-global-inferences-6e, francais/coherence-textuelle-6e]
+dureeLecture: 5
+enBref: >
+  Une information explicite est écrite noir sur blanc ; une information implicite se déduit des indices.
+  Les liens logiques (parce que, mais, donc…) montrent comment les idées s'enchaînent, et les reprises
+  nominales (Tom, puis « le garçon ») permettent de suivre un même personnage ou un même objet.
+programme:
+  attendus:
+    - "Repérer les informations explicites d'un texte et celles qui sont implicites."
+    - "Repérer les liens logiques (cause, conséquence, opposition, temps…) et comprendre ce qu'ils indiquent."
+    - "Repérer les reprises nominales, c'est-à-dire les différents noms ou groupes nominaux qui désignent le même personnage ou la même chose."
+  horsProgramme:
+    - "Le classement détaillé des connecteurs et des types de reprises (pronominales, lexicales, etc.) : on repère et on comprend leur rôle, sans nomenclature complète."
+comprendre: |
+  Une information est **explicite** quand le texte l'écrit : « Tom était en retard. » Elle est **implicite** quand le lecteur la déduit :
+  si Tom « arriva essoufflé », on comprend qu'il a couru, sans que ce soit écrit.
+  Pour savoir si une information est explicite, on peut se demander : « Puis-je la montrer du doigt dans le texte ? » Si oui, elle est
+  explicite. Sinon, il faut s'appuyer sur un indice.
+  Les **liens logiques** sont de petits mots ou groupes de mots qui relient deux idées : *parce que* (cause), *donc* (conséquence), *mais* et
+  *pourtant* (opposition), *puis* et *ensuite* (ordre dans le temps). Ils disent comment comprendre le lien entre deux phrases. « Tom était en retard.
+  Pourtant, il avait couru » : *pourtant* signale que le retard est surprenant.
+  Les **reprises nominales** sont des noms ou des groupes nominaux qui désignent à nouveau quelqu'un ou quelque chose déjà nommé :
+  « Tom… l'écolier… le garçon ». Elles évitent les répétitions et donnent des informations. Pour comprendre un texte, il faut savoir que ces
+  mots désignent la même personne, comme le font aussi les pronoms (il, elle).
+methode:
+  etapes:
+    - "Lire la question et repérer ce qu'elle demande : une information écrite dans le texte (explicite) ou à déduire (implicite) ?"
+    - "Pour l'explicite, retrouver la phrase dans le texte et la recopier ou la reformuler fidèlement."
+    - "Pour l'implicite, chercher l'indice (mot, action, description) et dire ce qu'il permet de comprendre."
+    - "Pour les liens logiques, entourer le petit mot qui relie les phrases et dire s'il marque la cause, la conséquence, l'opposition ou le temps."
+    - "Pour les reprises, souligner toutes les façons de nommer un même personnage et vérifier qu'on sait qui est désigné à chaque fois."
+  redaction: null
+exemples:
+  - enonce: "« Tom était en retard. Pourtant, il avait couru. L'écolier arriva essoufflé devant la porte fermée. » Une information explicite ?"
+    solution: "Tom était en retard ; il avait couru ; la porte était fermée. Ces informations sont écrites dans le texte."
+  - enonce: "Dans le même texte, une information implicite ?"
+    solution: "Tom est très fatigué, il a couru vite et longtemps : le texte dit seulement qu'il « arriva essoufflé », et on le déduit."
+    commentaire: "On peut aussi déduire qu'il craint d'être puni : cette inférence est plus fragile, car aucun indice ne l'affirme."
+  - enonce: "Dans le même texte, que marque le mot « Pourtant » ?"
+    solution: "Une opposition : on s'attendrait à ce que Tom ne soit pas en retard puisqu'il a couru, mais il l'est quand même."
+  - enonce: "Quels mots désignent Tom dans le texte ?"
+    solution: "Tom, il (pronom), l'écolier. Le mot « écolier » est une reprise nominale ; on apprend aussi que Tom va à l'école."
+contreExemples:
+  - enonce: "« Pourtant » dans « Tom était en retard. Pourtant, il avait couru. » exprime la cause."
+    pourquoiFaux: "« Pourtant » marque l'opposition. Pour exprimer la cause, on utiliserait « parce que » : « Tom était en retard parce qu'il avait perdu ses clés. »"
+  - enonce: "Dans « Tom arriva essoufflé », écrire que « le texte dit que Tom a couru »."
+    pourquoiFaux: "Le texte dit seulement qu'il est essoufflé. Que Tom ait couru est une déduction, donc une information implicite."
+erreursFrequentes:
+  - erreur: "Croire que « implicite » veut dire « inventé » et répondre n'importe quoi."
+    cause: "L'élève confond deviner et déduire : il oublie qu'une déduction repose sur un indice."
+    commentAider: "Toujours demander l'indice : « Qu'est-ce qui, dans le texte, te fait penser cela ? »"
+  - erreur: "Ne pas voir que deux noms différents désignent le même personnage, et croire qu'il y a deux personnages."
+    cause: "Les reprises nominales (« l'écolier », « le garçon ») changent le mot, et l'élève s'attend à un nouveau nom propre."
+    commentAider: "Faire entourer d'une même couleur tout ce qui désigne un même personnage dans le texte."
+expliquer:
+  - "Utiliser l'image de l'iceberg : l'explicite est la partie visible, ce qui est écrit ; l'implicite est la partie sous l'eau, que l'on peut reconstituer à partir de ce qui dépasse. Le lecteur n'a pas le droit d'inventer de l'iceberg sans indice."
+  - "Comparer les liens logiques à des panneaux routiers entre deux phrases : « mais » annonce un virage, « donc » une conséquence, « puis » la suite. Les lire aide à ne pas se tromper de direction."
+  - "Faire un jeu de surnoms : un élève surnommé « le champion », « le grand frère », « l'aîné » reste la même personne. Les reprises nominales fonctionnent comme des surnoms."
+questions:
+  - question: "Cette information est-elle écrite dans le texte, ou faut-il la déduire ?"
+    reponseAttendue: "Explicite si on peut la montrer du doigt dans une phrase ; implicite si elle vient d'un indice (action, description, ton)."
+  - question: "Quel petit mot relie ces deux phrases, et que montre-t-il : la cause, la conséquence, l'opposition ou le temps ?"
+    reponseAttendue: "Par exemple « parce que » : cause ; « donc » : conséquence ; « mais » ou « pourtant » : opposition ; « puis » ou « ensuite » : temps."
+  - question: "Qui est désigné par « le garçon » dans ce passage ?"
+    reponseAttendue: "Le personnage déjà nommé plus haut, par exemple Tom ; on le retrouve en reliant le groupe nominal au personnage déjà présenté."
+  - question: "Quel indice du texte te fait penser que le personnage est inquiet ?"
+    reponseAttendue: "Un mot, une action ou une description précise recopiée, avec une phrase qui explique pourquoi elle montre l'inquiétude."
+vocabulaire:
+  - terme: "explicite"
+    definition: "Dit clairement dans le texte."
+  - terme: "implicite"
+    definition: "Non dit, mais que l'on comprend grâce aux indices du texte."
+  - terme: "lien logique"
+    definition: "Mot ou groupe de mots qui relie deux idées en marquant la cause, la conséquence, l'opposition, le temps, etc."
+  - terme: "reprise nominale"
+    definition: "Nom ou groupe nominal qui désigne de nouveau une personne ou une chose déjà nommée dans le texte."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

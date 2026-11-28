@@ -1,0 +1,96 @@
+id: francais/discours-direct-indirect-5e
+titre: "Les paroles rapportées : discours direct et discours indirect"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.identifier-paroles-rapportees-direct-indirect
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.inserer-paroles-discours-direct
+prerequis: [francais/ponctuation-constituants-phrase-5e]
+voirAussi: [francais/grammaire-ecrit-oral-5e, francais/relations-entre-propositions-5e]
+dureeLecture: 5
+enBref: >
+  Au discours direct, les paroles sont rapportées telles quelles, entre guillemets ou après un tiret, avec un verbe
+  comme « dire » ou « demander » et une ponctuation précise. Au discours indirect, elles sont intégrées dans la phrase
+  du narrateur par un mot subordonnant (« que », « si ») et sans guillemets.
+programme:
+  attendus:
+    - "Identifier si des paroles sont rapportées au discours direct ou au discours indirect."
+    - "Repérer les marques du discours direct : deux-points, guillemets ou tirets, majuscule, verbe introducteur, incise."
+    - "Repérer les marques du discours indirect : verbe introducteur, mot subordonnant (que, si…), changements de pronoms et de temps."
+    - "Insérer des paroles au discours direct dans un récit, avec la ponctuation et la typographie adaptées."
+  horsProgramme:
+    - "La transformation systématique du discours direct en discours indirect, avec concordance des temps et changements d'indications de temps et de lieu : cette fiche se limite à l'identification et à l'insertion du discours direct."
+    - "Le discours indirect libre et le discours narrativisé : à ne pas exiger."
+comprendre: |
+  Rapporter des paroles, c'est dire ce que quelqu'un a dit. On peut le faire de deux façons.
+  Au **discours direct**, on reproduit les paroles exactement, comme dans une bulle de bande dessinée. On les signale par des
+  **guillemets** ou, dans un dialogue, par un **tiret** en début de ligne. Un **verbe introducteur** (dire, demander, répondre, crier…)
+  les annonce, avec un **deux-points**, ou les suit dans une **incise** (« dit-elle »). Les paroles commencent par une majuscule : « Léa dit : « J'ai faim. » »
+  Au **discours indirect**, le narrateur raconte ce qui a été dit, sans guillemets. Les paroles deviennent une proposition
+  subordonnée introduite par « que » (« Léa dit qu'elle a faim ») ou par « si » (« Elle demande s'il vient »).
+  On y observe des changements : « j'ai » devient « elle a », parfois le temps des verbes change aussi.
+  Pour **insérer** du discours direct dans un récit, on choisit un verbe introducteur précis, on ouvre les guillemets, on écrit la phrase avec sa
+  ponctuation, puis on ferme les guillemets. Dans un dialogue, on passe à la ligne à chaque changement de parole.
+methode:
+  etapes:
+    - "Chercher un verbe qui annonce des paroles (dire, demander, répondre, crier, murmurer…)."
+    - "Chercher les marques : guillemets, tirets, deux-points, majuscule (discours direct) ou « que », « si » sans guillemets (discours indirect)."
+    - "Pour insérer des paroles au discours direct : écrire le verbe introducteur, un deux-points, ouvrir les guillemets, écrire la phrase avec sa ponctuation et sa majuscule, fermer les guillemets."
+    - "Dans un dialogue, aller à la ligne et commencer par un tiret à chaque changement de locuteur."
+    - "Si le verbe introducteur est placé après les paroles, l'écrire dans une incise : la phrase de paroles garde sa ponctuation (« Où vas-tu ? demande Inès. »)."
+  redaction: "À l'oral : « Les paroles sont entre guillemets, avec une majuscule et un deux-points : c'est du discours direct. »"
+exemples:
+  - enonce: "Discours direct ou indirect : « Léa dit : « J'ai faim. » »"
+    solution: "Discours direct : deux-points, guillemets, majuscule, paroles reproduites telles quelles."
+  - enonce: "Discours direct ou indirect : « Léa dit qu'elle a faim. »"
+    solution: "Discours indirect : « que » introduit la proposition, sans guillemets, et « j'ai » est devenu « elle a »."
+  - enonce: "Insérer au discours direct la parole « J'ai gagné ! » : « Tom rentre et lance à sa mère… »"
+    solution: "Tom rentre et lance à sa mère : « J'ai gagné ! »"
+    commentaire: "Deux-points après le verbe introducteur, guillemets, majuscule, ponctuation de la parole (ici un point d'exclamation) à l'intérieur."
+  - enonce: "Mettre en dialogue : Inès demande à Tom où il va ; Tom répond qu'il va au parc."
+    solution: "« Où vas-tu ? demande Inès.\n« Au parc, répond Tom. »"
+    commentaire: "Chaque réplique est à la ligne. On peut utiliser des guillemets pour chaque réplique, ou un tiret au début de chaque réplique sans guillemets."
+contreExemples:
+  - enonce: "(Phrase fausse) « Léa dit : j'ai faim. »"
+    pourquoiFaux: "Les paroles ne sont pas signalées par des guillemets, et il manque la majuscule : « Léa dit : « J'ai faim. » »"
+  - enonce: "(Phrase fausse) « Léa dit que « j'ai faim ». »"
+    pourquoiFaux: "La phrase mélange les deux discours. Avec « que », on écrit au discours indirect : « Léa dit qu'elle a faim. » Sinon on garde les guillemets et un deux-points."
+erreursFrequentes:
+  - erreur: "Oublier les guillemets ou le deux-points au discours direct."
+    cause: "À l'oral, la parole rapportée n'a pas de marques visibles : l'élève oublie qu'il faut les écrire."
+    commentAider: "Faire entourer d'un crayon les paroles, puis ajouter les signes dans l'ordre : deux-points, guillemets, majuscule, ponctuation, guillemets fermants."
+  - erreur: "Mettre une majuscule au verbe de l'incise (« Où vas-tu ? Demande Inès. »)."
+    cause: "L'élève croit qu'après un point d'interrogation, il faut une majuscule."
+    commentAider: "Expliquer que l'incise est dans la même phrase que la parole : le verbe reste en minuscule."
+  - erreur: "Garder « je » ou « nous » en passant au discours indirect (« Léa dit que j'ai faim »)."
+    cause: "L'élève recopie les paroles sans changer le point de vue."
+    commentAider: "Demander : « Qui parle de qui ? » et remplacer le pronom en conséquence."
+expliquer:
+  - "Comparer avec une bande dessinée : les bulles sont du discours direct (on voit les mots exacts), la phrase du narrateur sous l'image est du discours indirect (on résume ce qui a été dit). L'élève relie les guillemets aux bulles."
+  - "Faire lire un dialogue à voix haute à deux voix, en faisant dire les répliques mais pas le verbe introducteur. L'élève sent où commence et finit chaque parole."
+  - "Faire un entrainement d'insertion : écrire une courte scène en choisissant des verbes introducteurs variés (murmurer, répondre, s'écrier…) plutôt que toujours « dit »."
+questions:
+  - question: "Donne les marques du discours direct dans « Marie répond : « Je viens demain. » »"
+    reponseAttendue: "Le verbe introducteur « répond », le deux-points, les guillemets, la majuscule à « Je »."
+  - question: "Transforme au discours direct : « Paul demande si tu viens. » (la personne interrogée est « tu »)"
+    reponseAttendue: "Paul demande : « Viens-tu ? » ou « Est-ce que tu viens ? » : on retrouve la question posée."
+  - question: "Pourquoi n'y a-t-il pas de majuscule à « demande » dans « Où vas-tu ? demande Inès. » ?"
+    reponseAttendue: "L'incise est dans la même phrase que la parole : on ne commence pas une nouvelle phrase."
+  - question: "Quel verbe introducteur peut-on choisir à la place de « dire » pour un cri de joie ?"
+    reponseAttendue: "Par exemple « s'écrier », « crier », « lancer »."
+vocabulaire:
+  - terme: "discours direct"
+    definition: "Façon de rapporter des paroles telles qu'elles ont été dites, entre guillemets ou après un tiret."
+  - terme: "discours indirect"
+    definition: "Façon de rapporter des paroles dans la phrase du narrateur, sans guillemets, par une proposition subordonnée."
+  - terme: "verbe introducteur"
+    definition: "Verbe qui annonce des paroles : dire, demander, répondre, crier…"
+  - terme: "incise"
+    definition: "Petite proposition insérée dans ou après les paroles, comme « dit-elle » ou « répond Tom »."
+pourAllerPlusLoin: |
+  On peut observer que le passage du discours direct au discours indirect change parfois les mots de temps et de lieu (« demain » devient « le
+  lendemain », « ici » devient « là »). Ce travail est plus avancé et n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

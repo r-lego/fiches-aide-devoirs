@@ -1,0 +1,94 @@
+id: maths/graphique-cartesien-points-5e
+titre: "Graphique cartésien : placer des points et lire une courbe ou un nuage de points"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.points-tableau-de-valeurs
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.graphique-cartesien
+prerequis: [maths/en-fonction-de-tableau-valeurs-5e, maths/reperage-droite-plan-5e]
+voirAussi: [maths/proportionnalite-tableau-graphique-5e, maths/statistiques-recueillir-representer-5e]
+dureeLecture: 5
+enBref: >
+  Un graphique cartésien place des points dans un repère : l'abscisse (axe horizontal) puis l'ordonnée (axe vertical).
+  À partir d'un tableau de valeurs, on place un point par colonne. Pour lire un graphique, on regarde les axes, on lit
+  des valeurs, puis on dit ce qui augmente, diminue ou reste constant.
+programme:
+  attendus:
+    - "Placer dans un repère orthogonal donné les points correspondant à un tableau de valeurs."
+    - "Lire et interpréter un graphique cartésien donné par une courbe ou un nuage de points : lire des coordonnées, une valeur, repérer un maximum, une évolution."
+  horsProgramme:
+    - "Les repères non orthogonaux ou l'étude de courbes de fonctions données par une formule : niveaux suivants."
+    - "Tracer soi-même un repère complet à partir d'un énoncé libre : à ce niveau, le repère est donné ou facile à construire."
+comprendre: |
+  Pour représenter un tableau de valeurs, on utilise un **repère orthogonal** : deux axes perpendiculaires, l'un
+  horizontal (l'axe des abscisses), l'autre vertical (l'axe des ordonnées). Chaque colonne du tableau donne un point :
+  la valeur de la première ligne est l'**abscisse**, celle de la seconde l'**ordonnée**. On écrit un point
+  $(\text{abscisse} \;;\; \text{ordonnée})$ et on le place en avançant horizontalement puis en montant verticalement.
+  Exemple : avec le tableau « heure : 8, 10, 12, 14, 16 ; température : 12, 15, 19, 21, 18 », on place les points
+  (8 ; 12), (10 ; 15), (12 ; 19), (14 ; 21) et (16 ; 18).
+  Pour **lire** un graphique, on procède par étapes : lire le titre, les axes et leurs unités ; choisir un point ou
+  une valeur ; lire son abscisse puis son ordonnée avec les graduations ; enfin dire ce que ces nombres signifient.
+  Ensuite on interprète : à quel moment la valeur est maximale, sur quel intervalle elle augmente ou diminue.
+  Quand la grandeur peut prendre toutes les valeurs (la température), on peut relier les points par une courbe ;
+  quand elle ne prend que des valeurs isolées (le nombre d'élèves), on garde un nuage de points.
+methode:
+  etapes:
+    - "Lire (ou construire) le repère : axes nommés, unités, graduations régulières."
+    - "Pour placer un point : partir de l'origine, avancer sur l'axe horizontal de l'abscisse, puis monter de l'ordonnée ; marquer une croix."
+    - "Pour lire un point : descendre sur l'axe horizontal pour lire l'abscisse, aller sur l'axe vertical pour lire l'ordonnée."
+    - "Interpréter : traduire les nombres lus par une phrase dans le contexte (« à 14 h, il fait 21 °C »)."
+  redaction: "Sur la copie : « Le point A a pour coordonnées (14 ; 21) : à 14 h, la température est de 21 °C. »"
+exemples:
+  - enonce: "Placer dans un repère les points du tableau : heure (h) : 8 ; 10 ; 12 — température (°C) : 12 ; 15 ; 19."
+    solution: "Les points sont A(8 ; 12), B(10 ; 15) et C(12 ; 19). Pour A : on avance jusqu'à 8 sur l'axe horizontal et on monte jusqu'à 12."
+    commentaire: "Le nombre de la première ligne se lit toujours sur l'axe horizontal."
+  - enonce: "Sur le graphique de la température d'une serre (points (8 ; 12), (10 ; 15), (12 ; 19), (14 ; 21), (16 ; 18)), quelle est la température à 12 h ? À quel moment la température est-elle maximale ?"
+    solution: "À 12 h, la température est de 19 °C. Elle est maximale à 14 h, avec 21 °C."
+    commentaire: "On lit l'ordonnée du point d'abscisse 12, puis le point le plus haut."
+  - enonce: "Avec le même graphique, décrire l'évolution entre 8 h et 16 h."
+    solution: "La température augmente de 8 h à 14 h (de 12 °C à 21 °C), puis elle diminue entre 14 h et 16 h (de 21 °C à 18 °C)."
+    commentaire: "On décrit l'évolution par intervalles, en citant les valeurs."
+contreExemples:
+  - enonce: "Les points (2 ; 5) et (5 ; 2) sont au même endroit sur le graphique. (faux)"
+    pourquoiFaux: "Le premier nombre est l'abscisse, le second l'ordonnée : (2 ; 5) est à 2 vers la droite et 5 vers le haut, (5 ; 2) à 5 vers la droite et 2 vers le haut. Ce sont deux points différents."
+  - enonce: "Sur un graphique du nombre d'élèves par classe (classe A, B, C), on peut lire le nombre d'élèves « entre A et B » en lisant sur la ligne qui relie les points. (faux)"
+    pourquoiFaux: "Entre deux classes, il n'y a pas de valeur intermédiaire : ce sont des catégories isolées. Relier les points ne donne aucune information en plus."
+erreursFrequentes:
+  - erreur: "Inverser abscisse et ordonnée."
+    cause: "L'élève lit les nombres dans l'ordre du tableau (en colonne) ou ne retient pas l'ordre « horizontal puis vertical »."
+    commentAider: "Rappeler la phrase « on avance, puis on monte ». Faire placer des points simples comme (3 ; 1) et (1 ; 3) pour voir la différence."
+  - erreur: "Mal lire une graduation, par exemple lire 3 au lieu de 6 quand l'axe est gradué de 2 en 2."
+    cause: "L'élève compte les traits au lieu de lire la valeur de chaque graduation."
+    commentAider: "Faire écrire la valeur de deux graduations consécutives pour retrouver le pas, puis recommencer la lecture."
+expliquer:
+  - "Faire un jeu de bataille navale : on repère une case avec une lettre puis un chiffre. De même, un point se repère avec deux nombres dans un ordre précis, ce qui oblige à fixer la convention « horizontal d'abord »."
+  - "Comparer avec un plan de ville : « rue x, numéro y » ne désigne pas la même adresse si on inverse. Le repère est un plan quadrillé où chaque point a son adresse."
+  - "Pour interpréter un graphique, demander à l'élève de raconter la journée : « Que se passe-t-il au début ? Au milieu ? À la fin ? » Les mots monte, descend, reste stable apparaissent naturellement."
+questions:
+  - question: "Où place-t-on le point (3 ; 4) ? Où place-t-on (4 ; 3) ?"
+    reponseAttendue: "(3 ; 4) : 3 vers la droite, 4 vers le haut. (4 ; 3) : 4 vers la droite, 3 vers le haut. Ce sont deux points différents."
+  - question: "Dans le graphique de la serre, quelle est la température à 10 h ?"
+    reponseAttendue: "15 °C."
+  - question: "Entre 14 h et 16 h, la température augmente-t-elle ou diminue-t-elle ?"
+    reponseAttendue: "Elle diminue, de 21 °C à 18 °C."
+  - question: "Comment lire les coordonnées d'un point sur un graphique ?"
+    reponseAttendue: "On lit l'abscisse sur l'axe horizontal, puis l'ordonnée sur l'axe vertical, et on écrit (abscisse ; ordonnée)."
+vocabulaire:
+  - terme: "repère orthogonal"
+    definition: "Deux axes perpendiculaires, gradués, qui servent à placer des points."
+  - terme: "abscisse"
+    definition: "Le premier nombre d'un point : sa position sur l'axe horizontal."
+  - terme: "ordonnée"
+    definition: "Le second nombre d'un point : sa position sur l'axe vertical."
+  - terme: "coordonnées"
+    definition: "Le couple (abscisse ; ordonnée) qui repère un point."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (placer des points d'un tableau de valeurs ; lire et interpréter un graphique par courbe ou nuage de points) sont couverts dans le cœur de la fiche."
+      - "Exemples, contre-exemples et questions vérifiés : cohérents (coordonnées, évolution de la température)."
+      - "Mineur : l'étape 1 de la méthode dit « lire (ou construire) le repère » alors que horsProgramme précise que le repère est donné ou facile à construire : compatible."
+  majLe: 2026-11-28

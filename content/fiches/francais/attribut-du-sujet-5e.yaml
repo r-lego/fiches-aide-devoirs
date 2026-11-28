@@ -1,0 +1,96 @@
+id: francais/attribut-du-sujet-5e
+titre: "L'attribut du sujet, les verbes attributifs et l'accord de l'attribut"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.attribut-du-sujet-caracteristiques
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.chaines-d-accord-attribut-du-sujet
+prerequis: [francais/fonctions-grammaticales-de-base-5e]
+voirAussi: [francais/chaines-accord-groupe-nominal-5e, francais/accord-participe-passe-5e]
+dureeLecture: 5
+enBref: >
+  L'attribut du sujet dit comment est le sujet ou ce qu'il est. Il se construit avec un verbe attributif (être, devenir,
+  paraitre, sembler, rester…), il ne se supprime ni ne se déplace, et lorsqu'il varie en genre et en nombre il
+  s'accorde avec le sujet : « Les élèves sont contents ».
+programme:
+  attendus:
+    - "Reconnaitre un verbe attributif (être, devenir, paraitre, sembler, rester, demeurer…) et repérer l'emploi occasionnellement attributif de certains verbes (« elle est tombée malade »)."
+    - "Identifier l'attribut du sujet et expliquer ses caractéristiques : il qualifie le sujet, ne se déplace pas, ne se supprime pas, se remplace par « le »."
+    - "Savoir que l'attribut peut être un adjectif, un nom ou un groupe nominal, ou un pronom."
+    - "Accorder l'attribut avec le sujet en genre et en nombre, en justifiant le raisonnement (chaine d'accord)."
+  horsProgramme:
+    - "L'attribut du complément d'objet direct (« Je trouve cette histoire drôle ») : à ne pas exiger."
+    - "Les accords particuliers avec un sujet collectif ou avec des sujets de personnes différentes : on reste sur les cas simples."
+comprendre: |
+  Dans « Les élèves sont contents », le mot « contents » ne dit pas ce que les élèves font : il dit **comment ils sont**. Il
+  s'agit d'un **attribut du sujet**. Il est relié au sujet par un **verbe attributif**.
+  Le verbe attributif le plus courant est **être**. D'autres s'emploient comme lui : devenir, paraitre (ou paraître), sembler, rester,
+  demeurer. Certains verbes sont attributifs seulement dans certaines phrases, on dit qu'ils ont un emploi occasionnellement
+  attributif : « Elle est tombée **malade**. » Pour le savoir, on essaie de remplacer le verbe par « être » : si le sens reste proche,
+  le groupe est un attribut.
+  L'attribut ne peut ni être supprimé, ni être déplacé sans changer la phrase. On peut le remplacer par « le » : « Elle est contente » →
+  « Elle **l'**est ». C'est ce qui le distingue d'un COD.
+  Il peut être un adjectif, un nom ou un groupe nominal (« Mon frère est devenu cuisinier »).
+  Quand il varie, il **s'accorde avec le sujet**, en genre et en nombre : le sujet « commande » l'attribut, même si d'autres mots sont placés entre
+  eux. Si le sujet comprend un nom masculin et un nom féminin, l'attribut se met au masculin pluriel.
+methode:
+  etapes:
+    - "Repérer le verbe conjugué et vérifier s'il est attributif : peut-on le remplacer par « être » ?"
+    - "Trouver le sujet avec « c'est… qui » et noter son genre et son nombre."
+    - "Repérer l'attribut : mot ou groupe qui qualifie le sujet. Test : il se remplace par « le » (« Ils le sont »)."
+    - "Accorder l'attribut avec le sujet : féminin si le sujet est féminin, pluriel si le sujet est pluriel."
+    - "Si le sujet réunit un nom masculin et un nom féminin, mettre l'attribut au masculin pluriel."
+  redaction: "À l'oral : « « Sont » est un verbe attributif. Le sujet « les élèves » est masculin pluriel : l'attribut s'écrit « contents ». »"
+exemples:
+  - enonce: "Accorder l'attribut : « Les élèves sont **content…**. »"
+    solution: "Les élèves sont **contents**."
+    commentaire: "Verbe attributif « être », sujet « les élèves » : masculin pluriel."
+  - enonce: "Accorder et justifier : « Ma sœur est devenue **cuisinier…**. »"
+    solution: "Ma sœur est devenue **cuisinière**."
+    commentaire: "« Devenir » est attributif. Le sujet « ma sœur » est féminin singulier : l'attribut est féminin. Remarque : le participe passé « devenue » s'accorde lui aussi avec le sujet."
+  - enonce: "Accorder : « Léa et Tom restent **content…**. »"
+    solution: "Léa et Tom restent **contents**."
+    commentaire: "Le sujet réunit un féminin et un masculin : l'attribut se met au masculin pluriel."
+  - enonce: "Identifier l'attribut : « Les petites sont tombées **malade…**. »"
+    solution: "Les petites sont tombées **malades**. « Malades » est un attribut du sujet « les petites » (emploi attributif occasionnel de « tomber »)."
+    commentaire: "On peut remplacer « sont tombées » par « sont » : « Les petites sont malades. » Le participe « tombées » est lui aussi accordé avec le sujet (auxiliaire être)."
+contreExemples:
+  - enonce: "(Phrase fausse) « Les élèves sont content. »"
+    pourquoiFaux: "L'attribut « content » ne s'accorde pas avec le sujet « les élèves » (masculin pluriel). Il faut « contents »."
+  - enonce: "(Affirmation fausse) Dans « Elle mange une pomme rouge », « rouge » est un attribut du sujet."
+    pourquoiFaux: "« Manger » n'est pas un verbe attributif et « rouge » qualifie « pomme », pas « elle ». « Rouge » est un adjectif qui fait partie du groupe nominal « une pomme rouge »."
+erreursFrequentes:
+  - erreur: "Accorder l'attribut avec le mot le plus proche (« Mes amis de la classe sont content »)."
+    cause: "L'élève accorde avec ce qu'il vient d'écrire, sans retrouver le sujet."
+    commentAider: "Faire chercher le sujet par « c'est… qui », puis relier d'un trait le sujet et l'attribut pour voir la chaine d'accord."
+  - erreur: "Confondre attribut et COD."
+    cause: "Les deux se placent après le verbe et ne sont ni supprimables ni déplaçables."
+    commentAider: "Faire remplacer le verbe par « être » : si cela marche, il y a un attribut. Essayer aussi « le » invariable (« Elle l'est ») pour l'attribut, « le/la/les » accordé pour le COD."
+  - erreur: "Oublier que le masculin pluriel s'impose quand le sujet réunit un masculin et un féminin."
+    cause: "L'élève accorde avec le dernier nom ou avec le plus proche."
+    commentAider: "Faire écrire d'abord le genre de chaque nom du sujet, puis appliquer la règle du masculin pluriel."
+expliquer:
+  - "Utiliser l'image d'un fil qui relie le sujet à l'attribut : le verbe attributif est un pont, le fil porte le genre et le nombre du sujet jusqu'à l'attribut. Si on perd le fil (on regarde le mot voisin), l'accord se trompe."
+  - "Faire jouer au jeu du verbe « être » : remplacer le verbe par « être » dans plusieurs phrases. Là où cela marche (« paraitre », « sembler », « rester »), le groupe est un attribut."
+  - "Pour l'oral, comparer « elle est contente » et « il est content » : l'élève entend la consonne finale et comprend que l'attribut change avec le sujet. L'oral aide mais ne remplace pas le raisonnement."
+questions:
+  - question: "Quel est l'attribut du sujet dans « Mes cousines semblent heureuses » ? Comment le sais-tu ?"
+    reponseAttendue: "« Heureuses » : « semblent » est un verbe attributif (on peut dire « sont ») et l'attribut s'accorde avec « mes cousines » (féminin pluriel)."
+  - question: "Complète : « Le chat est resté **calme…** » et « Les chattes sont restées **calme…** »."
+    reponseAttendue: "« Calme » (singulier) et « calmes » (pluriel). Le mot est invariable en genre, mais il prend un -s au pluriel."
+  - question: "Pourquoi « malade » est-il un attribut dans « Il est tombé malade » ?"
+    reponseAttendue: "« Tomber » est ici employé comme un verbe attributif : on peut dire « il est malade », et « malade » dit comment est le sujet."
+  - question: "Comment accorder : « Tom et Léa sont **fatigué…** » ?"
+    reponseAttendue: "« Fatigués » : le sujet réunit un masculin et un féminin, donc masculin pluriel."
+vocabulaire:
+  - terme: "verbe attributif"
+    definition: "Verbe qui relie le sujet à un attribut, par exemple être, devenir, paraitre (ou paraître : le programme suit l'orthographe rectifiée de 1990, les deux graphies sont acceptées), sembler, rester, demeurer."
+  - terme: "attribut du sujet"
+    definition: "Mot ou groupe de mots qui dit comment est le sujet ou ce qu'il est, après un verbe attributif."
+  - terme: "emploi occasionnellement attributif"
+    definition: "Emploi, dans une phrase donnée, d'un verbe qui n'est pas toujours attributif (« tomber malade », « sortir indemne »)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

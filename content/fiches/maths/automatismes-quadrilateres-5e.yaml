@@ -1,0 +1,76 @@
+id: maths/automatismes-quadrilateres-5e
+titre: "Automatismes : reconnaître et justifier des quadrilatères dans une figure"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.parallelogrammes-automatismes
+prerequis: [maths/quadrilateres-6e]
+voirAussi: [maths/parallelogramme-proprietes-5e, maths/parallelogrammes-particuliers-5e]
+dureeLecture: 4
+enBref: >
+  Reconnaître, en le justifiant, un quadrilatère, un parallélogramme, un rectangle, un losange, un carré, un trapèze, un pentagone ou un
+  hexagone dans une figure complexe, en s'appuyant sur le codage (côtés égaux, angles droits, parallèles).
+programme:
+  attendus:
+    - "Reconnaître, en justifiant, un quadrilatère, un parallélogramme, un rectangle, un losange, un carré, un trapèze, un pentagone, un hexagone dans des figures complexes."
+    - "Exploiter le codage d'une figure pour identifier des parallélogrammes particuliers."
+  horsProgramme:
+    - "Les démonstrations longues : ces automatismes demandent de repérer et de citer la bonne propriété, pas d'enchaîner de longs raisonnements."
+comprendre: |
+  Dans une figure complexe (plusieurs polygones imbriqués, un quadrillage), on cherche d'abord des **polygones** : un
+  polygone à 4 côtés est un quadrilatère, à 5 côtés un pentagone, à 6 côtés un hexagone.
+  Pour chaque quadrilatère, on regarde le **codage** de la figure et on remonte aux définitions :
+  - un **trapèze** a au moins une paire de côtés parallèles ;
+  - un **parallélogramme** a ses côtés opposés parallèles deux à deux (ou l'une des propriétés caractéristiques) ;
+  - un **rectangle** a quatre angles droits (ou est un parallélogramme avec un angle droit) ;
+  - un **losange** a quatre côtés égaux (ou est un parallélogramme avec deux côtés consécutifs égaux) ;
+  - un **carré** a quatre angles droits et quatre côtés égaux.
+  Quand on affirme une nature, il faut la **justifier** : on cite ce qui, dans le codage, le prouve (« les quatre côtés sont
+  codés égaux, donc c'est un losange »). Une figure peut avoir plusieurs natures à la fois (un carré est aussi un
+  rectangle, un losange, un parallélogramme).
+methode: null
+exemples:
+  - enonce: "Dans une figure, le quadrilatère ABCD a les quatre côtés codés par le même trait. Que peut-on dire ?"
+    solution: "Il a quatre côtés de même longueur : c'est un losange."
+  - enonce: "Dans une figure, le quadrilatère EFGH a trois angles droits codés. Que peut-on dire ?"
+    solution: "Un quadrilatère avec trois angles droits est un rectangle (le quatrième angle est aussi droit)."
+  - enonce: "Dans un quadrillage, on repère les points A(0 ; 0), B(4 ; 0), C(5 ; 2), D(1 ; 2). Quelle est la nature de ABCD ?"
+    solution: "[AB] et [DC] ont la même longueur (4 carreaux) et sont horizontaux, donc parallèles ; [AD] et [BC] sont obtenus par le même déplacement (1 à droite, 2 en haut), donc parallèles et de même longueur. C'est un parallélogramme."
+    commentaire: "On utilise ici la propriété « deux côtés opposés parallèles et de même longueur »."
+  - enonce: "Une figure comporte un polygone à 6 côtés et un autre à 5 côtés. Comment les nomme-t-on ?"
+    solution: "Un hexagone (6 côtés) et un pentagone (5 côtés)."
+contreExemples:
+  - enonce: "« Ce quadrilatère a quatre côtés égaux, donc c'est un carré. »"
+    pourquoiFaux: "Quatre côtés égaux caractérisent le losange. Pour un carré, il faut aussi un angle droit."
+  - enonce: "« Ce quadrilatère a deux côtés parallèles, donc c'est un parallélogramme. »"
+    pourquoiFaux: "Une seule paire de côtés parallèles donne un trapèze. Il faut deux paires."
+erreursFrequentes:
+  - erreur: "Dire qu'une figure « a l'air » d'un rectangle sans justification."
+    cause: "L'élève se fie à l'aspect du dessin au lieu du codage."
+    commentAider: "Demander : « qu'est-ce qui, dans le codage, le prouve ? »."
+  - erreur: "Oublier qu'un carré est aussi un rectangle et un losange."
+    cause: "Les noms sont appris comme des catégories séparées."
+    commentAider: "Faire écrire la liste de toutes les natures d'un carré : parallélogramme, rectangle, losange, carré."
+expliquer:
+  - "Faire tracer chaque figure sur du papier quadrillé, puis coder au crayon de couleur : côtés égaux d'une couleur, angles droits d'une autre."
+  - "Jouer à « qui suis-je ? » : l'adulte donne deux indices (« quatre côtés égaux, un angle droit »), l'élève devine la figure."
+  - "Chercher les polygones dans une figure complexe comme dans un puzzle, en coloriant chacun de la même couleur."
+questions:
+  - question: "Comment s'appelle un polygone à 5 côtés ? à 6 côtés ?"
+    reponseAttendue: "Pentagone ; hexagone."
+  - question: "Un quadrilatère a quatre angles droits et quatre côtés égaux. Quelle est sa nature ?"
+    reponseAttendue: "Un carré."
+  - question: "Un quadrilatère a une seule paire de côtés parallèles. Quelle est sa nature ?"
+    reponseAttendue: "Un trapèze."
+  - question: "Comment justifier qu'un quadrilatère est un losange ?"
+    reponseAttendue: "En montrant que ses quatre côtés ont la même longueur (ou que c'est un parallélogramme avec deux côtés consécutifs égaux)."
+vocabulaire:
+  - terme: "trapèze"
+    definition: "Quadrilatère qui a au moins une paire de côtés parallèles."
+  - terme: "pentagone / hexagone"
+    definition: "Polygone à cinq côtés / à six côtés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

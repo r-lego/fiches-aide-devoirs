@@ -1,0 +1,79 @@
+id: maths/fractions-sens-quotient-6e
+titre: "La fraction comme quotient : a/b est le résultat de a divisé par b"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.fractions-sens-quotient
+prerequis: [maths/fractions-automatismes-6e, maths/decimaux-division-6e]
+voirAussi: [maths/fractions-operateur-6e, maths/decimaux-reconnaitre-ecritures-6e]
+dureeLecture: 5
+enBref: >
+  La fraction a/b est le nombre qui, multiplié par b, donne a : c'est le résultat exact de
+  la division de a par b. Ainsi 3/4 = 3 ÷ 4 = 0,75. Selon les cas, une fraction est un nombre
+  entier (12/4 = 3), un décimal (3/4 = 0,75) ou un nombre non décimal (1/3).
+programme:
+  attendus:
+    - "Relier une fraction au résultat exact de la division du numérateur par le dénominateur."
+    - "Connaître la définition du quotient de a par b non nul : le nombre qui, multiplié par b, donne a."
+    - "Compléter des égalités à trous multiplicatives (4 × … = 3)."
+    - "Placer une fraction sur une demi-droite graduée dans des cas simples, et graduer un segment de longueur donnée."
+    - "Savoir qu'une fraction peut représenter un entier, un décimal non entier ou un nombre non décimal."
+  horsProgramme:
+    - "La démonstration qu'un nombre n'est pas décimal : on admet que 1/3 n'a pas d'écriture décimale exacte."
+comprendre: |
+  Dans la fraction $\frac{3}{4}$, le trait de fraction peut se lire comme le signe de la division : $\frac{3}{4}$ est le résultat de $3 \div 4$. Pourquoi ? Si on partage 3 pizzas entre 4 personnes, chacun reçoit un quart de chaque pizza, soit trois quarts de pizza. Partager 3 en 4 parts égales donne donc $\frac{3}{4}$.
+  Ce nombre est caractérisé par : $4 \times \frac{3}{4} = 3$. De façon générale, pour un entier $a$ et un entier $b$ non nul, le **quotient** de $a$ par $b$ est le nombre qui, multiplié par $b$, donne $a$. On le note $\frac{a}{b}$.
+  Selon les valeurs, ce quotient est un entier ($\frac{12}{4} = 3$), un décimal non entier ($\frac{3}{4} = 0{,}75$ car $3 \div 4 = 0{,}75$) ou un nombre sans écriture décimale exacte ($\frac{1}{3}$ : la division ne s'arrête jamais).
+  Sur une demi-droite graduée, la fraction $\frac{a}{b}$ se place en partageant l'unité en $b$ parts égales et en comptant $a$ parts à partir de 0.
+methode:
+  etapes:
+    - "Pour écrire une fraction à virgule, effectuer la division du numérateur par le dénominateur."
+    - "Pour compléter une égalité à trous comme $5 \\times \\dots = 3$, écrire le nombre sous forme de fraction : $\\frac{3}{5}$."
+    - "Pour placer $\\frac{a}{b}$ sur une demi-droite : partager l'unité en $b$ parts égales, puis compter $a$ parts depuis l'origine."
+    - "Pour graduer un segment, partager sa longueur en parts égales (par exemple en tiers : longueur ÷ 3) et reporter."
+  redaction: "On écrit : $\\frac{3}{4} = 3 \\div 4 = 0{,}75$ car $4 \\times 0{,}75 = 3$."
+exemples:
+  - enonce: "Écrire $\\frac{12}{4}$, $\\frac{3}{4}$ et $\\frac{1}{3}$ comme des quotients, et dire si ce sont des entiers, des décimaux ou ni l'un ni l'autre."
+    solution: "$\\frac{12}{4} = 12 \\div 4 = 3$ (entier) ; $\\frac{3}{4} = 3 \\div 4 = 0{,}75$ (décimal non entier) ; $\\frac{1}{3} = 1 \\div 3 = 0{,}333\\ldots$ (non décimal)."
+  - enonce: "Compléter : $5 \\times \\dots = 3$ et $\\dots \\times 8 = 7$."
+    solution: "$5 \\times \\frac{3}{5} = 3$ et $\\frac{7}{8} \\times 8 = 7$."
+    commentaire: "Le nombre qui, multiplié par 5, donne 3 est le quotient de 3 par 5."
+  - enonce: "Placer $\\frac{7}{4}$ sur une demi-droite graduée."
+    solution: "On partage chaque unité en 4 parts égales, et on compte 7 parts depuis 0. Le point est situé entre 1 et 2 : $\\frac{7}{4} = 1 + \\frac{3}{4} = 1{,}75$."
+  - enonce: "Un segment de 12 cm représente l'unité. Le graduer en tiers puis placer $\\frac{2}{3}$."
+    solution: "$12 \\div 3 = 4$ : on place une graduation tous les 4 cm. $\\frac{2}{3}$ se trouve à 8 cm de l'origine."
+contreExemples:
+  - enonce: "$\\frac{3}{4} = 4 \\div 3$"
+    pourquoiFaux: "Le numérateur est divisé par le dénominateur : $\\frac{3}{4} = 3 \\div 4 = 0{,}75$. Avec $4 \\div 3$, on obtient un nombre plus grand que 1."
+  - enonce: "$\\frac{1}{3} = 0{,}33$"
+    pourquoiFaux: "$0{,}33 \\times 3 = 0{,}99$, pas 1. Le quotient de 1 par 3 n'a pas d'écriture décimale exacte : 0,33 n'en est qu'une valeur approchée."
+erreursFrequentes:
+  - erreur: "Voir la fraction comme « deux nombres séparés par un trait », sans relier au partage (écrire $\\frac{3}{4} = 3{,}4$)."
+    cause: "L'élève recopie les chiffres de part et d'autre du trait de fraction pour obtenir une écriture à virgule."
+    commentAider: "Revenir au partage de 3 pizzas entre 4 personnes ; faire estimer : « Chacun a-t-il plus ou moins d'une pizza ? »"
+  - erreur: "Penser qu'une fraction est toujours plus petite que 1."
+    cause: "L'élève a surtout vu des fractions du type un tiers, trois quarts."
+    commentAider: "Placer $\\frac{7}{4}$ et $\\frac{5}{2}$ sur une demi-droite graduée : quand le numérateur dépasse le dénominateur, la fraction dépasse 1."
+expliquer:
+  - "Utiliser un partage concret : 3 pizzas entre 4 personnes. On coupe chaque pizza en 4 et chacun prend un quart de chaque pizza, donc 3 quarts. L'élève relie ainsi le partage (3 ÷ 4) et la fraction ($\\frac{3}{4}$)."
+  - "Utiliser une bande unité pliée : plier une bande en 4 parts égales, repérer 3 parts depuis l'extrémité gauche. Cela montre à la fois la fraction et son emplacement sur la demi-droite."
+  - "Passer par la calculatrice, si l'élève en dispose : taper 3 ÷ 4 donne 0,75 ; taper 1 ÷ 3 donne une suite de 3. On voit qu'une fraction n'est pas toujours décimale."
+questions:
+  - question: "Que signifie la fraction 5/2 en termes de division ?"
+    reponseAttendue: "C'est le quotient de 5 par 2, soit 5 ÷ 2 = 2,5."
+  - question: "Quel nombre multiplié par 7 donne 2 ?"
+    reponseAttendue: "$\\frac{2}{7}$."
+  - question: "Placer 9/4 sur une demi-droite graduée : entre quels entiers est-il situé ?"
+    reponseAttendue: "Entre 2 et 3 : $\\frac{9}{4} = 2 + \\frac{1}{4} = 2{,}25$."
+  - question: "La fraction 20/5 est-elle un entier ? Et 1/8 ?"
+    reponseAttendue: "$\\frac{20}{5} = 4$ est un entier ; $\\frac{1}{8} = 0{,}125$ est un décimal non entier."
+vocabulaire:
+  - terme: "quotient"
+    definition: "Le résultat d'une division. Le quotient de $a$ par $b$ est le nombre qui, multiplié par $b$, donne $a$."
+  - terme: "partage équitable"
+    definition: "Un partage en parts égales."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

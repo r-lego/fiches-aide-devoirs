@@ -1,0 +1,90 @@
+id: maths/moyenne-simple-5e
+titre: "Calculer et interpréter une moyenne"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.donnees-probabilites.moyenne-simple
+prerequis: [maths/statistiques-recueillir-representer-5e, maths/operations-sens-problemes-5e]
+voirAussi: [maths/effectifs-frequences-5e]
+dureeLecture: 4
+enBref: >
+  La moyenne d'une série de nombres se calcule en additionnant toutes les valeurs puis en divisant par leur nombre.
+  C'est la valeur que tout le monde aurait si le total était partagé également. Elle est toujours comprise entre la
+  plus petite et la plus grande valeur.
+programme:
+  attendus:
+    - "Calculer la moyenne simple d'une série de données (somme des valeurs divisée par le nombre de valeurs)."
+    - "Interpréter la moyenne : valeur « équilibrée », située entre la plus petite et la plus grande valeur."
+  horsProgramme:
+    - "La moyenne pondérée (avec coefficients ou effectifs) et la médiane : elles ne sont pas demandées par cet item."
+    - "Comparer des dispersions ou utiliser la moyenne pour prendre des décisions sur de grandes séries."
+comprendre: |
+  Quatre élèves ont eu 12, 15, 9 et 14 à un contrôle. Pour résumer leurs résultats en un seul nombre, on calcule la
+  **moyenne** : $\frac{12 + 15 + 9 + 14}{4} = \frac{50}{4} = 12{,}5$.
+  Pour comprendre ce que cela signifie, on peut imaginer que les 50 points sont remis en commun puis redistribués
+  équitablement entre les 4 élèves : chacun recevrait 12,5. La moyenne est donc « la valeur que tout le monde aurait
+  si l'on égalisait ».
+  Conséquences utiles : la moyenne est forcément comprise entre la plus petite et la plus grande valeur de la série
+  (ici entre 9 et 15). Elle n'est pas forcément l'une des valeurs de la série, et ce n'est pas non plus le milieu de
+  l'intervalle entre la plus petite et la plus grande valeur : une valeur très grande ou très petite tire la moyenne
+  vers elle.
+  Cette idée de partage permet aussi de retrouver une valeur manquante : si on connait la moyenne et le nombre de
+  valeurs, on connait la somme. Un contrôle simple : refaire le calcul à l'envers, en multipliant la moyenne par le
+  nombre de valeurs pour retrouver la somme.
+methode:
+  etapes:
+    - "Compter le nombre de valeurs de la série."
+    - "Additionner toutes les valeurs."
+    - "Diviser la somme par le nombre de valeurs."
+    - "Vérifier que le résultat est compris entre la plus petite et la plus grande valeur, puis conclure avec une phrase (et l'unité s'il y en a une)."
+  redaction: "Sur la copie : « Moyenne $= \\frac{12 + 15 + 9 + 14}{4} = \\frac{50}{4} = 12{,}5$. La moyenne des quatre notes est 12,5. »"
+exemples:
+  - enonce: "Les températures maximales de cinq jours sont 18, 20, 17, 21 et 19 degrés Celsius. Calculer la température moyenne."
+    solution: "$\\frac{18 + 20 + 17 + 21 + 19}{5} = \\frac{95}{5} = 19$. La température moyenne est de 19 °C."
+    commentaire: "Résultat compris entre 17 et 21 : cohérent."
+  - enonce: "Un joueur marque 3, 0, 6 et 3 points lors de quatre matchs. Calculer sa moyenne de points par match."
+    solution: "$\\frac{3 + 0 + 6 + 3}{4} = \\frac{12}{4} = 3$. Il marque en moyenne 3 points par match."
+    commentaire: "Le match à 0 point compte : on divise bien par 4 et non par 3."
+  - enonce: "Une élève a 10 et 11 aux deux premiers contrôles. Quelle note doit-elle avoir au troisième pour que sa moyenne soit 12 ?"
+    solution: "La somme des trois notes doit être $12 \\times 3 = 36$. Les deux premières font $10 + 11 = 21$. La troisième doit valoir $36 - 21 = 15$."
+    commentaire: "Vérification : $\\frac{10 + 11 + 15}{3} = \\frac{36}{3} = 12$."
+contreExemples:
+  - enonce: "La moyenne de 4, 4, 4 et 16 est 10, car 10 est au milieu de 4 et 16. (faux)"
+    pourquoiFaux: "La moyenne se calcule avec toutes les valeurs : $\\frac{4 + 4 + 4 + 16}{4} = \\frac{28}{4} = 7$. La valeur 16 tire la moyenne vers le haut, mais comme trois valeurs valent 4, la moyenne reste proche de 4."
+  - enonce: "La moyenne de 8, 12 et 16 est 36. (faux)"
+    pourquoiFaux: "On a oublié de diviser la somme par le nombre de valeurs. 36 est plus grand que la plus grande valeur, ce qui est impossible pour une moyenne. Le bon résultat est $\\frac{36}{3} = 12$."
+erreursFrequentes:
+  - erreur: "Oublier de diviser, ou diviser par un mauvais nombre (par exemple par 2 au lieu du nombre de valeurs)."
+    cause: "L'élève retient « on additionne » et oublie la seconde étape, ou confond avec « faire la moitié »."
+    commentAider: "Demander : « Quelle valeur chacun aurait si on partageait le total en parts égales ? Combien de parts ? » Utiliser le contrôle « résultat entre la plus petite et la plus grande valeur »."
+  - erreur: "Ne pas compter une valeur nulle (un 0) dans le nombre de valeurs."
+    cause: "L'élève pense qu'une valeur égale à 0 « n'apporte rien » et la retire de la liste."
+    commentAider: "Reprendre l'exemple des matchs : le 0 est un vrai résultat, qui fait baisser la moyenne. Demander combien de matchs ont été joués."
+expliquer:
+  - "Partager des bonbons : quatre enfants ont 12, 15, 9 et 16 bonbons. On met tout dans un sac (52), puis on redistribue équitablement. Chacun obtient 13 bonbons."
+  - "Utiliser des tours de cubes : on construit des tours de hauteurs 2, 4, 9, puis on déplace des cubes d'une tour à l'autre jusqu'à ce que toutes aient la même hauteur. Cette hauteur est la moyenne (ici 5)."
+  - "Dire à voix haute la phrase de lecture : « Si tout le monde avait eu la même chose, chacun aurait eu… »"
+questions:
+  - question: "Quelle est la moyenne de 6, 8 et 10 ?"
+    reponseAttendue: "$\\frac{6 + 8 + 10}{3} = \\frac{24}{3} = 8$."
+  - question: "Peut-on obtenir une moyenne de 9 avec les notes 12, 13 et 14 ?"
+    reponseAttendue: "Non : une moyenne est comprise entre la plus petite et la plus grande valeur, donc entre 12 et 14."
+  - question: "La moyenne de 5 notes est 14. Quelle est la somme des notes ?"
+    reponseAttendue: "$14 \\times 5 = 70$."
+  - question: "Les températures sont 2 °C, 5 °C et 5 °C. Calculer la moyenne."
+    reponseAttendue: "$\\frac{2 + 5 + 5}{3} = \\frac{12}{3} = 4$, soit 4 °C."
+vocabulaire:
+  - terme: "moyenne"
+    definition: "La valeur que chacun aurait si l'on partageait le total en parts égales : la somme des valeurs divisée par leur nombre."
+  - terme: "série de données"
+    definition: "Une liste de nombres obtenus par une enquête ou une mesure, par exemple des notes ou des températures."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item unique couvert (calcul et interpretation dans attendus, comprendre, methode, exemples, questions). Calculs recalcules : 50/4=12,5 ; 95/5=19 ; 12/4=3 ; 36-21=15 ; 28/4=7 ; 36/3=12 ; 52/4=13 ; 15/3=5 ; 24/3=8 ; 12/3=4 : tous justes."
+      - "Contre-exemples reellement faux ; moyenne ponderee et mediane correctement mises en horsProgramme."
+      - "Mineur : l'avertissement content:check porte sur le prerequis maths/statistiques-recueillir-representer-5e (indirect, lie au prerequis inexistant maths/lire-tableaux-diagrammes-6e) ; maths/operations-sens-problemes-5e a verifier."
+  majLe: 2026-11-28

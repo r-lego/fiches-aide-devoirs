@@ -1,0 +1,89 @@
+id: francais/participer-echanges-verbaux-6e
+titre: "Participer à des échanges verbaux"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.oral.participer-echanges-verbaux
+prerequis: []
+voirAussi: [francais/ecouter-pour-comprendre-6e, francais/oral-dire-pour-etre-compris-6e]
+dureeLecture: 4
+enBref: >
+  Participer à un échange (un débat, une discussion de classe), c'est prendre la parole en respectant les règles
+  de la communication, dire clairement ce qu'on pense, tenir compte de ce que les autres ont dit, adapter son
+  discours à la situation et pouvoir juger sa propre façon de parler.
+programme:
+  attendus:
+    - "Prendre la parole en respectant les codes de la communication (tour de parole, écoute, politesse)."
+    - "Construire et ajuster son propos pour présenter de façon claire et ordonnée des explications, des informations, un point de vue, une réponse à une question."
+    - "Adapter son discours en fonction de la situation de communication."
+    - "Porter un regard critique sur l'oral produit."
+    - "Intervenir en tenant compte de ce qui a précédemment été dit par autrui."
+  horsProgramme:
+    - "Les techniques de débat formel (plaidoirie, rhétorique) : en 6e, on apprend à échanger de façon claire et respectueuse."
+    - "L'évaluation de la qualité de langue à la manière d'un oral d'examen : on encourage la prise de parole et la progression."
+comprendre: |
+  Dans une discussion, plusieurs règles aident à bien communiquer : lever la main ou attendre son tour, ne pas couper la parole, écouter, parler assez fort et sans agressivité. Ce sont les **codes de la communication**.
+  Pour **construire son propos**, on pense à ce qu'on veut dire avant de commencer : une idée principale, une raison ou un exemple, et on la dit en phrases complètes. On peut commencer par « Je pense que… parce que… ».
+  Dans un échange, on n'est pas seul : il faut **tenir compte de ce qui a été dit**. On peut reprendre une idée (« Je suis d'accord avec Léa, et j'ajoute que… »), nuancer (« Je comprends, mais… ») ou poser une question pour mieux comprendre.
+  On **adapte son discours** à la situation : on ne parle pas de la même façon à un camarade, à un professeur, en classe ou devant un adulte qu'on ne connaît pas. Le registre de langue (familier, courant, soutenu) change selon la situation.
+  Enfin, l'élève apprend à **juger l'oral produit**, le sien et celui des autres : « Qu'est-ce qui était clair ? Qu'est-ce qui pourrait être mieux dit ? »
+  Pour l'adulte qui aide : on peut s'entraîner à la maison en discutant d'un sujet à deux et en appliquant ces règles, sans gagner ni perdre.
+methode:
+  etapes:
+    - "Écouter jusqu'au bout la personne qui parle et noter l'idée principale."
+    - "Demander la parole et attendre son tour."
+    - "Préparer mentalement une idée et une raison, et les dire en phrases claires (« Je pense que… parce que… »)."
+    - "Faire le lien avec ce qui vient d'être dit : accord, nuance, question, exemple."
+    - "Après l'échange, dire ce qui a bien marché et ce qui peut être amélioré (voix, clarté, respect des tours de parole)."
+  redaction: "Modèle d'intervention : « Je suis d'accord avec … sur le fait que … . Pour moi, cela s'explique par … . Par contre, je pense que … . »"
+exemples:
+  - enonce: "Dans un débat sur « Faut-il porter un uniforme ? », comment intervenir de façon claire ?"
+    solution: "« Je pense que l'uniforme est une bonne idée, parce que tout le monde est habillé pareil et qu'il y a moins de moqueries. »"
+    commentaire: "Une idée, une raison, une phrase complète."
+  - enonce: "Un camarade vient de dire qu'il préfère les jeux vidéo à la lecture. Comment tenir compte de son avis, sans le contredire brutalement ?"
+    solution: "« Je comprends que les jeux vidéo plaisent, mais moi je préfère lire parce que je peux imaginer les personnages comme je veux. »"
+    commentaire: "On reconnaît l'avis de l'autre (« Je comprends ») avant d'exprimer la différence."
+  - enonce: "Adapter son discours : comment demander à un adulte inconnu l'heure, puis à un ami ?"
+    solution: "À l'adulte : « Bonjour monsieur, pouvez-vous me dire l'heure, s'il vous plaît ? » À l'ami : « Tu as l'heure ? » Le registre change avec la situation."
+  - enonce: "Regard critique : après un exposé, un élève dit « C'était clair, mais on ne t'entendait pas assez ». Que fait-il ?"
+    solution: "Il porte un regard critique sur l'oral : il dit ce qui était réussi (la clarté) et ce qui peut être amélioré (le volume), sans attaquer la personne."
+contreExemples:
+  - enonce: "« Pour gagner un débat, il faut parler plus fort que les autres et leur couper la parole. »"
+    pourquoiFaux: "Couper la parole ne respecte pas les codes de la communication et empêche d'entendre les idées. On gagne en écoutant et en répondant aux arguments."
+  - enonce: "« Dans un échange, il suffit de répéter son idée plusieurs fois. »"
+    pourquoiFaux: "Répéter ne fait pas avancer l'échange. Il faut tenir compte de ce qui a été dit et apporter une raison, un exemple ou une nuance."
+erreursFrequentes:
+  - erreur: "Parler sans rapport avec ce qui vient d'être dit."
+    cause: "L'élève prépare sa phrase pendant que les autres parlent, au lieu de les écouter."
+    commentAider: "Lui demander de redire en une phrase l'idée du camarade avant de donner la sienne."
+  - erreur: "Ne pas oser parler, ou au contraire monopoliser la parole."
+    cause: "Timidité, ou grande envie de s'exprimer sans regarder les autres."
+    commentAider: "Pour le timide : lui donner un rôle précis (apporter une raison). Pour celui qui parle beaucoup : lui demander d'écouter deux interventions avant de reprendre la parole."
+expliquer:
+  - "Comparer l'échange à un jeu de balle : on la reçoit, on la renvoie, on ne la garde pas. Chaque intervention reprend celle qui précède."
+  - "Utiliser un « bâton de parole » (un objet que seul celui qui le tient peut parler) pour matérialiser le tour de parole."
+  - "Enregistrer une courte discussion et la réécouter : on repère les coupures de parole, les moments clairs et ceux qui ne le sont pas."
+  - "S'entraîner avec des phrases de départ affichées : « Je suis d'accord parce que… », « Je ne suis pas d'accord car… », « Peux-tu préciser… ? »"
+questions:
+  - question: "Comment demandes-tu la parole dans un échange de classe ?"
+    reponseAttendue: "En levant la main, en attendant son tour, sans couper la parole."
+  - question: "Peux-tu donner ton avis en une phrase avec une raison ?"
+    reponseAttendue: "Une phrase complète du type « Je pense que… parce que… »."
+  - question: "Comment fais-tu le lien avec ce qu'a dit ton camarade ?"
+    reponseAttendue: "En reprenant son idée pour dire qu'on est d'accord, qu'on nuance ou qu'on pose une question."
+  - question: "Comment parles-tu différemment à un professeur et à un ami ?"
+    reponseAttendue: "Vocabulaire et politesse plus soignés avec le professeur, plus détendus avec l'ami (registre de langue)."
+  - question: "Qu'est-ce qui a été réussi dans ta prise de parole, et qu'améliorer ?"
+    reponseAttendue: "Un point fort et un point à améliorer précis, formulés sans se dévaloriser."
+vocabulaire:
+  - terme: "tour de parole"
+    definition: "Moment où chacun peut parler à son tour, sans couper les autres."
+  - terme: "registre de langue"
+    definition: "Façon de parler adaptée à la situation : familière, courante ou soutenue."
+  - terme: "argument"
+    definition: "Raison que l'on donne pour appuyer une opinion."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

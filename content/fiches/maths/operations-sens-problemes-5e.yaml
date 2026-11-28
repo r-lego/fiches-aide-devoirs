@@ -1,0 +1,96 @@
+id: maths/operations-sens-problemes-5e
+titre: "Choisir la bonne opération dans un problème"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.sens-operations
+  - college-c4-2026.maths.5e.nombres-calcul.operations-problemes
+prerequis: [maths/operations-sens-6e]
+voirAussi: [maths/division-par-decimal-5e, maths/priorites-operatoires-5e]
+dureeLecture: 4
+enBref: >
+  Chaque opération correspond à des situations types : l'addition réunit, la soustraction retire
+  ou compare, la multiplication répète une même quantité, la division partage ou compte des
+  groupes. Dans un problème, on cherche d'abord la situation, puis on vérifie que le résultat
+  est vraisemblable.
+programme:
+  attendus:
+    - "Connaître le sens des quatre opérations et leurs situations d'emploi (réunir, retirer, comparer, répéter, partager, grouper)."
+    - "Choisir l'opération qui convient dans un problème portant sur des nombres entiers ou décimaux."
+    - "Résoudre un problème à une ou plusieurs étapes en enchaînant les opérations."
+    - "Contrôler la vraisemblance du résultat (ordre de grandeur, résultat plus grand ou plus petit que prévu)."
+  horsProgramme:
+    - "Les problèmes qui demandent d'écrire une équation avec une inconnue : ils sont abordés plus tard dans l'année (calcul littéral)."
+    - "Les calculs avec des nombres relatifs dans les problèmes : ils ont leur propre fiche."
+comprendre: |
+  Pour l'élève, la difficulté n'est presque jamais de calculer, mais de savoir **quoi** calculer. Les mots de l'énoncé
+  aident, mais ne suffisent pas : mieux vaut se demander quelle situation on a sous les yeux.
+  **Addition** : on réunit ou on ajoute des quantités de même nature. **Soustraction** : on retire, ou on cherche
+  l'écart entre deux nombres, ou ce qui manque pour aller de l'un à l'autre. **Multiplication** : on répète une même
+  quantité (3 paquets de 4 biscuits), ou on calcule un prix à partir d'un prix unitaire. **Division** : on partage
+  équitablement (12 billes pour 4 enfants), ou on cherche combien de fois une quantité « rentre » dans une autre
+  (combien de verres de 0,25 L avec 2 L ?).
+  Dans un problème à plusieurs étapes, on écrit ce que chaque calcul permet de trouver, puis on enchaîne.
+  Enfin, on contrôle : un prix à l'unité ne peut pas être plus grand que le prix du paquet, et diviser par un nombre
+  inférieur à 1 donne un résultat plus grand.
+methode:
+  etapes:
+    - "Lire l'énoncé en entier et dire avec ses mots ce qu'on cherche."
+    - "Repérer la situation : réunir, retirer, comparer, répéter, partager ou grouper. Au besoin, faire un schéma ou remplacer les nombres par des petits nombres."
+    - "Écrire le calcul, le poser ou le faire mentalement, et le noter avec une phrase qui dit ce qu'il donne."
+    - "Contrôler la vraisemblance avec un ordre de grandeur (par exemple 2,9 × 4 est proche de 3 × 4 = 12)."
+    - "Conclure par une phrase de réponse avec l'unité."
+  redaction: "Sur la copie : « Prix des cahiers : $3 \\times 2{,}40 = 7{,}20$. Prix total : $7{,}20 + 1{,}80 = 9$. Sophie paie 9 € en tout. »"
+exemples:
+  - enonce: "Sophie achète 3 cahiers à 2,40 € l'un et un stylo à 1,80 €. Combien paie-t-elle ?"
+    solution: "Prix des cahiers : $3 \\times 2{,}40 = 7{,}20$ €. Prix total : $7{,}20 + 1{,}80 = 9$ €. Sophie paie 9 €."
+    commentaire: "Deux étapes : une multiplication (3 fois le même prix), puis une addition (on réunit)."
+  - enonce: "Un randonneur doit parcourir 30 km. Il marche 12,6 km le matin et 9,8 km l'après-midi. Quelle distance lui reste-t-il à parcourir ?"
+    solution: "Distance déjà parcourue : $12{,}6 + 9{,}8 = 22{,}4$ km. Distance restante : $30 - 22{,}4 = 7{,}6$ km. Il lui reste 7,6 km."
+    commentaire: "Contrôle : 22,4 km est inférieur à 30 km, et 22,4 + 7,6 = 30."
+  - enonce: "Un ruban de 7,5 m est coupé en morceaux de 0,5 m. Combien de morceaux obtient-on ?"
+    solution: "On cherche combien de fois 0,5 m rentre dans 7,5 m : $7{,}5 \\div 0{,}5 = 15$. On obtient 15 morceaux."
+    commentaire: "Vraisemblance : les morceaux sont petits (une demi-unité), il y en a donc plus que 7,5. La technique de division par un décimal est détaillée dans une autre fiche."
+  - enonce: "56 élèves partent en sortie. Chaque bus a 24 places. Combien de bus faut-il ?"
+    solution: "$56 = 2 \\times 24 + 8$ : deux bus ne suffisent pas, il reste 8 élèves. Il faut 3 bus."
+    commentaire: "Le quotient est 2 et le reste 8 : on doit arrondir « vers le haut », car on ne peut pas laisser des élèves à terre."
+contreExemples:
+  - enonce: "« Un paquet de 6 gâteaux coûte 4,50 €. Prix d'un gâteau : $4{,}50 \\times 6 = 27$ €. »"
+    pourquoiFaux: "Un gâteau ne peut pas coûter plus cher que le paquet entier. Il fallait partager le prix entre les 6 gâteaux : $4{,}50 \\div 6 = 0{,}75$ €."
+  - enonce: "« Multiplier agrandit toujours un nombre et diviser le rapetisse toujours. »"
+    pourquoiFaux: "C'est faux avec des nombres plus petits que 1 : $8 \\times 0{,}5 = 4$ (plus petit que 8) et $8 \\div 0{,}5 = 16$ (plus grand que 8)."
+erreursFrequentes:
+  - erreur: "Choisir l'opération d'après un mot de l'énoncé (« en tout » donne toujours une addition) ou d'après la taille des nombres."
+    cause: "L'élève cherche un réflexe plutôt que d'imaginer la situation."
+    commentAider: "Demander de raconter la scène avec des petits nombres (« et s'il y avait 2 paquets de 3 biscuits ? »), puis de refaire le même raisonnement avec les vrais nombres."
+  - erreur: "Diviser dans le mauvais sens (écrire $6 \\div 4{,}50$ au lieu de $4{,}50 \\div 6$)."
+    cause: "La division n'est pas symétrique et l'élève écrit les nombres dans l'ordre où il les lit."
+    commentAider: "Demander : « Qu'est-ce qu'on partage ? Entre combien ? » Ce qu'on partage s'écrit en premier."
+  - erreur: "Donner le résultat sans phrase ni unité."
+    cause: "L'élève considère que l'exercice est fini quand le calcul est fait."
+    commentAider: "Faire relire la question de l'énoncé, puis répondre à cette question par une phrase complète."
+expliquer:
+  - "Faire jouer la scène avec des objets (jetons, pièces) : 3 piles de 4 jetons, c'est une multiplication ; répartir 12 jetons en 4 tas égaux, c'est une division. L'élève voit l'opération avant de la nommer."
+  - "Remplacer les nombres compliqués par des nombres simples. Si l'élève hésite sur 4,50 et 6, on lui demande ce qu'il ferait pour un paquet de 10 € et 5 gâteaux : le même raisonnement s'applique."
+  - "Pour contrôler, demander une estimation avant de calculer : « Environ combien vas-tu trouver ? » Un résultat très éloigné de l'estimation signale une erreur d'opération ou de virgule."
+questions:
+  - question: "Un paquet de 5 stylos coûte 7,50 €. Quel est le prix d'un stylo ? Quelle opération utilises-tu ?"
+    reponseAttendue: "$7{,}50 \\div 5 = 1{,}50$ €. On partage le prix du paquet entre les 5 stylos."
+  - question: "Léa mesure 1,48 m et Hugo 1,62 m. Quel est l'écart de taille ?"
+    reponseAttendue: "$1{,}62 - 1{,}48 = 0{,}14$ m, soit 14 cm. On compare deux nombres : soustraction."
+  - question: "Combien de bouteilles de 1,5 L peut-on remplir avec 12 L ?"
+    reponseAttendue: "$12 \\div 1{,}5 = 8$ bouteilles. On cherche combien de fois 1,5 rentre dans 12."
+  - question: "On trouve que 4 kg de pommes coûtent 1,60 €. Ce résultat est-il vraisemblable ? Pourquoi ?"
+    reponseAttendue: "Non : cela ferait 0,40 € le kilo, ce qui est très peu. Il y a sans doute une erreur de virgule (par exemple 16 € au lieu de 1,60 €), ou d'opération."
+vocabulaire:
+  - terme: "vraisemblable"
+    definition: "Qui est plausible : un résultat vraisemblable a un ordre de grandeur cohérent avec la situation."
+  - terme: "ordre de grandeur"
+    definition: "Valeur approchée simple qui permet de contrôler un calcul, par exemple 2,9 × 4 est proche de 12."
+pourAllerPlusLoin: |
+  Pour contrôler un résultat, on peut aussi faire l'opération inverse : après $7{,}5 \div 0{,}5 = 15$, on vérifie
+  que $15 \times 0{,}5 = 7{,}5$. Cette habitude n'est pas exigée à chaque exercice, mais elle est très utile.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

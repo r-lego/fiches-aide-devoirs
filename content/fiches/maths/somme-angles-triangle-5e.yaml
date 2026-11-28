@@ -1,0 +1,83 @@
+id: maths/somme-angles-triangle-5e
+titre: "La somme des angles d'un triangle et sa démonstration"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.somme-angles-triangle
+prerequis: [maths/angles-paralleles-5e, maths/automatismes-angles-5e]
+voirAussi: [maths/automatismes-triangles-5e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Dans un triangle, la somme des trois angles est 180°. On le démontre en traçant, par un sommet, la parallèle au côté
+  opposé : les angles alternes-internes égaux, avec l'angle plat, donnent le résultat.
+programme:
+  attendus:
+    - "Connaître la somme des angles d'un triangle (180°)."
+    - "Savoir la démontrer avec une parallèle à un côté et les angles alternes-internes."
+    - "Calculer un angle d'un triangle (dont les cas isocèle, équilatéral, rectangle) à partir des deux autres."
+  horsProgramme:
+    - "Somme des angles d'un polygone à plus de trois côtés : autre sujet."
+    - "Angle extérieur d'un triangle : non cité dans l'item."
+comprendre: |
+  Dans **tout** triangle, la somme des mesures des trois angles est égale à **180°**, quelle que soit la forme du
+  triangle. Cela permet de calculer un angle quand on connaît les deux autres.
+  Dans un triangle **isocèle**, les angles à la base sont égaux. Dans un triangle **équilatéral**, les trois angles
+  valent 60°. Dans un triangle **rectangle**, un angle vaut 90°, donc les deux autres angles ont pour somme 90°.
+  **Pourquoi est-ce vrai ?** Soit un triangle ABC. On trace par A la parallèle (d) à (BC). Elle forme, de chaque côté de
+  l'angle $\widehat{A}$, deux angles : l'un est alterne-interne avec $\widehat{B}$ et lui est donc égal, l'autre est
+  alterne-interne avec $\widehat{C}$ et lui est égal. Ces deux angles, avec $\widehat{A}$, forment un **angle plat**
+  (180°) le long de la droite (d). Donc $\widehat{A} + \widehat{B} + \widehat{C} = 180°$.
+  Cette démonstration réutilise la propriété des angles et des parallèles : c'est un bon exemple de raisonnement
+  en géométrie.
+methode:
+  etapes:
+    - "Repérer les angles connus du triangle et l'angle cherché."
+    - "Écrire que la somme des trois angles est 180°."
+    - "Calculer : additionner les deux angles connus, puis soustraire de 180°."
+    - "Utiliser, si besoin, le type de triangle (isocèle : angles à la base égaux ; équilatéral : 60° ; rectangle : un angle de 90°)."
+    - "Conclure par une phrase et vérifier : le résultat est positif et la somme fait bien 180°."
+  redaction: "« Dans le triangle ABC, la somme des angles est égale à 180°. Donc $\\widehat{C} = 180° - (\\widehat{A} + \\widehat{B}) = 180° - (50° + 60°) = 70°$. »"
+exemples:
+  - enonce: "Dans le triangle ABC, $\\widehat{A} = 50°$ et $\\widehat{B} = 60°$. Calculer $\\widehat{C}$."
+    solution: "La somme des angles d'un triangle est 180°. $\\widehat{C} = 180° - (50° + 60°) = 180° - 110° = 70°$."
+  - enonce: "Un triangle isocèle en A a un angle au sommet $\\widehat{A} = 40°$. Calculer les angles à la base."
+    solution: "$\\widehat{B} + \\widehat{C} = 180° - 40° = 140°$. Les angles à la base sont égaux : chacun mesure $140° \\div 2 = 70°$."
+  - enonce: "Un triangle ABC est rectangle en A et $\\widehat{B} = 35°$. Calculer $\\widehat{C}$."
+    solution: "$\\widehat{C} = 180° - (90° + 35°) = 55°$."
+    commentaire: "Dans un triangle rectangle, les deux angles aigus ont pour somme 90° : $35° + 55° = 90°$."
+  - enonce: "Dans la figure où la parallèle à (BC) passe par A, l'angle alterne-interne de $\\widehat{B}$ mesure 62° et celui de $\\widehat{C}$ mesure 48°. Calculer $\\widehat{A}$."
+    solution: "Avec l'angle plat, $\\widehat{A} + 62° + 48° = 180°$, donc $\\widehat{A} = 180° - 110° = 70°$."
+contreExemples:
+  - enonce: "Un triangle a pour angles 90°, 60° et 40°."
+    pourquoiFaux: "Leur somme est $190°$, pas 180° : un tel triangle n'existe pas."
+  - enonce: "« Dans un triangle isocèle de sommet A, $\\widehat{B} = \\widehat{A}$. »"
+    pourquoiFaux: "Ce sont les angles à la base ($\\widehat{B}$ et $\\widehat{C}$) qui sont égaux, pas l'angle au sommet avec un des angles à la base (sauf cas équilatéral)."
+erreursFrequentes:
+  - erreur: "Oublier l'unité 180° ou écrire que la somme fait 360°."
+    cause: "L'élève confond avec la somme des angles d'un quadrilatère ou avec le tour complet."
+    commentAider: "Rappeler : trois angles d'un triangle forment un angle plat, 180°. Faire déchirer les coins d'un triangle en papier pour les mettre côte à côte."
+  - erreur: "Soustraire un seul angle de 180°."
+    cause: "Oubli d'additionner les deux angles connus d'abord."
+    commentAider: "Demander d'écrire la somme des deux angles connus avant de soustraire."
+expliquer:
+  - "Découper un triangle dans du papier, arracher les trois coins et les juxtaposer : ils forment une ligne droite (angle plat, 180°). C'est une vérification, pas une preuve."
+  - "Pour la démonstration, dessiner le triangle, tracer la parallèle par un sommet et colorier les angles égaux de la même couleur."
+questions:
+  - question: "Deux angles d'un triangle mesurent 45° et 85°. Quel est le troisième ?"
+    reponseAttendue: "$180° - (45° + 85°) = 50°$."
+  - question: "Un triangle isocèle a un angle à la base de 50°. Que mesure l'angle au sommet ?"
+    reponseAttendue: "Les deux angles à la base valent 50°, donc l'angle au sommet est $180° - 100° = 80°$."
+  - question: "Combien mesure chaque angle d'un triangle équilatéral ?"
+    reponseAttendue: "$180° \\div 3 = 60°$."
+  - question: "Dans la démonstration, quelle droite trace-t-on et pourquoi ?"
+    reponseAttendue: "La parallèle à un côté passant par le sommet opposé : elle fait apparaître des angles alternes-internes égaux aux deux autres angles du triangle."
+vocabulaire:
+  - terme: "angles à la base"
+    definition: "Dans un triangle isocèle, les deux angles situés aux extrémités du côté qui n'est pas égal aux deux autres ; ils sont égaux."
+  - terme: "angle plat"
+    definition: "Angle de 180° dont les côtés forment une droite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

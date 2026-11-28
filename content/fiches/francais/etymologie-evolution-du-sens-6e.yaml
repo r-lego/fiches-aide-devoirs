@@ -1,0 +1,87 @@
+id: francais/etymologie-evolution-du-sens-6e
+titre: "L'origine des mots et l'évolution de leur sens"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.etymologie-evolution-du-sens
+prerequis: []
+voirAussi: [francais/formation-des-mots-6e, francais/strategies-mot-inconnu-6e]
+dureeLecture: 4
+enBref: >
+  Beaucoup de mots français viennent d'autres langues, surtout du latin et du grec, et leur sens a changé avec le temps.
+  En 6e, l'élève est seulement sensibilisé : il découvre quelques origines et comprend qu'une même histoire peut
+  expliquer des mots de la même famille.
+programme:
+  attendus:
+    - "Se sensibiliser à l'étymologie : savoir que les mots ont une origine (latin, grec, autres langues) et une histoire."
+    - "Repérer, dans quelques mots, des éléments d'origine latine ou grecque qui aident à en comprendre le sens."
+    - "Découvrir, sur des exemples simples, que le sens d'un mot peut évoluer avec le temps."
+  horsProgramme:
+    - "Mémorisation d'étymologies ou de listes de racines : il s'agit d'une sensibilisation, pas d'un savoir à restituer."
+    - "Étude des lois d'évolution phonétique du latin au français."
+comprendre: |
+  L'**étymologie** est l'étude de l'origine des mots. Le français est né du latin parlé, puis il a emprunté des mots à
+  d'autres langues : le grec, l'arabe, l'italien, l'anglais… Connaître l'origine d'un mot peut l'éclairer.
+  Par exemple, « **aquarium** » contient le latin « aqua » (l'eau), comme « aquatique » ; « **thermomètre** » associe
+  deux racines grecques, « thermos » (chaud) et « metron » (mesure), que l'on retrouve dans « thermique » ou « mètre ».
+  Les mots changent aussi de sens. « **École** » vient d'un mot grec qui signifiait « loisir », « temps libre », puis
+  « lieu où l'on étudie ». Un mot peut aussi prendre un sens nouveau : « souris » désigne un petit animal, mais aussi
+  un objet d'ordinateur.
+  Pour l'adulte : l'objectif n'est pas de tout savoir, mais d'ouvrir la curiosité. Un élève qui sait que « aqua »
+  signifie « eau » peut deviner le sens d'« aqueduc ». L'élève apprend surtout à observer des mots de la même famille et
+  à utiliser le dictionnaire, qui indique souvent l'origine du mot.
+methode:
+  etapes:
+    - "Repérer un élément connu dans le mot (« aqua- » dans « aquarium », « -mètre » dans « thermomètre »)."
+    - "Chercher d'autres mots qui contiennent le même élément et dire ce qu'ils ont en commun."
+    - "Lire dans le dictionnaire l'indication d'origine (souvent entre crochets ou en début d'article) pour vérifier."
+    - "Dire ce que l'origine apporte au sens du mot aujourd'hui, et si ce sens a changé."
+  redaction: "« Le mot « aquarium » vient du latin « aqua », l'eau, que l'on retrouve dans « aquatique » : un aquarium est un récipient pour l'eau et les poissons. »"
+exemples:
+  - enonce: "À quelle origine commune peut-on rattacher « **aquatique** » et « **aqueduc** » ?"
+    solution: "Ils contiennent « aqua », mot latin qui signifie « eau » : l'aquatique vit dans l'eau, l'aqueduc conduit l'eau."
+    commentaire: "Exemple simple pour montrer qu'une origine commune éclaire des mots de la même famille."
+  - enonce: "Que signifient les éléments grecs « thermo- » et « -mètre » dans « **thermomètre** » ?"
+    solution: "« thermo- » signifie « chaleur » et « -mètre » « qui mesure » : un thermomètre mesure la température."
+    commentaire: "On retrouve « -mètre » dans « kilomètre », « baromètre », et « thermo- » dans « thermique »."
+  - enonce: "Le mot « **souris** » désigne un animal et un objet d'ordinateur. Que montre cet exemple ?"
+    solution: "Le sens d'un mot peut évoluer : un nom d'animal a été utilisé pour désigner un objet qui lui ressemble par la forme."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Tous les mots français viennent du latin. »"
+    pourquoiFaux: "Beaucoup viennent du latin, mais d'autres ont été empruntés au grec, à l'arabe (« sucre »), à l'italien (« balcon »), à l'anglais (« football »), etc."
+  - enonce: "(Affirmation fausse) « Le sens d'un mot ne change jamais. »"
+    pourquoiFaux: "Les mots évoluent : « souris » désigne aussi un objet d'ordinateur, « école » désignait à l'origine le loisir. Le dictionnaire donne parfois ces sens anciens."
+erreursFrequentes:
+  - erreur: "Croire qu'un mot a toujours eu le sens qu'on lui donne aujourd'hui."
+    cause: "L'élève n'a pas l'habitude de regarder l'histoire des mots."
+    commentAider: "Montrer un exemple simple de changement de sens (« souris ») et lire ensemble une origine dans un dictionnaire."
+  - erreur: "Rapprocher deux mots uniquement parce qu'ils se prononcent de la même façon (« mer » et « mère »)."
+    cause: "L'élève confond ressemblance de sons et origine commune."
+    commentAider: "Faire chercher l'origine dans le dictionnaire : « mer » et « mère » viennent de deux mots latins différents. L'étymologie sert de piste ; elle se vérifie."
+expliquer:
+  - "Comparer l'histoire d'un mot à une histoire de famille : on retrouve des ressemblances (le radical) entre cousins, mais chacun a pris sa propre voie. On peut dessiner un « arbre » de mots autour de « aqua »."
+  - "Proposer un jeu de piste : chercher dans le dictionnaire l'origine d'un mot choisi par l'élève et la lui faire raconter en une phrase."
+  - "Mettre en lien avec les autres matières : maths (« mètre », « géométrie »), sciences (« thermomètre »), histoire (« aqueduc »)."
+questions:
+  - question: "Que veut dire « étymologie » ?"
+    reponseAttendue: "L'étude de l'origine des mots."
+  - question: "De quelles langues peuvent venir des mots français ?"
+    reponseAttendue: "Surtout du latin et du grec, mais aussi d'autres langues (arabe, italien, anglais…)."
+  - question: "Que signifie « aqua » en latin, et dans quels mots le retrouve-t-on ?"
+    reponseAttendue: "« Eau » ; on le retrouve dans « aquarium », « aquatique », « aqueduc »."
+  - question: "Donne un exemple de mot dont le sens a évolué."
+    reponseAttendue: "Par exemple « souris » (animal, puis objet d'ordinateur)."
+vocabulaire:
+  - terme: "étymologie"
+    definition: "Étude de l'origine et de l'histoire des mots."
+  - terme: "racine"
+    definition: "Élément très ancien (latin ou grec) que l'on retrouve dans plusieurs mots."
+  - terme: "évolution du sens"
+    definition: "Changement, au fil du temps, de ce qu'un mot désigne."
+pourAllerPlusLoin: |
+  Pour les curieux : un dictionnaire d'étymologie ou la partie « origine du mot » d'un dictionnaire en ligne.
+  Ce n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,81 @@
+id: francais/ecrits-courts-grammaire-lexique-6e
+titre: "Écrire de courts textes pour appliquer une règle ou employer le lexique appris"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-ecrits-courts-grammaire-lexique
+prerequis: []
+voirAussi: [francais/ecrire-textes-personnels-6e, francais/reviser-ameliorer-texte-6e]
+dureeLecture: 4
+enBref: >
+  Pour retenir une règle de grammaire ou des mots nouveaux, rien ne vaut un petit texte à soi : quelques phrases,
+  un court paragraphe où l'on utilise la règle ou les mots étudiés. Cet écrit court est un exercice
+  d'application, pas une rédaction longue.
+programme:
+  attendus:
+    - "Produire des écrits courts (quelques phrases, un court paragraphe) pour appliquer une règle de grammaire étudiée."
+    - "Produire des écrits courts pour employer et mémoriser le lexique appris."
+  horsProgramme:
+    - "Les rédactions longues et complexes : ici, l'écrit est volontairement court et ciblé."
+    - "Une évaluation de l'originalité : on vérifie surtout que la règle ou les mots sont bien employés."
+comprendre: |
+  Comprendre une règle de grammaire ou connaître le sens d'un mot ne suffit pas : il faut les **utiliser**. L'écrit court est un entraînement : l'élève écrit quelques phrases
+  dans lesquelles il applique une règle (par exemple l'accord du verbe avec son sujet) ou emploie des mots nouveaux (par exemple le vocabulaire d'un thème).
+  Ce travail a deux avantages. Il fait passer de la règle apprise à la règle employée dans un vrai texte. Et il aide à mémoriser : un mot qu'on a écrit dans sa propre phrase se retient mieux
+  qu'un mot copié dans une liste.
+  La consigne est précise et courte : « Écris quatre phrases avec un sujet pluriel », « Écris un court paragraphe avec trois mots de la leçon sur la mer ». On vérifie ensuite que la consigne est respectée,
+  que les phrases sont correctes et qu'elles ont du sens.
+  L'adulte peut aider en proposant un petit contexte (une scène à décrire, un événement à raconter) qui donne envie d'écrire, et en relisant avec l'élève la règle visée avant la rédaction, puis après.
+methode:
+  etapes:
+    - "Lire la consigne et noter précisément ce qu'on doit employer (la règle, les mots)."
+    - "Relire la règle ou la liste des mots dans la leçon."
+    - "Imaginer une petite situation (un lieu, un personnage, une scène) pour donner du sens aux phrases."
+    - "Écrire les phrases demandées en soulignant la règle ou les mots employés."
+    - "Relire : la consigne est-elle respectée ? Les phrases sont-elles correctes et claires ? Les mots sont-ils bien orthographiés ?"
+  redaction: null
+exemples:
+  - enonce: "Consigne : écrire deux phrases avec un sujet pluriel et un verbe accordé."
+    solution: "Les enfants **courent** dans la cour. Mes voisins **arrosent** leurs fleurs chaque matin."
+    commentaire: "Le verbe est accordé avec son sujet pluriel (« courent », « arrosent »)."
+  - enonce: "Consigne : employer les mots « horizon », « vague » et « embarcation » dans un court paragraphe."
+    solution: "Au loin, à l'horizon, une petite embarcation avançait. Chaque vague la soulevait avant de la laisser retomber, et le pêcheur serrait fort sa rame."
+    commentaire: "Les trois mots sont employés avec leur vrai sens, dans un petit décor cohérent."
+  - enonce: "Consigne : écrire quatre phrases à l'imparfait sur un souvenir de vacances."
+    solution: "Quand j'étais petit, nous allions chez ma grand-mère. Elle habitait près de la mer. Chaque matin, nous ramassions des coquillages. Le soir, nous mangions sous un grand arbre."
+contreExemples:
+  - enonce: "Consigne : employer le mot « horizon » ; réponse : « L'horizon, c'est loin. »"
+    pourquoiFaux: "La phrase ne montre pas que l'élève sait employer le mot dans un vrai contexte, elle redéfinit le mot sans l'employer dans une situation. Une phrase comme « Le soleil se couche à l'horizon » montre l'emploi."
+  - enonce: "Consigne : quatre phrases avec un sujet pluriel ; réponse : « Le chien court. L'enfant joue. Le vent souffle. Le chat dort. »"
+    pourquoiFaux: "Tous les sujets sont au singulier : la consigne n'est pas respectée, même si les phrases sont correctes."
+erreursFrequentes:
+  - erreur: "Écrire des phrases correctes mais qui ne respectent pas la consigne."
+    cause: "L'élève écrit « de tête » sans relire la consigne."
+    commentAider: "Faire entourer dans la consigne les mots importants, puis cocher chacun dans le texte une fois écrit."
+  - erreur: "Employer un mot nouveau avec un sens approximatif, ou le placer dans une phrase qui n'a pas de sens."
+    cause: "L'élève veut juste « placer » le mot sans en avoir bien compris le sens."
+    commentAider: "Demander : « Que veut dire ce mot ? Peux-tu l'expliquer ? » Reformuler avec l'élève avant d'écrire."
+expliquer:
+  - "Comparer à l'apprentissage d'un sport : connaître la règle ne suffit pas, il faut jouer. Ces petits textes sont des matchs d'entraînement pour la grammaire et le vocabulaire."
+  - "Proposer un jeu de contraintes : écrire une phrase avec trois mots de la leçon, ou une phrase où le verbe est à un temps donné. Plus la contrainte est précise, plus l'élève se concentre sur l'objectif."
+  - "Prévoir un « carnet de mots » où l'élève écrit chaque mot nouveau avec une phrase personnelle : il relit le carnet régulièrement."
+  - "Lire les phrases à voix haute : l'oreille repère souvent un accord oublié ou une phrase bancale."
+questions:
+  - question: "Que demande exactement la consigne ?"
+    reponseAttendue: "Reformulation précise de la tâche : nombre de phrases, règle à appliquer, mots à employer."
+  - question: "Où as-tu employé la règle (ou le mot) ? Montre-le."
+    reponseAttendue: "L'élève souligne ou désigne dans son texte l'emploi de la règle ou du mot."
+  - question: "Ta phrase a-t-elle du sens si on ne connaît pas la leçon ?"
+    reponseAttendue: "Oui, la phrase est compréhensible seule, avec le mot bien employé."
+  - question: "Comment as-tu vérifié l'orthographe des mots nouveaux ?"
+    reponseAttendue: "En les recopiant depuis la leçon ou le dictionnaire et en les relisant."
+vocabulaire:
+  - terme: "écrit court"
+    definition: "Petit texte de quelques phrases, écrit pour s'entraîner."
+  - terme: "lexique"
+    definition: "Ensemble des mots d'un thème ou d'une leçon de vocabulaire."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

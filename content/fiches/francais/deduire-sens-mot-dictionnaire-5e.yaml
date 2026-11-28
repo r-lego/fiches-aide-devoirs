@@ -1,0 +1,91 @@
+id: francais/deduire-sens-mot-dictionnaire-5e
+titre: "Déduire, vérifier et rechercher le sens d'un mot (dictionnaire papier et numérique)"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.deduire-verifier-rechercher-sens-d-un-mot
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.dictionnaire-de-langue-papier-numerique
+prerequis: [francais/strategies-mot-inconnu-6e]
+voirAussi: [francais/polysemie-variations-de-sens-5e, francais/composition-prefixes-suffixes-5e]
+dureeLecture: 4
+enBref: >
+  Face à un mot inconnu, on commence par chercher des indices (la phrase, la famille du mot, sa
+  composition), on formule une hypothèse, puis on la vérifie dans un dictionnaire, papier ou
+  numérique. Il faut ensuite choisir, parmi les sens proposés, celui qui convient à la phrase.
+programme:
+  attendus:
+    - "Déduire le sens d'un mot inconnu à partir du contexte, de la famille du mot ou de sa composition."
+    - "Vérifier une hypothèse et rechercher un sens dans un dictionnaire de langue."
+    - "Utiliser le dictionnaire en version papier comme en version numérique : trouver l'entrée, lire les abréviations, choisir la bonne définition."
+  horsProgramme:
+    - "Connaître l'étymologie détaillée de chaque mot : le dictionnaire peut la donner, mais elle n'est pas exigée ici."
+    - "Maitriser toutes les abréviations des dictionnaires : les plus courantes (nom, verbe, adjectif) suffisent."
+comprendre: |
+  Chercher un mot dans le dictionnaire dès qu'il est inconnu n'est pas le bon premier réflexe : on perd le fil du texte
+  et on ne s'entraîne pas à comprendre. La démarche attendue en 5e a trois temps.
+  D'abord **déduire** : on relit la phrase, on cherche des indices (des mots proches de sens voisin ou opposé, la
+  situation décrite), on regarde si le mot ressemble à un mot connu (même famille) ou s'il se décompose (préfixe, radical, suffixe).
+  Ensuite **formuler une hypothèse** : « je pense que ce mot veut dire… », et la tester en remplaçant le mot par ma
+  proposition : la phrase garde-t-elle son sens ?
+  Enfin **vérifier** dans un dictionnaire de langue. Dans la version papier, on cherche à l'ordre alphabétique, avec
+  les mots repères en haut de page, et on cherche la forme de base : l'infinitif pour un verbe, le masculin singulier
+  pour un adjectif. Dans la version numérique, la recherche est plus rapide et propose parfois la forme de base
+  elle-même, mais il faut lire les définitions jusqu'au bout. Un mot a souvent plusieurs sens numérotés : on choisit
+  celui qui convient à la phrase de départ.
+methode:
+  etapes:
+    - "Relire la phrase entière et noter les indices (mots voisins, situation, ton)."
+    - "Chercher un mot de la même famille ou un préfixe, un radical, un suffixe connus."
+    - "Écrire une hypothèse de sens et la tester en remplaçant le mot dans la phrase."
+    - "Vérifier dans le dictionnaire, à la forme de base (infinitif, masculin singulier) : lire tous les sens."
+    - "Choisir la définition qui convient à la phrase et la reformuler avec ses propres mots."
+  redaction: "On peut noter dans un carnet : le mot, la phrase d'origine, sa définition choisie, un synonyme et une phrase écrite par l'élève."
+exemples:
+  - enonce: "« Après la longue marche, les randonneurs étaient **harassés** et s'écroulèrent sur l'herbe. » Que signifie « harassés » ?"
+    solution: "« Harassés » veut dire très fatigués, épuisés."
+    commentaire: "Indices : « longue marche » et « s'écroulèrent » montrent la fatigue. On vérifie ensuite dans le dictionnaire."
+  - enonce: "Dans « Elle **dissimulait** sa joie derrière un air sérieux », où chercher le mot dans le dictionnaire ?"
+    solution: "À l'entrée « dissimuler » (infinitif). Sens retenu : cacher, ne pas laisser voir."
+    commentaire: "Le dictionnaire ne donne pas les formes conjuguées : il faut retrouver l'infinitif. Le mot « sérieux » aide à comprendre qu'elle cache sa joie."
+  - enonce: "Le dictionnaire donne pour « clément » : 1. qui pardonne facilement ; 2. doux, agréable (en parlant du temps). Quel sens choisir dans « Les températures étaient clémentes en novembre » ?"
+    solution: "Le sens 2 : doux, agréable. On ne pardonne pas des températures."
+    commentaire: "Avant de choisir, on relit la phrase d'origine et on essaie chaque définition à la place du mot."
+contreExemples:
+  - enonce: "« Le mot « harassés » ressemble à « harceler », donc il veut dire « embêter quelqu'un ». »"
+    pourquoiFaux: "Deux mots qui se ressemblent n'ont pas toujours un lien de sens. Ici, la phrase parle de marche et d'effondrement, pas de quelqu'un qu'on embête. On vérifie toujours son hypothèse dans le contexte puis dans le dictionnaire."
+  - enonce: "« Je cherche « dissimulait » dans le dictionnaire à la lettre D, entre « dissimulation » et « dissimuler ». »"
+    pourquoiFaux: "La forme « dissimulait » (imparfait) n'est pas une entrée. On cherche l'infinitif « dissimuler ». Il n'est pas faux de passer par « dissimulation » pour comprendre la famille, mais ce n'est pas le mot cherché."
+erreursFrequentes:
+  - erreur: "Prendre la première définition du dictionnaire sans relire la phrase."
+    cause: "L'élève pense que le premier sens est toujours le bon, alors que les mots ont souvent plusieurs sens."
+    commentAider: "Demander de remplacer le mot par chaque définition à tour de rôle et de dire laquelle « sonne juste » dans la phrase."
+  - erreur: "Chercher un verbe conjugué ou un pluriel directement."
+    cause: "L'élève recopie le mot tel qu'il est écrit dans la phrase."
+    commentAider: "Rappeler : infinitif pour un verbe, masculin singulier pour un adjectif, singulier pour un nom. Faire retrouver la forme de base avant de chercher."
+expliquer:
+  - "Comparer avec une enquête : le contexte donne des indices, le dictionnaire est la vérification. On ne conclut pas sans preuve, mais on peut déjà avoir une piste."
+  - "Demander à l'élève de cacher le mot et de proposer trois mots possibles à sa place : cela l'aide à voir que le contexte restreint les sens possibles."
+  - "Montrer la même recherche sur papier et sur écran : l'élève voit que la démarche (forme de base, lecture de tous les sens) reste identique."
+questions:
+  - question: "Quels indices de la phrase t'aident à deviner le mot ?"
+    reponseAttendue: "Des mots voisins, une situation, un contraste : l'élève les cite et en déduit un sens possible."
+  - question: "Sous quelle forme cherche-t-on « sont partis » dans un dictionnaire ?"
+    reponseAttendue: "À l'infinitif : « partir »."
+  - question: "Le dictionnaire donne trois sens pour un mot : comment choisir ?"
+    reponseAttendue: "On remplace le mot de la phrase par chaque définition et on garde celle qui convient au contexte."
+  - question: "Quelle différence y a-t-il entre chercher dans un dictionnaire papier et sur écran ?"
+    reponseAttendue: "Papier : ordre alphabétique et mots repères. Numérique : saisie du mot, résultat rapide ; dans les deux cas, on lit toutes les définitions."
+vocabulaire:
+  - terme: "entrée"
+    definition: "Le mot cherché, écrit en gras ou en tête de chaque article du dictionnaire."
+  - terme: "contexte"
+    definition: "Les mots et la situation autour d'un mot, qui aident à en comprendre le sens."
+  - terme: "définition"
+    definition: "Phrase qui explique le sens d'un mot. Un mot a parfois plusieurs définitions numérotées."
+pourAllerPlusLoin: |
+  On peut montrer à l'élève un dictionnaire de synonymes ou un dictionnaire des difficultés du français. Ce n'est pas
+  demandé au niveau, mais cela prolonge utilement l'usage du dictionnaire de langue.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

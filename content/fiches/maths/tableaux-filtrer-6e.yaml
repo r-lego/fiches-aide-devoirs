@@ -1,0 +1,85 @@
+id: maths/tableaux-filtrer-6e
+titre: "Mesurer, construire un tableau, filtrer des données"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.donnees-probabilites.mesures-tableau
+  - college-c3-2025.maths.6e.donnees-probabilites.tableau-construire
+  - college-c3-2025.maths.6e.donnees-probabilites.donnees-filtrer
+prerequis: [maths/lecture-tableaux-diagrammes-6e]
+voirAussi: [maths/enquete-6e]
+dureeLecture: 5
+enBref: >
+  Pour organiser des données, on les range dans un tableau : une ligne par individu (ou par catégorie), une colonne par
+  caractère. Filtrer, c'est ne garder que les lignes qui respectent un critère, pour faire un choix.
+programme:
+  attendus:
+    - "Réaliser des mesures (longueurs, durées, masses…) et les consigner dans un tableau."
+    - "Construire un tableau simple pour présenter des données (observations, caractères)."
+    - "Faire un choix en filtrant les données d'un tableau selon un critère."
+  horsProgramme:
+    - "Les tableaux croisés complexes, le tableur et les formules ne sont pas à exiger."
+    - "Les calculs de moyenne et de médiane ne sont pas à ce niveau."
+comprendre: |
+  Un tableau range des informations pour les retrouver facilement. Chaque **colonne** correspond à un **caractère**
+  (une information relevée : la taille, la couleur préférée, le prix…), chaque **ligne** à un individu ou à une
+  observation (un élève, un objet). Le tableau a un **titre**, les colonnes ont un **intitulé** et une **unité**.
+  Quand on réalise des **mesures**, on les consigne au fur et à mesure : par exemple la longueur de 6 crayons en
+  centimètres. On vérifie l'unité à chaque ligne.
+  Pour **construire** un tableau, on décide d'abord quels caractères on garde, puis on dessine l'en-tête, puis on remplit
+  ligne par ligne. Un caractère peut être un nombre (taille) ou une catégorie (sport préféré).
+  **Filtrer** les données, c'est ne garder que les lignes qui respectent un **critère** (un ou plusieurs). On s'en sert
+  pour **choisir** : un forfait mobile dont le prix est inférieur à 20 € et qui offre au moins 10 Go. On élimine les lignes
+  qui ne conviennent pas, et on se demande ensuite lesquelles restent (éventuellement avec un deuxième critère).
+methode:
+  etapes:
+    - "Décider des caractères à relever (colonnes) et de l'unité de chacun."
+    - "Dessiner le tableau avec un titre et des intitulés de colonnes."
+    - "Remplir une ligne par individu ou observation, en vérifiant les unités."
+    - "Pour filtrer : écrire le ou les critères, puis barrer ou colorier les lignes qui ne les respectent pas."
+    - "Lire les lignes restantes et conclure (choix final, ou nombre de lignes retenues)."
+exemples:
+  - enonce: "On mesure la longueur de 4 crayons : 12 cm, 15 cm, 9 cm, 15 cm. Construire le tableau."
+    solution: "Tableau « Longueur des crayons » : une ligne par crayon (crayon 1, 2, 3, 4) et une colonne « longueur (cm) » avec 12, 15, 9, 15."
+  - enonce: "On interroge 5 élèves sur leur sport préféré : foot, danse, foot, judo, danse. Construire un tableau de présentation."
+    solution: "Tableau à deux colonnes : sport (foot, danse, judo) et nombre d'élèves (2, 2, 1). Total : 5 élèves."
+  - enonce: "Forfait A : 15 € et 8 Go. Forfait B : 18 € et 12 Go. Forfait C : 25 € et 30 Go. On veut un forfait de moins de 20 € avec au moins 10 Go. Lequel choisir ?"
+    solution: "A est à moins de 20 € mais a seulement 8 Go : éliminé. C coûte plus de 20 € : éliminé. B convient : 18 € et 12 Go."
+    commentaire: "On applique les deux critères ligne par ligne."
+contreExemples:
+  - enonce: "Un tableau de tailles contient « 1,45 », « 150 cm » et « 1,38 m » sans indiquer d'unité commune. « C'est bon, on peut comparer. »"
+    pourquoiFaux: "Les unités sont mélangées. Il faut tout convertir dans la même unité (par exemple 145 cm, 150 cm, 138 cm) pour comparer."
+  - enonce: "Pour filtrer les forfaits « moins de 20 € et au moins 10 Go », on garde le forfait C (25 €, 30 Go)."
+    pourquoiFaux: "C ne respecte pas le critère « moins de 20 € ». Un filtre à deux critères ne garde que les lignes qui respectent les deux."
+erreursFrequentes:
+  - erreur: "Oublier les unités ou mélanger les unités dans une même colonne."
+    cause: "L'élève recopie les nombres tels qu'ils sont mesurés ou donnés."
+    commentAider: "Faire écrire l'unité dans l'intitulé de la colonne et vérifier chaque ligne."
+  - erreur: "Appliquer un seul critère quand il y en a deux."
+    cause: "Après avoir trouvé une ligne qui convient au premier critère, l'élève s'arrête."
+    commentAider: "Faire cocher chaque critère dans une petite colonne à droite : la ligne n'est gardée que si toutes les cases sont cochées."
+expliquer:
+  - "Faire réaliser des mesures simples (taille des mains, durée de trajets) et les noter dans un tableau tout de suite."
+  - "Comparer le tableau à un casier : chaque ligne est un individu, chaque colonne une information rangée au même endroit."
+  - "Jouer à « choisir un cadeau » avec un tableau de prix et de caractéristiques, et laisser l'élève poser ses critères."
+questions:
+  - question: "Qu'est-ce qu'un caractère dans un tableau de données ?"
+    reponseAttendue: "Une information relevée pour chaque individu (par exemple la taille ou le sport préféré) : une colonne du tableau."
+  - question: "Pourquoi écrit-on l'unité dans l'en-tête de colonne ?"
+    reponseAttendue: "Pour que toutes les valeurs d'une même colonne soient lues avec la même unité."
+  - question: "Dans le tableau des forfaits (A : 15 € et 8 Go, B : 18 € et 12 Go, C : 25 € et 30 Go), lesquels coûtent moins de 20 € ?"
+    reponseAttendue: "A et B."
+  - question: "Comment fait-on un choix avec deux critères ?"
+    reponseAttendue: "On garde seulement les lignes qui respectent les deux critères à la fois."
+vocabulaire:
+  - terme: "caractère"
+    definition: "Information relevée sur chaque individu (taille, couleur, prix…)."
+  - terme: "critère"
+    definition: "Condition que doit respecter une donnée pour être retenue."
+  - terme: "filtrer"
+    definition: "Ne garder, dans un tableau, que les lignes qui respectent un ou plusieurs critères."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

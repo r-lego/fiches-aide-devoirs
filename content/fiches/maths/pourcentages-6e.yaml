@@ -1,0 +1,82 @@
+id: maths/pourcentages-6e
+titre: "Les pourcentages : sens, proportion et pourcentage d'un nombre"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.nombres-calcul.pourcentage-definition
+  - college-c3-2025.maths.6e.nombres-calcul.pourcentages
+prerequis: [maths/decimaux-reconnaitre-ecritures-6e, maths/fractions-operateur-6e]
+voirAussi: [maths/fractions-comparer-6e, maths/decimaux-multiplication-6e]
+dureeLecture: 5
+enBref: >
+  Un pourcentage est une fraction de dénominateur 100 : 25 % signifie 25 pour 100, soit 25/100.
+  Pour exprimer une proportion en pourcentage, on cherche la fraction équivalente sur 100. Pour
+  appliquer un pourcentage, on prend cette fraction de la quantité : 25 % de 60, c'est 15.
+programme:
+  attendus:
+    - "Connaître la définition d'un pourcentage : p % signifie $\\frac{p}{100}$."
+    - "Comprendre le sens d'un pourcentage, notamment 50 %, 25 %, 10 % (la moitié, le quart, le dixième)."
+    - "Calculer une proportion (rapport entre une partie et le tout) et l'exprimer en pourcentage dans des cas simples."
+    - "Appliquer un pourcentage à une grandeur ou à un nombre (remise, effectif)."
+  horsProgramme:
+    - "Les pourcentages d'évolution (augmentation, diminution, coefficient multiplicateur) : notions de cycle 4."
+comprendre: |
+  Un pourcentage exprime une proportion « sur 100 ». Dire que 25 % des élèves d'un collège aiment le basket, c'est dire que 25 élèves sur 100 l'aiment, ou, de façon équivalente, un quart d'entre eux. Le signe % se lit « pour cent » et représente le dénominateur 100 : $25\ \% = \frac{25}{100} = 0{,}25$.
+  Quelques pourcentages à connaître : 50 % = la moitié, 25 % = le quart, 10 % = le dixième, 100 % = la totalité.
+  Pour exprimer une proportion en pourcentage, on cherche une fraction égale de dénominateur 100. Si 12 élèves sur 20 sont demi-pensionnaires : $\frac{12}{20} = \frac{60}{100} = 60\ \%$.
+  Pour appliquer un pourcentage à un nombre, on prend la fraction correspondante du nombre : 25 % de 60 se calcule par $\frac{25}{100} \times 60$, ou en prenant le quart de 60, soit 15. Pour 10 %, on divise par 10 ; pour 20 %, on peut prendre 10 % puis doubler.
+methode:
+  etapes:
+    - "Lire le pourcentage comme une fraction de dénominateur 100 (25 % = 25/100)."
+    - "Pour une proportion partie/tout : écrire la fraction partie/tout, la transformer en fraction de dénominateur 100, lire le pourcentage."
+    - "Pour appliquer un pourcentage : repérer s'il correspond à une fraction simple (50 % = 1/2, 25 % = 1/4, 10 % = 1/10) ou le calculer par $\\frac{p}{100} \\times$ la quantité."
+    - "Conclure par une phrase avec l'unité (euros, élèves, mètres)."
+  redaction: "On écrit : $20\\ \\%$ de $80 = \\frac{20}{100} \\times 80 = 16$. Une remise de 20 % sur 80 € est de 16 €."
+exemples:
+  - enonce: "Écrire 25 %, 50 % et 10 % en fractions, puis en nombres décimaux."
+    solution: "$25\\ \\% = \\frac{25}{100} = 0{,}25$ (un quart) ; $50\\ \\% = \\frac{50}{100} = 0{,}5$ (une moitié) ; $10\\ \\% = \\frac{10}{100} = 0{,}1$ (un dixième)."
+  - enonce: "Dans une classe de 20 élèves, 12 sont demi-pensionnaires. Quel pourcentage cela représente-t-il ?"
+    solution: "$\\frac{12}{20} = \\frac{60}{100}$, soit 60 % des élèves."
+    commentaire: "On passe de 20 à 100 en multipliant par 5 ; on fait de même au numérateur."
+  - enonce: "Calculer 25 % de 60 et 10 % de 350."
+    solution: "$25\\ \\%$ de $60 = 60 \\div 4 = 15$ ; $10\\ \\%$ de $350 = 350 \\div 10 = 35$."
+  - enonce: "Un jeu coûte 30 €. Une remise de 20 % est accordée. Quel est le prix à payer ?"
+    solution: "$20\\ \\%$ de $30 = \\frac{20}{100} \\times 30 = 6$ : la remise est de 6 €. Prix à payer : $30 - 6 = 24$ €."
+    commentaire: "On pouvait aussi calculer 10 % (3 €) puis doubler : 6 €."
+contreExemples:
+  - enonce: "Si 12 élèves sur 20 sont demi-pensionnaires, cela fait 12 % des élèves."
+    pourquoiFaux: "12 % signifierait 12 élèves sur 100. Sur 20 élèves, la proportion est $\\frac{12}{20} = \\frac{60}{100}$, soit 60 %."
+  - enonce: "10 % de 50 € est égal à 10 €."
+    pourquoiFaux: "10 % signifie $\\frac{10}{100}$, donc un dixième : $50 \\div 10 = 5$ €. Le nombre 10 de « 10 % » est seulement un numérateur sur 100, pas une somme en euros."
+erreursFrequentes:
+  - erreur: "Confondre le pourcentage et la quantité (dire que 20 % de 80 est 20)."
+    cause: "L'élève lit « 20 » et le recopie, sans voir que le pourcentage est une fraction de 100."
+    commentAider: "Demander : « Si c'était 100 %, combien aurait-on ? Et pour 20 %, plus ou moins ? » Faire passer par les fractions simples (20 % = 1/5)."
+  - erreur: "Oublier de passer sur 100 pour exprimer une proportion (écrire 12/20 = 12 %)."
+    cause: "L'élève recopie le numérateur sans chercher la fraction égale de dénominateur 100."
+    commentAider: "Demander : « Par combien multiplie-t-on 20 pour obtenir 100 ? » puis faire la même opération sur 12."
+expliquer:
+  - "Utiliser une grille de 100 carreaux : colorier 25 carreaux représente 25 %, c'est un quart de la grille. Colorier 60 carreaux, 60 %. Le lien entre pourcentage, fraction et décimal devient visible."
+  - "Pour 10 %, 25 %, 50 % : partir de la monnaie. 10 % de 50 €, c'est le dixième : 5 €. 50 % de 50 € est la moitié, soit 25 €. 25 % est le quart, soit 12,50 €."
+  - "Faire écrire un tableau à trois colonnes (pourcentage, fraction, décimal) pour 1 %, 10 %, 25 %, 50 %, 75 %, 100 % et le garder sous les yeux."
+questions:
+  - question: "Que signifie 40 % ?"
+    reponseAttendue: "40 pour 100, soit $\\frac{40}{100} = \\frac{2}{5} = 0{,}4$."
+  - question: "Quel pourcentage représente 3 élèves sur 4 ?"
+    reponseAttendue: "$\\frac{3}{4} = \\frac{75}{100}$ : 75 %."
+  - question: "Calculer 50 % de 18 € et 25 % de 18 €."
+    reponseAttendue: "9 € et 4,50 €."
+  - question: "Un livre coûte 15 €. Il est soldé à -10 %. Quel est son prix ?"
+    reponseAttendue: "10 % de 15 € est 1,50 € ; le prix est $15 - 1{,}50 = 13{,}50$ €."
+vocabulaire:
+  - terme: "pourcentage"
+    definition: "Une proportion exprimée « pour cent », c'est-à-dire par une fraction de dénominateur 100."
+  - terme: "proportion"
+    definition: "Le rapport entre une partie et le tout."
+  - terme: "remise"
+    definition: "Une réduction de prix, souvent exprimée en pourcentage."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

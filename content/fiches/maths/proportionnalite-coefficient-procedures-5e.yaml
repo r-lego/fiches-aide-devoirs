@@ -1,0 +1,105 @@
+id: maths/proportionnalite-coefficient-procedures-5e
+titre: "Résoudre un problème de proportionnalité : linéarité, retour à l'unité, coefficient"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.coefficient-proportionnalite
+  - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-automatismes
+prerequis: [maths/proportionnalite-reconnaitre-situations-5e, maths/proportionnalite-6e]
+voirAussi: [maths/pourcentages-proportions-5e, maths/proportionnalite-tableau-graphique-5e]
+dureeLecture: 5
+enBref: >
+  Dans une situation de proportionnalité, on peut calculer une valeur manquante de trois façons : en utilisant la
+  linéarité (doubler, ajouter), en revenant à l'unité (ce que vaut 1), ou en utilisant le coefficient de
+  proportionnalité (prix unitaire, vitesse moyenne, échelle). Il faut savoir choisir la plus simple.
+programme:
+  attendus:
+    - "Reconnaitre si une situation relève de la proportionnalité, puis mobiliser une procédure adaptée : linéarité (multiplicative ou additive), retour à l'unité."
+    - "Utiliser un coefficient de proportionnalité dans des contextes concrets : prix unitaire, vitesse moyenne, échelle."
+    - "Calculer des pourcentages simples à partir d'une situation de proportionnalité (exemple des résultats d'une élection de délégués)."
+  horsProgramme:
+    - "Le produit en croix présenté comme une règle à appliquer sans compréhension : à ce niveau, on s'appuie sur la linéarité et le retour à l'unité."
+    - "Les changements d'unités composées (km/h en m/s) avec des calculs longs."
+comprendre: |
+  Dans une situation de proportionnalité, un seul coefficient relie les deux grandeurs, et plusieurs façons de
+  calculer s'offrent à nous. Le choix dépend des nombres.
+  La **linéarité multiplicative** : si l'on multiplie une valeur par un nombre, l'autre est multipliée par ce nombre.
+  Recette pour 4 personnes, 240 g de riz : pour 8 personnes, on double, 480 g ; pour 2 personnes, on divise par 2, 120 g.
+  La **linéarité additive** : on additionne des valeurs connues. Pour 6 personnes, 6 = 2 + 4, donc
+  120 + 240 = 360 g.
+  Le **retour à l'unité** : on calcule la valeur pour 1, puis on multiplie. Pour 1 personne : $240 \div 4 = 60$ g ; pour
+  6 personnes : $60 \times 6 = 360$ g.
+  Le **coefficient de proportionnalité** est ce « pour 1 » : il porte souvent un nom dans le contexte. En prix, c'est le
+  prix unitaire (€ par kg) ; en déplacement, la vitesse moyenne (km par heure) ; sur une carte, l'échelle. Pour
+  trouver une valeur, on multiplie par ce coefficient, et pour retrouver l'autre grandeur on divise par lui.
+  Les résultats d'une élection illustrent aussi la proportionnalité : un candidat qui a 6 voix sur 24 a $\frac{6}{24}$
+  des voix, soit 25 %.
+methode:
+  etapes:
+    - "S'assurer que la situation est de proportionnalité (la quantité double si le nombre double)."
+    - "Repérer la valeur connue et la valeur cherchée. Si l'une est un multiple, un diviseur ou une somme de valeurs connues, utiliser la linéarité."
+    - "Sinon, calculer la valeur pour une unité (retour à l'unité), ou le coefficient, puis multiplier."
+    - "Conclure par une phrase avec l'unité, et vérifier que le résultat est plausible (plus de personnes, plus de farine)."
+  redaction: "Sur la copie : « Pour 4 personnes : 240 g. Pour 1 personne : $240 \\div 4 = 60$ g. Pour 6 personnes : $60 \\times 6 = 360$ g. »"
+exemples:
+  - enonce: "Pour 4 personnes, une recette demande 240 g de riz. Quelles quantités pour 2, 8 et 6 personnes ?"
+    solution: "2 personnes : $240 \\div 2 = 120$ g. 8 personnes : $240 \\times 2 = 480$ g. 6 personnes : $120 + 240 = 360$ g (car 6 = 2 + 4)."
+    commentaire: "Ces trois cas correspondent aux automatismes du niveau : on verbalise la procédure (« pour 8, je double ; pour 6, j'additionne les valeurs de 2 et de 4 »)."
+  - enonce: "Un kilogramme de tomates coûte 2,80 €. Quel est le prix de 3 kg ? de 4,3 kg ?"
+    solution: "3 kg : $2{,}80 \\times 3 = 8{,}40$ €. 4,3 kg : $2{,}80 \\times 4{,}3 = 12{,}04$ €."
+    commentaire: "Le prix de 1 kg est le coefficient de proportionnalité (le prix unitaire). Calcul de $2{,}8 \\times 4{,}3$ : $2{,}8 \\times 4 = 11{,}2$ puis $2{,}8 \\times 0{,}3 = 0{,}84$, total $12{,}04$."
+  - enonce: "Une voiture roule à vitesse moyenne constante et parcourt 150 km en 2 h. Quelle est sa vitesse moyenne ? Quelle distance parcourt-elle en 3 h ?"
+    solution: "Vitesse moyenne : $150 \\div 2 = 75$ km/h. En 3 h : $75 \\times 3 = 225$ km."
+    commentaire: "La vitesse moyenne est le coefficient : elle donne la distance parcourue en 1 h."
+  - enonce: "Sur une carte à l'échelle $\\frac{1}{50\\,000}$, deux villes sont distantes de 3 cm. Quelle est la distance réelle ?"
+    solution: "$3 \\times 50\\,000 = 150\\,000$ cm, soit 1 500 m ou 1,5 km."
+    commentaire: "L'échelle indique que 1 cm sur la carte représente 50 000 cm en réalité."
+contreExemples:
+  - enonce: "Une recette pour 4 personnes demande 240 g de riz, donc pour 6 personnes il en faut 240 + 2 = 242 g. (faux)"
+    pourquoiFaux: "On a ajouté le nombre de personnes supplémentaires directement aux grammes : la quantité de riz par personne n'est pas la même. 6 personnes demandent 1,5 fois plus que 4 personnes, soit $240 \\times 1{,}5 = 360$ g."
+  - enonce: "Une voiture roule 150 km en 2 h, donc en 4 h elle roule 150 + 2 = 152 km. (faux)"
+    pourquoiFaux: "Quand le temps double, la distance double aussi : $150 \\times 2 = 300$ km. On ne peut pas ajouter l'heure supplémentaire aux kilomètres."
+erreursFrequentes:
+  - erreur: "Appliquer une procédure additive au lieu de multiplicative (ajouter le même nombre aux deux grandeurs)."
+    cause: "L'élève cherche la procédure « qui marche toujours » et se rabat sur l'addition."
+    commentAider: "Faire vérifier avec un cas simple : si pour 4 personnes il faut 240 g, que faut-il pour 8 personnes ? Le doublement montre que l'on multiplie, on n'ajoute pas un même nombre."
+  - erreur: "Se tromper dans le retour à l'unité : diviser dans le mauvais sens, ou multiplier alors qu'il fallait diviser."
+    cause: "L'élève ne s'appuie pas sur le sens : « par personne » veut dire diviser par le nombre de personnes."
+    commentAider: "Demander : « Pour une seule personne, faut-il plus ou moins de riz que pour quatre ? » Le sens du résultat guide l'opération."
+  - erreur: "Oublier l'unité ou la phrase de conclusion dans un problème."
+    cause: "L'élève s'arrête au calcul numérique."
+    commentAider: "Demander de relire la question et d'y répondre par une phrase complète, avec l'unité (g, €, km/h, km)."
+expliquer:
+  - "Faire un tableau à deux lignes sur un brouillon (personnes, grammes). On écrit les flèches « ×2 » entre les colonnes pour que l'élève voie la linéarité. Pour 6 personnes, on peut ajouter les colonnes de 2 et de 4."
+  - "Pour le retour à l'unité, traduire en phrase : « Pour une seule personne, il faut 60 g ; pour 6 personnes, six fois plus. » On trouve l'unité d'abord parce que 1 est le cas le plus facile à comparer."
+  - "Associer le coefficient à une étiquette du quotidien : le prix au kilo en magasin, la vitesse affichée sur un compteur, l'échelle écrite sur une carte. Chaque fois, on multiplie par ce nombre pour passer à la grandeur cherchée."
+questions:
+  - question: "Une recette pour 4 personnes utilise 6 œufs. Combien d'œufs pour 2 personnes ? pour 12 personnes ?"
+    reponseAttendue: "2 personnes : 3 œufs (on divise par 2) ; 12 personnes : 18 œufs (on multiplie par 3)."
+  - question: "3 m de ruban coûtent 7,50 €. Quel est le prix d'1 m ? Et de 8 m ?"
+    reponseAttendue: "1 m : $7{,}50 \\div 3 = 2{,}50$ € ; 8 m : $2{,}50 \\times 8 = 20$ €."
+  - question: "Un cycliste parcourt 45 km en 3 h à vitesse constante. Quelle est sa vitesse moyenne ?"
+    reponseAttendue: "$45 \\div 3 = 15$ km/h."
+  - question: "Résultats d'une élection : Alexis 6 voix, Chloé 12, Salma 3, Djibril 3, soit 24 voix. Quel est le pourcentage de voix de Chloé ?"
+    reponseAttendue: "$\\frac{12}{24} = \\frac{1}{2} = 50\\,\\%$."
+  - question: "À l'échelle 1/100 000, 2 cm sur la carte, c'est quelle distance réelle ?"
+    reponseAttendue: "$2 \\times 100\\,000 = 200\\,000$ cm, soit 2 km."
+vocabulaire:
+  - terme: "retour à l'unité"
+    definition: "Procédure qui consiste à calculer d'abord la valeur correspondant à 1, puis à la multiplier."
+  - terme: "prix unitaire"
+    definition: "Le prix d'une unité (1 kg, 1 litre, 1 objet) : c'est un coefficient de proportionnalité."
+  - terme: "vitesse moyenne"
+    definition: "La distance parcourue en 1 heure si le mouvement est régulier (par exemple en km/h)."
+  - terme: "échelle"
+    definition: "Le rapport entre une longueur sur le plan ou la carte et la longueur réelle (1/50 000 : 1 cm pour 50 000 cm)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachements couverts : coefficient (prix unitaire, vitesse moyenne, echelle en exemples 2 a 4 et questions) ; Automatismes (recette 2, 8, 6 personnes, tomates 3 kg et 4,3 kg, pourcentage de voix des delegues : exemple 1, 2 et question 4). Reconnaissance de la proportionnalite renvoyee a la fiche prerequise (etape 1 de la methode)."
+      - "Calculs recalcules (120, 480, 360 ; 2,8x4,3=12,04 ; 75 km/h, 225 km ; 150 000 cm=1,5 km ; 3 ; 18 ; 2,50 ; 20 ; 15 km/h ; 50 % ; 2 km) : tous justes."
+      - "Mineur : prerequis maths/proportionnalite-6e n'existe pas (voir proportionnalite-definition-6e et proportionnalite-resoudre-6e) ; l'enonce de l'exemple 3 dit « vitesse moyenne constante », formulation a nuancer sans etre fausse."
+  majLe: 2026-11-28

@@ -1,0 +1,91 @@
+id: maths/multiples-diviseurs-5e
+titre: "Multiples, diviseurs et critères de divisibilité par 3 et par 9"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.multiples-diviseurs
+  - college-c4-2026.maths.5e.nombres-calcul.criteres-divisibilite-3-9
+prerequis: [maths/automatismes-calcul-entiers-decimaux-5e]
+voirAussi: [maths/fractions-addition-soustraction]
+dureeLecture: 4
+enBref: >
+  Un nombre est un multiple d'un autre quand il se trouve dans sa table de multiplication ; l'autre est
+  alors un diviseur. Un nombre est divisible par 3 (ou par 9) quand la somme de ses chiffres
+  est un multiple de 3 (ou de 9).
+programme:
+  attendus:
+    - "Utiliser les mots multiple et diviseur, et trouver des multiples et des diviseurs d'un nombre entier."
+    - "Savoir qu'un entier a est un diviseur de b quand b = a × k avec k entier, c'est-à-dire quand le reste de la division euclidienne est nul."
+    - "Connaître et utiliser les critères de divisibilité par 3 et par 9 (somme des chiffres)."
+  horsProgramme:
+    - "La décomposition en facteurs premiers, le PGCD et le PPCM : ils viennent en 4e et en 3e."
+    - "La notion de nombre premier n'est pas exigée ici."
+comprendre: |
+  Les **multiples** d'un nombre sont les résultats de sa table : 7, 14, 21, 28… sont les multiples de 7 (et 0 aussi).
+  On dit que 21 est un multiple de 7, et que 7 est un **diviseur** de 21, parce que $21 = 7 \times 3$ : la division de
+  21 par 7 tombe juste, avec un reste égal à 0. Les diviseurs de 12 sont 1, 2, 3, 4, 6 et 12. Pour les trouver sans
+  en oublier, on cherche les produits qui donnent 12 : $1 \times 12$, $2 \times 6$, $3 \times 4$.
+  Les **critères de divisibilité** évitent de poser la division. Pour 3 et pour 9, on additionne les chiffres :
+  si la somme est un multiple de 3, le nombre est divisible par 3 ; si elle est un multiple de 9, il est divisible
+  par 9. Par exemple $4\,521$ a pour somme de chiffres $4 + 5 + 2 + 1 = 12$ : divisible par 3, mais pas par 9.
+  Attention : un multiple de 9 est toujours un multiple de 3 (puisque 9 = 3 × 3), mais l'inverse est faux : 12 est
+  divisible par 3 sans l'être par 9.
+methode:
+  etapes:
+    - "Pour savoir si b est un multiple de a, chercher un entier k tel que a × k = b, ou faire la division euclidienne et vérifier que le reste est 0."
+    - "Pour lister les diviseurs d'un nombre, chercher les produits de deux entiers qui donnent ce nombre, en essayant 1, 2, 3… dans l'ordre jusqu'à la racine approchée."
+    - "Pour 3 ou 9, calculer la somme des chiffres, puis regarder si cette somme est dans la table de 3 ou de 9 (on peut recommencer si la somme a elle-même plusieurs chiffres)."
+    - "Conclure par une phrase : « Le nombre … est divisible par …, car la somme de ses chiffres est … »."
+  redaction: "Sur la copie : « $4 + 5 + 2 + 1 = 12$, et 12 est un multiple de 3 mais pas de 9. Donc 4 521 est divisible par 3 mais pas par 9. »"
+exemples:
+  - enonce: "Donner les multiples de 7 inférieurs à 50. 63 est-il un multiple de 7 ?"
+    solution: "7 ; 14 ; 21 ; 28 ; 35 ; 42 ; 49 (en plus de 0). Oui, $63 = 7 \\times 9$."
+    commentaire: null
+  - enonce: "Trouver tous les diviseurs de 36."
+    solution: "$36 = 1 \\times 36 = 2 \\times 18 = 3 \\times 12 = 4 \\times 9 = 6 \\times 6$. Les diviseurs de 36 sont 1, 2, 3, 4, 6, 9, 12, 18 et 36."
+    commentaire: "Les diviseurs vont par paires : on s'arrête quand les deux nombres se rejoignent (6 × 6)."
+  - enonce: "4 521 est-il divisible par 3 ? par 9 ?"
+    solution: "$4 + 5 + 2 + 1 = 12$. 12 est un multiple de 3, donc 4 521 est divisible par 3 ($4\\,521 = 3 \\times 1\\,507$). 12 n'est pas un multiple de 9, donc 4 521 n'est pas divisible par 9."
+    commentaire: null
+  - enonce: "2 574 est-il divisible par 9 ? par 3 ? par 2 ?"
+    solution: "$2 + 5 + 7 + 4 = 18$, multiple de 9 : 2 574 est divisible par 9, donc aussi par 3 ($2\\,574 = 9 \\times 286$). Il finit par 4 : il est aussi divisible par 2."
+    commentaire: "On peut combiner les critères vus en 6e (2, 5, 10) avec ceux de 3 et 9."
+contreExemples:
+  - enonce: "« 143 est divisible par 3 parce qu'il finit par 3. »"
+    pourquoiFaux: "Pour 3, on regarde la somme des chiffres et non le dernier chiffre : $1 + 4 + 3 = 8$, qui n'est pas dans la table de 3. 143 n'est pas divisible par 3."
+  - enonce: "« Tous les multiples de 3 sont des multiples de 9. »"
+    pourquoiFaux: "12 est un multiple de 3 ($3 \\times 4$) mais pas de 9 : la table de 9 ne contient ni 12, ni 15. C'est dans l'autre sens que c'est vrai : un multiple de 9 est un multiple de 3."
+erreursFrequentes:
+  - erreur: "Confondre multiple et diviseur (dire que 5 est un multiple de 15)."
+    cause: "Les deux mots décrivent la même relation lue dans deux sens, et l'élève n'a pas fixé lequel est « le plus grand »."
+    commentAider: "Faire écrire la relation : $15 = 5 \\times 3$. Dire : « 15 est dans la table de 5 : c'est un multiple de 5. Et 5 divise 15 : c'est un diviseur de 15. »"
+  - erreur: "Oublier le diviseur 1 et le nombre lui-même en listant les diviseurs."
+    cause: "L'élève cherche des diviseurs « intéressants » et écarte ceux qui paraissent évidents."
+    commentAider: "Faire commencer la liste par $1 \\times n$ : tout nombre est divisible par 1 et par lui-même."
+expliquer:
+  - "Utiliser un rangement : avec 36 jetons, on peut les ranger en rectangle de 1 par 36, 2 par 18, 3 par 12, 4 par 9 ou 6 par 6. Chaque dimension possible est un diviseur de 36."
+  - "Pour le critère de 9, donner une raison qui parle à l'élève sans démonstration : 10, 100, 1 000… sont toujours un multiple de 9 plus 1, donc seul compte le total des chiffres. Ce n'est pas à exiger, mais cela montre que la règle n'est pas magique."
+  - "Faire jouer à trouver le chiffre manquant : « Quel chiffre mettre à la place de ★ pour que 24★ soit divisible par 9 ? » On trouve $6 + ★ = 9$, donc ★ = 3, et $243 = 9 \\times 27$."
+questions:
+  - question: "Combien y a-t-il de multiples de 9 compris entre 1 et 40 ?"
+    reponseAttendue: "Quatre : 9, 18, 27 et 36."
+  - question: "7 est-il un diviseur de 91 ?"
+    reponseAttendue: "Oui, car $91 = 7 \\times 13$."
+  - question: "7 305 est-il divisible par 3 ? par 9 ?"
+    reponseAttendue: "$7 + 3 + 0 + 5 = 15$ : divisible par 3 ($7\\,305 = 3 \\times 2\\,435$), mais pas par 9."
+  - question: "Quels sont les diviseurs de 20 ?"
+    reponseAttendue: "1, 2, 4, 5, 10 et 20."
+  - question: "Quel chiffre remplace ★ pour que 24★ soit divisible par 9 ?"
+    reponseAttendue: "3 : $2 + 4 + 3 = 9$, et $243 = 9 \\times 27$."
+vocabulaire:
+  - terme: "multiple"
+    definition: "Résultat de la multiplication d'un entier par un autre entier. 21 est un multiple de 7."
+  - terme: "diviseur"
+    definition: "Entier qui divise un autre entier sans reste. 7 est un diviseur de 21."
+  - terme: "divisible"
+    definition: "Un nombre est divisible par un autre si la division euclidienne a un reste égal à 0."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

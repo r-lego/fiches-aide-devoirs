@@ -1,0 +1,87 @@
+id: francais/polysemie-reemploi-vocabulaire-6e
+titre: "Mots à plusieurs sens et réemploi du vocabulaire"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.vocabulaire.reemployer-le-vocabulaire
+prerequis: []
+voirAussi: [francais/synonymes-antonymes-6e, francais/strategies-mot-inconnu-6e]
+dureeLecture: 4
+enBref: >
+  Beaucoup de mots ont plusieurs sens, selon la phrase et la matière : c'est la polysémie. L'élève doit choisir le sens
+  qui convient, puis réemployer à l'oral et à l'écrit les mots appris, en adaptant son vocabulaire à la situation
+  (registre de langue).
+programme:
+  attendus:
+    - "Utiliser à bon escient, à l'oral et à l'écrit, des mots polysémiques dans différents contextes (dans plusieurs disciplines)."
+    - "Réemployer du vocabulaire spécifique appris dans différents univers de référence, en respectant le registre de langue."
+    - "S'approprier durablement les mots : les noter, les relire et les réutiliser dans ses productions."
+  horsProgramme:
+    - "Typologie savante de la polysémie ou de l'homonymie : on observe des sens différents, sans exiger de terminologie."
+    - "Maîtrise de toutes les nuances de registre (soutenu, courant, familier) : on distingue surtout un langage courant d'un langage familier."
+comprendre: |
+  Un mot est **polysémique** quand il a plusieurs sens. « **Feuille** » peut désigner celle d'un arbre ou celle du
+  cahier ; « **pied** » celui d'une personne, d'une table ou d'une montagne ; « **rayon** » celui de la lumière, celui
+  d'un cercle, celui d'un magasin. C'est le contexte (la phrase, la matière) qui indique le bon sens. En maths, un
+  « côté » est un segment de figure ; en vie courante, c'est la direction où l'on est (« de ce côté »).
+  Réemployer le vocabulaire, c'est **réutiliser** les mots étudiés en classe : à l'oral (en exposé, en discussion) et à
+  l'écrit (en rédaction, en réponse). Un mot dont on comprend le sens mais qu'on n'utilise jamais ne reste pas en mémoire.
+  Il faut aussi tenir compte du **registre de langue** : on ne parle pas de la même façon à un ami, à un enseignant ou
+  dans un écrit scolaire. « Il est fatigué » convient partout ; « il est crevé » est familier. À l'écrit scolaire, on
+  privilégie le registre courant.
+  Pour l'adulte : on aide en relançant, par exemple « Peux-tu réutiliser ce mot dans une phrase de ton choix ? »
+methode:
+  etapes:
+    - "Pour un mot qui a plusieurs sens, lire la phrase entière et se demander de quel sens il s'agit (objet, action, matière…)."
+    - "Vérifier dans le dictionnaire les différents sens et retrouver celui du texte."
+    - "Noter le mot et son sens dans un carnet de vocabulaire, avec une phrase d'exemple écrite par l'élève."
+    - "Réemployer le mot dès que possible à l'oral et à l'écrit, dans un autre contexte que celui où on l'a appris."
+    - "Relire son texte et vérifier le registre : le mot est-il adapté à la situation (écrit scolaire, échange entre amis) ?"
+  redaction: "« Dans cette phrase, « rayon » désigne la lumière du soleil ; dans « le rayon d'un cercle », il s'agit d'un segment de longueur. »"
+exemples:
+  - enonce: "Dans quels sens emploie-t-on « **feuille** » dans « une **feuille** de chêne » et « une **feuille** de papier » ?"
+    solution: "Dans la première phrase, une partie de l'arbre ; dans la seconde, un morceau de papier."
+    commentaire: "La plante et la feuille de papier sont rapprochées par leur forme plate et mince : un même mot, deux sens liés."
+  - enonce: "Trois phrases : « Il lance un **rayon** de lumière. », « Trace un **rayon** du cercle. », « Je cherche le **rayon** des jouets. » Quels sens de « rayon » ?"
+    solution: "Trait de lumière ; segment qui va du centre du cercle à un point du cercle ; partie d'un magasin."
+    commentaire: "Le contexte disciplinaire (physique, géométrie, vie courante) indique le sens."
+  - enonce: "Reformuler « Il est **crevé** ce soir » dans un écrit scolaire."
+    solution: "« Il est fatigué ce soir. » (ou « épuisé »)."
+    commentaire: "Passage du registre familier au registre courant."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Un mot n'a qu'un seul sens, celui du premier mot du dictionnaire. »"
+    pourquoiFaux: "De nombreux mots ont plusieurs sens ; il faut choisir celui qui convient à la phrase (« pied », « feuille », « rayon »…)."
+erreursFrequentes:
+  - erreur: "Comprendre un mot dans un cours, mais ne jamais le réemployer dans ses propres phrases."
+    cause: "L'élève comprend le mot sans l'avoir utilisé ; il se sent plus sûr avec les mots qu'il connaît déjà."
+    commentAider: "Proposer une phrase à compléter ou un petit défi : « Utilise ce mot deux fois dans ton prochain texte. »"
+  - erreur: "Employer un mot familier dans un écrit scolaire (« un truc », « crevé »)."
+    cause: "L'élève écrit comme il parle."
+    commentAider: "Relire à voix haute en imaginant un lecteur inconnu et chercher un mot plus précis."
+expliquer:
+  - "Dessiner des « étoiles » de sens : le mot au centre, un sens par branche, avec un mini-dessin ou une phrase (pied de table, pied du lit, pied d'une personne). L'élève voit ce que les sens ont en commun."
+  - "Comparer au vêtement : on ne s'habille pas de la même façon selon la situation ; de même, on choisit ses mots selon la personne à qui l'on s'adresse."
+  - "Faire créer à l'élève une phrase « avec contexte » pour chaque sens d'un mot, qu'un camarade devra deviner."
+questions:
+  - question: "Que veut dire qu'un mot est polysémique ?"
+    reponseAttendue: "Qu'il a plusieurs sens, qu'on distingue grâce au contexte."
+  - question: "Donne deux phrases avec le mot « pied » dans deux sens différents."
+    reponseAttendue: "Par exemple : « Il a mal au pied » (partie du corps) et « Le pied de la table est cassé » (support)."
+  - question: "Pourquoi réutiliser un mot nouveau aide-t-il à le retenir ?"
+    reponseAttendue: "Parce qu'on s'en sert dans de nouvelles situations, ce qui le fixe en mémoire."
+  - question: "Dans un écrit scolaire, peut-on écrire « un truc » ? Pourquoi ?"
+    reponseAttendue: "On préfère un mot plus précis (« un objet », « une chose »), car le registre familier ne convient pas à l'écrit scolaire."
+vocabulaire:
+  - terme: "polysémie"
+    definition: "Fait qu'un mot ait plusieurs sens."
+  - terme: "registre de langue"
+    definition: "Façon de parler adaptée à la situation (par exemple familier ou courant) ; on parle aussi de niveau de langue."
+  - terme: "contexte"
+    definition: "Ce qui entoure un mot (la phrase, le texte, la matière) et permet d'en trouver le sens."
+pourAllerPlusLoin: |
+  Pour aller plus loin, on peut distinguer la polysémie (un mot, plusieurs sens liés) de l'homonymie (deux mots
+  différents qui s'écrivent ou se prononcent pareil, comme « mer » et « mère »). Ce n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

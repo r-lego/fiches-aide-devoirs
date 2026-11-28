@@ -1,0 +1,96 @@
+id: francais/partir-a-l-aventure-6e
+titre: "Partir à l'aventure ! (récit, fiction)"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.culture-litteraire.partir-a-l-aventure
+prerequis: []
+voirAussi: [francais/lire-une-oeuvre-6e, francais/ecrire-textes-personnels-6e]
+dureeLecture: 5
+enBref: >
+  Ce thème fait lire des récits d'aventures, anciens ou modernes, qui racontent un départ, des épreuves et
+  un retour ou une découverte. L'élève s'interroge sur ce qui pousse à partir et voit comment l'écriture
+  rend l'aventure plus intense que la simple suite des événements.
+programme:
+  attendus:
+    - "Lire des récits d'aventures (romans, épopées, récits de voyage) et dégager ce qui fait partir le héros : l'élan, le désir, le besoin."
+    - "Mesurer comment l'expression littéraire (rythme, descriptions, suspense) décuple le pouvoir de l'aventure."
+    - "Repérer les étapes d'une aventure (départ, épreuves, dénouement) et les qualités du héros."
+    - "Écrire un court récit d'aventure ou un récit personnel inspiré des textes lus."
+  horsProgramme:
+    - "L'histoire du roman d'aventures et la comparaison savante des genres : on lit des récits, on n'étudie pas leur histoire."
+    - "Le schéma narratif détaillé et le vocabulaire savant de la narratologie : on repère simplement les grandes étapes."
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Partir à l'aventure, c'est quitter le connu pour affronter l'inconnu : un voyage, une île, une mer, une forêt. Le héros part parce qu'il
+  cherche quelque chose (un trésor, une personne, la liberté) ou parce que les événements l'y obligent. L'aventure comporte des **épreuves** :
+  dangers, rencontres, choix difficiles, qui révèlent le caractère du héros.
+  Un récit d'aventure repose sur un **rythme** : des moments d'action rapide, des pauses, des moments d'attente qui créent le **suspense** (on se demande ce qui va arriver).
+  C'est là que l'écriture « décuple » l'aventure : les descriptions font voir les lieux, les phrases courtes accélèrent l'action, les points de vue (le « je » du
+  narrateur, ou le « il » d'un narrateur extérieur) font vivre le danger de l'intérieur ou de l'extérieur.
+  Un récit d'aventures peut être inventé (un roman) ou raconter de façon personnelle un voyage, un exploit ou une peur vécue. Dans tous les cas, on peut se demander :
+  qu'est-ce qui pousse à partir ? qu'est-ce que l'aventure change chez celui qui la vit ?
+methode:
+  etapes:
+    - "Repérer qui part, vers quoi et pourquoi."
+    - "Relever les épreuves rencontrées, dans l'ordre, et la façon dont le héros réagit."
+    - "Observer ce que l'écriture fait pour créer l'effet d'aventure : phrases courtes, descriptions, questions, attente."
+    - "Dire ce que l'aventure change chez le héros ou ce qu'il découvre."
+    - "Rédiger un court paragraphe : j'affirme une qualité ou un changement du héros, je cite un passage, j'explique."
+  redaction: "Modèle : « Le héros est … . Quand il …, le texte dit « … ». Cela montre que … . L'écriture crée du suspense grâce à … . »"
+exemples:
+  - enonce: "Robert Louis Stevenson, *L'Île au trésor* (1883) : le jeune Jim Hawkins part en mer à la recherche d'un trésor caché, avec le redoutable Long John Silver à bord."
+    solution: "Un roman d'aventures classique : un jeune héros, une carte, des pirates, une île. L'aventure révèle le courage de Jim et la ruse de Silver."
+    commentaire: "Œuvre souvent étudiée, parfois en version abrégée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Jules Verne, *Le Tour du monde en quatre-vingts jours* (1872-1873) : Phileas Fogg parie qu'il fera le tour du monde en quatre-vingts jours, avec son domestique Passepartout."
+    solution: "Une aventure faite de courses contre la montre : chaque obstacle (retard, accident, poursuite) augmente le suspense."
+    commentaire: "Souvent proposée pour le rythme et la variété des lieux."
+  - enonce: "Homère, l'*Odyssée* (poème grec très ancien, attribué à Homère) : Ulysse tente de rentrer chez lui après la guerre de Troie et affronte de nombreuses épreuves."
+    solution: "Une épopée : le héros est poussé par le désir de rentrer à Ithaque, et chaque île lui oppose une épreuve. L'aventure est ici un long retour."
+    commentaire: "Souvent lue en adaptation pour les élèves ; on la retrouve aussi dans le thème des monstres."
+  - enonce: "Daniel Defoe, *Robinson Crusoé* (1719) : un naufragé doit survivre seul sur une île."
+    solution: "Un roman d'aventures où l'épreuve est la solitude : le héros construit un abri, cultive, se débrouille. L'aventure change sa façon de voir la vie."
+contreExemples:
+  - enonce: "« Un récit d'aventures, c'est forcément une histoire de pirates ou de trésor. »"
+    pourquoiFaux: "Les récits d'aventures peuvent raconter un voyage, une expédition, une survie ou une fuite : ce qui compte est le départ, les épreuves et la découverte, pas le décor."
+  - enonce: "« Dans un roman d'aventures, le héros réussit tout du premier coup, sans peur ni erreur. »"
+    pourquoiFaux: "Au contraire : les erreurs, la peur et les obstacles font avancer l'histoire et montrent le caractère du héros."
+erreursFrequentes:
+  - erreur: "Raconter l'histoire au lieu de dire pourquoi le héros part ou ce qui change pour lui."
+    cause: "Résumer est plus facile que de réfléchir au sens de l'aventure."
+    commentAider: "Poser deux questions : « Qu'est-ce qui le fait partir ? » et « Qu'est-ce qui est différent pour lui à la fin ? »"
+  - erreur: "Décrire des actions sans repérer les effets de l'écriture (suspense, rythme)."
+    cause: "L'élève lit pour l'histoire, sans observer comment le texte est écrit."
+    commentAider: "Faire relire un passage à voix haute et demander : « Où le texte va vite ? Où s'arrête-t-il ? À ton avis, pourquoi ? »"
+expliquer:
+  - "Comparer l'aventure à un jeu vidéo : le héros franchit des niveaux, chacun avec une épreuve. Mais en littérature, c'est le lecteur qui imagine le décor, et les mots sont la seule manette."
+  - "Demander à l'élève de raconter une aventure vécue (une randonnée, une peur, un voyage) en trois temps : départ, épreuve, retour. On voit que l'aventure suit un chemin."
+  - "Lire un passage d'action deux fois : l'adulte le lit lentement, puis rapidement ; on parle de l'effet sur la peur et le suspense."
+  - "Faire dessiner une carte de l'aventure (lieux, obstacles) à partir du texte : cela aide à suivre les étapes."
+questions:
+  - question: "Pourquoi le héros part-il, et qu'espère-t-il trouver ?"
+    reponseAttendue: "Une raison précise (trésor, retour, liberté, devoir), appuyée sur un passage du texte."
+  - question: "Quelle est la plus grande épreuve de l'histoire, et comment le héros réagit-il ?"
+    reponseAttendue: "Une épreuve précise et une réaction (courage, ruse, peur) justifiée."
+  - question: "Comment l'auteur crée-t-il du suspense dans ce passage ?"
+    reponseAttendue: "Par exemple par des phrases courtes, des questions, une attente avant un événement, une description inquiétante."
+  - question: "Qu'est-ce que cette aventure a changé chez le héros ?"
+    reponseAttendue: "Un changement (confiance, maturité, regard sur le monde) justifié par un passage."
+  - question: "À ton tour : en quelques lignes, raconte le départ d'un héros vers un lieu inconnu."
+    reponseAttendue: "Un départ avec une raison, un lieu, un détail qui crée une attente, et si possible le point de vue du héros."
+vocabulaire:
+  - terme: "aventure"
+    definition: "Suite d'événements imprévus et risqués que vit un personnage en partant vers l'inconnu."
+  - terme: "épreuve"
+    definition: "Difficulté ou danger que le héros doit surmonter."
+  - terme: "suspense"
+    definition: "Attente inquiète que crée un récit en faisant se demander ce qui va arriver."
+  - terme: "épopée"
+    definition: "Long récit en vers racontant les exploits d'un héros."
+pourAllerPlusLoin: |
+  Facultatif : on peut comparer un récit d'aventures romanesque et un vrai récit de voyage écrit par un explorateur ; on y voit comment la réalité
+  et la fiction racontent l'aventure. Ce n'est pas exigé en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

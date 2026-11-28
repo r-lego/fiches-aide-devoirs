@@ -1,0 +1,82 @@
+id: francais/ecrire-textes-personnels-6e
+titre: "Écrire des textes personnels et préparer son texte au brouillon"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.ecriture.ecrire-textes-personnels
+  - college-c3-2025.francais.6e.ecriture.ecrire-brouillon
+prerequis: []
+voirAussi: [francais/coherence-textuelle-6e, francais/reviser-ameliorer-texte-6e, francais/justifier-reponse-s-appuyer-texte-6e]
+dureeLecture: 5
+enBref: >
+  En 6e, l'élève écrit très souvent des textes personnels : donner un avis en le justifiant, raconter, expliquer
+  une démarche. Avant de rédiger, il prépare son texte au brouillon : il note ses idées, choisit un ordre,
+  puis écrit. Un brouillon sert à chercher, pas à être beau.
+programme:
+  attendus:
+    - "Écrire très fréquemment des textes personnels : donner un avis personnel en le justifiant, produire un écrit narratif, expliquer une démarche, etc."
+    - "Utiliser le brouillon pour préparer son texte : noter des idées, organiser, essayer des formulations."
+  horsProgramme:
+    - "Des textes longs et complexes (nouvelle élaborée, dissertation) : on attend des textes courts, avec un but précis."
+    - "Un plan détaillé en parties et sous-parties : le brouillon de 6e est une liste d'idées dans un ordre simple."
+comprendre: |
+  Un **texte personnel** est un texte que l'élève écrit pour dire quelque chose de lui : ce qu'il pense, ce qu'il a vécu, ce qu'il a imaginé, ce qu'il a fait. Le programme en cite trois types.
+  **Donner un avis en le justifiant** : « J'aime ce livre parce que… ». **Produire un écrit narratif** : raconter un souvenir ou une histoire inventée, avec un début, un moment fort, une fin.
+  **Expliquer une démarche** : dire comment on a fait quelque chose (résoudre un problème, préparer un gâteau), étape par étape.
+  Pour réussir, mieux vaut ne pas se jeter sur la copie. Le **brouillon** sert à préparer : on note en vrac les idées, on les trie, on les classe, on cherche de bons mots.
+  Ce n'est pas un texte propre : on y barre, on y flèche, on y essaie plusieurs débuts. Pour un récit, on se demande qui, où, quand, que se passe-t-il, comment cela finit-il ? Pour un avis, on note
+  deux ou trois raisons. Pour une démarche, on liste les étapes dans l'ordre.
+  L'adulte peut aider en laissant l'élève parler d'abord de ce qu'il veut écrire, puis en lui demandant de noter trois ou quatre mots-clés avant de rédiger.
+methode:
+  etapes:
+    - "Comprendre le sujet : quel type de texte (avis, récit, démarche), pour qui, quelle longueur."
+    - "Au brouillon, noter en vrac les idées, les mots, les détails qui viennent."
+    - "Choisir et ordonner : garder les idées utiles, les numéroter dans un ordre logique."
+    - "Rédiger au propre en suivant cet ordre, en utilisant des mots de liaison (d'abord, puis, parce que)."
+    - "Relire pour vérifier le sens, l'ordre des idées et l'orthographe (voir la fiche sur la révision)."
+  redaction: "Modèle d'avis justifié : « J'ai aimé ce livre. D'abord, parce que … . Ensuite, parce que … . C'est pourquoi je le conseille à … . »"
+exemples:
+  - enonce: "Sujet : « Raconte un souvenir de rentrée. » Quel brouillon ?"
+    solution: "Qui : moi et ma voisine. Où : devant l'école. Quand : le premier jour de 6e. Quoi : je ne trouvais pas ma classe. Fin : un surveillant m'a aidé, et j'ai ri avec ma voisine. On numérote : 1 arrivée, 2 inquiétude, 3 aide, 4 fin."
+    commentaire: "Le brouillon est une liste de mots, pas des phrases rédigées."
+  - enonce: "Sujet : « Donne ton avis sur un jeu et justifie-le. » Quel texte court ?"
+    solution: "Je trouve ce jeu très amusant. D'abord, les règles sont simples, donc on peut jouer tout de suite. Ensuite, on peut y jouer à plusieurs, ce qui est plus drôle. Je le conseille donc à ceux qui aiment jouer en famille."
+  - enonce: "Sujet : « Explique comment tu as résolu un problème de maths. » Quel plan ?"
+    solution: "1. J'ai relu l'énoncé et noté les données. 2. J'ai fait un schéma. 3. J'ai cherché l'opération qui convenait. 4. J'ai vérifié le résultat en relisant la question."
+    commentaire: "Dans une démarche, on explique ce qu'on a fait et pourquoi, dans l'ordre."
+contreExemples:
+  - enonce: "« Un brouillon, c'est le texte entier écrit une première fois, qu'on recopie ensuite sans y changer un mot. »"
+    pourquoiFaux: "Le brouillon sert d'abord à chercher des idées et à les organiser. Recopier sans rien changer fait perdre l'intérêt de la préparation et de la relecture."
+  - enonce: "Avis : « Ce livre est nul. »"
+    pourquoiFaux: "Un avis personnel doit être justifié : sans raison, il ne répond pas à la consigne. Il faut dire pourquoi (« …parce que l'histoire est trop lente »)."
+erreursFrequentes:
+  - erreur: "Se mettre à écrire sans préparation et perdre le fil en cours de route."
+    cause: "L'élève veut aller vite ou pense que préparer est une perte de temps."
+    commentAider: "Imposer trois minutes de brouillon avec quatre mots-clés. Montrer que le texte avance ensuite plus facilement."
+  - erreur: "Écrire un avis sans raison, ou un récit sans fin."
+    cause: "Manque de planification ou fatigue en fin de rédaction."
+    commentAider: "Avant de rédiger, écrire au brouillon la dernière phrase (la fin du récit ou la conclusion de l'avis) pour avoir un but."
+expliquer:
+  - "Comparer le brouillon à une valise qu'on prépare : on étale tout sur le lit (idées en vrac), puis on choisit et on range avant de fermer."
+  - "Faire d'abord raconter à l'oral : l'élève dit son texte, l'adulte note trois ou quatre mots-clés, que l'élève utilise ensuite à l'écrit."
+  - "Utiliser le questionnement « qui, où, quand, quoi, comment ça finit ? » pour un récit ; « j'aime parce que… » deux fois pour un avis ; « d'abord, ensuite, enfin » pour une démarche."
+  - "Fixer un objectif d'écriture fréquent mais court : dix minutes, quelques lignes, pour écrire sans pression plusieurs fois par semaine."
+questions:
+  - question: "Quel type de texte te demande-t-on d'écrire : un avis, un récit ou une démarche ?"
+    reponseAttendue: "L'élève identifie le type à partir de la consigne."
+  - question: "Quelles idées as-tu notées au brouillon, et dans quel ordre vas-tu les écrire ?"
+    reponseAttendue: "Une liste courte d'idées numérotées dans un ordre logique."
+  - question: "Quelles sont tes deux raisons pour justifier ton avis ?"
+    reponseAttendue: "Deux raisons précises et différentes, appuyées sur un exemple."
+  - question: "Comment ton récit commence-t-il, et comment finit-il ?"
+    reponseAttendue: "Un début qui situe (qui, où, quand) et une fin qui apporte une conclusion à l'histoire."
+vocabulaire:
+  - terme: "brouillon"
+    definition: "Feuille ou espace où l'on prépare son texte : idées en vrac, essais, ratures."
+  - terme: "texte narratif"
+    definition: "Texte qui raconte une histoire réelle ou inventée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

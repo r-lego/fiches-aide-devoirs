@@ -1,0 +1,84 @@
+id: maths/distance-milieu-6e
+titre: "Distance entre deux points et milieu d'un segment"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.distances
+prerequis: [maths/longueurs-conversions-perimetre-6e]
+voirAussi: [maths/mediatrice-6e, maths/cercle-disque-6e]
+dureeLecture: 4
+enBref: >
+  La distance entre deux points A et B est la longueur du segment [AB] : le plus court chemin de A
+  à B. Le milieu d'un segment est le point du segment qui se trouve à la même distance des deux extrémités.
+programme:
+  attendus:
+    - "Connaître et utiliser la définition de la distance entre deux points (longueur du segment qui les joint, plus court chemin)."
+    - "Connaître et utiliser la définition du milieu d'un segment : point du segment équidistant de ses extrémités."
+    - "Utiliser ces définitions pour construire, calculer une longueur ou justifier."
+  horsProgramme:
+    - "La notion de distance d'un point à une droite n'est pas demandée à ce niveau."
+    - "Le calcul avec des coordonnées n'est pas traité."
+comprendre: |
+  Pour aller du point A au point B, il y a beaucoup de chemins, mais le plus court est la ligne droite. Sa longueur est
+  la **distance** entre A et B, notée AB. C'est aussi la longueur du segment [AB]. Si A et B sont confondus, la distance
+  est 0 ; sinon c'est un nombre positif, et la distance de A à B est la même que la distance de B à A.
+  Le **milieu** d'un segment [AB] est le point M du segment qui est à la même distance de A et de B : AM = MB. Comme M
+  est sur le segment, on a aussi AM + MB = AB, donc AM = MB = AB ÷ 2. Pour un segment de 8 cm, le milieu est à 4 cm de
+  chaque extrémité.
+  Deux conditions sont nécessaires : M est **sur** le segment, **et** M est à égale distance des deux extrémités. Un
+  point qui est seulement équidistant de A et de B n'est pas forcément sur le segment : il peut se trouver de côté
+  (on étudiera ces points avec la médiatrice).
+  On construit le milieu avec la règle graduée : on mesure AB, on divise par 2, on place M. On peut aussi plier le
+  segment pour faire se superposer ses extrémités.
+methode:
+  etapes:
+    - "Pour une distance : repérer les deux points, puis mesurer le segment qui les joint (ou lire la longueur donnée)."
+    - "Pour placer un milieu : mesurer AB, calculer AB ÷ 2, puis placer M sur le segment à cette distance de A."
+    - "Pour justifier qu'un point est le milieu : vérifier qu'il est sur le segment et que les deux distances sont égales."
+    - "Conclure en citant la définition."
+  redaction: "« M est le milieu de [AB], donc M est sur [AB] et AM = MB. Comme AB = 8 cm, AM = 8 ÷ 2 = 4 cm. »"
+exemples:
+  - enonce: "Quelle est la distance entre deux points A et B tels que [AB] mesure 8 cm ?"
+    solution: "AB = 8 cm."
+  - enonce: "M est le milieu de [AB] et AB = 9 cm. Calculer AM."
+    solution: "M est le milieu, donc AM = MB et AM + MB = 9 cm. Donc AM = 9 ÷ 2 = 4,5 cm."
+  - enonce: "Sur la droite graduée, A est à 3 cm de l'origine O et B à 11 cm de O (du même côté). Où est le milieu M de [AB] ?"
+    solution: "AB = 11 − 3 = 8 cm, donc AM = 4 cm. M est à 3 + 4 = 7 cm de O."
+    commentaire: "On vérifie : 7 − 3 = 4 et 11 − 7 = 4 : M est bien à la même distance de A et de B."
+contreExemples:
+  - enonce: "« Le point I est tel que IA = IB, donc I est le milieu de [AB]. »"
+    pourquoiFaux: "Pour être le milieu, il faut aussi que I soit sur le segment. Un point situé à 5 cm de A et de B, mais loin de la droite (AB), est équidistant des extrémités sans être le milieu."
+  - enonce: "« M est sur [AB] avec AM = 3 cm et MB = 5 cm : M est le milieu de [AB]. »"
+    pourquoiFaux: "Un milieu est à la même distance des deux extrémités, ici 3 cm ≠ 5 cm. M n'est donc pas le milieu."
+erreursFrequentes:
+  - erreur: "Placer le milieu « à l'œil » ou le calculer sans diviser AB par 2 (par exemple placer le point à 8 cm de A sur un segment de 8 cm)."
+    cause: "L'élève confond la longueur du segment avec celle de la moitié du segment."
+    commentAider: "Faire mesurer le segment, écrire « AB ÷ 2 = … », puis mesurer la longueur obtenue à partir d'une extrémité."
+  - erreur: "Dire que la distance est un chemin quelconque (en suivant une route, par exemple)."
+    cause: "Dans le langage courant, « distance » peut signifier la longueur du trajet parcouru."
+    commentAider: "Rappeler la définition mathématique : la distance AB est la longueur du segment [AB], le plus court chemin possible."
+expliquer:
+  - "Tendre une ficelle entre deux clous : la ficelle tendue représente la distance, et tout chemin qui fait un détour est plus long."
+  - "Plier un segment de papier pour superposer ses extrémités : le pli marque le milieu."
+  - "Poser la question : « Si tu es à 2 m d'un mur et un ami à 2 m du même mur, êtes-vous au même endroit ? » Pour être à égale distance, on n'est pas forcément au même endroit : cela prépare la distinction avec le milieu."
+questions:
+  - question: "Comment définit-on la distance entre deux points A et B ?"
+    reponseAttendue: "C'est la longueur du segment [AB], c'est-à-dire du plus court chemin pour aller de A à B."
+  - question: "I est le milieu de [CD] et CD = 7 cm. Que valent CI et ID ?"
+    reponseAttendue: "CI = ID = 7 ÷ 2 = 3,5 cm."
+  - question: "Un point à égale distance de A et de B est-il toujours le milieu de [AB] ?"
+    reponseAttendue: "Non : il doit aussi être sur le segment [AB]."
+  - question: "Si AB = 10 cm et AM = 6 cm avec M sur [AB], quelle est la distance MB ?"
+    reponseAttendue: "MB = 10 − 6 = 4 cm. M n'est pas le milieu."
+vocabulaire:
+  - terme: "distance"
+    definition: "Longueur du segment qui joint deux points, c'est le plus court chemin entre eux."
+  - terme: "milieu d'un segment"
+    definition: "Point du segment situé à la même distance de ses deux extrémités."
+  - terme: "équidistant"
+    definition: "À la même distance de deux points."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

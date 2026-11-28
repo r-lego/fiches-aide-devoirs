@@ -1,0 +1,94 @@
+id: maths/perspective-cavaliere-patron-5e
+titre: "Perspective cavalière et patron d'un solide"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.perspective-cavaliere-solides
+  - college-c4-2026.maths.5e.espace-geometrie.patron-perspective
+prerequis: [maths/solides-usuels-6e, maths/patron-pave-6e]
+voirAussi: [maths/volume-cube-pave-prisme-5e, maths/aire-disque-volume-cylindre-5e]
+dureeLecture: 5
+enBref: >
+  La perspective cavalière dessine un solide en gardant les faces de face en vraie grandeur et en dessinant les
+  arêtes de profondeur en biais, raccourcies, avec les arêtes cachées en pointillés. Un patron est le solide mis à
+  plat ; on le relie au dessin en repérant quelle face devient quelle partie du patron.
+programme:
+  attendus:
+    - "Construire différentes représentations en perspective cavalière d'un pavé droit, d'un cube, d'un cylindre de révolution, d'un prisme droit, et les mettre en relation."
+    - "Mettre en relation une perspective cavalière et un patron d'un pavé, d'un prisme droit ou d'un cylindre de révolution."
+  horsProgramme:
+    - "Calculs d'aires latérales ou totales avec formules : non demandés dans ces items."
+    - "Perspective à point de fuite (perspective centrale) : hors niveau."
+comprendre: |
+  La **perspective cavalière** est une façon conventionnelle de dessiner un solide sur une feuille. La face « de face »
+  est dessinée telle qu'elle est (un rectangle pour un pavé, un carré pour un cube, un disque pour un cylindre posé
+  sur sa base). Les arêtes qui partent vers l'arrière sont dessinées **parallèles entre elles**, dans une même
+  direction oblique, et raccourcies. Deux arêtes parallèles dans le solide restent parallèles sur le dessin.
+  Les arêtes que l'on ne voit pas (cachées) sont tracées en **pointillés**.
+  **Prisme droit** : deux faces identiques et parallèles (les bases, des polygones) reliées par des rectangles. Pour un
+  prisme droit à base triangulaire, la base de face est un triangle, et les arêtes d'arrière sont dessinées en biais.
+  **Cylindre de révolution** : deux disques identiques reliés par une surface courbe ; en perspective, les disques
+  deviennent des ellipses.
+  Le **patron** est la forme à plat. Pour un pavé : 6 rectangles. Pour un prisme droit : les 2 bases et autant de
+  rectangles que la base a de côtés. Pour un cylindre : 2 disques et un rectangle dont une dimension est la hauteur
+  et l'autre le périmètre du disque.
+  Pour relier les deux, on repère une face de départ puis on regarde, de proche en proche, quelles faces la touchent.
+methode:
+  etapes:
+    - "Repérer la face de face et la dessiner en vraie grandeur (rectangle, carré, triangle, disque)."
+    - "Tracer les arêtes de profondeur : toutes parallèles, dans une même direction oblique, et plus courtes que dans la réalité."
+    - "Terminer la face arrière en reportant les mêmes longueurs, puis relier les sommets."
+    - "Repasser en pointillés les arêtes cachées (celles qu'on ne verrait pas si le solide était plein)."
+    - "Pour relier au patron : nommer les faces du solide, les retrouver sur le patron et vérifier que les arêtes de même longueur se rejoignent quand on plie."
+  redaction: null
+exemples:
+  - enonce: "Dessiner en perspective cavalière un cube d'arête 4 cm."
+    solution: "On trace un carré de 4 cm pour la face de face. On trace de ses quatre coins quatre segments parallèles, obliques, de même longueur (par exemple 2 cm). On les relie pour former le carré arrière. Les trois arêtes cachées (celles qui partent du sommet arrière-bas-gauche) sont tracées en pointillés."
+    commentaire: "Le carré de face reste un vrai carré ; seules les arêtes de profondeur sont raccourcies."
+  - enonce: "Un pavé droit mesure 5 cm de long, 3 cm de large et 2 cm de haut. Combien de rectangles dans son patron, et de quelles dimensions ?"
+    solution: "6 rectangles, qui vont par paires de faces opposées identiques : deux de $5 \\times 3$, deux de $5 \\times 2$ et deux de $3 \\times 2$."
+  - enonce: "Un prisme droit a pour base un triangle et pour hauteur 6 cm. Combien de faces a-t-il, et que contient son patron ?"
+    solution: "5 faces : 2 triangles (les bases) et 3 rectangles de hauteur 6 cm (un par côté du triangle). Le patron contient donc 2 triangles et 3 rectangles."
+    commentaire: "La largeur de chaque rectangle est la longueur du côté du triangle correspondant."
+  - enonce: "Quel est le patron d'un cylindre de révolution de rayon 2 cm et de hauteur 5 cm ?"
+    solution: "Deux disques de rayon 2 cm et un rectangle de hauteur 5 cm dont la longueur est égale au périmètre d'un disque, soit $2 \\times \\pi \\times 2 \\approx 12{,}6$ cm."
+    commentaire: "Cette longueur est le périmètre du cercle de base (la longueur d'un tour de disque)."
+contreExemples:
+  - enonce: "En perspective cavalière, les arêtes de profondeur d'un pavé sont dessinées de longueurs différentes et dans des directions différentes."
+    pourquoiFaux: "Des arêtes parallèles dans le solide doivent rester parallèles sur le dessin et être raccourcies dans le même rapport, sinon le dessin ne représente plus un pavé."
+  - enonce: "Le patron d'un prisme droit à base triangulaire est formé d'un seul triangle et de trois rectangles."
+    pourquoiFaux: "Un prisme a deux bases. Le patron correct contient deux triangles et trois rectangles, soit 5 faces."
+erreursFrequentes:
+  - erreur: "Déformer la face de face (la dessiner de travers) ou mélanger les directions des arêtes de profondeur."
+    cause: "L'élève dessine à main levée « à l'œil » sans retenir que seule la profondeur est déformée."
+    commentAider: "Faire d'abord tracer le rectangle de face avec la règle, puis une seule direction oblique avec l'équerre, en la reportant partout."
+  - erreur: "Oublier les pointillés, ou en tracer trop."
+    cause: "L'élève ne se demande pas quelles arêtes sont cachées."
+    commentAider: "Placer un solide réel devant soi : toute arête que l'on ne voit pas est en pointillés."
+expliquer:
+  - "Poser un vrai pavé (boîte de céréales, boîte à chaussures) et dessiner ce que l'on voit : on constate que la face de devant se dessine comme elle est, tandis que les côtés partent en biais."
+  - "Pour le patron, démonter une boîte en carton en défaisant les collages, ou la découper : le patron apparaît. On peut la replier, puis comparer avec le dessin en perspective."
+  - "Faire colorier faces opposées de la même couleur sur le dessin puis sur le patron, pour associer chaque rectangle à sa face."
+questions:
+  - question: "En perspective cavalière, comment sont dessinées les arêtes cachées ?"
+    reponseAttendue: "En pointillés."
+  - question: "Combien de faces a un prisme droit dont la base est un pentagone, et comment est fait son patron ?"
+    reponseAttendue: "7 faces : 2 pentagones (les bases) et 5 rectangles (un par côté du pentagone)."
+  - question: "Combien de rectangles et de disques dans le patron d'un cylindre ?"
+    reponseAttendue: "1 rectangle et 2 disques."
+  - question: "Dans un pavé de 5 cm sur 3 cm sur 2 cm, combien de faces mesurent $5 \\times 3$ ?"
+    reponseAttendue: "Deux : la face du dessus et la face du dessous (faces opposées identiques)."
+vocabulaire:
+  - terme: "perspective cavalière"
+    definition: "Représentation d'un solide où les faces de face sont en vraie grandeur et les arêtes de profondeur sont tracées en biais, parallèles et raccourcies."
+  - terme: "prisme droit"
+    definition: "Solide dont deux faces (les bases) sont identiques et parallèles, reliées par des rectangles."
+  - terme: "cylindre de révolution"
+    definition: "Solide formé de deux disques identiques parallèles reliés par une surface courbe."
+  - terme: "patron"
+    definition: "Figure plane qui, pliée, donne le solide."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

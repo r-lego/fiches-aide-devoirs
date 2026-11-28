@@ -1,0 +1,77 @@
+id: maths/relations-multiplicatives-6e
+titre: "Relations multiplicatives simples : double, moitié, « fois plus », « fois moins »"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.proportionnalite.automatismes-proportionnalite
+prerequis: []
+voirAussi: [maths/proportionnalite-definition-6e, maths/proportionnalite-resoudre-6e]
+dureeLecture: 3
+enBref: >
+  « 4 fois plus grand » veut dire « multiplié par 4 » et « 4 fois plus petit » veut dire « divisé par 4 ». Double, triple,
+  quadruple se calculent par une multiplication ; moitié, tiers, quart par une division. Ces automatismes
+  préparent la proportionnalité.
+programme:
+  attendus:
+    - "Repérer des relations multiplicatives simples entre deux nombres : double, quadruple, moitié, tiers, quart."
+    - "Associer de façon automatique « 4 fois plus grand », « 4 fois plus petit », « 5 fois plus », « 5 fois moins » à une multiplication ou à une division."
+  horsProgramme:
+    - "Les situations complètes de proportionnalité (tableaux, linéarité) sont dans d'autres fiches."
+    - "Les relations avec des nombres décimaux compliqués ne sont pas visées ici."
+comprendre: |
+  Comparer deux nombres peut se faire par addition (« 3 de plus ») ou par **multiplication** (« 3 fois plus »). Ces deux
+  expressions ne veulent pas du tout dire la même chose : 12 est 4 de plus que 8, mais 12 n'est pas « 4 fois plus » que 8.
+  Voici les repères à connaître par cœur. Le **double** de 7 est 14 (7 × 2) ; le **triple** est 21 (7 × 3) ; le **quadruple**
+  est 28 (7 × 4). La **moitié** de 14 est 7 (14 ÷ 2) ; le **tiers** de 21 est 7 (21 ÷ 3) ; le **quart** de 28 est 7 (28 ÷ 4).
+  Les expressions du langage courant : « 4 fois plus grand » (ou « 4 fois plus ») = × 4 ; « 4 fois plus petit »
+  (ou « 4 fois moins ») = ÷ 4. Par exemple, une longueur 5 fois plus grande que 6 cm vaut 30 cm ; une longueur 5 fois
+  plus petite que 30 cm vaut 6 cm. Multiplier et diviser vont dans des sens opposés : si B est 4 fois plus grand que A,
+  alors A est 4 fois plus petit que B.
+methode:
+  etapes:
+    - "Repérer le mot clé : double, triple, quadruple (multiplier) ; moitié, tiers, quart (diviser)."
+    - "Pour « n fois plus grand » ou « n fois plus » : multiplier par n."
+    - "Pour « n fois plus petit » ou « n fois moins » : diviser par n."
+    - "Vérifier : le résultat doit être plus grand pour « plus » et plus petit pour « moins »."
+exemples:
+  - enonce: "Calculer le double de 35, le triple de 12 et le quadruple de 25."
+    solution: "35 × 2 = 70 ; 12 × 3 = 36 ; 25 × 4 = 100."
+  - enonce: "Calculer la moitié de 48, le tiers de 36 et le quart de 80."
+    solution: "48 ÷ 2 = 24 ; 36 ÷ 3 = 12 ; 80 ÷ 4 = 20."
+  - enonce: "Un livre a 5 fois plus de pages qu'un album de 24 pages. Combien de pages ? Un trajet est 3 fois moins long que 60 km. Quelle longueur ?"
+    solution: "24 × 5 = 120 pages. 60 ÷ 3 = 20 km."
+contreExemples:
+  - enonce: "« 12 est 4 fois plus grand que 8. »"
+    pourquoiFaux: "12 est 4 de plus que 8, mais 4 fois plus grand ferait 8 × 4 = 32. 12 est 1,5 fois plus grand que 8."
+  - enonce: "« Un nombre 5 fois plus petit que 30 est 150. »"
+    pourquoiFaux: "« 5 fois plus petit » veut dire divisé par 5 : 30 ÷ 5 = 6. Le résultat doit être plus petit que 30."
+erreursFrequentes:
+  - erreur: "Confondre « 4 fois plus » (multiplier par 4) et « 4 de plus » (ajouter 4)."
+    cause: "Dans le langage courant, « plus » évoque l'addition."
+    commentAider: "Demander : « Combien de fois on met 8 pour arriver à 32 ? » ; faire dessiner 4 paquets de 8."
+  - erreur: "Multiplier pour « 4 fois plus petit » (au lieu de diviser)."
+    cause: "L'élève retient « 4 fois » comme signal de multiplication et ne lit pas « plus petit »."
+    commentAider: "Faire vérifier si le résultat est plus petit ou plus grand que le nombre de départ."
+expliquer:
+  - "Utiliser des paquets : 5 fois plus de billes que 6 = 5 paquets de 6 billes."
+  - "Dessiner des bandes de longueurs comparées : une bande 3 fois plus longue contient 3 fois la bande de départ."
+  - "S'entraîner à voix haute par petits jeux : « le double de 15 ? la moitié de 18 ? le quart de 40 ? »."
+questions:
+  - question: "Quel est le triple de 14 ?"
+    reponseAttendue: "42."
+  - question: "Quel est le quart de 60 ?"
+    reponseAttendue: "60 ÷ 4 = 15."
+  - question: "Un nombre est 6 fois plus grand que 7. Quel est-il ?"
+    reponseAttendue: "7 × 6 = 42."
+  - question: "Un nombre est 4 fois moins grand que 100. Quel est-il ?"
+    reponseAttendue: "100 ÷ 4 = 25."
+vocabulaire:
+  - terme: "double, triple, quadruple"
+    definition: "Résultat d'une multiplication par 2, 3, 4."
+  - terme: "moitié, tiers, quart"
+    definition: "Résultat d'une division par 2, 3, 4."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

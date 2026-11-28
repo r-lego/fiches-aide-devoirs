@@ -1,0 +1,96 @@
+id: francais/ponctuation-constituants-phrase-5e
+titre: "La ponctuation et les constituants de la phrase"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.ponctuation-et-constituants-de-la-phrase
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e]
+voirAussi: [francais/juxtaposition-coordination-5e, francais/discours-direct-indirect-5e]
+dureeLecture: 4
+enBref: >
+  La ponctuation ne note pas les pauses de la voix : elle marque la construction de la phrase.
+  Le point la termine, la virgule sépare des éléments de même rang ou encadre un groupe déplacé ou ajouté,
+  et une virgule seule ne sépare pas le groupe sujet du groupe verbal.
+programme:
+  attendus:
+    - "Identifier le rôle des principaux signes : point, point d'interrogation, point d'exclamation, virgule, deux-points, point-virgule, guillemets, tirets, parenthèses."
+    - "Relier l'emploi de la virgule à la structure de la phrase : énumération, groupe circonstanciel déplacé, groupe de mots qui apporte une précision sur un nom et qui est encadré par des virgules."
+    - "Ne pas séparer par une virgule le groupe sujet du groupe verbal, ni le verbe de son complément."
+    - "Réinvestir ces règles dans ses propres écrits, en s'appuyant sur la lecture à voix haute et sur des manipulations (déplacer, supprimer un groupe)."
+  horsProgramme:
+    - "Les cas rares ou discutés de virgule (par exemple devant certaines propositions) : on reste sur les emplois réguliers listés ci-dessus."
+    - "La typographie de précision (espaces insécables, règles des tirets longs) : à signaler, sans l'exiger."
+comprendre: |
+  On croit souvent que la virgule note un souffle. Or elle dit surtout **comment la phrase est construite**.
+  Une phrase simple se compose d'un groupe sujet et d'un groupe verbal, parfois complétés par un groupe circonstanciel
+  (qui répond à « quand ? », « où ? », « comment ? »…), facultatif et déplaçable. La ponctuation suit ces blocs.
+  Le **point** termine la phrase. Le **point d'interrogation** ou **d'exclamation** la termine en indiquant sa visée.
+  La **virgule** a trois emplois principaux. Elle sépare les éléments d'une énumération (le dernier est souvent introduit par « et »,
+  sans virgule). Elle détache un groupe circonstanciel placé en début de phrase, ou encadre un groupe de mots ajouté qui apporte
+  une précision sur un nom. Enfin, elle sépare des propositions juxtaposées.
+  Le **deux-points** annonce une explication, une énumération ou des paroles rapportées. Le **point-virgule** sépare deux phrases
+  très proches par le sens. Les **guillemets** encadrent des paroles ou une citation.
+  Règle pratique : le groupe sujet et le groupe verbal forment un bloc, et la virgule ne s'y glisse pas seule.
+methode:
+  etapes:
+    - "Repérer le verbe conjugué, puis le groupe sujet et le groupe verbal."
+    - "Repérer ce qui est facultatif et déplaçable (groupe circonstanciel) : s'il est placé en début de phrase, on le détache par une virgule."
+    - "Repérer les listes d'éléments de même rang : virgules entre eux, « et » ou « ou » avant le dernier sans virgule."
+    - "Repérer un groupe de mots qu'on peut supprimer sans changer la construction de la phrase et qui précise un nom : on l'encadre par deux virgules."
+    - "Vérifier qu'aucune virgule ne coupe seule le groupe sujet du groupe verbal, ni le verbe de son complément."
+  redaction: "À l'oral : « Ici, « Ce matin » est un groupe circonstanciel déplaçable, placé en début de phrase : je mets une virgule après. »"
+exemples:
+  - enonce: "Où placer la virgule : « **Ce matin** Inès a pris le bus. » ?"
+    solution: "**Ce matin**, Inès a pris le bus."
+    commentaire: "« Ce matin » est un groupe circonstanciel de temps en tête de phrase. On peut le déplacer (« Inès a pris le bus ce matin. »), ce qui confirme qu'il est ajouté."
+  - enonce: "Ponctuer : « Inès a acheté du pain du fromage et des pommes. »"
+    solution: "Inès a acheté **du pain, du fromage et des pommes**."
+    commentaire: "Trois éléments de même rang forment une énumération : une virgule entre les deux premiers, « et » devant le dernier, sans virgule."
+  - enonce: "Ponctuer : « Mon voisin un vieux monsieur très gentil arrose les fleurs. »"
+    solution: "Mon voisin, **un vieux monsieur très gentil**, arrose les fleurs."
+    commentaire: "Le groupe « un vieux monsieur très gentil » précise « mon voisin » : on peut le supprimer, la phrase reste complète. Il est donc encadré par deux virgules."
+  - enonce: "Quel signe place-t-on dans : « Elle n'a qu'un défaut … elle est en retard. » ?"
+    solution: "Elle n'a qu'un défaut : elle est en retard."
+    commentaire: "Le deux-points annonce une explication de ce qui précède."
+contreExemples:
+  - enonce: "(Phrase fausse) « Mon chien, dort sur le canapé. »"
+    pourquoiFaux: "La virgule sépare le groupe sujet (« mon chien ») du groupe verbal (« dort sur le canapé »). Ces deux blocs vont ensemble : « Mon chien dort sur le canapé. »"
+  - enonce: "(Phrase fausse) « Nous avons visité, la ville. »"
+    pourquoiFaux: "La virgule coupe le verbe de son complément d'objet direct (« la ville »). Il n'y a rien à détacher ici : « Nous avons visité la ville. »"
+erreursFrequentes:
+  - erreur: "Mettre une virgule là où l'on reprend son souffle en lisant."
+    cause: "L'élève ponctue d'après l'oral, alors que la virgule suit la construction de la phrase."
+    commentAider: "Demander : « Quel groupe est déplaçable ou supprimable ? » et faire encadrer le sujet et le verbe d'un trait pour qu'aucune virgule ne s'y glisse."
+  - erreur: "Oublier la virgule après un groupe circonstanciel placé en début de phrase."
+    cause: "L'élève ne voit pas que ce groupe est ajouté à la phrase, car la phrase « fonctionne » sans lui."
+    commentAider: "Faire déplacer le groupe en fin de phrase : s'il se déplace sans rien changer, il est ajouté, donc détaché par une virgule quand il est en tête."
+  - erreur: "Mettre une virgule devant le dernier élément d'une énumération introduit par « et »."
+    cause: "L'élève généralise la virgule de la liste à tous les éléments."
+    commentAider: "Rappeler que « et » joue déjà le rôle de séparateur : « du pain, du fromage et des pommes »."
+expliquer:
+  - "Comparer la ponctuation aux panneaux d'un trajet : le point est un « stop », la virgule un « cédez le passage » qui signale qu'un élément s'ajoute ou qu'une liste continue. Un panneau mal placé fait faire fausse route au lecteur."
+  - "Faire jouer au « jeu du déplacement » : déplacer un groupe dans la phrase et voir si elle reste correcte. Ce qui bouge librement est détaché par une virgule en tête de phrase."
+  - "Faire relire la phrase en cachant le groupe encadré par deux virgules : si elle reste complète, la précision est bien ajoutée, et les virgules sont à leur place."
+questions:
+  - question: "Où mettre les virgules : « Le soir mes parents regardent un film. » ?"
+    reponseAttendue: "« Le soir, mes parents regardent un film. » : « le soir » est un groupe circonstanciel de temps déplaçable, en début de phrase."
+  - question: "Pourquoi n'écrit-on pas « Les élèves, travaillent » ?"
+    reponseAttendue: "La virgule séparerait le groupe sujet « les élèves » du groupe verbal « travaillent » : ces deux blocs ne se séparent pas par une virgule seule."
+  - question: "Ponctue : « J'ai croisé Marie ma meilleure amie. »"
+    reponseAttendue: "« J'ai croisé Marie, ma meilleure amie. » : « ma meilleure amie » précise « Marie » et peut être supprimé."
+  - question: "Quel est le rôle du deux-points dans « Il a un projet : voyager. » ?"
+    reponseAttendue: "Il annonce une explication, ici le contenu du projet."
+vocabulaire:
+  - terme: "groupe circonstanciel"
+    definition: "Groupe de mots facultatif et déplaçable qui apporte une précision de temps, de lieu, de manière, de cause, etc."
+  - terme: "énumération"
+    definition: "Suite d'éléments de même rang, séparés par des virgules, le dernier étant souvent introduit par « et » ou « ou »."
+  - terme: "propositions juxtaposées"
+    definition: "Propositions placées l'une à côté de l'autre, séparées par une virgule, un point-virgule ou un deux-points, sans mot de liaison."
+pourAllerPlusLoin: |
+  La virgule peut aussi encadrer une proposition relative explicative (« Mon frère, qui habite à Lyon, vient demain »). C'est une
+  règle plus fine, à ne pas exiger à ce niveau : l'essentiel est de savoir qu'une virgule ne sépare pas le sujet du verbe.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

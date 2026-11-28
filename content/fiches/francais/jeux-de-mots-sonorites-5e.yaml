@@ -1,0 +1,89 @@
+id: francais/jeux-de-mots-sonorites-5e
+titre: "Jouer avec les mots : sonorités, rimes, répétitions et jeux de mots"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.vocabulaire-orthographe-lexicale.jouer-avec-les-mots-materiau-sonore
+prerequis: []
+voirAussi: [francais/voyager-en-poesie-5e, francais/polysemie-variations-de-sens-5e]
+dureeLecture: 4
+enBref: >
+  Les mots ne servent pas seulement à dire : ils ont aussi un son. On peut jouer avec lui : rimes,
+  répétitions de sons (allitérations, assonances), virelangues, calembours. Repérer ces jeux aide à lire
+  les poèmes et les textes humoristiques, et à écrire de façon plus créative.
+programme:
+  attendus:
+    - "Repérer des jeux sur les sonorités des mots : rimes, répétitions de sons, virelangues, calembours."
+    - "Jouer soi-même avec les mots comme matériau sonore, dans de courtes productions."
+  horsProgramme:
+    - "La versification détaillée (types de rimes, règles du vers) : on repère des rimes sans les classer."
+    - "Les figures de style en détail : on repère le jeu sur les sons et on dit ce qu'il produit."
+comprendre: |
+  Les mots ont un sens, mais aussi une « musique ». Les écrivains, les humoristes, les chanteurs jouent avec cette
+  musique. La **rime** est le retour du même son à la fin de deux vers (voyage, rivage). L'**allitération** est la
+  répétition d'un son consonne : « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine) fait entendre le
+  son [s]. L'**assonance** est la répétition d'un son voyelle : dans « Les sanglots longs des violons de l'automne »
+  (Verlaine), on entend de nouveau le son [ɔ̃]. Le **virelangue** est une phrase difficile à prononcer vite
+  (« Les chaussettes de l'archiduchesse sont-elles sèches, archisèches ? »). Le **calembour** joue sur deux mots qui se
+  prononcent pareil ou presque, mais n'ont pas le même sens.
+  Ces jeux produisent un effet : une douceur, une vitesse, un bruit (le sifflement), du comique. L'élève peut repérer
+  le son répété, puis dire ce qu'il évoque. Pour l'écrire, on choisit un son, on cherche des mots qui le contiennent,
+  puis on les place dans une phrase ou un court poème.
+methode:
+  etapes:
+    - "Lire le texte à voix haute pour entendre les sons."
+    - "Repérer un son qui revient (consonne ou voyelle) ou des mots qui riment."
+    - "Dire quel effet il produit (douceur, rapidité, bruit, humour)."
+    - "Pour écrire : choisir un son, lister des mots, construire une phrase ou deux vers."
+  redaction: null
+exemples:
+  - enonce: "Quel son se répète dans « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine, *Andromaque*, 1667) ?"
+    solution: "Le son [s] (serpents, sifflent, sur) : c'est une allitération qui imite le sifflement."
+    commentaire: "Le son rend le vers inquiétant. On lit à voix haute pour l'entendre."
+  - enonce: "Dans « Les sanglots longs des violons de l'automne » (Verlaine, *Poèmes saturniens*, 1866), quel jeu sonore repère-t-on ?"
+    solution: "Une assonance : le son [ɔ̃] revient dans « longs » et « violons ». Il rend le vers plaintif."
+    commentaire: "La répétition donne l'impression d'un long son de violon."
+  - enonce: "Expliquer le jeu de mots : « Pourquoi les poissons détestent-ils l'ordinateur ? Parce qu'ils ont peur du net. »"
+    solution: "« Net » est le filet de pêche pour les poissons (en anglais) et le nom d'internet : un calembour."
+    commentaire: "Le mot est à double sens. Le jeu fait sourire."
+contreExemples:
+  - enonce: "« Une rime, c'est quand deux mots ont la même orthographe à la fin. »"
+    pourquoiFaux: "La rime repose sur le son, pas sur l'écriture : « chant » et « champ » s'écrivent différemment mais se prononcent de la même façon et riment avec « méchant ». À l'inverse, « fils » (le garçon) et « fils » (plusieurs fils à coudre) s'écrivent pareil mais ne se prononcent pas de la même façon."
+  - enonce: "« Une allitération, c'est la répétition d'un mot. »"
+    pourquoiFaux: "C'est la répétition d'un son consonne (par exemple [s] ou [t]), pas du même mot."
+erreursFrequentes:
+  - erreur: "Chercher la rime à l'œil plutôt qu'à l'oreille."
+    cause: "L'élève regarde les lettres finales sans prononcer les mots."
+    commentAider: "Lire les deux mots à voix haute : « Entends-tu le même son à la fin ? »"
+  - erreur: "Repérer un son répété sans dire son effet."
+    cause: "L'élève s'arrête au repérage."
+    commentAider: "Demander : « À quoi te fait penser ce son ? » et accepter une réponse personnelle justifiée."
+expliquer:
+  - "Faire lire un même vers à voix haute en exagérant le son répété : l'élève entend que le son « fait quelque chose »."
+  - "Proposer un jeu : chacun invente un virelangue de deux lignes sur un son choisi (« ch », « r ») et le dit de plus en plus vite."
+  - "Chercher des calembours dans les titres de journaux ou de films : on explique ensemble les deux sens du mot."
+questions:
+  - question: "Quel est l'intérêt de lire un poème à voix haute pour repérer les sons ?"
+    reponseAttendue: "On entend les sons répétés et les rimes que l'œil ne voit pas toujours."
+  - question: "Qu'est-ce qu'une allitération ? Donne un exemple."
+    reponseAttendue: "Répétition d'un son consonne, par exemple le [s] dans « Pour qui sont ces serpents qui sifflent ? »."
+  - question: "Quels mots riment : « voyage », « rivage », « courage », « village » ?"
+    reponseAttendue: "Tous finissent par le même son [aʒ] : ils riment."
+  - question: "Invente un virelangue avec le son [ʃ]."
+    reponseAttendue: "Par exemple : « Un chasseur sachant chasser doit savoir chasser sans son chien. » Toute réponse avec le son répété est acceptable."
+vocabulaire:
+  - terme: "rime"
+    definition: "Retour du même son à la fin de deux mots, souvent en fin de vers."
+  - terme: "allitération"
+    definition: "Répétition d'un même son consonne dans une phrase ou un vers."
+  - terme: "assonance"
+    definition: "Répétition d'un même son voyelle dans une phrase ou un vers."
+  - terme: "calembour"
+    definition: "Jeu de mots fondé sur deux mots qui se prononcent de la même façon ou presque."
+pourAllerPlusLoin: |
+  Les élèves curieux peuvent chercher des jeux de langage comme l'anagramme ou le lipogramme (un texte sans une
+  lettre). Ce n'est pas demandé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

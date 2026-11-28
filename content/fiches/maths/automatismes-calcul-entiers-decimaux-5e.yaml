@@ -1,0 +1,90 @@
+id: maths/automatismes-calcul-entiers-decimaux-5e
+titre: "Automatismes : calcul avec les entiers et les décimaux"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.operations-automatismes
+  - college-c4-2026.maths.5e.nombres-calcul.nombres-relatifs-automatismes
+prerequis: [maths/operations-sens-6e]
+voirAussi: [maths/multiples-diviseurs-5e, maths/division-par-decimal-5e]
+dureeLecture: 4
+enBref: >
+  Ces automatismes sont des calculs courts qu'on doit pouvoir faire vite, de tête ou presque :
+  critères de divisibilité par 2, 5 et 10, division euclidienne, produits des tables avec des décimaux,
+  multiplication et division par 10, 100, 1 000, addition, soustraction et multiplication de décimaux.
+programme:
+  attendus:
+    - "Mobiliser les critères de divisibilité par 2, 5 et 10, et déterminer le quotient et le reste d'une division euclidienne (17 = 3 × 5 + 2)."
+    - "Factoriser un entier en produit de deux nombres différents de 1 grâce aux tables (21 = 3 × 7)."
+    - "Calculer des produits en lien avec les tables (0,6 × 7 ; 40 × 0,03) et multiplier ou diviser par 10, 100, 1 000."
+    - "Additionner, soustraire et multiplier des décimaux ayant une ou deux décimales ; compléter une addition à trou avec une soustraction (2 + … = 7 se complète par 7 − 2)."
+  horsProgramme:
+    - "Les critères de divisibilité par 3 et par 9 : ils ont leur propre fiche."
+    - "Les multiplications de décimaux très longs ou à plus de deux décimales : on reste sur des calculs courts."
+comprendre: |
+  Un automatisme est un calcul qu'on fait sans le poser, parce qu'on a retenu un fait (les tables) ou une règle simple.
+  Le programme de 5e en liste plusieurs, et ils reviennent souvent en début de séance.
+  **Divisibilité** : un nombre est divisible par 2 s'il finit par 0, 2, 4, 6 ou 8 ; par 5 s'il finit par 0 ou 5 ;
+  par 10 s'il finit par 0. **Division euclidienne** : trouver le quotient et le reste, c'est écrire
+  $58 = 8 \times 7 + 2$, avec un reste plus petit que le diviseur.
+  **Décimaux** : pour $0{,}6 \times 7$, on calcule $6 \times 7 = 42$, puis on dit que 0,6 est dix fois plus petit que 6 :
+  le résultat est $4{,}2$. Multiplier par 10, 100, 1 000 décale la virgule vers la droite (de 1, 2, 3 rangs) ; diviser la
+  décale vers la gauche. Pour additionner ou soustraire des décimaux, on aligne les virgules.
+  Une addition à trou se résout par l'opération inverse : si $5{,}6 + \dots = 9$, alors le trou vaut $9 - 5{,}6$.
+methode:
+  etapes:
+    - "Repérer le type de calcul : divisibilité, division euclidienne, produit avec des tables, multiplication ou division par une puissance de 10, somme ou différence."
+    - "Pour un produit avec des décimaux, calculer d'abord avec des entiers, puis replacer la virgule (le résultat a autant de décimales que les deux facteurs réunis)."
+    - "Pour une addition ou une soustraction, aligner les virgules, ou compter en décomposant (2,7 + 1,4 = 2,7 + 1 + 0,4)."
+    - "Contrôler par un ordre de grandeur, ou par l'opération inverse."
+  redaction: null
+exemples:
+  - enonce: "132 est-il divisible par 2 ? par 5 ? par 10 ? Quel est le quotient et le reste de $58 \\div 7$ ? Factoriser 21."
+    solution: "132 finit par 2 : divisible par 2, mais pas par 5 ni par 10. $58 = 8 \\times 7 + 2$ : quotient 8, reste 2. $21 = 3 \\times 7$."
+    commentaire: "Le reste (2) est bien inférieur au diviseur (7)."
+  - enonce: "Calculer $0{,}6 \\times 7$ ; $40 \\times 0{,}03$ ; $3{,}45 \\times 100$ ; $72 \\div 1\\,000$."
+    solution: "$0{,}6 \\times 7 = 4{,}2$ ; $40 \\times 0{,}03 = 1{,}2$ ; $3{,}45 \\times 100 = 345$ ; $72 \\div 1\\,000 = 0{,}072$."
+    commentaire: "Pour $40 \\times 0{,}03$ : $4 \\times 3 = 12$, puis 40 vaut 4 dizaines et 0,03 vaut 3 centièmes : le produit vaut 12 dixièmes, soit 1,2."
+  - enonce: "Calculer $2{,}7 + 1{,}4$ ; $3{,}4 - 0{,}8$ ; $6{,}2 - 3{,}75$."
+    solution: "$2{,}7 + 1{,}4 = 4{,}1$ ; $3{,}4 - 0{,}8 = 2{,}6$ ; $6{,}2 - 3{,}75 = 2{,}45$."
+    commentaire: "Pour $6{,}2 - 3{,}75$, on écrit 6,2 sous la forme 6,20 pour aligner les chiffres."
+  - enonce: "Calculer $1{,}2 \\times 0{,}35$. Compléter : $5{,}6 + \\dots = 9$."
+    solution: "$12 \\times 35 = 420$ ; 1,2 a une décimale et 0,35 en a deux, donc le résultat en a trois : $0{,}420 = 0{,}42$. Pour le trou : $9 - 5{,}6 = 3{,}4$."
+    commentaire: "Vérification du trou : $5{,}6 + 3{,}4 = 9$."
+contreExemples:
+  - enonce: "« $0{,}6 \\times 7 = 42$ » (on a oublié la virgule)."
+    pourquoiFaux: "0,6 est plus petit que 1, donc $0{,}6 \\times 7$ est plus petit que 7. Le bon résultat est 4,2."
+  - enonce: "« $3{,}4 - 0{,}8 = 2{,}4$ » (erreur de retenue : on a oublié de décomposer 3,4 en 2 unités et 14 dixièmes)."
+    pourquoiFaux: "On peut vérifier avec l'addition : $2{,}4 + 0{,}8 = 3{,}2$, et non 3,4. Le bon résultat est 2,6, car $2{,}6 + 0{,}8 = 3{,}4$."
+erreursFrequentes:
+  - erreur: "Ne pas aligner les virgules (écrire $6{,}2 - 3{,}75$ comme $62 - 375$)."
+    cause: "L'élève aligne les nombres à droite comme des entiers, sans tenir compte des rangs."
+    commentAider: "Faire écrire un zéro à droite (6,20) pour que les deux nombres aient autant de décimales, puis faire placer chaque chiffre dans sa colonne."
+  - erreur: "Se tromper de sens en multipliant ou en divisant par 10, 100, 1 000 (« on ajoute des zéros »)."
+    cause: "La règle « ajouter des zéros » ne marche que pour les entiers ; avec un décimal, c'est la virgule qui change de place par rapport aux chiffres."
+    commentAider: "Utiliser un tableau de numération : chaque chiffre monte ou descend d'un rang à chaque multiplication ou division par 10."
+expliquer:
+  - "Pour les produits comme $40 \\times 0{,}03$, passer par une monnaie : 0,03 €, c'est 3 centimes ; 40 fois 3 centimes font 120 centimes, soit 1,20 €."
+  - "Pour une addition à trou, parler de distance : « Pour aller de 5,6 à 9, combien reste-t-il à parcourir ? » On le trouve en retirant 5,6 de 9."
+  - "Entraîner souvent, mais peu de temps à la fois : cinq calculs rapides par séance valent mieux qu'une longue série. On vise la rapidité, mais la justification orale (« pourquoi ») reste importante."
+questions:
+  - question: "Le nombre 465 est-il divisible par 5 ? par 10 ? par 2 ?"
+    reponseAttendue: "Divisible par 5 (il finit par 5) ; ni par 10 ni par 2."
+  - question: "Quel est le quotient et le reste de la division euclidienne de 47 par 6 ?"
+    reponseAttendue: "$47 = 7 \\times 6 + 5$ : quotient 7, reste 5."
+  - question: "Combien font $0{,}8 \\times 6$ et $2{,}5 \\times 100$ ?"
+    reponseAttendue: "$0{,}8 \\times 6 = 4{,}8$ et $2{,}5 \\times 100 = 250$."
+  - question: "Combien font $4{,}9 + 2{,}35$ et $5 - 1{,}8$ ?"
+    reponseAttendue: "$4{,}9 + 2{,}35 = 7{,}25$ et $5 - 1{,}8 = 3{,}2$."
+  - question: "Par quel calcul trouve-t-on le trou dans $3{,}5 + \\dots = 8$ ?"
+    reponseAttendue: "Par la soustraction $8 - 3{,}5 = 4{,}5$."
+vocabulaire:
+  - terme: "division euclidienne"
+    definition: "Division d'un entier par un entier non nul qui donne un quotient entier et un reste entier inférieur au diviseur."
+  - terme: "automatisme"
+    definition: "Calcul court qu'on sait faire rapidement, de tête ou presque, parce qu'on a retenu les faits de base."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

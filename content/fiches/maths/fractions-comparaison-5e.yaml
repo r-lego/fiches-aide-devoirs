@@ -1,0 +1,87 @@
+id: maths/fractions-comparaison-5e
+titre: "Comparer des fractions"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.fractions-comparaison
+prerequis: [maths/fractions-egalite-6e]
+voirAussi: [maths/fractions-addition-soustraction, maths/automatismes-fractions-5e]
+dureeLecture: 4
+enBref: >
+  Pour comparer deux fractions, on cherche d'abord un cas simple : même dénominateur (la plus grande
+  est celle qui a le plus grand numérateur), même numérateur (la plus grande est celle qui a le plus petit
+  dénominateur), ou comparaison avec 1 ou 1/2. Sinon, on les écrit avec un dénominateur commun.
+programme:
+  attendus:
+    - "Comparer deux fractions de même dénominateur, de même numérateur, ou en utilisant un repère simple (1, 1/2)."
+    - "Comparer deux fractions de dénominateurs différents en les écrivant avec un dénominateur commun."
+    - "Ranger plusieurs fractions dans l'ordre croissant ou décroissant."
+  horsProgramme:
+    - "La comparaison par produits en croix : elle n'est pas la méthode présentée dans cette fiche (dénominateur commun et repères)."
+    - "Les fractions avec des nombres négatifs : elles viennent plus tard."
+comprendre: |
+  Une fraction $\frac{a}{b}$ représente $a$ parts, chacune valant « un $b$-ième » de l'unité. Pour comparer, on regarde
+  d'abord si la situation est simple.
+  **Même dénominateur** : les parts ont la même taille, celle qui en a le plus est la plus grande : $\frac{2}{7} < \frac{5}{7}$.
+  **Même numérateur** : on a autant de parts, mais plus le dénominateur est grand, plus les parts sont petites :
+  $\frac{8}{12} > \frac{8}{21}$.
+  **Repères** : on compare chaque fraction à 1 ou à $\frac{1}{2}$ (la moitié du dénominateur donne le numérateur qui
+  fait un demi). Ainsi $\frac{8}{3} > 1 > \frac{6}{7}$, et $\frac{3}{4} > \frac{1}{2} > \frac{7}{18}$ puisque $\frac{7}{18} < \frac{9}{18}$.
+  **Cas général** : on réécrit les deux fractions avec un même dénominateur (un multiple commun), puis on compare
+  les numérateurs, comme dans l'addition des fractions.
+methode:
+  etapes:
+    - "Regarder les dénominateurs : s'ils sont égaux, comparer les numérateurs."
+    - "Regarder les numérateurs : s'ils sont égaux, la plus grande fraction est celle qui a le plus petit dénominateur."
+    - "Essayer un repère : comparer chaque fraction à 1 ou à 1/2."
+    - "Sinon, écrire les deux fractions avec un dénominateur commun, puis comparer les numérateurs."
+    - "Conclure avec le signe < ou > (ou une phrase) et vérifier avec un dessin ou une valeur approchée."
+  redaction: "Sur la copie : $\\frac{3}{4} = \\frac{9}{12}$ et $\\frac{5}{6} = \\frac{10}{12}$, or $9 < 10$, donc $\\frac{3}{4} < \\frac{5}{6}$."
+exemples:
+  - enonce: "Comparer $\\frac{2}{7}$ et $\\frac{5}{7}$."
+    solution: "Même dénominateur, et $2 < 5$ : $\\frac{2}{7} < \\frac{5}{7}$."
+    commentaire: null
+  - enonce: "Comparer $\\frac{8}{12}$ et $\\frac{8}{21}$."
+    solution: "Même numérateur : les parts de $\\frac{1}{12}$ sont plus grandes que celles de $\\frac{1}{21}$, donc $\\frac{8}{12} > \\frac{8}{21}$."
+    commentaire: "Plus on découpe l'unité en parts nombreuses, plus chaque part est petite."
+  - enonce: "Comparer $\\frac{3}{4}$ et $\\frac{7}{18}$ ; comparer $\\frac{8}{3}$ et $\\frac{6}{7}$."
+    solution: "$\\frac{3}{4} > \\frac{1}{2}$ (3 est plus que la moitié de 4) et $\\frac{7}{18} < \\frac{1}{2}$ (7 est moins que la moitié de 18) : $\\frac{3}{4} > \\frac{7}{18}$. $\\frac{8}{3} > 1$ (8 > 3) et $\\frac{6}{7} < 1$ : $\\frac{8}{3} > \\frac{6}{7}$."
+    commentaire: "Un repère évite de chercher un dénominateur commun."
+  - enonce: "Comparer $\\frac{3}{4}$ et $\\frac{5}{6}$, puis ranger dans l'ordre croissant $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$."
+    solution: "$\\frac{3}{4} = \\frac{9}{12}$ et $\\frac{5}{6} = \\frac{10}{12}$, donc $\\frac{3}{4} < \\frac{5}{6}$. Avec 12 : $\\frac{1}{2} = \\frac{6}{12}$, $\\frac{2}{3} = \\frac{8}{12}$, $\\frac{3}{4} = \\frac{9}{12}$, donc $\\frac{1}{2} < \\frac{2}{3} < \\frac{3}{4}$."
+    commentaire: "12 est un multiple commun de 2, 3 et 4."
+contreExemples:
+  - enonce: "« $\\frac{2}{7} > \\frac{2}{5}$ car 7 est plus grand que 5. »"
+    pourquoiFaux: "Avec le même numérateur, c'est le plus petit dénominateur qui donne la plus grande fraction : $\\frac{2}{5} > \\frac{2}{7}$. Deux cinquièmes d'une tablette valent plus que deux septièmes."
+  - enonce: "« $\\frac{3}{4} < \\frac{7}{18}$ car 3 est plus petit que 7. »"
+    pourquoiFaux: "On ne peut pas comparer les numérateurs quand les dénominateurs sont différents. $\\frac{3}{4}$ est supérieur à $\\frac{1}{2}$ et $\\frac{7}{18}$ est inférieur à $\\frac{1}{2}$ : c'est $\\frac{3}{4}$ qui est le plus grand."
+erreursFrequentes:
+  - erreur: "Comparer les numérateurs seuls, ou les dénominateurs seuls, quand ils sont différents."
+    cause: "L'élève traite une fraction comme deux nombres indépendants."
+    commentAider: "Faire dessiner deux bandes identiques et les partager (en 4 puis en 18 parts, par exemple), puis colorier les parts : on voit quelle part est la plus grande."
+  - erreur: "Croire que la fraction au plus grand dénominateur est la plus grande."
+    cause: "Les nombres entiers laissent penser « plus grand en bas, plus grand ». Or le dénominateur donne la taille des parts, qui diminue quand il augmente."
+    commentAider: "Comparer des parts de gâteau : une pizza coupée en 12 donne des parts plus petites qu'une pizza coupée en 8."
+expliquer:
+  - "Dessiner deux bandes de même longueur, partagées différemment, et colorier le nombre de parts demandé. L'élève compare la longueur coloriée, sans calcul."
+  - "Utiliser une droite graduée de 0 à 2 sur laquelle on place les fractions : la plus à droite est la plus grande. Les repères 1/2 et 1 aident à situer les fractions rapidement."
+  - "Faire le lien avec l'addition : le dénominateur commun sert à comparer comme il sert à additionner. Un seul geste, deux usages."
+questions:
+  - question: "Comparer $\\frac{4}{9}$ et $\\frac{7}{9}$."
+    reponseAttendue: "$\\frac{4}{9} < \\frac{7}{9}$ : même dénominateur, on compare les numérateurs."
+  - question: "Comparer $\\frac{5}{6}$ et $\\frac{5}{8}$."
+    reponseAttendue: "$\\frac{5}{6} > \\frac{5}{8}$ : même numérateur, des sixièmes sont plus grands que des huitièmes."
+  - question: "Comparer $\\frac{9}{10}$ et $\\frac{11}{12}$."
+    reponseAttendue: "Avec 60 : $\\frac{54}{60}$ et $\\frac{55}{60}$, donc $\\frac{9}{10} < \\frac{11}{12}$."
+  - question: "Comment savoir sans calculer que $\\frac{7}{5}$ est plus grand que $\\frac{4}{5} + \\frac{1}{10}$ ?"
+    reponseAttendue: "$\\frac{7}{5}$ est supérieur à 1 (7 > 5), alors que $\\frac{4}{5} + \\frac{1}{10} = \\frac{9}{10}$ est inférieur à 1."
+vocabulaire:
+  - terme: "dénominateur commun"
+    definition: "Dénominateur identique qu'on donne à deux fractions en les écrivant autrement, pour pouvoir les comparer ou les additionner."
+  - terme: "ordre croissant"
+    definition: "Du plus petit au plus grand."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

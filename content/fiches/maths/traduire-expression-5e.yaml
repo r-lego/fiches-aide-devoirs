@@ -1,0 +1,88 @@
+id: maths/traduire-expression-5e
+titre: "Traduire un calcul en une expression, programmes de calcul et algorithmes"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.traduire-expression
+  - college-c4-2026.maths.5e.nombres-calcul.algorithme-calcul-numerique
+prerequis: [maths/priorites-operatoires-5e]
+voirAussi: [maths/vocabulaire-calcul-5e, maths/substitution-egalite-5e]
+dureeLecture: 4
+enBref: >
+  Un problème ou un programme de calcul se traduit par une seule expression où les parenthèses
+  indiquent ce qu'on calcule en premier. Un algorithme est une suite d'instructions qu'on suit
+  dans l'ordre, une par une : le calcul qu'il effectue est le même que celui de l'expression.
+programme:
+  attendus:
+    - "Traduire un problème, une succession d'opérations ou un programme de calcul en une seule expression, avec ou sans parenthèses."
+    - "Choisir la place des parenthèses pour respecter l'ordre des calculs voulu."
+    - "Suivre un algorithme de calcul numérique (suite d'instructions avec valeur de départ et résultat) et le tester sur un nombre."
+  horsProgramme:
+    - "Les programmes de calcul avec une inconnue ou une expression littérale à développer : ils viennent avec le calcul littéral."
+    - "Les algorithmes avec boucles ou tests complexes : on reste sur des suites d'instructions de calcul."
+comprendre: |
+  Un programme de calcul est une liste d'instructions : « choisir un nombre, ajouter 3, multiplier par 4, soustraire 5 ».
+  On peut le suivre pas à pas sur un nombre, ou l'écrire d'un seul coup avec une expression : pour 6, on obtient
+  $(6 + 3) \times 4 - 5$. Les parenthèses sont nécessaires, car l'addition de 3 doit se faire **avant** la multiplication,
+  alors que la priorité opératoire voudrait le contraire.
+  La règle pratique : on lit les instructions dans l'ordre, et chaque fois qu'une opération moins prioritaire
+  doit être effectuée avant une opération plus prioritaire, on l'enferme dans des parenthèses.
+  Un **algorithme** est exactement cela : une suite d'instructions précises, exécutées dans l'ordre, qui part d'une
+  valeur (l'entrée) et donne un résultat (la sortie). Dans le langage de la classe, il peut être écrit en français, dans
+  un tableau ou dans un logiciel de programmation par blocs, selon ce que l'enseignant a utilisé. Pour le contrôler,
+  on le teste sur un nombre et on compare avec l'expression.
+methode:
+  etapes:
+    - "Lire les instructions ou l'énoncé dans l'ordre et noter, après chaque instruction, le résultat intermédiaire (ou sa traduction en calcul)."
+    - "Écrire l'expression en partant du premier nombre : chaque nouvelle opération s'applique à tout ce qui précède."
+    - "Ajouter des parenthèses chaque fois qu'une addition ou soustraction doit être faite avant une multiplication ou une division."
+    - "Tester l'expression sur un nombre, en suivant les instructions d'un côté et en calculant l'expression de l'autre : les résultats doivent être identiques."
+  redaction: "Sur la copie : « Choisir 6 ; ajouter 3 : 6 + 3 ; multiplier par 4 : $(6 + 3) \\times 4$ ; soustraire 5 : $(6 + 3) \\times 4 - 5 = 31$. »"
+exemples:
+  - enonce: "Programme de calcul : choisir 6 ; ajouter 3 ; multiplier le résultat par 4 ; soustraire 5. Écrire une seule expression et calculer."
+    solution: "$(6 + 3) \\times 4 - 5 = 9 \\times 4 - 5 = 36 - 5 = 31$."
+    commentaire: "Sans parenthèses, $6 + 3 \\times 4 - 5$ vaudrait 13 : ce n'est pas le même calcul."
+  - enonce: "Écrire une expression pour « multiplier la somme de 8 et de 5 par 3 », puis pour « ajouter 8 au produit de 5 par 3 »."
+    solution: "$(8 + 5) \\times 3 = 13 \\times 3 = 39$. $8 + 5 \\times 3 = 8 + 15 = 23$."
+    commentaire: "Dans le second cas, la priorité de la multiplication convient : les parenthèses ne sont pas nécessaires."
+  - enonce: "Léa a 20 €. Elle achète 3 livres à 4 € l'un et un cahier à 2 €. Écrire une expression qui donne l'argent qui lui reste."
+    solution: "$20 - (3 \\times 4 + 2) = 20 - (12 + 2) = 20 - 14 = 6$. Il lui reste 6 €."
+    commentaire: "On soustrait en une fois toute la dépense, d'où la parenthèse. On peut aussi écrire $20 - 3 \\times 4 - 2$, qui donne aussi 6."
+  - enonce: "Algorithme : « Choisir un nombre n. Ajouter 3. Multiplier par 4. Soustraire 5. Afficher le résultat. » Quel résultat pour n = 5 ?"
+    solution: "$5 + 3 = 8$ ; $8 \\times 4 = 32$ ; $32 - 5 = 27$. L'algorithme affiche 27. L'expression correspondante, $(5 + 3) \\times 4 - 5$, vaut bien 27."
+    commentaire: "On teste un algorithme en le suivant à la main avec une valeur de départ."
+contreExemples:
+  - enonce: "Pour le programme « choisir 6, ajouter 3, multiplier par 4 », « $6 + 3 \\times 4 = 18$ » est-il une bonne traduction ?"
+    pourquoiFaux: "Non : avec cette écriture, on multiplie 3 par 4 avant d'ajouter 6. Le programme demande d'ajouter 3 d'abord : $(6 + 3) \\times 4 = 36$."
+  - enonce: "« Léa a 20 €, elle dépense $3 \\times 4$ € puis 2 € : $20 - 3 \\times 4 + 2 = 6$ »"
+    pourquoiFaux: "Le calcul $20 - 12 + 2$ donne 10, pas 6 : on ajoute 2 € au lieu de les retirer. Il faut $20 - 3 \\times 4 - 2 = 6$ ou $20 - (3 \\times 4 + 2) = 6$."
+erreursFrequentes:
+  - erreur: "Écrire les opérations dans l'ordre des instructions sans parenthèses, et obtenir un autre calcul."
+    cause: "L'élève oublie que les priorités opératoires s'appliquent à l'écriture, même si l'énoncé donne les opérations dans un autre ordre."
+    commentAider: "Faire calculer l'expression en suivant les priorités, puis comparer avec le calcul fait instruction par instruction : s'ils diffèrent, il manque des parenthèses."
+  - erreur: "Mettre des parenthèses partout, ou au mauvais endroit."
+    cause: "L'élève ne sait pas bien quelle opération doit passer en premier."
+    commentAider: "Demander : « Qu'est-ce qu'on calcule en premier ? » et entourer cette partie seulement."
+expliquer:
+  - "Utiliser une machine imaginaire : une machine à plusieurs boîtes en ligne, chacune fait une opération sur ce que la précédente lui envoie. L'expression décrit l'ensemble de la machine, et les parenthèses disent quelle boîte passe avant."
+  - "Faire jouer le rôle de l'ordinateur : l'adulte lit les instructions, l'élève les exécute à la lettre sur un nombre. Il découvre qu'un algorithme ne laisse aucune place à l'interprétation."
+  - "Faire toujours le test final : choisir un nombre simple (par exemple 1 ou 2), suivre les instructions, calculer l'expression, comparer."
+questions:
+  - question: "Écrire une expression pour : choisir 5, ajouter 7, puis multiplier par 2. Calculer."
+    reponseAttendue: "$(5 + 7) \\times 2 = 24$."
+  - question: "Écrire une expression pour « soustraire 3 au triple de 5 »."
+    reponseAttendue: "$3 \\times 5 - 3 = 12$ (pas de parenthèses nécessaires)."
+  - question: "Programme : choisir 4, doubler, ajouter 1. Quel résultat ?"
+    reponseAttendue: "$4 \\times 2 + 1 = 9$."
+  - question: "Un algorithme fait : a prend la valeur 2, puis a prend la valeur $a \\times 3$, puis a prend la valeur $a + 1$. Quelle est la valeur finale de a ?"
+    reponseAttendue: "$2 \\times 3 = 6$ puis $6 + 1 = 7$ : la valeur finale est 7."
+vocabulaire:
+  - terme: "programme de calcul"
+    definition: "Liste d'instructions de calcul à effectuer dans l'ordre, à partir d'un nombre de départ."
+  - terme: "algorithme"
+    definition: "Suite d'instructions précises, exécutées dans l'ordre, qui permet d'obtenir un résultat."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

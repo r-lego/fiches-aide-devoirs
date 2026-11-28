@@ -1,0 +1,91 @@
+id: francais/juxtaposition-coordination-subordination-6e
+titre: "Juxtaposition, coordination, subordination"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-complexe-juxtaposition-coordination-subordination
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.phrase-complexe-conjonctions
+prerequis: [francais/proposition-phrase-complexe-6e]
+voirAussi: [francais/phrase-simple-constituants-6e]
+dureeLecture: 5
+enBref: >
+  Dans une phrase complexe, les propositions peuvent être juxtaposées (séparées par une ponctuation), coordonnées (reliées
+  par « mais, ou, et, donc, or, ni, car ») ou subordonnées (une proposition dépend d'une autre, souvent introduite par une
+  conjonction de subordination comme « quand », « parce que », « si »).
+programme:
+  attendus:
+    - "Reconnaître des propositions juxtaposées, coordonnées et subordonnées."
+    - "Distinguer le rôle de la conjonction de coordination (elle relie des propositions de même statut) et celui de la conjonction de subordination (elle rattache une proposition à une autre dont elle dépend)."
+    - "Connaître les conjonctions de coordination (mais, ou, et, donc, or, ni, car) et quelques conjonctions de subordination (que, quand, si, parce que, comme…)."
+  horsProgramme:
+    - "Nature et fonction détaillées des propositions subordonnées (relative, complétive, circonstancielle) : on reconnaît seulement la subordination."
+    - "Subordonnées sans conjonction (infinitives, participiales)."
+comprendre: |
+  Une phrase complexe contient plusieurs propositions. Elles peuvent être reliées de trois façons.
+  - **Juxtaposition** : les propositions sont placées l'une à côté de l'autre, séparées par une **ponctuation** (virgule,
+    point-virgule, deux-points), sans mot de liaison : « Il pleut, nous restons à la maison. »
+  - **Coordination** : les propositions sont reliées par une **conjonction de coordination** : « mais », « ou », « et »,
+    « donc », « or », « ni », « car ». Les propositions sont de même statut : « Il pleut **et** nous restons à la maison. »
+  - **Subordination** : une proposition, la **subordonnée**, **dépend** d'une autre, la **principale**. Elle est souvent
+    introduite par une **conjonction de subordination** (« quand », « si », « parce que », « que », « comme »…) : « Nous
+    restons à la maison **parce qu'**il pleut. »
+  Pour reconnaître une subordonnée : elle ne peut pas former une phrase à elle seule (« Parce qu'il pleut. »), alors qu'une
+  proposition coordonnée ou juxtaposée peut exister seule (« Il pleut. »).
+methode:
+  etapes:
+    - "Repérer les verbes conjugués et les propositions de la phrase."
+    - "Regarder ce qui les relie : une ponctuation seule (juxtaposition), une conjonction de coordination, ou une conjonction de subordination."
+    - "Tester : la proposition peut-elle former une phrase seule ? Si non (« quand il arrive »), c'est une subordonnée."
+    - "Nommer le lien et justifier (« reliées par « mais » : coordination »)."
+  redaction: "« Dans « Il pleut mais nous sortons », « mais » est une conjonction de coordination : les deux propositions sont coordonnées. »"
+exemples:
+  - enonce: "Dans « Le soleil se lève, les oiseaux chantent », comment les propositions sont-elles reliées ?"
+    solution: "Par juxtaposition : une virgule, sans mot de liaison."
+  - enonce: "Dans « J'aime le chocolat mais je n'en mange pas souvent », comment les propositions sont-elles reliées ?"
+    solution: "Par coordination : « mais » est une conjonction de coordination."
+  - enonce: "Dans « Nous sortirons quand il ne pleuvra plus », comment les propositions sont-elles reliées ?"
+    solution: "Par subordination : « quand il ne pleuvra plus » est une subordonnée introduite par la conjonction de subordination « quand » ; « nous sortirons » est la principale."
+    commentaire: "La subordonnée ne peut pas former une phrase seule."
+  - enonce: "Dans « Elle est en retard car le bus est tombé en panne », « car » est-elle une conjonction de coordination ou de subordination ?"
+    solution: "Une conjonction de coordination : « car » fait partie de la liste mais, ou, et, donc, or, ni, car."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Il rit parce qu'il est content », « parce que » est une conjonction de coordination. »"
+    pourquoiFaux: "« Parce que » n'est pas dans la liste des conjonctions de coordination (mais, ou, et, donc, or, ni, car). C'est une conjonction de subordination : « parce qu'il est content » dépend de « il rit »."
+  - enonce: "(Analyse fausse) « Dans « Il pleut et il fait froid », les propositions sont juxtaposées. »"
+    pourquoiFaux: "Il y a le mot de liaison « et » : les propositions sont coordonnées. On ne parle de juxtaposition que lorsqu'il n'y a qu'une ponctuation."
+erreursFrequentes:
+  - erreur: "Confondre « car » (coordination) et « parce que » (subordination)."
+    cause: "Les deux expriment la cause et sont souvent interchangeables à l'oral."
+    commentAider: "Faire apprendre la liste « mais, ou, et, donc, or, ni, car » ; tout autre mot de liaison de ce type est le plus souvent une conjonction de subordination."
+  - erreur: "Dire qu'une phrase est simple parce qu'elle est courte."
+    cause: "L'élève juge la longueur, pas le nombre de verbes."
+    commentAider: "Ramener au repérage des verbes conjugués : « Il rit car il est content » est courte, mais complexe."
+expliquer:
+  - "Comparer à un train : la juxtaposition, ce sont des wagons accrochés sans rien entre eux ; la coordination ajoute un attelage (« et », « mais ») entre deux wagons de même rang ; la subordination est un wagon qui ne roule pas seul parce qu'il est tracté par un autre."
+  - "Faire le test de l'autonomie : effacer l'autre proposition et lire celle qui reste. Si elle tient seule, elle n'est pas subordonnée."
+  - "Faire fabriquer une phrase complexe avec chacun des trois liens à partir des mêmes deux propositions."
+questions:
+  - question: "Cite les sept conjonctions de coordination."
+    reponseAttendue: "Mais, ou, et, donc, or, ni, car."
+  - question: "Comment sont reliées les propositions de « Il chante, elle danse » ?"
+    reponseAttendue: "Par juxtaposition : elles sont séparées par une virgule, sans mot de liaison."
+  - question: "Dans « Je sais qu'il viendra », quelle conjonction relie les propositions, et de quel type ?"
+    reponseAttendue: "« Que » : conjonction de subordination ; « qu'il viendra » dépend de « je sais »."
+  - question: "Pourquoi « quand il arrive » n'est-elle pas une phrase à elle seule ?"
+    reponseAttendue: "Parce que c'est une proposition subordonnée : elle dépend d'une proposition principale."
+vocabulaire:
+  - terme: "juxtaposition"
+    definition: "Lien entre propositions placées côte à côte, séparées par une ponctuation, sans mot de liaison."
+  - terme: "coordination"
+    definition: "Lien entre propositions de même statut, à l'aide d'une conjonction de coordination."
+  - terme: "subordination"
+    definition: "Lien entre une proposition subordonnée et la proposition dont elle dépend (la principale)."
+  - terme: "conjonction de subordination"
+    definition: "Mot qui introduit une proposition subordonnée (quand, si, que, parce que, comme…)."
+pourAllerPlusLoin: |
+  Les subordonnées se classent ensuite selon leur rôle (relative, complétive, circonstancielle). Ce n'est pas
+  l'objet de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

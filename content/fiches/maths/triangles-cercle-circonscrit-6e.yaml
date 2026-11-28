@@ -1,0 +1,79 @@
+id: maths/triangles-cercle-circonscrit-6e
+titre: "Médiatrices d'un triangle et cercle circonscrit"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.espace-geometrie.triangles
+prerequis: [maths/mediatrice-6e, maths/triangles-angles-6e]
+voirAussi: [maths/cercle-disque-6e]
+dureeLecture: 4
+enBref: >
+  Les trois médiatrices d'un triangle se coupent en un même point, équidistant des trois sommets. Ce point
+  est le centre du cercle circonscrit, le cercle qui passe par les trois sommets. Il suffit de tracer deux médiatrices pour le trouver.
+programme:
+  attendus:
+    - "Savoir que les médiatrices d'un triangle sont concourantes (elles passent par un même point)."
+    - "Connaître et construire le cercle circonscrit à un triangle."
+  horsProgramme:
+    - "La démonstration du fait que les trois médiatrices sont concourantes n'est pas exigée."
+    - "Les autres droites remarquables du triangle (hauteurs, médianes) ne sont pas à ce niveau."
+comprendre: |
+  Traçons un triangle ABC puis les médiatrices de ses trois côtés. Constat important : **elles se coupent toutes en un même
+  point**, qu'on appelle O. On dit que les médiatrices sont **concourantes**.
+  Pourquoi ce point est-il utile ? Parce qu'un point de la médiatrice de [AB] est à la même distance de A et de B (OA = OB),
+  et un point de la médiatrice de [BC] est à la même distance de B et de C (OB = OC). Le point O qui est sur les deux est
+  donc à la même distance des trois sommets : OA = OB = OC.
+  Cette distance commune est le rayon d'un cercle de centre O qui passe par A, B et C : le **cercle circonscrit** au
+  triangle. Pour le construire, on trace **deux** médiatrices (la troisième passerait par le même point et sert de contrôle),
+  on pique le compas en O, on l'ouvre sur un sommet, on trace.
+  Le centre peut se trouver à l'intérieur du triangle (cas courant), sur un côté (triangle rectangle : au milieu de
+  l'hypoténuse) ou à l'extérieur (angle obtus).
+methode:
+  etapes:
+    - "Tracer la médiatrice d'un premier côté (au compas, ou équerre et milieu)."
+    - "Tracer la médiatrice d'un deuxième côté."
+    - "Marquer leur point d'intersection O : c'est le centre du cercle circonscrit."
+    - "Ouvrir le compas de O jusqu'à un sommet (OA) et tracer le cercle, qui passe par les trois sommets."
+    - "Contrôle : tracer la troisième médiatrice, elle doit passer par O ; vérifier que le cercle passe par B et C."
+  redaction: "« O est sur les médiatrices de [AB] et [BC], donc OA = OB et OB = OC, donc OA = OB = OC. Le cercle de centre O passant par A passe aussi par B et C : c'est le cercle circonscrit à ABC. »"
+exemples:
+  - enonce: "Construire le cercle circonscrit à un triangle ABC avec AB = 6 cm, AC = 5 cm et BC = 4 cm."
+    solution: "On trace les médiatrices de [AB] et de [AC] ; elles se coupent en O. On trace le cercle de centre O qui passe par A : il passe aussi par B et C."
+  - enonce: "O est le centre du cercle circonscrit à ABC et OA = 3,7 cm. Que valent OB et OC ?"
+    solution: "O est équidistant des trois sommets : OB = OC = OA = 3,7 cm."
+  - enonce: "Dans un triangle rectangle, où se trouve le centre du cercle circonscrit ?"
+    solution: "Au milieu de l'hypoténuse (le côté opposé à l'angle droit). On peut le vérifier en traçant les médiatrices."
+    commentaire: "On le constate en construisant plusieurs triangles rectangles."
+contreExemples:
+  - enonce: "« Le centre du cercle circonscrit à un triangle est toujours à l'intérieur du triangle. »"
+    pourquoiFaux: "Dans un triangle rectangle, il est sur un côté (milieu de l'hypoténuse) ; dans un triangle qui a un angle obtus, il est à l'extérieur."
+  - enonce: "« Pour construire le cercle circonscrit, on trace les trois médiatrices et on prend leur milieu. »"
+    pourquoiFaux: "Les trois médiatrices passent déjà par un seul point O : c'est le centre, il n'y a pas de milieu à chercher."
+erreursFrequentes:
+  - erreur: "Tracer des médianes ou des hauteurs à la place des médiatrices."
+    cause: "Le vocabulaire des droites du triangle est proche et l'élève confond les noms."
+    commentAider: "Rappeler : médiatrice = perpendiculaire en le milieu d'un côté ; vérifier la présence du codage d'angle droit et des deux traits égaux."
+  - erreur: "Ouvrir le compas sur la médiatrice au lieu de l'ouvrir de O à un sommet."
+    cause: "L'élève ne voit pas que le rayon est la distance OA."
+    commentAider: "Faire piquer en O, ouvrir jusqu'à A, puis tourner : le cercle doit passer par B et C ; sinon revoir O."
+expliquer:
+  - "Imaginer un restaurant à égale distance de trois maisons : il doit être au point O. On peut le chercher en traçant deux médiatrices."
+  - "Tracer à main levée beaucoup de triangles et leurs médiatrices : à chaque fois, elles passent par un même point."
+  - "Plier un triangle en papier pour superposer chaque paire de sommets : les trois plis se croisent en un point."
+questions:
+  - question: "Que sait-on des médiatrices des trois côtés d'un triangle ?"
+    reponseAttendue: "Elles sont concourantes : elles passent par un même point."
+  - question: "Combien de médiatrices faut-il tracer pour trouver le centre du cercle circonscrit ?"
+    reponseAttendue: "Deux suffisent ; la troisième sert de vérification."
+  - question: "Si OA = OB = OC = 4 cm, quel cercle peut-on tracer ?"
+    reponseAttendue: "Le cercle de centre O et de rayon 4 cm : il passe par A, B et C."
+vocabulaire:
+  - terme: "concourantes"
+    definition: "Se dit de droites qui passent toutes par un même point."
+  - terme: "cercle circonscrit"
+    definition: "Cercle qui passe par les trois sommets d'un triangle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

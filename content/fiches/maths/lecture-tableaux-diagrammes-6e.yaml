@@ -1,0 +1,81 @@
+id: maths/lecture-tableaux-diagrammes-6e
+titre: "Lire un tableau, un diagramme en barres, un diagramme circulaire, une courbe"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.donnees-probabilites.automatismes-donnees
+prerequis: []
+voirAussi: [maths/tableaux-filtrer-6e, maths/enquete-6e]
+dureeLecture: 4
+enBref: >
+  Lire une représentation de données, c'est repérer ce qu'elle montre (titre, légende, unités), puis lire
+  directement la valeur demandée : une cellule d'un tableau, la hauteur d'une barre, la part d'un secteur, un
+  point d'une courbe. À ce niveau, la lecture est immédiate.
+programme:
+  attendus:
+    - "Lire un tableau, un diagramme en barres, un diagramme circulaire ou une courbe, dans des cas adaptés à une lecture immédiate."
+  horsProgramme:
+    - "La construction de diagrammes circulaires et le calcul d'angles de secteurs ne sont pas demandés."
+    - "Les indicateurs statistiques (moyenne, médiane) ne sont pas à ce niveau."
+comprendre: |
+  Un graphique ou un tableau raconte une petite histoire sur des données. Avant de lire un chiffre, on cherche : le
+  **titre** (de quoi parle-t-on ?), les **unités**, les **axes** ou les **colonnes**, et la **légende**.
+  Dans un **tableau**, chaque ligne et chaque colonne a un intitulé ; la valeur cherchée se trouve à leur croisement.
+  Dans un **diagramme en barres**, la hauteur (ou la longueur) de chaque barre est proportionnelle à la valeur ;
+  on la lit sur l'axe gradué, en regardant l'échelle (une graduation vaut-elle 1, 2, 5, 10 ?).
+  Dans un **diagramme circulaire** (en secteurs), chaque secteur représente une part du total : un demi-disque vaut la
+  moitié du total, un quart de disque le quart.
+  Sur une **courbe**, on lit la valeur d'une grandeur en fonction d'une autre (la température selon l'heure, par
+  exemple) : on repère l'abscisse sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit l'ordonnée.
+  La lecture immédiate ne demande aucun calcul compliqué : on cherche l'information, on l'écrit avec son unité.
+methode:
+  etapes:
+    - "Lire le titre, les unités, la légende et les axes."
+    - "Repérer l'échelle (valeur d'une graduation) pour une barre ou une courbe."
+    - "Lire la valeur demandée (croisement dans un tableau, hauteur d'une barre, point de la courbe, part d'un secteur)."
+    - "Écrire la réponse avec l'unité et une phrase."
+exemples:
+  - enonce: "Un tableau donne les sports préférés de 30 élèves : football 12, basket 8, natation 5, danse 5. Combien d'élèves préfèrent la natation ? Quel est le sport le plus choisi ?"
+    solution: "5 élèves préfèrent la natation. Le sport le plus choisi est le football (12 élèves)."
+  - enonce: "Un diagramme en barres montre le nombre de livres lus par trois élèves : 4, 7 et 10. Que lit-on pour le deuxième élève ?"
+    solution: "7 livres."
+    commentaire: "Avant de lire, on regarde si une graduation vaut 1 ou 2 livres."
+  - enonce: "Dans un diagramme circulaire, la moitié du disque correspond à « pomme ». 24 personnes ont répondu. Combien ont choisi la pomme ?"
+    solution: "La moitié de 24 : 12 personnes."
+  - enonce: "Une courbe de température donne 12 °C à 8 h et 18 °C à 12 h. Quelle est la température à 12 h ? De combien a-t-elle augmenté entre 8 h et 12 h ?"
+    solution: "À 12 h : 18 °C. Elle a augmenté de 18 − 12 = 6 °C."
+contreExemples:
+  - enonce: "Un diagramme en barres dont l'axe gradué commence à 20 : « La barre B est deux fois plus haute que A, donc B vaut deux fois A. »"
+    pourquoiFaux: "Quand l'axe ne commence pas à 0, la hauteur ne reflète pas la valeur. Il faut lire les valeurs sur l'axe : par exemple A = 25 et B = 30."
+  - enonce: "Dans deux classes de 20 et de 60 élèves, le secteur « pomme » est un demi-disque dans les deux diagrammes circulaires : « Autant d'élèves préfèrent la pomme dans les deux classes. »"
+    pourquoiFaux: "Un diagramme circulaire montre des parts du total, pas des effectifs. La moitié de 20 est 10, la moitié de 60 est 30 : les nombres d'élèves sont différents."
+erreursFrequentes:
+  - erreur: "Lire une valeur sans regarder l'échelle (une graduation vaut 2, 5 ou 10, pas 1)."
+    cause: "L'élève suppose que chaque trait vaut 1."
+    commentAider: "Demander : « Entre 0 et 10, combien de traits ? Donc un trait vaut ? »"
+  - erreur: "Se tromper de ligne ou de colonne dans un tableau."
+    cause: "L'œil glisse en lisant, surtout dans un grand tableau."
+    commentAider: "Poser une règle ou un doigt sur la ligne, un autre sur la colonne, et lire au croisement."
+expliquer:
+  - "Lire ensemble un graphique de la vie courante (météo, horaires, notes de classe) en commençant toujours par « de quoi parle-t-il ? »."
+  - "Faire inventer des questions à partir d'un graphique : « Quel est le plus grand ? Combien de plus ? »."
+  - "Passer d'un tableau au diagramme en barres, puis revenir : l'élève voit que ce sont les mêmes données présentées autrement."
+questions:
+  - question: "Que doit-on regarder avant de lire un chiffre sur un graphique ?"
+    reponseAttendue: "Le titre, les unités, les axes et la légende (et l'échelle)."
+  - question: "Dans un diagramme circulaire, un secteur représente un quart du disque. Que représente-t-il pour 40 réponses ?"
+    reponseAttendue: "10 réponses (le quart de 40)."
+  - question: "Comment lit-on la valeur d'un point sur une courbe ?"
+    reponseAttendue: "On repère la valeur sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit l'axe vertical."
+vocabulaire:
+  - terme: "diagramme en barres"
+    definition: "Représentation où chaque catégorie est figurée par une barre dont la hauteur donne la valeur."
+  - terme: "diagramme circulaire"
+    definition: "Disque partagé en secteurs, chaque secteur représentant une part du total."
+  - terme: "légende"
+    definition: "Explication des couleurs ou des symboles utilisés dans un graphique."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

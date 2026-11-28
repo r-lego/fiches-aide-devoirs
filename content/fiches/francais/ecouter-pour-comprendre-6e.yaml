@@ -1,0 +1,90 @@
+id: francais/ecouter-pour-comprendre-6e
+titre: "Écouter pour comprendre"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.oral.ecouter-pour-comprendre
+prerequis: []
+voirAussi: [francais/participer-echanges-verbaux-6e, francais/oral-dire-pour-etre-compris-6e]
+dureeLecture: 4
+enBref: >
+  Bien écouter est une compétence qui s'apprend : on écoute avec un but, on reste attentif, on retient l'essentiel.
+  En 6e, l'élève comprend un message oral (texte lu, interview, reportage), le reformule avec ses mots,
+  repère le genre de discours et dit ce qu'il ressent.
+programme:
+  attendus:
+    - "Construire sa posture d'auditeur en maintenant une écoute active orientée en fonction du but."
+    - "Comprendre un message oral provenant d'un tiers ou d'un média (interview, reportage)."
+    - "Montrer sa compréhension, notamment en reformulant avec ses mots des informations explicites et implicites d'un texte entendu."
+    - "Identifier les caractéristiques des différents genres de discours."
+    - "Exprimer son ressenti à l'écoute d'un texte."
+  horsProgramme:
+    - "La prise de notes rapide sous la dictée du professeur, avec abréviations : en 6e, on retient surtout des mots-clés."
+    - "L'analyse critique d'un média (fiabilité des sources, éducation aux médias avancée) : on apprend à comprendre un message, pas à le critiquer en détail."
+comprendre: |
+  Entendre et **écouter** ne sont pas la même chose. Écouter demande de l'attention et un **but** : écouter une histoire pour le plaisir, un reportage pour apprendre, une consigne pour agir.
+  Selon le but, on n'écoute pas de la même façon : pour une consigne, on retient l'ordre des actions ; pour un reportage, les informations ; pour une histoire, les personnages et les émotions.
+  **L'écoute active** consiste à rester attentif pendant tout le message : regarder celui qui parle, ne pas lui couper la parole, garder des mots-clés en tête (ou les noter), se poser des questions (« De qui parle-t-on ? Que s'est-il passé ? »).
+  Pour vérifier qu'on a compris, on **reformule** : on redit avec ses mots ce qui a été dit (informations **explicites**) et ce qu'on en déduit (informations **implicites**).
+  Les messages oraux ne sont pas tous pareils : une **interview** (questions et réponses), un **reportage** (on raconte et on explique un fait), une histoire lue, une consigne. Ce sont des **genres de discours**,
+  avec leurs caractéristiques. Enfin, écouter, c'est aussi **ressentir** : on peut dire ce qu'un texte entendu fait éprouver (joie, peur, curiosité).
+methode:
+  etapes:
+    - "Avant d'écouter : se demander pourquoi on écoute (comprendre une consigne, apprendre, se faire plaisir) et ce que l'on doit retenir."
+    - "Pendant l'écoute : rester attentif, regarder la personne qui parle, retenir ou noter deux ou trois mots-clés."
+    - "Après l'écoute : redire l'essentiel avec ses mots (qui, quoi, où, quand, pourquoi)."
+    - "Distinguer ce qui a été dit clairement (explicite) de ce qu'on déduit (implicite)."
+    - "Dire ce qu'on a ressenti et pourquoi, et préciser le genre du message (interview, reportage, histoire…)."
+  redaction: null
+exemples:
+  - enonce: "L'adulte lit : « Le facteur sonna à la porte, mais personne ne répondit. Il laissa le colis sous l'auvent et s'éloigna en haussant les épaules. » Reformuler."
+    solution: "Le facteur est venu livrer un colis ; personne n'était là ; il a laissé le colis à l'abri."
+    commentaire: "Informations explicites : il sonne, personne ne répond, il laisse le colis. Implicite : il n'y avait peut-être personne à la maison, ou on n'a pas voulu ouvrir."
+  - enonce: "Écoute d'un reportage sur les abeilles : « Les abeilles font du miel et aident les fleurs à se reproduire. Mais leur nombre diminue. » Quelle information implicite ?"
+    solution: "Les abeilles sont en danger ; c'est un problème, car elles sont utiles. Le reportage ne le dit pas avec ces mots, mais le « mais » le laisse comprendre."
+  - enonce: "On entend : « Journaliste : Quel est votre métier ? Réponse : Je suis boulangère. » Quel genre de message ?"
+    solution: "Une interview : une personne pose des questions, une autre répond."
+  - enonce: "Après la lecture d'un conte, un élève dit : « J'ai eu peur quand l'ogre a ouvert la porte. » Que fait-il ?"
+    solution: "Il exprime son ressenti à l'écoute du texte en le justifiant par un moment précis."
+contreExemples:
+  - enonce: "« Écouter, c'est être silencieux et attendre que le professeur ait fini. »"
+    pourquoiFaux: "Le silence ne suffit pas : l'écoute active demande de suivre le message, de retenir l'essentiel et de pouvoir le reformuler."
+  - enonce: "« Reformuler, c'est répéter exactement les mots entendus. »"
+    pourquoiFaux: "Reformuler, c'est redire avec ses propres mots pour montrer qu'on a compris. Répéter mot pour mot ne prouve que la mémoire."
+erreursFrequentes:
+  - erreur: "Décrocher au milieu d'un message et ne retenir que le début."
+    cause: "L'attention baisse, ou l'élève cherche à noter tout et perd le fil."
+    commentAider: "Fixer un petit but avant l'écoute (« tu dois retrouver trois informations ») et faire écouter en plusieurs fois, sur de courts passages."
+  - erreur: "Répondre à côté parce qu'on a retenu un détail et non l'essentiel."
+    cause: "L'élève n'a pas fait le tri entre information principale et détails."
+    commentAider: "Demander de redire en une phrase de quoi parlait le message, avant de revenir sur les détails."
+expliquer:
+  - "Comparer l'écoute à la pêche : on ne ramène pas tout l'océan, on choisit ce qu'on veut attraper. Le but d'écoute est la canne à pêche."
+  - "Proposer le jeu du « téléphone arabe » en version contrôlée : l'adulte lit un court message, l'élève le redit, puis on compare. On voit ce qui s'est perdu et ce qui a été bien retenu."
+  - "Écouter un podcast ou un reportage court, avec une question posée avant : « Combien d'informations vas-tu retrouver ? » Cela donne un but à l'écoute."
+  - "Après un texte lu, demander à l'élève de dessiner la scène qu'il a imaginée : c'est une autre façon de montrer qu'il a compris."
+questions:
+  - question: "Pourquoi écoutes-tu ce message : pour agir, pour apprendre, pour te faire plaisir ?"
+    reponseAttendue: "Le but d'écoute formulé, qui oriente ce qu'on retient."
+  - question: "Peux-tu me redire avec tes mots ce que tu viens d'entendre ?"
+    reponseAttendue: "Une reformulation fidèle, avec les informations principales et non mot pour mot."
+  - question: "Qu'est-ce que le message ne dit pas, mais te laisse comprendre ?"
+    reponseAttendue: "Une information implicite appuyée sur un indice entendu."
+  - question: "Est-ce une interview, un reportage ou une histoire ? Comment l'as-tu reconnu ?"
+    reponseAttendue: "Le genre identifié avec un ou deux indices (questions-réponses, faits expliqués, personnages et récit)."
+  - question: "Qu'as-tu ressenti en écoutant, et à quel moment ?"
+    reponseAttendue: "Un sentiment précis lié à un passage."
+vocabulaire:
+  - terme: "écoute active"
+    definition: "Écoute attentive qui suit tout le message, retient l'essentiel et cherche à comprendre."
+  - terme: "reformuler"
+    definition: "Redire avec ses propres mots ce que l'on a entendu."
+  - terme: "interview"
+    definition: "Échange où une personne pose des questions et une autre répond."
+  - terme: "reportage"
+    definition: "Récit ou présentation d'un fait ou d'un lieu, souvent diffusé à la radio ou à la télévision."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

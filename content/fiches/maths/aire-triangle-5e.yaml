@@ -1,0 +1,83 @@
+id: maths/aire-triangle-5e
+titre: "Calculer l'aire d'un triangle"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.aire-triangle
+prerequis: [maths/aire-rectangle-6e, maths/hauteurs-triangle-5e]
+voirAussi: [maths/aire-parallelogramme-5e, maths/medianes-triangle-5e]
+dureeLecture: 4
+enBref: >
+  L'aire d'un triangle est la base multipliée par la hauteur correspondante, divisée par 2. La hauteur est la distance du
+  sommet opposé à la droite qui porte la base : elle est perpendiculaire à la base.
+programme:
+  attendus:
+    - "Calculer l'aire d'un triangle à partir d'une base et de la hauteur correspondante."
+    - "Utiliser la formule dans le cas d'un triangle rectangle, et dans le cas où la hauteur est à l'extérieur du triangle."
+  horsProgramme:
+    - "Formule de Héron ou calcul d'aire avec des angles : hors niveau."
+comprendre: |
+  Un triangle est « la moitié d'un rectangle ». Prenons un triangle ABC avec un côté [BC] choisi comme **base**. La
+  **hauteur** correspondante est le segment issu du sommet opposé A, perpendiculaire à la droite (BC) ; sa longueur
+  est la distance de A à (BC). L'aire est :
+  $$\mathcal{A} = \frac{\text{base} \times \text{hauteur}}{2}.$$
+  Pourquoi ? Un rectangle de même base et de même hauteur a pour aire base × hauteur ; le triangle en occupe exactement la
+  moitié (pour un triangle rectangle, deux exemplaires forment un rectangle ; pour un autre triangle, on le découpe en deux
+  triangles rectangles).
+  Les trois côtés peuvent servir de base. À chaque base correspond sa hauteur, et le résultat est le même : c'est utile
+  pour calculer une hauteur manquante.
+  Attention : la hauteur n'est pas forcément un côté du triangle ni à l'intérieur. Dans un triangle avec un angle obtus, la
+  hauteur peut tomber **hors du triangle**, sur le prolongement de la base. Dans un triangle rectangle, les côtés de
+  l'angle droit sont des hauteurs l'un de l'autre.
+methode:
+  etapes:
+    - "Choisir la base et repérer la hauteur correspondante, perpendiculaire à cette base (si besoin, la tracer à l'équerre)."
+    - "Vérifier que base et hauteur sont dans la même unité."
+    - "Écrire la formule $\\mathcal{A} = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$."
+    - "Remplacer, calculer, conclure avec l'unité d'aire (cm², m²…)."
+  redaction: "« Dans le triangle ABC, la base $BC = 8$ cm et la hauteur correspondante vaut 5 cm. $\\mathcal{A} = \\dfrac{8 \\times 5}{2} = 20$ cm². »"
+exemples:
+  - enonce: "Un triangle a une base de 8 cm et la hauteur correspondante de 5 cm. Calculer son aire."
+    solution: "$\\mathcal{A} = \\dfrac{8 \\times 5}{2} = \\dfrac{40}{2} = 20$ cm²."
+  - enonce: "Un triangle est rectangle en A, avec $AB = 3$ cm et $AC = 4$ cm. Calculer son aire."
+    solution: "On prend [AB] comme base : la hauteur correspondante est [AC] (perpendiculaire). $\\mathcal{A} = \\dfrac{3 \\times 4}{2} = 6$ cm²."
+  - enonce: "Un triangle ABC a une base $BC = 6$ cm. Le sommet A est à 4 cm de la droite (BC) et son pied tombe à l'extérieur du segment [BC]. Calculer l'aire."
+    solution: "La hauteur issue de A mesure 4 cm, même si elle est à l'extérieur du triangle. $\\mathcal{A} = \\dfrac{6 \\times 4}{2} = 12$ cm²."
+  - enonce: "Un triangle a pour côtés [AB] de 10 cm et [AC] de 12 cm. La hauteur relative à [AB] mesure 6 cm. Quelle est la hauteur relative à [AC] ?"
+    solution: "Aire : $\\dfrac{10 \\times 6}{2} = 30$ cm². Avec la base [AC] : $\\dfrac{12 \\times h}{2} = 30$, donc $12 \\times h = 60$ et $h = 5$ cm."
+    commentaire: "L'aire est la même quelle que soit la base choisie."
+contreExemples:
+  - enonce: "« Un triangle de base 8 cm et de hauteur 5 cm a pour aire 40 cm². »"
+    pourquoiFaux: "Il manque la division par 2 : 40 cm² est l'aire du rectangle correspondant. L'aire du triangle est 20 cm²."
+  - enonce: "« Dans un triangle de côtés 5 cm, 6 cm, 7 cm, l'aire est $\\dfrac{5 \\times 6}{2}$. »"
+    pourquoiFaux: "On a pris deux côtés comme base et hauteur. Cela n'est vrai que si ces deux côtés sont perpendiculaires, ce qui n'est pas le cas dans ce triangle. Il faut la hauteur perpendiculaire."
+erreursFrequentes:
+  - erreur: "Oublier de diviser par 2."
+    cause: "L'élève retient « base × hauteur », la formule du rectangle."
+    commentAider: "Faire dessiner le rectangle autour du triangle et constater que le triangle en est la moitié."
+  - erreur: "Prendre un côté oblique comme hauteur."
+    cause: "L'élève prend la longueur d'un côté du triangle au lieu de la perpendiculaire à la base."
+    commentAider: "Faire tracer la hauteur à l'équerre et la mesurer."
+expliquer:
+  - "Découper un rectangle de papier selon une diagonale : on obtient deux triangles rectangles identiques, chacun valant la moitié du rectangle."
+  - "Pour un triangle quelconque, dessiner le rectangle de même base et de même hauteur : le triangle et les deux morceaux restants se complètent pour que l'aire du triangle vaille la moitié du rectangle."
+  - "Comparer des toits triangulaires : même base et même hauteur donnent la même aire même si la pointe est décalée."
+questions:
+  - question: "Aire d'un triangle de base 10 cm et de hauteur 3 cm ?"
+    reponseAttendue: "$\\dfrac{10 \\times 3}{2} = 15$ cm²."
+  - question: "Un triangle rectangle a pour côtés de l'angle droit 6 cm et 8 cm. Quelle est son aire ?"
+    reponseAttendue: "$\\dfrac{6 \\times 8}{2} = 24$ cm²."
+  - question: "L'aire d'un triangle est 18 cm² et sa base 9 cm. Quelle est la hauteur correspondante ?"
+    reponseAttendue: "$\\dfrac{9 \\times h}{2} = 18$, donc $9 \\times h = 36$ et $h = 4$ cm."
+  - question: "La hauteur d'un triangle est-elle toujours à l'intérieur du triangle ?"
+    reponseAttendue: "Non : dans un triangle avec un angle obtus, certaines hauteurs sont à l'extérieur."
+vocabulaire:
+  - terme: "base"
+    definition: "Côté choisi du triangle pour calculer l'aire."
+  - terme: "hauteur"
+    definition: "Segment issu du sommet opposé à la base, perpendiculaire à la droite qui porte la base."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

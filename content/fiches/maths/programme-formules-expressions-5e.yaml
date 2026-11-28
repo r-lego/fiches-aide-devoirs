@@ -1,0 +1,98 @@
+id: maths/programme-formules-expressions-5e
+titre: "Programmer par blocs : formules, variables et expressions informatiques"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.pensee-informatique.formules-expression-informatique
+  - college-c4-2026.maths.5e.pensee-informatique.calculer-formules-programme
+  - college-c4-2026.maths.5e.pensee-informatique.prevoir-expression
+prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/priorites-operatoires-5e]
+voirAussi: [maths/formules-5e, maths/boucle-inconditionnelle-5e]
+dureeLecture: 5
+enBref: >
+  Dans un langage par blocs, une formule s'écrit en emboitant des blocs d'opérations, et une variable garde en
+  mémoire un nombre. On peut prévoir le résultat d'une expression avant de lancer le programme en respectant les
+  priorités opératoires : on calcule d'abord ce qui est le plus « à l'intérieur ».
+programme:
+  attendus:
+    - "Représenter une formule (aire, périmètre, double, triple…) sous forme d'une expression informatique dans un langage par blocs, avec des opérateurs et des variables."
+    - "Calculer la valeur d'une formule à l'aide d'une suite d'instructions (affecter une valeur à une variable, calculer, afficher)."
+    - "Prévoir la valeur d'une expression informatique avant son exécution, puis vérifier avec le programme."
+  horsProgramme:
+    - "Les fonctions définies par l'élève, les listes et les tests : niveaux suivants ou non demandés par ces items."
+    - "La distinction fine entre types de données (nombre, texte) : on travaille seulement avec des nombres."
+comprendre: |
+  Dans un langage de programmation par blocs, on dispose de blocs d'opérations (+, −, ×, ÷) que l'on emboite pour
+  écrire une formule. Le périmètre d'un rectangle de longueur $L$ et de largeur $l$ s'écrit $2 \times (L + l)$ : on
+  emboite un bloc « + » dans un bloc « × ».
+  Une **variable** est une boite qui garde un nombre en mémoire sous un nom (longueur, aire, total). Le bloc
+  « mettre longueur à 7 » range 7 dans la boite. On peut ensuite réutiliser la variable dans une formule.
+  Attention au bloc « mettre x à x + 1 » : il ne veut pas dire que $x$ est égal à $x + 1$ (ce qui serait faux).
+  Il signifie : « calculer ce que vaut $x + 1$, puis ranger le résultat dans la boite $x$ ». C'est une affectation.
+  **Prévoir** la valeur d'une expression, c'est la calculer à la main avant de l'exécuter, avec les priorités
+  opératoires : le calcul le plus emboité s'effectue en premier. Dans un langage par blocs, les emboitements remplacent
+  les parenthèses : « (3 + 4) × 2 » donne 14, alors que « 3 + (4 × 2) » donne 11.
+  Calculer la valeur d'une formule avec un programme, c'est donc enchainer des affectations, puis afficher le résultat.
+methode:
+  etapes:
+    - "Traduire la formule en blocs : identifier l'opération principale (le bloc le plus à l'extérieur), puis les opérations emboitées."
+    - "Dans une suite d'instructions, suivre l'évolution des variables dans un tableau : une colonne par variable, une ligne par instruction."
+    - "Pour prévoir une expression, calculer d'abord les blocs les plus emboités, puis remonter vers l'extérieur."
+    - "Exécuter le programme et comparer avec la valeur prévue ; en cas de différence, chercher l'instruction ou l'emboitement en cause."
+  redaction: "Sur la copie, un tableau de suivi : lignes « instruction 1 », « instruction 2 » ; colonnes « a » et « b » avec les valeurs successives."
+exemples:
+  - enonce: "Écrire le périmètre d'un rectangle sous forme d'expression informatique avec les variables longueur et largeur, puis calculer sa valeur pour longueur = 7 et largeur = 3."
+    solution: "Expression : « 2 × (longueur + largeur) », avec un bloc « + » emboité dans un bloc « × ». Pour 7 et 3 : $2 \\times (7 + 3) = 2 \\times 10 = 20$."
+    commentaire: "Le bloc « + » est le plus emboité : il est calculé en premier."
+  - enonce: "Suite d'instructions : mettre a à 5 ; mettre b à a + 3 ; mettre a à b × 2 ; dire a. Quelle valeur le programme dit-il ?"
+    solution: "Après la 1re instruction : a = 5. Après la 2e : b = 5 + 3 = 8. Après la 3e : a = 8 × 2 = 16. Le programme dit 16."
+    commentaire: "On suit le tableau des variables : a vaut 5, puis 16 ; b vaut 8."
+  - enonce: "Prévoir la valeur de « mettre x à 10 ; mettre x à x − 4 ; mettre x à x × 3 », puis celle des expressions « (3 + 4) × 2 » et « 3 + (4 × 2) ». "
+    solution: "x vaut 10, puis 6, puis 18. Pour les expressions : $(3 + 4) \\times 2 = 7 \\times 2 = 14$ ; $3 + (4 \\times 2) = 3 + 8 = 11$."
+    commentaire: "Le résultat dépend de l'emboitement des blocs, exactement comme des parenthèses."
+contreExemples:
+  - enonce: "Le bloc « mettre x à x + 1 » est une égalité fausse puisque $x$ ne peut pas être égal à $x + 1$. (faux)"
+    pourquoiFaux: "Ce n'est pas une égalité à vérifier, c'est une instruction : on calcule la valeur $x + 1$ avec l'ancienne valeur de $x$, puis on la range dans $x$. Si $x$ valait 4, il vaut 5 ensuite."
+  - enonce: "L'expression « 3 + (4 × 2) » vaut 14, car on calcule de gauche à droite. (faux)"
+    pourquoiFaux: "Le bloc « 4 × 2 » est emboité dans le bloc « + » : il est calculé d'abord, donc $3 + 8 = 11$. Le résultat 14 correspond à « (3 + 4) × 2 »."
+erreursFrequentes:
+  - erreur: "Lire « mettre b à a + 3 » comme si $b$ était toujours égal à $a + 3$, même après que $a$ a changé."
+    cause: "L'élève confond l'affectation (instruction exécutée à un moment) et une égalité algébrique permanente."
+    commentAider: "Faire un tableau des variables ligne par ligne : $b$ ne change que lorsqu'on exécute une instruction qui range une nouvelle valeur dans $b$."
+  - erreur: "Oublier l'ordre de calcul quand les blocs sont emboités, et calculer de gauche à droite."
+    cause: "L'élève lit les blocs comme une phrase, sans voir leur emboitement."
+    commentAider: "Faire écrire l'expression avec des parenthèses d'abord, puis la calculer avec les priorités opératoires."
+expliquer:
+  - "Représenter une variable par une boite étiquetée sur le bureau, avec un papier à l'intérieur. « Mettre a à 5 » = écrire 5 sur le papier. « Mettre a à a + 1 » = lire le papier, calculer, effacer, écrire le nouveau nombre."
+  - "Faire dessiner la formule en arbre : le dernier calcul à faire est tout en haut, les premiers tout en bas. Cela donne à l'élève l'ordre d'exécution avant même de calculer."
+  - "Prévoir puis vérifier : demander à l'élève de dire le résultat attendu avant d'exécuter. Un écart est l'occasion de refaire le suivi des variables ensemble."
+questions:
+  - question: "Quel est le résultat de « mettre n à 6 ; mettre n à n + 2 ; dire n » ?"
+    reponseAttendue: "8 (6 puis 6 + 2)."
+  - question: "Comment écrire en blocs le triple d'un nombre $n$, puis le triple de $n$ augmenté de 1 ?"
+    reponseAttendue: "« n × 3 » ; puis « (n × 3) + 1 ». Pour $n = 4$ : 12, puis 13."
+  - question: "Quelle valeur de « 2 × (5 + 1) » ? Et de « (2 × 5) + 1 » ?"
+    reponseAttendue: "12 et 11."
+  - question: "Pour a = 5 et b = 2, que vaut l'expression « a × b + a » ?"
+    reponseAttendue: "$5 \\times 2 + 5 = 10 + 5 = 15$."
+  - question: "Que signifie le bloc « mettre total à total + 10 » ?"
+    reponseAttendue: "Calculer total + 10 avec la valeur actuelle de total, puis ranger le résultat dans total."
+vocabulaire:
+  - terme: "variable"
+    definition: "Une boite nommée qui garde un nombre en mémoire dans un programme."
+  - terme: "affectation"
+    definition: "L'instruction qui range une valeur dans une variable (« mettre x à … »)."
+  - terme: "expression informatique"
+    definition: "Un calcul écrit avec des blocs d'opérations emboités, éventuellement avec des variables."
+  - terme: "opérateur"
+    definition: "Un bloc qui effectue une opération : addition, soustraction, multiplication, division."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois rattachements (expression informatique, calculer la valeur d'une formule par une suite d'instructions, prévoir la valeur d'une expression) sont couverts dans le cœur de la fiche."
+      - "Tous les calculs recalculés (20 ; a = 5, b = 8, a = 16 ; x = 10, 6, 18 ; 14 ; 11 ; 8 ; 12 et 13 ; 12 et 11 ; 15) : exacts."
+      - "Mineur : l'analogie de la boite figure dans comprendre et dans expliquer ; elle est cependant développée dans expliquer."
+  majLe: 2026-11-28

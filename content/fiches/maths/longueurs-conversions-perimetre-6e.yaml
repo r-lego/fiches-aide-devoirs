@@ -1,0 +1,90 @@
+id: maths/longueurs-conversions-perimetre-6e
+titre: "Unités de longueur, conversions et périmètre (carré, rectangle)"
+matiere: maths
+rattachements:
+  - college-c3-2025.maths.6e.grandeurs-mesures.automatismes-longueurs
+prerequis: [maths/numeration-rang-unites-6e]
+voirAussi: [maths/perimetre-disque-6e, maths/aires-6e]
+dureeLecture: 4
+enBref: >
+  Les unités de longueur (km, m, dm, cm, mm) suivent la numération décimale : de l'une à la
+  suivante, on multiplie ou on divise par 10. Convertir revient donc à décaler la virgule.
+  Le périmètre d'une figure est la longueur de son contour.
+programme:
+  attendus:
+    - "Connaître le sens des préfixes kilo-, hecto-, déca-, déci-, centi-, milli- et les relations entre le mètre, ses multiples et ses sous-multiples."
+    - "Relier ces unités aux unités de numération (dizaine, dixième, centième, millième)."
+    - "Savoir que 1 dm = 10 cm et 1 cm = 0,1 dm, et convertir une longueur en mètre, ou depuis le mètre vers une autre unité."
+    - "Utiliser le compas pour reporter une longueur."
+    - "Savoir que le périmètre est la longueur du contour d'une figure plane et le calculer pour un carré et un rectangle."
+  horsProgramme:
+    - "Le périmètre du disque et des figures composées fait l'objet d'une autre fiche."
+    - "Les calculs d'aire ne sont pas traités ici."
+comprendre: |
+  Les unités de longueur fonctionnent comme les chiffres d'un nombre : chaque unité vaut 10 fois la suivante.
+  Le mètre est l'unité de référence ; les préfixes disent « combien de mètres » : **kilo** = 1 000, **hecto** = 100,
+  **déca** = 10, **déci** = un dixième, **centi** = un centième, **milli** = un millième. Ainsi 1 km = 1 000 m,
+  1 m = 10 dm = 100 cm = 1 000 mm, et 1 cm = 0,1 dm.
+  Pour convertir, un tableau de conversion aide : chaque colonne est une unité, et on écrit un chiffre par colonne
+  (comme un tableau de numération). Les 3,5 m se lisent « 3 m, 5 dm », donc 35 dm ou 350 cm. Passer à une unité
+  plus petite, c'est multiplier (le nombre grandit, car il faut plus de petites unités) ; passer à une unité plus
+  grande, c'est diviser.
+  Le périmètre, lui, est la longueur du contour. Pour un rectangle de longueur L et de largeur l, on ajoute les quatre
+  côtés : 2 × (L + l). Pour un carré de côté c : 4 × c. Les longueurs doivent être dans la même unité avant d'être ajoutées.
+  Le compas sert à reporter une longueur sans la mesurer : on l'ouvre sur le segment à copier, puis on le pose ailleurs.
+methode:
+  etapes:
+    - "Repérer l'unité de départ et l'unité d'arrivée."
+    - "Écrire le nombre dans un tableau de conversion, un chiffre par colonne, la virgule à droite de l'unité de départ."
+    - "Lire le nombre dans l'unité d'arrivée (ou décaler la virgule du bon nombre de rangs)."
+    - "Pour un périmètre : convertir si besoin pour avoir une seule unité, puis ajouter les côtés (ou utiliser 2 × (L + l) ou 4 × c)."
+    - "Conclure par une phrase avec l'unité, et vérifier que le résultat est vraisemblable."
+  redaction: "« Le périmètre du rectangle est $P = 2 \\times (8 + 3) = 2 \\times 11 = 22$ cm. »"
+exemples:
+  - enonce: "Convertir 3,5 m en centimètres, puis 2 450 m en kilomètres."
+    solution: "3,5 m = 350 cm (1 m = 100 cm, donc on multiplie par 100). 2 450 m = 2,45 km (1 km = 1 000 m, donc on divise par 1 000)."
+    commentaire: "On passe à une unité plus petite : le nombre grandit. À une unité plus grande : il diminue."
+  - enonce: "Convertir 125 cm en mètres et 7 dm en mètres."
+    solution: "125 cm = 1,25 m ; 7 dm = 0,7 m."
+    commentaire: "Cela revient à lire : 1 m, 2 dm, 5 cm. 1 dm = 0,1 m, donc 7 dm = 0,7 m."
+  - enonce: "Calculer le périmètre d'un carré de côté 6,5 cm, puis celui d'un rectangle de 8 cm sur 3 cm."
+    solution: "Carré : 4 × 6,5 = 26 cm. Rectangle : 2 × (8 + 3) = 2 × 11 = 22 cm."
+  - enonce: "Un rectangle mesure 1,2 m de long et 75 cm de large. Quel est son périmètre en mètres ?"
+    solution: "75 cm = 0,75 m. P = 2 × (1,2 + 0,75) = 2 × 1,95 = 3,9 m."
+    commentaire: "On convertit d'abord, sinon on additionnerait des mètres et des centimètres."
+contreExemples:
+  - enonce: "« 3,5 m = 35 cm »"
+    pourquoiFaux: "Un mètre fait 100 cm, donc 3,5 m = 350 cm. Avec 35 cm, la longueur serait inférieure à 1 m."
+  - enonce: "« Un rectangle de 8 cm sur 3 cm a pour périmètre 8 + 3 = 11 cm »"
+    pourquoiFaux: "Le contour comprend quatre côtés (8, 3, 8 et 3). Le périmètre vaut 22 cm."
+erreursFrequentes:
+  - erreur: "Multiplier par 10 au lieu de 100 (ou l'inverse) en passant du mètre au centimètre."
+    cause: "L'élève retient « on multiplie par 10 » sans compter le nombre d'unités traversées (m, dm, cm : deux rangs)."
+    commentAider: "Faire écrire le tableau de conversion et compter les colonnes entre l'unité de départ et d'arrivée."
+  - erreur: "Additionner des longueurs exprimées dans des unités différentes."
+    cause: "L'élève ne regarde pas les unités et ne calcule qu'avec les nombres."
+    commentAider: "Faire entourer les unités avant tout calcul et convertir en premier."
+expliquer:
+  - "Comparer avec la monnaie : 1 euro = 100 centimes. De même 1 m = 100 cm : « centi » veut dire « un centième du mètre » (comme un centime est un centième d'euro)."
+  - "Faire fabriquer un petit tableau de conversion (km, hm, dam, m, dm, cm, mm) et y placer des longueurs réelles : la taille d'une table, d'un crayon, d'une pièce."
+  - "Faire reporter au compas une longueur d'un segment sur une droite, puis vérifier à la règle."
+questions:
+  - question: "Combien y a-t-il de centimètres dans 1 mètre ? De millimètres dans 1 centimètre ?"
+    reponseAttendue: "100 cm dans 1 m ; 10 mm dans 1 cm."
+  - question: "Convertir 4,2 km en mètres."
+    reponseAttendue: "4,2 km = 4 200 m."
+  - question: "Que signifie le préfixe « milli- » ?"
+    reponseAttendue: "Un millième : 1 mm est un millième de mètre, donc 1 m = 1 000 mm."
+  - question: "Quel est le périmètre d'un carré de côté 9 cm ?"
+    reponseAttendue: "4 × 9 = 36 cm."
+vocabulaire:
+  - terme: "périmètre"
+    definition: "Longueur du contour d'une figure plane."
+  - terme: "préfixe"
+    definition: "Début du mot qui indique le multiple ou le sous-multiple de l'unité (kilo-, centi-, milli-…)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28
