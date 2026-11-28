@@ -1,0 +1,30 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  methode: NonNullable<Fiche['methode']>;
+}
+const { methode } = Astro.props;
+---
+
+<BlocShell id="methode" type="methode" titre="La méthode en classe" variant="liste">
+  <ol class="etapes">
+    {
+      methode.etapes.map((e) => (
+        <li>
+          <Md src={e} inline />
+        </li>
+      ))
+    }
+  </ol>
+  {
+    methode.redaction && (
+      <div class="redaction">
+        <p class="redaction-titre">Rédaction attendue sur la copie</p>
+        <Md src={methode.redaction} />
+      </div>
+    )
+  }
+</BlocShell>

@@ -1,0 +1,13 @@
+---
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  texte: string;
+}
+const { texte } = Astro.props;
+---
+
+<BlocShell id="aller-plus-loin" type="plus-loin" titre="Pour aller plus loin" variant="carte">
+  <Md src={texte} />
+</BlocShell>

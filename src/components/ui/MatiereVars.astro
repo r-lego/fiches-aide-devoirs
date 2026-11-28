@@ -1,0 +1,12 @@
+---
+/**
+ * Émet les variables CSS de couleur de matière depuis content/matieres.yaml :
+ *   [data-matiere="maths"] { --matiere: #1f5fbf }
+ * Inclus par FicheView (et utilisable seul dans un layout). Idempotent (règles identiques).
+ */
+import { loadMatieres } from '../../lib/data';
+const matieres = await loadMatieres();
+const css = matieres.map((m) => `[data-matiere="${m.id}"]{--matiere:${m.couleur}}`).join('\n');
+---
+
+<Fragment set:html={`<style>${css}</style>`} />

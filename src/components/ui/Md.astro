@@ -1,0 +1,21 @@
+---
+/**
+ * Affiche un champ Markdown + LaTeX rendu au build.
+ * `inline` : sans <p> englobant (énoncés, réponses, éléments de liste).
+ */
+import { renderMarkdown, renderMarkdownInline } from '../../lib/markdown';
+export interface Props {
+  src: string;
+  inline?: boolean;
+  class?: string;
+}
+const { src, inline = false, class: cls } = Astro.props;
+---
+
+{
+  inline ? (
+    <span class:list={['contenu-md', 'md-inline', cls]} set:html={renderMarkdownInline(src)} />
+  ) : (
+    <div class:list={['contenu-md', cls]} set:html={renderMarkdown(src)} />
+  )
+}

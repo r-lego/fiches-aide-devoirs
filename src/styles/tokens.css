@@ -1,0 +1,199 @@
+/*
+ * Design tokens — Fiches Repères.
+ *
+ * Thèmes (attributs sur <html>) :
+ *   - data-theme="light" | "dark"  : force le thème ; absent = suit prefers-color-scheme
+ *   - data-texte="grand"           : option « texte plus grand » (échelle ×1,2)
+ *
+ * Couleurs de matière : `--matiere` est posé par [data-matiere="<id>"] (règles générées depuis
+ * content/matieres.yaml par ui/MatiereVars.astro). `--matiere-texte` / `--matiere-fond` en dérivent,
+ * avec un contraste AA garanti dans les deux thèmes.
+ */
+
+@font-face {
+  font-family: 'Luciole';
+  src: url('/fonts/Luciole-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Luciole';
+  src: url('/fonts/Luciole-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Luciole';
+  src: url('/fonts/Luciole-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Luciole';
+  src: url('/fonts/Luciole-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Typographie */
+  --font-texte: 'Luciole', 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-math: 'KaTeX_Main', 'Times New Roman', serif;
+  --echelle: 1;
+  --fs-xs: 0.8125rem;
+  --fs-s: 0.9375rem;
+  --fs-base: 1.0625rem;
+  --fs-m: 1.1875rem;
+  --fs-l: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-xxl: clamp(1.75rem, 1.4rem + 1.8vw, 2.35rem);
+  --lh-texte: 1.65;
+  --lh-titre: 1.25;
+
+  /* Espacements (échelle de 4 px) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --gutter: clamp(1rem, 4vw, 1.5rem);
+  --largeur-lecture: 46rem;
+
+  /* Rayons, ombres */
+  --r-s: 0.5rem;
+  --r-m: 0.875rem;
+  --r-l: 1.25rem;
+  --r-pill: 999px;
+  --focus: 3px solid var(--accent);
+
+  /* Matière par défaut (neutre, écrasée par [data-matiere]) */
+  --matiere: #1f5fbf;
+}
+
+/* ------------------------------------------------------------------ clair */
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface-2: #f3f0e9;
+  --ink: #1c2230;
+  --ink-soft: #4b5262;
+  --line: #e2ddd1;
+  --accent: #1f5fbf;
+  --accent-ink: #ffffff;
+  --ombre: 0 1px 2px rgb(28 34 48 / 0.06), 0 4px 14px rgb(28 34 48 / 0.05);
+
+  --matiere-texte: color-mix(in srgb, var(--matiere) 78%, #000);
+  --matiere-fond: color-mix(in srgb, var(--matiere) 9%, #fff);
+  --matiere-bord: color-mix(in srgb, var(--matiere) 35%, #fff);
+
+  /* Blocs : fond / filet / texte d'accent (constants dans toutes les matières) */
+  --b-exemple-bg: #eaf6ed;
+  --b-exemple-bord: #3b9a5b;
+  --b-exemple-ink: #17602f;
+  --b-contre-bg: #fdeded;
+  --b-contre-bord: #d36a67;
+  --b-contre-ink: #8e2523;
+  --b-erreur-bg: #fff0de;
+  --b-erreur-bord: #e08a2e;
+  --b-erreur-ink: #8a4a05;
+  --b-expliquer-bg: #fff7cf;
+  --b-expliquer-bord: #d4ae00;
+  --b-expliquer-ink: #675200;
+  --b-programme-bg: #eceef2;
+  --b-programme-bord: #7d8697;
+  --b-programme-ink: #3b4352;
+  --b-methode-bg: #ecf0fb;
+  --b-methode-bord: #6a7fd1;
+  --b-methode-ink: #34469a;
+}
+
+/* ----------------------------------------------------------------- sombre */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --bg: #12151c;
+    --surface: #1a1f29;
+    --surface-2: #232937;
+    --ink: #eceef3;
+    --ink-soft: #b4bacb;
+    --line: #313a4b;
+    --accent: #7eb0ff;
+    --accent-ink: #0c1424;
+    --ombre: 0 1px 2px rgb(0 0 0 / 0.4);
+
+    --matiere-texte: color-mix(in srgb, var(--matiere) 45%, #fff);
+    --matiere-fond: color-mix(in srgb, var(--matiere) 22%, #12151c);
+    --matiere-bord: color-mix(in srgb, var(--matiere) 55%, #12151c);
+
+    --b-exemple-bg: #142a1d;
+    --b-exemple-bord: #3f9a5e;
+    --b-exemple-ink: #8fdca9;
+    --b-contre-bg: #321a1c;
+    --b-contre-bord: #b95a58;
+    --b-contre-ink: #f3a6a3;
+    --b-erreur-bg: #33220f;
+    --b-erreur-bord: #c97a28;
+    --b-erreur-ink: #f6bd80;
+    --b-expliquer-bg: #302a0c;
+    --b-expliquer-bord: #b8981a;
+    --b-expliquer-ink: #efd66a;
+    --b-programme-bg: #1f2430;
+    --b-programme-bord: #6a7385;
+    --b-programme-ink: #c6ccda;
+    --b-methode-bg: #1b2140;
+    --b-methode-bord: #5a6dbd;
+    --b-methode-ink: #a9b7f2;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #12151c;
+  --surface: #1a1f29;
+  --surface-2: #232937;
+  --ink: #eceef3;
+  --ink-soft: #b4bacb;
+  --line: #313a4b;
+  --accent: #7eb0ff;
+  --accent-ink: #0c1424;
+  --ombre: 0 1px 2px rgb(0 0 0 / 0.4);
+
+  --matiere-texte: color-mix(in srgb, var(--matiere) 45%, #fff);
+  --matiere-fond: color-mix(in srgb, var(--matiere) 22%, #12151c);
+  --matiere-bord: color-mix(in srgb, var(--matiere) 55%, #12151c);
+
+  --b-exemple-bg: #142a1d;
+  --b-exemple-bord: #3f9a5e;
+  --b-exemple-ink: #8fdca9;
+  --b-contre-bg: #321a1c;
+  --b-contre-bord: #b95a58;
+  --b-contre-ink: #f3a6a3;
+  --b-erreur-bg: #33220f;
+  --b-erreur-bord: #c97a28;
+  --b-erreur-ink: #f6bd80;
+  --b-expliquer-bg: #302a0c;
+  --b-expliquer-bord: #b8981a;
+  --b-expliquer-ink: #efd66a;
+  --b-programme-bg: #1f2430;
+  --b-programme-bord: #6a7385;
+  --b-programme-ink: #c6ccda;
+  --b-methode-bg: #1b2140;
+  --b-methode-bord: #5a6dbd;
+  --b-methode-ink: #a9b7f2;
+}
+
+/* Option « texte plus grand » */
+:root[data-texte='grand'] {
+  --echelle: 1.2;
+}

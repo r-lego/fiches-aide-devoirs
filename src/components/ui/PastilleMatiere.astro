@@ -1,0 +1,35 @@
+---
+/** Pastille de matière : icône + nom, colorée par [data-matiere]. */
+import type { MatiereId } from '../../schemas';
+import Icone from './Icone.astro';
+
+export interface Props {
+  matiere: MatiereId;
+  nom?: string;
+  icone?: string;
+}
+const { matiere, nom, icone } = Astro.props;
+const icones: Record<string, string> = { maths: 'compas', francais: 'plume', 'histoire-geo': 'globe' };
+const libelles: Record<string, string> = { maths: 'Mathématiques', francais: 'Français', 'histoire-geo': 'Histoire-Géographie' };
+---
+
+<span class="pastille" data-matiere={matiere}>
+  <Icone nom={icone ?? icones[matiere] ?? 'etoile'} taille={15} />
+  {nom ?? libelles[matiere] ?? matiere}
+</span>
+
+<style>
+  .pastille {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.18em 0.75em 0.18em 0.6em;
+    border-radius: var(--r-pill);
+    font-size: var(--fs-s);
+    font-weight: 700;
+    background: var(--matiere-fond);
+    color: var(--matiere-texte);
+    border: 1px solid var(--matiere-bord);
+    line-height: 1.5;
+  }
+</style>

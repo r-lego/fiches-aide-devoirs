@@ -1,0 +1,101 @@
+/* Impression : une fiche tient proprement sur 1-2 pages A4, sans navigation, réponses visibles. */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+
+  :root,
+  :root[data-theme='dark'] {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --surface-2: #f2f2f2;
+    --ink: #000;
+    --ink-soft: #333;
+    --line: #bbb;
+    --accent: #000;
+    --matiere-texte: #000;
+    --matiere-fond: #f4f4f4;
+    --matiere-bord: #888;
+    --b-exemple-bg: #f4f9f5;
+    --b-exemple-bord: #3b9a5b;
+    --b-exemple-ink: #17602f;
+    --b-contre-bg: #fdf4f4;
+    --b-contre-bord: #d36a67;
+    --b-contre-ink: #8e2523;
+    --b-erreur-bg: #fff8ef;
+    --b-erreur-bord: #e08a2e;
+    --b-erreur-ink: #8a4a05;
+    --b-expliquer-bg: #fffbe6;
+    --b-expliquer-bord: #d4ae00;
+    --b-expliquer-ink: #675200;
+    --b-programme-bg: #f3f3f3;
+    --b-programme-bord: #888;
+    --b-programme-ink: #222;
+    --b-methode-bg: #f5f7fd;
+    --b-methode-bord: #6a7fd1;
+    --b-methode-ink: #34469a;
+    --echelle: 1;
+  }
+
+  html {
+    font-size: 10.5pt;
+  }
+  body {
+    background: #fff;
+    color: #000;
+    line-height: 1.45;
+  }
+
+  /* Navigation et éléments interactifs masqués */
+  .no-print,
+  .skip-link,
+  nav,
+  .fiche-sommaire,
+  .demo-barre {
+    display: none !important;
+  }
+
+  .conteneur {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* URL affichée pour les liens vers le texte officiel */
+  a.lien-officiel::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.8em;
+    word-break: break-all;
+  }
+
+  .bloc,
+  .exemple,
+  .contre-exemple,
+  .erreur-item,
+  .question-item {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+  .bloc-titre,
+  .fiche-section > h2 {
+    break-after: avoid;
+  }
+
+  /* Réponses dépliées : le <details> est masqué, la copie imprimable est affichée */
+  .question-item details {
+    display: none !important;
+  }
+  .reponse-print {
+    display: block !important;
+  }
+
+  .fiche-entete {
+    border-bottom: 1px solid #000;
+  }
+}

@@ -1,0 +1,32 @@
+---
+/**
+ * Enveloppe commune des blocs : section + en-tête (icône, titre constant) + corps.
+ * Interne au dossier blocs/ (les composants de blocs l'utilisent ; pas de contrat externe).
+ * Les styles sont dans src/styles/blocs.css (chargé par global.css).
+ *
+ *  - `type`    : bref | programme | comprendre | methode | exemple | contre | erreur | expliquer |
+ *                question | vocabulaire | avantapres | plus-loin  → couleur et icône constantes
+ *  - `variant` : "carte" (le bloc entier est une carte teintée) | "liste" (l'en-tête est seul,
+ *                les éléments du corps sont leurs propres cartes) | "libre" (texte courant)
+ */
+import Icone from '../ui/Icone.astro';
+
+export interface Props {
+  id: string;
+  type: string;
+  titre: string;
+  variant?: 'carte' | 'liste' | 'libre';
+  compteur?: number;
+}
+const { id, type, titre, variant = 'liste', compteur } = Astro.props;
+---
+
+<section class={`bloc bloc-${variant} t-${type}`} id={id} aria-labelledby={`${id}-titre`}>
+  <header class="bloc-titre">
+    <span class="bloc-icone"><Icone nom={type} taille={22} /></span>
+    <h2 id={`${id}-titre`}>{titre}</h2>
+    {compteur !== undefined && <span class="bloc-compteur">{compteur}</span>}
+    <slot name="entete" />
+  </header>
+  <div class="bloc-corps"><slot /></div>
+</section>
