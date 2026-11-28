@@ -5,11 +5,16 @@ matieres: [maths, francais]
 source:
   texte: Programme du cycle 4 (2015), version consolidée
   bo: BO n°31 du 30 juillet 2020
-  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  # Page du BO n°31 du 30/07/2020 (arrêté NOR MENE2018714A, annexe 3 = programme du cycle 4).
+  url: https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm
+  # Texte du programme du cycle 4 (maths : « Mathématiques », thèmes A à E ; français : « Français »), publié sur Éduscol.
+  # Les annexes maths et français sont dans le même PDF. Transcription WP2c faite sur l'annexe 3 officielle du BO n°31
+  # (ensel714_annexe3_1312891.pdf, 138 p.) ; son URL directe sur education.gouv.fr n'a pas pu être vérifiée (accès automatisé bloqué).
   annexes:
-    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
-    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    maths: https://eduscol.education.gouv.fr/sites/default/files/document/programme-d-enseignement-du-cycle-4-67722.pdf
+    francais: https://eduscol.education.gouv.fr/sites/default/files/document/programme-d-enseignement-du-cycle-4-67722.pdf
 applications:
-  # 5e : appliqué jusqu'à la rentrée 2025 (remplacé par college-c4-2026 en 2026-2027), non transcrit.
-  - { niveau: 4e, debut: 2016-09-01, fin: 2027-08-31 } # À VÉRIFIER (WP2)
-  - { niveau: 3e, debut: 2016-09-01, fin: 2028-08-31 } # À VÉRIFIER (WP2)
+  # 5e : appliqué jusqu'à la fin de l'année 2025-2026 (remplacé par college-c4-2026 en 2026-2027), non transcrit.
+  - { niveau: 5e, debut: 2016-09-01, fin: 2026-08-31 } # À VÉRIFIER (WP2d : fin d'application confirmée par PLAN.md seulement)
+  - { niveau: 4e, debut: 2016-09-01, fin: 2027-08-31 } # À VÉRIFIER (fin : PLAN.md, non confirmée par un texte lu)
+  - { niveau: 3e, debut: 2016-09-01, fin: 2028-08-31 } # À VÉRIFIER (fin : PLAN.md, non confirmée par un texte lu)
