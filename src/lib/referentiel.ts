@@ -129,3 +129,51 @@ export function anneePourProgramme(
   const candidates = [courante, ...anneesAGenerer(programmes, now)];
   return candidates.find((a) => programmeEnVigueur(niveau, matiere, a, programmes)?.id === programmeId) ?? null;
 }
+
+/** Tronque proprement à `max` caractères (coupe à un espace, ajoute « … »). Espaces normalisés. */
+export function tronquer(texte: string, max: number): string {
+  const t = texte.replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const coupe = t.slice(0, max);
+  const espace = coupe.lastIndexOf(' ');
+  const base = espace > max * 0.5 ? coupe.slice(0, espace) : coupe;
+  return `${base.replace(/[\s,;:.\-–—(]+$/, '')}…`;
+}
+
+/** Les items « Automatismes » du référentiel n'ont pas d'intitulé propre : on les regroupe. */
+export const estAutomatisme = (item: Pick<ItemResolu, 'intitule'>): boolean => item.intitule.trim() === 'Automatismes';
+
+export interface VueDomaineFiches {
+  id: string;
+  intitule: string;
+  sousTitre: string | null;
+  /** Libellé court pour les pastilles d'ancres (sousTitre sinon intitulé, tronqué). */
+  libelleCourt: string;
+  /** Fiches du domaine, sans doublon, dans l'ordre du premier item rattaché. */
+  fiches: Fiche[];
+  /** Notions (hors « Automatismes ») du domaine sans aucune fiche. */
+  nbSansFiche: number;
+}
+
+/** Regroupe, par domaine, les fiches (dédoublonnées) et compte les notions sans fiche. */
+export function fichesParDomaine(domaines: readonly VueDomaine[], maxLibelle = 40): VueDomaineFiches[] {
+  return domaines.map((d) => {
+    const vues = new Set<string>();
+    const fiches: Fiche[] = [];
+    for (const { fiches: fs } of d.items) {
+      for (const f of fs) {
+        if (vues.has(f.id)) continue;
+        vues.add(f.id);
+        fiches.push(f);
+      }
+    }
+    return {
+      id: d.id,
+      intitule: d.intitule,
+      sousTitre: d.sousTitre,
+      libelleCourt: tronquer(d.sousTitre || d.intitule, maxLibelle),
+      fiches,
+      nbSansFiche: d.items.filter((i) => i.fiches.length === 0 && !estAutomatisme(i.item)).length,
+    };
+  });
+}

@@ -7,11 +7,12 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import Badge from '../ui/Badge.astro';
 import PastilleMatiere from '../ui/PastilleMatiere.astro';
+import Carte from '../ui/Carte.astro';
 import Icone from '../ui/Icone.astro';
 import type { MatiereId } from '../../schemas';
 import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../lib/data';
 import { anneeCourante, programmeEnVigueur } from '../../lib/programmes';
-import { anneesAGenerer, resoudreNiveauMatiere } from '../../lib/referentiel';
+import { anneesAGenerer, estAutomatisme, fichesParDomaine, resoudreNiveauMatiere, tronquer } from '../../lib/referentiel';
 import { NIVEAUX, type AnneeScolaire, type Niveau } from '../../schemas/common';
 
 interface Props {
@@ -31,6 +32,8 @@ const matiere = matieres.find((m) => m.id === matiereId)!;
 const courante = anneeCourante();
 const vue = resoudreNiveauMatiere({ niveau, matiere: matiereId, annee, programmes, referentiels, fiches });
 const programme = vue.programme;
+const anneeProgramme = programme?.id.match(/(\d{4})$/)?.[1] ?? '';
+const groupes = vue.domaines ? fichesParDomaine(vue.domaines, 30) : null;
 
 const annees = anneesAGenerer(programmes);
 const hrefAnnee = (a: AnneeScolaire) => (a === courante ? `/${niveau}/${matiereId}/` : `/${a}/${niveau}/${matiereId}/`);
@@ -59,14 +62,15 @@ const description = programme
       <div class="programme-banner">
         <p>
           <Badge variant="officiel">Officiel</Badge>{' '}
-          <strong>
-            Programme en vigueur en {niveau} pour {annee} : {programme.intitule} ({programme.source.bo})
-          </strong>
+          <strong>Programme {anneeProgramme} en vigueur {annee === courante ? 'cette année' : `en ${annee}`}</strong>
         </p>
         <details>
           <summary>
             <span aria-hidden="true">ⓘ</span> Pourquoi ce programme ?
           </summary>
+          <p>
+            <strong>{programme.intitule}</strong> ({programme.source.bo}).
+          </p>
           <p>
             Les programmes du collège changent niveau par niveau : à une même rentrée, un élève de 5e et un élève de 4e
             peuvent suivre des textes différents. La date d’entrée en vigueur est propre à chaque niveau. Pour l’année{' '}
@@ -114,36 +118,90 @@ const description = programme
   }
 
   {
-    vue.domaines && (
-    <div class="domaines">
-    {vue.domaines.map((d, i) => (
-      <details class="domaine" open={i === 0}>
-        <summary>
-          {d.intitule}
-          {d.sousTitre && <small>{d.sousTitre}</small>}
-        </summary>
-        <ul class="items">
-          {d.items.map(({ item, fiches: fs }) => (
-            <li>
-              <span class="item-intitule">{item.intitule}</span>
-              {fs.length > 0 ? (
-                <span class="item-fiches">
-                  {fs.map((f) => (
-                    <a class="fiche-lien" href={`/fiches/${f.id}/`}>
-                      <Icone nom="exemple" taille={16} />
-                      {f.titre}
-                    </a>
-                  ))}
-                </span>
-              ) : (
-                <span class="item-fiches en-preparation">fiche en préparation</span>
+    groupes && (
+      <>
+        {groupes.length > 1 && (
+          <nav class="ancres" aria-label="Domaines du programme">
+            <ul>
+              {groupes.map((g) => (
+                <li>
+                  <a href={`#${g.id}`}>{g.libelleCourt}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        {groupes.map((g) => (
+          <section class="domaine-fiches" id={g.id} aria-labelledby={`h-${g.id}`}>
+            <h2 id={`h-${g.id}`}>
+              {g.sousTitre || g.intitule}
+              {g.fiches.length > 0 && (
+                <small>
+                  {g.fiches.length} fiche{g.fiches.length > 1 ? 's' : ''}
+                </small>
               )}
-            </li>
-          ))}
-        </ul>
-      </details>
-    ))}
-    </div>
+            </h2>
+            {g.fiches.length > 0 ? (
+              <ul class="grille-fiches">
+                {g.fiches.map((f) => (
+                  <li>
+                    <Carte titre={f.titre} href={`/fiches/${f.id}/`} matiere={matiere.id as MatiereId}>
+                      <span class="fiche-resume">{tronquer(f.enBref, 110)}</span>
+                      <span class="fiche-duree">
+                        <Icone nom="horloge" taille={14} /> {f.dureeLecture} min de lecture
+                      </span>
+                    </Carte>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="en-preparation">Fiches en préparation</p>
+            )}
+            {g.fiches.length > 0 && g.nbSansFiche > 0 && (
+              <p class="sans-fiche">
+                {g.nbSansFiche} notion{g.nbSansFiche > 1 ? 's' : ''} du programme sans fiche pour l’instant
+              </p>
+            )}
+          </section>
+        ))}
+
+        <details class="programme-complet">
+          <summary>Voir le programme officiel complet</summary>
+          {vue.domaines!.map((d) => {
+            const notions = d.items.filter((i) => !estAutomatisme(i.item));
+            const autos = d.items.filter((i) => estAutomatisme(i.item));
+            const fichesAutos = [...new Map(autos.flatMap((i) => i.fiches).map((f) => [f.id, f])).values()];
+            return (
+              <section>
+                <h3>{d.intitule}</h3>
+                <ul>
+                  {notions.map(({ item, fiches: fs }) => (
+                    <li>
+                      {item.intitule}
+                      {fs.map((f) => (
+                        <a class="lien-fiche" href={`/fiches/${f.id}/`}>
+                          {f.titre}
+                        </a>
+                      ))}
+                    </li>
+                  ))}
+                  {autos.length > 0 && (
+                    <li>
+                      Automatismes : {autos.length} série{autos.length > 1 ? 's' : ''} d’exercices de restitution
+                      {fichesAutos.map((f) => (
+                        <a class="lien-fiche" href={`/fiches/${f.id}/`}>
+                          {f.titre}
+                        </a>
+                      ))}
+                    </li>
+                  )}
+                </ul>
+              </section>
+            );
+          })}
+        </details>
+      </>
     )
   }
 

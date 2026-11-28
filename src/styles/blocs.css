@@ -292,6 +292,20 @@
   color: var(--ink-soft);
   font-size: var(--fs-s);
 }
+.prog-extraits {
+  margin: 0 0 var(--sp-3);
+}
+.prog-extraits > summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 2.5rem;
+  display: flex;
+  align-items: center;
+  color: var(--bk-ink);
+}
+.prog-extraits > summary + * {
+  margin-top: var(--sp-2);
+}
 .prog-item {
   margin: 0 0 var(--sp-4);
   padding: var(--sp-3) var(--sp-4);

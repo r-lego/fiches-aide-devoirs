@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { anneePourProgramme, anneesAGenerer, itemsDeFiche, niveauxDeFiche, programmeDeFiche, resoudreNiveauMatiere } from '../src/lib/referentiel';
+import { anneePourProgramme, anneesAGenerer, fichesParDomaine, tronquer, itemsDeFiche, niveauxDeFiche, programmeDeFiche, resoudreNiveauMatiere } from '../src/lib/referentiel';
 import { ficheSchema, programmeMetaSchema, referentielSchema } from '../src/schemas';
 import { readFixture } from './helpers';
 
@@ -88,5 +88,31 @@ describe('anneePourProgramme', () => {
   });
   it('introuvable : null', () => {
     expect(anneePourProgramme('6e', 'maths', 'college-c4-2026', reelsProgrammes, NOW)).toBeNull();
+  });
+});
+
+describe('fichesParDomaine / tronquer', () => {
+  it('dédoublonne les fiches, garde l’ordre et compte les notions sans fiche', () => {
+    const v = resoudreNiveauMatiere({
+      niveau: '6e',
+      matiere: 'maths',
+      annee: '2000-2001',
+      programmes: [fixtureProg],
+      referentiels: [refFixture],
+      fiches,
+    });
+    const g = fichesParDomaine(v.domaines!);
+    expect(g[0]!.fiches.map((f) => f.id)).toEqual(['maths/fractions-sens', 'maths/fractions-addition']);
+    expect(g[0]!.nbSansFiche).toBe(0);
+    expect(g[1]!.fiches).toEqual([]);
+    expect(g[1]!.nbSansFiche).toBe(v.domaines![1]!.items.length);
+    const d0 = v.domaines![0]!;
+    const doublon = { ...d0, items: d0.items.map((i) => ({ ...i, fiches: [fiches[0]!] })) };
+    expect(fichesParDomaine([doublon])[0]!.fiches).toHaveLength(1);
+  });
+
+  it('tronque proprement', () => {
+    expect(tronquer('court', 20)).toBe('court');
+    expect(tronquer('Nombres, calcul et résolution de problèmes', 20)).toBe('Nombres, calcul et…');
   });
 });

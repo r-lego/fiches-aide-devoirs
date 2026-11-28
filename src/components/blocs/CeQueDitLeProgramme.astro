@@ -30,6 +30,8 @@ const docs: Record<string, string> = {
     {meta.intitule}{niveau && <> · classe de <strong>{niveau}</strong></>}
   </p>
 
+  <details class="prog-extraits">
+    <summary>Voir les extraits officiels ({items.length})</summary>
   {
     items.map((it) => (
       <blockquote class="prog-item">
@@ -42,6 +44,7 @@ const docs: Record<string, string> = {
       </blockquote>
     ))
   }
+  </details>
 
   <h3 class="prog-sous-titre">Ce qui est attendu de l’élève</h3>
   <ul class="prog-attendus">
