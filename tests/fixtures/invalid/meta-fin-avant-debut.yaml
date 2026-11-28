@@ -1,0 +1,7 @@
+id: test-c0-2000
+intitule: Programme invalide
+statut: en-vigueur
+matieres: [maths]
+source: { texte: x, bo: y, url: "https://example.org" }
+applications:
+  - { niveau: 6e, debut: 2001-09-01, fin: 2000-08-31 }

@@ -1,0 +1,54 @@
+id: maths/fractions-sens
+titre: "Comprendre ce qu'est une fraction"
+matiere: francais
+rattachements:
+  - test-c0-2000.maths.6e.nombres-calcul.fractions-sens
+prerequis: []
+voirAussi: [maths/fractions-addition]
+dureeLecture: 3
+enBref: >
+  Une fraction décrit un partage d'une unité en parts égales. Le dénominateur dit en combien de parts on coupe, le numérateur dit combien on en prend.
+programme:
+  attendus:
+    - "Interpréter une fraction comme un partage de l'unité."
+  horsProgramme:
+    - "Calcul avec des fractions de dénominateurs différents."
+comprendre: |
+  Une fraction comme $\frac{3}{4}$ se lit « trois quarts ». On a coupé une unité (une tarte, un segment) en quatre parts égales, et on en prend trois.
+  L'essentiel est que les parts soient **égales** : couper en quatre parts inégales ne donne pas des quarts.
+methode: null
+exemples:
+  - enonce: "Que représente $\\frac{1}{2}$ d'une tablette de chocolat ?"
+    solution: "Une part sur deux parts égales : la moitié."
+    commentaire: "Le dénominateur indique le nombre de parts."
+  - enonce: "Colorier $\\frac{3}{5}$ d'un rectangle."
+    solution: "On partage en 5 parts égales et on colorie 3 parts."
+contreExemples:
+  - enonce: "Un rectangle coupé en deux parts inégales : une part est $\\frac{1}{2}$."
+    pourquoiFaux: "Les parts doivent être égales pour parler de moitié."
+erreursFrequentes:
+  - erreur: "Lire $\\frac{3}{4}$ comme « trois et quatre »."
+    cause: "On voit deux nombres séparés plutôt qu'un seul nombre."
+    commentAider: "Faire dessiner la tarte et recompter les parts."
+expliquer:
+  - "Utiliser une vraie tablette de chocolat que l'on partage."
+questions:
+  - question: "Combien de parts égales pour des cinquièmes ?"
+    reponseAttendue: "Cinq."
+  - question: "Que vaut $\\frac{2}{2}$ ?"
+    reponseAttendue: "Une unité entière."
+  - question: "Dans $\\frac{3}{8}$, que dit le 8 ?"
+    reponseAttendue: "Que l'unité est coupée en 8 parts égales."
+vocabulaire:
+  - terme: numérateur
+    definition: "Nombre de parts que l'on prend."
+  - terme: dénominateur
+    definition: "Nombre de parts égales dans l'unité."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "fixture"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-28

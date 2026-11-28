@@ -1,0 +1,54 @@
+---
+// Page PROVISOIRE (WP1) : prouve que collections, schémas et programmes.ts sont branchés. Remplacée par WP4.
+import { anneeCourante } from '../lib/programmes';
+import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../lib/data';
+
+const [matieres, programmes, fiches, referentiels] = await Promise.all([
+  loadMatieres(),
+  loadProgrammes(),
+  loadFiches(),
+  loadReferentiels(),
+]);
+const annee = anneeCourante();
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Fiches Repères (provisoire)</title>
+  </head>
+  <body>
+    <h1>Fiches Repères</h1>
+    <p>Page provisoire (WP1). Année scolaire du build : {annee}.</p>
+
+    <h2>Matières</h2>
+    <ul>
+      {matieres.map((m) => <li>{m.nom}{m.active ? '' : ' (bientôt)'}</li>)}
+    </ul>
+
+    <h2>Programmes</h2>
+    <ul>
+      {programmes.map((p) => (
+        <li>
+          <strong>{p.id}</strong> — {p.intitule} ({p.statut}) — matières : {p.matieres.join(', ')}
+          <ul>
+            {p.applications.map((a) => (
+              <li>{a.niveau} : du {a.debut}{a.fin ? ` au ${a.fin}` : ' (sans fin)'}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Référentiels chargés</h2>
+    {referentiels.length === 0 ? <p>Aucun référentiel.</p> : (
+      <ul>{referentiels.map((r) => <li>{r.programme} / {r.matiere}</li>)}</ul>
+    )}
+
+    <h2>Fiches</h2>
+    {fiches.length === 0 ? <p>Aucune fiche.</p> : (
+      <ul>{fiches.map((f) => <li>{f.id} — {f.titre} ({f.meta.statut})</li>)}</ul>
+    )}
+  </body>
+</html>

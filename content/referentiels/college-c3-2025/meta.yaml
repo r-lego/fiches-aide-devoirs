@@ -1,0 +1,14 @@
+id: college-c3-2025
+intitule: Programmes de français et de mathématiques du cycle 3 (partie 6e)
+statut: en-vigueur
+matieres: [maths, francais]
+source:
+  texte: Arrêté du 10 avril 2025
+  bo: BO n°16 du 17 avril 2025
+  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  annexes:
+    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+applications:
+  # Seule la 6e est transcrite (CM1/CM2 hors périmètre).
+  - { niveau: 6e, debut: 2025-09-01 } # À VÉRIFIER (WP2)

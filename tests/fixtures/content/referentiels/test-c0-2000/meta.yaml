@@ -1,0 +1,13 @@
+id: test-c0-2000
+intitule: Programme fictif de test (ne pas utiliser en production)
+statut: abroge
+matieres: [maths]
+source:
+  texte: Texte fictif
+  bo: BO fictif
+  url: https://example.org/programme-fictif
+  annexes:
+    maths: https://example.org/programme-fictif/maths
+applications:
+  # Période volontairement révolue : ne rentre jamais en concurrence avec un vrai programme.
+  - { niveau: 6e, debut: 2000-09-01, fin: 2001-08-31 }

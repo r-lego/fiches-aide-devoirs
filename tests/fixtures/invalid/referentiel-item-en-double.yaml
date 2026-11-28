@@ -1,0 +1,16 @@
+programme: test-c0-2000
+matiere: maths
+niveaux:
+  - niveau: 6e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres et calculs"
+        items:
+          - id: a
+            intitule: "A"
+            extrait: "A"
+            source: { doc: annexe }
+          - id: a
+            intitule: "A bis"
+            extrait: "A bis"
+            source: { doc: annexe }

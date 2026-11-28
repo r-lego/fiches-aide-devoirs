@@ -1,0 +1,15 @@
+id: college-c4-2026
+intitule: Programmes de français et de mathématiques du cycle 4
+statut: en-vigueur
+matieres: [maths, francais]
+source:
+  texte: Arrêté du 18 février 2026
+  bo: BO n°10 du 5 mars 2026
+  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  annexes:
+    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+applications:
+  - { niveau: 5e, debut: 2026-09-01 } # À VÉRIFIER (WP2)
+  - { niveau: 4e, debut: 2027-09-01 } # À VÉRIFIER (WP2)
+  - { niveau: 3e, debut: 2028-09-01 } # À VÉRIFIER (WP2)

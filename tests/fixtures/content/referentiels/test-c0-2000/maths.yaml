@@ -1,0 +1,35 @@
+programme: test-c0-2000
+matiere: maths
+niveaux:
+  - niveau: 6e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres et calculs"
+        sousTitre: "Fractions et décimaux"
+        items:
+          - id: fractions-sens
+            intitule: "Comprendre une fraction comme partage d'une unité"
+            extrait: "Les élèves donnent du sens à la fraction comme partage de l'unité."
+            source: { doc: annexe, page: 3 }
+            motsCles: [fraction, partage]
+          - id: fractions-addition
+            intitule: "Additionner des fractions de même dénominateur"
+            extrait: "Ils additionnent des fractions de même dénominateur."
+            source: { doc: annexe, page: 4 }
+            motsCles: [fraction, addition, dénominateur]
+            sousItems:
+              - id: fractions-addition-simple
+                intitule: "Cas où la somme est inférieure à 1"
+                extrait: "Somme inférieure à 1."
+                source: { doc: annexe, page: 4 }
+      - id: geometrie
+        intitule: "Espace et géométrie"
+        items:
+          - id: perimetre-rectangle
+            intitule: "Calculer le périmètre d'un rectangle"
+            extrait: "Ils calculent le périmètre d'un rectangle."
+            source: { doc: reperes-annuels, page: 7 }
+          - id: symetrie-axiale
+            intitule: "Construire le symétrique d'une figure par rapport à une droite"
+            extrait: "Ils construisent le symétrique d'une figure."
+            source: { doc: annexe, page: 9 }

@@ -1,0 +1,15 @@
+id: college-c4-2020
+intitule: Programmes du cycle 4 (2015 modifiés 2020), mathématiques et français
+statut: en-vigueur
+matieres: [maths, francais]
+source:
+  texte: Programme du cycle 4 (2015), version consolidée
+  bo: BO n°31 du 30 juillet 2020
+  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  annexes:
+    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+applications:
+  # 5e : appliqué jusqu'à la rentrée 2025 (remplacé par college-c4-2026 en 2026-2027), non transcrit.
+  - { niveau: 4e, debut: 2016-09-01, fin: 2027-08-31 } # À VÉRIFIER (WP2)
+  - { niveau: 3e, debut: 2016-09-01, fin: 2028-08-31 } # À VÉRIFIER (WP2)

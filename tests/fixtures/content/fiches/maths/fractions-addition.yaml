@@ -1,0 +1,54 @@
+id: maths/fractions-addition
+titre: "Additionner des fractions de même dénominateur"
+matiere: maths
+rattachements:
+  - test-c0-2000.maths.6e.nombres-calcul.fractions-addition
+prerequis: [maths/fractions-sens, maths/fractions-egalite]
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  Pour additionner deux fractions de même dénominateur, on garde le dénominateur et on additionne les numérateurs.
+programme:
+  attendus:
+    - "Additionner des fractions de même dénominateur."
+  horsProgramme:
+    - "Dénominateurs différents : vu plus tard."
+comprendre: |
+  Additionner $\frac{1}{4}$ et $\frac{2}{4}$, c'est compter des quarts : un quart plus deux quarts font trois quarts.
+  Le dénominateur ne change pas, car on compte toujours la même sorte de parts.
+methode:
+  etapes:
+    - "Vérifier que les dénominateurs sont identiques."
+    - "Additionner les numérateurs."
+    - "Garder le dénominateur."
+  redaction: "On écrit $\\frac{1}{4} + \\frac{2}{4} = \\frac{3}{4}$."
+exemples:
+  - enonce: "$\\frac{1}{4} + \\frac{2}{4}$"
+    solution: "$\\frac{3}{4}$"
+    commentaire: "Même dénominateur : on additionne les numérateurs."
+  - enonce: "$\\frac{3}{7} + \\frac{2}{7}$"
+    solution: "$\\frac{5}{7}$"
+contreExemples:
+  - enonce: "$\\frac{2}{3} + \\frac{1}{3} = \\frac{3}{6}$"
+    pourquoiFaux: "On n'additionne pas les dénominateurs."
+erreursFrequentes:
+  - erreur: "Additionner numérateurs et dénominateurs."
+    cause: "Confusion avec l'écriture de deux nombres côte à côte."
+    commentAider: "Revenir à un dessin de parts."
+expliquer:
+  - "Comparer avec « 2 pommes + 3 pommes = 5 pommes »."
+questions:
+  - question: "Combien font $\\frac{1}{3} + \\frac{1}{3}$ ?"
+    reponseAttendue: "$\\frac{2}{3}$"
+  - question: "Combien font $\\frac{2}{5} + \\frac{2}{5}$ ?"
+    reponseAttendue: "$\\frac{4}{5}$"
+  - question: "Que devient le dénominateur d'une somme ?"
+    reponseAttendue: "Il reste le même."
+pourAllerPlusLoin: "Que se passe-t-il quand la somme dépasse 1 ?"
+meta:
+  statut: a-revoir
+  generePar: "fixture"
+  relecture:
+    verdict: a-revoir
+    remarques: ["Exemple de remarque de relecture."]
+  majLe: 2026-11-28
