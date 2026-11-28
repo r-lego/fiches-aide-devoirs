@@ -1,0 +1,1256 @@
+programme: college-c4-2020
+matiere: maths
+niveaux:
+- niveau: 4e
+  domaines:
+  - id: nombres-calculs
+    intitule: Nombres et calculs
+    items:
+    - id: puissances-de-10
+      intitule: Effectuer des calculs numériques simples impliquant des puissances, notamment en utilisant la notation scientifique
+      extrait: Il utilise les puissances de 10 d’exposants positifs ou négatifs.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - puissance de 10
+      - exposant négatif
+      - exposant positif
+    - id: puissances-simplifier-ecriture
+      intitule: Puissance d’un nombre (exposants entiers, positifs ou négatifs)
+      extrait: Il utilise les puissances d’exposants strictement positifs d’un nombre pour simplifier l’écriture des produits.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - puissance
+      - exposant
+      - produit de facteurs égaux
+    - id: notation-scientifique
+      intitule: Notation scientifique
+      extrait: Il associe, dans le cas des nombres décimaux, écriture décimale, écriture fractionnaire et notation scientifique.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - notation scientifique
+      - écriture décimale
+      - écriture fractionnaire
+      - puissance de 10
+    - id: prefixes-nano-giga
+      intitule: Les préfixes de nano à giga
+      extrait: Il utilise les préfixes de nano à giga.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - préfixe
+      - nano
+      - micro
+      - kilo
+      - méga
+      - giga
+    - id: carres-parfaits
+      intitule: Les carrés parfaits de 1 à 144
+      extrait: Il utilise les carrés parfaits de 1 à 144.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - carré parfait
+      - carré
+      - '144'
+    - id: racine-carree-definition
+      intitule: Définition de la racine carrée
+      extrait: Il connaît la définition de la racine carrée d’un nombre positif.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - racine carrée
+      - carré
+      - nombre positif
+    - id: racine-carree-valeur-approchee
+      intitule: Utiliser la racine carrée pour résoudre des problèmes, notamment géométriques
+      extrait: Il utilise la calculatrice pour déterminer une valeur approchée de la racine carrée d’un nombre positif.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - racine carrée
+      - valeur approchée
+      - calculatrice
+      - encadrer
+    - id: racine-carree-geometrie
+      intitule: Utiliser la racine carrée pour résoudre des problèmes, notamment géométriques
+      extrait: Il utilise la racine carrée d’un nombre positif en lien avec des situations géométriques (théorème de Pythagore ; agrandissement, réduction et aires).
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - racine carrée
+      - Pythagore
+      - aire
+      - longueur
+    - id: comparer-ranger-encadrer-rationnels
+      intitule: Comparer, ranger, encadrer des nombres rationnels en écriture décimale, fractionnaire ou scientifique
+      extrait: Il compare, range et encadre des nombres rationnels (positifs ou négatifs).
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - comparer
+      - ranger
+      - encadrer
+      - fraction
+      - nombre relatif
+    - id: ordres-de-grandeur
+      intitule: Associer à des objets des ordres de grandeur
+      extrait: Il associe à des objets des ordres de grandeur en lien avec d’autres disciplines.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - ordre de grandeur
+      - estimation
+      - taille
+      - distance
+    - id: verifier-vraisemblance
+      intitule: Vérifier la vraisemblance d’un résultat, notamment en estimant son ordre de grandeur
+      extrait: Il utilise les ordres de grandeur pour vérifier ses résultats.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - vraisemblance
+      - ordre de grandeur
+      - vérifier un résultat
+    - id: nombres-relatifs-produit-quotient
+      intitule: Calculer avec des nombres relatifs, des fractions, des nombres décimaux
+      extrait: Il effectue avec des nombres décimaux relatifs, des produits et des quotients.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - nombre relatif
+      - produit
+      - quotient
+      - règle des signes
+    - id: rationnels-operations
+      intitule: Somme, différence, produit, quotient de nombres décimaux, de deux nombres rationnels
+      extrait: 'Il calcule avec les nombres rationnels : addition, soustraction, multiplication, division.'
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - fraction
+      - addition
+      - soustraction
+      - multiplication
+      - division
+      - nombre rationnel
+    - id: inverse
+      intitule: Fractions, nombres rationnels (positifs et négatifs), notion d’inverse
+      extrait: Il utilise l’inverse pour calculer.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - inverse
+      - division de fractions
+      - fraction
+    - id: egalite-fractions
+      intitule: Égalité de fractions
+      extrait: reconnaître et produire des fractions égales
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - fractions égales
+      - produit en croix
+      - fraction
+    - id: nombres-premiers
+      intitule: Définition d’un nombre premier ; liste des nombres premiers inférieurs ou égaux à 30
+      extrait: Il détermine la liste des nombres premiers inférieurs à 100.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - nombre premier
+      - crible d’Ératosthène
+      - diviseur
+    - id: decomposition-facteurs-premiers
+      intitule: Décomposer un nombre entier en produit de facteurs premiers (à la main ou à l’aide d’un logiciel)
+      extrait: Il décompose un nombre entier en produit de facteurs premiers.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - facteurs premiers
+      - décomposition
+      - nombre premier
+    - id: fractions-simplifier
+      intitule: Simplifier une fraction pour la rendre irréductible
+      extrait: simplifier des fractions
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - simplifier une fraction
+      - fraction irréductible
+      - diviseur commun
+    - id: divisibilite-problemes
+      intitule: Modéliser et résoudre des problèmes mettant en jeu la divisibilité (engrenages, conjonction de phénomènes, etc.)
+      extrait: Il modélise et résout des problèmes simples mettant en jeu les notions de divisibilité et de nombre premier.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - divisibilité
+      - problème
+      - nombre premier
+      - multiple
+    - id: distributivite-simple
+      intitule: Propriétés de distributivité (simple et double)
+      extrait: Il utilise la propriété de distributivité simple pour développer un produit, factoriser une somme ou réduire une expression littérale.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - distributivité
+      - développer
+      - factoriser
+      - réduire
+      - expression littérale
+    - id: programmes-de-calcul
+      intitule: Utiliser le calcul littéral pour traduire une propriété générale
+      extrait: Il démontre l’équivalence de deux programmes de calcul.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - programme de calcul
+      - calcul littéral
+      - démontrer
+      - expression littérale
+    - id: mise-en-equation
+      intitule: Mettre un problème en équation en vue de sa résolution
+      extrait: Il introduit une lettre pour désigner une valeur inconnue et met un problème en équation.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - mise en équation
+      - inconnue
+      - problème
+      - lettre
+    - id: equation-solution
+      intitule: Notions d’inconnue, d’équation, d’indéterminée, d’identité
+      extrait: Il teste si un nombre est solution d’une équation.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - équation
+      - solution
+      - inconnue
+      - tester une égalité
+    - id: equation-premier-degre
+      intitule: Résoudre algébriquement des équations du premier degré
+      extrait: Il résout algébriquement une équation du premier degré.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - équation
+      - premier degré
+      - résoudre
+      - inconnue
+  - id: donnees-fonctions
+    intitule: Organisation et gestion de données, fonctions
+    items:
+    - id: diagrammes-circulaires
+      intitule: Lire et interpréter des données sous forme de données brutes, de tableau, de diagramme
+      extrait: Il lit, interprète et représente des données sous forme de diagrammes circulaires.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - diagramme circulaire
+      - camembert
+      - statistiques
+      - données
+    - id: mediane
+      intitule: 'Indicateurs de position : moyenne, médiane'
+      extrait: Il calcule et interprète la médiane d’une série de données de petit effectif total.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - médiane
+      - série statistique
+      - indicateur de position
+    - id: vocabulaire-probabilites
+      intitule: Vocabulaire des probabilités
+      extrait: 'Il utilise le vocabulaire des probabilités : expérience aléatoire, issues, événement, probabilité, événement certain, événement impossible, événement contraire.'
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - expérience aléatoire
+      - issue
+      - événement
+      - probabilité
+    - id: probabilite-notion
+      intitule: Notion de probabilité ; la probabilité d’un événement est comprise entre 0 et 1
+      extrait: Il sait que la probabilité d’un événement est un nombre compris entre 0 et 1.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - probabilité
+      - entre 0 et 1
+      - hasard
+    - id: probabilite-calcul
+      intitule: Calculer des probabilités dans des cas simples
+      extrait: Il calcule des probabilités.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - probabilité
+      - calculer
+      - cas favorables
+      - équiprobabilité
+    - id: evenements-contraires
+      intitule: Probabilité d’événements certains, impossibles, contraires
+      extrait: Il reconnaît des événements contraires et s’en sert pour calculer des probabilités.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - événement contraire
+      - événement certain
+      - événement impossible
+      - probabilité
+    - id: probabilite-formes
+      intitule: Exprimer des probabilités sous diverses formes (décimale, fractionnaire, pourcentage)
+      extrait: Il exprime des probabilités sous diverses formes.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - probabilité
+      - fraction
+      - pourcentage
+      - écriture décimale
+    - id: proportionnalite-reconnaitre
+      intitule: Reconnaître une situation de proportionnalité ou de non-proportionnalité
+      extrait: Il reconnaît sur un graphique une situation de proportionnalité ou de non proportionnalité.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - proportionnalité
+      - graphique
+      - droite passant par l’origine
+      - tableau
+    - id: quatrieme-proportionnelle
+      intitule: Calculer une quatrième proportionnelle
+      extrait: Il calcule une quatrième proportionnelle par la procédure de son choix.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - quatrième proportionnelle
+      - produit en croix
+      - coefficient de proportionnalité
+      - règle de trois
+    - id: pourcentages-echelles
+      intitule: Résoudre des problèmes utilisant la proportionnalité (pourcentages, échelles, agrandissement réduction)
+      extrait: il calcule une quatrième proportionnelle par différentes procédures (un pourcentage, une échelle…)
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - pourcentage
+      - échelle
+      - proportionnalité
+    - id: formule-proportionnalite
+      intitule: Utiliser une formule liant deux grandeurs dans une situation de proportionnalité
+      extrait: Il utilise une formule liant deux grandeurs dans une situation de proportionnalité.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - formule
+      - loi d’Ohm
+      - vitesse
+      - périmètre du cercle
+    - id: proportionnalite-geometrie
+      intitule: Résoudre des problèmes utilisant la proportionnalité (pourcentages, échelles, agrandissement réduction)
+      extrait: Il résout des problèmes en utilisant la proportionnalité dans le cadre de la géométrie.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - proportionnalité
+      - géométrie
+      - agrandissement
+      - réduction
+    - id: dependance-grandeurs-graphique
+      intitule: Différents modes de représentation d’une fonction (expression symbolique, tableau de valeurs, représentation graphique, programme de calcul)
+      extrait: Il représente la dépendance de deux grandeurs par un graphique.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - graphique
+      - dépendance de deux grandeurs
+      - courbe
+      - axe des abscisses
+    - id: lire-graphique-dependance
+      intitule: Déterminer, à partir d’un mode de représentation, l’image ou un antécédent d’un nombre par une fonction
+      extrait: Il utilise un graphique représentant la dépendance de deux grandeurs pour lire et interpréter différentes valeurs sur l’axe des abscisses ou l’axe des ordonnées.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - lecture graphique
+      - abscisse
+      - ordonnée
+      - courbe
+  - id: grandeurs-mesures
+    intitule: Grandeurs et mesures
+    items:
+    - id: volume-pyramide-cone
+      intitule: Volume d’un prisme, d’une pyramide, d’un cylindre, d’un cône, d’une boule
+      extrait: Il calcule le volume d’une pyramide, d’un cône.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - volume
+      - pyramide
+      - cône
+      - formule
+    - id: conversions-grandeurs-composees
+      intitule: Effectuer des conversions d’unités
+      extrait: Il effectue des conversions d’unités sur des grandeurs composées.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - conversion
+      - unités
+      - vitesse
+      - km/h
+      - m/s
+    - id: agrandissement-reduction-calculs
+      intitule: Utiliser un rapport de réduction ou d'agrandissement (architecture, maquettes) pour calculer des longueurs, des aires, des volumes
+      extrait: Il utilise un rapport d’agrandissement ou de réduction pour calculer, des longueurs, des aires, des volumes.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - agrandissement
+      - réduction
+      - rapport
+      - échelle
+      - aire
+      - volume
+  - id: espace-geometrie
+    intitule: Espace et géométrie
+    items:
+    - id: reperage-abscisse-ordonnee-altitude
+      intitule: Abscisse, ordonnée, altitude
+      extrait: 'Il utilise le vocabulaire du repérage : abscisse, ordonnée, altitude.'
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - abscisse
+      - ordonnée
+      - altitude
+      - repère
+      - pavé droit
+    - id: patron-pyramide-cone
+      intitule: Construire et mettre en relation des représentations de ces solides (vues en perspective cavalière, de face, de dessus, sections planes, patrons, etc.)
+      extrait: Il construit et met en relation une représentation en perspective cavalière et un patron d’une pyramide, d’un cône de révolution.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - patron
+      - perspective cavalière
+      - pyramide
+      - cône
+    - id: cas-egalite-triangles
+      intitule: Cas d’égalité des triangles
+      extrait: les cas d’égalité des triangles
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - triangles égaux
+      - cas d’égalité
+      - construction de triangle
+    - id: thales
+      intitule: Le théorème de Thalès et sa réciproque (configurations des triangles emboîtés et du papillon)
+      extrait: le théorème de Thalès et sa réciproque dans la configuration des triangles emboîtés
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - Thalès
+      - triangles emboîtés
+      - parallèles
+      - proportionnalité
+      - réciproque
+      sousItems:
+      - id: thales-direct
+        intitule: Le théorème de Thalès
+        extrait: le théorème de Thalès
+        source:
+          doc: reperes-annuels
+          page: 9
+        motsCles:
+        - Thalès
+        - longueur manquante
+      - id: thales-reciproque
+        intitule: Sa réciproque
+        extrait: et sa réciproque dans la configuration des triangles emboîtés
+        source:
+          doc: reperes-annuels
+          page: 9
+        motsCles:
+        - réciproque de Thalès
+        - droites parallèles
+    - id: pythagore
+      intitule: Le théorème de Pythagore et sa réciproque
+      extrait: le théorème de Pythagore et sa réciproque
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - Pythagore
+      - triangle rectangle
+      - hypoténuse
+      - réciproque
+      sousItems:
+      - id: pythagore-direct
+        intitule: Le théorème de Pythagore
+        extrait: le théorème de Pythagore
+        source:
+          doc: reperes-annuels
+          page: 9
+        motsCles:
+        - Pythagore
+        - hypoténuse
+        - longueur
+      - id: pythagore-reciproque
+        intitule: Sa réciproque
+        extrait: et sa réciproque
+        source:
+          doc: reperes-annuels
+          page: 9
+        motsCles:
+        - réciproque de Pythagore
+        - triangle rectangle
+    - id: cosinus
+      intitule: 'Lignes trigonométriques dans le triangle rectangle : cosinus, sinus, tangente'
+      extrait: Dans un triangle rectangle, il utilise le cosinus pour déterminer la mesure d’un angle.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - cosinus
+      - trigonométrie
+      - triangle rectangle
+      - angle
+    - id: translation
+      intitule: Comprendre l’effet d’une translation, d’une symétrie (axiale et centrale), d’une rotation, d’une homothétie sur une figure
+      extrait: 'Il comprend l’effet d’une translation : conservation du parallélisme, des longueurs, des aires et des angles.'
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - translation
+      - transformation
+      - frise
+      - pavage
+    - id: protocole-construction
+      intitule: Mettre en œuvre ou écrire un protocole de construction d’une figure géométrique
+      extrait: il met en œuvre et écrit un protocole de construction de figures.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - protocole de construction
+      - programme de construction
+      - construire une figure
+    - id: grandeurs-geometriques
+      intitule: Mobiliser les connaissances des figures, des configurations et des transformations au programme pour déterminer des grandeurs géométriques
+      extrait: Il mobilise les connaissances des figures, des configurations et de la translation pour déterminer des grandeurs géométriques.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - longueur
+      - angle
+      - aire
+      - configuration
+    - id: raisonnement-demonstration
+      intitule: Mener des raisonnements et s’initier à la démonstration en utilisant les propriétés des figures, des configurations et des transformations
+      extrait: Il mène des raisonnements en utilisant des propriétés des figures, des configurations et de la translation.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - démonstration
+      - raisonnement
+      - propriété
+      - rédiger une preuve
+  - id: algorithmique-programmation
+    intitule: Algorithmique et programmation
+    items:
+    - id: algorithme-programme
+      intitule: Notions d’algorithme et de programme
+      extrait: Il réalise des activités d’algorithmique débranchée.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - algorithme
+      - programme
+      - algorithmique débranchée
+      - Scratch
+    - id: variable-informatique
+      intitule: Notion de variable informatique
+      extrait: Il intègre une variable dans un programme de déplacement, de construction géométrique ou de calcul.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - variable
+      - programme
+      - Scratch
+    - id: evenement-declenchement
+      intitule: Déclenchement d’une action par un événement
+      extrait: Il gère le déclenchement d'un script en réponse à un événement.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - événement
+      - script
+      - Scratch
+    - id: boucles-conditions
+      intitule: Séquences d’instructions, boucles, instructions conditionnelles
+      extrait: Il écrit une séquence d’instructions (condition « si … alors » et boucle « répéter … fois »).
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - boucle
+      - condition
+      - si alors
+      - répéter
+      - instructions
+    - id: ecrire-programme
+      intitule: Écrire, mettre au point (tester, corriger) et exécuter un programme en réponse à un problème donné
+      extrait: Il écrit un script de déplacement ou de construction géométrique utilisant des instructions conditionnelles et/ou la boucle « Répéter … fois ».
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - programme
+      - script
+      - tester
+      - corriger
+      - construction géométrique
+    - id: sous-problemes-blocs
+      intitule: Décomposer un problème en sous-problèmes
+      extrait: Il décompose un problème en sous-problèmes et traduit un sous-problème en créant un « bloc-personnalisé ».
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - sous-problème
+      - bloc personnalisé
+      - décomposer
+- niveau: 3e
+  domaines:
+  - id: nombres-calculs
+    intitule: Nombres et calculs
+    items:
+    - id: puissances-simplifier-ecriture
+      intitule: Puissance d’un nombre (exposants entiers, positifs ou négatifs)
+      extrait: Il utilise les puissances d’exposants positifs ou négatifs pour simplifier l’écriture des produits.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - puissance
+      - exposant négatif
+      - produit
+    - id: puissances-notation-scientifique
+      intitule: Effectuer des calculs numériques simples impliquant des puissances, notamment en utilisant la notation scientifique
+      extrait: Il résout des problèmes avec des puissances, notamment en utilisant la notation scientifique.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - puissance
+      - notation scientifique
+      - problème
+    - id: racines-carrees-problemes
+      intitule: Utiliser la racine carrée pour résoudre des problèmes, notamment géométriques
+      extrait: Il résout des problèmes mettant en jeu des racines carrées.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - racine carrée
+      - problème
+      - Pythagore
+    - id: rationnels-operations
+      intitule: Somme, différence, produit, quotient de nombres décimaux, de deux nombres rationnels
+      extrait: Il calcule avec les nombres rationnels, notamment dans le cadre de résolution de problèmes.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - fraction
+      - nombre rationnel
+      - calcul
+      - problème
+    - id: decomposition-facteurs-premiers
+      intitule: Décomposer un nombre entier en produit de facteurs premiers (à la main ou à l’aide d’un logiciel)
+      extrait: Il décompose un nombre entier en produit de facteurs premiers (à la main, à l’aide d’un tableur ou d’un logiciel de programmation).
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - facteurs premiers
+      - décomposition
+      - nombre premier
+    - id: fractions-irreductibles
+      intitule: Simplifier une fraction pour la rendre irréductible
+      extrait: Il simplifie une fraction pour la rendre irréductible.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - fraction irréductible
+      - simplifier
+      - PGCD
+      - diviseur commun
+    - id: divisibilite-problemes
+      intitule: Modéliser et résoudre des problèmes mettant en jeu la divisibilité (engrenages, conjonction de phénomènes, etc.)
+      extrait: Il modélise et résout des problèmes mettant en jeu la divisibilité (engrenages, conjonction de phénomènes…).
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - divisibilité
+      - engrenages
+      - multiple
+      - diviseur
+      - problème
+    - id: distributivite-double
+      intitule: Propriétés de distributivité (simple et double)
+      extrait: Il développe (par simple et double distributivités), factorise, réduit des expressions algébriques simples.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - double distributivité
+      - développer
+      - factoriser
+      - réduire
+    - id: identite-a2-b2
+      intitule: Factorisation de a2 - b2
+      extrait: Il factorise une expression du type a2 - b2 et développe des expression du type (a + b)(a - b).
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - identité remarquable
+      - différence de deux carrés
+      - factoriser
+      - développer
+    - id: equation-premier-degre
+      intitule: Résoudre algébriquement des équations du premier degré
+      extrait: équation du premier degré
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - équation
+      - premier degré
+      - inconnue
+    - id: equation-produit
+      intitule: Annulation d’un produit
+      extrait: équation s’y ramenant (équations produits)
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - équation produit
+      - produit nul
+      - factoriser
+    - id: equation-x2-egal-a
+      intitule: en particulier des équations du type x2 = a
+      extrait: équations de la forme x2 = a sur des exemples simples
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - x au carré
+      - racine carrée
+      - équation
+    - id: problemes-equations
+      intitule: Mettre un problème en équation en vue de sa résolution
+      extrait: Il résout des problèmes s’y ramenant, qui peuvent être internes aux mathématiques ou en lien avec d’autres disciplines.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - problème
+      - mise en équation
+      - équation
+  - id: donnees-fonctions
+    intitule: Organisation et gestion de données, fonctions
+    items:
+    - id: histogrammes
+      intitule: Lire et interpréter des données sous forme de données brutes, de tableau, de diagramme
+      extrait: Il lit, interprète et représente des données sous forme d’histogrammes pour des classes de même amplitude.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - histogramme
+      - classes
+      - statistiques
+      - données
+    - id: effectifs-frequences
+      intitule: Effectifs, fréquences
+      extrait: Il calcule des effectifs et des fréquences.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - effectif
+      - fréquence
+      - tableau
+      - statistiques
+    - id: etendue
+      intitule: 'Indicateur de dispersion : étendue'
+      extrait: Il calcule et interprète l’étendue d’une série présentée sous forme de données brutes, d’un tableau, d’un diagramme en bâtons, d’un diagramme circulaire ou d’un histogramme.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - étendue
+      - dispersion
+      - série statistique
+    - id: probabilites-denombrement
+      intitule: Calculer des probabilités dans des cas simples
+      extrait: À partir de dénombrements, il calcule des probabilités pour des expériences aléatoires simples à une ou deux épreuves.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - probabilité
+      - dénombrement
+      - deux épreuves
+      - arbre
+      - tableau
+    - id: frequence-probabilite
+      intitule: Faire le lien entre fréquence et probabilité
+      extrait: Il fait le lien entre stabilisation des fréquences et probabilités.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - fréquence
+      - probabilité
+      - simulation
+      - stabilisation
+    - id: pourcentage-evolution
+      intitule: Taux d’évolution, coefficient multiplicateur
+      extrait: Il utilise le lien entre pourcentage d’évolution et coefficient multiplicateur.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - pourcentage d’évolution
+      - coefficient multiplicateur
+      - augmentation
+      - baisse
+    - id: proportionnalite-geometrie
+      intitule: Résoudre des problèmes utilisant la proportionnalité (pourcentages, échelles, agrandissement réduction)
+      extrait: Il résout des problèmes en utilisant la proportionnalité dans le cadre de la géométrie.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - proportionnalité
+      - géométrie
+      - Thalès
+      - agrandissement
+    - id: notion-fonction
+      intitule: 'Vocabulaire : variable, fonction, antécédent, image'
+      extrait: Il utilise les notations et le vocabulaire fonctionnels.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - fonction
+      - variable
+      - image
+      - antécédent
+      - notation f(x)
+    - id: modes-representation-fonction
+      intitule: Différents modes de représentation d’une fonction (expression symbolique, tableau de valeurs, représentation graphique, programme de calcul)
+      extrait: Il passe d’un mode de représentation d’une fonction à un autre.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - fonction
+      - tableau de valeurs
+      - courbe
+      - expression
+    - id: image-fonction
+      intitule: Déterminer, à partir d’un mode de représentation, l’image ou un antécédent d’un nombre par une fonction
+      extrait: Il détermine, à partir de tous les modes de représentation, l’image d’un nombre.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - image
+      - fonction
+      - calculer f(x)
+    - id: antecedent-fonction
+      intitule: Déterminer, à partir d’un mode de représentation, l’image ou un antécédent d’un nombre par une fonction
+      extrait: Il détermine un antécédent à partir d‘une représentation graphique ou d’un tableau de valeurs d’une fonction.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - antécédent
+      - fonction
+      - lecture graphique
+    - id: fonction-lineaire
+      intitule: Modéliser une situation de proportionnalité à l’aide d’une fonction linéaire
+      extrait: Il modélise une situation de proportionnalité à l’aide d’une fonction linéaire.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - fonction linéaire
+      - proportionnalité
+      - coefficient
+    - id: fonction-lineaire-affine-graphique
+      intitule: Représenter graphiquement une fonction linéaire, une fonction affine
+      extrait: Il représente graphiquement une fonction linéaire, une fonction affine.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - fonction affine
+      - fonction linéaire
+      - droite
+      - représentation graphique
+    - id: fonction-affine-parametres
+      intitule: Fonction linéaire, fonction affine
+      extrait: Il interprète les paramètres d’une fonction affine suivant l’allure de sa courbe représentative.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - fonction affine
+      - coefficient directeur
+      - ordonnée à l’origine
+      - droite
+    - id: modeliser-phenomene-continu
+      intitule: Modéliser un phénomène continu par une fonction
+      extrait: Il modélise un phénomène continu par une fonction.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - modélisation
+      - fonction
+      - phénomène continu
+  - id: grandeurs-mesures
+    intitule: Grandeurs et mesures
+    items:
+    - id: grandeurs-composees
+      intitule: Notion de grandeur produit et de grandeur quotient
+      extrait: Il mène des calculs sur des grandeurs mesurables, notamment des grandeurs composées, et exprime les résultats dans les unités adaptées.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - grandeur composée
+      - vitesse
+      - unités
+      - grandeur produit
+      - grandeur quotient
+    - id: conversions-grandeurs-composees
+      intitule: Effectuer des conversions d’unités
+      extrait: Il résout des problèmes utilisant les conversions d’unités sur des grandeurs composées.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - conversion
+      - unités
+      - grandeur composée
+    - id: coherence-unites
+      intitule: Vérifier la cohérence des résultats du point de vue des unités
+      extrait: Il vérifie la cohérence des résultats du point de vue des unités pour les calculs de grandeurs simples ou composées.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - unités
+      - cohérence
+      - dimension
+    - id: volume-boule
+      intitule: Volume d’un prisme, d’une pyramide, d’un cylindre, d’un cône, d’une boule
+      extrait: Il calcule le volume d’une boule.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - volume
+      - boule
+      - sphère
+      - formule
+    - id: volume-assemblages-solides
+      intitule: Volume d’un prisme, d’une pyramide, d’un cylindre, d’un cône, d’une boule
+      extrait: Il calcule les volumes d’assemblages de solides étudiés au cours du cycle.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - volume
+      - assemblage de solides
+      - prisme
+      - cylindre
+    - id: grandeurs-geometriques-transformations
+      intitule: Utiliser des transformations pour calculer des grandeurs géométriques
+      extrait: Il calcule des grandeurs géométriques (longueurs, aires et volumes) en utilisant les transformations (symétries, rotations, translations, homothétie).
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - transformation
+      - longueur
+      - aire
+      - volume
+    - id: proportionnalite-configurations
+      intitule: Faire le lien entre la proportionnalité et certaines configurations ou transformations géométriques (agrandissement réduction, triangles semblables, homothéties)
+      extrait: Il résout des problèmes en utilisant la proportionnalité en géométrie dans le cadre de certaines configurations ou transformations (agrandissement, réduction, triangles semblables, homothéties).
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - proportionnalité
+      - triangles semblables
+      - homothétie
+      - agrandissement
+      - réduction
+  - id: espace-geometrie
+    intitule: Espace et géométrie
+    items:
+    - id: reperage-sphere
+      intitule: Latitude, longitude
+      extrait: Il se repère sur une sphère (latitude, longitude).
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - latitude
+      - longitude
+      - sphère
+      - Terre
+    - id: solides-representations
+      intitule: Construire et mettre en relation des représentations de ces solides (vues en perspective cavalière, de face, de dessus, sections planes, patrons, etc.)
+      extrait: Il construit et met en relation différentes représentations des solides étudiés au cours du cycle (représentations en perspective cavalière, vues de face, de dessus, en coupe, patrons) et leurs sections planes.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - solide
+      - patron
+      - perspective cavalière
+      - section plane
+    - id: thales
+      intitule: Le théorème de Thalès et sa réciproque (configurations des triangles emboîtés et du papillon)
+      extrait: le théorème de Thalès et sa réciproque dans la configuration papillon
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - Thalès
+      - papillon
+      - parallèles
+      - réciproque
+      sousItems:
+      - id: thales-direct
+        intitule: Le théorème de Thalès
+        extrait: le théorème de Thalès
+        source:
+          doc: reperes-annuels
+          page: 8
+        motsCles:
+        - Thalès
+        - longueur manquante
+      - id: thales-reciproque
+        intitule: Sa réciproque
+        extrait: et sa réciproque dans la configuration papillon
+        source:
+          doc: reperes-annuels
+          page: 8
+        motsCles:
+        - réciproque de Thalès
+        - droites parallèles
+    - id: triangles-semblables
+      intitule: Triangles semblables (une définition et une propriété caractéristique)
+      extrait: 'les triangles semblables : une définition et une propriété caractéristique'
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - triangles semblables
+      - angles égaux
+      - côtés proportionnels
+    - id: lignes-trigonometriques
+      intitule: 'Lignes trigonométriques dans le triangle rectangle : cosinus, sinus, tangente'
+      extrait: 'les lignes trigonométriques dans le triangle rectangle : cosinus, sinus, tangente'
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - cosinus
+      - sinus
+      - tangente
+      - trigonométrie
+      - SOH CAH TOA
+    - id: rotation
+      intitule: Comprendre l’effet d’une translation, d’une symétrie (axiale et centrale), d’une rotation, d’une homothétie sur une figure
+      extrait: il transforme une figure par rotation
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - rotation
+      - angle
+      - centre
+      - transformation
+    - id: homothetie
+      intitule: Comprendre l’effet d’une translation, d’une symétrie (axiale et centrale), d’une rotation, d’une homothétie sur une figure
+      extrait: il transforme une figure par rotation et par homothétie
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - homothétie
+      - rapport
+      - agrandissement
+      - réduction
+    - id: grandeurs-geometriques
+      intitule: Mobiliser les connaissances des figures, des configurations et des transformations au programme pour déterminer des grandeurs géométriques
+      extrait: Il mobilise les connaissances des figures, des configurations, de la rotation et de l’homothétie pour déterminer des grandeurs géométriques.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - longueur
+      - angle
+      - aire
+      - configuration
+    - id: raisonnement-demonstration
+      intitule: Mener des raisonnements et s’initier à la démonstration en utilisant les propriétés des figures, des configurations et des transformations
+      extrait: Il mène des raisonnements en utilisant des propriétés des figures, des configurations, de la rotation et de l’homothétie.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - démonstration
+      - raisonnement
+      - propriété
+      - rédiger une preuve
+  - id: algorithmique-programmation
+    intitule: Algorithmique et programmation
+    items:
+    - id: algorithme-programme
+      intitule: Notions d’algorithme et de programme
+      extrait: Il réalise des activités d’algorithmique débranchée.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - algorithme
+      - programme
+      - algorithmique débranchée
+      - Scratch
+    - id: variable-informatique
+      intitule: Notion de variable informatique
+      extrait: Il intègre une variable dans un programme de déplacement, de construction géométrique ou de calcul.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - variable
+      - programme
+      - Scratch
+    - id: evenement-declenchement
+      intitule: Déclenchement d’une action par un événement
+      extrait: Il gère le déclenchement d'un script en réponse à un événement.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - événement
+      - script
+      - Scratch
+    - id: boucles-conditions
+      intitule: Séquences d’instructions, boucles, instructions conditionnelles
+      extrait: Il écrit une séquence d’instructions (condition « si … alors » et boucle « répéter … fois »).
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - boucle
+      - condition
+      - si alors
+      - répéter
+      - instructions
+    - id: ecrire-programme
+      intitule: Écrire, mettre au point (tester, corriger) et exécuter un programme en réponse à un problème donné
+      extrait: Il écrit un script de déplacement ou de construction géométrique utilisant des instructions conditionnelles et/ou la boucle « Répéter … fois ».
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - programme
+      - script
+      - tester
+      - corriger
+      - construction géométrique
+    - id: sous-problemes-blocs
+      intitule: Décomposer un problème en sous-problèmes
+      extrait: Il décompose un problème en sous-problèmes et traduit un sous-problème en créant un « bloc-personnalisé ».
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - sous-problème
+      - bloc personnalisé
+      - décomposer
