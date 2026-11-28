@@ -5,13 +5,13 @@ import Breadcrumb from '../../components/navigation/Breadcrumb.astro';
 
 <Base title="Mes favoris" description="Les fiches que vous avez épinglées, enregistrées uniquement sur cet appareil." noindex>
   <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Favoris' }]} />
-  <h1 class="page-title">Mes favoris</h1>
+  <h1>Mes favoris</h1>
   <p class="lede">Épinglez quelques fiches avant une séance. Elles sont enregistrées uniquement sur cet appareil.</p>
 
-  <p data-empty="favoris" class="notice">
+  <p data-empty="favoris" class="encart">
     Aucun favori pour l’instant. Ouvrez une fiche et utilisez « Ajouter aux favoris ».
   </p>
   <ul class="fiche-list" data-list="favoris"></ul>
 
-  <noscript><p class="notice">Cette page a besoin de JavaScript pour afficher vos favoris.</p></noscript>
+  <noscript><p class="encart">Cette page a besoin de JavaScript pour afficher vos favoris.</p></noscript>
 </Base>

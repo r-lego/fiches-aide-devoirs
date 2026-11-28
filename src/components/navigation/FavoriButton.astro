@@ -1,8 +1,9 @@
 ---
 // Bouton « favori » : l'état est géré par client.ts (localStorage), à partir de [data-fiche-meta].
+import Bouton from '../ui/Bouton.astro';
 ---
 
-<button type="button" class="btn" data-fav-toggle aria-pressed="false">
+<Bouton data-fav-toggle pressed={false}>
   <span aria-hidden="true" data-fav-star>☆</span>
   <span data-fav-label>Ajouter aux favoris</span>
-</button>
+</Bouton>

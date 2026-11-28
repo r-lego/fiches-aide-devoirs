@@ -5,22 +5,12 @@ import Breadcrumb from '../../components/navigation/Breadcrumb.astro';
 
 <Base title="Recherche" description="Rechercher une fiche par mot-clé, avec filtres par niveau et par matière." noindex>
   <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'Recherche' }]} />
-  <h1 class="page-title">Rechercher une fiche</h1>
+  <h1>Rechercher une fiche</h1>
   <div id="recherche"></div>
-  <p id="recherche-indispo" hidden class="notice">
+  <p id="recherche-indispo" hidden class="encart">
     La recherche n’est disponible qu’après un build complet (<code>pnpm build</code> puis <code>pnpm preview</code>).
   </p>
-  <noscript><p class="notice">La recherche a besoin de JavaScript.</p></noscript>
-
-  <style is:global>
-    #recherche {
-      --pagefind-ui-primary: var(--nav-accent);
-      --pagefind-ui-text: var(--nav-text);
-      --pagefind-ui-background: var(--nav-bg);
-      --pagefind-ui-border: var(--nav-border);
-      --pagefind-ui-tag: var(--nav-surface);
-    }
-  </style>
+  <noscript><p class="encart">La recherche a besoin de JavaScript.</p></noscript>
 
   <!-- L'UI Pagefind est générée au build (dist/pagefind/) : on la charge dynamiquement. -->
   <script is:inline>

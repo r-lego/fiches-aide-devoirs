@@ -5,6 +5,10 @@
  */
 import Base from '../../layouts/Base.astro';
 import Breadcrumb from './Breadcrumb.astro';
+import Badge from '../ui/Badge.astro';
+import PastilleMatiere from '../ui/PastilleMatiere.astro';
+import Icone from '../ui/Icone.astro';
+import type { MatiereId } from '../../schemas';
 import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../lib/data';
 import { anneeCourante, programmeEnVigueur } from '../../lib/programmes';
 import { anneesAGenerer, resoudreNiveauMatiere } from '../../lib/referentiel';
@@ -40,13 +44,21 @@ const description = programme
 ---
 
 <Base title={`${titre} (${annee})`} description={description} noindex={annee !== courante}>
+  <div class="niveau-page" data-matiere={matiere.id}>
   <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: titre }]} />
-  <h1 class="page-title">{niveau} · {matiere.nom}</h1>
+  <header class="page-titre" data-matiere={matiere.id}>
+    <div class="meta-ligne">
+      <PastilleMatiere matiere={matiere.id as MatiereId} nom={matiere.nom} icone={matiere.icone} />
+      <Badge variant="niveau">{niveau}</Badge>
+    </div>
+    <h1>{niveau} · {matiere.nom}</h1>
+  </header>
 
   {
     programme ? (
-      <div class="programme-banner" style={`--badge-color: ${matiere.couleur}`}>
+      <div class="programme-banner">
         <p>
+          <Badge variant="officiel">Officiel</Badge>{' '}
           <strong>
             Programme en vigueur en {niveau} pour {annee} : {programme.intitule} ({programme.source.bo})
           </strong>
@@ -61,7 +73,7 @@ const description = programme
             {annee}, en {matiere.nom} :
           </p>
           <table>
-            <caption class="visually-hidden" style="position:absolute;left:-9999px">Programme par niveau</caption>
+            <caption class="sr-only">Programme par niveau</caption>
             <tbody>
               {transition.map((t) => (
                 <tr>
@@ -73,13 +85,13 @@ const description = programme
           </table>
           <p>
             <a href={programme.source.annexes?.[matiereId] ?? programme.source.url} rel="noopener">
-              Texte officiel
+              Texte officiel <Icone nom="lien" taille={14} />
             </a>
           </p>
         </details>
       </div>
     ) : (
-      <div class="notice">
+      <div class="encart">
         <p>Aucun programme enregistré pour {niveau} en {matiere.nom} pour l’année {annee}.</p>
       </div>
     )
@@ -87,7 +99,7 @@ const description = programme
 
   {
     annee !== courante && (
-      <p class="notice">
+      <p class="encart">
         Vous consultez une autre année scolaire que l’année en cours ({courante}). <a href={`/${niveau}/${matiereId}/`}>Revenir à l’année en cours</a>.
       </p>
     )
@@ -95,14 +107,16 @@ const description = programme
 
   {
     programme && vue.domaines === null && (
-      <p class="notice">
+      <p class="encart">
         Programme en cours de transcription : les notions de {niveau} en {matiere.nom} seront bientôt disponibles ici.
       </p>
     )
   }
 
   {
-    vue.domaines?.map((d, i) => (
+    vue.domaines && (
+    <div class="domaines">
+    {vue.domaines.map((d, i) => (
       <details class="domaine" open={i === 0}>
         <summary>
           {d.intitule}
@@ -111,17 +125,14 @@ const description = programme
         <ul class="items">
           {d.items.map(({ item, fiches: fs }) => (
             <li>
-              {item.intitule}
+              <span class="item-intitule">{item.intitule}</span>
               {fs.length > 0 ? (
                 <span class="item-fiches">
-                  {fs.map((f, k) => (
-                    <>
-                      {k > 0 && ' · '}
-                      <a href={`/fiches/${f.id}/`}>
-                        <span aria-hidden="true">✓ </span>
-                        {f.titre}
-                      </a>
-                    </>
+                  {fs.map((f) => (
+                    <a class="fiche-lien" href={`/fiches/${f.id}/`}>
+                      <Icone nom="exemple" taille={16} />
+                      {f.titre}
+                    </a>
                   ))}
                 </span>
               ) : (
@@ -131,7 +142,9 @@ const description = programme
           ))}
         </ul>
       </details>
-    ))
+    ))}
+    </div>
+    )
   }
 
   {
@@ -148,4 +161,5 @@ const description = programme
       </details>
     )
   }
+  </div>
 </Base>

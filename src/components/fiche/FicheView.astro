@@ -5,6 +5,7 @@
  * erreurs, expliquer, questions, vocabulaire, avant/après, pour aller plus loin.
  * Pose data-matiere sur la racine (couleur de matière) et inclut les variables de matières.
  * Nécessite src/styles/global.css chargé par le layout.
+ * Slot nommé `actions` : boutons placés dans l'en-tête (favori, signaler une erreur…).
  */
 import type { Fiche, FicheResume, Item, ProgrammeMeta } from '../../schemas';
 import { loadMatieres } from '../../lib/data';
@@ -65,11 +66,12 @@ const sommaire = [
     </div>
     <h1><Md src={fiche.titre} inline /></h1>
     <p class="fiche-statut"><Badge variant="statut" statut={fiche.meta.statut} /></p>
+    <slot name="actions" />
   </header>
 
   <EnBref texte={fiche.enBref} matiere={fiche.matiere} />
 
-  <nav class="fiche-sommaire" aria-label="Sommaire de la fiche">
+  <nav class="fiche-sommaire" aria-label="Sommaire de la fiche" data-pagefind-ignore>
     <p class="sommaire-titre">Dans cette fiche</p>
     <ul>
       {sommaire.map((s) => <li><a href={`#${s.id}`}>{s.label}</a></li>)}
