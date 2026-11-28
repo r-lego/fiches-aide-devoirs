@@ -4,3 +4,8 @@ dist/
 sources/*.pdf
 .DS_Store
 .env*
+!.env.example
+*.log
+coverage/
+.vercel/
+.pagefind/
