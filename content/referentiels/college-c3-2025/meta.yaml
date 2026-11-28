@@ -5,10 +5,11 @@ matieres: [maths, francais]
 source:
   texte: Arrêté du 10 avril 2025
   bo: BO n°16 du 17 avril 2025
-  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  url: https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A
   annexes:
-    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
-    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    maths: https://www.education.gouv.fr/sites/default/files/programme-de-math-matiques-pour-le-cycle-3-439827.pdf
+    francais: https://www.education.gouv.fr/sites/default/files/programme-de-fran-ais-pour-le-cycle-3-439824.pdf
 applications:
   # Seule la 6e est transcrite (CM1/CM2 hors périmètre).
-  - { niveau: 6e, debut: 2025-09-01 } # À VÉRIFIER (WP2)
+  # Article 3 de l'arrêté : applicable à la rentrée 2025 pour le CM1 et la 6e (CM2 : rentrée 2026).
+  - { niveau: 6e, debut: 2025-09-01 }
