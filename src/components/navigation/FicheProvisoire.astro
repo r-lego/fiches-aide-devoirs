@@ -1,0 +1,118 @@
+---
+/**
+ * PROVISOIRE : affichage minimal (texte brut) d'une fiche, avec la MÊME signature de props que
+ * `src/components/fiche/FicheView.astro` (IMPLEMENTATION.md §3.7). À remplacer par FicheView :
+ * il suffit de changer l'import dans `src/pages/fiches/[matiere]/[slug].astro`.
+ * Ne rend PAS le titre (<h1>) ni les badges : c'est la page qui les affiche.
+ */
+import type { Fiche, FicheResume } from '../../schemas/fiche';
+import type { Item, ProgrammeMeta } from '../../schemas/referentiel';
+
+interface Props {
+  fiche: Fiche;
+  items: Item[];
+  programme: ProgrammeMeta;
+  prerequis: FicheResume[];
+  suites: FicheResume[];
+}
+const { fiche, items, programme, prerequis, suites } = Astro.props;
+const lien = (f: FicheResume) => `/fiches/${f.id}/`;
+---
+
+<div class="fiche-provisoire">
+  <section class="en-bref" aria-labelledby="h-enbref">
+    <h2 id="h-enbref">En 30 secondes</h2>
+    <p>{fiche.enBref}</p>
+  </section>
+
+  <section aria-labelledby="h-programme">
+    <h2 id="h-programme">Ce que dit le programme ({programme.intitule})</h2>
+    <ul>{fiche.programme.attendus.map((a) => <li>{a}</li>)}</ul>
+    {items.length > 0 && <p><small>Items : {items.map((i) => i.intitule).join(' ; ')}</small></p>}
+    {fiche.programme.horsProgramme.length > 0 && (
+      <p><small>Hors programme : {fiche.programme.horsProgramme.join(' ; ')}</small></p>
+    )}
+  </section>
+
+  <section aria-labelledby="h-comprendre">
+    <h2 id="h-comprendre">Comprendre</h2>
+    <p style="white-space: pre-line">{fiche.comprendre}</p>
+  </section>
+
+  {fiche.methode && (
+    <section aria-labelledby="h-methode">
+      <h2 id="h-methode">Méthode</h2>
+      <ol>{fiche.methode.etapes.map((e) => <li>{e}</li>)}</ol>
+      {fiche.methode.redaction && <p>{fiche.methode.redaction}</p>}
+    </section>
+  )}
+
+  <section aria-labelledby="h-exemples">
+    <h2 id="h-exemples">Exemples</h2>
+    <ul>
+      {fiche.exemples.map((e) => (
+        <li>{e.enonce} → {e.solution}{e.commentaire ? ` (${e.commentaire})` : ''}</li>
+      ))}
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-contre">
+    <h2 id="h-contre">Contre-exemples</h2>
+    <ul>{fiche.contreExemples.map((c) => <li>{c.enonce} : {c.pourquoiFaux}</li>)}</ul>
+  </section>
+
+  <section aria-labelledby="h-erreurs">
+    <h2 id="h-erreurs">Erreurs fréquentes</h2>
+    <ul>
+      {fiche.erreursFrequentes.map((e) => <li>{e.erreur} (cause : {e.cause}). Pour aider : {e.commentAider}</li>)}
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-expliquer">
+    <h2 id="h-expliquer">Comment l'expliquer</h2>
+    <ul>{fiche.expliquer.map((p) => <li>{p}</li>)}</ul>
+  </section>
+
+  <section aria-labelledby="h-questions">
+    <h2 id="h-questions">Questions à poser</h2>
+    <ul>
+      {fiche.questions.map((q) => (
+        <li>
+          {q.question}
+          <details><summary>Réponse attendue</summary>{q.reponseAttendue}</details>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {fiche.vocabulaire && fiche.vocabulaire.length > 0 && (
+    <section aria-labelledby="h-vocab">
+      <h2 id="h-vocab">Vocabulaire</h2>
+      <dl>{fiche.vocabulaire.map((v) => (<><dt>{v.terme}</dt><dd>{v.definition}</dd></>))}</dl>
+    </section>
+  )}
+
+  {(prerequis.length > 0 || suites.length > 0) && (
+    <section class="fiche-liens" aria-label="Avant et après">
+      {prerequis.length > 0 && (
+        <div>
+          <h2>À savoir avant</h2>
+          <ul>{prerequis.map((f) => <li><a href={lien(f)}>{f.titre}</a></li>)}</ul>
+        </div>
+      )}
+      {suites.length > 0 && (
+        <div>
+          <h2>Pour aller plus loin ensuite</h2>
+          <ul>{suites.map((f) => <li><a href={lien(f)}>{f.titre}</a></li>)}</ul>
+        </div>
+      )}
+    </section>
+  )}
+
+  {fiche.pourAllerPlusLoin && (
+    <section aria-labelledby="h-plus">
+      <h2 id="h-plus">Pour aller plus loin</h2>
+      <p>{fiche.pourAllerPlusLoin}</p>
+    </section>
+  )}
+</div>

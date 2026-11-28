@@ -1,0 +1,20 @@
+---
+import NiveauMatiere from '../../../../components/navigation/NiveauMatiere.astro';
+import { loadMatieres, loadProgrammes } from '../../../../lib/data';
+import { anneeCourante } from '../../../../lib/programmes';
+import { anneesAGenerer } from '../../../../lib/referentiel';
+import { NIVEAUX, type AnneeScolaire } from '../../../../schemas/common';
+
+// Années : fenêtre anneesDisponibles() + années « orphelines » (voir anneesAGenerer). L'année
+// courante est déjà servie par /[niveau]/[matiere]/ : on ne la duplique pas ici.
+export async function getStaticPaths() {
+  const matieres = (await loadMatieres()).filter((m) => m.active);
+  const annees = anneesAGenerer(await loadProgrammes()).filter((a) => a !== anneeCourante());
+  return annees.flatMap((annee) =>
+    NIVEAUX.flatMap((niveau) => matieres.map((m) => ({ params: { annee, niveau, matiere: m.id } }))),
+  );
+}
+const { annee, niveau, matiere } = Astro.params;
+---
+
+<NiveauMatiere niveau={niveau as (typeof NIVEAUX)[number]} matiereId={matiere!} annee={annee as AnneeScolaire} />

@@ -1,0 +1,399 @@
+/*
+ * Styles MINIMAUX de la navigation et des pages (WP4). Ils s'appuient sur les variables du design
+ * system (--color-*, --space-*, …) quand elles existent, avec des valeurs de repli sinon.
+ * Tous les jetons locaux sont préfixés --nav- ; :where() garde une spécificité nulle pour que le
+ * design system puisse tout surcharger.
+ */
+:where(:root) {
+  --nav-bg: var(--color-bg, #ffffff);
+  --nav-surface: var(--color-surface, #f4f5f7);
+  --nav-text: var(--color-text, #1a1a1a);
+  --nav-muted: var(--color-text-muted, #565b63);
+  --nav-border: var(--color-border, #d5d8dd);
+  --nav-accent: var(--color-accent, #1f5fbf);
+  --nav-focus: var(--color-focus, #b35c00);
+  --nav-radius: var(--radius, 0.5rem);
+  --nav-maxw: 46rem;
+}
+:where(:root[data-theme='dark']) {
+  --nav-bg: var(--color-bg, #14171c);
+  --nav-surface: var(--color-surface, #1e232b);
+  --nav-text: var(--color-text, #eceef1);
+  --nav-muted: var(--color-text-muted, #a9b0ba);
+  --nav-border: var(--color-border, #353c47);
+  --nav-accent: var(--color-accent, #8db8ff);
+  --nav-focus: var(--color-focus, #ffb866);
+}
+:where(:root[data-text-size='large']) {
+  font-size: 125%;
+}
+:where(:root) {
+  color-scheme: light;
+}
+:where(:root[data-theme='dark']) {
+  color-scheme: dark;
+}
+
+:where(body) {
+  margin: 0;
+  background: var(--nav-bg);
+  color: var(--nav-text);
+  font-family: var(--font-body, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+:where(a) {
+  color: var(--nav-accent);
+}
+:where(:focus-visible) {
+  outline: 3px solid var(--nav-focus);
+  outline-offset: 2px;
+}
+:where(button, input) {
+  font: inherit;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  background: var(--nav-bg);
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--nav-accent);
+  border-radius: var(--nav-radius);
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--nav-maxw);
+  margin-inline: auto;
+  padding-inline: 1rem;
+  box-sizing: border-box;
+}
+main.wrap {
+  flex: 1;
+  padding-block: 1.25rem 3rem;
+}
+
+/* En-tête */
+.site-header {
+  border-bottom: 1px solid var(--nav-border);
+  background: var(--nav-bg);
+}
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding-block: 0.6rem;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  color: var(--nav-text);
+  margin-right: auto;
+}
+.header-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.search-form {
+  display: flex;
+  gap: 0.25rem;
+}
+.search-form input[type='search'] {
+  width: 9rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--nav-border);
+  border-radius: var(--nav-radius);
+  background: var(--nav-bg);
+  color: var(--nav-text);
+}
+.tool-btn,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--nav-border);
+  border-radius: var(--nav-radius);
+  background: var(--nav-surface);
+  color: var(--nav-text);
+  text-decoration: none;
+  cursor: pointer;
+  min-height: 2.25rem;
+  box-sizing: border-box;
+}
+.tool-btn[aria-pressed='true'],
+.btn[aria-pressed='true'] {
+  border-color: var(--nav-accent);
+  background: var(--nav-bg);
+}
+
+/* Pied de page */
+.site-footer {
+  border-top: 1px solid var(--nav-border);
+  color: var(--nav-muted);
+  font-size: 0.9rem;
+  padding-block: 1.25rem;
+}
+.site-footer ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+.site-footer p {
+  margin: 0;
+}
+
+/* Fil d'Ariane */
+.breadcrumb ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  font-size: 0.9rem;
+  color: var(--nav-muted);
+}
+.breadcrumb li + li::before {
+  content: '›';
+  margin-right: 0.25rem;
+}
+
+/* Titres de page */
+.page-title {
+  margin: 0 0 0.25rem;
+  line-height: 1.25;
+}
+.lede {
+  color: var(--nav-muted);
+  margin-top: 0;
+}
+
+/* Badges */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+.badge {
+  display: inline-block;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--badge-color, var(--nav-border));
+  color: var(--nav-text);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.badge-matiere {
+  border-color: var(--badge-color, var(--nav-accent));
+  border-width: 2px;
+}
+
+/* Accueil */
+.niveaux-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+.niveau-card {
+  border: 1px solid var(--nav-border);
+  border-radius: var(--nav-radius);
+  background: var(--nav-surface);
+  padding: 0.75rem 1rem;
+}
+.niveau-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.4rem;
+}
+.niveau-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.niveau-card a {
+  display: block;
+  padding: 0.4rem 0.6rem;
+  border-left: 5px solid var(--badge-color, var(--nav-accent));
+  background: var(--nav-bg);
+  border-radius: 0.25rem;
+  text-decoration: none;
+}
+.is-soon {
+  color: var(--nav-muted);
+  font-style: italic;
+}
+
+/* Page niveau + matière */
+.programme-banner {
+  border: 1px solid var(--nav-border);
+  border-left: 5px solid var(--badge-color, var(--nav-accent));
+  background: var(--nav-surface);
+  border-radius: var(--nav-radius);
+  padding: 0.75rem 1rem;
+  margin-block: 1rem;
+}
+.programme-banner p {
+  margin: 0;
+}
+.programme-banner details {
+  margin-top: 0.5rem;
+}
+.programme-banner summary {
+  cursor: pointer;
+  color: var(--nav-accent);
+}
+.programme-banner table {
+  border-collapse: collapse;
+  margin-block: 0.5rem;
+  font-size: 0.9rem;
+}
+.programme-banner th,
+.programme-banner td {
+  text-align: left;
+  padding: 0.2rem 0.75rem 0.2rem 0;
+}
+.annee-select {
+  font-size: 0.9rem;
+  margin-block: 0.5rem 1rem;
+}
+.annee-select summary {
+  cursor: pointer;
+  color: var(--nav-muted);
+}
+.annee-select ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+}
+.domaine {
+  border: 1px solid var(--nav-border);
+  border-radius: var(--nav-radius);
+  margin-block: 0.6rem;
+}
+.domaine > summary {
+  cursor: pointer;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+}
+.domaine > summary small {
+  display: block;
+  font-weight: 400;
+  color: var(--nav-muted);
+}
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0 1rem 0.75rem;
+}
+.items li {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--nav-border);
+}
+.items .item-fiches {
+  display: block;
+  margin-top: 0.2rem;
+}
+.items .en-preparation {
+  color: var(--nav-muted);
+  font-style: italic;
+  opacity: 0.85;
+}
+.notice {
+  border: 1px dashed var(--nav-border);
+  border-radius: var(--nav-radius);
+  padding: 1rem;
+  background: var(--nav-surface);
+}
+
+/* Page fiche */
+.fiche-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+.fiche-provisoire section {
+  margin-block: 1.25rem;
+}
+.fiche-provisoire h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+.fiche-provisoire .en-bref {
+  background: var(--nav-surface);
+  border-left: 5px solid var(--badge-color, var(--nav-accent));
+  padding: 0.75rem 1rem;
+  border-radius: var(--nav-radius);
+}
+.fiche-liens {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1.5rem;
+}
+@media (min-width: 40rem) {
+  .fiche-liens {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.fiche-liens h2 {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+.fiche-liens ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+/* Liste de fiches (favoris, recents) */
+.fiche-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.fiche-list li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--nav-border);
+  border-radius: var(--nav-radius);
+  padding: 0.5rem 0.75rem;
+}
+.fiche-list small {
+  color: var(--nav-muted);
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .fiche-actions,
+  .breadcrumb {
+    display: none !important;
+  }
+}

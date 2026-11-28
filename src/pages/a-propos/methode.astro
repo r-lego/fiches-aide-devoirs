@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/navigation/Breadcrumb.astro';
+---
+
+<Base title="Méthode" description="Comment les fiches sont rédigées, vérifiées et relues.">
+  <Breadcrumb
+    items={[{ label: 'Accueil', href: '/' }, { label: 'À propos', href: '/a-propos/' }, { label: 'Méthode' }]}
+  />
+  <h1 class="page-title">Méthode</h1>
+  <!-- TEXTE PROVISOIRE : le lot « mise en ligne » (WP10) le finalise (méthode IA, licence, relecture). -->
+  <p>
+    Les fiches sont rédigées avec l’aide d’outils d’intelligence artificielle, à partir du référentiel officiel
+    transcrit mot pour mot, puis contrôlées automatiquement et relues. Une fiche porte un statut : générée, à revoir ou
+    relue par un humain.
+  </p>
+  <p>Aucune donnée personnelle n’est collectée : favoris et préférences restent sur votre appareil.</p>
+</Base>

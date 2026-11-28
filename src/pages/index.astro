@@ -1,54 +1,67 @@
 ---
-// Page PROVISOIRE (WP1) : prouve que collections, schémas et programmes.ts sont branchés. Remplacée par WP4.
-import { anneeCourante } from '../lib/programmes';
-import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../lib/data';
+import Base from '../layouts/Base.astro';
+import { loadMatieres, loadProgrammes } from '../lib/data';
+import { anneeCourante, programmeEnVigueur } from '../lib/programmes';
+import { anneesAGenerer } from '../lib/referentiel';
+import { NIVEAUX } from '../schemas/common';
 
-const [matieres, programmes, fiches, referentiels] = await Promise.all([
-  loadMatieres(),
-  loadProgrammes(),
-  loadFiches(),
-  loadReferentiels(),
-]);
-const annee = anneeCourante();
+const [matieres, programmes] = await Promise.all([loadMatieres(), loadProgrammes()]);
+const courante = anneeCourante();
+const autresAnnees = anneesAGenerer(programmes).filter((a) => a !== courante);
+// Années hors fenêtre habituelle (programmes de test, par ex.) : listées ici pour rester accessibles.
+const anneesHorsFenetre = autresAnnees.filter((a) => Number(a.slice(0, 4)) < Number(courante.slice(0, 4)) - 1);
 ---
 
-<html lang="fr">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Fiches Repères (provisoire)</title>
-  </head>
-  <body>
-    <h1>Fiches Repères</h1>
-    <p>Page provisoire (WP1). Année scolaire du build : {annee}.</p>
+<Base>
+  <h1 class="page-title">Fiches Repères</h1>
+  <p class="lede">
+    Des fiches courtes pour aider un collégien à ses devoirs, rattachées aux programmes officiels. Année scolaire : {courante}.
+  </p>
 
-    <h2>Matières</h2>
-    <ul>
-      {matieres.map((m) => <li>{m.nom}{m.active ? '' : ' (bientôt)'}</li>)}
-    </ul>
-
-    <h2>Programmes</h2>
-    <ul>
-      {programmes.map((p) => (
-        <li>
-          <strong>{p.id}</strong> — {p.intitule} ({p.statut}) — matières : {p.matieres.join(', ')}
+  <h2>Quel niveau ?</h2>
+  <ul class="niveaux-grid">
+    {
+      NIVEAUX.map((niveau) => (
+        <li class="niveau-card">
+          <h3>{niveau}</h3>
           <ul>
-            {p.applications.map((a) => (
-              <li>{a.niveau} : du {a.debut}{a.fin ? ` au ${a.fin}` : ' (sans fin)'}</li>
+            {matieres.map((m) => (
+              <li>
+                {m.active ? (
+                  <a href={`/${niveau}/${m.id}/`} style={`--badge-color: ${m.couleur}`}>{m.nom}</a>
+                ) : (
+                  <span class="is-soon">{m.nom} (bientôt)</span>
+                )}
+              </li>
             ))}
           </ul>
         </li>
-      ))}
-    </ul>
+      ))
+    }
+  </ul>
+  <p class="is-soon">Lycée : bientôt.</p>
 
-    <h2>Référentiels chargés</h2>
-    {referentiels.length === 0 ? <p>Aucun référentiel.</p> : (
-      <ul>{referentiels.map((r) => <li>{r.programme} / {r.matiere}</li>)}</ul>
-    )}
+  <section data-section="recents" hidden aria-labelledby="h-recents">
+    <h2 id="h-recents">Récemment consultées</h2>
+    <ul class="fiche-list" data-list="recents"></ul>
+  </section>
 
-    <h2>Fiches</h2>
-    {fiches.length === 0 ? <p>Aucune fiche.</p> : (
-      <ul>{fiches.map((f) => <li>{f.id} — {f.titre} ({f.meta.statut})</li>)}</ul>
-    )}
-  </body>
-</html>
+  {
+    anneesHorsFenetre.length > 0 && (
+      <section aria-labelledby="h-autres">
+        <h2 id="h-autres">Autres années (programmes hors période courante)</h2>
+        <ul>
+          {anneesHorsFenetre.flatMap((a) =>
+            NIVEAUX.flatMap((n) =>
+              matieres.filter((m) => m.active && programmeEnVigueur(n, m.id, a, programmes)).map((m) => (
+                <li><a href={`/${a}/${n}/${m.id}/`}>{a} · {n} · {m.nom}</a></li>
+              )),
+            ),
+          )}
+        </ul>
+      </section>
+    )
+  }
+
+  <p><a href="/recherche/">Rechercher une fiche</a></p>
+</Base>

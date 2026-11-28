@@ -8,8 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "dev:fixtures": "FIXTURES=1 astro dev",
-    "build": "astro build",
-    "build:fixtures": "FIXTURES=1 astro build",
+    "build": "astro build && pagefind --site dist",
+    "build:fixtures": "FIXTURES=1 astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
@@ -19,7 +19,9 @@
     "content:diff": "tsx scripts/diff-referentiels.ts"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.4.13",
+    "pagefind": "^1.6.0",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
