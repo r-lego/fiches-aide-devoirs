@@ -1,0 +1,1899 @@
+programme: college-c4-2026
+matiere: maths
+niveaux:
+  - niveau: 5e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres et calculs"
+        items:
+          - id: operations-automatismes
+            intitule: "Automatismes"
+            extrait: "Mobiliser les critères de divisibilité par 2, 5 et 10 vus en CM1 et CM2. …"
+            source: { doc: annexe, page: 7 }
+            motsCles: ["automatismes", "opérations", "entraînement"]
+            sousItems:
+              - id: operations-automatisme-01
+                intitule: "Mobiliser les critères de divisibilité par 2, 5 et 10 vus en CM1 et CM2."
+                extrait: "Mobiliser les critères de divisibilité par 2, 5 et 10 vus en CM1 et CM2."
+                source: { doc: annexe, page: 7 }
+              - id: operations-automatisme-02
+                intitule: "Déterminer le quotient et le reste dans une division euclidienne, par exemple, savoir que 17 = 3 × 5 + 2."
+                extrait: "Déterminer le quotient et le reste dans une division euclidienne, par exemple, savoir que 17 = 3 × 5 + 2."
+                source: { doc: annexe, page: 7 }
+              - id: operations-automatisme-03
+                intitule: "Utiliser les tables de multiplication pour factoriser des nombres entiers décomposables en produit de deux nombres différents de 1, par exemple, 21 = 3 × 7."
+                extrait: "Utiliser les tables de multiplication pour factoriser des nombres entiers décomposables en produit de deux nombres différents de 1, par exemple, 21 = 3 × 7."
+                source: { doc: annexe, page: 7 }
+              - id: operations-automatisme-04
+                intitule: "Savoir calculer des produits en lien avec les tables : 0,6 × 7 ; 40 × 0,03."
+                extrait: "Savoir calculer des produits en lien avec les tables : 0,6 × 7 ; 40 × 0,03."
+                source: { doc: annexe, page: 7 }
+              - id: operations-automatisme-05
+                intitule: "Multiplier et diviser par 10, 100, 1 000."
+                extrait: "Multiplier et diviser par 10, 100, 1 000."
+                source: { doc: annexe, page: 7 }
+              - id: operations-automatisme-06
+                intitule: "Additionner et soustraire des décimaux, par exemple, 2,7 + 1,4 ; 3,4 – 0,8."
+                extrait: "Additionner et soustraire des décimaux, par exemple, 2,7 + 1,4 ; 3,4 – 0,8."
+                source: { doc: annexe, page: 7 }
+          - id: operations-problemes
+            intitule: "Additionner, soustraire, multiplier et diviser pour résoudre des problèmes et contrôler la vraisemblance de son résultat."
+            extrait: "Additionner, soustraire, multiplier et diviser pour résoudre des problèmes et contrôler la vraisemblance de son résultat."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["opérations", "problème", "vraisemblance", "ordre de grandeur"]
+          - id: sens-operations
+            intitule: "Connaitre le sens et les situations d’emploi de ces opérations."
+            extrait: "Connaitre le sens et les situations d’emploi de ces opérations."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["sens des opérations", "addition", "soustraction", "multiplication", "division"]
+          - id: division-par-decimal
+            intitule: "Diviser par un nombre décimal."
+            extrait: "Diviser par un nombre décimal."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["division", "nombre décimal", "diviser par 0,1"]
+          - id: enchainer-operations
+            intitule: "Enchainer des opérations."
+            extrait: "Enchainer des opérations."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["enchaînement d'opérations", "calcul", "ordre des calculs"]
+          - id: traduire-expression
+            intitule: "Traduire un problème, une succession donnée d’opérations, un programme de calcul, en une seule expression, en faisant appel ou non à des parenthèses."
+            extrait: "Traduire un problème, une succession donnée d’opérations, un programme de calcul, en une seule expression, en faisant appel ou non à des parenthèses."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["expression", "parenthèses", "programme de calcul"]
+          - id: vocabulaire-calcul
+            intitule: "Nommer un calcul, distinguer sommes et produits, termes et facteurs."
+            extrait: "Nommer un calcul, distinguer sommes et produits, termes et facteurs."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["somme", "produit", "terme", "facteur"]
+          - id: priorites-operatoires
+            intitule: "Connaitre et utiliser les priorités opératoires."
+            extrait: "Connaitre et utiliser les priorités opératoires."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["priorités opératoires", "parenthèses", "multiplication avant addition"]
+          - id: distributivite-simple
+            intitule: "Connaitre et utiliser la distributivité simple sur des exemples numériques."
+            extrait: "Connaitre et utiliser la distributivité simple sur des exemples numériques."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["distributivité", "développer", "calcul mental"]
+          - id: multiples-diviseurs
+            intitule: "Utiliser les notions de multiples et diviseurs."
+            extrait: "Utiliser les notions de multiples et diviseurs."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["multiple", "diviseur", "divisibilité"]
+          - id: criteres-divisibilite-3-9
+            intitule: "Connaitre les critères de divisibilité par 3 et par 9."
+            extrait: "Connaitre les critères de divisibilité par 3 et par 9."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["divisibilité", "critère", "multiple de 3", "multiple de 9"]
+          - id: algorithme-calcul-numerique
+            intitule: "Mobiliser un algorithme dans le cadre du calcul numérique."
+            extrait: "Mobiliser un algorithme dans le cadre du calcul numérique."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["algorithme", "calcul numérique", "programme"]
+          - id: nombres-relatifs-automatismes
+            intitule: "Automatismes"
+            extrait: "Additionner, soustraire, multiplier des nombres décimaux à une ou deux décimales. …"
+            source: { doc: annexe, page: 7 }
+            motsCles: ["automatismes", "nombres relatifs", "entraînement"]
+            sousItems:
+              - id: nombres-relatifs-automatisme-01
+                intitule: "Additionner, soustraire, multiplier des nombres décimaux à une ou deux décimales."
+                extrait: "Additionner, soustraire, multiplier des nombres décimaux à une ou deux décimales."
+                source: { doc: annexe, page: 7 }
+              - id: nombres-relatifs-automatisme-02
+                intitule: "Savoir que pour compléter une addition à trou, on utilise une soustraction : 2 + ... = 7 se complète en calculant 7 – 2."
+                extrait: "Savoir que pour compléter une addition à trou, on utilise une soustraction : 2 + ... = 7 se complète en calculant 7 – 2."
+                source: { doc: annexe, page: 7 }
+          - id: nombres-relatifs-definition
+            intitule: "Définir les nombres relatifs."
+            extrait: "Définir les nombres relatifs."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["nombre relatif", "nombre négatif", "nombre positif"]
+          - id: oppose-valeur-absolue
+            intitule: "Définir l’opposé et la valeur absolue d’un nombre."
+            extrait: "Définir l’opposé et la valeur absolue d’un nombre."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["opposé", "valeur absolue", "distance à zéro"]
+          - id: positif-negatif
+            intitule: "Définir la notion de nombre positif, strictement positif, négatif, strictement négatif."
+            extrait: "Définir la notion de nombre positif, strictement positif, négatif, strictement négatif."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["positif", "négatif", "strictement positif", "strictement négatif"]
+          - id: relatifs-grandeurs
+            intitule: "Utiliser les nombres relatifs pour représenter des grandeurs observables qui peuvent prendre des valeurs inférieures à zéro (température, temps, altitude, etc.), en particulier dans le cadre de la résolution de problèmes."
+            extrait: "Utiliser les nombres relatifs pour représenter des grandeurs observables qui peuvent prendre des valeurs inférieures à zéro (température, temps, altitude, etc.), en particulier dans le cadre de la résolution de problèmes."
+            source: { doc: annexe, page: 7 }
+            motsCles: ["température", "altitude", "nombres négatifs", "problème"]
+          - id: relatifs-droite-graduee
+            intitule: "Lire l’abscisse d’un nombre relatif sur une droite graduée et placer un nombre relatif d’abscisse donnée."
+            extrait: "Lire l’abscisse d’un nombre relatif sur une droite graduée et placer un nombre relatif d’abscisse donnée."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["abscisse", "droite graduée", "nombre relatif"]
+          - id: relatifs-comparaison
+            intitule: "Comparer et ranger dans l’ordre croissant et décroissant des nombres décimaux relatifs."
+            extrait: "Comparer et ranger dans l’ordre croissant et décroissant des nombres décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["comparer", "ranger", "ordre croissant", "ordre décroissant"]
+          - id: relatifs-addition-deux
+            intitule: "Additionner deux nombres décimaux relatifs."
+            extrait: "Additionner deux nombres décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["addition", "nombres relatifs", "règle des signes"]
+          - id: relatifs-addition-plusieurs
+            intitule: "Additionner plusieurs nombres décimaux relatifs."
+            extrait: "Additionner plusieurs nombres décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["addition", "somme de relatifs", "regrouper"]
+          - id: relatifs-soustraction
+            intitule: "Soustraire deux nombres décimaux relatifs."
+            extrait: "Soustraire deux nombres décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["soustraction", "opposé", "nombres relatifs"]
+          - id: relatifs-parentheses-necessaires
+            intitule: "Connaitre et justifier les situations dans lesquelles des parenthèses sont indispensables au sens des écritures."
+            extrait: "Connaitre et justifier les situations dans lesquelles des parenthèses sont indispensables au sens des écritures."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["parenthèses", "signes", "écriture"]
+          - id: relatifs-simplifier-ecriture
+            intitule: "Simplifier l’écriture de sommes comportant des parenthèses."
+            extrait: "Simplifier l’écriture de sommes comportant des parenthèses."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["supprimer les parenthèses", "somme algébrique", "signes"]
+          - id: relatifs-enchainer
+            intitule: "Enchainer additions et soustractions de décimaux relatifs."
+            extrait: "Enchainer additions et soustractions de décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["enchaînement", "addition", "soustraction", "relatifs"]
+          - id: relatifs-problemes
+            intitule: "Résoudre des problèmes mobilisant addition et soustraction de nombres décimaux relatifs."
+            extrait: "Résoudre des problèmes mobilisant addition et soustraction de nombres décimaux relatifs."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["problème", "addition", "soustraction", "relatifs"]
+          - id: nombres-rationnels-automatismes
+            intitule: "Automatismes"
+            extrait: "Entretenir la connaissance et l’utilisation des tables de multiplication. …"
+            source: { doc: annexe, page: 8 }
+            motsCles: ["automatismes", "nombres rationnels", "entraînement"]
+            sousItems:
+              - id: nombres-rationnels-automatisme-01
+                intitule: "Entretenir la connaissance et l’utilisation des tables de multiplication."
+                extrait: "Entretenir la connaissance et l’utilisation des tables de multiplication."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-02
+                intitule: "Entretenir l’écriture décimale des fractions simples comme 1/2 ; 1/4 ; 3/4 ; 3/2 ; 4/2 ; 5/2 ; 1/10 ; 100/100 ; 7/1 ."
+                extrait: "Entretenir l’écriture décimale des fractions simples comme 1/2 ; 1/4 ; 3/4 ; 3/2 ; 4/2 ; 5/2 ; 1/10 ; 100/100 ; 7/1 ."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-03
+                intitule: "Faire vivre la notion de nombre quotient en complétant des multiplications à trou : 3 × … = 7 puis 3 × 7/3 = …"
+                extrait: "Faire vivre la notion de nombre quotient en complétant des multiplications à trou : 3 × … = 7 puis 3 × 7/3 = …"
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-04
+                intitule: "Lire l’abscisse d’un point sur une droite graduée en tiers, en quarts, en moitiés, en dixièmes."
+                extrait: "Lire l’abscisse d’un point sur une droite graduée en tiers, en quarts, en moitiés, en dixièmes."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-05
+                intitule: "Reconnaitre des fractions égales : 2/3 = …/15 ; 4/7 = …/14 ."
+                extrait: "Reconnaitre des fractions égales : 2/3 = …/15 ; 4/7 = …/14 ."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-06
+                intitule: "Comparer deux fractions : 2/7 et 5/7 ; 8/12 et 8/21 ; 3/4 et 7/18 ; 8/3 et 6/7 ."
+                extrait: "Comparer deux fractions : 2/7 et 5/7 ; 8/12 et 8/21 ; 3/4 et 7/18 ; 8/3 et 6/7 ."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-07
+                intitule: "Écrire une fraction sous la forme d’une somme d’un nombre entier et d’une fraction inférieure à 1 : 17/5 = 3 + 2/5 ."
+                extrait: "Écrire une fraction sous la forme d’une somme d’un nombre entier et d’une fraction inférieure à 1 : 17/5 = 3 + 2/5 ."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-08
+                intitule: "Addition et soustraction de fractions simples : 3/5 + 4/5 ; 1 – 2/3 ; 4/7 – 2/21 ; 3 + 2/5 ; 2/5 + 1/4 ."
+                extrait: "Addition et soustraction de fractions simples : 3/5 + 4/5 ; 1 – 2/3 ; 4/7 – 2/21 ; 3 + 2/5 ; 2/5 + 1/4 ."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-09
+                intitule: "Prendre une fraction simple d’un nombre : le 1/3 de 18 ; le 1/4 de 12."
+                extrait: "Prendre une fraction simple d’un nombre : le 1/3 de 18 ; le 1/4 de 12."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-10
+                intitule: "Prendre 1 %, 10 % ou 50 % d’un nombre, en lien avec la proportionnalité."
+                extrait: "Prendre 1 %, 10 % ou 50 % d’un nombre, en lien avec la proportionnalité."
+                source: { doc: annexe, page: 8 }
+              - id: nombres-rationnels-automatisme-11
+                intitule: "Écrire un même nombre sous de multiples formes, par exemple dire que 1,2 = 12/10 = 6/5 = 1 + 1/5 = 120 % = 120/100 etc."
+                extrait: "Écrire un même nombre sous de multiples formes, par exemple dire que 1,2 = 12/10 = 6/5 = 1 + 1/5 = 120 % = 120/100 etc."
+                source: { doc: annexe, page: 8 }
+          - id: fractions-comparaison
+            intitule: "Comparer des fractions."
+            extrait: "Comparer des fractions."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["fraction", "comparer", "dénominateur commun"]
+          - id: fractions-addition
+            intitule: "Additionner et soustraire des fractions de dénominateurs quelconques."
+            extrait: "Additionner et soustraire des fractions de dénominateurs quelconques."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["fraction", "addition", "soustraction", "dénominateur commun"]
+          - id: fractions-problemes-addition
+            intitule: "Résoudre des problèmes avec des additions et soustractions de fractions."
+            extrait: "Résoudre des problèmes avec des additions et soustractions de fractions."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["fraction", "problème", "addition", "soustraction"]
+          - id: puissances-automatismes
+            intitule: "Automatismes"
+            extrait: "Entretenir les tables de multiplications. …"
+            source: { doc: annexe, page: 8 }
+            motsCles: ["automatismes", "puissances", "entraînement"]
+            sousItems:
+              - id: puissances-automatisme-01
+                intitule: "Entretenir les tables de multiplications."
+                extrait: "Entretenir les tables de multiplications."
+                source: { doc: annexe, page: 8 }
+              - id: puissances-automatisme-02
+                intitule: "Connaitre les unités d’aires et de volume."
+                extrait: "Connaitre les unités d’aires et de volume."
+                source: { doc: annexe, page: 8 }
+          - id: puissance-carre-cube
+            intitule: "Découvrir la notion de puissance d’un nombre et sa notation dans le cas du carré et du cube."
+            extrait: "Découvrir la notion de puissance d’un nombre et sa notation dans le cas du carré et du cube."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["puissance", "carré", "cube", "exposant"]
+          - id: carres-0-12
+            intitule: "Connaitre les carrés des entiers de 0 à 12."
+            extrait: "Connaitre les carrés des entiers de 0 à 12."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["carré", "carrés parfaits", "tables", "mémoriser"]
+          - id: cube-de-10
+            intitule: "Connaitre le cube de 10."
+            extrait: "Connaitre le cube de 10."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["cube", "10 au cube", "1 000"]
+          - id: ecrire-puissance-2-ou-3
+            intitule: "Savoir écrire un nombre sous la forme d’une puissance 2 ou 3."
+            extrait: "Savoir écrire un nombre sous la forme d’une puissance 2 ou 3."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["puissance", "carré", "cube", "écriture"]
+          - id: puissances-valeur-numerique
+            intitule: "Calculer la valeur numérique d’expressions contenant des puissances simples, additions, soustractions et produits."
+            extrait: "Calculer la valeur numérique d’expressions contenant des puissances simples, additions, soustractions et produits."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["puissance", "expression numérique", "priorités opératoires"]
+          - id: puissances-expression-litterale
+            intitule: "Calculer la valeur d’une expression littérale contenant une puissance simple."
+            extrait: "Calculer la valeur d’une expression littérale contenant une puissance simple."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["puissance", "expression littérale", "substitution"]
+          - id: calcul-litteral-automatismes
+            intitule: "Automatismes"
+            extrait: "Identifier des régularités et poursuivre une suite de motifs évolutive. …"
+            source: { doc: annexe, page: 8 }
+            motsCles: ["automatismes", "calcul littéral et algébrique", "entraînement"]
+            sousItems:
+              - id: calcul-litteral-automatisme-01
+                intitule: "Identifier des régularités et poursuivre une suite de motifs évolutive."
+                extrait: "Identifier des régularités et poursuivre une suite de motifs évolutive."
+                source: { doc: annexe, page: 8 }
+              - id: calcul-litteral-automatisme-02
+                intitule: "Trouver le nombre d’éléments pour une étape donnée dans une suite de motifs évolutive."
+                extrait: "Trouver le nombre d’éléments pour une étape donnée dans une suite de motifs évolutive."
+                source: { doc: annexe, page: 8 }
+              - id: calcul-litteral-automatisme-03
+                intitule: "Identifier la structure d’un motif évolutif en repérant une régularité."
+                extrait: "Identifier la structure d’un motif évolutif en repérant une régularité."
+                source: { doc: annexe, page: 8 }
+              - id: calcul-litteral-automatisme-04
+                intitule: "Nombre quotient."
+                extrait: "Nombre quotient."
+                source: { doc: annexe, page: 8 }
+          - id: formules
+            intitule: "Produire des formules (double, triple, carré, successeur, prédécesseur, aire, périmètre, etc.)."
+            extrait: "Produire des formules (double, triple, carré, successeur, prédécesseur, aire, périmètre, etc.)."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["formule", "expression littérale", "périmètre", "aire"]
+          - id: valeur-expression-substitution
+            intitule: "Calculer la valeur d’une expression littérale par substitution."
+            extrait: "Calculer la valeur d’une expression littérale par substitution."
+            source: { doc: annexe, page: 8 }
+            motsCles: ["expression littérale", "substitution", "valeur numérique"]
+          - id: tester-egalite
+            intitule: "Tester si une égalité entre expressions algébriques comportant une variable est vraie ou fausse."
+            extrait: "Tester si une égalité entre expressions algébriques comportant une variable est vraie ou fausse."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["égalité", "vraie ou fausse", "variable"]
+          - id: somme-ou-produit
+            intitule: "Déterminer si une expression littérale est une somme ou un produit."
+            extrait: "Déterminer si une expression littérale est une somme ou un produit."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["expression littérale", "somme", "produit"]
+          - id: distributivite-k
+            intitule: "Exploiter les relations k(a + b) = ka + kb ou k(a – b) = ka – kb pour factoriser, ou développer une expression littérale."
+            extrait: "Exploiter les relations k(a + b) = ka + kb ou k(a – b) = ka – kb pour factoriser, ou développer une expression littérale."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["distributivité", "factoriser", "développer", "expression littérale"]
+          - id: reduire-expression
+            intitule: "Réduire une expression littérale de la forme a𝑥 + b, où a et b sont des nombres décimaux."
+            extrait: "Réduire une expression littérale de la forme a𝑥 + b, où a et b sont des nombres décimaux."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["réduire", "expression littérale", "ax + b"]
+          - id: demontrer-calcul-litteral
+            intitule: "Démontrer une propriété générale par le calcul littéral."
+            extrait: "Démontrer une propriété générale par le calcul littéral."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["démonstration", "propriété générale", "calcul littéral"]
+          - id: contre-exemple
+            intitule: "Utiliser un contre-exemple pour démontrer qu’une assertion est fausse."
+            extrait: "Utiliser un contre-exemple pour démontrer qu’une assertion est fausse."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["contre-exemple", "assertion fausse", "démontrer"]
+          - id: conjectures-algorithme-tableur
+            intitule: "Formuler des conjectures en s’appuyant sur un langage algorithmique ou un tableur."
+            extrait: "Formuler des conjectures en s’appuyant sur un langage algorithmique ou un tableur."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["conjecture", "tableur", "algorithme"]
+          - id: lettre-inconnue
+            intitule: "Donner à la lettre le statut d’inconnue."
+            extrait: "Donner à la lettre le statut d’inconnue."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["inconnue", "équation", "lettre"]
+          - id: modeliser-equation
+            intitule: "Modéliser des problèmes relevant des opérations à trous par des équations du type a𝑥 = c ou 𝑥 + b = c ."
+            extrait: "Modéliser des problèmes relevant des opérations à trous par des équations du type a𝑥 = c ou 𝑥 + b = c ."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["équation", "opérations à trous", "modéliser"]
+          - id: resoudre-equation-simple
+            intitule: "Résoudre des équations du type a𝑥 = c ou 𝑥 + b = c par des méthodes arithmétiques s'appuyant sur les opérations inverses."
+            extrait: "Résoudre des équations du type a𝑥 = c ou 𝑥 + b = c par des méthodes arithmétiques s'appuyant sur les opérations inverses."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["équation", "opérations inverses", "ax = c", "x + b = c"]
+      - id: espace-geometrie
+        intitule: "Espace et géométrie"
+        items:
+          - id: reperage-automatismes
+            intitule: "Automatismes"
+            extrait: "Placer sur une demi-droite graduée un point dont l’abscisse est un nombre décimal. …"
+            source: { doc: annexe, page: 12 }
+            motsCles: ["automatismes", "repérage sur une droite et dans le plan", "entraînement"]
+            sousItems:
+              - id: reperage-automatisme-01
+                intitule: "Placer sur une demi-droite graduée un point dont l’abscisse est un nombre décimal."
+                extrait: "Placer sur une demi-droite graduée un point dont l’abscisse est un nombre décimal."
+                source: { doc: annexe, page: 12 }
+              - id: reperage-automatisme-02
+                intitule: "Repérer un nombre décimal sur une demi-droite graduée."
+                extrait: "Repérer un nombre décimal sur une demi-droite graduée."
+                source: { doc: annexe, page: 12 }
+          - id: reperage-droite-graduee
+            intitule: "Sur une droite graduée"
+            extrait: "Sur une droite graduée : lire l’abscisse d’un point donné ; placer un point d’abscisse donnée."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["droite graduée", "abscisse", "point"]
+            sousItems:
+              - id: reperage-droite-graduee-1
+                intitule: "lire l’abscisse d’un point donné"
+                extrait: "lire l’abscisse d’un point donné"
+                source: { doc: annexe, page: 12 }
+              - id: reperage-droite-graduee-2
+                intitule: "placer un point d’abscisse donnée"
+                extrait: "placer un point d’abscisse donnée"
+                source: { doc: annexe, page: 12 }
+          - id: reperage-plan
+            intitule: "Dans le plan muni d’un repère orthogonal"
+            extrait: "Dans le plan muni d’un repère orthogonal : lire les coordonnées d’un point donné ; placer un point de coordonnées données."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["repère orthogonal", "coordonnées", "plan"]
+            sousItems:
+              - id: reperage-plan-1
+                intitule: "lire les coordonnées d’un point donné"
+                extrait: "lire les coordonnées d’un point donné"
+                source: { doc: annexe, page: 12 }
+              - id: reperage-plan-2
+                intitule: "placer un point de coordonnées données"
+                extrait: "placer un point de coordonnées données"
+                source: { doc: annexe, page: 12 }
+          - id: representation-espace-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre des vues (de dessus, dessous…) d’empilements de cubes. …"
+            source: { doc: annexe, page: 12 }
+            motsCles: ["automatismes", "représentation de l’espace", "entraînement"]
+            sousItems:
+              - id: representation-espace-automatisme-01
+                intitule: "Reconnaitre des vues (de dessus, dessous…) d’empilements de cubes."
+                extrait: "Reconnaitre des vues (de dessus, dessous…) d’empilements de cubes."
+                source: { doc: annexe, page: 12 }
+              - id: representation-espace-automatisme-02
+                intitule: "Dénombrer des cubes dans des empilements."
+                extrait: "Dénombrer des cubes dans des empilements."
+                source: { doc: annexe, page: 12 }
+              - id: representation-espace-automatisme-03
+                intitule: "Reconnaitre un cube, un pavé représenté en perspective cavalière."
+                extrait: "Reconnaitre un cube, un pavé représenté en perspective cavalière."
+                source: { doc: annexe, page: 12 }
+              - id: representation-espace-automatisme-04
+                intitule: "Reconnaitre un patron d’un cube."
+                extrait: "Reconnaitre un patron d’un cube."
+                source: { doc: annexe, page: 12 }
+          - id: perspective-cavaliere-solides
+            intitule: "Construire et mettre en relation différentes représentations en perspectives cavalières des solides suivants : pavé droit, cube, cylindre de révolution, prisme droit."
+            extrait: "Construire et mettre en relation différentes représentations en perspectives cavalières des solides suivants : pavé droit, cube, cylindre de révolution, prisme droit."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["perspective cavalière", "pavé droit", "cube", "cylindre", "prisme"]
+          - id: patron-perspective
+            intitule: "Savoir mettre en relation une représentation en perspective cavalière et un patron d’un pavé, d’un prisme droit ou d’un cylindre de révolution."
+            extrait: "Savoir mettre en relation une représentation en perspective cavalière et un patron d’un pavé, d’un prisme droit ou d’un cylindre de révolution."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["patron", "perspective cavalière", "prisme", "cylindre"]
+          - id: volume-cube-pave-prisme
+            intitule: "Calculer le volume du cube, du pavé droit, du prisme droit."
+            extrait: "Calculer le volume du cube, du pavé droit, du prisme droit."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["volume", "cube", "pavé droit", "prisme droit"]
+          - id: unites-volume-capacite
+            intitule: "Connaitre et convertir des unités usuelles (volume et capacité)."
+            extrait: "Connaitre et convertir des unités usuelles (volume et capacité)."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["unités", "volume", "capacité", "conversion"]
+          - id: aire-disque-volume-cylindre
+            intitule: "Calculer l’aire du disque, le volume du cylindre de révolution."
+            extrait: "Calculer l’aire du disque, le volume du cylindre de révolution."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["aire du disque", "volume", "cylindre de révolution"]
+          - id: transformations-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre et construire le symétrique d’une figure par symétrie axiale, dont l’axe est vertical, horizontal, ou en diagonale sur quadrillage. …"
+            source: { doc: annexe, page: 12 }
+            motsCles: ["automatismes", "transformations", "entraînement"]
+            sousItems:
+              - id: transformations-automatisme-01
+                intitule: "Reconnaitre et construire le symétrique d’une figure par symétrie axiale, dont l’axe est vertical, horizontal, ou en diagonale sur quadrillage."
+                extrait: "Reconnaitre et construire le symétrique d’une figure par symétrie axiale, dont l’axe est vertical, horizontal, ou en diagonale sur quadrillage."
+                source: { doc: annexe, page: 12 }
+              - id: transformations-automatisme-02
+                intitule: "Construire le symétrique, par rapport à un axe, d’un point, d’une figure, sur feuille blanche."
+                extrait: "Construire le symétrique, par rapport à un axe, d’un point, d’une figure, sur feuille blanche."
+                source: { doc: annexe, page: 12 }
+          - id: demi-tour-definition
+            intitule: "Définir le demi-tour, ou symétrie centrale."
+            extrait: "Définir le demi-tour, ou symétrie centrale."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["demi-tour", "symétrie centrale", "symétrique"]
+          - id: demi-tour-proprietes
+            intitule: "Connaitre les propriétés du demi-tour."
+            extrait: "Connaitre les propriétés du demi-tour."
+            source: { doc: annexe, page: 12 }
+            motsCles: ["demi-tour", "symétrie centrale", "propriétés"]
+          - id: angles-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre et citer sur une configuration géométrique des angles : angle plein, plat, nul, droit ; angles opposés par le sommet, adjacents, supplémentaires, aigus, obtus. …"
+            source: { doc: annexe, page: 13 }
+            motsCles: ["automatismes", "angles", "entraînement"]
+            sousItems:
+              - id: angles-automatisme-01
+                intitule: "Reconnaitre et citer sur une configuration géométrique des angles : angle plein, plat, nul, droit ; angles opposés par le sommet, adjacents, supplémentaires, aigus, obtus."
+                extrait: "Reconnaitre et citer sur une configuration géométrique des angles : angle plein, plat, nul, droit ; angles opposés par le sommet, adjacents, supplémentaires, aigus, obtus."
+                source: { doc: annexe, page: 13 }
+              - id: angles-automatisme-02
+                intitule: "Savoir qu’un angle droit mesure 90°, qu’un angle plat mesure 180°."
+                extrait: "Savoir qu’un angle droit mesure 90°, qu’un angle plat mesure 180°."
+                source: { doc: annexe, page: 13 }
+              - id: angles-automatisme-03
+                intitule: "Reconnaitre une bissectrice."
+                extrait: "Reconnaitre une bissectrice."
+                source: { doc: annexe, page: 13 }
+              - id: angles-automatisme-04
+                intitule: "Connaitre les mesures des angles de l’équerre dont dispose l’élève (30° 60° 90° ou 45° 45° 90°)."
+                extrait: "Connaitre les mesures des angles de l’équerre dont dispose l’élève (30° 60° 90° ou 45° 45° 90°)."
+                source: { doc: annexe, page: 13 }
+          - id: parallelisme-angles
+            intitule: "Caractériser le parallélisme par les angles : angles alternes internes, angles correspondants."
+            extrait: "Caractériser le parallélisme par les angles : angles alternes internes, angles correspondants."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["angles alternes-internes", "angles correspondants", "droites parallèles"]
+          - id: triangles-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre un triangle isocèle, équilatéral ou rectangle à partir d’un schéma codé. …"
+            source: { doc: annexe, page: 13 }
+            motsCles: ["automatismes", "triangles", "entraînement"]
+            sousItems:
+              - id: triangles-automatisme-01
+                intitule: "Reconnaitre un triangle isocèle, équilatéral ou rectangle à partir d’un schéma codé."
+                extrait: "Reconnaitre un triangle isocèle, équilatéral ou rectangle à partir d’un schéma codé."
+                source: { doc: annexe, page: 13 }
+              - id: triangles-automatisme-02
+                intitule: "Connaitre la somme des angles d’un triangle, calculer le 3e angle d’un triangle connaissant les mesures des deux autres."
+                extrait: "Connaitre la somme des angles d’un triangle, calculer le 3e angle d’un triangle connaissant les mesures des deux autres."
+                source: { doc: annexe, page: 13 }
+              - id: triangles-automatisme-03
+                intitule: "Connaitre la notion de médiatrice, de cercle circonscrit."
+                extrait: "Connaitre la notion de médiatrice, de cercle circonscrit."
+                source: { doc: annexe, page: 13 }
+          - id: somme-angles-triangle
+            intitule: "Connaitre la somme des angles d’un triangle et savoir la démontrer."
+            extrait: "Connaitre la somme des angles d’un triangle et savoir la démontrer."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["somme des angles", "triangle", "180°", "démonstration"]
+          - id: construire-triangles
+            intitule: "Construire des triangles à partir de données partielles."
+            extrait: "Construire des triangles à partir de données partielles."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["construire un triangle", "données partielles", "compas"]
+          - id: mediatrices-cercle-circonscrit
+            intitule: "Connaitre les propriétés des médiatrices et du cercle circonscrit dans le cas de triangles particuliers."
+            extrait: "Connaitre les propriétés des médiatrices et du cercle circonscrit dans le cas de triangles particuliers."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["médiatrice", "cercle circonscrit", "triangle"]
+          - id: aire-triangle
+            intitule: "Calculer l’aire d’un triangle."
+            extrait: "Calculer l’aire d’un triangle."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["aire", "triangle", "base", "hauteur"]
+          - id: hauteurs
+            intitule: "Définir et tracer les hauteurs dans un triangle."
+            extrait: "Définir et tracer les hauteurs dans un triangle."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["hauteur", "triangle", "tracer"]
+          - id: hauteurs-concourantes
+            intitule: "Savoir que les hauteurs d’un triangle sont concourantes."
+            extrait: "Savoir que les hauteurs d’un triangle sont concourantes."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["hauteurs", "concourantes", "orthocentre"]
+          - id: medianes
+            intitule: "Définir et tracer les médianes dans un triangle."
+            extrait: "Définir et tracer les médianes dans un triangle."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["médiane", "triangle", "tracer"]
+          - id: mediane-aires-egales
+            intitule: "Démontrer qu’une médiane partage un triangle en deux triangles d’aires égales."
+            extrait: "Démontrer qu’une médiane partage un triangle en deux triangles d’aires égales."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["médiane", "aires égales", "démonstration"]
+          - id: proprietes-triangles-particuliers
+            intitule: "Utiliser ces propriétés dans le cas de triangles particuliers."
+            extrait: "Utiliser ces propriétés dans le cas de triangles particuliers."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["triangle isocèle", "triangle équilatéral", "triangle rectangle", "propriétés"]
+          - id: parallelogrammes-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre en justifiant un quadrilatère, un parallélogramme, un rectangle, un losange, un carré, un trapèze, un pentagone, un hexagone dans des figures complexes. …"
+            source: { doc: annexe, page: 13 }
+            motsCles: ["automatismes", "parallélogrammes", "entraînement"]
+            sousItems:
+              - id: parallelogrammes-automatisme-01
+                intitule: "Reconnaitre en justifiant un quadrilatère, un parallélogramme, un rectangle, un losange, un carré, un trapèze, un pentagone, un hexagone dans des figures complexes."
+                extrait: "Reconnaitre en justifiant un quadrilatère, un parallélogramme, un rectangle, un losange, un carré, un trapèze, un pentagone, un hexagone dans des figures complexes."
+                source: { doc: annexe, page: 13 }
+              - id: parallelogrammes-automatisme-02
+                intitule: "Exploiter le codage d’une figure pour identifier des parallélogrammes particuliers."
+                extrait: "Exploiter le codage d’une figure pour identifier des parallélogrammes particuliers."
+                source: { doc: annexe, page: 13 }
+          - id: parallelogramme-definition
+            intitule: "Définir le parallélogramme."
+            extrait: "Définir le parallélogramme."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["parallélogramme", "définition", "côtés parallèles"]
+          - id: construire-parallelogrammes
+            intitule: "Construire des parallélogrammes."
+            extrait: "Construire des parallélogrammes."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["construire", "parallélogramme"]
+          - id: parallelogramme-proprietes-cotes-diagonales
+            intitule: "Connaitre les propriétés caractéristiques des côtés opposés et des diagonales."
+            extrait: "Connaitre les propriétés caractéristiques des côtés opposés et des diagonales."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["propriété caractéristique", "côtés opposés", "diagonales"]
+          - id: parallelogramme-nature-quadrilatere
+            intitule: "Utiliser une propriété caractéristique sur les diagonales ou les côtés pour les construire ou donner la nature du quadrilatère."
+            extrait: "Utiliser une propriété caractéristique sur les diagonales ou les côtés pour les construire ou donner la nature du quadrilatère."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["propriété caractéristique", "nature d'un quadrilatère", "diagonales"]
+          - id: parallelogrammes-particuliers
+            intitule: "Définir les parallélogrammes particuliers (rectangle, losange, carré)."
+            extrait: "Définir les parallélogrammes particuliers (rectangle, losange, carré)."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["rectangle", "losange", "carré", "définition"]
+          - id: parallelogrammes-particuliers-proprietes
+            intitule: "Connaitre les propriétés caractéristiques."
+            extrait: "Connaitre les propriétés caractéristiques."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["rectangle", "losange", "carré", "propriétés caractéristiques"]
+          - id: aire-parallelogramme
+            intitule: "Savoir calculer l’aire d’un parallélogramme et de figures complexes."
+            extrait: "Savoir calculer l’aire d’un parallélogramme et de figures complexes."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["aire", "parallélogramme", "figures complexes"]
+          - id: conversions-longueurs-aires
+            intitule: "Résoudre des problèmes faisant appel à des conversions d’unités de longueur et d’unités d’aires."
+            extrait: "Résoudre des problèmes faisant appel à des conversions d’unités de longueur et d’unités d’aires."
+            source: { doc: annexe, page: 13 }
+            motsCles: ["conversion", "unités de longueur", "unités d'aire", "problème"]
+      - id: donnees-probabilites
+        intitule: "Organisation et gestion de données et probabilités"
+        items:
+          - id: stat-recueillir-organiser
+            intitule: "Recueillir et organiser des données."
+            extrait: "Recueillir et organiser des données."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["données", "recueillir", "organiser", "tableau"]
+          - id: effectifs-frequences
+            intitule: "Calculer des effectifs et des fréquences (exprimées sous forme décimale, fractionnaire ou de pourcentage)."
+            extrait: "Calculer des effectifs et des fréquences (exprimées sous forme décimale, fractionnaire ou de pourcentage)."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["effectif", "fréquence", "pourcentage"]
+          - id: lire-tableaux-diagrammes
+            intitule: "Lire et interpréter des informations présentées sous forme de tableaux, de diagrammes et de graphiques."
+            extrait: "Lire et interpréter des informations présentées sous forme de tableaux, de diagrammes et de graphiques."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["tableau", "diagramme", "graphique", "lire"]
+          - id: representer-donnees
+            intitule: "Représenter, sur papier ou à l’aide d’un tableur-grapheur, des données sous la forme d’un tableau, d’un diagramme (diagramme en barres, diagramme circulaire) ou d’un graphique cartésien."
+            extrait: "Représenter, sur papier ou à l’aide d’un tableur-grapheur, des données sous la forme d’un tableau, d’un diagramme (diagramme en barres, diagramme circulaire) ou d’un graphique cartésien."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["diagramme en barres", "diagramme circulaire", "graphique cartésien", "tableur"]
+          - id: choisir-representation
+            intitule: "Choisir une représentation adaptée à ce qu’il convient de mettre en avant."
+            extrait: "Choisir une représentation adaptée à ce qu’il convient de mettre en avant."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["représentation", "diagramme", "choisir"]
+          - id: moyenne-simple
+            intitule: "Calculer et interpréter la moyenne simple d’une série de données."
+            extrait: "Calculer et interpréter la moyenne simple d’une série de données."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["moyenne", "série de données", "interpréter"]
+          - id: probabilites-automatismes
+            intitule: "Automatismes"
+            extrait: "Positionner sur une échelle de probabilité les évènements du type : • évènement impossible ; • évènement certain ; • obtenir pile en lançant une pièce équilibrée ; • obtenir une valeur donnée en lançant un dé équilibré ; • obtenir une couleur d’une boule lors du tirage dans une urne ; • ne pas …"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["automatismes", "probabilités", "entraînement"]
+            sousItems:
+              - id: probabilites-automatisme-01
+                intitule: "Positionner sur une échelle de probabilité les évènements du type : • évènement impossible ; • évènement certain ; • obtenir pile en lançant une pièce équilibrée ; • obtenir une valeur donnée en lançant un dé équilibré ; • obtenir une couleur d’une boule lors du tirage dans une urne ; • ne pas obtenir la bonne combinaison au loto ; • obtenir 10 fois de suite la valeur 1 en lançant un dé à six faces."
+                extrait: "Positionner sur une échelle de probabilité les évènements du type : • évènement impossible ; • évènement certain ; • obtenir pile en lançant une pièce équilibrée ; • obtenir une valeur donnée en lançant un dé équilibré ; • obtenir une couleur d’une boule lors du tirage dans une urne ; • ne pas …"
+                source: { doc: annexe, page: 16 }
+              - id: probabilites-automatisme-02
+                intitule: "Donner la probabilité sous diverses formes (fraction, décimale, pourcentage) pour les cinq premiers évènements ci-dessus."
+                extrait: "Donner la probabilité sous diverses formes (fraction, décimale, pourcentage) pour les cinq premiers évènements ci-dessus."
+                source: { doc: annexe, page: 17 }
+              - id: probabilites-automatisme-03
+                intitule: "Lier l’expression « une chance sur quatre » (par exemple) et la probabilité 1/4 ."
+                extrait: "Lier l’expression « une chance sur quatre » (par exemple) et la probabilité 1/4 ."
+                source: { doc: annexe, page: 17 }
+          - id: hasard-problemes-simples
+            intitule: "Aborder les questions relatives au hasard à partir de problèmes simples."
+            extrait: "Aborder les questions relatives au hasard à partir de problèmes simples."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["hasard", "probabilité", "problème"]
+          - id: probabilite-vocabulaire
+            intitule: "Utiliser le vocabulaire des probabilités dans des contextes concrets : expérience aléatoire, issue, évènement."
+            extrait: "Utiliser le vocabulaire des probabilités dans des contextes concrets : expérience aléatoire, issue, évènement."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["expérience aléatoire", "issue", "évènement", "vocabulaire"]
+          - id: equiprobabilite
+            intitule: "Attribuer des probabilités dans des cas simples (équiprobabilité)."
+            extrait: "Attribuer des probabilités dans des cas simples (équiprobabilité)."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["équiprobabilité", "probabilité", "cas simples"]
+          - id: experience-aleatoire-repetee
+            intitule: "Répéter matériellement une expérience aléatoire simple. Enregistrer les résultats observés dans un tableau d’effectifs et de fréquences."
+            extrait: "Répéter matériellement une expérience aléatoire simple. Enregistrer les résultats observés dans un tableau d’effectifs et de fréquences."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["expérience aléatoire", "fréquences", "tableau d'effectifs"]
+      - id: proportionnalite-fonctions
+        intitule: "Proportionnalité, fonctions"
+        items:
+          - id: proportionnalite-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre si une situation donnée entre dans le cadre de la proportionnalité ou non. …"
+            source: { doc: annexe, page: 18 }
+            motsCles: ["automatismes", "proportionnalité", "entraînement"]
+            sousItems:
+              - id: proportionnalite-automatisme-01
+                intitule: "Reconnaitre si une situation donnée entre dans le cadre de la proportionnalité ou non."
+                extrait: "Reconnaitre si une situation donnée entre dans le cadre de la proportionnalité ou non."
+                source: { doc: annexe, page: 18 }
+              - id: proportionnalite-automatisme-02
+                intitule: "Dans des situations simples, mobiliser une procédure adaptée (propriété de linéarité pour la multiplication ou l’addition, retour à l’unité) pour résoudre un problème lié à la proportionnalité. Par exemple : • à partir d’une recette pour 4 personnes, on sait donner (ou verbaliser la procédure) les quantités lorsque l’on passe à 2, 8 ou 6 personnes ; • si l’on connait le prix d’un kilogramme de tomates, on sait comment calculer le prix de 3 kg ou de 4,3 kg de tomates ; • lors de l’élection des délégués de la classe, 4 élèves se présentent. Chaque élève a voté pour un seul candidat. Voici les résultats : Alexis Chloé Salma Djibril Total 6 12 3 3 24 Calculer le pourcentage de voix de chaque candidat."
+                extrait: "Dans des situations simples, mobiliser une procédure adaptée (propriété de linéarité pour la multiplication ou l’addition, retour à l’unité) pour résoudre un problème lié à la proportionnalité. Par exemple : • à partir d’une recette pour 4 personnes, on sait donner (ou verbaliser la procédure) …"
+                source: { doc: annexe, page: 18 }
+          - id: proportions-pourcentages
+            intitule: "Utiliser des proportions, des pourcentages."
+            extrait: "Utiliser des proportions, des pourcentages."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["proportion", "pourcentage"]
+          - id: pourcentages-calcul
+            intitule: "Calculer, appliquer des proportions, des pourcentages."
+            extrait: "Calculer, appliquer des proportions, des pourcentages."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["pourcentage", "calculer", "appliquer"]
+          - id: proportionnalite-situations
+            intitule: "Identifier des situations de proportionnalité dans des contextes concrets (prix, recettes, distances, échelles)."
+            extrait: "Identifier des situations de proportionnalité dans des contextes concrets (prix, recettes, distances, échelles)."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["proportionnalité", "prix", "recette", "échelle"]
+          - id: coefficient-proportionnalite
+            intitule: "Utiliser un coefficient de proportionnalité dans des contextes concrets (prix unitaire, vitesse moyenne, échelle, etc.)."
+            extrait: "Utiliser un coefficient de proportionnalité dans des contextes concrets (prix unitaire, vitesse moyenne, échelle, etc.)."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["coefficient de proportionnalité", "prix unitaire", "vitesse moyenne", "échelle"]
+          - id: proportionnalite-tableau-graphique
+            intitule: "Représenter une situation de proportionnalité par un tableau ou un graphique."
+            extrait: "Représenter une situation de proportionnalité par un tableau ou un graphique."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["proportionnalité", "tableau", "graphique", "représenter"]
+          - id: proportionnalite-reconnaitre
+            intitule: "Reconnaitre une situation de proportionnalité à partir d’un tableau ou d’un graphique."
+            extrait: "Reconnaitre une situation de proportionnalité à partir d’un tableau ou d’un graphique."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["reconnaître la proportionnalité", "tableau", "graphique"]
+          - id: nuage-de-points-proportionnalite
+            intitule: "Reconnaitre graphiquement qu’un nuage de points est ou n’est pas associé à une situation de proportionnalité entre données discrètes."
+            extrait: "Reconnaitre graphiquement qu’un nuage de points est ou n’est pas associé à une situation de proportionnalité entre données discrètes."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["nuage de points", "proportionnalité", "données discrètes"]
+          - id: en-fonction-de
+            intitule: "Introduire l’expression : « en fonction de » dans des contextes concrets ou mathématiques."
+            extrait: "Introduire l’expression : « en fonction de » dans des contextes concrets ou mathématiques."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["en fonction de", "dépendance", "fonction"]
+          - id: tableau-de-valeurs
+            intitule: "Produire un tableau de valeurs."
+            extrait: "Produire un tableau de valeurs."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["tableau de valeurs", "produire"]
+          - id: tableau-de-valeurs-lecture
+            intitule: "Lire et interpréter un tableau de valeurs."
+            extrait: "Lire et interpréter un tableau de valeurs."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["tableau de valeurs", "lire", "interpréter"]
+          - id: points-tableau-de-valeurs
+            intitule: "Placer dans un repère orthogonal donné des points correspondant à un tableau de valeurs."
+            extrait: "Placer dans un repère orthogonal donné des points correspondant à un tableau de valeurs."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["repère orthogonal", "points", "tableau de valeurs"]
+          - id: graphique-cartesien
+            intitule: "Lire et interpréter un graphique cartésien donné par une courbe ou un nuage de points."
+            extrait: "Lire et interpréter un graphique cartésien donné par une courbe ou un nuage de points."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["graphique cartésien", "courbe", "nuage de points"]
+          - id: tableau-depuis-formule
+            intitule: "Traduire la relation de dépendance entre deux grandeurs par un tableau de valeurs à partir d’une formule."
+            extrait: "Traduire la relation de dépendance entre deux grandeurs par un tableau de valeurs à partir d’une formule."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["formule", "tableau de valeurs", "dépendance"]
+          - id: formule-dependance
+            intitule: "Produire une formule simple représentant la dépendance de deux grandeurs."
+            extrait: "Produire une formule simple représentant la dépendance de deux grandeurs."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["formule", "dépendance", "deux grandeurs"]
+          - id: proportionnalite-graphique
+            intitule: "Caractériser graphiquement la proportionnalité."
+            extrait: "Caractériser graphiquement la proportionnalité."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["proportionnalité", "graphique", "droite passant par l'origine"]
+      - id: pensee-informatique
+        intitule: "La pensée informatique"
+        items:
+          - id: instructions-sequence
+            intitule: "Manipuler des instructions simples et les séquencer."
+            extrait: "Manipuler des instructions simples et les séquencer."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["instructions", "séquence", "programme", "Scratch"]
+          - id: entrees-sorties
+            intitule: "Identifier les entrées et sorties d’un programme."
+            extrait: "Identifier les entrées et sorties d’un programme."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["entrées", "sorties", "programme"]
+          - id: formules-expression-informatique
+            intitule: "Représenter des formules sous la forme d’une expression informatique dans un langage de programmation par blocs."
+            extrait: "Représenter des formules sous la forme d’une expression informatique dans un langage de programmation par blocs."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["formule", "expression informatique", "programmation par blocs"]
+          - id: calculer-formules-programme
+            intitule: "Calculer la valeur de formules à l’aide d’une suite d’instruction dans un langage de programmation par blocs."
+            extrait: "Calculer la valeur de formules à l’aide d’une suite d’instruction dans un langage de programmation par blocs."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["calculer", "formule", "programmation par blocs"]
+          - id: prevoir-expression
+            intitule: "Prévoir la valeur d’une expression informatique avant son exécution."
+            extrait: "Prévoir la valeur d’une expression informatique avant son exécution."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["prévoir", "expression informatique", "exécution"]
+          - id: analyser-modifier-programme
+            intitule: "Analyser un programme simple donné et modifier ses paramètres."
+            extrait: "Analyser un programme simple donné et modifier ses paramètres."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["analyser un programme", "modifier", "paramètres"]
+          - id: boucle-inconditionnelle
+            intitule: "Effectuer une boucle inconditionnelle simple permettant de répéter une séquence linéaire d’instructions un nombre précis de fois."
+            extrait: "Effectuer une boucle inconditionnelle simple permettant de répéter une séquence linéaire d’instructions un nombre précis de fois."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["boucle", "répéter", "boucle inconditionnelle"]
+  - niveau: 4e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres et calculs"
+        items:
+          - id: operations-relatifs-automatismes
+            intitule: "Automatismes"
+            extrait: "Manipulation de sommes et différences de nombre relatifs. …"
+            source: { doc: annexe, page: 9 }
+            motsCles: ["automatismes", "opérations sur les nombres relatifs", "entraînement"]
+            sousItems:
+              - id: operations-relatifs-automatisme-01
+                intitule: "Manipulation de sommes et différences de nombre relatifs."
+                extrait: "Manipulation de sommes et différences de nombre relatifs."
+                source: { doc: annexe, page: 9 }
+              - id: operations-relatifs-automatisme-02
+                intitule: "Opposé d’un nombre, somme des opposés."
+                extrait: "Opposé d’un nombre, somme des opposés."
+                source: { doc: annexe, page: 9 }
+              - id: operations-relatifs-automatisme-03
+                intitule: "Entretien des tables de multiplication."
+                extrait: "Entretien des tables de multiplication."
+                source: { doc: annexe, page: 9 }
+              - id: operations-relatifs-automatisme-04
+                intitule: "Multiplier et diviser par 10, 100, 1 000."
+                extrait: "Multiplier et diviser par 10, 100, 1 000."
+                source: { doc: annexe, page: 9 }
+              - id: operations-relatifs-automatisme-05
+                intitule: "Compléter des multiplications à trou : 5 × ... = 3 ; faire le lien entre multiplication et division."
+                extrait: "Compléter des multiplications à trou : 5 × ... = 3 ; faire le lien entre multiplication et division."
+                source: { doc: annexe, page: 9 }
+              - id: operations-relatifs-automatisme-06
+                intitule: "Multiplication comme addition itérée : 3 + 3 + 3 + 3 = 4 × 3."
+                extrait: "Multiplication comme addition itérée : 3 + 3 + 3 + 3 = 4 × 3."
+                source: { doc: annexe, page: 9 }
+          - id: relatifs-multiplication
+            intitule: "Multiplier deux nombres relatifs : d’abord dans le cas où un seul des facteurs est négatif, puis, grâce à la distributivité, dans le cas où les deux facteurs sont négatifs."
+            extrait: "Multiplier deux nombres relatifs : d’abord dans le cas où un seul des facteurs est négatif, puis, grâce à la distributivité, dans le cas où les deux facteurs sont négatifs."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["multiplication", "nombres relatifs", "règle des signes"]
+          - id: relatifs-division
+            intitule: "Diviser deux nombres relatifs."
+            extrait: "Diviser deux nombres relatifs."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["division", "nombres relatifs", "règle des signes"]
+          - id: relatifs-enchainement-operations
+            intitule: "Savoir calculer un enchainement d’opérations avec des nombres relatifs."
+            extrait: "Savoir calculer un enchainement d’opérations avec des nombres relatifs."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["enchaînement d'opérations", "relatifs", "calcul"]
+          - id: vocabulaire-programme-calcul
+            intitule: "Utiliser le vocabulaire (somme, quotient, etc.) à partir d’un enchainement d’opérations dans un programme de calcul et inversement."
+            extrait: "Utiliser le vocabulaire (somme, quotient, etc.) à partir d’un enchainement d’opérations dans un programme de calcul et inversement."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["somme", "quotient", "programme de calcul", "vocabulaire"]
+          - id: nombres-rationnels-automatismes
+            intitule: "Automatismes"
+            extrait: "Addition et soustraction de fractions de dénominateurs quelconques mais simples. …"
+            source: { doc: annexe, page: 9 }
+            motsCles: ["automatismes", "nombres rationnels", "entraînement"]
+            sousItems:
+              - id: nombres-rationnels-automatisme-01
+                intitule: "Addition et soustraction de fractions de dénominateurs quelconques mais simples."
+                extrait: "Addition et soustraction de fractions de dénominateurs quelconques mais simples."
+                source: { doc: annexe, page: 9 }
+              - id: nombres-rationnels-automatisme-02
+                intitule: "Comparaison de fractions."
+                extrait: "Comparaison de fractions."
+                source: { doc: annexe, page: 9 }
+              - id: nombres-rationnels-automatisme-03
+                intitule: "Savoir qu’une fraction est aussi le quotient : 3/7 (le nombre, qui, multiplié par 7 donne 3, donc savoir que 7 × 3/7 = 3)."
+                extrait: "Savoir qu’une fraction est aussi le quotient : 3/7 (le nombre, qui, multiplié par 7 donne 3, donc savoir que 7 × 3/7 = 3)."
+                source: { doc: annexe, page: 9 }
+              - id: nombres-rationnels-automatisme-04
+                intitule: "Savoir que prendre la fraction d’un nombre revient à multiplier la fraction par ce nombre."
+                extrait: "Savoir que prendre la fraction d’un nombre revient à multiplier la fraction par ce nombre."
+                source: { doc: annexe, page: 9 }
+          - id: fractions-simplifier
+            intitule: "Simplifier une fraction."
+            extrait: "Simplifier une fraction."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["simplifier", "fraction", "fraction irréductible"]
+          - id: nombre-rationnel
+            intitule: "Définir la notion de nombre rationnel : le quotient de deux nombres entiers relatifs."
+            extrait: "Définir la notion de nombre rationnel : le quotient de deux nombres entiers relatifs."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["nombre rationnel", "quotient", "entiers relatifs"]
+          - id: oppose-rationnel
+            intitule: "Exprimer l’opposé d’un nombre rationnel."
+            extrait: "Exprimer l’opposé d’un nombre rationnel."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["opposé", "nombre rationnel", "fraction négative"]
+          - id: rationnels-produit
+            intitule: "Calculer le produit de nombres rationnels."
+            extrait: "Calculer le produit de nombres rationnels."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["produit", "multiplication de fractions", "rationnels"]
+          - id: fraction-d-une-fraction
+            intitule: "Calculer et représenter la fraction d’une fraction, d’un nombre, d’une quantité."
+            extrait: "Calculer et représenter la fraction d’une fraction, d’un nombre, d’une quantité."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["fraction d'une fraction", "fraction d'un nombre", "quantité"]
+          - id: inverse-definition
+            intitule: "Définir l’inverse d’un nombre et connaitre sa notation."
+            extrait: "Définir l’inverse d’un nombre et connaitre sa notation."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["inverse", "notation", "1/x"]
+          - id: inverse-fraction
+            intitule: "Déterminer l’inverse d’une fraction."
+            extrait: "Déterminer l’inverse d’une fraction."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["inverse", "fraction", "retourner"]
+          - id: fractions-division
+            intitule: "Diviser des fractions."
+            extrait: "Diviser des fractions."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["division de fractions", "inverse", "fraction"]
+          - id: fractions-expressions
+            intitule: "Calculer la valeur d’expressions comportant plusieurs opérations avec des fractions."
+            extrait: "Calculer la valeur d’expressions comportant plusieurs opérations avec des fractions."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["expression", "opérations avec des fractions", "priorités"]
+          - id: fractions-problemes
+            intitule: "Résoudre des problèmes mobilisant les opérations sur les fractions : addition, soustraction, multiplication, division, inverse."
+            extrait: "Résoudre des problèmes mobilisant les opérations sur les fractions : addition, soustraction, multiplication, division, inverse."
+            source: { doc: annexe, page: 9 }
+            motsCles: ["problème", "fractions", "inverse", "quotient"]
+          - id: puissances-automatismes
+            intitule: "Automatismes"
+            extrait: "Connaitre et reconnaitre les carrés parfaits des entiers de 0 à 12. …"
+            source: { doc: annexe, page: 9 }
+            motsCles: ["automatismes", "puissances", "entraînement"]
+            sousItems:
+              - id: puissances-automatisme-01
+                intitule: "Connaitre et reconnaitre les carrés parfaits des entiers de 0 à 12."
+                extrait: "Connaitre et reconnaitre les carrés parfaits des entiers de 0 à 12."
+                source: { doc: annexe, page: 9 }
+              - id: puissances-automatisme-02
+                intitule: "Multiplier et diviser par 10, 100, 1 000 ; savoir compléter 1 200 = 1,2 × …"
+                extrait: "Multiplier et diviser par 10, 100, 1 000 ; savoir compléter 1 200 = 1,2 × …"
+                source: { doc: annexe, page: 9 }
+              - id: puissances-automatisme-03
+                intitule: "Puissances simples : 2² = 4 ; 2³ = 8 ; 3³ = 27."
+                extrait: "Puissances simples : 2² = 4 ; 2³ = 8 ; 3³ = 27."
+                source: { doc: annexe, page: 9 }
+              - id: puissances-automatisme-04
+                intitule: "10² = 100 ; 10³ = 1 000."
+                extrait: "10² = 100 ; 10³ = 1 000."
+                source: { doc: annexe, page: 9 }
+          - id: puissances-exposant-positif
+            intitule: "Définir les puissances d’exposant positif d’un nombre a."
+            extrait: "Définir les puissances d’exposant positif d’un nombre a."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissance", "exposant positif", "définition"]
+          - id: puissances-produit-meme-base
+            intitule: "Multiplier des puissances d’exposant entier naturel d’un même nombre entre elles."
+            extrait: "Multiplier des puissances d’exposant entier naturel d’un même nombre entre elles."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissances", "produit", "même nombre", "exposants"]
+          - id: puissances-produit-meme-exposant
+            intitule: "Multiplier des puissances d’un même exposant entier naturel de deux nombres entre elles."
+            extrait: "Multiplier des puissances d’un même exposant entier naturel de deux nombres entre elles."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissances", "même exposant", "produit"]
+          - id: puissances-problemes
+            intitule: "Résoudre des problèmes faisant intervenir des puissances."
+            extrait: "Résoudre des problèmes faisant intervenir des puissances."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissances", "problème"]
+          - id: racine-carree-automatismes
+            intitule: "Automatismes"
+            extrait: "Donner les carrés des nombres entiers compris entre 0 et 12."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["automatismes", "racine carrée", "entraînement"]
+            sousItems:
+              - id: racine-carree-automatisme-01
+                intitule: "Donner les carrés des nombres entiers compris entre 0 et 12."
+                extrait: "Donner les carrés des nombres entiers compris entre 0 et 12."
+                source: { doc: annexe, page: 10 }
+          - id: racine-carree-definition
+            intitule: "Comprendre et connaitre la définition de la racine carrée d’un nombre positif."
+            extrait: "Comprendre et connaitre la définition de la racine carrée d’un nombre positif."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["racine carrée", "définition", "nombre positif"]
+          - id: racine-carree-encadrement
+            intitule: "Encadrer la racine carrée d’un entier par deux nombres entiers consécutifs."
+            extrait: "Encadrer la racine carrée d’un entier par deux nombres entiers consécutifs."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["racine carrée", "encadrer", "entiers consécutifs"]
+          - id: calcul-litteral-automatismes
+            intitule: "Automatismes"
+            extrait: "Donner la valeur d’expressions numériques simples. …"
+            source: { doc: annexe, page: 10 }
+            motsCles: ["automatismes", "calcul littéral et algébrique", "entraînement"]
+            sousItems:
+              - id: calcul-litteral-automatisme-01
+                intitule: "Donner la valeur d’expressions numériques simples."
+                extrait: "Donner la valeur d’expressions numériques simples."
+                source: { doc: annexe, page: 10 }
+              - id: calcul-litteral-automatisme-02
+                intitule: "Résoudre des équations du type a𝑥 = c et 𝑥 + b = c, où a, b et c sont des nombres."
+                extrait: "Résoudre des équations du type a𝑥 = c et 𝑥 + b = c, où a, b et c sont des nombres."
+                source: { doc: annexe, page: 10 }
+              - id: calcul-litteral-automatisme-03
+                intitule: "Écrire 3 × 𝑥 sous la forme 3𝑥 et savoir que 3𝑥 c’est 3 × 𝑥."
+                extrait: "Écrire 3 × 𝑥 sous la forme 3𝑥 et savoir que 3𝑥 c’est 3 × 𝑥."
+                source: { doc: annexe, page: 10 }
+              - id: calcul-litteral-automatisme-04
+                intitule: "Connaitre et utiliser : 1 × 𝑥 = 𝑥 ; 𝑥 + 𝑥 = 2𝑥 ; 𝑥 × 𝑥 = 𝑥² ; 3𝑥 + 2𝑥 = 5𝑥 ; 3𝑥 × 2𝑥 = 6𝑥²."
+                extrait: "Connaitre et utiliser : 1 × 𝑥 = 𝑥 ; 𝑥 + 𝑥 = 2𝑥 ; 𝑥 × 𝑥 = 𝑥² ; 3𝑥 + 2𝑥 = 5𝑥 ; 3𝑥 × 2𝑥 = 6𝑥²."
+                source: { doc: annexe, page: 10 }
+              - id: calcul-litteral-automatisme-05
+                intitule: "Donner le double, le triple, la moitié, le prédécesseur, le successeur, le carré d’un nombre."
+                extrait: "Donner le double, le triple, la moitié, le prédécesseur, le successeur, le carré d’un nombre."
+                source: { doc: annexe, page: 10 }
+              - id: calcul-litteral-automatisme-06
+                intitule: "Tester si un nombre vérifie une égalité."
+                extrait: "Tester si un nombre vérifie une égalité."
+                source: { doc: annexe, page: 10 }
+          - id: formules-vraisemblance
+            intitule: "Produire des formules et tester leur vraisemblance : aires de formes géométriques simples, nombres pairs/impairs, etc."
+            extrait: "Produire des formules et tester leur vraisemblance : aires de formes géométriques simples, nombres pairs/impairs, etc."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["formule", "vraisemblance", "aire", "nombres pairs"]
+          - id: distributivite-developper-factoriser
+            intitule: "Connaitre et utiliser la distributivité simple pour développer et factoriser une expression algébrique."
+            extrait: "Connaitre et utiliser la distributivité simple pour développer et factoriser une expression algébrique."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["distributivité", "développer", "factoriser"]
+          - id: calcul-algebrique-demonstration
+            intitule: "Utiliser le calcul algébrique pour produire des démonstrations."
+            extrait: "Utiliser le calcul algébrique pour produire des démonstrations."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["calcul algébrique", "démonstration", "preuve"]
+          - id: equation-premier-degre
+            intitule: "Résoudre une équation du premier degré du type a𝑥 + b = c."
+            extrait: "Résoudre une équation du premier degré du type a𝑥 + b = c."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["équation", "premier degré", "ax + b = c"]
+          - id: mise-en-equation
+            intitule: "Mettre en équation un problème et le résoudre à l’aide d’une équation du premier degré du type a𝑥 + b = c𝑥 + d."
+            extrait: "Mettre en équation un problème et le résoudre à l’aide d’une équation du premier degré du type a𝑥 + b = c𝑥 + d."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["mise en équation", "problème", "équation du premier degré"]
+          - id: conjectures-equation-tableur
+            intitule: "Formuler des conjectures à l’aide d’un algorithme ou d’un tableur pour résoudre de manière exacte ou approchée une équation."
+            extrait: "Formuler des conjectures à l’aide d’un algorithme ou d’un tableur pour résoudre de manière exacte ou approchée une équation."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["conjecture", "algorithme", "tableur", "équation"]
+      - id: espace-geometrie
+        intitule: "Espace et géométrie"
+        items:
+          - id: transformations-automatismes
+            intitule: "Automatismes"
+            extrait: "Construire le symétrique d’un point par demi-tour."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["automatismes", "transformations", "entraînement"]
+            sousItems:
+              - id: transformations-automatisme-01
+                intitule: "Construire le symétrique d’un point par demi-tour."
+                extrait: "Construire le symétrique d’un point par demi-tour."
+                source: { doc: annexe, page: 14 }
+          - id: reperage-automatismes
+            intitule: "Automatismes"
+            extrait: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif. …"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["automatismes", "repérage sur une droite et dans le plan", "entraînement"]
+            sousItems:
+              - id: reperage-automatisme-01
+                intitule: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif."
+                extrait: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif."
+                source: { doc: annexe, page: 14 }
+              - id: reperage-automatisme-02
+                intitule: "Repérer un nombre relatif sur une droite graduée."
+                extrait: "Repérer un nombre relatif sur une droite graduée."
+                source: { doc: annexe, page: 14 }
+              - id: reperage-automatisme-03
+                intitule: "Dans le plan muni d’un repère orthogonal : • lire les coordonnées d’un point donné ; • placer un point de coordonnées données."
+                extrait: "Dans le plan muni d’un repère orthogonal : • lire les coordonnées d’un point donné ; • placer un point de coordonnées données."
+                source: { doc: annexe, page: 14 }
+          - id: representation-espace-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre les solides : cube, pavé, cylindre, prisme droit. …"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["automatismes", "représentation de l’espace", "entraînement"]
+            sousItems:
+              - id: representation-espace-automatisme-01
+                intitule: "Reconnaitre les solides : cube, pavé, cylindre, prisme droit."
+                extrait: "Reconnaitre les solides : cube, pavé, cylindre, prisme droit."
+                source: { doc: annexe, page: 14 }
+              - id: representation-espace-automatisme-02
+                intitule: "Connaitre et utiliser les formules du volume d’un cube, d’un pavé, d’un prisme, d’un cylindre."
+                extrait: "Connaitre et utiliser les formules du volume d’un cube, d’un pavé, d’un prisme, d’un cylindre."
+                source: { doc: annexe, page: 14 }
+              - id: representation-espace-automatisme-03
+                intitule: "Reconnaitre la base d’un prisme donné en perspective cavalière."
+                extrait: "Reconnaitre la base d’un prisme donné en perspective cavalière."
+                source: { doc: annexe, page: 14 }
+              - id: representation-espace-automatisme-04
+                intitule: "Savoir calculer l’aire des figures planes usuelles : triangle, rectangle, disque."
+                extrait: "Savoir calculer l’aire des figures planes usuelles : triangle, rectangle, disque."
+                source: { doc: annexe, page: 14 }
+          - id: reconnaitre-pyramide-cone
+            intitule: "Reconnaitre des solides (pyramide, cône de révolution)."
+            extrait: "Reconnaitre des solides (pyramide, cône de révolution)."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["pyramide", "cône de révolution", "solides"]
+          - id: representations-solides
+            intitule: "Construire et mettre en relation différentes représentations des solides (pavé droit, cube, cylindre de révolution, prisme droit, pyramides et cônes de révolution)."
+            extrait: "Construire et mettre en relation différentes représentations des solides (pavé droit, cube, cylindre de révolution, prisme droit, pyramides et cônes de révolution)."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["représentation", "solides", "perspective cavalière", "patron"]
+          - id: volume-pyramide-cone
+            intitule: "Connaitre le volume de la pyramide et du cône de révolution."
+            extrait: "Connaitre le volume de la pyramide et du cône de révolution."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["volume", "pyramide", "cône de révolution"]
+          - id: parallelogrammes-translations-automatismes
+            intitule: "Automatismes"
+            extrait: "Dire si des figures planes sont images l’une de l’autre par une symétrie axiale (dont on identifie l’axe) ou par un demi-tour (dont on identifie le centre). …"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["automatismes", "parallélogrammes et translations", "entraînement"]
+            sousItems:
+              - id: parallelogrammes-translations-automatisme-01
+                intitule: "Dire si des figures planes sont images l’une de l’autre par une symétrie axiale (dont on identifie l’axe) ou par un demi-tour (dont on identifie le centre)."
+                extrait: "Dire si des figures planes sont images l’une de l’autre par une symétrie axiale (dont on identifie l’axe) ou par un demi-tour (dont on identifie le centre)."
+                source: { doc: annexe, page: 14 }
+              - id: parallelogrammes-translations-automatisme-02
+                intitule: "Dans une configuration donnée, déterminer les images de figures, de droites, de segments, de points par une symétrie axiale ou un demi-tour."
+                extrait: "Dans une configuration donnée, déterminer les images de figures, de droites, de segments, de points par une symétrie axiale ou un demi-tour."
+                source: { doc: annexe, page: 14 }
+              - id: parallelogrammes-translations-automatisme-03
+                intitule: "Reconnaitre un parallélogramme à l’aide de sa définition ou d’une propriété caractéristique grâce aux codages."
+                extrait: "Reconnaitre un parallélogramme à l’aide de sa définition ou d’une propriété caractéristique grâce aux codages."
+                source: { doc: annexe, page: 14 }
+              - id: parallelogrammes-translations-automatisme-04
+                intitule: "Reconnaitre un parallélogramme particulier à partir de ses propriétés caractéristiques, notamment à partir des propriétés de ses diagonales."
+                extrait: "Reconnaitre un parallélogramme particulier à partir de ses propriétés caractéristiques, notamment à partir des propriétés de ses diagonales."
+                source: { doc: annexe, page: 14 }
+          - id: translation-effet
+            intitule: "Comprendre l’effet d’une translation."
+            extrait: "Comprendre l’effet d’une translation."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["translation", "image", "déplacement"]
+          - id: translation-parallelogrammes-angles
+            intitule: "Faire le lien avec les parallélogrammes, les angles."
+            extrait: "Faire le lien avec les parallélogrammes, les angles."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["translation", "parallélogramme", "angles"]
+          - id: translation-conservation
+            intitule: "Connaitre et utiliser les propriétés de conservations des translations."
+            extrait: "Connaitre et utiliser les propriétés de conservations des translations."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["translation", "conservation", "longueurs", "angles", "aires"]
+          - id: triangles-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre des droites remarquables, y compris dans les triangles particuliers (médiatrices, médianes, hauteurs, bissectrices)."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["automatismes", "triangles", "entraînement"]
+            sousItems:
+              - id: triangles-automatisme-01
+                intitule: "Reconnaitre des droites remarquables, y compris dans les triangles particuliers (médiatrices, médianes, hauteurs, bissectrices)."
+                extrait: "Reconnaitre des droites remarquables, y compris dans les triangles particuliers (médiatrices, médianes, hauteurs, bissectrices)."
+                source: { doc: annexe, page: 14 }
+          - id: droite-des-milieux
+            intitule: "Connaitre les trois théorèmes relatifs à la droite des milieux dans un triangle."
+            extrait: "Connaitre les trois théorèmes relatifs à la droite des milieux dans un triangle."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["droite des milieux", "triangle", "milieux", "parallèle"]
+          - id: pythagore
+            intitule: "Connaitre le théorème de Pythagore, sa réciproque, sa contraposée."
+            extrait: "Connaitre le théorème de Pythagore, sa réciproque, sa contraposée."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["théorème de Pythagore", "réciproque", "contraposée", "triangle rectangle"]
+          - id: logique-reciproque-contraposee
+            intitule: "Mener un travail de logique sur la réciproque et la contraposée."
+            extrait: "Mener un travail de logique sur la réciproque et la contraposée."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["réciproque", "contraposée", "logique", "implication"]
+          - id: triangle-rectangle-cercle-circonscrit
+            intitule: "Caractériser un triangle rectangle à l’aide de son cercle circonscrit, par son inscription dans un demi-cercle dont le diamètre est un côté du triangle."
+            extrait: "Caractériser un triangle rectangle à l’aide de son cercle circonscrit, par son inscription dans un demi-cercle dont le diamètre est un côté du triangle."
+            source: { doc: annexe, page: 14 }
+            motsCles: ["triangle rectangle", "cercle circonscrit", "demi-cercle", "diamètre"]
+          - id: centre-cercle-circonscrit-rectangle
+            intitule: "Déterminer le centre du cercle circonscrit d’un triangle rectangle."
+            extrait: "Déterminer le centre du cercle circonscrit d’un triangle rectangle."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["centre du cercle circonscrit", "triangle rectangle", "milieu de l'hypoténuse"]
+          - id: construire-rectangles-sans-equerre
+            intitule: "Construire des rectangles sans équerre."
+            extrait: "Construire des rectangles sans équerre."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["rectangle", "construction", "sans équerre"]
+      - id: donnees-probabilites
+        intitule: "Organisation et gestion de données et probabilités"
+        items:
+          - id: statistiques-automatismes
+            intitule: "Automatismes"
+            extrait: "Calculer une moyenne pour un très petit nombre de valeurs. …"
+            source: { doc: annexe, page: 17 }
+            motsCles: ["automatismes", "statistiques", "entraînement"]
+            sousItems:
+              - id: statistiques-automatisme-01
+                intitule: "Calculer une moyenne pour un très petit nombre de valeurs."
+                extrait: "Calculer une moyenne pour un très petit nombre de valeurs."
+                source: { doc: annexe, page: 17 }
+              - id: statistiques-automatisme-02
+                intitule: "Calculer un effectif manquant dans un tableau pour un petit nombre de valeurs."
+                extrait: "Calculer un effectif manquant dans un tableau pour un petit nombre de valeurs."
+                source: { doc: annexe, page: 17 }
+              - id: statistiques-automatisme-03
+                intitule: "Calculer une fréquence simple."
+                extrait: "Calculer une fréquence simple."
+                source: { doc: annexe, page: 17 }
+          - id: moyenne-ponderee
+            intitule: "Calculer une moyenne pondérée dans le cas d’une série discrète de petits effectifs présentée sous forme de données brutes, d’un tableau ou d’un diagramme en barres."
+            extrait: "Calculer une moyenne pondérée dans le cas d’une série discrète de petits effectifs présentée sous forme de données brutes, d’un tableau ou d’un diagramme en barres."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["moyenne pondérée", "effectifs", "série statistique"]
+          - id: mediane
+            intitule: "Déterminer une médiane et l’interpréter dans le cas d’une série de petit effectif présentée sous forme de données brutes."
+            extrait: "Déterminer une médiane et l’interpréter dans le cas d’une série de petit effectif présentée sous forme de données brutes."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["médiane", "série", "interpréter"]
+          - id: etendue
+            intitule: "Calculer et interpréter l’étendue d’une série présentée sous forme de données brutes, d’un tableau, d’un diagramme en barres, d’un diagramme circulaire."
+            extrait: "Calculer et interpréter l’étendue d’une série présentée sous forme de données brutes, d’un tableau, d’un diagramme en barres, d’un diagramme circulaire."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["étendue", "série statistique", "interpréter"]
+          - id: mediane-moyenne-valeur-extreme
+            intitule: "Comprendre l’évolution de la médiane et de la moyenne quand on ajoute une valeur extrême."
+            extrait: "Comprendre l’évolution de la médiane et de la moyenne quand on ajoute une valeur extrême."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["médiane", "moyenne", "valeur extrême"]
+          - id: problemes-indicateurs
+            intitule: "Résoudre des problèmes faisant intervenir les différents indicateurs."
+            extrait: "Résoudre des problèmes faisant intervenir les différents indicateurs."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["indicateurs", "moyenne", "médiane", "étendue", "problème"]
+          - id: comparaison-series
+            intitule: "Résoudre des problèmes de comparaison de séries statistiques."
+            extrait: "Résoudre des problèmes de comparaison de séries statistiques."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["comparer des séries", "statistiques", "problème"]
+          - id: tableur-indicateurs
+            intitule: "Utiliser le tableur pour calculer une moyenne, une médiane et l’étendue d’une série statistique."
+            extrait: "Utiliser le tableur pour calculer une moyenne, une médiane et l’étendue d’une série statistique."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["tableur", "moyenne", "médiane", "étendue"]
+          - id: probabilite-vocabulaire-ensembliste
+            intitule: "Utiliser le vocabulaire et les notations ensemblistes pour décrire une expérience aléatoire dans des cas simples et définir la notion d’évènement."
+            extrait: "Utiliser le vocabulaire et les notations ensemblistes pour décrire une expérience aléatoire dans des cas simples et définir la notion d’évènement."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["notations ensemblistes", "expérience aléatoire", "évènement"]
+          - id: complementaire-reunion-intersection
+            intitule: "Définir : complémentaire, réunion, intersection, ensemble vide (évènement impossible)."
+            extrait: "Définir : complémentaire, réunion, intersection, ensemble vide (évènement impossible)."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["complémentaire", "réunion", "intersection", "ensemble vide"]
+          - id: probabilite-evenement-contraire
+            intitule: "Calculer la probabilité d’un évènement et de l’évènement contraire."
+            extrait: "Calculer la probabilité d’un évènement et de l’évènement contraire."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["probabilité", "évènement contraire", "calcul"]
+          - id: experiences-deux-epreuves
+            intitule: "Exemples simples d’expériences aléatoires à deux épreuves (par exemple, lancer de deux pièces, d’une pièce et d’un dé, de deux dés, etc.)."
+            extrait: "Exemples simples d’expériences aléatoires à deux épreuves (par exemple, lancer de deux pièces, d’une pièce et d’un dé, de deux dés, etc.)."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["deux épreuves", "expérience aléatoire", "deux dés", "deux pièces"]
+          - id: distributions-frequentielle-probabiliste
+            intitule: "À partir de la répétition d’une expérience aléatoire, réalisée matériellement ou simulée, comparer des graphiques de distributions (fréquentielle et probabiliste)."
+            extrait: "À partir de la répétition d’une expérience aléatoire, réalisée matériellement ou simulée, comparer des graphiques de distributions (fréquentielle et probabiliste)."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["distribution", "fréquence", "probabilité", "simulation"]
+          - id: fluctuation-frequences
+            intitule: "Observer la fluctuation des fréquences pour un nombre de répétitions fixé de l’expérience aléatoire."
+            extrait: "Observer la fluctuation des fréquences pour un nombre de répétitions fixé de l’expérience aléatoire."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["fluctuation", "fréquences", "répétitions"]
+      - id: proportionnalite-fonctions
+        intitule: "Proportionnalité, fonctions"
+        items:
+          - id: proportionnalite-automatismes
+            intitule: "Automatismes"
+            extrait: "Déterminer a % de c quand a vaut 100, 50, 25, 10, 1. …"
+            source: { doc: annexe, page: 19 }
+            motsCles: ["automatismes", "proportionnalité", "entraînement"]
+            sousItems:
+              - id: proportionnalite-automatisme-01
+                intitule: "Déterminer a % de c quand a vaut 100, 50, 25, 10, 1."
+                extrait: "Déterminer a % de c quand a vaut 100, 50, 25, 10, 1."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-02
+                intitule: "Compléter : 20 % de 120 = … ; 30 = …/100 × 1 000."
+                extrait: "Compléter : 20 % de 120 = … ; 30 = …/100 × 1 000."
+                source: { doc: annexe, page: 19 }
+          - id: grandeurs-quotients
+            intitule: "Utiliser des grandeurs quotients, avec ou sans unités."
+            extrait: "Utiliser des grandeurs quotients, avec ou sans unités."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["grandeur quotient", "unités", "vitesse", "densité"]
+          - id: rapport-ratio
+            intitule: "Comparer deux nombres ou deux grandeurs à l’aide de leur rapport ou ratio."
+            extrait: "Comparer deux nombres ou deux grandeurs à l’aide de leur rapport ou ratio."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["rapport", "ratio", "comparer"]
+          - id: egalite-de-rapports
+            intitule: "Exprimer la proportionnalité entre deux suites de nombres par des égalités de rapports ou sous forme de ratio."
+            extrait: "Exprimer la proportionnalité entre deux suites de nombres par des égalités de rapports ou sous forme de ratio."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["égalité de rapports", "proportionnalité", "ratio"]
+          - id: quatrieme-proportionnelle
+            intitule: "Déterminer une quatrième proportionnelle."
+            extrait: "Déterminer une quatrième proportionnelle."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["quatrième proportionnelle", "produit en croix", "proportionnalité"]
+          - id: pourcentages-calculs
+            intitule: "Calculer avec des pourcentages."
+            extrait: "Calculer avec des pourcentages."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["pourcentage", "calcul"]
+          - id: coefficient-multiplicateur-evolution
+            intitule: "Rendre compte d’une augmentation ou une diminution exprimée en pourcentages au moyen d’un coefficient multiplicateur"
+            extrait: "Rendre compte d’une augmentation ou une diminution exprimée en pourcentages au moyen d’un coefficient multiplicateur"
+            source: { doc: annexe, page: 19 }
+            motsCles: ["augmentation", "diminution", "pourcentage", "coefficient multiplicateur"]
+          - id: coefficient-multiplicateur-definition
+            intitule: "Définir le coefficient multiplicateur."
+            extrait: "Définir le coefficient multiplicateur."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["coefficient multiplicateur", "définition"]
+          - id: partage-proportionnel
+            intitule: "Résoudre des problèmes de partage proportionnel."
+            extrait: "Résoudre des problèmes de partage proportionnel."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["partage proportionnel", "ratio", "problème"]
+          - id: programme-de-calcul
+            intitule: "Savoir appliquer un programme de calcul à deux (plusieurs) étapes à un nombre simple puis à une variable."
+            extrait: "Savoir appliquer un programme de calcul à deux (plusieurs) étapes à un nombre simple puis à une variable."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["programme de calcul", "variable", "étapes"]
+          - id: programme-de-calcul-inverse
+            intitule: "Savoir retrouver le nombre de départ après avoir remonté un programme de calcul simple."
+            extrait: "Savoir retrouver le nombre de départ après avoir remonté un programme de calcul simple."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["programme de calcul", "nombre de départ", "opérations inverses"]
+          - id: formule-litterale-dependance
+            intitule: "Produire une formule littérale représentant la dépendance d’une grandeur en fonction d’une autre."
+            extrait: "Produire une formule littérale représentant la dépendance d’une grandeur en fonction d’une autre."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["formule littérale", "dépendance", "grandeur"]
+          - id: graphique-dependance
+            intitule: "Représenter l’expression d’une grandeur en fonction d’une autre par un graphique."
+            extrait: "Représenter l’expression d’une grandeur en fonction d’une autre par un graphique."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["graphique", "grandeur en fonction d'une autre", "représenter"]
+          - id: comprendre-dependance
+            intitule: "Comprendre la dépendance d’une grandeur en fonction d’une autre."
+            extrait: "Comprendre la dépendance d’une grandeur en fonction d’une autre."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["dépendance", "fonction", "grandeurs"]
+      - id: pensee-informatique
+        intitule: "La pensée informatique"
+        items:
+          - id: conditions-simples
+            intitule: "Représenter des conditions simples."
+            extrait: "Représenter des conditions simples."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["condition", "test", "booléen"]
+          - id: instructions-conditionnelles
+            intitule: "Écrire des instructions conditionnelles."
+            extrait: "Écrire des instructions conditionnelles."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["si... alors", "instruction conditionnelle", "condition"]
+          - id: variable
+            intitule: "Manipuler une variable."
+            extrait: "Manipuler une variable."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["variable", "programmation", "affectation"]
+          - id: ecrire-programme-simple
+            intitule: "Écrire un programme simple donné pour réaliser un objectif ou résoudre un problème."
+            extrait: "Écrire un programme simple donné pour réaliser un objectif ou résoudre un problème."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["écrire un programme", "objectif", "problème"]
+          - id: modifier-programme
+            intitule: "Modifier un programme donné pour changer son comportement."
+            extrait: "Modifier un programme donné pour changer son comportement."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["modifier un programme", "comportement"]
+  - niveau: 3e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres et calculs"
+        items:
+          - id: nombres-rationnels-automatismes
+            intitule: "Automatismes"
+            extrait: "Additionner, soustraire, multiplier et diviser des fractions."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["automatismes", "nombres rationnels", "entraînement"]
+            sousItems:
+              - id: nombres-rationnels-automatisme-01
+                intitule: "Additionner, soustraire, multiplier et diviser des fractions."
+                extrait: "Additionner, soustraire, multiplier et diviser des fractions."
+                source: { doc: annexe, page: 10 }
+          - id: fraction-irreductible
+            intitule: "Mettre une fraction sous forme irréductible."
+            extrait: "Mettre une fraction sous forme irréductible."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["fraction irréductible", "simplifier", "PGCD"]
+          - id: rendre-irreductible
+            intitule: "Rendre irréductible une fraction."
+            extrait: "Rendre irréductible une fraction."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["rendre irréductible", "simplification", "fraction"]
+          - id: problemes-fractions
+            intitule: "Résoudre des problèmes faisant appel à des fractions."
+            extrait: "Résoudre des problèmes faisant appel à des fractions."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["problème", "fractions"]
+          - id: puissances-automatismes
+            intitule: "Automatismes"
+            extrait: "Puissance comme multiplication itérée : 3 × 3 × 3 × 3 = 3⁴. …"
+            source: { doc: annexe, page: 10 }
+            motsCles: ["automatismes", "puissances", "entraînement"]
+            sousItems:
+              - id: puissances-automatisme-01
+                intitule: "Puissance comme multiplication itérée : 3 × 3 × 3 × 3 = 3⁴."
+                extrait: "Puissance comme multiplication itérée : 3 × 3 × 3 × 3 = 3⁴."
+                source: { doc: annexe, page: 10 }
+              - id: puissances-automatisme-02
+                intitule: "Multiplication de puissances d’exposant positif d’un nombre."
+                extrait: "Multiplication de puissances d’exposant positif d’un nombre."
+                source: { doc: annexe, page: 10 }
+              - id: puissances-automatisme-03
+                intitule: "Multiplication de puissances de même exposant positif de deux nombres."
+                extrait: "Multiplication de puissances de même exposant positif de deux nombres."
+                source: { doc: annexe, page: 10 }
+          - id: puissances-exposant-negatif
+            intitule: "Définir les puissances d’exposant négatif d’un nombre."
+            extrait: "Définir les puissances d’exposant négatif d’un nombre."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissance", "exposant négatif", "inverse"]
+          - id: puissances-produit-quotient
+            intitule: "Multiplier et diviser des puissances."
+            extrait: "Multiplier et diviser des puissances."
+            source: { doc: annexe, page: 10 }
+            motsCles: ["puissances", "multiplier", "diviser", "règles de calcul"]
+          - id: notation-scientifique
+            intitule: "Déterminer la notation scientifique d’un nombre."
+            extrait: "Déterminer la notation scientifique d’un nombre."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["notation scientifique", "puissance de dix", "grand nombre"]
+          - id: problemes-notation-scientifique
+            intitule: "Résoudre des problèmes notamment en utilisant la notation scientifique."
+            extrait: "Résoudre des problèmes notamment en utilisant la notation scientifique."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["problème", "notation scientifique", "puissances de dix"]
+          - id: racine-carree-automatismes
+            intitule: "Automatismes"
+            extrait: "Donner les carrés des nombres entiers compris entre 0 et 12."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["automatismes", "racine carrée", "entraînement"]
+            sousItems:
+              - id: racine-carree-automatisme-01
+                intitule: "Donner les carrés des nombres entiers compris entre 0 et 12."
+                extrait: "Donner les carrés des nombres entiers compris entre 0 et 12."
+                source: { doc: annexe, page: 11 }
+          - id: equation-x-carre
+            intitule: "Résoudre analytiquement et graphiquement des équations de la forme 𝑥² = a."
+            extrait: "Résoudre analytiquement et graphiquement des équations de la forme 𝑥² = a."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["équation", "x² = a", "racine carrée", "solutions"]
+          - id: racine-carree-problemes
+            intitule: "Résoudre des problèmes utilisant la racine carrée."
+            extrait: "Résoudre des problèmes utilisant la racine carrée."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["racine carrée", "problème"]
+          - id: multiples-diviseurs-automatismes
+            intitule: "Automatismes"
+            extrait: "Factoriser un nombre entier positif : 60 = 2² × 3 × 5. …"
+            source: { doc: annexe, page: 11 }
+            motsCles: ["automatismes", "multiples et diviseurs", "entraînement"]
+            sousItems:
+              - id: multiples-diviseurs-automatisme-01
+                intitule: "Factoriser un nombre entier positif : 60 = 2² × 3 × 5."
+                extrait: "Factoriser un nombre entier positif : 60 = 2² × 3 × 5."
+                source: { doc: annexe, page: 11 }
+              - id: multiples-diviseurs-automatisme-02
+                intitule: "Simplifier une fraction dont le numérateur et le dénominateur sont dans une même table de multiplication, par exemple 15/35 et 63/14 ."
+                extrait: "Simplifier une fraction dont le numérateur et le dénominateur sont dans une même table de multiplication, par exemple 15/35 et 63/14 ."
+                source: { doc: annexe, page: 11 }
+              - id: multiples-diviseurs-automatisme-03
+                intitule: "Trouver un dénominateur commun à deux fractions pour les additionner, les soustraire ou les comparer."
+                extrait: "Trouver un dénominateur commun à deux fractions pour les additionner, les soustraire ou les comparer."
+                source: { doc: annexe, page: 11 }
+              - id: multiples-diviseurs-automatisme-04
+                intitule: "Appliquer les critères de divisibilité par 2, 3, 5, 9."
+                extrait: "Appliquer les critères de divisibilité par 2, 3, 5, 9."
+                source: { doc: annexe, page: 11 }
+          - id: calcul-litteral-automatismes
+            intitule: "Automatismes"
+            extrait: "Résoudre des équations du type a𝑥 = c, 𝑥 + b = c, a𝑥 + b = c. …"
+            source: { doc: annexe, page: 11 }
+            motsCles: ["automatismes", "calcul littéral et algébrique", "entraînement"]
+            sousItems:
+              - id: calcul-litteral-automatisme-01
+                intitule: "Résoudre des équations du type a𝑥 = c, 𝑥 + b = c, a𝑥 + b = c."
+                extrait: "Résoudre des équations du type a𝑥 = c, 𝑥 + b = c, a𝑥 + b = c."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-02
+                intitule: "Simplifier des expressions littérales."
+                extrait: "Simplifier des expressions littérales."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-03
+                intitule: "Calculer la valeur d’une expression algébrique avec des puissances ou non."
+                extrait: "Calculer la valeur d’une expression algébrique avec des puissances ou non."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-04
+                intitule: "Donner la nature d’une expression littérale : 3𝑥 + 2 est une somme, 5 (𝑥 + 4) est un produit."
+                extrait: "Donner la nature d’une expression littérale : 3𝑥 + 2 est une somme, 5 (𝑥 + 4) est un produit."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-05
+                intitule: "Développer et factoriser une expression simple."
+                extrait: "Développer et factoriser une expression simple."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-06
+                intitule: "Donner l’expression générique d’un nombre pair, d’un nombre impair."
+                extrait: "Donner l’expression générique d’un nombre pair, d’un nombre impair."
+                source: { doc: annexe, page: 11 }
+              - id: calcul-litteral-automatisme-07
+                intitule: "Prendre l’opposé d’une expression : savoir que – (5 – 4𝑥) = –5 + 4𝑥."
+                extrait: "Prendre l’opposé d’une expression : savoir que – (5 – 4𝑥) = –5 + 4𝑥."
+                source: { doc: annexe, page: 11 }
+          - id: simplifier-facteurs-communs
+            intitule: "Simplifier des expressions produits ou des rapports comportant des facteurs communs."
+            extrait: "Simplifier des expressions produits ou des rapports comportant des facteurs communs."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["simplifier", "facteur commun", "rapport"]
+          - id: double-distributivite
+            intitule: "Utiliser la double distributivité pour développer et factoriser des expressions dont le facteur est apparent."
+            extrait: "Utiliser la double distributivité pour développer et factoriser des expressions dont le facteur est apparent."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["double distributivité", "développer", "factoriser"]
+          - id: inequation-premier-degre
+            intitule: "Résoudre analytiquement et graphiquement une inéquation du premier degré du type a𝑥 ⩾ b."
+            extrait: "Résoudre analytiquement et graphiquement une inéquation du premier degré du type a𝑥 ⩾ b."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["inéquation", "premier degré", "ax ≥ b"]
+          - id: equation-produit-nul
+            intitule: "Résoudre une équation produit nul."
+            extrait: "Résoudre une équation produit nul."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["équation produit nul", "produit de facteurs", "solutions"]
+          - id: identites-remarquables
+            intitule: "Manipuler les trois identités remarquables pour développer et factoriser : a 2 + 2ab + b 2 = (a + b) 2 a 2 – 2ab + b 2 = (a – b) 2 a 2 – b 2 = (a – b) (a + b)"
+            extrait: "Manipuler les trois identités remarquables pour développer et factoriser : a 2 + 2ab + b 2 = (a + b) 2 a 2 – 2ab + b 2 = (a – b) 2 a 2 – b 2 = (a – b) (a + b) a² + 2ab + b² = (a + b)² ; a² – 2ab + b² = (a – b)² ; a² – b² = (a – b) (a + b)"
+            source: { doc: annexe, page: 11 }
+            motsCles: ["identités remarquables", "développer", "factoriser", "carré"]
+            sousItems:
+              - id: identite-remarquable-1
+                intitule: "a² + 2ab + b² = (a + b)²"
+                extrait: "a² + 2ab + b² = (a + b)²"
+                source: { doc: annexe, page: 11 }
+              - id: identite-remarquable-2
+                intitule: "a² – 2ab + b² = (a – b)²"
+                extrait: "a² – 2ab + b² = (a – b)²"
+                source: { doc: annexe, page: 11 }
+              - id: identite-remarquable-3
+                intitule: "a² – b² = (a – b) (a + b)"
+                extrait: "a² – b² = (a – b) (a + b)"
+                source: { doc: annexe, page: 11 }
+          - id: analyse-synthese
+            intitule: "Pratiquer un raisonnement par analyse-synthèse dans le cadre d’une résolution d’équation."
+            extrait: "Pratiquer un raisonnement par analyse-synthèse dans le cadre d’une résolution d’équation."
+            source: { doc: annexe, page: 11 }
+            motsCles: ["analyse-synthèse", "raisonnement", "équation"]
+      - id: espace-geometrie
+        intitule: "Espace et géométrie"
+        items:
+          - id: reperage-automatismes
+            intitule: "Automatismes"
+            extrait: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif. …"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["automatismes", "repérage sur une droite et dans le plan", "entraînement"]
+            sousItems:
+              - id: reperage-automatisme-01
+                intitule: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif."
+                extrait: "Placer sur une droite graduée un point dont l’abscisse est un nombre relatif."
+                source: { doc: annexe, page: 15 }
+              - id: reperage-automatisme-02
+                intitule: "Repérer un nombre relatif sur une droite graduée."
+                extrait: "Repérer un nombre relatif sur une droite graduée."
+                source: { doc: annexe, page: 15 }
+              - id: reperage-automatisme-03
+                intitule: "Dans le plan muni d’un repère orthogonal : • lire les coordonnées d’un point donné ; • placer un point de coordonnées données."
+                extrait: "Dans le plan muni d’un repère orthogonal : • lire les coordonnées d’un point donné ; • placer un point de coordonnées données."
+                source: { doc: annexe, page: 15 }
+          - id: representation-espace-automatismes
+            intitule: "Automatismes"
+            extrait: "Reconnaitre des solides (pavé droit, cube, prisme droit, cylindre, pyramide, cône). …"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["automatismes", "représentation de l’espace", "entraînement"]
+            sousItems:
+              - id: representation-espace-automatisme-01
+                intitule: "Reconnaitre des solides (pavé droit, cube, prisme droit, cylindre, pyramide, cône)."
+                extrait: "Reconnaitre des solides (pavé droit, cube, prisme droit, cylindre, pyramide, cône)."
+                source: { doc: annexe, page: 15 }
+              - id: representation-espace-automatisme-02
+                intitule: "Connaitre et utiliser les formules du volume d’une pyramide ou d’un cône."
+                extrait: "Connaitre et utiliser les formules du volume d’une pyramide ou d’un cône."
+                source: { doc: annexe, page: 15 }
+              - id: representation-espace-automatisme-03
+                intitule: "Donner la nature d’une face d’une pyramide représentée en perspective cavalière."
+                extrait: "Donner la nature d’une face d’une pyramide représentée en perspective cavalière."
+                source: { doc: annexe, page: 15 }
+              - id: representation-espace-automatisme-04
+                intitule: "Identifier les patrons de pyramides données (par exemple inscrites dans un cube)."
+                extrait: "Identifier les patrons de pyramides données (par exemple inscrites dans un cube)."
+                source: { doc: annexe, page: 15 }
+          - id: boule-sphere
+            intitule: "Définir la boule et la sphère."
+            extrait: "Définir la boule et la sphère."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["boule", "sphère", "rayon", "centre"]
+          - id: grands-cercles-diametre
+            intitule: "Définir les grands cercles, le diamètre."
+            extrait: "Définir les grands cercles, le diamètre."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["grand cercle", "diamètre", "sphère"]
+          - id: sections-solides
+            intitule: "Visualiser et réaliser des sections de pavé parallèlement à une face, de cylindre parallèlement ou perpendiculairement à son axe, d’une boule."
+            extrait: "Visualiser et réaliser des sections de pavé parallèlement à une face, de cylindre parallèlement ou perpendiculairement à son axe, d’une boule."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["section", "pavé", "cylindre", "boule"]
+          - id: volume-boule
+            intitule: "Connaitre et utiliser la formule du volume d’une boule de rayon donné."
+            extrait: "Connaitre et utiliser la formule du volume d’une boule de rayon donné."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["volume", "boule", "rayon"]
+          - id: triangles-automatismes
+            intitule: "Automatismes"
+            extrait: "Utiliser la propriété du triangle rectangle et de son cercle circonscrit. …"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["automatismes", "triangles", "entraînement"]
+            sousItems:
+              - id: triangles-automatisme-01
+                intitule: "Utiliser la propriété du triangle rectangle et de son cercle circonscrit."
+                extrait: "Utiliser la propriété du triangle rectangle et de son cercle circonscrit."
+                source: { doc: annexe, page: 15 }
+              - id: triangles-automatisme-02
+                intitule: "Écrire l’égalité de Pythagore dans un triangle rectangle."
+                extrait: "Écrire l’égalité de Pythagore dans un triangle rectangle."
+                source: { doc: annexe, page: 15 }
+              - id: triangles-automatisme-03
+                intitule: "Utiliser la droite des milieux pour prouver que des droites sont parallèles, pour calculer une longueur, pour prouver qu’un point est le milieu d’un côté."
+                extrait: "Utiliser la droite des milieux pour prouver que des droites sont parallèles, pour calculer une longueur, pour prouver qu’un point est le milieu d’un côté."
+                source: { doc: annexe, page: 15 }
+          - id: thales
+            intitule: "Connaitre et appliquer le théorème de Thalès, sa réciproque, sa contraposée (configurations des triangles emboités et configuration dite du papillon)."
+            extrait: "Connaitre et appliquer le théorème de Thalès, sa réciproque, sa contraposée (configurations des triangles emboités et configuration dite du papillon)."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["théorème de Thalès", "réciproque", "contraposée", "triangles emboîtés", "papillon"]
+          - id: trigonometrie
+            intitule: "Connaitre et utiliser les lignes trigonométriques dans le triangle rectangle : cosinus, sinus, tangente."
+            extrait: "Connaitre et utiliser les lignes trigonométriques dans le triangle rectangle : cosinus, sinus, tangente."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["cosinus", "sinus", "tangente", "triangle rectangle", "trigonométrie"]
+          - id: translations-vecteurs-automatismes
+            intitule: "Automatismes"
+            extrait: "Mobiliser les connaissances sur la symétrie axiale, le demi-tour, la translation."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["automatismes", "translations et vecteurs", "entraînement"]
+            sousItems:
+              - id: translations-vecteurs-automatisme-01
+                intitule: "Mobiliser les connaissances sur la symétrie axiale, le demi-tour, la translation."
+                extrait: "Mobiliser les connaissances sur la symétrie axiale, le demi-tour, la translation."
+                source: { doc: annexe, page: 15 }
+          - id: translation-definition
+            intitule: "Définir et utiliser la translation : définition ponctuelle avec parallélogramme."
+            extrait: "Définir et utiliser la translation : définition ponctuelle avec parallélogramme."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["translation", "parallélogramme", "définition"]
+          - id: vecteurs-notions
+            intitule: "Définir et utiliser les notions de vecteur, de vecteurs égaux, de vecteur nul, d’opposé d’un vecteur."
+            extrait: "Définir et utiliser les notions de vecteur, de vecteurs égaux, de vecteur nul, d’opposé d’un vecteur."
+            source: { doc: annexe, page: 15 }
+            motsCles: ["vecteur", "vecteurs égaux", "vecteur nul", "opposé"]
+          - id: somme-vecteurs
+            intitule: "Définir et utiliser la somme de deux vecteurs par enchainement de deux translations."
+            extrait: "Définir et utiliser la somme de deux vecteurs par enchainement de deux translations."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["somme de vecteurs", "translations", "enchaînement"]
+          - id: relation-chasles
+            intitule: "Découvrir et utiliser la relation de Chasles."
+            extrait: "Découvrir et utiliser la relation de Chasles."
+            source: { doc: annexe, page: 16 }
+            motsCles: ["relation de Chasles", "vecteurs", "somme"]
+      - id: donnees-probabilites
+        intitule: "Organisation et gestion de données et probabilités"
+        items:
+          - id: statistiques-automatismes
+            intitule: "Automatismes"
+            extrait: "Calculer une moyenne. …"
+            source: { doc: annexe, page: 17 }
+            motsCles: ["automatismes", "statistiques", "entraînement"]
+            sousItems:
+              - id: statistiques-automatisme-01
+                intitule: "Calculer une moyenne."
+                extrait: "Calculer une moyenne."
+                source: { doc: annexe, page: 17 }
+              - id: statistiques-automatisme-02
+                intitule: "Donner une médiane pour une série comportant un petit nombre de valeurs."
+                extrait: "Donner une médiane pour une série comportant un petit nombre de valeurs."
+                source: { doc: annexe, page: 17 }
+              - id: statistiques-automatisme-03
+                intitule: "Calculer l’étendue d’une série."
+                extrait: "Calculer l’étendue d’une série."
+                source: { doc: annexe, page: 17 }
+          - id: effectifs-cumules
+            intitule: "Calculer des effectifs cumulés croissants."
+            extrait: "Calculer des effectifs cumulés croissants."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["effectifs cumulés croissants", "statistiques", "tableau"]
+          - id: quartiles
+            intitule: "Donner les quartiles et la médiane d’une série donnée sous forme de tableau d’effectifs ou de diagramme en barres."
+            extrait: "Donner les quartiles et la médiane d’une série donnée sous forme de tableau d’effectifs ou de diagramme en barres."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["quartiles", "médiane", "tableau d'effectifs"]
+          - id: boite-a-moustaches
+            intitule: "Construire et utiliser des boites à moustache pour représenter les valeurs de position d’une série statistique."
+            extrait: "Construire et utiliser des boites à moustache pour représenter les valeurs de position d’une série statistique."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["boîte à moustaches", "diagramme", "quartiles"]
+          - id: interpreter-donnees
+            intitule: "Comprendre et interpréter des données statistiques."
+            extrait: "Comprendre et interpréter des données statistiques."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["données statistiques", "interpréter", "comprendre"]
+          - id: tableur-indicateurs
+            intitule: "Utiliser le tableur pour calculer une moyenne, une médiane et l’étendue d’une série statistique."
+            extrait: "Utiliser le tableur pour calculer une moyenne, une médiane et l’étendue d’une série statistique."
+            source: { doc: annexe, page: 17 }
+            motsCles: ["tableur", "moyenne", "médiane", "étendue"]
+          - id: probabilite-union-intersection
+            intitule: "Connaitre et savoir appliquer la relation 𝑃(𝐴 ∪ 𝐵) + 𝑃(𝐴 ∩ 𝐵) = 𝑃(𝐴) + 𝑃(𝐵)."
+            extrait: "Connaitre et savoir appliquer la relation 𝑃(𝐴 ∪ 𝐵) + 𝑃(𝐴 ∩ 𝐵) = 𝑃(𝐴) + 𝑃(𝐵)."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["probabilité", "réunion", "intersection", "P(A ∪ B)"]
+          - id: simulation-experiences-independantes
+            intitule: "Simuler des expériences aléatoires indépendantes."
+            extrait: "Simuler des expériences aléatoires indépendantes."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["simulation", "expériences indépendantes", "aléatoire"]
+          - id: stabilisation-frequences
+            intitule: "Observer la stabilisation des fréquences lorsqu’on augmente le nombre de répétitions de l’expérience aléatoire, faire le lien entre fréquence et probabilité selon le nombre de répétitions."
+            extrait: "Observer la stabilisation des fréquences lorsqu’on augmente le nombre de répétitions de l’expérience aléatoire, faire le lien entre fréquence et probabilité selon le nombre de répétitions."
+            source: { doc: annexe, page: 18 }
+            motsCles: ["stabilisation des fréquences", "fréquence", "probabilité"]
+      - id: proportionnalite-fonctions
+        intitule: "Proportionnalité, fonctions"
+        items:
+          - id: proportionnalite-automatismes
+            intitule: "Automatismes"
+            extrait: "Partager une somme en deux parts selon un certain ratio. …"
+            source: { doc: annexe, page: 19 }
+            motsCles: ["automatismes", "proportionnalité", "entraînement"]
+            sousItems:
+              - id: proportionnalite-automatisme-01
+                intitule: "Partager une somme en deux parts selon un certain ratio."
+                extrait: "Partager une somme en deux parts selon un certain ratio."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-02
+                intitule: "Partager une masse en trois parts selon un certain ratio."
+                extrait: "Partager une masse en trois parts selon un certain ratio."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-03
+                intitule: "Partager une somme entre deux personnes âgées de 20 et 30 ans proportionnellement à leur âge."
+                extrait: "Partager une somme entre deux personnes âgées de 20 et 30 ans proportionnellement à leur âge."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-04
+                intitule: "Calculer le pourcentage d’une quantité."
+                extrait: "Calculer le pourcentage d’une quantité."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-05
+                intitule: "Calculer la distance réelle entre deux villes, connaissant la distance entre ces villes sur une carte routière dont l’échelle est connue."
+                extrait: "Calculer la distance réelle entre deux villes, connaissant la distance entre ces villes sur une carte routière dont l’échelle est connue."
+                source: { doc: annexe, page: 19 }
+              - id: proportionnalite-automatisme-06
+                intitule: "Appliquer, dans des cas simples, une augmentation ou une diminution exprimée en pourcentages, en utilisant ou non le coefficient multiplicateur."
+                extrait: "Appliquer, dans des cas simples, une augmentation ou une diminution exprimée en pourcentages, en utilisant ou non le coefficient multiplicateur."
+                source: { doc: annexe, page: 19 }
+          - id: evolution-pourcentage
+            intitule: "Traduire une augmentation ou une diminution en pourcentages."
+            extrait: "Traduire une augmentation ou une diminution en pourcentages."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["augmentation", "diminution", "pourcentage", "traduire"]
+          - id: proportionnalite-thales
+            intitule: "Relier la représentation graphique d’une situation de proportionnalité avec le théorème de Thalès."
+            extrait: "Relier la représentation graphique d’une situation de proportionnalité avec le théorème de Thalès."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["proportionnalité", "représentation graphique", "théorème de Thalès"]
+          - id: fonctions-lineaires-connaitre
+            intitule: "Connaitre et utiliser les fonctions linéaires."
+            extrait: "Connaitre et utiliser les fonctions linéaires."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["fonction linéaire", "proportionnalité"]
+          - id: representations-fonction
+            intitule: "Utiliser les différentes représentations d’une fonction."
+            extrait: "Utiliser les différentes représentations d’une fonction."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["fonction", "représentations", "tableau", "graphique", "formule"]
+          - id: image-antecedent
+            intitule: "Définir et connaitre le vocabulaire : image, antécédents."
+            extrait: "Définir et connaitre le vocabulaire : image, antécédents."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["image", "antécédent", "vocabulaire", "fonction"]
+          - id: fonction-lineaire
+            intitule: "Définir et utiliser les fonctions linéaires."
+            extrait: "Définir et utiliser les fonctions linéaires."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["fonction linéaire", "définition", "coefficient"]
+          - id: equations-inequations-lineaires-graphique
+            intitule: "Résoudre graphiquement des équations et des inéquations linéaires."
+            extrait: "Résoudre graphiquement des équations et des inéquations linéaires."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["résoudre graphiquement", "équation", "inéquation", "linéaire"]
+          - id: fonctions-lineaires-proportionnalite
+            intitule: "Relier fonctions linéaires et proportionnalité."
+            extrait: "Relier fonctions linéaires et proportionnalité."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["fonction linéaire", "proportionnalité", "coefficient"]
+          - id: fonction-affine
+            intitule: "Définir et utiliser les fonctions affines."
+            extrait: "Définir et utiliser les fonctions affines."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["fonction affine", "ax + b", "définition"]
+          - id: coefficients-fonction-affine
+            intitule: "Déterminer graphiquement les coefficients d’une fonction affine."
+            extrait: "Déterminer graphiquement les coefficients d’une fonction affine."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["fonction affine", "coefficient directeur", "ordonnée à l'origine", "graphique"]
+          - id: fonction-carre
+            intitule: "Représenter la fonction carré."
+            extrait: "Représenter la fonction carré."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["fonction carré", "parabole", "représentation"]
+      - id: pensee-informatique
+        intitule: "La pensée informatique"
+        items:
+          - id: variables-approfondir
+            intitule: "Approfondir la notion de variables."
+            extrait: "Approfondir la notion de variables."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["variable", "programmation", "approfondir"]
+          - id: conditions-composees
+            intitule: "Utiliser des conditions composées."
+            extrait: "Utiliser des conditions composées."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["condition composée", "et", "ou"]
+          - id: boucle-conditionnelle
+            intitule: "Utiliser une boucle conditionnelle."
+            extrait: "Utiliser une boucle conditionnelle."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["boucle conditionnelle", "tant que", "répéter jusqu'à"]
+          - id: structurer-programmes
+            intitule: "Structurer des programmes."
+            extrait: "Structurer des programmes."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["structurer", "programme", "fonction", "bloc"]
+          - id: ecrire-programme
+            intitule: "Écrire un programme donné pour réaliser un objectif ou résoudre un problème."
+            extrait: "Écrire un programme donné pour réaliser un objectif ou résoudre un problème."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["écrire un programme", "objectif", "problème"]

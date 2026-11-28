@@ -5,11 +5,11 @@ matieres: [maths, francais]
 source:
   texte: Arrêté du 18 février 2026
   bo: BO n°10 du 5 mars 2026
-  url: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+  url: https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A
   annexes:
-    maths: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
-    francais: https://www.education.gouv.fr/les-programmes-du-college-470408 # À VÉRIFIER (WP2)
+    maths: https://www.education.gouv.fr/sites/default/files/document/Annexe%202%20%E2%80%93%20Programme%20de%20math%C3%A9matiques%20pour%20le%20cycle%204-480716.pdf
+    francais: https://www.education.gouv.fr/sites/default/files/document/Annexe%201%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20pour%20le%20cycle%204-480713.pdf
 applications:
-  - { niveau: 5e, debut: 2026-09-01 } # À VÉRIFIER (WP2)
-  - { niveau: 4e, debut: 2027-09-01 } # À VÉRIFIER (WP2)
-  - { niveau: 3e, debut: 2028-09-01 } # À VÉRIFIER (WP2)
+  - { niveau: 5e, debut: 2026-09-01 }
+  - { niveau: 4e, debut: 2027-09-01 }
+  - { niveau: 3e, debut: 2028-09-01 }
