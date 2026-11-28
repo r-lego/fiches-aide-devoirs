@@ -9,3 +9,4 @@ sources/*.pdf
 coverage/
 .vercel/
 .pagefind/
+.claude/worktrees/
