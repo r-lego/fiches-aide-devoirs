@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import Carte from '../components/ui/Carte.astro';
+import Icone from '../components/ui/Icone.astro';
 import { loadMatieres, loadProgrammes } from '../lib/data';
 import { anneeCourante, programmeEnVigueur } from '../lib/programmes';
 import { anneesAGenerer } from '../lib/referentiel';
 import { NIVEAUX } from '../schemas/common';
+import type { MatiereId } from '../schemas';
 
 const [matieres, programmes] = await Promise.all([loadMatieres(), loadProgrammes()]);
 const courante = anneeCourante();
@@ -13,49 +16,64 @@ const anneesHorsFenetre = autresAnnees.filter((a) => Number(a.slice(0, 4)) < Num
 ---
 
 <Base>
-  <h1 class="page-title">Fiches Repères</h1>
-  <p class="lede">
-    Des fiches courtes pour aider un collégien à ses devoirs, rattachées aux programmes officiels. Année scolaire : {courante}.
-  </p>
+  <section class="hero">
+    <h1>Fiches Repères</h1>
+    <p class="lede">
+      Des fiches courtes et claires pour aider un collégien à ses devoirs, rattachées aux programmes officiels.
+    </p>
+    <p class="is-soon">Année scolaire {courante}</p>
+  </section>
 
-  <h2>Quel niveau ?</h2>
-  <ul class="niveaux-grid">
-    {
-      NIVEAUX.map((niveau) => (
-        <li class="niveau-card">
-          <h3>{niveau}</h3>
-          <ul>
-            {matieres.map((m) => (
-              <li>
-                {m.active ? (
-                  <a href={`/${niveau}/${m.id}/`} style={`--badge-color: ${m.couleur}`}>{m.nom}</a>
-                ) : (
-                  <span class="is-soon">{m.nom} (bientôt)</span>
-                )}
-              </li>
-            ))}
-          </ul>
-        </li>
-      ))
-    }
-  </ul>
-  <p class="is-soon">Lycée : bientôt.</p>
+  <section aria-labelledby="h-niveaux">
+    <h2 id="h-niveaux" class="section-titre">Quel niveau ?</h2>
+    <ul class="niveaux-grid">
+      {
+        NIVEAUX.map((niveau) => (
+          <li>
+            <div class="niveau-bloc">
+              <h3>{niveau}</h3>
+              <ul>
+                {matieres.map((m) => (
+                  <li>
+                    {m.active ? (
+                      <Carte titre={m.nom} href={`/${niveau}/${m.id}/`} matiere={m.id as MatiereId}>
+                        Programme et fiches de {niveau}
+                      </Carte>
+                    ) : (
+                      <Carte titre={m.nom}>Bientôt disponible</Carte>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="is-soon">Lycée : bientôt.</p>
+  </section>
 
   <section data-section="recents" hidden aria-labelledby="h-recents">
-    <h2 id="h-recents">Récemment consultées</h2>
+    <h2 id="h-recents" class="section-titre">Récemment consultées</h2>
     <ul class="fiche-list" data-list="recents"></ul>
   </section>
 
   {
     anneesHorsFenetre.length > 0 && (
       <section aria-labelledby="h-autres">
-        <h2 id="h-autres">Autres années (programmes hors période courante)</h2>
-        <ul>
+        <h2 id="h-autres" class="section-titre">Autres années (programmes hors période courante)</h2>
+        <ul class="autres-annees">
           {anneesHorsFenetre.flatMap((a) =>
             NIVEAUX.flatMap((n) =>
-              matieres.filter((m) => m.active && programmeEnVigueur(n, m.id, a, programmes)).map((m) => (
-                <li><a href={`/${a}/${n}/${m.id}/`}>{a} · {n} · {m.nom}</a></li>
-              )),
+              matieres
+                .filter((m) => m.active && programmeEnVigueur(n, m.id, a, programmes))
+                .map((m) => (
+                  <li>
+                    <a href={`/${a}/${n}/${m.id}/`}>
+                      {a} · {n} · {m.nom}
+                    </a>
+                  </li>
+                )),
             ),
           )}
         </ul>
@@ -63,5 +81,7 @@ const anneesHorsFenetre = autresAnnees.filter((a) => Number(a.slice(0, 4)) < Num
     )
   }
 
-  <p><a href="/recherche/">Rechercher une fiche</a></p>
+  <p>
+    <a href="/recherche/"><Icone nom="fleche" taille={16} /> Rechercher une fiche</a>
+  </p>
 </Base>

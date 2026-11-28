@@ -1,0 +1,17 @@
+---
+import type { MatiereId } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  texte: string;
+  matiere: MatiereId;
+}
+const { texte, matiere } = Astro.props;
+---
+
+<div data-matiere={matiere}>
+  <BlocShell id="en-bref" type="bref" titre="En 30 secondes" variant="carte">
+    <Md src={texte} class="bref-texte" />
+  </BlocShell>
+</div>

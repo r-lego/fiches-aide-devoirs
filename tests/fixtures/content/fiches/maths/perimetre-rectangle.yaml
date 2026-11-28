@@ -1,0 +1,95 @@
+id: maths/perimetre-rectangle
+titre: "Calculer le périmètre d'un rectangle"
+matiere: maths
+rattachements:
+  - test-c0-2000.maths.6e.geometrie.perimetre-rectangle
+prerequis: [maths/fractions-sens]
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Le périmètre est la **longueur du tour** d'une figure. Pour un rectangle de longueur $L$ et de largeur $\ell$,
+  on additionne les quatre côtés : $P = 2 \times (L + \ell)$.
+programme:
+  attendus:
+    - "Calculer le périmètre d'un rectangle à l'aide d'une formule ou d'un raisonnement."
+    - "Utiliser les unités de longueur (mm, cm, m, km) et savoir en changer."
+  horsProgramme:
+    - "Périmètre d'un cercle : vu en 6e, mais pas ici (autre fiche)."
+    - "Équations du premier degré pour retrouver une longueur."
+comprendre: |
+  Imaginez une fourmi qui fait **le tour** d'un jardin rectangulaire : la distance qu'elle parcourt est le périmètre.
+  Un rectangle a deux côtés de même longueur $L$ (les longueurs) et deux côtés de même longueur $\ell$ (les largeurs).
+
+  En additionnant les quatre côtés, on obtient :
+
+  $$P = L + \ell + L + \ell$$
+
+  Comme on retrouve deux fois la même somme, on peut raccourcir en
+
+  $$P = 2 \times (L + \ell)$$
+
+  Les deux écritures donnent toujours le même résultat : l'important est de comprendre qu'il s'agit d'**un tour complet**.
+  Attention aux unités : le périmètre s'exprime dans la même unité que les côtés (cm, m…), pas en cm² !
+methode:
+  etapes:
+    - "Repérer la **longueur** $L$ et la **largeur** $\\ell$ ; vérifier qu'elles sont dans la **même unité**."
+    - "Calculer la demi-somme : $L + \\ell$."
+    - "Multiplier par $2$ : $P = 2 \\times (L + \\ell)$."
+    - "Écrire la réponse **avec l'unité** : « Le périmètre du rectangle est de … cm. »"
+  redaction: "$P = 2 \\times (8 + 3) = 2 \\times 11 = 22$ ; le périmètre est de $22$ cm."
+exemples:
+  - enonce: "Un rectangle mesure $8$ cm de long et $3$ cm de large. Quel est son périmètre ?"
+    solution: "$P = 2 \\times (8 + 3) = 22$ cm"
+    commentaire: "On additionne d'abord longueur et largeur, puis on double."
+  - enonce: "Un terrain rectangulaire mesure $12{,}5$ m sur $7$ m. Quelle longueur de grillage faut-il pour l'entourer ?"
+    solution: "$P = 2 \\times (12{,}5 + 7) = 2 \\times 19{,}5 = 39$ m"
+    commentaire: "Avec des décimaux, on pose l'addition avec soin : les virgules sont alignées."
+  - enonce: "Un rectangle mesure $2$ m de long et $50$ cm de large. Quel est son périmètre en centimètres ?"
+    solution: "$P = 2 \\times (200 + 50) = 500$ cm"
+    commentaire: "On convertit d'abord $2$ m en $200$ cm : même unité avant de calculer."
+contreExemples:
+  - enonce: "Un rectangle de $8$ cm sur $3$ cm a pour périmètre $8 \\times 3 = 24$ cm."
+    pourquoiFaux: "$8 \\times 3$ est l'**aire** (en cm²), pas le périmètre : le périmètre est la longueur du tour."
+  - enonce: "$P = 2 \\times 8 + 3 = 19$ cm"
+    pourquoiFaux: "Le $2$ doit multiplier **toute** la somme $L + \\ell$ : il faut des parenthèses, $2 \\times (8 + 3)$."
+erreursFrequentes:
+  - erreur: "Ne compter que deux côtés (la longueur et la largeur) : $P = 8 + 3 = 11$ cm."
+    cause: "L'élève oublie que la figure a quatre côtés et s'arrête dès qu'il a utilisé les deux nombres de l'énoncé."
+    commentAider: "Faire tracer le rectangle et repasser le tour au feutre en comptant à voix haute chaque côté."
+  - erreur: "Confondre périmètre et aire."
+    cause: "Les deux notions utilisent les mêmes nombres, et « multiplier » est un réflexe très ancré."
+    commentAider: "Associer **périmètre = tour = clôture** et **aire = surface = peinture**. Demander toujours « qu'est-ce qu'on mesure ? »."
+  - erreur: "Mélanger les unités : $2 \\times (2 + 50)$ pour $2$ m et $50$ cm."
+    cause: "L'élève calcule sans regarder les unités."
+    commentAider: "Faire entourer les unités dans l'énoncé avant tout calcul."
+expliquer:
+  - "Faire marcher l'enfant le long d'une vraie table rectangulaire : « la distance que tu as parcourue, c'est le périmètre »."
+  - "Utiliser une ficelle : on la pose sur le tour de la figure, puis on la déroule le long d'une règle."
+  - "Formulation qui marche : « un rectangle, c'est deux fois la même demi-somme »."
+questions:
+  - question: "Qu'est-ce que le périmètre d'une figure ?"
+    reponseAttendue: "La longueur de son contour, c'est-à-dire du tour de la figure."
+  - question: "Quel est le périmètre d'un rectangle de $5$ cm sur $4$ cm ?"
+    reponseAttendue: "$2 \\times (5 + 4) = 18$ cm"
+  - question: "Pourquoi n'écrit-on pas « cm² » pour un périmètre ?"
+    reponseAttendue: "Parce que c'est une longueur : on garde l'unité de longueur (cm)."
+  - question: "Un carré de côté $6$ cm : comment calculer son périmètre ?"
+    reponseAttendue: "$4 \\times 6 = 24$ cm (quatre côtés égaux)."
+vocabulaire:
+  - terme: périmètre
+    definition: "Longueur du contour d'une figure."
+  - terme: longueur
+    definition: "Le plus grand côté d'un rectangle, noté $L$ ici."
+  - terme: largeur
+    definition: "Le plus petit côté d'un rectangle, noté $\\ell$ ici."
+  - terme: demi-périmètre
+    definition: "La somme $L + \\ell$ : la moitié du tour."
+pourAllerPlusLoin: |
+  Quel est le rectangle de périmètre $20$ cm qui a la plus grande aire ? Essayer avec $9 \times 1$, $8 \times 2$, $7 \times 3$… et observer.
+meta:
+  statut: revu
+  generePar: "fixture"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-28

@@ -5,7 +5,8 @@ import Breadcrumb from '../../components/navigation/Breadcrumb.astro';
 
 <Base title="À propos du contenu" description="Sources, méthode de relecture et signalement d’erreurs.">
   <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: 'À propos' }]} />
-  <h1 class="page-title">À propos du contenu</h1>
+  <div class="prose">
+  <h1>À propos du contenu</h1>
   <!-- TEXTE PROVISOIRE : le lot « mise en ligne » (WP10) le finalise. -->
   <p>
     Fiches Repères propose des fiches courtes pour accompagner un collégien dans ses devoirs. Chaque fiche est rattachée
@@ -19,4 +20,5 @@ import Breadcrumb from '../../components/navigation/Breadcrumb.astro';
   <h2>Signaler une erreur</h2>
   <p>Chaque fiche comporte un bouton « Signaler une erreur » qui ouvre un signalement public sur GitHub.</p>
   <p><a href="/a-propos/methode/">Méthode de rédaction et de relecture</a></p>
+  </div>
 </Base>

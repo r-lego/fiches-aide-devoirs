@@ -1,10 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Breadcrumb from '../../../components/navigation/Breadcrumb.astro';
+import Bouton from '../../../components/ui/Bouton.astro';
 import FavoriButton from '../../../components/navigation/FavoriButton.astro';
-// TODO(orchestrateur) : remplacer par `import FicheView from '../../../components/fiche/FicheView.astro'`
-// (même signature de props ; le titre, les badges et les boutons restent affichés par cette page).
-import FicheView from '../../../components/navigation/FicheProvisoire.astro';
+import FicheView from '../../../components/fiche/FicheView.astro';
 import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../../lib/data';
 import { prerequis, suites } from '../../../lib/graphe';
 import { anneePourProgramme, itemsDeFiche, niveauxDeFiche, programmeDeFiche } from '../../../lib/referentiel';
@@ -46,47 +45,35 @@ const hrefNiveauMatiere = premierNiveau
 const pre = prerequis(fiche.id, fiches);
 const suivantes = suites(fiche.id, fiches);
 const href = `/fiches/${fiche.id}/`;
-const couleur = matiere?.couleur ?? '#1f5fbf';
 
 const crumbs = [
   { label: 'Accueil', href: '/' },
   ...(premierNiveau ? [{ label: `${premierNiveau} · ${matiere?.nom ?? fiche.matiere}`, href: hrefNiveauMatiere }] : []),
-  { label: fiche.titre },
 ];
 ---
 
 <Base title={fiche.titre} description={fiche.enBref} ogType="article">
-  <Breadcrumb items={crumbs} />
+  <Breadcrumb items={crumbs} courante={false} />
 
-  <article data-pagefind-body>
-    <header>
-      <h1 class="page-title" data-pagefind-weight="10">{fiche.titre}</h1>
-      <ul class="badges" aria-label="Niveau et matière" style={`--badge-color: ${couleur}`}>
-        <li><span class="badge badge-matiere">{matiere?.nom ?? fiche.matiere}</span></li>
-        {niveaux.map((n) => <li><span class="badge">{n}</span></li>)}
-        <li><span class="badge">⏱ {fiche.dureeLecture} min</span></li>
-        {fiche.meta.statut === 'revu' && <li><span class="badge">Relue</span></li>}
-      </ul>
-      <div class="fiche-actions">
+  <!-- FicheView affiche titre, badges (matière, niveau, durée, statut) et sommaire ; la page y ajoute les actions. -->
+  <div data-pagefind-body>
+    <FicheView fiche={fiche} items={items} programme={programme} prerequis={pre} suites={suivantes}>
+      <div class="fiche-actions" slot="actions" data-pagefind-ignore>
         <FavoriButton />
-        <a
-          class="btn"
+        <Bouton
           href={signalerErreurUrl(fiche.id, fiche.titre)}
+          icone="lien"
           rel="noopener noreferrer"
-          target="_blank">Signaler une erreur</a
+          target="_blank">Signaler une erreur</Bouton
         >
       </div>
-    </header>
-
-    <div style={`--badge-color: ${couleur}`}>
-      <FicheView fiche={fiche} items={items} programme={programme} prerequis={pre} suites={suivantes} />
-    </div>
+    </FicheView>
 
     <!-- Filtres Pagefind (valeurs multiples autorisées) et mots-clés indexés mais non affichés. -->
     <span hidden data-pagefind-filter="matiere">{matiere?.nom ?? fiche.matiere}</span>
     {niveaux.map((n) => <span hidden data-pagefind-filter="niveau">{n}</span>)}
     <p hidden>{items.flatMap((i) => i.motsCles).join(' ')}</p>
-  </article>
+  </div>
 
   <div
     hidden

@@ -1,0 +1,76 @@
+---
+import type { Fiche, Item, MatiereId, ProgrammeMeta } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Badge from '../ui/Badge.astro';
+import Icone from '../ui/Icone.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  programme: Fiche['programme'];
+  /** Items du référentiel auxquels la fiche est rattachée (les ItemResolu conviennent). */
+  items: (Item & { matiere?: MatiereId; niveau?: string })[];
+  meta: ProgrammeMeta;
+}
+const { programme, items, meta } = Astro.props;
+
+const matiere = items.find((i) => i.matiere)?.matiere;
+const niveau = items.find((i) => i.niveau)?.niveau;
+const lien = (matiere && meta.source.annexes?.[matiere]) || meta.source.url;
+const docs: Record<string, string> = {
+  annexe: 'Annexe du programme',
+  'reperes-annuels': 'Repères annuels',
+  autre: 'Texte officiel',
+};
+---
+
+<BlocShell id="programme" type="programme" titre="Ce que dit le programme" variant="carte">
+  <Badge slot="entete" variant="officiel">Officiel</Badge>
+
+  <p class="prog-contexte">
+    {meta.intitule}{niveau && <> · classe de <strong>{niveau}</strong></>}
+  </p>
+
+  {
+    items.map((it) => (
+      <blockquote class="prog-item">
+        <p class="prog-intitule">{it.intitule}</p>
+        <p class="prog-extrait">« {it.extrait} »</p>
+        <p class="prog-source">
+          {docs[it.source.doc] ?? 'Source'}
+          {it.source.page ? `, p. ${it.source.page}` : ''}
+        </p>
+      </blockquote>
+    ))
+  }
+
+  <h3 class="prog-sous-titre">Ce qui est attendu de l’élève</h3>
+  <ul class="prog-attendus">
+    {
+      programme.attendus.map((a) => (
+        <li>
+          <Md src={a} inline />
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    programme.horsProgramme.length > 0 && (
+      <div class="hors-programme">
+        <h3 class="prog-sous-titre">À ne pas exiger à ce niveau</h3>
+        <ul>
+          {programme.horsProgramme.map((h) => (
+            <li>
+              <Md src={h} inline />
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+
+  <a class="lien-officiel" href={lien} rel="noopener" target="_blank">
+    Voir le texte officiel <Icone nom="lien" taille={16} />
+    <span class="sr-only">(s’ouvre dans un nouvel onglet)</span>
+  </a>
+</BlocShell>

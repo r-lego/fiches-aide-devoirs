@@ -1,23 +1,33 @@
 ---
 import { SITE_NAME } from '../../config';
+import Icone from '../ui/Icone.astro';
 ---
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/">{SITE_NAME}</a>
+<header class="site-header no-print">
+  <div class="conteneur site-header-inner">
+    <a class="logo" href="/">
+      <span class="logo-marque" aria-hidden="true">R</span>
+      <span>{SITE_NAME}</span>
+    </a>
     <div class="header-tools">
-      <form class="search-form" action="/recherche/" method="get" role="search">
-        <label class="visually-hidden" for="header-q" style="position:absolute;left:-9999px">Rechercher une fiche</label>
-        <input id="header-q" type="search" name="q" placeholder="Rechercher…" autocomplete="off" />
-        <button class="tool-btn" type="submit" aria-label="Lancer la recherche">🔍</button>
-      </form>
-      <a class="tool-btn" href="/favoris/"><span aria-hidden="true">☆</span> Favoris</a>
+      <a class="tool-btn" href="/favoris/" aria-label="Mes favoris">
+        <Icone nom="etoile" taille={20} /><span class="tool-label">Favoris</span>
+      </a>
       <button class="tool-btn" type="button" data-pref-toggle="theme" aria-pressed="false" title="Basculer le mode sombre">
-        <span aria-hidden="true">◐</span> Sombre
+        <Icone nom="lune" taille={20} /><span class="tool-label">Sombre</span>
+        <span class="sr-only">Mode sombre</span>
       </button>
-      <button class="tool-btn" type="button" data-pref-toggle="text" aria-pressed="false" title="Agrandir le texte">
-        <span aria-hidden="true">A+</span><span style="position:absolute;left:-9999px">Texte plus grand</span>
+      <button class="tool-btn" type="button" data-pref-toggle="text" aria-pressed="false" title="Texte plus grand">
+        <Icone nom="texte" taille={20} /><span class="tool-label">Texte +</span>
+        <span class="sr-only">Texte plus grand</span>
       </button>
     </div>
+    <form class="search-form" action="/recherche/" method="get" role="search">
+      <label class="sr-only" for="header-q">Rechercher une fiche</label>
+      <input id="header-q" type="search" name="q" placeholder="Rechercher…" autocomplete="off" />
+      <button class="tool-btn tool-btn-plein" type="submit" aria-label="Lancer la recherche">
+        <Icone nom="fleche" taille={20} />
+      </button>
+    </form>
   </div>
 </header>

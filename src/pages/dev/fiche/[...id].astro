@@ -1,0 +1,69 @@
+---
+/**
+ * Page de démonstration INTERNE (WP3) : affiche les fiches chargées par les collections.
+ * Générée uniquement avec FIXTURES=1 (`pnpm dev:fixtures` / `pnpm build:fixtures`) ; sans cette
+ * variable, getStaticPaths renvoie [] et aucune page /dev/… n'existe en production.
+ * (Astro ignore les routes préfixées par `_`, d'où `dev/` et non `_dev/`.)
+ *
+ *   /dev/fiche/                      : liste
+ *   /dev/fiche/maths/<slug>/         : une fiche
+ */
+import type { GetStaticPaths } from 'astro';
+import DemoShell from '../../../components/fiche/DemoShell.astro';
+import FicheView from '../../../components/fiche/FicheView.astro';
+import { loadFiches, loadProgrammes, loadReferentiels } from '../../../lib/data';
+import { flattenItems } from '../../../lib/programmes';
+import { ficheResume } from '../../../schemas';
+
+export const getStaticPaths = (async () => {
+  const actif = process.env.FIXTURES === '1' || process.env.FIXTURES === 'true';
+  if (!actif) return [];
+  const fiches = await loadFiches();
+  return [
+    { params: { id: undefined }, props: { id: null as string | null } },
+    ...fiches.map((f) => ({ params: { id: f.id }, props: { id: f.id as string | null } })),
+  ];
+}) satisfies GetStaticPaths;
+
+const { id } = Astro.props;
+const fiches = await loadFiches();
+const fiche = id ? fiches.find((f) => f.id === id) : undefined;
+
+let vue: {
+  items: ReturnType<typeof flattenItems>;
+  programme: Awaited<ReturnType<typeof loadProgrammes>>[number];
+  prerequis: ReturnType<typeof ficheResume>[];
+  suites: ReturnType<typeof ficheResume>[];
+} | null = null;
+
+if (fiche) {
+  const [referentiels, programmes] = await Promise.all([loadReferentiels(), loadProgrammes()]);
+  const tous = referentiels.flatMap(flattenItems);
+  const items = fiche.rattachements.flatMap((r) => tous.filter((i) => i.itemId === r));
+  const programme = programmes.find((p) => fiche.rattachements.some((r) => r.startsWith(`${p.id}.`)));
+  if (!programme) throw new Error(`Programme introuvable pour ${fiche.id}`);
+  vue = {
+    items,
+    programme,
+    prerequis: fiche.prerequis.flatMap((p) => fiches.filter((f) => f.id === p).map(ficheResume)),
+    suites: fiches.filter((f) => f.prerequis.includes(fiche.id)).map(ficheResume),
+  };
+}
+---
+
+<DemoShell titre={fiche ? fiche.titre : 'Fiches de démonstration'}>
+  {
+    fiche && vue ? (
+      <FicheView fiche={fiche} items={vue.items} programme={vue.programme} prerequis={vue.prerequis} suites={vue.suites} />
+    ) : (
+      <section style="padding-block: 2rem">
+        <h1>Fiches de démonstration</h1>
+        <ul>
+          {fiches.map((f) => (
+            <li><a href={`/dev/fiche/${f.id}/`}>{f.titre}</a> <code>{f.id}</code></li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</DemoShell>

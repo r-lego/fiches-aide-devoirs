@@ -1,0 +1,29 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  contreExemples: Fiche['contreExemples'];
+}
+const { contreExemples } = Astro.props;
+---
+
+<BlocShell id="contre-exemples" type="contre" titre="Contre-exemples" variant="liste">
+  <ul class="items">
+    {
+      contreExemples.map((ce) => (
+        <li class="item contre-exemple">
+          <p class="item-etiquette">Ça ressemble, mais c’est faux</p>
+          <div class="enonce enonce-faux">
+            <Md src={ce.enonce} />
+          </div>
+          <p class="pourquoi">
+            <strong>Pourquoi ? </strong>
+            <Md src={ce.pourquoiFaux} inline />
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+</BlocShell>

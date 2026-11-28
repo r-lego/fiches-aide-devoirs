@@ -8,6 +8,7 @@
  *  - [data-fav-toggle]                   bouton favori de la fiche
  *  - [data-list="recents"|"favoris"]     <ul> remplis ici ; [data-section="recents"] masqué si vide ;
  *                                        [data-empty="favoris"] affiché si vide
+ * Attributs sur <html> (partagés avec le design system) : data-theme="light|dark", data-texte="grand".
  * Le « sans flash » du thème est géré par un petit script inline dans le <head> (Base.astro).
  */
 
@@ -64,7 +65,7 @@ function majPrefs() {
     b.setAttribute('aria-pressed', String(themeEffectif() === 'dark'));
   });
   document.querySelectorAll<HTMLButtonElement>('[data-pref-toggle="text"]').forEach((b) => {
-    b.setAttribute('aria-pressed', String(root.getAttribute('data-text-size') === 'large'));
+    b.setAttribute('aria-pressed', String(root.getAttribute('data-texte') === 'grand'));
   });
 }
 
@@ -76,10 +77,10 @@ document.addEventListener('click', (ev) => {
     root.setAttribute('data-theme', next);
     ecrire(KEYS.theme, next);
   } else {
-    const large = root.getAttribute('data-text-size') === 'large';
-    if (large) root.removeAttribute('data-text-size');
-    else root.setAttribute('data-text-size', 'large');
-    ecrire(KEYS.text, large ? null : 'large');
+    const grand = root.getAttribute('data-texte') === 'grand';
+    if (grand) root.removeAttribute('data-texte');
+    else root.setAttribute('data-texte', 'grand');
+    ecrire(KEYS.text, grand ? null : 'grand');
   }
   majPrefs();
 });
@@ -133,7 +134,7 @@ function lienFiche(e: Entry, retirable: boolean): HTMLLIElement {
   if (retirable) {
     const b = document.createElement('button');
     b.type = 'button';
-    b.className = 'btn';
+    b.className = 'btn-mini';
     b.textContent = 'Retirer';
     b.setAttribute('aria-label', `Retirer « ${e.titre} » des favoris`);
     b.addEventListener('click', () => {

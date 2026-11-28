@@ -1,0 +1,167 @@
+---
+/**
+ * Assemble tous les blocs d'une fiche dans l'ordre du gabarit (PLAN.md §4) :
+ * en-tête, En 30 secondes, mini-sommaire, programme, comprendre, méthode, exemples, contre-exemples,
+ * erreurs, expliquer, questions, vocabulaire, avant/après, pour aller plus loin.
+ * Pose data-matiere sur la racine (couleur de matière) et inclut les variables de matières.
+ * Nécessite src/styles/global.css chargé par le layout.
+ * Slot nommé `actions` : boutons placés dans l'en-tête (favori, signaler une erreur…).
+ */
+import type { Fiche, FicheResume, Item, ProgrammeMeta } from '../../schemas';
+import { loadMatieres } from '../../lib/data';
+import EnBref from '../blocs/EnBref.astro';
+import CeQueDitLeProgramme from '../blocs/CeQueDitLeProgramme.astro';
+import Comprendre from '../blocs/Comprendre.astro';
+import Methode from '../blocs/Methode.astro';
+import Exemples from '../blocs/Exemples.astro';
+import ContreExemples from '../blocs/ContreExemples.astro';
+import ErreursFrequentes from '../blocs/ErreursFrequentes.astro';
+import CommentExpliquer from '../blocs/CommentExpliquer.astro';
+import Questions from '../blocs/Questions.astro';
+import Vocabulaire from '../blocs/Vocabulaire.astro';
+import AvantApres from '../blocs/AvantApres.astro';
+import PourAllerPlusLoin from '../blocs/PourAllerPlusLoin.astro';
+import Badge from '../ui/Badge.astro';
+import Icone from '../ui/Icone.astro';
+import Md from '../ui/Md.astro';
+import MatiereVars from '../ui/MatiereVars.astro';
+import PastilleMatiere from '../ui/PastilleMatiere.astro';
+
+export interface Props {
+  fiche: Fiche;
+  items: Item[];
+  programme: ProgrammeMeta;
+  prerequis: FicheResume[];
+  suites: FicheResume[];
+}
+const { fiche, items, programme, prerequis, suites } = Astro.props;
+
+const matieres = await loadMatieres();
+const matiere = matieres.find((m) => m.id === fiche.matiere);
+const niveau = (items as { niveau?: string }[]).find((i) => i.niveau)?.niveau;
+
+const sommaire = [
+  { id: 'programme', label: 'Programme' },
+  { id: 'comprendre', label: 'Comprendre' },
+  fiche.methode ? { id: 'methode', label: 'Méthode' } : null,
+  { id: 'exemples', label: 'Exemples' },
+  { id: 'contre-exemples', label: 'Contre-exemples' },
+  { id: 'erreurs', label: 'Erreurs' },
+  { id: 'expliquer', label: 'Expliquer' },
+  { id: 'questions', label: 'Questions' },
+  fiche.vocabulaire?.length ? { id: 'vocabulaire', label: 'Vocabulaire' } : null,
+  prerequis.length || suites.length ? { id: 'avant-apres', label: 'Avant / Après' } : null,
+  fiche.pourAllerPlusLoin ? { id: 'aller-plus-loin', label: 'Aller plus loin' } : null,
+].filter((x): x is { id: string; label: string } => x !== null);
+---
+
+<MatiereVars />
+
+<article class="fiche" data-matiere={fiche.matiere}>
+  <header class="fiche-entete">
+    <div class="fiche-meta">
+      <PastilleMatiere matiere={fiche.matiere} nom={matiere?.nom} icone={matiere?.icone} />
+      {niveau && <Badge variant="niveau">{niveau}</Badge>}
+      <span class="fiche-duree"><Icone nom="horloge" taille={16} /> {fiche.dureeLecture} min de lecture</span>
+    </div>
+    <h1><Md src={fiche.titre} inline /></h1>
+    <p class="fiche-statut"><Badge variant="statut" statut={fiche.meta.statut} /></p>
+    <slot name="actions" />
+  </header>
+
+  <EnBref texte={fiche.enBref} matiere={fiche.matiere} />
+
+  <nav class="fiche-sommaire" aria-label="Sommaire de la fiche" data-pagefind-ignore>
+    <p class="sommaire-titre">Dans cette fiche</p>
+    <ul>
+      {sommaire.map((s) => <li><a href={`#${s.id}`}>{s.label}</a></li>)}
+    </ul>
+  </nav>
+
+  <CeQueDitLeProgramme programme={fiche.programme} items={items} meta={programme} />
+  <Comprendre texte={fiche.comprendre} />
+  {fiche.methode && <Methode methode={fiche.methode} />}
+  <Exemples exemples={fiche.exemples} />
+  <ContreExemples contreExemples={fiche.contreExemples} />
+  <ErreursFrequentes erreurs={fiche.erreursFrequentes} />
+  <CommentExpliquer pistes={fiche.expliquer} />
+  <Questions questions={fiche.questions} />
+  {fiche.vocabulaire && fiche.vocabulaire.length > 0 && <Vocabulaire termes={fiche.vocabulaire} />}
+  {(prerequis.length > 0 || suites.length > 0) && <AvantApres prerequis={prerequis} suites={suites} />}
+  {fiche.pourAllerPlusLoin && <PourAllerPlusLoin texte={fiche.pourAllerPlusLoin} />}
+</article>
+
+<style>
+  .fiche {
+    padding-block: var(--sp-5) var(--sp-7);
+  }
+  .fiche-entete {
+    padding-bottom: var(--sp-4);
+    border-bottom: 3px solid var(--matiere);
+  }
+  .fiche-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2) var(--sp-3);
+    margin-bottom: var(--sp-3);
+  }
+  .fiche-duree {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    color: var(--ink-soft);
+    font-size: var(--fs-s);
+  }
+  .fiche h1 {
+    font-size: var(--fs-xxl);
+    text-wrap: balance;
+  }
+  .fiche-statut {
+    margin: var(--sp-3) 0 0;
+  }
+
+  .fiche-sommaire {
+    margin-top: var(--sp-5);
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-m);
+  }
+  .sommaire-titre {
+    margin: 0 0 var(--sp-2);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .fiche-sommaire ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+  }
+  .fiche-sommaire li {
+    margin: 0;
+  }
+  .fiche-sommaire a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0 0.9em;
+    border-radius: var(--r-pill);
+    background: var(--matiere-fond);
+    color: var(--matiere-texte);
+    border: 1px solid var(--matiere-bord);
+    font-size: var(--fs-s);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .fiche-sommaire a:hover {
+    background: var(--matiere-texte);
+    color: var(--surface);
+  }
+</style>

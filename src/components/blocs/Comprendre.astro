@@ -1,0 +1,13 @@
+---
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  texte: string;
+}
+const { texte } = Astro.props;
+---
+
+<BlocShell id="comprendre" type="comprendre" titre="Comprendre" variant="libre">
+  <Md src={texte} />
+</BlocShell>

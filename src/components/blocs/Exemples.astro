@@ -1,0 +1,34 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  exemples: Fiche['exemples'];
+}
+const { exemples } = Astro.props;
+---
+
+<BlocShell id="exemples" type="exemple" titre="Exemples" variant="liste">
+  <ol class="items">
+    {
+      exemples.map((ex, i) => (
+        <li class="item exemple">
+          <p class="item-etiquette">Exemple {i + 1}</p>
+          <div class="enonce">
+            <Md src={ex.enonce} />
+          </div>
+          <div class="solution">
+            <span class="solution-etiquette">Réponse</span>
+            <Md src={ex.solution} />
+          </div>
+          {ex.commentaire && (
+            <p class="commentaire">
+              <Md src={ex.commentaire} inline />
+            </p>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</BlocShell>

@@ -6,10 +6,10 @@
 import Header from '../components/navigation/Header.astro';
 import Footer from '../components/navigation/Footer.astro';
 import { SITE_NAME } from '../config';
-// Styles de navigation / pages (WP4, minimaux, avec variables à valeurs de repli).
+// Design system (jetons, base, blocs, KaTeX, impression), puis styles de navigation / pages.
+import '../styles/global.css';
 import './layout.css';
-// TODO(orchestrateur) : brancher ici les styles globaux du design system (WP3) en décommentant :
-// import '../styles/global.css';
+import MatiereVars from '../components/ui/MatiereVars.astro';
 
 interface Props {
   title?: string;
@@ -46,19 +46,23 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
     {canonical && <meta property="og:url" content={canonical} />}
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <!-- Applique thème et taille de texte avant le premier affichage (évite le flash). -->
+    <!--
+      Applique thème et taille de texte avant le premier affichage (évite le flash).
+      <html data-theme="light|dark"> force le thème (sinon prefers-color-scheme) ; <html data-texte="grand"> agrandit le texte.
+    -->
     <script is:inline>
       try {
         var t = localStorage.getItem('fr:theme');
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
-        if (localStorage.getItem('fr:texte') === 'large') document.documentElement.setAttribute('data-text-size', 'large');
+        if (localStorage.getItem('fr:texte') === 'grand') document.documentElement.setAttribute('data-texte', 'grand');
       } catch (e) {}
     </script>
+    <MatiereVars />
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
     <Header />
-    <main id="contenu" class="wrap" tabindex="-1">
+    <main id="contenu" class="conteneur page" tabindex="-1">
       <slot />
     </main>
     <Footer />
