@@ -1,0 +1,14 @@
+---
+import NiveauMatiere from '../../../components/navigation/NiveauMatiere.astro';
+import { loadMatieres } from '../../../lib/data';
+import { anneeCourante } from '../../../lib/programmes';
+import { NIVEAUX } from '../../../schemas/common';
+
+export async function getStaticPaths() {
+  const matieres = (await loadMatieres()).filter((m) => m.active);
+  return NIVEAUX.flatMap((niveau) => matieres.map((m) => ({ params: { niveau, matiere: m.id } })));
+}
+const { niveau, matiere } = Astro.params;
+---
+
+<NiveauMatiere niveau={niveau as (typeof NIVEAUX)[number]} matiereId={matiere!} annee={anneeCourante()} />

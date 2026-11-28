@@ -1,0 +1,23 @@
+---
+interface Props {
+  /** Dernier élément sans `href` = page courante. */
+  items: Array<{ label: string; href?: string }>;
+}
+const { items } = Astro.props;
+---
+
+<nav class="breadcrumb" aria-label="Fil d’Ariane">
+  <ol>
+    {
+      items.map((it, i) => (
+        <li>
+          {it.href && i < items.length - 1 ? (
+            <a href={it.href}>{it.label}</a>
+          ) : (
+            <span aria-current="page">{it.label}</span>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

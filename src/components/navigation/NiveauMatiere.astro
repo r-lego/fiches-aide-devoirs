@@ -1,0 +1,151 @@
+---
+/**
+ * Contenu de la page « niveau + matière » pour une année scolaire donnée (partagé par
+ * `/[niveau]/[matiere]/` et `/[annee]/[niveau]/[matiere]/`).
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../lib/data';
+import { anneeCourante, programmeEnVigueur } from '../../lib/programmes';
+import { anneesAGenerer, resoudreNiveauMatiere } from '../../lib/referentiel';
+import { NIVEAUX, type AnneeScolaire, type Niveau } from '../../schemas/common';
+
+interface Props {
+  niveau: Niveau;
+  matiereId: string;
+  annee: AnneeScolaire;
+}
+const { niveau, matiereId, annee } = Astro.props;
+
+const [matieres, programmes, referentiels, fiches] = await Promise.all([
+  loadMatieres(),
+  loadProgrammes(),
+  loadReferentiels(),
+  loadFiches(),
+]);
+const matiere = matieres.find((m) => m.id === matiereId)!;
+const courante = anneeCourante();
+const vue = resoudreNiveauMatiere({ niveau, matiere: matiereId, annee, programmes, referentiels, fiches });
+const programme = vue.programme;
+
+const annees = anneesAGenerer(programmes);
+const hrefAnnee = (a: AnneeScolaire) => (a === courante ? `/${niveau}/${matiereId}/` : `/${a}/${niveau}/${matiereId}/`);
+// Pour le ⓘ : programme en vigueur pour chaque niveau cette année-là, dans cette matière.
+const transition = NIVEAUX.map((n) => ({ niveau: n, programme: programmeEnVigueur(n, matiereId, annee, programmes) }));
+
+const titre = `${niveau} · ${matiere.nom}`;
+const description = programme
+  ? `Programme de ${matiere.nom} en ${niveau} pour ${annee} : ${programme.intitule}. Fiches disponibles par notion.`
+  : `Programme de ${matiere.nom} en ${niveau} pour ${annee}.`;
+---
+
+<Base title={`${titre} (${annee})`} description={description} noindex={annee !== courante}>
+  <Breadcrumb items={[{ label: 'Accueil', href: '/' }, { label: titre }]} />
+  <h1 class="page-title">{niveau} · {matiere.nom}</h1>
+
+  {
+    programme ? (
+      <div class="programme-banner" style={`--badge-color: ${matiere.couleur}`}>
+        <p>
+          <strong>
+            Programme en vigueur en {niveau} pour {annee} : {programme.intitule} ({programme.source.bo})
+          </strong>
+        </p>
+        <details>
+          <summary>
+            <span aria-hidden="true">ⓘ</span> Pourquoi ce programme ?
+          </summary>
+          <p>
+            Les programmes du collège changent niveau par niveau : à une même rentrée, un élève de 5e et un élève de 4e
+            peuvent suivre des textes différents. La date d’entrée en vigueur est propre à chaque niveau. Pour l’année{' '}
+            {annee}, en {matiere.nom} :
+          </p>
+          <table>
+            <caption class="visually-hidden" style="position:absolute;left:-9999px">Programme par niveau</caption>
+            <tbody>
+              {transition.map((t) => (
+                <tr>
+                  <th scope="row">{t.niveau}</th>
+                  <td>{t.programme ? `${t.programme.intitule} (${t.programme.source.bo})` : 'aucun programme enregistré'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p>
+            <a href={programme.source.annexes?.[matiereId] ?? programme.source.url} rel="noopener">
+              Texte officiel
+            </a>
+          </p>
+        </details>
+      </div>
+    ) : (
+      <div class="notice">
+        <p>Aucun programme enregistré pour {niveau} en {matiere.nom} pour l’année {annee}.</p>
+      </div>
+    )
+  }
+
+  {
+    annee !== courante && (
+      <p class="notice">
+        Vous consultez une autre année scolaire que l’année en cours ({courante}). <a href={`/${niveau}/${matiereId}/`}>Revenir à l’année en cours</a>.
+      </p>
+    )
+  }
+
+  {
+    programme && vue.domaines === null && (
+      <p class="notice">
+        Programme en cours de transcription : les notions de {niveau} en {matiere.nom} seront bientôt disponibles ici.
+      </p>
+    )
+  }
+
+  {
+    vue.domaines?.map((d, i) => (
+      <details class="domaine" open={i === 0}>
+        <summary>
+          {d.intitule}
+          {d.sousTitre && <small>{d.sousTitre}</small>}
+        </summary>
+        <ul class="items">
+          {d.items.map(({ item, fiches: fs }) => (
+            <li>
+              {item.intitule}
+              {fs.length > 0 ? (
+                <span class="item-fiches">
+                  {fs.map((f, k) => (
+                    <>
+                      {k > 0 && ' · '}
+                      <a href={`/fiches/${f.id}/`}>
+                        <span aria-hidden="true">✓ </span>
+                        {f.titre}
+                      </a>
+                    </>
+                  ))}
+                </span>
+              ) : (
+                <span class="item-fiches en-preparation">fiche en préparation</span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))
+  }
+
+  {
+    annees.length > 1 && (
+      <details class="annee-select">
+        <summary>Autre année scolaire</summary>
+        <ul>
+          {annees.map((a) => (
+            <li>
+              {a === annee ? <span aria-current="page">{a} (affichée)</span> : <a href={hrefAnnee(a)}>{a}</a>}
+            </li>
+          ))}
+        </ul>
+      </details>
+    )
+  }
+</Base>

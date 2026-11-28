@@ -8,8 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "dev:fixtures": "FIXTURES=1 astro dev",
-    "build": "astro build",
-    "build:fixtures": "FIXTURES=1 astro build",
+    "build": "astro build && pagefind --site dist",
+    "build:fixtures": "FIXTURES=1 astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",

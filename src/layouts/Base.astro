@@ -1,0 +1,69 @@
+---
+/**
+ * Layout principal : <head> (SEO, Open Graph, thème sans flash), lien d'évitement, en-tête, pied.
+ * Props : title (sans le nom du site), description, ogType, noindex.
+ */
+import Header from '../components/navigation/Header.astro';
+import Footer from '../components/navigation/Footer.astro';
+import { SITE_NAME } from '../config';
+// Styles de navigation / pages (WP4, minimaux, avec variables à valeurs de repli).
+import './layout.css';
+// TODO(orchestrateur) : brancher ici les styles globaux du design system (WP3) en décommentant :
+// import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+}
+const {
+  title,
+  description = 'Fiches pédagogiques claires pour accompagner les collégiens dans leurs devoirs, rattachées aux programmes officiels.',
+  ogType = 'website',
+  noindex = false,
+} = Astro.props;
+
+const desc = description.replace(/\s+/g, ' ').trim();
+const fullTitle = title ? `${title} · ${SITE_NAME}` : SITE_NAME;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="fr_FR" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Applique thème et taille de texte avant le premier affichage (évite le flash). -->
+    <script is:inline>
+      try {
+        var t = localStorage.getItem('fr:theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('fr:texte') === 'large') document.documentElement.setAttribute('data-text-size', 'large');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <Header />
+    <main id="contenu" class="wrap" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../components/navigation/client';
+    </script>
+  </body>
+</html>

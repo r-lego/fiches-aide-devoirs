@@ -1,0 +1,101 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Breadcrumb from '../../../components/navigation/Breadcrumb.astro';
+import FavoriButton from '../../../components/navigation/FavoriButton.astro';
+// TODO(orchestrateur) : remplacer par `import FicheView from '../../../components/fiche/FicheView.astro'`
+// (même signature de props ; le titre, les badges et les boutons restent affichés par cette page).
+import FicheView from '../../../components/navigation/FicheProvisoire.astro';
+import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../../lib/data';
+import { prerequis, suites } from '../../../lib/graphe';
+import { anneePourProgramme, itemsDeFiche, niveauxDeFiche, programmeDeFiche } from '../../../lib/referentiel';
+import { anneeCourante } from '../../../lib/programmes';
+import { signalerErreurUrl } from '../../../config';
+import type { Niveau } from '../../../schemas/common';
+import type { Fiche } from '../../../schemas/fiche';
+
+export async function getStaticPaths() {
+  const fiches = await loadFiches();
+  return fiches.map((fiche) => {
+    const [matiere, slug] = fiche.id.split('/');
+    return { params: { matiere, slug }, props: { fiche } };
+  });
+}
+
+const { fiche } = Astro.props as { fiche: Fiche };
+const [matieres, programmes, referentiels, fiches] = await Promise.all([
+  loadMatieres(),
+  loadProgrammes(),
+  loadReferentiels(),
+  loadFiches(),
+]);
+
+const matiere = matieres.find((m) => m.id === fiche.matiere);
+const niveaux = niveauxDeFiche(fiche);
+const items = itemsDeFiche(fiche, referentiels);
+const programme = programmeDeFiche(fiche, programmes);
+if (!programme) throw new Error(`Fiche ${fiche.id} : programme introuvable pour ses rattachements.`);
+
+const premierNiveau = niveaux[0] as Niveau | undefined;
+const annee = premierNiveau ? anneePourProgramme(premierNiveau, fiche.matiere, programme.id, programmes) : null;
+const hrefNiveauMatiere = premierNiveau
+  ? annee === null || annee === anneeCourante()
+    ? `/${premierNiveau}/${fiche.matiere}/`
+    : `/${annee}/${premierNiveau}/${fiche.matiere}/`
+  : undefined;
+
+const pre = prerequis(fiche.id, fiches);
+const suivantes = suites(fiche.id, fiches);
+const href = `/fiches/${fiche.id}/`;
+const couleur = matiere?.couleur ?? '#1f5fbf';
+
+const crumbs = [
+  { label: 'Accueil', href: '/' },
+  ...(premierNiveau ? [{ label: `${premierNiveau} · ${matiere?.nom ?? fiche.matiere}`, href: hrefNiveauMatiere }] : []),
+  { label: fiche.titre },
+];
+---
+
+<Base title={fiche.titre} description={fiche.enBref} ogType="article">
+  <Breadcrumb items={crumbs} />
+
+  <article data-pagefind-body>
+    <header>
+      <h1 class="page-title" data-pagefind-weight="10">{fiche.titre}</h1>
+      <ul class="badges" aria-label="Niveau et matière" style={`--badge-color: ${couleur}`}>
+        <li><span class="badge badge-matiere">{matiere?.nom ?? fiche.matiere}</span></li>
+        {niveaux.map((n) => <li><span class="badge">{n}</span></li>)}
+        <li><span class="badge">⏱ {fiche.dureeLecture} min</span></li>
+        {fiche.meta.statut === 'revu' && <li><span class="badge">Relue</span></li>}
+      </ul>
+      <div class="fiche-actions">
+        <FavoriButton />
+        <a
+          class="btn"
+          href={signalerErreurUrl(fiche.id, fiche.titre)}
+          rel="noopener noreferrer"
+          target="_blank">Signaler une erreur</a
+        >
+      </div>
+    </header>
+
+    <div style={`--badge-color: ${couleur}`}>
+      <FicheView fiche={fiche} items={items} programme={programme} prerequis={pre} suites={suivantes} />
+    </div>
+
+    <!-- Filtres Pagefind (valeurs multiples autorisées) et mots-clés indexés mais non affichés. -->
+    <span hidden data-pagefind-filter="matiere">{matiere?.nom ?? fiche.matiere}</span>
+    {niveaux.map((n) => <span hidden data-pagefind-filter="niveau">{n}</span>)}
+    <p hidden>{items.flatMap((i) => i.motsCles).join(' ')}</p>
+  </article>
+
+  <div
+    hidden
+    data-fiche-meta
+    data-id={fiche.id}
+    data-titre={fiche.titre}
+    data-href={href}
+    data-matiere={fiche.matiere}
+    data-niveaux={niveaux.join(', ')}
+  >
+  </div>
+</Base>
