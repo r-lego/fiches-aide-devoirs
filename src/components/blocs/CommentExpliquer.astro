@@ -1,0 +1,22 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  pistes: Fiche['expliquer'];
+}
+const { pistes } = Astro.props;
+---
+
+<BlocShell id="expliquer" type="expliquer" titre="Comment l’expliquer" variant="carte">
+  <ul class="pistes">
+    {
+      pistes.map((p) => (
+        <li>
+          <Md src={p} inline />
+        </li>
+      ))
+    }
+  </ul>
+</BlocShell>

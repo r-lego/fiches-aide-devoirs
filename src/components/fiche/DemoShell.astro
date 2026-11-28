@@ -1,0 +1,84 @@
+---
+/**
+ * Layout minimal pour la page de démonstration interne (WP3). Le vrai layout est celui du lot pages.
+ * Montre comment brancher les styles globaux et les bascules de thème / taille de texte (attributs sur <html>).
+ */
+import '../../styles/global.css';
+import Bouton from '../ui/Bouton.astro';
+
+export interface Props {
+  titre: string;
+}
+const { titre } = Astro.props;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{titre} · démo Fiches Repères</title>
+    <script is:inline>
+      try {
+        const t = localStorage.getItem('demo-theme');
+        if (t) document.documentElement.dataset.theme = t;
+        if (localStorage.getItem('demo-texte')) document.documentElement.dataset.texte = 'grand';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div class="demo-barre no-print">
+      <div class="conteneur demo-barre-inner">
+        <strong>Démo WP3</strong>
+        <Bouton variant="secondaire" icone="lune" id="bascule-theme">Thème</Bouton>
+        <Bouton variant="secondaire" icone="texte" id="bascule-texte" pressed={false}>Texte plus grand</Bouton>
+        <Bouton variant="secondaire" icone="imprimer" id="imprimer">Imprimer</Bouton>
+      </div>
+    </div>
+    <main id="contenu" class="conteneur">
+      <slot />
+    </main>
+    <script is:inline>
+      const root = document.documentElement;
+      const sombre = () =>
+        root.dataset.theme
+          ? root.dataset.theme === 'dark'
+          : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.getElementById('bascule-theme').addEventListener('click', () => {
+        const next = sombre() ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try { localStorage.setItem('demo-theme', next); } catch (e) {}
+      });
+      const bt = document.getElementById('bascule-texte');
+      bt.setAttribute('aria-pressed', String(root.dataset.texte === 'grand'));
+      bt.addEventListener('click', () => {
+        const on = root.dataset.texte !== 'grand';
+        if (on) root.dataset.texte = 'grand'; else delete root.dataset.texte;
+        bt.setAttribute('aria-pressed', String(on));
+        try { on ? localStorage.setItem('demo-texte', '1') : localStorage.removeItem('demo-texte'); } catch (e) {}
+      });
+      document.getElementById('imprimer').addEventListener('click', () => print());
+    </script>
+  </body>
+</html>
+
+<style>
+  .demo-barre {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    padding: var(--sp-2) 0;
+  }
+  .demo-barre-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2);
+  }
+  .demo-barre-inner strong {
+    margin-right: auto;
+    color: var(--ink-soft);
+    font-size: var(--fs-s);
+  }
+</style>

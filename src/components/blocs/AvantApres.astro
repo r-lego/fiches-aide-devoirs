@@ -1,0 +1,43 @@
+---
+import type { FicheResume } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Icone from '../ui/Icone.astro';
+
+export interface Props {
+  prerequis: FicheResume[];
+  suites: FicheResume[];
+}
+const { prerequis, suites } = Astro.props;
+const colonnes = [
+  { titre: 'Avant : à maîtriser d’abord', fiches: prerequis, vide: 'Aucun prérequis particulier.' },
+  { titre: 'Après : la suite', fiches: suites, vide: 'Pas de fiche suivante pour l’instant.' },
+];
+---
+
+<BlocShell id="avant-apres" type="avantapres" titre="Avant / Après" variant="libre">
+  <div class="avant-apres">
+    {
+      colonnes.map((col) => (
+        <div class="aa-col">
+          <h3>{col.titre}</h3>
+          {col.fiches.length ? (
+            <ul class="aa-liste">
+              {col.fiches.map((f) => (
+                <li data-matiere={f.matiere}>
+                  <a href={`/fiches/${f.id}/`}>
+                    <span>{f.titre}</span>
+                    <span class="aa-duree">
+                      <Icone nom="horloge" taille={14} /> {f.dureeLecture} min
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="aa-vide">{col.vide}</p>
+          )}
+        </div>
+      ))
+    }
+  </div>
+</BlocShell>

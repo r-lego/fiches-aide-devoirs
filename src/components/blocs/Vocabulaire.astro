@@ -1,0 +1,27 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  termes: NonNullable<Fiche['vocabulaire']>;
+}
+const { termes } = Astro.props;
+---
+
+<BlocShell id="vocabulaire" type="vocabulaire" titre="Vocabulaire" variant="libre">
+  <dl class="vocabulaire">
+    {
+      termes.map((t) => (
+        <div>
+          <dt>
+            <Md src={t.terme} inline />
+          </dt>
+          <dd>
+            <Md src={t.definition} inline />
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</BlocShell>

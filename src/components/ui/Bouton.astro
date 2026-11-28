@@ -1,0 +1,74 @@
+---
+/**
+ * Bouton : <a> si `href`, sinon <button>. Cible tactile ≥ 44 px.
+ * variant : principal (plein, couleur d'accent) | secondaire (contour) | discret (sans bord).
+ */
+import Icone from './Icone.astro';
+
+export interface Props {
+  href?: string;
+  variant?: 'principal' | 'secondaire' | 'discret';
+  icone?: string;
+  type?: 'button' | 'submit';
+  pressed?: boolean;
+  [attr: string]: unknown;
+}
+const { href, variant = 'secondaire', icone, type = 'button', pressed, ...rest } = Astro.props;
+const Tag = href ? 'a' : 'button';
+---
+
+<Tag
+  class={`bouton bouton-${variant}`}
+  href={href}
+  type={href ? undefined : type}
+  aria-pressed={pressed === undefined ? undefined : pressed ? 'true' : 'false'}
+  {...rest}
+>
+  {icone && <Icone nom={icone} taille={18} />}
+  <slot />
+</Tag>
+
+<style>
+  .bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    min-height: 2.75rem;
+    padding: 0.5em 1.1em;
+    border-radius: var(--r-pill);
+    border: 2px solid var(--accent);
+    font: inherit;
+    font-weight: 700;
+    font-size: var(--fs-s);
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+  .bouton-principal {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .bouton-secondaire {
+    background: transparent;
+    color: var(--accent);
+  }
+  .bouton-discret {
+    background: transparent;
+    color: var(--ink-soft);
+    border-color: transparent;
+  }
+  .bouton:hover {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  .bouton-principal:hover {
+    background: var(--accent);
+    filter: brightness(1.1);
+    color: var(--accent-ink);
+  }
+  .bouton[aria-pressed='true'] {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+</style>

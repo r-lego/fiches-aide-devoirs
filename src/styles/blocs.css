@@ -1,0 +1,537 @@
+/*
+ * Styles des blocs de fiche (src/components/blocs/*).
+ * Chaque type de bloc a une couleur constante (tokens --b-*), identique dans toutes les matières,
+ * sauf « En 30 secondes » qui prend la teinte de la matière (--matiere-*).
+ */
+
+.bloc {
+  --bk-bg: var(--surface);
+  --bk-bord: var(--line);
+  --bk-ink: var(--matiere-texte, var(--accent));
+  margin-top: var(--sp-6);
+  scroll-margin-top: 1rem;
+}
+.t-bref {
+  --bk-bg: var(--matiere-fond);
+  --bk-bord: var(--matiere);
+  --bk-ink: var(--matiere-texte);
+}
+.t-programme {
+  --bk-bg: var(--b-programme-bg);
+  --bk-bord: var(--b-programme-bord);
+  --bk-ink: var(--b-programme-ink);
+}
+.t-methode {
+  --bk-bg: var(--b-methode-bg);
+  --bk-bord: var(--b-methode-bord);
+  --bk-ink: var(--b-methode-ink);
+}
+.t-exemple {
+  --bk-bg: var(--b-exemple-bg);
+  --bk-bord: var(--b-exemple-bord);
+  --bk-ink: var(--b-exemple-ink);
+}
+.t-contre {
+  --bk-bg: var(--b-contre-bg);
+  --bk-bord: var(--b-contre-bord);
+  --bk-ink: var(--b-contre-ink);
+}
+.t-erreur {
+  --bk-bg: var(--b-erreur-bg);
+  --bk-bord: var(--b-erreur-bord);
+  --bk-ink: var(--b-erreur-ink);
+}
+.t-expliquer {
+  --bk-bg: var(--b-expliquer-bg);
+  --bk-bord: var(--b-expliquer-bord);
+  --bk-ink: var(--b-expliquer-ink);
+}
+
+/* En-tête de bloc */
+.bloc-titre {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+.bloc-titre h2 {
+  font-size: var(--fs-l);
+  color: var(--bk-ink);
+  flex: 1 1 8rem;
+  min-width: 0;
+}
+.bloc-icone {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  border-radius: 0.75rem;
+  background: var(--bk-bg);
+  color: var(--bk-ink);
+  border: 1.5px solid var(--bk-bord);
+}
+.bloc-libre .bloc-icone,
+.bloc-liste.t-comprendre .bloc-icone {
+  background: var(--matiere-fond, var(--surface-2));
+}
+
+.bloc-titre > .badge {
+  margin-left: auto;
+}
+.bloc-compteur {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--bk-ink);
+  background: var(--bk-bg);
+  border: 1px solid var(--bk-bord);
+  border-radius: var(--r-pill);
+  padding: 0 0.6em;
+}
+
+/* Variante carte : le bloc entier est teinté */
+.bloc-carte {
+  background: var(--bk-bg);
+  border: 1px solid var(--bk-bord);
+  border-left-width: 6px;
+  border-radius: var(--r-m);
+  padding: var(--sp-4) var(--sp-4) var(--sp-5);
+}
+.bloc-carte .bloc-titre {
+  margin-bottom: var(--sp-3);
+}
+
+/* En 30 secondes : texte un peu plus grand */
+.t-bref .bref-texte {
+  font-size: var(--fs-m);
+  line-height: 1.6;
+}
+.t-bref {
+  margin-top: var(--sp-5);
+}
+
+/* Éléments-cartes (exemples, contre-exemples, erreurs) */
+.items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--sp-4);
+}
+.items > li + li {
+  margin-top: 0;
+}
+.item {
+  background: var(--bk-bg);
+  border: 1px solid var(--bk-bord);
+  border-left-width: 6px;
+  border-radius: var(--r-m);
+  padding: var(--sp-4);
+}
+.item-etiquette {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bk-ink);
+}
+.enonce {
+  font-size: var(--fs-m);
+}
+.solution {
+  margin-top: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--surface);
+  border-radius: var(--r-s);
+  border: 1px dashed var(--bk-bord);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-2) var(--sp-3);
+  font-size: var(--fs-m);
+}
+.solution > .contenu-md {
+  min-width: 0;
+}
+.solution-etiquette {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bk-ink);
+}
+.commentaire {
+  margin: var(--sp-3) 0 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-s);
+}
+.commentaire::before {
+  content: '→ ';
+  color: var(--bk-ink);
+  font-weight: 700;
+}
+
+/* Contre-exemple */
+.enonce-faux {
+  position: relative;
+}
+.pourquoi {
+  margin: var(--sp-3) 0 0;
+}
+.pourquoi strong {
+  color: var(--bk-ink);
+}
+
+/* Erreur fréquente */
+.erreur-enonce {
+  font-weight: 700;
+  font-size: var(--fs-m);
+  margin: 0 0 var(--sp-3);
+}
+.erreur-details {
+  margin: 0;
+  display: grid;
+  gap: var(--sp-3);
+}
+.erreur-details dt {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bk-ink);
+}
+.erreur-details dd {
+  margin: 0.1rem 0 0;
+}
+.erreur-details .aider {
+  background: var(--surface);
+  border-radius: var(--r-s);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--bk-bord);
+}
+
+/* Comment l'expliquer */
+.pistes {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-3);
+}
+.pistes li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin: 0;
+}
+.pistes li::before {
+  content: '';
+  position: absolute;
+  left: 0.2rem;
+  top: 0.62em;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--bk-bord);
+}
+
+/* Méthode : étapes numérotées */
+.etapes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: etape;
+  display: grid;
+  gap: var(--sp-3);
+}
+.etapes li {
+  counter-increment: etape;
+  display: flex;
+  gap: var(--sp-3);
+  align-items: flex-start;
+  margin: 0;
+  background: var(--bk-bg);
+  border: 1px solid var(--bk-bord);
+  border-radius: var(--r-m);
+  padding: var(--sp-3) var(--sp-4) var(--sp-3) var(--sp-3);
+}
+.etapes li::before {
+  content: counter(etape);
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: var(--bk-ink);
+  color: var(--bk-bg);
+  font-weight: 700;
+  font-size: var(--fs-s);
+}
+.redaction {
+  margin-top: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--surface);
+  border: 1px dashed var(--bk-bord);
+  border-radius: var(--r-m);
+  font-size: var(--fs-m);
+}
+.redaction-titre {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bk-ink);
+}
+
+/* Ce que dit le programme */
+.prog-contexte {
+  margin: 0 0 var(--sp-3);
+  color: var(--ink-soft);
+  font-size: var(--fs-s);
+}
+.prog-item {
+  margin: 0 0 var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--surface);
+  border-radius: var(--r-s);
+  border-left: 3px solid var(--bk-bord);
+}
+.prog-intitule {
+  font-weight: 700;
+  margin: 0;
+}
+.prog-extrait {
+  margin: var(--sp-1) 0 0;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.prog-source {
+  margin: var(--sp-1) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--ink-soft);
+}
+.prog-sous-titre {
+  font-size: var(--fs-s);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bk-ink);
+  margin: var(--sp-4) 0 var(--sp-2);
+}
+.hors-programme {
+  margin-top: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px dashed var(--bk-bord);
+  border-radius: var(--r-s);
+}
+.hors-programme .prog-sous-titre {
+  margin-top: 0;
+}
+.lien-officiel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin-top: var(--sp-4);
+  min-height: 2.75rem;
+  font-weight: 700;
+  color: var(--bk-ink);
+}
+
+/* Questions : réponses repliables */
+.questions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: q;
+  display: grid;
+  gap: var(--sp-4);
+}
+.question-item {
+  counter-increment: q;
+  margin: 0;
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-m);
+  padding: var(--sp-4) var(--sp-4) var(--sp-3) 3.4rem;
+  box-shadow: var(--ombre);
+}
+.question-item::before {
+  content: counter(q);
+  position: absolute;
+  left: var(--sp-3);
+  top: var(--sp-4);
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--matiere-fond, var(--surface-2));
+  color: var(--matiere-texte, var(--ink));
+  border: 1.5px solid var(--matiere-bord, var(--line));
+  font-weight: 700;
+}
+.question-texte {
+  font-size: var(--fs-m);
+}
+.question-item details {
+  margin-top: var(--sp-3);
+}
+.question-item summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 2.75rem;
+  padding: 0.4em 1em;
+  border-radius: var(--r-pill);
+  border: 2px solid var(--matiere-texte, var(--accent));
+  color: var(--matiere-texte, var(--accent));
+  font-weight: 700;
+  font-size: var(--fs-s);
+  cursor: pointer;
+  list-style: none;
+}
+.question-item summary::-webkit-details-marker {
+  display: none;
+}
+.question-item summary::before {
+  content: '';
+  width: 0.55em;
+  height: 0.55em;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: translateY(-0.12em) rotate(45deg);
+  transition: transform 0.15s;
+}
+.question-item details[open] summary::before {
+  transform: translateY(0.1em) rotate(-135deg);
+}
+.question-item summary:hover {
+  background: var(--matiere-fond, var(--surface-2));
+}
+.question-item .resume-ouvert,
+.question-item details[open] .resume-ferme {
+  display: none;
+}
+.question-item details[open] .resume-ouvert {
+  display: inline;
+}
+.reponse {
+  margin-top: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--b-exemple-bg);
+  border-left: 4px solid var(--b-exemple-bord);
+  border-radius: var(--r-s);
+  font-size: var(--fs-m);
+}
+.reponse-print {
+  display: none;
+}
+
+/* Vocabulaire */
+.vocabulaire {
+  margin: 0;
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-m);
+  background: var(--surface);
+  overflow: hidden;
+}
+.vocabulaire > div {
+  display: grid;
+  gap: var(--sp-1);
+  padding: var(--sp-3) var(--sp-4);
+}
+.vocabulaire > div + div {
+  border-top: 1px solid var(--line);
+}
+.vocabulaire dt {
+  font-weight: 700;
+  color: var(--matiere-texte, var(--ink));
+  font-size: var(--fs-m);
+}
+.vocabulaire dd {
+  margin: 0;
+}
+@media (min-width: 40rem) {
+  .vocabulaire > div {
+    grid-template-columns: 11rem 1fr;
+    gap: var(--sp-4);
+  }
+}
+
+/* Avant / Après */
+.avant-apres {
+  display: grid;
+  gap: var(--sp-5);
+}
+@media (min-width: 40rem) {
+  .avant-apres {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.aa-col h3 {
+  font-size: var(--fs-s);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  margin-bottom: var(--sp-3);
+}
+.aa-liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+.aa-liste li {
+  margin: 0;
+}
+.aa-liste a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-height: 3rem;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--matiere, var(--line));
+  border-radius: var(--r-s);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.aa-liste a:hover {
+  background: var(--matiere-fond, var(--surface-2));
+}
+.aa-duree {
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.aa-vide {
+  color: var(--ink-soft);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Pour aller plus loin : discret, pointillé */
+.t-plus-loin {
+  --bk-bord: var(--ink-soft);
+  --bk-ink: var(--ink);
+  --bk-bg: transparent;
+}
+.t-plus-loin.bloc-carte {
+  border-style: dashed;
+  border-left-width: 1px;
+}
+
+/* Comprendre : texte courant, un peu plus généreux */
+.t-comprendre .bloc-corps {
+  font-size: var(--fs-m);
+  line-height: 1.7;
+}

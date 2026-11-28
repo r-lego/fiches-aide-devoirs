@@ -1,0 +1,72 @@
+---
+/**
+ * Badge : « Officiel », niveau, statut de fiche, neutre.
+ *  - variant "officiel" : icône bouclier, fond gris-bleu
+ *  - variant "niveau"   : ex. 5e
+ *  - variant "statut"   : `statut` = genere | a-revoir | revu (libellé automatique)
+ *  - variant "neutre"   : texte libre (slot)
+ */
+import type { FicheStatut } from '../../schemas';
+import Icone from './Icone.astro';
+
+export interface Props {
+  variant?: 'officiel' | 'niveau' | 'statut' | 'neutre';
+  statut?: FicheStatut;
+  icone?: string;
+}
+const { variant = 'neutre', statut, icone } = Astro.props;
+
+const libelles: Record<FicheStatut, string> = {
+  genere: 'Rédigée avec une IA',
+  'a-revoir': 'À relire',
+  revu: 'Relue par un humain',
+};
+const icoDefaut = variant === 'officiel' ? 'officiel' : undefined;
+const ico = icone ?? icoDefaut;
+---
+
+<span class={`badge badge-${variant}`} data-statut={statut}>
+  {ico && <Icone nom={ico} taille={14} />}
+  {variant === 'statut' && statut ? libelles[statut] : <slot />}
+</span>
+
+<style>
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.18em 0.7em;
+    border-radius: var(--r-pill);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    border: 1px solid var(--line);
+    white-space: nowrap;
+  }
+  .badge-officiel {
+    background: var(--b-programme-bg);
+    color: var(--b-programme-ink);
+    border-color: var(--b-programme-bord);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.72rem;
+  }
+  .badge-niveau {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .badge-statut[data-statut='revu'] {
+    background: var(--b-exemple-bg);
+    color: var(--b-exemple-ink);
+    border-color: var(--b-exemple-bord);
+  }
+  .badge-statut[data-statut='a-revoir'] {
+    background: var(--b-erreur-bg);
+    color: var(--b-erreur-ink);
+    border-color: var(--b-erreur-bord);
+  }
+</style>

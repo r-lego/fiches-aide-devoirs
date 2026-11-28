@@ -1,0 +1,37 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  questions: Fiche['questions'];
+}
+const { questions } = Astro.props;
+---
+
+<BlocShell id="questions" type="question" titre="Questions pour vérifier" variant="liste">
+  <ol class="questions">
+    {
+      questions.map((q) => (
+        <li class="question-item">
+          <div class="question-texte">
+            <Md src={q.question} />
+          </div>
+          <details>
+            <summary>
+              <span class="resume-ferme">Voir la réponse attendue</span>
+              <span class="resume-ouvert">Masquer la réponse</span>
+            </summary>
+            <div class="reponse">
+              <Md src={q.reponseAttendue} />
+            </div>
+          </details>
+          <div class="reponse-print">
+            <strong>Réponse attendue : </strong>
+            <Md src={q.reponseAttendue} inline />
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</BlocShell>

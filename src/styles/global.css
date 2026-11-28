@@ -1,0 +1,10 @@
+/*
+ * Point d'entrée des styles globaux. À importer UNE fois dans le layout :
+ *   import '../styles/global.css';
+ * (charge tokens, base, KaTeX et impression.)
+ */
+@import 'katex/dist/katex.min.css';
+@import './tokens.css';
+@import './base.css';
+@import './blocs.css';
+@import './print.css';

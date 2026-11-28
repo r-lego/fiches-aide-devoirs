@@ -1,0 +1,38 @@
+---
+import type { Fiche } from '../../schemas';
+import BlocShell from './BlocShell.astro';
+import Md from '../ui/Md.astro';
+
+export interface Props {
+  erreurs: Fiche['erreursFrequentes'];
+}
+const { erreurs } = Astro.props;
+---
+
+<BlocShell id="erreurs" type="erreur" titre="Erreurs fréquentes" variant="liste">
+  <ul class="items">
+    {
+      erreurs.map((er) => (
+        <li class="item erreur-item">
+          <p class="erreur-enonce">
+            <Md src={er.erreur} inline />
+          </p>
+          <dl class="erreur-details">
+            <div>
+              <dt>Pourquoi l’élève la fait</dt>
+              <dd>
+                <Md src={er.cause} inline />
+              </dd>
+            </div>
+            <div class="aider">
+              <dt>Comment l’aider</dt>
+              <dd>
+                <Md src={er.commentAider} inline />
+              </dd>
+            </div>
+          </dl>
+        </li>
+      ))
+    }
+  </ul>
+</BlocShell>
