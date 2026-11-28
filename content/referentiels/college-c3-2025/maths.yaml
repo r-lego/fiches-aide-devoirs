@@ -1,0 +1,727 @@
+programme: college-c3-2025
+matiere: maths
+niveaux:
+  - niveau: 6e
+    domaines:
+      - id: nombres-calcul
+        intitule: "Nombres, calcul et résolution de problèmes"
+        items:
+          - id: automatismes-nombres-decimaux
+            intitule: "Automatismes"
+            extrait: "L’élève restitue de manière automatique les résultats suivants, relatifs aux relations entre 1/1 000 ; 1/100 ; 1/10 et 1"
+            source: { doc: annexe, page: 13 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-decimaux-relations-puissances-10
+                intitule: "L’élève restitue de manière automatique les résultats suivants, relatifs aux relations entre 1/1 000 ; 1/100 ; 1/10 et 1"
+                extrait: "L’élève restitue de manière automatique les résultats suivants, relatifs aux relations entre 1/1 000 ; 1/100 ; 1/10 et 1 : 1 = 10/10 = 100/100 = 1 000/1 000 ; 1/10 = 10/100 = 100/1 000 ; 1/100 = 10/1 000 ; 1 = 10 × 1/10 = 100 × 1/100 ; 1/10 = 10 × 1/100."
+                source: { doc: annexe, page: 13 }
+              - id: auto-decimaux-equivalences-ecriture
+                intitule: "L’élève restitue de manière automatique les équivalences d’écriture suivantes : 1/10 = 0,1 ; 1/100 = 0,01 ; 1/1 000 = 0,001."
+                extrait: "L’élève restitue de manière automatique les équivalences d’écriture suivantes : 1/10 = 0,1 ; 1/100 = 0,01 ; 1/1 000 = 0,001."
+                source: { doc: annexe, page: 13 }
+              - id: auto-decimaux-fraction-decimale
+                intitule: "L’élève passe de manière automatique d’une écriture sous forme de fraction décimale ou de somme de fractions décimales à une écriture décimale, et inversement."
+                extrait: "L’élève passe de manière automatique d’une écriture sous forme de fraction décimale ou de somme de fractions décimales à une écriture décimale, et inversement."
+                source: { doc: annexe, page: 13 }
+              - id: auto-decimaux-multiplier-par-10
+                intitule: "L’élève applique de manière automatique la procédure de multiplication d’un nombre décimal par 1, par 10, par 100 ou par 1 000, en lien avec la numération."
+                extrait: "L’élève applique de manière automatique la procédure de multiplication d’un nombre décimal par 1, par 10, par 100 ou par 1 000, en lien avec la numération."
+                source: { doc: annexe, page: 13 }
+              - id: auto-decimaux-diviser-par-10
+                intitule: "Il applique de manière automatique la procédure de division d’un nombre décimal par 1, par 10, par 100 ou par 1 000."
+                extrait: "Il applique de manière automatique la procédure de division d’un nombre décimal par 1, par 10, par 100 ou par 1 000."
+                source: { doc: annexe, page: 13 }
+          - id: valeur-chiffre-rang
+            intitule: "Connaître et utiliser la valeur des chiffres selon leur rang dans l’écriture d’un nombre"
+            extrait: "Connaître et utiliser la valeur des chiffres selon leur rang dans l’écriture d’un nombre"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["valeur positionnelle", "chiffre", "rang", "numération"]
+          - id: unites-numeration
+            intitule: "Connaître les liens entre les unités de numération unité, dizaine, centaine, millier, dixième, centième, millième"
+            extrait: "Connaître les liens entre les unités de numération unité, dizaine, centaine, millier, dixième, centième, millième"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["dizaine", "centaine", "dixième", "centième", "millième"]
+          - id: grands-nombres
+            intitule: "Connaître des grands nombres entiers"
+            extrait: "Connaître des grands nombres entiers"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["milliard", "grand nombre", "million"]
+          - id: decimal-reconnaitre
+            intitule: "Reconnaître un nombre décimal"
+            extrait: "Reconnaître un nombre décimal"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["nombre décimal", "écriture à virgule"]
+          - id: pourcentage-definition
+            intitule: "Connaître la définition d’un pourcentage"
+            extrait: "Connaître la définition d’un pourcentage"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["pourcentage", "%", "pour cent"]
+          - id: decimal-ecritures
+            intitule: "Associer et utiliser différentes écritures d’un nombre décimal : écriture à virgule, fraction, nombre mixte, pourcentage"
+            extrait: "Associer et utiliser différentes écritures d’un nombre décimal : écriture à virgule, fraction, nombre mixte, pourcentage"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["écriture décimale", "fraction décimale", "nombre mixte", "pourcentage"]
+          - id: decimal-placer-demi-droite
+            intitule: "Placer sur une demi-droite graduée un point dont l’abscisse est un nombre décimal"
+            extrait: "Placer sur une demi-droite graduée un point dont l’abscisse est un nombre décimal"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["demi-droite graduée", "abscisse", "placer un nombre"]
+          - id: decimal-reperer-demi-droite
+            intitule: "Repérer un nombre décimal sur une demi-droite graduée"
+            extrait: "Repérer un nombre décimal sur une demi-droite graduée"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["demi-droite graduée", "abscisse", "lire un nombre"]
+          - id: decimal-comparer
+            intitule: "Comparer deux nombres décimaux"
+            extrait: "Comparer deux nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["comparer", "plus grand", "plus petit", "inégalité"]
+          - id: decimal-ordonner
+            intitule: "Ordonner une liste de nombres décimaux"
+            extrait: "Ordonner une liste de nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["ranger", "ordre croissant", "ordre décroissant"]
+          - id: decimal-arrondir
+            intitule: "Donner la valeur arrondie à l’unité, au dixième ou au centième, d’un nombre décimal"
+            extrait: "Donner la valeur arrondie à l’unité, au dixième ou au centième, d’un nombre décimal"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["arrondi", "valeur approchée", "arrondir"]
+          - id: arrondi-non-decimaux
+            intitule: "Déterminer ou connaître la valeur arrondie de certains nombres non décimaux"
+            extrait: "Déterminer ou connaître la valeur arrondie de certains nombres non décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["arrondi", "nombre non décimal", "pi", "tiers"]
+          - id: decimal-encadrer-intercaler
+            intitule: "Encadrer un nombre décimal par deux nombres décimaux, intercaler un nombre décimal entre deux nombres décimaux"
+            extrait: "Encadrer un nombre décimal par deux nombres décimaux, intercaler un nombre décimal entre deux nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["encadrer", "intercaler", "encadrement"]
+          - id: decimaux-addition-soustraction
+            intitule: "Additionner et soustraire des nombres décimaux"
+            extrait: "Additionner et soustraire des nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["addition", "soustraction", "opération posée", "virgule"]
+          - id: multiplier-par-0-1
+            intitule: "Multiplier un nombre entier ou un nombre décimal par 0,1, par 0,01, et par 0,001"
+            extrait: "Multiplier un nombre entier ou un nombre décimal par 0,1, par 0,01, et par 0,001"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["multiplier par 0,1", "0,01", "0,001"]
+          - id: lien-division-10-100-1000
+            intitule: "Connaître le lien avec la division par 10, 100 et par 1 000"
+            extrait: "Connaître le lien avec la division par 10, 100 et par 1 000"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["diviser par 10", "diviser par 100", "diviser par 1 000"]
+          - id: multiplication-decimaux-sens
+            intitule: "Comprendre le sens de la multiplication de deux nombres décimaux"
+            extrait: "Comprendre le sens de la multiplication de deux nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["multiplication", "produit", "aire d’un rectangle"]
+          - id: multiplication-decimaux-produit
+            intitule: "Calculer le produit de deux nombres décimaux"
+            extrait: "Calculer le produit de deux nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["multiplication posée", "virgule", "produit"]
+          - id: ordres-de-grandeur
+            intitule: "Contrôler les résultats à l’aide d’ordres de grandeur"
+            extrait: "Contrôler les résultats à l’aide d’ordres de grandeur"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["ordre de grandeur", "vérifier un résultat", "estimation"]
+          - id: multiplication-decimaux-problemes
+            intitule: "Résoudre des problèmes mettant en jeu des multiplications entre des nombres décimaux"
+            extrait: "Résoudre des problèmes mettant en jeu des multiplications entre des nombres décimaux"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["problème", "multiplication", "décimaux"]
+          - id: division-decimale
+            intitule: "Diviser un nombre décimal par un nombre entier non nul inférieur à 10"
+            extrait: "Diviser un nombre décimal par un nombre entier non nul inférieur à 10"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["division décimale", "quotient", "diviseur"]
+          - id: division-decimale-problemes
+            intitule: "Résoudre des problèmes mettant en jeu des divisions décimales"
+            extrait: "Résoudre des problèmes mettant en jeu des divisions décimales"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["problème", "division décimale"]
+          - id: division-euclidienne
+            intitule: "Effectuer la division euclidienne d’un nombre entier par un nombre entier inférieur à 100"
+            extrait: "Effectuer la division euclidienne d’un nombre entier par un nombre entier inférieur à 100"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["division euclidienne", "quotient", "reste"]
+          - id: division-euclidienne-problemes
+            intitule: "Résoudre des problèmes mettant en jeu des divisions euclidiennes"
+            extrait: "Résoudre des problèmes mettant en jeu des divisions euclidiennes"
+            source: { doc: annexe, page: 14 }
+            motsCles: ["problème", "division euclidienne", "reste"]
+          - id: automatismes-fractions
+            intitule: "Automatismes"
+            extrait: "L’élève sait reconnaître une fraction sur des représentations variées"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-fractions-reconnaitre
+                intitule: "L’élève sait reconnaître une fraction sur des représentations variées"
+                extrait: "L’élève sait reconnaître une fraction sur des représentations variées"
+                source: { doc: annexe, page: 15 }
+              - id: auto-fractions-egalites-a-trous
+                intitule: "L’élève connaît des relations entre 1/4, 1/2, 3/4 et 1, et complète de manière automatique des « égalités à trous » du type : 1/2 + 1/2 = … ; 1/4 + 1/4 = … ; 1 – 1/4 = … ; 1/2 + 1/4 = … ; 1 – 1/2 = … ; 3/4 + 1/4 = … ; 1/2 – 1/4 = … ; 3/4 – 1/4 = …"
+                extrait: "L’élève connaît des relations entre 1/4, 1/2, 3/4 et 1, et complète de manière automatique des « égalités à trous » du type : 1/2 + 1/2 = … ; 1/4 + 1/4 = … ; 1 – 1/4 = … ; 1/2 + 1/4 = … ; 1 – 1/2 = … ; 3/4 + 1/4 = … ; 1/2 – 1/4 = … ; 3/4 – 1/4 = …"
+                source: { doc: annexe, page: 15 }
+              - id: auto-fractions-ecriture-decimale
+                intitule: "L’élève sait passer de manière automatique d’une écriture fractionnaire à une écriture décimale, et inversement, dans les cas suivants : 1/4 = 0,25 ; 1/2 = 0,5 ; 3/4 = 0,75 ; 3/2 = 1,5 ; 4/2 = 2 ; 5/2 = 2,5."
+                extrait: "L’élève sait passer de manière automatique d’une écriture fractionnaire à une écriture décimale, et inversement, dans les cas suivants : 1/4 = 0,25 ; 1/2 = 0,5 ; 3/4 = 0,75 ; 3/2 = 1,5 ; 4/2 = 2 ; 5/2 = 2,5."
+                source: { doc: annexe, page: 15 }
+              - id: auto-fractions-diviseurs-multiples
+                intitule: "Les notions de diviseur et de multiple et les tables de multiplication sont réactivées en vue de leur utilisation dans le calcul sur les fractions (simplification, addition et soustraction)."
+                extrait: "Les notions de diviseur et de multiple et les tables de multiplication sont réactivées en vue de leur utilisation dans le calcul sur les fractions (simplification, addition et soustraction)."
+                source: { doc: annexe, page: 15 }
+              - id: auto-fractions-fraction-de-quantite
+                intitule: "L’élève sait calculer 2/3 de 12 œufs, 3/4 de 10 m."
+                extrait: "L’élève sait calculer 2/3 de 12 œufs, 3/4 de 10 m."
+                source: { doc: annexe, page: 15 }
+          - id: fractions-sens-quotient
+            intitule: "Le sens quotient d’une fraction"
+            extrait: "Relier une fraction au résultat exact de la division de son numérateur par son dénominateur ; Comprendre et connaître la définition du quotient d’un entier a par un entier b non nul ; Compléter des égalités à trous multiplicatives ; Placer une fraction sur une demi-droite graduée dans des cas sim…"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["fraction", "quotient", "division", "numérateur", "dénominateur"]
+            sousItems:
+              - id: fraction-resultat-division
+                intitule: "Relier une fraction au résultat exact de la division de son numérateur par son dénominateur"
+                extrait: "Relier une fraction au résultat exact de la division de son numérateur par son dénominateur"
+                source: { doc: annexe, page: 15 }
+              - id: fraction-definition-quotient
+                intitule: "Comprendre et connaître la définition du quotient d’un entier a par un entier b non nul"
+                extrait: "Comprendre et connaître la définition du quotient d’un entier a par un entier b non nul"
+                source: { doc: annexe, page: 15 }
+              - id: fraction-egalites-a-trous
+                intitule: "Compléter des égalités à trous multiplicatives"
+                extrait: "Compléter des égalités à trous multiplicatives"
+                source: { doc: annexe, page: 15 }
+              - id: fraction-placer-demi-droite
+                intitule: "Placer une fraction sur une demi-droite graduée dans des cas simples"
+                extrait: "Placer une fraction sur une demi-droite graduée dans des cas simples"
+                source: { doc: annexe, page: 15 }
+              - id: graduer-un-segment
+                intitule: "Graduer un segment de longueur donnée"
+                extrait: "Graduer un segment de longueur donnée"
+                source: { doc: annexe, page: 15 }
+              - id: fraction-nature-nombre
+                intitule: "Savoir que la fraction a/b peut représenter un nombre entier, un nombre décimal non entier ou un nombre non décimal"
+                extrait: "Savoir que la fraction a/b peut représenter un nombre entier, un nombre décimal non entier ou un nombre non décimal"
+                source: { doc: annexe, page: 15 }
+          - id: fractions-operateur-multiplicatif
+            intitule: "La fraction comme opérateur multiplicatif"
+            extrait: "Utiliser une multiplication pour appliquer une fraction à un nombre entier"
+            source: { doc: annexe, page: 15 }
+            motsCles: ["fraction d’un nombre", "opérateur", "prendre une fraction de"]
+            sousItems:
+              - id: fraction-appliquer-a-un-entier
+                intitule: "Utiliser une multiplication pour appliquer une fraction à un nombre entier"
+                extrait: "Utiliser une multiplication pour appliquer une fraction à un nombre entier"
+                source: { doc: annexe, page: 15 }
+          - id: fractions-comparer
+            intitule: "Comparer des fractions"
+            extrait: "Établir des égalités de fractions ; Comparer et encadrer des fractions ; Ordonner une liste de nombres écrits sous forme de fractions ou de nombres mixtes"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["comparer des fractions", "fractions égales", "encadrer", "nombre mixte"]
+            sousItems:
+              - id: fractions-egalites
+                intitule: "Établir des égalités de fractions"
+                extrait: "Établir des égalités de fractions"
+                source: { doc: annexe, page: 16 }
+              - id: fractions-comparer-encadrer
+                intitule: "Comparer et encadrer des fractions"
+                extrait: "Comparer et encadrer des fractions"
+                source: { doc: annexe, page: 16 }
+              - id: fractions-ordonner
+                intitule: "Ordonner une liste de nombres écrits sous forme de fractions ou de nombres mixtes"
+                extrait: "Ordonner une liste de nombres écrits sous forme de fractions ou de nombres mixtes"
+                source: { doc: annexe, page: 16 }
+          - id: fractions-operations
+            intitule: "Effectuer des opérations sur les fractions"
+            extrait: "Additionner et soustraire des fractions ; Multiplier une fraction par un nombre entier ; Résoudre des problèmes mettant en jeu des fractions ; Inventer des problèmes mettant en jeu des fractions"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["addition de fractions", "soustraction de fractions", "multiplier une fraction", "problème"]
+            sousItems:
+              - id: fractions-addition-soustraction
+                intitule: "Additionner et soustraire des fractions"
+                extrait: "Additionner et soustraire des fractions"
+                source: { doc: annexe, page: 16 }
+              - id: fraction-multiplier-par-entier
+                intitule: "Multiplier une fraction par un nombre entier"
+                extrait: "Multiplier une fraction par un nombre entier"
+                source: { doc: annexe, page: 16 }
+              - id: fractions-problemes
+                intitule: "Résoudre des problèmes mettant en jeu des fractions"
+                extrait: "Résoudre des problèmes mettant en jeu des fractions"
+                source: { doc: annexe, page: 16 }
+              - id: fractions-inventer-problemes
+                intitule: "Inventer des problèmes mettant en jeu des fractions"
+                extrait: "Inventer des problèmes mettant en jeu des fractions"
+                source: { doc: annexe, page: 16 }
+          - id: pourcentages
+            intitule: "Pourcentages"
+            extrait: "Comprendre le sens d’un pourcentage ; Calculer une proportion (rapport entre une partie et le tout) et l’exprimer sous forme de pourcentage dans des cas simples ; Appliquer un pourcentage à une grandeur ou à un nombre"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["pourcentage", "proportion", "appliquer un pourcentage", "remise"]
+            sousItems:
+              - id: pourcentage-sens
+                intitule: "Comprendre le sens d’un pourcentage"
+                extrait: "Comprendre le sens d’un pourcentage"
+                source: { doc: annexe, page: 16 }
+              - id: pourcentage-proportion
+                intitule: "Calculer une proportion (rapport entre une partie et le tout) et l’exprimer sous forme de pourcentage dans des cas simples"
+                extrait: "Calculer une proportion (rapport entre une partie et le tout) et l’exprimer sous forme de pourcentage dans des cas simples"
+                source: { doc: annexe, page: 16 }
+              - id: pourcentage-appliquer
+                intitule: "Appliquer un pourcentage à une grandeur ou à un nombre"
+                extrait: "Appliquer un pourcentage à une grandeur ou à un nombre"
+                source: { doc: annexe, page: 16 }
+          - id: algebre-modeles-pre-algebriques
+            intitule: "Utiliser des modèles pré-algébriques pour résoudre des problèmes algébriques"
+            extrait: "Utiliser des modèles pré-algébriques pour résoudre des problèmes algébriques"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["schéma en barres", "nombre inconnu", "pré-algèbre", "problème"]
+          - id: algebre-motif-evolutif
+            intitule: "Identifier la structure d’un motif évolutif en repérant une régularité et en identifiant une structure"
+            extrait: "Identifier la structure d’un motif évolutif en repérant une régularité et en identifiant une structure"
+            source: { doc: annexe, page: 16 }
+            motsCles: ["motif évolutif", "régularité", "suite de motifs"]
+      - id: grandeurs-mesures
+        intitule: "Grandeurs et mesures"
+        items:
+          - id: automatismes-longueurs
+            intitule: "Automatismes"
+            extrait: "L’élève connaît les significations des préfixes allant du kilo- au milli-, ainsi que les relations entre le mètre, ses multiples et ses sous-multiples, et fait le lien avec les unités de numération du système décimal."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-longueurs-prefixes-unites
+                intitule: "L’élève connaît les significations des préfixes allant du kilo- au milli-, ainsi que les relations entre le mètre, ses multiples et ses sous-multiples, et fait le lien avec les unités de numération du système décimal."
+                extrait: "L’élève connaît les significations des préfixes allant du kilo- au milli-, ainsi que les relations entre le mètre, ses multiples et ses sous-multiples, et fait le lien avec les unités de numération du système décimal."
+                source: { doc: annexe, page: 19 }
+              - id: auto-longueurs-unites-successives
+                intitule: "L’élève connaît les relations entre deux unités successives du système décimal, par exemple : 1 dm = 10 cm et 1 cm = 1/10 dm = 0,1 dm."
+                extrait: "L’élève connaît les relations entre deux unités successives du système décimal, par exemple : 1 dm = 10 cm et 1 cm = 1/10 dm = 0,1 dm."
+                source: { doc: annexe, page: 19 }
+              - id: auto-longueurs-convertir-metre
+                intitule: "L’élève sait convertir en mètre une longueur donnée dans une autre unité, multiple ou sous-multiple du mètre. Inversement, l’élève sait convertir dans une unité donnée une longueur exprimée en mètre."
+                extrait: "L’élève sait convertir en mètre une longueur donnée dans une autre unité, multiple ou sous-multiple du mètre. Inversement, l’élève sait convertir dans une unité donnée une longueur exprimée en mètre."
+                source: { doc: annexe, page: 19 }
+              - id: auto-longueurs-compas
+                intitule: "L’élève sait utiliser le compas comme outil de report de longueurs."
+                extrait: "L’élève sait utiliser le compas comme outil de report de longueurs."
+                source: { doc: annexe, page: 19 }
+              - id: auto-longueurs-perimetre
+                intitule: "Il sait que le périmètre d’une figure plane est la longueur de son contour. L’élève sait calculer le périmètre d’un carré et d’un rectangle."
+                extrait: "Il sait que le périmètre d’une figure plane est la longueur de son contour. L’élève sait calculer le périmètre d’un carré et d’un rectangle."
+                source: { doc: annexe, page: 19 }
+          - id: longueurs
+            intitule: "Les longueurs"
+            extrait: "Savoir que le périmètre du disque est proportionnel à son diamètre ; Connaître la formule du périmètre d’un disque ; Calculer le périmètre d’un disque ; Calculer des périmètres de figures composées ; Résoudre des problèmes impliquant des longueurs"
+            source: { doc: annexe, page: 19 }
+            motsCles: ["longueur", "périmètre", "disque", "cercle", "unités de longueur"]
+            sousItems:
+              - id: perimetre-disque-proportionnel
+                intitule: "Savoir que le périmètre du disque est proportionnel à son diamètre"
+                extrait: "Savoir que le périmètre du disque est proportionnel à son diamètre"
+                source: { doc: annexe, page: 19 }
+              - id: perimetre-disque-formule
+                intitule: "Connaître la formule du périmètre d’un disque"
+                extrait: "Connaître la formule du périmètre d’un disque"
+                source: { doc: annexe, page: 19 }
+              - id: perimetre-disque-calcul
+                intitule: "Calculer le périmètre d’un disque"
+                extrait: "Calculer le périmètre d’un disque"
+                source: { doc: annexe, page: 19 }
+              - id: perimetre-figures-composees
+                intitule: "Calculer des périmètres de figures composées"
+                extrait: "Calculer des périmètres de figures composées"
+                source: { doc: annexe, page: 19 }
+              - id: longueurs-problemes
+                intitule: "Résoudre des problèmes impliquant des longueurs"
+                extrait: "Résoudre des problèmes impliquant des longueurs"
+                source: { doc: annexe, page: 19 }
+          - id: automatismes-aires
+            intitule: "Automatismes"
+            extrait: "L’élève sait comparer des aires sans avoir recours à la mesure, par superposition ou par découpage et recollement de surfaces."
+            source: { doc: annexe, page: 19 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-aires-comparer
+                intitule: "L’élève sait comparer des aires sans avoir recours à la mesure, par superposition ou par découpage et recollement de surfaces."
+                extrait: "L’élève sait comparer des aires sans avoir recours à la mesure, par superposition ou par découpage et recollement de surfaces."
+                source: { doc: annexe, page: 19 }
+              - id: auto-aires-unites
+                intitule: "L’élève sait que 1 cm² est l’aire d’un carré de 1 cm de côté, que 1 m² est l’aire d’un carré de 1 m de côté, que 1 dm² est l’aire d’un carré de 1 dm de côté."
+                extrait: "L’élève sait que 1 cm² est l’aire d’un carré de 1 cm de côté, que 1 m² est l’aire d’un carré de 1 m de côté, que 1 dm² est l’aire d’un carré de 1 dm de côté."
+                source: { doc: annexe, page: 19 }
+              - id: auto-aires-quadrillage
+                intitule: "Dans des cas simples, l’élève sait déterminer l’aire d’une surface en s’appuyant sur un quadrillage composé de carreaux dont les côtés mesurent 1 cm."
+                extrait: "Dans des cas simples, l’élève sait déterminer l’aire d’une surface en s’appuyant sur un quadrillage composé de carreaux dont les côtés mesurent 1 cm."
+                source: { doc: annexe, page: 19 }
+              - id: auto-aires-relations-unites
+                intitule: "L’élève sait que : 1 m2 = 1 m × 1 m = 10 dm × 10 dm = 10 × 10 dm2 = 100 dm2 ; 1 dm2 = 1 dm × 1 dm = 10 cm × 10 cm = 10 × 10 cm2 = 100 cm2."
+                extrait: "L’élève sait que : 1 m2 = 1 m × 1 m = 10 dm × 10 dm = 10 × 10 dm2 = 100 dm2 ; 1 dm2 = 1 dm × 1 dm = 10 cm × 10 cm = 10 × 10 cm2 = 100 cm2."
+                source: { doc: annexe, page: 19 }
+              - id: auto-aires-cm2-dm2
+                intitule: "L’élève mémorise que 1 cm² est égal à un centième de 1 dm², qu’il écrit 1 cm² = 1/100 dm2 ou 1 cm2 = 0,01 dm2."
+                extrait: "L’élève mémorise que 1 cm² est égal à un centième de 1 dm², qu’il écrit 1 cm² = 1/100 dm2 ou 1 cm2 = 0,01 dm2."
+                source: { doc: annexe, page: 19 }
+              - id: auto-aires-dm2-m2
+                intitule: "L’élève mémorise que 1 dm² est égal à un centième de 1 m², qu’il écrit 1 dm² = 1/100 m2 ou 1 dm² = 0,01 m2."
+                extrait: "L’élève mémorise que 1 dm² est égal à un centième de 1 m², qu’il écrit 1 dm² = 1/100 m2 ou 1 dm² = 0,01 m2."
+                source: { doc: annexe, page: 19 }
+          - id: aires
+            intitule: "Les aires"
+            extrait: "Effectuer des conversions d’aire ; Connaître la formule de l’aire d’un carré ou d’un rectangle ; Calculer l’aire d’un carré ou d’un rectangle"
+            source: { doc: annexe, page: 19 }
+            motsCles: ["aire", "carré", "rectangle", "conversion d’aire", "cm²", "m²"]
+            sousItems:
+              - id: aires-conversions
+                intitule: "Effectuer des conversions d’aire"
+                extrait: "Effectuer des conversions d’aire"
+                source: { doc: annexe, page: 19 }
+              - id: aire-formule-carre-rectangle
+                intitule: "Connaître la formule de l’aire d’un carré ou d’un rectangle"
+                extrait: "Connaître la formule de l’aire d’un carré ou d’un rectangle"
+                source: { doc: annexe, page: 19 }
+              - id: aire-calcul-carre-rectangle
+                intitule: "Calculer l’aire d’un carré ou d’un rectangle"
+                extrait: "Calculer l’aire d’un carré ou d’un rectangle"
+                source: { doc: annexe, page: 19 }
+          - id: volumes
+            intitule: "Les volumes"
+            extrait: "Connaître l’unité centimètre cube ; Comparer des volumes ; Déterminer un volume"
+            source: { doc: annexe, page: 20 }
+            motsCles: ["volume", "centimètre cube", "cm³", "assemblage de cubes"]
+            sousItems:
+              - id: volume-unite-cm3
+                intitule: "Connaître l’unité centimètre cube"
+                extrait: "Connaître l’unité centimètre cube"
+                source: { doc: annexe, page: 20 }
+              - id: volumes-comparer
+                intitule: "Comparer des volumes"
+                extrait: "Comparer des volumes"
+                source: { doc: annexe, page: 20 }
+              - id: volume-determiner
+                intitule: "Déterminer un volume"
+                extrait: "Déterminer un volume"
+                source: { doc: annexe, page: 20 }
+          - id: automatismes-durees
+            intitule: "Automatismes"
+            extrait: "L’élève lit l’heure sur un cadran à aiguilles ou sur un affichage digital (heures, minutes et secondes)."
+            source: { doc: annexe, page: 20 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-durees-lire-heure
+                intitule: "L’élève lit l’heure sur un cadran à aiguilles ou sur un affichage digital (heures, minutes et secondes)."
+                extrait: "L’élève lit l’heure sur un cadran à aiguilles ou sur un affichage digital (heures, minutes et secondes)."
+                source: { doc: annexe, page: 20 }
+              - id: auto-durees-placer-aiguilles
+                intitule: "L’élève place les aiguilles pour qu’une horloge indique une heure donnée."
+                extrait: "L’élève place les aiguilles pour qu’une horloge indique une heure donnée."
+                source: { doc: annexe, page: 20 }
+              - id: auto-durees-unites
+                intitule: "L’élève connaît les unités de mesure de durées jour, heure, minute et seconde et les relations qui les lient."
+                extrait: "L’élève connaît les unités de mesure de durées jour, heure, minute et seconde et les relations qui les lient."
+                source: { doc: annexe, page: 20 }
+              - id: auto-durees-calendrier
+                intitule: "L’élève sait combien de jours il y a dans une année (bissextile ou non), combien d’années il y a dans un siècle, et dans un millénaire."
+                extrait: "L’élève sait combien de jours il y a dans une année (bissextile ou non), combien d’années il y a dans un siècle, et dans un millénaire."
+                source: { doc: annexe, page: 20 }
+              - id: auto-durees-fractions-heure
+                intitule: "L’élève sait qu’une demi-heure c’est 30 minutes, qu’un quart d’heure c’est 15 minutes, que trois quarts d’heure c’est 45 minutes."
+                extrait: "L’élève sait qu’une demi-heure c’est 30 minutes, qu’un quart d’heure c’est 15 minutes, que trois quarts d’heure c’est 45 minutes."
+                source: { doc: annexe, page: 20 }
+          - id: durees
+            intitule: "Le repérage dans le temps et les durées"
+            extrait: "Effectuer des calculs sur des horaires et des durées ; Résoudre des problèmes impliquant des horaires et des durées ; Convertir des durées"
+            source: { doc: annexe, page: 20 }
+            motsCles: ["durée", "horaire", "heure", "minute", "conversion de durées"]
+            sousItems:
+              - id: durees-calculs-horaires
+                intitule: "Effectuer des calculs sur des horaires et des durées"
+                extrait: "Effectuer des calculs sur des horaires et des durées"
+                source: { doc: annexe, page: 20 }
+              - id: durees-problemes
+                intitule: "Résoudre des problèmes impliquant des horaires et des durées"
+                extrait: "Résoudre des problèmes impliquant des horaires et des durées"
+                source: { doc: annexe, page: 20 }
+              - id: durees-convertir
+                intitule: "Convertir des durées"
+                extrait: "Convertir des durées"
+                source: { doc: annexe, page: 20 }
+      - id: espace-geometrie
+        intitule: "Espace et géométrie"
+        items:
+          - id: automatismes-configurations-planes
+            intitule: "Automatismes"
+            extrait: "L’élève connaît le lexique et le codage des objets de base de la géométrie plane : angle droit, égalité de longueurs, égalité d’angles."
+            source: { doc: annexe, page: 23 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-geo-lexique-codage
+                intitule: "L’élève connaît le lexique et le codage des objets de base de la géométrie plane : angle droit, égalité de longueurs, égalité d’angles."
+                extrait: "L’élève connaît le lexique et le codage des objets de base de la géométrie plane : angle droit, égalité de longueurs, égalité d’angles."
+                source: { doc: annexe, page: 23 }
+              - id: auto-geo-reconnaitre-figures
+                intitule: "Il reconnaît un carré, un rectangle, un triangle."
+                extrait: "Il reconnaît un carré, un rectangle, un triangle."
+                source: { doc: annexe, page: 23 }
+              - id: auto-geo-axes-symetrie
+                intitule: "Il reconnaît si une figure possède un ou plusieurs axes de symétrie."
+                extrait: "Il reconnaît si une figure possède un ou plusieurs axes de symétrie."
+                source: { doc: annexe, page: 23 }
+              - id: auto-geo-coder
+                intitule: "Il sait coder des angles droits et des longueurs égales."
+                extrait: "Il sait coder des angles droits et des longueurs égales."
+                source: { doc: annexe, page: 23 }
+          - id: distances
+            intitule: "Distances"
+            extrait: "Connaître et utiliser la définition de la distance entre deux points ; Connaître et utiliser la définition du milieu d’un segment"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["distance", "milieu", "segment", "longueur"]
+            sousItems:
+              - id: distance-definition
+                intitule: "Connaître et utiliser la définition de la distance entre deux points"
+                extrait: "Connaître et utiliser la définition de la distance entre deux points"
+                source: { doc: annexe, page: 23 }
+              - id: milieu-definition
+                intitule: "Connaître et utiliser la définition du milieu d’un segment"
+                extrait: "Connaître et utiliser la définition du milieu d’un segment"
+                source: { doc: annexe, page: 23 }
+          - id: cercles-disques
+            intitule: "Cercles et disques"
+            extrait: "Connaître les définitions d’un cercle, d’un disque, d’un rayon, d’un diamètre, d’une corde ; Comprendre la définition d’un cercle et celle d’un disque sous la forme d’ensembles de points ; Résoudre des problèmes mettant en jeu des distances à un point"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["cercle", "disque", "rayon", "diamètre", "corde"]
+            sousItems:
+              - id: cercle-disque-definitions
+                intitule: "Connaître les définitions d’un cercle, d’un disque, d’un rayon, d’un diamètre, d’une corde"
+                extrait: "Connaître les définitions d’un cercle, d’un disque, d’un rayon, d’un diamètre, d’une corde"
+                source: { doc: annexe, page: 23 }
+              - id: cercle-disque-ensembles-points
+                intitule: "Comprendre la définition d’un cercle et celle d’un disque sous la forme d’ensembles de points"
+                extrait: "Comprendre la définition d’un cercle et celle d’un disque sous la forme d’ensembles de points"
+                source: { doc: annexe, page: 23 }
+              - id: distances-a-un-point-problemes
+                intitule: "Résoudre des problèmes mettant en jeu des distances à un point"
+                extrait: "Résoudre des problèmes mettant en jeu des distances à un point"
+                source: { doc: annexe, page: 23 }
+          - id: mediatrice
+            intitule: "Médiatrice d’un segment"
+            extrait: "Connaître la définition de la médiatrice d’un segment ; Comprendre et utiliser la propriété caractéristique de la médiatrice d’un segment ; Résoudre des problèmes en s’appuyant sur la propriété caractéristique de la médiatrice"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["médiatrice", "segment", "équidistance", "compas"]
+            sousItems:
+              - id: mediatrice-definition
+                intitule: "Connaître la définition de la médiatrice d’un segment"
+                extrait: "Connaître la définition de la médiatrice d’un segment"
+                source: { doc: annexe, page: 23 }
+              - id: mediatrice-propriete
+                intitule: "Comprendre et utiliser la propriété caractéristique de la médiatrice d’un segment"
+                extrait: "Comprendre et utiliser la propriété caractéristique de la médiatrice d’un segment"
+                source: { doc: annexe, page: 23 }
+              - id: mediatrice-problemes
+                intitule: "Résoudre des problèmes en s’appuyant sur la propriété caractéristique de la médiatrice"
+                extrait: "Résoudre des problèmes en s’appuyant sur la propriété caractéristique de la médiatrice"
+                source: { doc: annexe, page: 23 }
+          - id: angles
+            intitule: "Angles"
+            extrait: "Connaître et utiliser les angles ainsi que le lexique et les notations qui s’y rapportent : angle droit, angle plat, angle plein, angle nul, angle aigu, angle obtus, angles opposés par le sommet, angles adjacents, angles supplémentaires ; Mesurer un angle ; Construire un angle de mesure donnée"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["angle", "rapporteur", "angle droit", "angle aigu", "angle obtus", "mesurer un angle"]
+            sousItems:
+              - id: angles-lexique-notations
+                intitule: "Connaître et utiliser les angles ainsi que le lexique et les notations qui s’y rapportent : angle droit, angle plat, angle plein, angle nul, angle aigu, angle obtus, angles opposés par le sommet, angles adjacents, angles supplémentaires"
+                extrait: "Connaître et utiliser les angles ainsi que le lexique et les notations qui s’y rapportent : angle droit, angle plat, angle plein, angle nul, angle aigu, angle obtus, angles opposés par le sommet, angles adjacents, angles supplémentaires"
+                source: { doc: annexe, page: 23 }
+              - id: angle-mesurer
+                intitule: "Mesurer un angle"
+                extrait: "Mesurer un angle"
+                source: { doc: annexe, page: 23 }
+              - id: angle-construire
+                intitule: "Construire un angle de mesure donnée"
+                extrait: "Construire un angle de mesure donnée"
+                source: { doc: annexe, page: 23 }
+          - id: bissectrice
+            intitule: "Bissectrice d’un angle saillant"
+            extrait: "Connaître la définition de la bissectrice d’un angle saillant ; Utiliser la définition de la bissectrice d’un angle pour effectuer des constructions et résoudre des problèmes"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["bissectrice", "angle saillant", "demi-angle"]
+            sousItems:
+              - id: bissectrice-definition
+                intitule: "Connaître la définition de la bissectrice d’un angle saillant"
+                extrait: "Connaître la définition de la bissectrice d’un angle saillant"
+                source: { doc: annexe, page: 23 }
+              - id: bissectrice-utiliser
+                intitule: "Utiliser la définition de la bissectrice d’un angle pour effectuer des constructions et résoudre des problèmes"
+                extrait: "Utiliser la définition de la bissectrice d’un angle pour effectuer des constructions et résoudre des problèmes"
+                source: { doc: annexe, page: 23 }
+          - id: triangles
+            intitule: "Triangles"
+            extrait: "Construire des triangles ; Connaître et utiliser les propriétés angulaires des triangles particuliers : triangle rectangle, triangle isocèle, triangle équilatéral ; Connaître la valeur de la somme des mesures des angles d’un triangle ; L’utiliser pour calculer des angles, effectuer des constructi…"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["triangle", "somme des angles", "cercle circonscrit", "triangle isocèle", "triangle équilatéral", "triangle rectangle"]
+            sousItems:
+              - id: triangles-construire
+                intitule: "Construire des triangles"
+                extrait: "Construire des triangles"
+                source: { doc: annexe, page: 23 }
+              - id: triangles-proprietes-angulaires
+                intitule: "Connaître et utiliser les propriétés angulaires des triangles particuliers : triangle rectangle, triangle isocèle, triangle équilatéral"
+                extrait: "Connaître et utiliser les propriétés angulaires des triangles particuliers : triangle rectangle, triangle isocèle, triangle équilatéral"
+                source: { doc: annexe, page: 23 }
+              - id: triangle-somme-angles
+                intitule: "Connaître la valeur de la somme des mesures des angles d’un triangle"
+                extrait: "Connaître la valeur de la somme des mesures des angles d’un triangle"
+                source: { doc: annexe, page: 23 }
+              - id: triangle-somme-angles-utiliser
+                intitule: "L’utiliser pour calculer des angles, effectuer des constructions et résoudre des problèmes"
+                extrait: "L’utiliser pour calculer des angles, effectuer des constructions et résoudre des problèmes"
+                source: { doc: annexe, page: 23 }
+              - id: triangle-mediatrices-concourantes
+                intitule: "Savoir que les médiatrices d’un triangle sont concourantes"
+                extrait: "Savoir que les médiatrices d’un triangle sont concourantes"
+                source: { doc: annexe, page: 23 }
+              - id: triangle-cercle-circonscrit
+                intitule: "Connaître et construire le cercle circonscrit à un triangle"
+                extrait: "Connaître et construire le cercle circonscrit à un triangle"
+                source: { doc: annexe, page: 23 }
+          - id: symetrie-axiale
+            intitule: "Symétrie axiale"
+            extrait: "Connaître la définition du symétrique d’un point par rapport à une droite ; Connaître et utiliser les propriétés de la symétrie axiale pour effectuer des constructions"
+            source: { doc: annexe, page: 23 }
+            motsCles: ["symétrie axiale", "symétrique", "axe de symétrie", "pliage"]
+            sousItems:
+              - id: symetrique-point-definition
+                intitule: "Connaître la définition du symétrique d’un point par rapport à une droite"
+                extrait: "Connaître la définition du symétrique d’un point par rapport à une droite"
+                source: { doc: annexe, page: 23 }
+              - id: symetrie-axiale-proprietes
+                intitule: "Connaître et utiliser les propriétés de la symétrie axiale pour effectuer des constructions"
+                extrait: "Connaître et utiliser les propriétés de la symétrie axiale pour effectuer des constructions"
+                source: { doc: annexe, page: 23 }
+          - id: automatismes-vision-espace
+            intitule: "Automatismes"
+            extrait: "L’élève identifie dans un ensemble de solides lesquels sont des pyramides, des boules, des cubes, des cylindres, des pavés, des cônes ou des prismes droits."
+            source: { doc: annexe, page: 24 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-espace-identifier-solides
+                intitule: "L’élève identifie dans un ensemble de solides lesquels sont des pyramides, des boules, des cubes, des cylindres, des pavés, des cônes ou des prismes droits."
+                extrait: "L’élève identifie dans un ensemble de solides lesquels sont des pyramides, des boules, des cubes, des cylindres, des pavés, des cônes ou des prismes droits."
+                source: { doc: annexe, page: 24 }
+          - id: assemblages-de-cubes
+            intitule: "Voir dans l’espace des assemblages de cubes"
+            extrait: "Voir dans l’espace des assemblages de cubes"
+            source: { doc: annexe, page: 24 }
+            motsCles: ["assemblage de cubes", "vue dans l’espace", "représentation 2D", "dénombrement"]
+      - id: donnees-probabilites
+        intitule: "Organisation et gestion de données et probabilités"
+        items:
+          - id: automatismes-donnees
+            intitule: "Automatismes"
+            extrait: "L’élève sait lire un tableau, un diagramme en barres, un diagramme circulaire ou une courbe dans des cas adaptés à une lecture immédiate."
+            source: { doc: annexe, page: 26 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-donnees-lire
+                intitule: "L’élève sait lire un tableau, un diagramme en barres, un diagramme circulaire ou une courbe dans des cas adaptés à une lecture immédiate."
+                extrait: "L’élève sait lire un tableau, un diagramme en barres, un diagramme circulaire ou une courbe dans des cas adaptés à une lecture immédiate."
+                source: { doc: annexe, page: 26 }
+          - id: enquete-planifier
+            intitule: "Planifier une enquête et recueillir des données"
+            extrait: "Planifier une enquête et recueillir des données"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["enquête statistique", "recueil de données", "questionnaire"]
+          - id: mesures-tableau
+            intitule: "Réaliser des mesures et les consigner dans un tableau"
+            extrait: "Réaliser des mesures et les consigner dans un tableau"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["mesure", "tableau", "données"]
+          - id: tableau-construire
+            intitule: "Construire un tableau simple pour présenter des données (observations, caractères)"
+            extrait: "Construire un tableau simple pour présenter des données (observations, caractères)"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["tableau", "présenter des données", "caractère"]
+          - id: donnees-filtrer
+            intitule: "Faire un choix en filtrant les données d’un tableau selon un critère"
+            extrait: "Faire un choix en filtrant les données d’un tableau selon un critère"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["filtrer", "tri", "critère", "tableau"]
+          - id: probabilite-nombre-entre-0-et-1
+            intitule: "Savoir que la probabilité d’un évènement est un nombre compris entre 0 et 1"
+            extrait: "Savoir que la probabilité d’un évènement est un nombre compris entre 0 et 1"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["probabilité", "évènement", "0 et 1"]
+          - id: probabilite-equiprobabilite
+            intitule: "Calculer des probabilités dans des situations simples d’équiprobabilité"
+            extrait: "Calculer des probabilités dans des situations simples d’équiprobabilité"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["probabilité", "équiprobabilité", "chances sur", "issues"]
+          - id: probabilite-frequences
+            intitule: "Comparer des résultats d’une expérience aléatoire répétée à une probabilité calculée"
+            extrait: "Comparer des résultats d’une expérience aléatoire répétée à une probabilité calculée"
+            source: { doc: annexe, page: 26 }
+            motsCles: ["fréquence", "expérience aléatoire", "répétition", "simulation"]
+      - id: proportionnalite
+        intitule: "La proportionnalité"
+        items:
+          - id: automatismes-proportionnalite
+            intitule: "Automatismes"
+            extrait: "L’élève sait repérer des relations multiplicatives simples entre des nombres (double, quadruple, moitié, tiers, quart)."
+            source: { doc: annexe, page: 27 }
+            motsCles: ["automatismes"]
+            sousItems:
+              - id: auto-proportionnalite-relations-multiplicatives
+                intitule: "L’élève sait repérer des relations multiplicatives simples entre des nombres (double, quadruple, moitié, tiers, quart)."
+                extrait: "L’élève sait repérer des relations multiplicatives simples entre des nombres (double, quadruple, moitié, tiers, quart)."
+                source: { doc: annexe, page: 27 }
+              - id: auto-proportionnalite-fois-plus-moins
+                intitule: "Il associe de manière automatique les expressions du type : « 4 fois plus grand, 4 fois plus petit, 5 fois plus, 5 fois moins » à une multiplication ou à une division."
+                extrait: "Il associe de manière automatique les expressions du type : « 4 fois plus grand, 4 fois plus petit, 5 fois plus, 5 fois moins » à une multiplication ou à une division."
+                source: { doc: annexe, page: 27 }
+          - id: proportionnalite-definition
+            intitule: "Connaître la définition de la proportionnalité entre deux grandeurs et la mettre en lien avec des expressions de la vie courante"
+            extrait: "Connaître la définition de la proportionnalité entre deux grandeurs et la mettre en lien avec des expressions de la vie courante"
+            source: { doc: annexe, page: 27 }
+            motsCles: ["proportionnalité", "grandeurs proportionnelles", "prix au kilo"]
+          - id: proportionnalite-reconnaitre
+            intitule: "Identifier si une situation relève du « modèle » de la proportionnalité"
+            extrait: "Identifier si une situation relève du « modèle » de la proportionnalité"
+            source: { doc: annexe, page: 27 }
+            motsCles: ["situation de proportionnalité", "modèle", "reconnaître"]
+          - id: proportionnalite-resoudre
+            intitule: "Résoudre un problème de proportionnalité en choisissant une procédure adaptée : propriété de linéarité pour la multiplication ou l’addition, retour à l’unité"
+            extrait: "Résoudre un problème de proportionnalité en choisissant une procédure adaptée : propriété de linéarité pour la multiplication ou l’addition, retour à l’unité"
+            source: { doc: annexe, page: 27 }
+            motsCles: ["linéarité", "retour à l’unité", "problème de proportionnalité"]
+          - id: proportionnalite-representer
+            intitule: "Représenter une situation de proportionnalité à l’aide d’un tableau ou de notations symboliques"
+            extrait: "Représenter une situation de proportionnalité à l’aide d’un tableau ou de notations symboliques"
+            source: { doc: annexe, page: 27 }
+            motsCles: ["tableau de proportionnalité", "flèches", "représentation"]
+          - id: proportionnalite-echelles
+            intitule: "S’initier à la résolution de problèmes d’échelles"
+            extrait: "S’initier à la résolution de problèmes d’échelles"
+            source: { doc: annexe, page: 27 }
+            motsCles: ["échelle", "plan", "carte", "maquette"]
+      - id: pensee-informatique
+        intitule: "Initiation à la pensée informatique"
+        items:
+          - id: informatique-instruction
+            intitule: "Identifier une instruction ou une séquence d’instructions"
+            extrait: "Identifier une instruction ou une séquence d’instructions"
+            source: { doc: annexe, page: 28 }
+            motsCles: ["instruction", "séquence", "algorithme", "Scratch"]
+          - id: informatique-produire-executer
+            intitule: "Produire et exécuter une séquence d’instructions"
+            extrait: "Produire et exécuter une séquence d’instructions"
+            source: { doc: annexe, page: 28 }
+            motsCles: ["programme", "exécuter", "Scratch", "robot"]
+          - id: informatique-repetition
+            intitule: "Répéter à la main une séquence d’instructions pour accomplir une tâche imposée"
+            extrait: "Répéter à la main une séquence d’instructions pour accomplir une tâche imposée"
+            source: { doc: annexe, page: 28 }
+            motsCles: ["répétition", "boucle", "séquence d’instructions"]
