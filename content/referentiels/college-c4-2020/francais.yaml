@@ -1,0 +1,1971 @@
+# Français, cycle 4 (programme de 2015 modifié, version consolidée 2020), niveaux 4e et 3e.
+# Sources et choix de transcription : sources/README.md (section college-c4-2020 — français).
+programme: college-c4-2020
+matiere: francais
+niveaux:
+- niveau: 4e
+  domaines:
+  - id: langage-oral
+    intitule: Langage oral
+    items:
+    - id: identifier-visees-discours-oral
+      intitule: Identifier les visées d’un discours oral
+      extrait: Dès le début de l’année, les élèves repèrent dans les discours entendus l’organisation des informations et mémorisent les éléments importants.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - discours oral
+      - écoute
+      - visées
+      - informations importantes
+      - hiérarchiser
+    - id: distinguer-explicite-implicite-oral
+      intitule: Distinguer explicite et implicite
+      extrait: Ils distinguent ce qui est explicite de ce qui est implicite.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - explicite
+      - implicite
+      - discours oral
+      - comprendre
+    - id: compte-rendu-oral
+      intitule: Savoir présenter un compte rendu à l’oral
+      extrait: Les élèves pratiquent différents types de comptes rendus et exposés en s’appuyant sur les supports de leur choix et en travaillant à maîtriser leur expression.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - compte rendu
+      - exposé
+      - oral
+      - présentation
+    - id: partager-point-de-vue-oral
+      intitule: Savoir faire partager son point de vue sur une lecture, une œuvre, une situation
+      extrait: Ils expriment leurs sentiments et sensations et formulent un avis personnel suite à la découverte d’une œuvre en employant un vocabulaire de plus en plus précis et étendu.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - avis personnel
+      - point de vue
+      - exprimer
+      - œuvre
+    - id: supports-ecrits-expression-orale
+      intitule: Savoir utiliser des supports écrits pour l’expression orale
+      extrait: Savoir utiliser des supports écrits pour l’expression orale.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - support écrit
+      - exposé
+      - notes
+      - diaporama
+    - id: raconter-une-histoire
+      intitule: Savoir raconter une histoire
+      extrait: Savoir raconter une histoire.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - récit oral
+      - raconter
+      - narration
+    - id: intervention-orale-continue
+      intitule: Élaborer et prononcer une intervention orale continue de cinq à dix minutes (présentation d’une œuvre littéraire ou artistique, exposé des résultats d'une recherche, défense argumentée d’un point de vue)
+      extrait: En fin d’année, les élèves sont capables de parler cinq minutes en continu.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - exposé
+      - cinq minutes
+      - dix minutes
+      - oral continu
+    - id: relations-echange-oral
+      intitule: Construire des relations avec autrui dans un échange, une conversation, une situation de recherche
+      extrait: Construire des relations avec autrui dans un échange, une conversation, une situation de recherche.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - échange
+      - conversation
+      - écoute
+      - travail de groupe
+    - id: participer-debat
+      intitule: Participer à un débat, exprimer une opinion argumentée et prendre en compte son interlocuteur
+      extrait: Les élèves participent à un débat sur un sujet donné. Ils exposent leurs idées et argumentent avec conviction face à leurs pairs.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - débat
+      - opinion
+      - argumenter
+      - arguments
+    - id: animer-arbitrer-debat
+      intitule: Animer et arbitrer un débat
+      extrait: Animer et arbitrer un débat.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - débat
+      - animer
+      - arbitrer
+      - modérateur
+    - id: ressources-voix-gestuelle
+      intitule: Savoir utiliser les ressources de la voix, de la respiration, du regard, de la gestuelle
+      extrait: Ils récitent un texte mémorisé de 15 à 20 lignes en utilisant les ressources de la voix et de la gestuelle.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - voix
+      - gestuelle
+      - réciter
+      - poésie
+      - mémorisation
+    - id: lecture-voix-haute-theatre
+      intitule: Lire un texte à haute voix de manière claire et intelligible ; dire de mémoire un texte littéraire ; s’engager dans un jeu théâtral
+      extrait: Lire un texte à haute voix de manière claire et intelligible ; dire de mémoire un texte littéraire ; s’engager dans un jeu théâtral.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - lecture à voix haute
+      - théâtre
+      - dire un texte
+      - mémoriser
+  - id: lecture
+    intitule: Lecture et compréhension de l’écrit et de l’image
+    items:
+    - id: comprehension-ecrit-autonome
+      intitule: Vérifier sa compréhension de l’écrit de façon autonome
+      extrait: Ils affinent le repérage et la compréhension de l'implicite. Ils comblent les ellipses narratives, explicitent les pensées des personnages à partir de leur interprétation du texte. Ils font des inférences.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - compréhension
+      - implicite
+      - inférences
+      - lecteur autonome
+    - id: justifier-interpretation
+      intitule: Être capable de justifier son interprétation en s’appuyant précisément sur le texte
+      extrait: Être capable de justifier son interprétation en s’appuyant précisément sur le texte.
+      source:
+        doc: annexe
+        page: 15
+      motsCles:
+      - interprétation
+      - justifier
+      - citer le texte
+      - preuves
+    - id: adapter-lecture-objectif
+      intitule: Être capable d’adapter sa lecture à l’objectif affiché
+      extrait: Être capable d’adapter sa lecture à l’objectif affiché.
+      source:
+        doc: annexe
+        page: 15
+      motsCles:
+      - lecture
+      - objectif de lecture
+      - lecture cursive
+      - lecture analytique
+    - id: choisir-un-livre
+      intitule: Savoir choisir un livre adapté à son niveau de lecture, ses goûts et ses besoins
+      extrait: En plus des lectures demandées, ils commencent à choisir seuls des livres adaptés à leur niveau de lecture, à leurs goûts et à leurs besoins.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - lecture personnelle
+      - choisir un livre
+      - CDI
+      - lecture plaisir
+    - id: documents-non-litteraires
+      intitule: Connaître les caractéristiques génériques des différents documents étudiés (articles de presse d’information et scientifique, essais, textes documentaires, schémas, graphiques, tableaux, images fixes et mobiles, etc.)
+      extrait: En milieu de cycle, l'accent est mis sur la cohérence textuelle et la mise en relation de différents documents.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - document composite
+      - article de presse
+      - texte documentaire
+      - schéma
+      - graphique
+    - id: analyse-image
+      intitule: Savoir décrire et analyser l’image fixe et mobile
+      extrait: Ils décrivent une image fixe ou mobile en utilisant un vocabulaire adapté et comprennent que ce sont des figurations du monde.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - image
+      - analyse d’image
+      - hors champ
+      - tableau
+      - photographie
+      - film
+    - id: lire-oeuvres-genres
+      intitule: Lire des œuvres appartenant à différents genres littéraires
+      extrait: Les élèves découvrent des textes et des documents plus difficiles, où l'implicite, la nature des visées, les références intertextuelles et les contextes culturels de production doivent être repérés et compris.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - genres littéraires
+      - roman
+      - théâtre
+      - poésie
+      - nouvelle
+    - id: lire-textes-epoques
+      intitule: Lire des textes appartenant à différentes époques, en lien avec le programme d’histoire
+      extrait: Lire des textes appartenant à différentes époques, en lien avec le programme d’histoire.
+      source:
+        doc: annexe
+        page: 16
+      motsCles:
+      - époques
+      - histoire littéraire
+      - lien avec l’histoire
+      - patrimoine
+    - id: relier-oeuvre-litteraire-artistique
+      intitule: Être capable de relier œuvre littéraire et œuvre artistique
+      extrait: Ils établissent des liens entre une œuvre littéraire et une œuvre artistique qu’ils choisissent.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - œuvre d’art
+      - peinture
+      - histoire des arts
+      - lien texte image
+    - id: lire-oeuvre-complete
+      intitule: Lire une œuvre complète et rendre compte oralement de sa lecture
+      extrait: Lire une œuvre complète et rendre compte oralement de sa lecture.
+      source:
+        doc: annexe
+        page: 14
+      motsCles:
+      - œuvre complète
+      - lecture intégrale
+      - compte rendu de lecture
+    - id: lectures-minimales-par-niveau
+      intitule: Lire et comprendre, pour chaque niveau du cycle, au moins trois œuvres complètes du patrimoine étudiées en classe, trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et trois groupements de textes (lecture analytique ou cursive)
+      extrait: au moins trois œuvres complètes du patrimoine étudiées en classe, trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et trois groupements de textes
+      source:
+        doc: annexe
+        page: 14
+      motsCles:
+      - lecture cursive
+      - œuvres complètes
+      - groupement de textes
+      - liste de lectures
+    - id: caracteristiques-esthetique-genres
+      intitule: Connaître les caractéristiques majeures de l’esthétique des genres
+      extrait: Les élèves affinent leurs connaissances des caractéristiques propres à chaque genre.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - genres littéraires
+      - caractéristiques du genre
+      - argumentation
+    - id: situer-oeuvre-epoque-contexte
+      intitule: Être capable de situer les œuvres lues dans leur époque, leur contexte de création
+      extrait: Ils situent une œuvre dans une époque, un mouvement littéraire.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - contexte
+      - époque
+      - mouvement littéraire
+      - contexte de création
+    - id: reperes-histoire-litteraire
+      intitule: Avoir des repères d’histoire littéraire et culturelle, en lien avec le programme d’histoire
+      extrait: Avoir des repères d’histoire littéraire et culturelle, en lien avec le programme d’histoire.
+      source:
+        doc: annexe
+        page: 16
+      motsCles:
+      - histoire littéraire
+      - repères
+      - siècles
+      - courants littéraires
+    - id: effets-esthetiques-langue-litteraire
+      intitule: Percevoir les effets esthétiques et significatifs de la langue littéraire
+      extrait: Ils perçoivent les effets esthétiques et significatifs de la langue littéraire et comprennent que le choix d’écriture éclaire le sens de l’œuvre.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - langue littéraire
+      - effets de style
+      - jugement
+      - analyse littéraire
+    - id: procedes-stylistiques
+      intitule: 'Être capable d’en analyser les sources : notions d’analyse littéraire, de procédés stylistiques'
+      extrait: 'Être capable d’en analyser les sources : notions d’analyse littéraire, de procédés stylistiques.'
+      source:
+        doc: annexe
+        page: 16
+      motsCles:
+      - procédés stylistiques
+      - figures de style
+      - analyse littéraire
+      - commentaire
+  - id: ecriture
+    intitule: Écriture
+    items:
+    - id: role-historique-social-ecriture
+      intitule: Comprendre le rôle historique et social de l’écriture
+      extrait: Les élèves observent les formes et les fonctions des écrits de différentes périodes historiques.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - fonctions de l’écrit
+      - histoire de l’écriture
+      - formes d’écrits
+    - id: ecrits-de-travail-reflexifs
+      intitule: Utiliser l’écrit pour penser et pour apprendre
+      extrait: La pratique de l'écrit des élèves devient plus réflexive pour expliquer et justifier.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - écrit de travail
+      - écrit réflexif
+      - brouillon
+      - synthèse
+    - id: prise-de-notes
+      intitule: Connaître les techniques et les usages de la prise de notes
+      extrait: Connaître les techniques et les usages de la prise de notes.
+      source:
+        doc: annexe
+        page: 18
+      motsCles:
+      - prise de notes
+      - notes de cours
+      - abréviations
+      - résumer
+    - id: communiquer-par-ecrit
+      intitule: Communiquer par écrit et sur des supports variés (papier, numérique) un sentiment, un point de vue, un jugement argumenté en tenant compte du destinataire et en respectant les principales normes de la langue écrite
+      extrait: En suivant les consignes du professeur, les élèves organisent l’information dans des formes d’écrits variées choisies en fonction de leurs différents usages.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - expression écrite
+      - destinataire
+      - point de vue
+      - lettre
+      - jugement argumenté
+    - id: formuler-reception-oeuvre
+      intitule: Formuler par écrit sa réception d’une œuvre littéraire ou artistique
+      extrait: Formuler par écrit sa réception d’une œuvre littéraire ou artistique.
+      source:
+        doc: annexe
+        page: 17
+      motsCles:
+      - avis de lecture
+      - compte rendu de lecture
+      - réception
+      - carnet de lecture
+    - id: ecrit-invention
+      intitule: Rédiger, en réponse à une consigne d’écriture, un écrit d’invention s’inscrivant dans un genre littéraire du programme, en s’assurant de sa cohérence et en respectant les principales normes de la langue écrite
+      extrait: Rédiger, en réponse à une consigne d’écriture, un écrit d’invention s’inscrivant dans un genre littéraire du programme
+      source:
+        doc: annexe
+        page: 17
+      motsCles:
+      - rédaction
+      - écrit d’invention
+      - sujet d’imagination
+      - consigne d’écriture
+    - id: demarche-ecriture
+      intitule: Acquérir et mettre en œuvre une démarche d’écriture (qui doit devenir progressivement autonome)
+      extrait: Les élèves planifient la réalisation de leur écrit et apprennent à formuler des idées ou des éléments destinés au texte à rédiger.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - planifier
+      - brouillon
+      - trouver des idées
+      - plan
+      - rédaction
+    - id: reviser-son-ecrit
+      intitule: Vérifier et améliorer la qualité de son texte (être capable de mettre à distance son texte pour l’évaluer et le faire évoluer), en cours d’écriture, lors de la relecture et a posteriori
+      extrait: Ils révisent leur écrit et l’améliorent en recourant à des outils pertinents.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - relecture
+      - réviser
+      - correction
+      - améliorer son texte
+    - id: modalisation
+      intitule: Savoir recourir à la modalisation
+      extrait: Savoir recourir à la modalisation.
+      source:
+        doc: annexe
+        page: 19
+      motsCles:
+      - modalisation
+      - doute
+      - certitude
+      - conditionnel
+      - verbes modaux
+    - id: transferer-lectures-dans-ecrit
+      intitule: Être capable de transférer dans ses propres écrits le lexique, les tournures syntaxiques découverts lors de lectures
+      extrait: Ils transfèrent dans leurs propres écrits le lexique et les tournures syntaxiques, découverts lors de lectures.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - imitation
+      - réécriture
+      - réinvestir ses lectures
+      - pastiche
+    - id: discours-argumentatif
+      intitule: Connaître les principales fonctions et caractéristiques des discours argumentatifs
+      extrait: Les élèves connaissent les caractéristiques des discours argumentatifs.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - argumentation
+      - convaincre
+      - persuader
+      - thèse
+    - id: procedes-argumentation
+      intitule: Repérer et identifier des procédés destinés à étayer une argumentation (organisation du propos, choix des exemples, modalisation)
+      extrait: Repérer et identifier des procédés destinés à étayer une argumentation (organisation du propos, choix des exemples, modalisation).
+      source:
+        doc: annexe
+        page: 20
+      motsCles:
+      - arguments
+      - exemples
+      - connecteurs logiques
+      - procédés
+    - id: structurer-texte-argumentatif
+      intitule: Être capable de structurer clairement un texte argumentatif et de l’illustrer
+      extrait: Ils structurent un texte argumentatif et l’illustrent avec des exemples précis.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - paragraphe argumenté
+      - plan
+      - exemples
+      - rédiger une argumentation
+  - id: etude-de-la-langue
+    intitule: Étude de la langue (grammaire, orthographe, lexique)
+    items:
+    - id: transposer-oral-ecrit
+      intitule: Être capable de transposer des énoncés oraux à l’écrit et inversement
+      extrait: Les élèves transposent des énoncés oraux à l’écrit et inversement.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - oral et écrit
+      - transposition
+      - langage familier
+      - syntaxe de l’oral
+    - id: paroles-rapportees
+      intitule: 'Être capable d’insérer dans un texte des paroles rapportées : discours direct, indirect, indirect libre'
+      extrait: Ils insèrent dans un texte des paroles rapportées au discours direct ou indirect.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - discours direct
+      - discours indirect
+      - discours indirect libre
+      - paroles rapportées
+      - guillemets
+    - id: niveaux-de-langue-oral-ecrit
+      intitule: Mesurer les écarts de niveau de langue entre l’oral et l’écrit
+      extrait: 'Dans le cadre d’un oral scolaire, les élèves sont attentifs aux niveaux de langue : ils excluent le niveau familier pour privilégier le niveau courant.'
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - niveau de langue
+      - familier
+      - courant
+      - soutenu
+      - oral scolaire
+    - id: sujet-cas-complexes
+      intitule: Être capable de reconnaître le sujet même dans les cas complexes (sujet éloigné)
+      extrait: Dans une phrase simple, les élèves reconnaissent le sujet même dans les cas complexes où il est éloigné du verbe par plusieurs compléments.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - sujet
+      - sujet éloigné
+      - verbe
+      - fonction sujet
+    - id: complements-circonstanciels
+      intitule: 'Identifier les compléments circonstanciels (NB : temps, lieu et cause abordés au cycle 3)'
+      extrait: Ils identifient, en plus de ceux étudiés précédemment, les compléments circonstanciels de conséquence.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - complément circonstanciel
+      - conséquence
+      - fonction
+      - phrase simple
+    - id: apposition
+      intitule: Identifier l’apposition
+      extrait: Ils élargissent leurs connaissances des fonctions grammaticales en identifiant l’apposition et en distinguant cette fonction de l’épithète et du complément du nom.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - apposition
+      - épithète
+      - complément du nom
+      - fonction
+    - id: types-formes-phrase
+      intitule: Identifier les types (déclaratif, interrogatif, impératif) et les formes (négative, passive, exclamative, impersonnelle) de phrase
+      extrait: Ils consolident leur connaissance des trois types et des trois formes de phrase déjà abordés précédemment
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - types de phrase
+      - formes de phrase
+      - déclaratif
+      - interrogatif
+      - impératif
+    - id: phrase-impersonnelle
+      intitule: Analyser la phrase à la forme impersonnelle
+      extrait: et identifient la forme impersonnelle.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - forme impersonnelle
+      - il faut
+      - verbe impersonnel
+      - sujet apparent
+    - id: degres-adjectif
+      intitule: Adjectif et ses degrés (comparatif et superlatif)
+      extrait: Ils consolident leur connaissance des classes de mots. Ils identifient les pronoms démonstratifs et possessifs, et les degrés de l’adjectif (comparatif et superlatif).
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - adjectif
+      - comparatif
+      - superlatif
+      - degrés de l’adjectif
+    - id: pronoms
+      intitule: Pronom (personnel, possessif, démonstratif, indéfini, interrogatif, relatif, adverbial)
+      extrait: Ils identifient les pronoms démonstratifs et possessifs
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - pronom
+      - pronom possessif
+      - pronom démonstratif
+      - pronom indéfini
+      - pronom relatif
+    - id: conjonctions-prepositions
+      intitule: Préposition, conjonction de coordination et de subordination
+      extrait: Ils nomment précisément toutes les conjonctions de coordination et les prépositions les plus fréquentes.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - conjonction de coordination
+      - mais ou et donc or ni car
+      - préposition
+      - conjonction de subordination
+    - id: juxtaposition-coordination-subordination
+      intitule: Connaître les notions de juxtaposition, coordination, subordination
+      extrait: Ils repèrent la phrase complexe formée de deux propositions situées sur le même plan reliées par juxtaposition ou coordination et la phrase complexe dans laquelle une proposition subordonnée est régie par une proposition principale.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - phrase complexe
+      - juxtaposition
+      - coordination
+      - subordination
+      - proposition principale
+    - id: propositions-subordonnees
+      intitule: Analyser les positions des propositions subordonnées (conjonctive, interrogative indirecte, relative, infinitive, participiale) et leurs relations avec les autres constituants de la phrase
+      extrait: Ils différencient la proposition subordonnée relative de la proposition subordonnée conjonctive. Ils identifient la proposition subordonnée interrogative indirecte.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - proposition subordonnée
+      - conjonctive
+      - relative
+      - interrogative indirecte
+      - infinitive
+      - participiale
+    - id: ponctuation
+      intitule: Analyser le rôle syntaxique des signes de ponctuation et utiliser ces signes à bon escient
+      extrait: Ils analysent le rôle syntaxique des signes de ponctuation et les utilisent à bon escient.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - ponctuation
+      - virgule
+      - point-virgule
+      - deux-points
+      - tiret
+    - id: accord-groupe-nominal
+      intitule: Maîtriser l’accord dans le groupe nominal complexe (avec plusieurs noms, plusieurs adjectifs, une relative, des déterminants comme tout, chaque, leur, etc.)
+      extrait: Les élèves consolident leur connaissance du fonctionnement des chaînes d’accord et maîtrisent l’accord dans le groupe nominal complexe
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord
+      - groupe nominal
+      - chaîne d’accord
+      - adjectif
+      - relative
+      - tout
+    - id: accord-participe-passe
+      intitule: Maîtriser l’accord du participe passé avec être (à rapprocher de l’adjectif) et avec avoir (cas du COD antéposé) cas simples
+      extrait: l’accord du participe passé avec avoir quand le COD est antéposé et quand le COD est un pronom personnel
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord du participe passé
+      - avoir
+      - COD antéposé
+      - pronom relatif
+      - auxiliaire
+    - id: accord-sujet-verbe
+      intitule: Maîtriser l’accord du verbe dans les cas complexes (sujet éloigné du verbe, avec plusieurs noms, avec plusieurs personnes, pronom relatif, collectif ou distributif, indiquant une quantité, présence d'un pronom ou d'un autre groupe syntaxique entre le donneur d'accord et le verbe…)
+      extrait: l’accord du verbe dans les cas complexes
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord sujet-verbe
+      - sujet éloigné
+      - collectif
+      - plusieurs sujets
+      - pronom relatif
+    - id: morphologie-verbale
+      intitule: Maîtriser la morphologie verbale écrite en appui sur les régularités et la décomposition du verbe (radical, terminaison qui comporte les marques de mode / temps, marques de personne pour les modes personnels)
+      extrait: Ils consolident leur maîtrise de la morphologie verbale.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - morphologie verbale
+      - radical
+      - terminaison
+      - conjugaison
+    - id: verbes-pronominaux
+      intitule: Connaître les verbes pronominaux
+      extrait: Connaître les verbes pronominaux
+      source:
+        doc: annexe
+        page: 23
+      motsCles:
+      - verbe pronominal
+      - se laver
+      - accord
+      - pronom réfléchi
+    - id: formation-temps-simples
+      intitule: 'Former les temps simples : systématiser les règles de construction des formes verbales aux différents temps simples (temps de l’indicatif, impératif présent, subjonctif présent, conditionnel présent) à partir de la connaissance des bases verbales'
+      extrait: Ils consolident leur connaissance de tous les temps de l’indicatif, de l’impératif présent, du conditionnel présent et du subjonctif présent
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - temps simples
+      - formation des temps
+      - bases verbales
+      - conjugaison
+    - id: temps-composes
+      intitule: Construire les temps composés ; connaître les formes du participe passé des verbes (é, i, u et formes avec consonne finale)
+      extrait: Ils construisent les temps composés et connaissent les formes du participe passé des verbes (é, i, u et formes avec consonne finale).
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - temps composés
+      - auxiliaire
+      - participe passé
+      - passé composé
+      - plus-que-parfait
+    - id: voix-passive
+      intitule: Construire le passif et analyser ses effets de sens
+      extrait: Ils construisent la voix passive
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - voix passive
+      - passif
+      - complément d’agent
+      - actif et passif
+    - id: conjugaison-indicatif
+      intitule: Mémoriser le présent, l’imparfait, le futur, le passé simple, le passé composé, le plus-que-parfait, le futur antérieur et le passé antérieur de l’indicatif
+      extrait: Ils consolident leur connaissance de tous les temps de l’indicatif
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - indicatif
+      - présent
+      - imparfait
+      - futur
+      - passé simple
+      - passé antérieur
+    - id: conjugaison-conditionnel
+      intitule: Le présent et le passé du conditionnel
+      extrait: En plus des temps déjà maîtrisés, les élèves identifient le passé du subjonctif et le passé du conditionnel.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - conditionnel présent
+      - conditionnel passé
+      - conjugaison
+      - hypothèse
+    - id: conjugaison-imperatif
+      intitule: L'impératif présent
+      extrait: Ils consolident leur connaissance de tous les temps de l’indicatif, de l’impératif présent
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - impératif
+      - ordre
+      - conjugaison
+      - verbe
+    - id: conjugaison-subjonctif
+      intitule: Le présent, le passé, l’imparfait et le plus-que-parfait du subjonctif
+      extrait: En plus des temps déjà maîtrisés, les élèves identifient le passé du subjonctif et le passé du conditionnel.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - subjonctif présent
+      - subjonctif passé
+      - subjonctif imparfait
+      - subjonctif plus-que-parfait
+    - id: conjugaison-etre-avoir
+      intitule: Être et avoir
+      extrait: Être et avoir
+      source:
+        doc: annexe
+        page: 24
+      motsCles:
+      - être
+      - avoir
+      - auxiliaires
+      - conjugaison
+    - id: conjugaison-verbes-trois-groupes
+      intitule: Les verbes des trois groupes
+      extrait: les verbes des 1er et 2e groupes et verbes réguliers les plus courants du 3e groupe
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - verbes du 1er groupe
+      - verbes du 2e groupe
+      - verbes du 3e groupe
+      - conjugaison
+    - id: conjugaison-verbes-irreguliers
+      intitule: 'Les verbes irréguliers du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir'
+      extrait: 'les verbes irréguliers du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, et savoir'
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - verbes irréguliers
+      - faire
+      - aller
+      - dire
+      - venir
+      - pouvoir
+    - id: valeur-des-temps
+      intitule: Mettre en évidence le lien entre le temps employé et le sens
+      extrait: 'Ils connaissent la valeur aspectuelle des temps : opposition entre temps simples et temps composés (non accompli/accompli) ; opposition entre temps qui embrassent ou non l’action dans sa totalité (borné/non borné)'
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - valeur des temps
+      - accompli
+      - non accompli
+      - imparfait et passé simple
+    - id: emplois-des-modes
+      intitule: Connaître les principaux emplois des différents modes
+      extrait: Ils connaissent les principaux emplois des modes indicatif, impératif, conditionnel et ceux du subjonctif pour exprimer un souhait, un désir, un commandement ou un doute.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - modes
+      - subjonctif
+      - conditionnel
+      - souhait
+      - doute
+      - conjonctions
+    - id: orthographe-affixes
+      intitule: Mémoriser l’orthographe des affixes (préfixes, suffixes) et de leur effet éventuel sur le radical
+      extrait: Ils mémorisent l’orthographe et le sens des préfixes et des suffixes les plus fréquents et leur effet éventuel sur le radical.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - préfixe
+      - suffixe
+      - orthographe
+      - radical
+    - id: etymologie-orthographe
+      intitule: Utiliser sa connaissance de l’étymologie pour orthographier les mots ayant la même racine
+      extrait: Ils utilisent leur connaissance de l’étymologie des mots pour les orthographier correctement.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - étymologie
+      - racine
+      - famille de mots
+      - orthographe
+    - id: orthographe-lexique-appris
+      intitule: Mémoriser l’orthographe du lexique appris
+      extrait: Ils mémorisent l’orthographe du lexique appris.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - orthographe lexicale
+      - mots appris
+      - régularités
+      - dictée
+    - id: reflexes-orthographiques
+      intitule: Observer la formation, les analogies, les régularités et construire des réflexes orthographiques
+      extrait: Ils observent la formation des mots, les analogies, les régularités et construisent des réflexes orthographiques.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - réflexes orthographiques
+      - analogies
+      - régularités
+      - orthographe
+    - id: formation-des-mots
+      intitule: 'Observer la formation des mots : dérivation et composition, étymologie et néologie, locutions, graphie des mots, notamment à partir d''éléments latins et grecs ou empruntés aux langues étrangères'
+      extrait: Ils mettent en évidence les changements de catégorie induits par la dérivation et leurs incidences orthographiques. Ils repèrent les mots formés par néologie.
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - dérivation
+      - composition
+      - néologie
+      - emprunts
+      - formation des mots
+    - id: sens-prefixes-suffixes-racines
+      intitule: Connaître le sens des préfixes et suffixes les plus fréquents et de certaines racines latines et grecques
+      extrait: Ils consolident et augmentent leur connaissance des préfixes et suffixes les plus fréquents et de certaines racines latines et grecques.
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - préfixe
+      - suffixe
+      - racine latine
+      - racine grecque
+      - vocabulaire
+    - id: reseaux-de-mots
+      intitule: Mettre en réseau des mots (groupements par champ lexical, par famille de mots et par champ sémantique) et maîtriser leur classement par degré d'intensité et de généralité
+      extrait: Ils mettent en réseau des mots (groupements par champ lexical et par champ sémantique) et organisent leur classement par degré d'intensité et de généralité.
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - champ lexical
+      - champ sémantique
+      - famille de mots
+      - degré d’intensité
+    - id: enrichir-lexique
+      intitule: Enrichir son lexique par les lectures, en lien avec les entrées du programme de culture littéraire et artistique, par l’écriture, par les diverses activités conduites dans toutes les disciplines
+      extrait: Enrichir son lexique par les lectures, en lien avec les entrées du programme de culture littéraire et artistique, par l’écriture, par les diverses activités conduites dans toutes les disciplines.
+      source:
+        doc: annexe
+        page: 25
+      motsCles:
+      - vocabulaire
+      - enrichir son lexique
+      - lectures
+      - carnet de lexique
+    - id: dictionnaires-outils-numeriques
+      intitule: Utiliser différents types de dictionnaires et d’outils numériques
+      extrait: Utiliser différents types de dictionnaires et d’outils numériques.
+      source:
+        doc: annexe
+        page: 25
+      motsCles:
+      - dictionnaire
+      - outils numériques
+      - recherche d’un mot
+      - lexique
+    - id: variations-de-la-langue
+      intitule: Observer les variations de la langue en fonction des enjeux de la communication
+      extrait: 'Ils observent la variation de la langue à travers le repérage de différentes manières d’exprimer une même idée ou une idée nouvelle : évolution du sens des mots selon les époques, néologie, emprunts.'
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - variation de la langue
+      - néologie
+      - emprunts
+      - évolution du sens
+    - id: niveaux-de-langue
+      intitule: Repérer ce qui détermine un niveau de langue (situation de communication, enjeu, etc.), et ce qui le caractérise (organisation du propos, lexique, syntaxe) à partir de quelques exemples contrastés
+      extrait: Les élèves approfondissent leur connaissance des niveaux de langue, ce qui permet de les déterminer (situation de communication, enjeu…) et ce qui les caractérise (organisation du propos, lexique, syntaxe).
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - niveaux de langue
+      - familier
+      - courant
+      - soutenu
+      - situation de communication
+    - id: marques-organisation-texte
+      intitule: Identifier et utiliser des marques d'organisation du texte (mise en page, typographie, ponctuation, connecteurs)
+      extrait: Ils repèrent dans un texte et utilisent dans leurs écrits les éléments de reprise ainsi que les indicateurs de temps, lieu, cause, conséquence.
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - connecteurs
+      - éléments de reprise
+      - cohérence du texte
+      - organisation du texte
+  - id: culture-litteraire
+    intitule: Culture littéraire et artistique
+    items:
+    - id: dire-l-amour
+      intitule: Dire l’amour
+      extrait: découvrir des poèmes de différentes époques exprimant les variations du discours amoureux … un ensemble de poèmes d’amour, de l’Antiquité à nos jours
+      source:
+        doc: annexe
+        page: 29
+      motsCles:
+      - poésie amoureuse
+      - poème d’amour
+      - Se chercher, se construire
+      - sentiment amoureux
+    - id: individu-societe-confrontations-valeurs
+      intitule: 'Individu et société : confrontations de valeurs ?'
+      extrait: découvrir, à travers des textes relevant des genres dramatique et romanesque, la confrontation des valeurs portées par les personnages … une tragédie ou une tragicomédie du XVIIe siècle (lecture intégrale), ou une comédie du XVIIIe siècle (lecture intégrale)
+      source:
+        doc: annexe
+        page: 29
+      motsCles:
+      - tragédie
+      - comédie
+      - conflit de valeurs
+      - théâtre
+      - Vivre en société, participer à la société
+    - id: fiction-interroger-reel
+      intitule: La fiction pour interroger le réel
+      extrait: découvrir des œuvres et des textes narratifs relevant de l’esthétique réaliste ou naturaliste … un roman ou des nouvelles réalistes ou naturalistes (lecture intégrale) … une nouvelle fantastique (lecture intégrale)
+      source:
+        doc: annexe
+        page: 30
+      motsCles:
+      - réalisme
+      - naturalisme
+      - fantastique
+      - roman du XIXe siècle
+      - Regarder le monde, inventer des mondes
+    - id: informer-s-informer-deformer
+      intitule: Informer, s’informer, déformer ?
+      extrait: découvrir des articles, des reportages, des images d’information sur des supports et dans des formats variés … des textes et documents issus de la presse et des médias (journaux, revues, enregistrements radio ou télévisés, médias numériques)
+      source:
+        doc: annexe
+        page: 30
+      motsCles:
+      - presse
+      - médias
+      - information
+      - fake news
+      - Agir sur le monde
+    - id: ville-lieu-de-tous-les-possibles
+      intitule: La ville, lieu de tous les possibles ?
+      extrait: montrer comment la ville inspire les écrivains - poètes, auteurs de romans policiers, grands romanciers des XIXe et XXe siècles, etc. - et les artistes qui la représentent dans sa diversité, sa complexité et ses contradictions
+      source:
+        doc: annexe
+        page: 30
+      motsCles:
+      - ville
+      - roman urbain
+      - questionnement complémentaire
+      - poésie urbaine
+      - Regarder le monde, inventer des mondes
+- niveau: 3e
+  domaines:
+  - id: langage-oral
+    intitule: Langage oral
+    items:
+    - id: identifier-visees-discours-oral
+      intitule: Identifier les visées d’un discours oral
+      extrait: Les élèves apprennent à hiérarchiser les informations contenues dans un discours oral.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - discours oral
+      - écoute
+      - visées
+      - informations importantes
+      - hiérarchiser
+    - id: distinguer-explicite-implicite-oral
+      intitule: Distinguer explicite et implicite
+      extrait: Ils comprennent tout l’implicite d’un discours oral et peuvent l’expliquer.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - explicite
+      - implicite
+      - discours oral
+      - comprendre
+    - id: compte-rendu-oral
+      intitule: Savoir présenter un compte rendu à l’oral
+      extrait: La pratique réitérée de situations à l’oral, leur permet, en fin d’année, de maîtriser les formes du compte rendu et d’utiliser efficacement des documents servant de support à l’exposé.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - compte rendu
+      - exposé
+      - oral
+      - présentation
+    - id: partager-point-de-vue-oral
+      intitule: Savoir faire partager son point de vue sur une lecture, une œuvre, une situation
+      extrait: Ils expriment un avis personnel à propos d’une œuvre ou d’une situation en utilisant un vocabulaire précis et étendu visant à faire partager leurs sensations, sentiments et point de vue.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - avis personnel
+      - point de vue
+      - exprimer
+      - œuvre
+    - id: supports-ecrits-expression-orale
+      intitule: Savoir utiliser des supports écrits pour l’expression orale
+      extrait: utiliser efficacement des documents servant de support à l’exposé
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - support écrit
+      - exposé
+      - notes
+      - diaporama
+    - id: raconter-une-histoire
+      intitule: Savoir raconter une histoire
+      extrait: Savoir raconter une histoire.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - récit oral
+      - raconter
+      - narration
+    - id: intervention-orale-continue
+      intitule: Élaborer et prononcer une intervention orale continue de cinq à dix minutes (présentation d’une œuvre littéraire ou artistique, exposé des résultats d'une recherche, défense argumentée d’un point de vue)
+      extrait: En fin d’année, les élèves sont capables de parler dix minutes en continu.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - exposé
+      - cinq minutes
+      - dix minutes
+      - oral continu
+    - id: relations-echange-oral
+      intitule: Construire des relations avec autrui dans un échange, une conversation, une situation de recherche
+      extrait: Construire des relations avec autrui dans un échange, une conversation, une situation de recherche.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - échange
+      - conversation
+      - écoute
+      - travail de groupe
+    - id: participer-debat
+      intitule: Participer à un débat, exprimer une opinion argumentée et prendre en compte son interlocuteur
+      extrait: Dans le cadre d’un débat, ils expriment une opinion argumentée et sont capables de prendre en compte les arguments d’autrui.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - débat
+      - opinion
+      - argumenter
+      - arguments
+    - id: animer-arbitrer-debat
+      intitule: Animer et arbitrer un débat
+      extrait: Les élèves participent à un débat, l’animent ou l’arbitrent.
+      source:
+        doc: reperes-annuels
+        page: 2
+      motsCles:
+      - débat
+      - animer
+      - arbitrer
+      - modérateur
+    - id: ressources-voix-gestuelle
+      intitule: Savoir utiliser les ressources de la voix, de la respiration, du regard, de la gestuelle
+      extrait: Ils récitent un texte mémorisé de 20 à 25 lignes, seuls ou à plusieurs, et maîtrisent les ressources de la voix et de la gestuelle.
+      source:
+        doc: reperes-annuels
+        page: 3
+      motsCles:
+      - voix
+      - gestuelle
+      - réciter
+      - poésie
+      - mémorisation
+    - id: lecture-voix-haute-theatre
+      intitule: Lire un texte à haute voix de manière claire et intelligible ; dire de mémoire un texte littéraire ; s’engager dans un jeu théâtral
+      extrait: Lire un texte à haute voix de manière claire et intelligible ; dire de mémoire un texte littéraire ; s’engager dans un jeu théâtral.
+      source:
+        doc: annexe
+        page: 13
+      motsCles:
+      - lecture à voix haute
+      - théâtre
+      - dire un texte
+      - mémoriser
+  - id: lecture
+    intitule: Lecture et compréhension de l’écrit et de l’image
+    items:
+    - id: comprehension-ecrit-autonome
+      intitule: Vérifier sa compréhension de l’écrit de façon autonome
+      extrait: Plus autonomes, ils élaborent un contrôle de leur lecture par une explicitation des stratégies employées pour comprendre des textes de plus en plus complexes.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - compréhension
+      - implicite
+      - inférences
+      - lecteur autonome
+    - id: justifier-interpretation
+      intitule: Être capable de justifier son interprétation en s’appuyant précisément sur le texte
+      extrait: Être capable de justifier son interprétation en s’appuyant précisément sur le texte.
+      source:
+        doc: annexe
+        page: 15
+      motsCles:
+      - interprétation
+      - justifier
+      - citer le texte
+      - preuves
+    - id: adapter-lecture-objectif
+      intitule: Être capable d’adapter sa lecture à l’objectif affiché
+      extrait: Être capable d’adapter sa lecture à l’objectif affiché.
+      source:
+        doc: annexe
+        page: 15
+      motsCles:
+      - lecture
+      - objectif de lecture
+      - lecture cursive
+      - lecture analytique
+    - id: choisir-un-livre
+      intitule: Savoir choisir un livre adapté à son niveau de lecture, ses goûts et ses besoins
+      extrait: En plus des lectures demandées, ils choisissent des livres qui correspondent à leurs propres projets de lecteurs ou à leurs besoins.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - lecture personnelle
+      - choisir un livre
+      - CDI
+      - lecture plaisir
+    - id: documents-non-litteraires
+      intitule: Connaître les caractéristiques génériques des différents documents étudiés (articles de presse d’information et scientifique, essais, textes documentaires, schémas, graphiques, tableaux, images fixes et mobiles, etc.)
+      extrait: En fin d’année, les élèves lisent et comprennent en autonomie des textes variés, des images et des documents composites, sur différents supports (papier, numérique).
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - document composite
+      - article de presse
+      - texte documentaire
+      - schéma
+      - graphique
+    - id: analyse-image
+      intitule: Savoir décrire et analyser l’image fixe et mobile
+      extrait: Ils décrivent des images fixes ou mobiles en utilisant un vocabulaire adapté et comprennent le hors champ et l’implicite.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - image
+      - analyse d’image
+      - hors champ
+      - tableau
+      - photographie
+      - film
+    - id: comparaison-texte-image-dnb
+      intitule: Ils élaborent une réponse construite et cohérente à la question du DNB sur la comparaison entre le texte et l’image
+      extrait: En fin d’année, ils élaborent une réponse construite et cohérente à la question du DNB sur la comparaison entre le texte et l’image.
+      source:
+        doc: reperes-annuels
+        page: 4
+      motsCles:
+      - DNB
+      - comparer texte et image
+      - analyse de document
+      - brevet
+    - id: lire-oeuvres-genres
+      intitule: Lire des œuvres appartenant à différents genres littéraires
+      extrait: Lire des œuvres appartenant à différents genres littéraires.
+      source:
+        doc: annexe
+        page: 16
+      motsCles:
+      - genres littéraires
+      - roman
+      - théâtre
+      - poésie
+      - nouvelle
+    - id: lire-textes-epoques
+      intitule: Lire des textes appartenant à différentes époques, en lien avec le programme d’histoire
+      extrait: En lisant, les élèves établissent des ponts entre le passé, le présent et les questions du monde de demain, dans une perspective culturelle ouverte et riche.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - époques
+      - histoire littéraire
+      - lien avec l’histoire
+      - patrimoine
+    - id: relier-oeuvre-litteraire-artistique
+      intitule: Être capable de relier œuvre littéraire et œuvre artistique
+      extrait: Ils comprennent la mise en relation d’un texte avec une œuvre picturale et les analysent en utilisant des outils d’analyse simple.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - œuvre d’art
+      - peinture
+      - histoire des arts
+      - lien texte image
+    - id: lire-oeuvre-complete
+      intitule: Lire une œuvre complète et rendre compte oralement de sa lecture
+      extrait: Lire une œuvre complète et rendre compte oralement de sa lecture.
+      source:
+        doc: annexe
+        page: 14
+      motsCles:
+      - œuvre complète
+      - lecture intégrale
+      - compte rendu de lecture
+    - id: lectures-minimales-par-niveau
+      intitule: Lire et comprendre, pour chaque niveau du cycle, au moins trois œuvres complètes du patrimoine étudiées en classe, trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et trois groupements de textes (lecture analytique ou cursive)
+      extrait: au moins trois œuvres complètes du patrimoine étudiées en classe, trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et trois groupements de textes
+      source:
+        doc: annexe
+        page: 14
+      motsCles:
+      - lecture cursive
+      - œuvres complètes
+      - groupement de textes
+      - liste de lectures
+    - id: caracteristiques-esthetique-genres
+      intitule: Connaître les caractéristiques majeures de l’esthétique des genres
+      extrait: Les élèves consolident leurs connaissances des caractéristiques des genres littéraires et identifient différentes formes argumentatives.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - genres littéraires
+      - caractéristiques du genre
+      - argumentation
+    - id: situer-oeuvre-epoque-contexte
+      intitule: Être capable de situer les œuvres lues dans leur époque, leur contexte de création
+      extrait: Ils contextualisent une œuvre littéraire à partir de leurs connaissances historiques et culturelles.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - contexte
+      - époque
+      - mouvement littéraire
+      - contexte de création
+    - id: reperes-histoire-litteraire
+      intitule: Avoir des repères d’histoire littéraire et culturelle, en lien avec le programme d’histoire
+      extrait: Avoir des repères d’histoire littéraire et culturelle, en lien avec le programme d’histoire.
+      source:
+        doc: annexe
+        page: 16
+      motsCles:
+      - histoire littéraire
+      - repères
+      - siècles
+      - courants littéraires
+    - id: effets-esthetiques-langue-litteraire
+      intitule: Percevoir les effets esthétiques et significatifs de la langue littéraire
+      extrait: Ils perçoivent les effets esthétiques et significatifs de la langue littéraire, et les interprètent pour formuler un jugement.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - langue littéraire
+      - effets de style
+      - jugement
+      - analyse littéraire
+    - id: procedes-stylistiques
+      intitule: 'Être capable d’en analyser les sources : notions d’analyse littéraire, de procédés stylistiques'
+      extrait: Ils lisent, comprennent et interprètent des textes littéraires en fondant l'interprétation sur quelques outils d'analyse simples.
+      source:
+        doc: reperes-annuels
+        page: 5
+      motsCles:
+      - procédés stylistiques
+      - figures de style
+      - analyse littéraire
+      - commentaire
+  - id: ecriture
+    intitule: Écriture
+    items:
+    - id: role-historique-social-ecriture
+      intitule: Comprendre le rôle historique et social de l’écriture
+      extrait: Comprendre le rôle historique et social de l’écriture.
+      source:
+        doc: annexe
+        page: 17
+      motsCles:
+      - fonctions de l’écrit
+      - histoire de l’écriture
+      - formes d’écrits
+    - id: ecrits-de-travail-reflexifs
+      intitule: Utiliser l’écrit pour penser et pour apprendre
+      extrait: Ils utilisent spontanément l'écrit pour réfléchir, se créer des outils de travail.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - écrit de travail
+      - écrit réflexif
+      - brouillon
+      - synthèse
+    - id: prise-de-notes
+      intitule: Connaître les techniques et les usages de la prise de notes
+      extrait: Connaître les techniques et les usages de la prise de notes.
+      source:
+        doc: annexe
+        page: 18
+      motsCles:
+      - prise de notes
+      - notes de cours
+      - abréviations
+      - résumer
+    - id: communiquer-par-ecrit
+      intitule: Communiquer par écrit et sur des supports variés (papier, numérique) un sentiment, un point de vue, un jugement argumenté en tenant compte du destinataire et en respectant les principales normes de la langue écrite
+      extrait: Les élèves communiquent sur des supports variés (papier, numérique) un sentiment, un point de vue, un jugement argumenté en tenant compte du destinataire et en respectant les principales normes de la langue écrite.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - expression écrite
+      - destinataire
+      - point de vue
+      - lettre
+      - jugement argumenté
+    - id: formuler-reception-oeuvre
+      intitule: Formuler par écrit sa réception d’une œuvre littéraire ou artistique
+      extrait: Formuler par écrit sa réception d’une œuvre littéraire ou artistique.
+      source:
+        doc: annexe
+        page: 17
+      motsCles:
+      - avis de lecture
+      - compte rendu de lecture
+      - réception
+      - carnet de lecture
+    - id: ecrit-invention
+      intitule: Rédiger, en réponse à une consigne d’écriture, un écrit d’invention s’inscrivant dans un genre littéraire du programme, en s’assurant de sa cohérence et en respectant les principales normes de la langue écrite
+      extrait: Rédiger, en réponse à une consigne d’écriture, un écrit d’invention s’inscrivant dans un genre littéraire du programme
+      source:
+        doc: annexe
+        page: 17
+      motsCles:
+      - rédaction
+      - écrit d’invention
+      - sujet d’imagination
+      - consigne d’écriture
+    - id: demarche-ecriture
+      intitule: Acquérir et mettre en œuvre une démarche d’écriture (qui doit devenir progressivement autonome)
+      extrait: Les élèves planifient la réalisation de leur écrit et mettent en œuvre des stratégies pour trouver des idées ou des éléments du texte à rédiger.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - planifier
+      - brouillon
+      - trouver des idées
+      - plan
+      - rédaction
+    - id: reviser-son-ecrit
+      intitule: Vérifier et améliorer la qualité de son texte (être capable de mettre à distance son texte pour l’évaluer et le faire évoluer), en cours d’écriture, lors de la relecture et a posteriori
+      extrait: Ils révisent individuellement et systématiquement en recherchant des formulations qui conviennent mieux.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - relecture
+      - réviser
+      - correction
+      - améliorer son texte
+    - id: modalisation
+      intitule: Savoir recourir à la modalisation
+      extrait: Ils repèrent et interprètent des marques de modalisation qu’ils réinvestissent dans des situations d’écriture ou d’oral.
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - modalisation
+      - doute
+      - certitude
+      - conditionnel
+      - verbes modaux
+    - id: transferer-lectures-dans-ecrit
+      intitule: Être capable de transférer dans ses propres écrits le lexique, les tournures syntaxiques découverts lors de lectures
+      extrait: Ils transfèrent dans leurs propres écrits le lexique, les tournures syntaxiques et les caractéristiques d’un genre littéraire, repérés lors de lectures.
+      source:
+        doc: reperes-annuels
+        page: 6
+      motsCles:
+      - imitation
+      - réécriture
+      - réinvestir ses lectures
+      - pastiche
+    - id: discours-argumentatif
+      intitule: Connaître les principales fonctions et caractéristiques des discours argumentatifs
+      extrait: Les élèves distinguent dans l’argumentation le fait de persuader ou de convaincre.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - argumentation
+      - convaincre
+      - persuader
+      - thèse
+    - id: procedes-argumentation
+      intitule: Repérer et identifier des procédés destinés à étayer une argumentation (organisation du propos, choix des exemples, modalisation)
+      extrait: Ils repèrent et identifient des procédés destinés à étayer une argumentation (organisation du propos, choix des exemples, modalisation).
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - arguments
+      - exemples
+      - connecteurs logiques
+      - procédés
+    - id: structurer-texte-argumentatif
+      intitule: Être capable de structurer clairement un texte argumentatif et de l’illustrer
+      extrait: Ils structurent un texte argumentatif long et l’illustrent d’exemples précis, en étant en mesure d’envisager des nuances et d’affiner le propos.
+      source:
+        doc: reperes-annuels
+        page: 7
+      motsCles:
+      - paragraphe argumenté
+      - plan
+      - exemples
+      - rédiger une argumentation
+  - id: etude-de-la-langue
+    intitule: Étude de la langue (grammaire, orthographe, lexique)
+    items:
+    - id: transposer-oral-ecrit
+      intitule: Être capable de transposer des énoncés oraux à l’écrit et inversement
+      extrait: Les élèves maîtrisent la transposition d’énoncés oraux à l’écrit et inversement.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - oral et écrit
+      - transposition
+      - langage familier
+      - syntaxe de l’oral
+    - id: paroles-rapportees
+      intitule: 'Être capable d’insérer dans un texte des paroles rapportées : discours direct, indirect, indirect libre'
+      extrait: Ils insèrent dans un texte des paroles rapportées, y compris en utilisant éventuellement le discours indirect libre.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - discours direct
+      - discours indirect
+      - discours indirect libre
+      - paroles rapportées
+      - guillemets
+    - id: niveaux-de-langue-oral-ecrit
+      intitule: Être capable de recourir, dans le cadre de l’oral scolaire, à des éléments lexicaux de niveau soutenu
+      extrait: Dans le cadre de l’oral scolaire, les élèves sont capables de recourir à des éléments lexicaux de niveau soutenu.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - niveau de langue
+      - familier
+      - courant
+      - soutenu
+      - oral scolaire
+    - id: complements-circonstanciels
+      intitule: 'Identifier les compléments circonstanciels (NB : temps, lieu et cause abordés au cycle 3)'
+      extrait: Ils identifient tous les compléments circonstanciels.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - complément circonstanciel
+      - conséquence
+      - fonction
+      - phrase simple
+    - id: attribut-du-cod
+      intitule: Identifier l’attribut du COD
+      extrait: Ils élargissent leurs connaissances des fonctions grammaticales et identifient l’attribut du COD dans une phrase simple.
+      source:
+        doc: reperes-annuels
+        page: 8
+      motsCles:
+      - attribut du COD
+      - fonction
+      - COD
+      - phrase simple
+    - id: pronoms
+      intitule: Pronom (personnel, possessif, démonstratif, indéfini, interrogatif, relatif, adverbial)
+      extrait: 'Ils identifient tous les autres pronoms : indéfinis, interrogatifs, adverbiaux et relatifs.'
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - pronom
+      - pronom possessif
+      - pronom démonstratif
+      - pronom indéfini
+      - pronom relatif
+    - id: propositions-subordonnees
+      intitule: Analyser les positions des propositions subordonnées (conjonctive, interrogative indirecte, relative, infinitive, participiale) et leurs relations avec les autres constituants de la phrase
+      extrait: 'Ils identifient les propositions subordonnées qui n’ont pas été abordées précédemment : infinitives, participiales.'
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - proposition subordonnée
+      - conjonctive
+      - relative
+      - interrogative indirecte
+      - infinitive
+      - participiale
+    - id: proposition-relative-pronom-relatif
+      intitule: Comprendre le fonctionnement de la proposition subordonnée relative et identifier la fonction du pronom relatif dans la subordonnée
+      extrait: Ils comprennent le fonctionnement du pronom relatif dans la phrase et sa fonction dans la proposition subordonnée.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - pronom relatif
+      - proposition relative
+      - antécédent
+      - qui que dont où
+    - id: fonction-propositions-subordonnees
+      intitule: Comprendre la fonction grammaticale des propositions subordonnées dans la phrase
+      extrait: Ils comprennent la fonction grammaticale des propositions subordonnées dans la phrase.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - proposition subordonnée
+      - fonction grammaticale
+      - complément
+      - phrase complexe
+    - id: ponctuation
+      intitule: Analyser le rôle syntaxique des signes de ponctuation et utiliser ces signes à bon escient
+      extrait: Ils analysent le rôle syntaxique de tous les signes de ponctuation et les utilisent à bon escient.
+      source:
+        doc: reperes-annuels
+        page: 9
+      motsCles:
+      - ponctuation
+      - virgule
+      - point-virgule
+      - deux-points
+      - tiret
+    - id: accord-groupe-nominal
+      intitule: Maîtriser l’accord dans le groupe nominal complexe (avec plusieurs noms, plusieurs adjectifs, une relative, des déterminants comme tout, chaque, leur, etc.)
+      extrait: En plus des accords déjà maîtrisés, les élèves maîtrisent l’accord dans le groupe nominal comportant une proposition subordonnée relative
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord
+      - groupe nominal
+      - chaîne d’accord
+      - adjectif
+      - relative
+      - tout
+    - id: accord-participe-passe
+      intitule: Maîtriser l’accord du participe passé avec être (à rapprocher de l’adjectif) et avec avoir (cas du COD antéposé) cas simples
+      extrait: Ils consolident leur maîtrise de l’accord du participe passé employé avec l’auxiliaire avoir, et l’orthographient correctement quand le COD est un pronom relatif.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord du participe passé
+      - avoir
+      - COD antéposé
+      - pronom relatif
+      - auxiliaire
+    - id: accord-apposition
+      intitule: Maîtriser l’accord de l’adjectif et du participe passé mis en apposition
+      extrait: l’accord de l’adjectif et du participe passé en fonction d’apposition
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord
+      - apposition
+      - adjectif
+      - participe passé
+    - id: accord-sujet-verbe
+      intitule: Maîtriser l’accord du verbe dans les cas complexes (sujet éloigné du verbe, avec plusieurs noms, avec plusieurs personnes, pronom relatif, collectif ou distributif, indiquant une quantité, présence d'un pronom ou d'un autre groupe syntaxique entre le donneur d'accord et le verbe…)
+      extrait: En fin d’année, les élèves maîtrisent des accords orthographiques exigeant la prise en compte de plus en plus d’éléments.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - accord sujet-verbe
+      - sujet éloigné
+      - collectif
+      - plusieurs sujets
+      - pronom relatif
+    - id: formation-temps-simples
+      intitule: 'Former les temps simples : systématiser les règles de construction des formes verbales aux différents temps simples (temps de l’indicatif, impératif présent, subjonctif présent, conditionnel présent) à partir de la connaissance des bases verbales'
+      extrait: Ils maîtrisent la formation des temps simples et des temps composés à tous les modes.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - temps simples
+      - formation des temps
+      - bases verbales
+      - conjugaison
+    - id: temps-composes
+      intitule: Construire les temps composés ; connaître les formes du participe passé des verbes (é, i, u et formes avec consonne finale)
+      extrait: Ils maîtrisent la formation des temps simples et des temps composés à tous les modes.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - temps composés
+      - auxiliaire
+      - participe passé
+      - passé composé
+      - plus-que-parfait
+    - id: voix-passive
+      intitule: Construire le passif et analyser ses effets de sens
+      extrait: Ils analysent les effets de sens des formes actives et passives.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - voix passive
+      - passif
+      - complément d’agent
+      - actif et passif
+    - id: conjugaison-conditionnel
+      intitule: Le présent et le passé du conditionnel
+      extrait: Ils accroissent leur connaissance des conjugaisons en mémorisant le passé du conditionnel
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - conditionnel présent
+      - conditionnel passé
+      - conjugaison
+      - hypothèse
+    - id: conjugaison-subjonctif
+      intitule: Le présent, le passé, l’imparfait et le plus-que-parfait du subjonctif
+      extrait: En plus des temps déjà maîtrisés, ils identifient le subjonctif imparfait et le subjonctif plus-que-parfait.
+      source:
+        doc: reperes-annuels
+        page: 10
+      motsCles:
+      - subjonctif présent
+      - subjonctif passé
+      - subjonctif imparfait
+      - subjonctif plus-que-parfait
+    - id: conjugaison-etre-avoir
+      intitule: Être et avoir
+      extrait: Être et avoir
+      source:
+        doc: annexe
+        page: 24
+      motsCles:
+      - être
+      - avoir
+      - auxiliaires
+      - conjugaison
+    - id: conjugaison-verbes-trois-groupes
+      intitule: Les verbes des trois groupes
+      extrait: les verbes des trois groupes
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - verbes du 1er groupe
+      - verbes du 2e groupe
+      - verbes du 3e groupe
+      - conjugaison
+    - id: conjugaison-verbes-irreguliers
+      intitule: 'Les verbes irréguliers du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir'
+      extrait: Ils mémorisent la conjugaison des verbes falloir et valoir aux temps étudiés.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - verbes irréguliers
+      - faire
+      - aller
+      - dire
+      - venir
+      - pouvoir
+    - id: valeur-des-temps
+      intitule: Mettre en évidence le lien entre le temps employé et le sens
+      extrait: 'À partir d’observations et de comparaisons, ils approfondissent leur connaissance de la valeur aspectuelle des temps : non accompli/accompli ; borné/non borné.'
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - valeur des temps
+      - accompli
+      - non accompli
+      - imparfait et passé simple
+    - id: emplois-des-modes
+      intitule: Connaître les principaux emplois des différents modes
+      extrait: Ils élargissent leur connaissance des principaux emplois du mode subjonctif pour exprimer un souhait, un désir, un commandement, un doute et après certaines conjonctions (à condition que, bien que, pour que, de crainte que…).
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - modes
+      - subjonctif
+      - conditionnel
+      - souhait
+      - doute
+      - conjonctions
+    - id: orthographe-affixes
+      intitule: Mémoriser l’orthographe des affixes (préfixes, suffixes) et de leur effet éventuel sur le radical
+      extrait: Ils mémorisent l’orthographe de préfixes et des suffixes moins fréquents et mémorisent leur effet éventuel sur le radical.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - préfixe
+      - suffixe
+      - orthographe
+      - radical
+    - id: etymologie-orthographe
+      intitule: Utiliser sa connaissance de l’étymologie pour orthographier les mots ayant la même racine
+      extrait: Ils mémorisent l’orthographe des racines les plus productives.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - étymologie
+      - racine
+      - famille de mots
+      - orthographe
+    - id: orthographe-lexique-appris
+      intitule: Mémoriser l’orthographe du lexique appris
+      extrait: Ils orthographient correctement les mots appris et s’appuient sur leurs connaissances des régularités pour orthographier correctement les mots inconnus.
+      source:
+        doc: reperes-annuels
+        page: 11
+      motsCles:
+      - orthographe lexicale
+      - mots appris
+      - régularités
+      - dictée
+    - id: formation-des-mots
+      intitule: 'Observer la formation des mots : dérivation et composition, étymologie et néologie, locutions, graphie des mots, notamment à partir d''éléments latins et grecs ou empruntés aux langues étrangères'
+      extrait: Ils connaissent le sens des préfixes et suffixes les plus fréquents, les racines grecques et latines et certains emprunts aux langues étrangères.
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - dérivation
+      - composition
+      - néologie
+      - emprunts
+      - formation des mots
+    - id: sens-prefixes-suffixes-racines
+      intitule: Connaître le sens des préfixes et suffixes les plus fréquents et de certaines racines latines et grecques
+      extrait: Ils connaissent le sens des préfixes et suffixes les plus fréquents, les racines grecques et latines et certains emprunts aux langues étrangères.
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - préfixe
+      - suffixe
+      - racine latine
+      - racine grecque
+      - vocabulaire
+    - id: sens-des-mots
+      intitule: 'Analyser le sens des mots : polysémie et synonymie, antonymie et homonymie, nuances et glissements de sens, locutions, construction des verbes et variations de sens, dénotation, connotation et niveaux de langue'
+      extrait: 'Ils analysent le sens des mots : nuances et glissements de sens, expressions figées, construction des verbes et variations de sens.'
+      source:
+        doc: reperes-annuels
+        page: 12
+      motsCles:
+      - sens des mots
+      - polysémie
+      - synonyme
+      - antonyme
+      - connotation
+      - expressions figées
+    - id: enrichir-lexique
+      intitule: Enrichir son lexique par les lectures, en lien avec les entrées du programme de culture littéraire et artistique, par l’écriture, par les diverses activités conduites dans toutes les disciplines
+      extrait: Enrichir son lexique par les lectures, en lien avec les entrées du programme de culture littéraire et artistique, par l’écriture, par les diverses activités conduites dans toutes les disciplines.
+      source:
+        doc: annexe
+        page: 25
+      motsCles:
+      - vocabulaire
+      - enrichir son lexique
+      - lectures
+      - carnet de lexique
+    - id: dictionnaires-outils-numeriques
+      intitule: Utiliser différents types de dictionnaires et d’outils numériques
+      extrait: Utiliser différents types de dictionnaires et d’outils numériques.
+      source:
+        doc: annexe
+        page: 25
+      motsCles:
+      - dictionnaire
+      - outils numériques
+      - recherche d’un mot
+      - lexique
+    - id: variations-de-la-langue
+      intitule: Observer les variations de la langue en fonction des enjeux de la communication
+      extrait: 'Les élèves observent la variation à travers le repérage de différentes manières d’exprimer une même idée ou une idée nouvelle : évolution du sens des mots selon les époques, néologie, emprunts ; variation en fonction du lieu, du contexte, du moyen de communication.'
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - variation de la langue
+      - néologie
+      - emprunts
+      - évolution du sens
+    - id: marques-organisation-texte
+      intitule: Identifier et utiliser des marques d'organisation du texte (mise en page, typographie, ponctuation, connecteurs)
+      extrait: Ils repèrent dans un texte et utilisent dans leurs écrits les éléments de reprise et tous les connecteurs.
+      source:
+        doc: reperes-annuels
+        page: 13
+      motsCles:
+      - connecteurs
+      - éléments de reprise
+      - cohérence du texte
+      - organisation du texte
+  - id: culture-litteraire
+    intitule: Culture littéraire et artistique
+    items:
+    - id: se-raconter-se-representer
+      intitule: Se raconter, se représenter
+      extrait: découvrir différentes formes de l’écriture de soi et de l’autoportrait … un livre relevant de l’autobiographie ou du roman autobiographique (lecture intégrale)
+      source:
+        doc: annexe
+        page: 31
+      motsCles:
+      - autobiographie
+      - autoportrait
+      - écriture de soi
+      - mémoires
+      - Se chercher, se construire
+    - id: denoncer-travers-societe
+      intitule: Dénoncer les travers de la société
+      extrait: découvrir des œuvres, des textes et des images à visée satirique, relevant de différents arts, genres et formes … particulièrement poésie satirique, roman, fable, conte philosophique ou drolatique, pamphlet
+      source:
+        doc: annexe
+        page: 31
+      motsCles:
+      - satire
+      - ironie
+      - caricature
+      - fable
+      - pamphlet
+      - Vivre en société, participer à la société
+    - id: visions-poetiques-du-monde
+      intitule: Visions poétiques du monde
+      extrait: découvrir des œuvres et des textes relevant principalement de la poésie, du romantisme à nos jours … des poèmes ou des textes de prose poétique, du romantisme à nos jours
+      source:
+        doc: annexe
+        page: 31
+      motsCles:
+      - poésie
+      - romantisme
+      - prose poétique
+      - nature
+      - Regarder le monde, inventer des mondes
+    - id: agir-dans-la-cite-individu-pouvoir
+      intitule: 'Agir dans la cité : individu et pouvoir'
+      extrait: découvrir des œuvres et textes du XXe siècle appartenant à des genres divers liées à des bouleversements historiques majeurs … s’interroger sur les notions d’engagement et de résistance
+      source:
+        doc: annexe
+        page: 32
+      motsCles:
+      - engagement
+      - résistance
+      - guerres mondiales
+      - totalitarisme
+      - Agir sur le monde
+    - id: progres-et-reves-scientifiques
+      intitule: Progrès et rêves scientifiques
+      extrait: s’interroger sur l’idée du progrès scientifique notamment au XIXe siècle, tantôt exalté et mythifié, tantôt objet de répulsion ou de désillusion … étudier les récits d’anticipation, utopies ou dystopies
+      source:
+        doc: annexe
+        page: 32
+      motsCles:
+      - progrès
+      - science-fiction
+      - utopie
+      - dystopie
+      - questionnement complémentaire
+      - Agir sur le monde
