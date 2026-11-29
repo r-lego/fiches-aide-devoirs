@@ -1,0 +1,84 @@
+id: maths/fonction-lineaire-3e
+titre: "La fonction linéaire et la proportionnalité"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.fonction-lineaire
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/proportionnalite-coefficient-procedures-5e, maths/proportionnalite-tableau-graphique-5e]
+voirAussi: [maths/fonction-affine-representation-3e, maths/evolution-coefficient-multiplicateur-3e]
+dureeLecture: 4
+enBref: >
+  Une situation de proportionnalité se modélise par une fonction linéaire f(x) = ax. Le nombre a est le
+  coefficient de proportionnalité : on le trouve en divisant un résultat par le nombre de départ
+  correspondant. L'image de 0 est toujours 0.
+programme:
+  attendus:
+    - "Modéliser une situation de proportionnalité à l'aide d'une fonction linéaire $f(x) = ax$."
+    - "Déterminer le coefficient $a$ à partir d'un tableau ou d'une situation, puis calculer images et antécédents."
+    - "Reconnaître qu'une expression ou un tableau n'est pas celui d'une fonction linéaire."
+  horsProgramme: []
+comprendre: |
+  Si deux grandeurs sont proportionnelles, on passe de l'une à l'autre en multipliant toujours par le même nombre, le
+  **coefficient de proportionnalité**. Par exemple, un mobile se déplace à 5 m/s : la distance parcourue en $x$ secondes est
+  $d(x) = 5x$. On dit que $d$ est une **fonction linéaire** de coefficient 5.
+  Une fonction linéaire s'écrit toujours $f(x) = ax$, où $a$ est un nombre fixé. Pour retrouver $a$, il suffit d'une
+  paire de valeurs : $a = \frac{f(x)}{x}$ (avec $x \neq 0$). Ensuite on calcule n'importe quelle image : $f(14) = a \times 14$ ; et
+  n'importe quel antécédent : l'antécédent de $y$ est $\frac{y}{a}$ (si $a \neq 0$).
+  Trois repères pour reconnaître une fonction linéaire. Dans un tableau, le quotient $\frac{f(x)}{x}$ est le même partout. L'image de 0 est
+  0 : on part de rien, on obtient rien. Enfin, une expression comme $3x + 2$ n'est **pas** linéaire : en 0, elle vaut 2.
+  Un lien avec les pourcentages : une remise de 20 % se traduit par la fonction linéaire $f(x) = 0{,}8x$ (prix après remise en fonction du prix initial).
+methode:
+  etapes:
+    - "Vérifier qu'il y a proportionnalité : rapport constant dans un tableau, ou énoncé du type « à vitesse constante », « prix au kilo »."
+    - "Calculer le coefficient $a$ : résultat divisé par le nombre de départ."
+    - "Écrire la fonction : $f(x) = ax$, en nommant ce que représentent $x$ et $f(x)$ (avec les unités)."
+    - "Calculer l'image d'un nombre en multipliant par $a$, ou un antécédent en divisant le résultat par $a$."
+    - "Vérifier avec les données de départ, puis conclure."
+  redaction: "« Le coefficient est $a = \\frac{7{,}5}{3} = 2{,}5$, donc le prix $p(x)$ en euros de $x$ kg est $p(x) = 2{,}5x$. »"
+exemples:
+  - enonce: "Un mobile se déplace à 5 m/s. Écrire la distance $d(x)$ en mètres parcourue en $x$ secondes. Calculer $d(12)$."
+    solution: "$d(x) = 5x$. $d(12) = 5 \\times 12 = 60$ : en 12 s, le mobile parcourt 60 m."
+  - enonce: "3 kg de pommes coûtent 7,50 €. Écrire la fonction $p$ qui donne le prix en fonction de la masse $x$ en kg. Quel est le prix de 8 kg ?"
+    solution: "$a = \\frac{7{,}5}{3} = 2{,}5$, donc $p(x) = 2{,}5x$. $p(8) = 2{,}5 \\times 8 = 20$ €."
+  - enonce: "Une fonction linéaire $f$ vérifie $f(4) = 10$. Déterminer $f(14)$ et l'antécédent de 45."
+    solution: "$a = \\frac{10}{4} = 2{,}5$, donc $f(x) = 2{,}5x$. $f(14) = 35$. Antécédent de 45 : $2{,}5x = 45$, d'où $x = 18$."
+  - enonce: "Un magasin fait 20 % de remise. Écrire la fonction $f$ qui donne le prix payé en fonction du prix initial $x$. Quel est le prix payé pour un article à 45 € ?"
+    solution: "Payer 80 % du prix : $f(x) = 0{,}8x$. $f(45) = 0{,}8 \\times 45 = 36$ €."
+contreExemples:
+  - enonce: "« $f(x) = 3x + 2$ est une fonction linéaire, car on multiplie $x$ par 3. »"
+    pourquoiFaux: "Une fonction linéaire est de la forme $ax$ sans autre terme. Ici $f(0) = 2 \\neq 0$ : les valeurs ne sont pas proportionnelles à $x$ (c'est une fonction affine)."
+  - enonce: "Un tableau donne $x : 1\\,;\\,2\\,;\\,3$ et $f(x) : 3\\,;\\,6\\,;\\,10$. « Donc $f(x) = 3x$. »"
+    pourquoiFaux: "Pour $x = 3$, $3x = 9$ et non 10. Le rapport $\\frac{f(x)}{x}$ n'est pas constant (3 ; 3 ; $\\frac{10}{3}$) : ce n'est pas une situation de proportionnalité."
+erreursFrequentes:
+  - erreur: "Écrire $f(x) = \\frac{x}{a}$ au lieu de $f(x) = ax$ (diviser par le coefficient)."
+    cause: "L'élève calcule le coefficient dans un sens et l'utilise dans l'autre."
+    commentAider: "Faire vérifier avec une donnée connue : $f(4) = 10$, donc $a$ doit être tel que $a \\times 4 = 10$."
+  - erreur: "Chercher l'antécédent en multipliant par $a$ au lieu de diviser."
+    cause: "L'élève confond « chercher l'image » et « chercher l'antécédent »."
+    commentAider: "Poser l'équation $2{,}5x = 45$ : pour trouver $x$, on défait la multiplication."
+expliquer:
+  - "Utiliser le prix au kilo : 2,50 € le kilo. Pour connaître le prix, on multiplie la masse par 2,50. C'est exactement la fonction linéaire $p(x) = 2{,}5x$ : le coefficient est le prix d'un kilo."
+  - "Faire dessiner la machine : on y met un nombre, elle le multiplie toujours par le même nombre $a$. Avec une machine qui ajoute aussi quelque chose, ce n'est plus de la proportionnalité."
+  - "Utiliser le tableau de proportionnalité : le coefficient (la flèche « × 2,5 ») est le $a$ de la fonction."
+questions:
+  - question: "Un robot avance de 4 cm par seconde. Quelle fonction donne la distance en cm après $x$ secondes ?"
+    reponseAttendue: "$d(x) = 4x$."
+  - question: "Une fonction linéaire $f$ vérifie $f(5) = 20$. Quel est son coefficient ?"
+    reponseAttendue: "$a = \\frac{20}{5} = 4$, donc $f(x) = 4x$."
+  - question: "Que vaut l'image de 0 par une fonction linéaire ?"
+    reponseAttendue: "0 : $a \\times 0 = 0$."
+  - question: "$g(x) = 5x - 1$ est-elle linéaire ?"
+    reponseAttendue: "Non : $g(0) = -1$, elle n'est pas de la forme $ax$."
+vocabulaire:
+  - terme: "fonction linéaire"
+    definition: "Fonction de la forme $f(x) = ax$, où $a$ est un nombre fixé."
+  - terme: "coefficient de proportionnalité"
+    definition: "Nombre par lequel on multiplie $x$ pour obtenir $f(x)$ ; c'est le coefficient $a$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

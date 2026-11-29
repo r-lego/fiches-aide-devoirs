@@ -1,0 +1,90 @@
+id: maths/fonction-modes-representation-3e
+titre: "Passer d'un mode de représentation d'une fonction à un autre"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.modes-representation-fonction
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/graphique-cartesien-points-5e, maths/en-fonction-de-tableau-valeurs-5e]
+voirAussi: [maths/fonction-image-antecedent-3e, maths/fonction-affine-representation-3e]
+dureeLecture: 5
+enBref: >
+  Une même fonction se présente de quatre façons : une expression (f(x) = 2x − 1), un tableau de valeurs,
+  une représentation graphique (une courbe) ou un programme de calcul. Savoir passer de l'une à l'autre
+  consiste surtout à calculer des images, à placer des points, ou à lire un graphique.
+programme:
+  attendus:
+    - "Reconnaître une fonction donnée sous forme d'expression, de tableau de valeurs, de représentation graphique ou de programme de calcul."
+    - "Passer d'un mode de représentation à un autre : de l'expression au tableau, du tableau à la représentation graphique, d'un programme de calcul à l'expression."
+    - "Lire un tableau de valeurs ou un graphique pour en extraire des valeurs."
+  horsProgramme: []
+comprendre: |
+  Une fonction peut se montrer de quatre manières, qui disent la même chose :
+  - une **expression** : $f(x) = 2x - 1$ ;
+  - un **tableau de valeurs** : une ligne pour des valeurs de $x$, une ligne pour les valeurs de $f(x)$ ;
+  - une **représentation graphique** (ou courbe) : l'ensemble des points $(x\,;\,f(x))$ dans un repère ;
+  - un **programme de calcul** : « choisir un nombre, le multiplier par 2, soustraire 1 ».
+  Passer de l'expression au tableau, c'est **calculer des images** de plusieurs valeurs de $x$. Passer du tableau au graphique, c'est
+  **placer les points** dont les coordonnées sont dans les colonnes ; on peut ensuite les relier si la situation s'y prête (par exemple,
+  quand les points sont alignés comme pour une fonction affine). Dans l'autre sens, pour lire une valeur sur le graphique,
+  on part de $x$ sur l'axe horizontal, on monte ou descend jusqu'à la courbe, puis on lit $f(x)$ sur l'axe vertical.
+  Pour écrire l'expression d'un programme de calcul, on traduit chaque instruction dans l'ordre, en utilisant des parenthèses quand
+  on additionne avant de multiplier : « ajouter 5 puis multiplier par 2 » donne $2(x + 5)$.
+methode:
+  etapes:
+    - "Repérer le mode de départ et le mode d'arrivée."
+    - "De l'expression au tableau : choisir des valeurs de $x$, calculer chaque $f(x)$ en remplaçant $x$."
+    - "Du tableau au graphique : chaque colonne donne un point $(x\\,;\\,f(x))$ à placer dans le repère ; relier les points si la situation le justifie."
+    - "Du programme de calcul à l'expression : traduire chaque instruction dans l'ordre, avec des parenthèses si nécessaire."
+    - "Vérifier avec une valeur : calculer à la main l'image d'un nombre et la retrouver dans l'autre représentation."
+  redaction: null
+exemples:
+  - enonce: "Compléter le tableau de valeurs de $f(x) = 2x - 1$ pour $x = -1\\,;\\,0\\,;\\,1\\,;\\,2\\,;\\,3$."
+    solution: "$f(-1) = -3$ ; $f(0) = -1$ ; $f(1) = 1$ ; $f(2) = 3$ ; $f(3) = 5$."
+    commentaire: "Ces points sont alignés : c'est le cas d'une fonction affine."
+  - enonce: "Un tableau donne $x = 0\\,;\\,1\\,;\\,2$ et $f(x) = 1\\,;\\,3\\,;\\,5$. Placer les points dans un repère. Quelle expression convient ?"
+    solution: "Points $(0\\,;\\,1)$, $(1\\,;\\,3)$, $(2\\,;\\,5)$ : ils sont alignés. L'expression $f(x) = 2x + 1$ convient : $f(0) = 1$, $f(1) = 3$, $f(2) = 5$."
+    commentaire: "On vérifie l'expression sur chaque colonne du tableau."
+  - enonce: "Programme : « Choisir un nombre, ajouter 5, puis multiplier le résultat par 2 ». Écrire la fonction $f$ associée et calculer $f(1)$."
+    solution: "$f(x) = 2(x + 5)$, soit $2x + 10$. $f(1) = 2 \\times 6 = 12$."
+  - enonce: "La courbe de $g$ passe par les points $(0\\,;\\,1)$ et $(2\\,;\\,5)$. Lire sur ce graphique $g(2)$ et un antécédent de 1."
+    solution: "On lit $g(2) = 5$ (point d'abscisse 2). Le point d'ordonnée 1 a pour abscisse 0 : 0 est un antécédent de 1."
+contreExemples:
+  - enonce: "Programme : « Multiplier un nombre par 3, puis ajouter 2 ». « Donc $f(x) = 3(x + 2)$. »"
+    pourquoiFaux: "Ce programme ajoute 2 après avoir multiplié : $f(x) = 3x + 2$. Avec $x = 1$ : le programme donne $3 + 2 = 5$, alors que $3(1 + 2) = 9$."
+  - enonce: "Un tableau donne $x : 0\\,;\\,1\\,;\\,2$ et $f(x) : 1\\,;\\,3\\,;\\,5$. « Donc $f(x) = 3x$. »"
+    pourquoiFaux: "Pour $x = 0$, $3x = 0$ alors que le tableau indique 1. Une expression doit convenir pour toutes les colonnes : ici $f(x) = 2x + 1$."
+erreursFrequentes:
+  - erreur: "Inverser abscisse et ordonnée en plaçant ou en lisant un point."
+    cause: "L'élève lit les coordonnées $(x\\,;\\,f(x))$ dans le désordre."
+    commentAider: "Rappeler : « d'abord x (couloir horizontal), ensuite f(x) (couloir vertical) ». Faire écrire les couples avant de les placer."
+  - erreur: "Relier des points par n'importe quelle ligne, ou lire un résultat sans regarder la graduation."
+    cause: "L'élève ne sait pas encore à quoi correspond la ligne tracée entre les points."
+    commentAider: "Calculer une valeur intermédiaire et vérifier qu'elle est bien sur le tracé."
+expliquer:
+  - "Comparer avec la météo d'une journée : on peut la donner en un tableau d'heures et de températures, en une courbe, ou en une phrase. L'information est la même."
+  - "Faire passer l'élève de l'un à l'autre sur un exemple simple (programme « doubler puis ajouter 1 ») : programme, expression, tableau de cinq valeurs, points dans le repère. À la fin, constater que tout est cohérent."
+  - "Utiliser une feuille quadrillée et un code couleur : une couleur pour les x, une pour les f(x), pour éviter les inversions."
+questions:
+  - question: "Comment passe-t-on d'une expression à un tableau de valeurs ?"
+    reponseAttendue: "En remplaçant $x$ par chaque valeur choisie et en calculant l'image."
+  - question: "Pour $f(x) = x^2$, que vaut $f(-3)$ ?"
+    reponseAttendue: "$(-3)^2 = 9$."
+  - question: "Quelle fonction correspond au programme « choisir un nombre, multiplier par 4, soustraire 3 » ?"
+    reponseAttendue: "$f(x) = 4x - 3$."
+  - question: "Sur un graphique, comment lit-on l'image de 2 ?"
+    reponseAttendue: "On part de 2 sur l'axe horizontal, on rejoint la courbe, puis on lit la valeur correspondante sur l'axe vertical."
+vocabulaire:
+  - terme: "tableau de valeurs"
+    definition: "Tableau qui associe des valeurs de $x$ à leurs images $f(x)$."
+  - terme: "représentation graphique"
+    definition: "Ensemble des points de coordonnées $(x\\,;\\,f(x))$ dans un repère."
+  - terme: "programme de calcul"
+    definition: "Suite d'instructions à appliquer à un nombre de départ pour obtenir un résultat."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

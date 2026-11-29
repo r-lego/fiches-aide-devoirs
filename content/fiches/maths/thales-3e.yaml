@@ -1,0 +1,88 @@
+id: maths/thales-3e
+titre: "Le théorème de Thalès et sa réciproque"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.thales
+prerequis: [maths/pythagore, maths/proportionnalite-reconnaitre-situations-5e, maths/proportionnalite-geometrie-3e]
+voirAussi: [maths/triangles-semblables-3e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Si deux droites sécantes sont coupées par deux droites parallèles, les longueurs des triangles obtenus
+  sont proportionnelles (configurations des triangles emboîtés et du papillon). La réciproque permet de
+  prouver que deux droites sont parallèles quand les rapports de longueurs sont égaux.
+programme:
+  attendus:
+    - "Utiliser le théorème de Thalès pour calculer une longueur, dans la configuration des triangles emboîtés et dans la configuration du papillon."
+    - "Utiliser la réciproque du théorème de Thalès pour prouver que deux droites sont parallèles."
+    - "Rédiger : nommer le triangle ou les droites, citer le théorème, écrire les rapports, calculer, conclure."
+  horsProgramme: []
+comprendre: |
+  **Théorème de Thalès.** Soit un triangle $ABC$, un point $M$ sur la droite $(AB)$ et un point $N$ sur la droite $(AC)$. Si $(MN)$ est parallèle à $(BC)$, alors
+  $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}.$$
+  Les deux triangles $AMN$ et $ABC$ ont la même forme, l'un étant un agrandissement de l'autre : c'est pourquoi les longueurs sont proportionnelles.
+  Deux configurations sont à connaître. Dans les **triangles emboîtés**, $M$ et $N$ sont du même côté de $A$ que $B$ et $C$ ; dans le **papillon**, $M$ et $N$
+  sont de l'autre côté de $A$ (les deux triangles se touchent par le sommet $A$). Le calcul est le même, il faut seulement écrire les
+  rapports dans le bon ordre : à chaque longueur du petit triangle on associe la longueur correspondante du grand, sommet par sommet.
+  **Réciproque.** Si, avec les points $A$, $M$, $B$ alignés et $A$, $N$, $C$ alignés dans le même ordre, on a $\frac{AM}{AB} = \frac{AN}{AC}$, alors $(MN)$ est parallèle à $(BC)$.
+  Il faut une **égalité exacte** de deux rapports, et des points alignés dans le même ordre.
+  Si les rapports sont différents, les droites ne sont pas parallèles (par la contraposée du théorème).
+  Le théorème sert à calculer des longueurs ; la réciproque, à démontrer un parallélisme.
+methode:
+  etapes:
+    - "Repérer les deux droites sécantes (point $A$) et les deux droites parallèles (ou supposées parallèles)."
+    - "Écrire le nom du triangle et la situation : « Dans le triangle $ABC$, $M \\in (AB)$, $N \\in (AC)$ et $(MN) \\parallel (BC)$. »"
+    - "Écrire l'égalité des rapports, en associant bien les longueurs correspondantes."
+    - "Remplacer par les valeurs connues et calculer la longueur cherchée (produit en croix)."
+    - "Pour la réciproque : calculer séparément chaque rapport, comparer, puis conclure (parallèles si égaux, sinon non parallèles)."
+  redaction: "« Dans le triangle $ABC$, $M \\in (AB)$, $N \\in (AC)$ et $(MN) \\parallel (BC)$. D'après le théorème de Thalès, $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$. Donc $\\frac{3}{7{,}5} = \\frac{MN}{10}$, d'où $MN = \\frac{3 \\times 10}{7{,}5} = 4$ cm. »"
+exemples:
+  - enonce: "Triangles emboîtés : dans le triangle $ABC$, $M \\in [AB]$, $N \\in [AC]$, $(MN) \\parallel (BC)$, $AM = 3$ cm, $AB = 7{,}5$ cm, $BC = 10$ cm. Calculer $MN$."
+    solution: "D'après Thalès, $\\frac{AM}{AB} = \\frac{MN}{BC}$, donc $\\frac{3}{7{,}5} = \\frac{MN}{10}$ et $MN = \\frac{3 \\times 10}{7{,}5} = 4$ cm."
+  - enonce: "Papillon : les droites $(AD)$ et $(BC)$ se coupent en $O$, $(AB) \\parallel (CD)$, $OA = 4$ cm, $OD = 6$ cm, $OB = 5$ cm. Calculer $OC$."
+    solution: "D'après Thalès dans les triangles $OAB$ et $ODC$ : $\\frac{OA}{OD} = \\frac{OB}{OC}$, soit $\\frac{4}{6} = \\frac{5}{OC}$, donc $OC = \\frac{5 \\times 6}{4} = 7{,}5$ cm."
+    commentaire: "$O$ est entre $A$ et $D$ et entre $B$ et $C$ : c'est la configuration du papillon."
+  - enonce: "Réciproque : $O$ est entre $A$ et $D$ et entre $B$ et $C$, avec $OA = 2$, $OD = 3$, $OB = 4$, $OC = 6$. Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?"
+    solution: "$\\frac{OA}{OD} = \\frac{2}{3}$ et $\\frac{OB}{OC} = \\frac{4}{6} = \\frac{2}{3}$. Les rapports sont égaux et les points sont alignés dans le même ordre : d'après la réciproque du théorème de Thalès, $(AB) \\parallel (CD)$."
+  - enonce: "Dans le triangle $ABC$, $M \\in [AB]$, $N \\in [AC]$, $AM = 3$, $AB = 8$, $AN = 2$, $AC = 5$. Les droites $(MN)$ et $(BC)$ sont-elles parallèles ?"
+    solution: "$\\frac{AM}{AB} = \\frac{3}{8} = 0{,}375$ et $\\frac{AN}{AC} = \\frac{2}{5} = 0{,}4$. Les rapports sont différents : $(MN)$ et $(BC)$ ne sont pas parallèles."
+contreExemples:
+  - enonce: "Dans le triangle $ABC$ avec $M \\in [AB]$, $N \\in [AC]$, $(MN) \\parallel (BC)$ : « $\\frac{AM}{MB} = \\frac{AN}{AC}$. »"
+    pourquoiFaux: "Les rapports mélangent deux triangles différents. Il faut comparer $AM$ avec $AB$ (côtés correspondants du petit et du grand triangle) : $\\frac{AM}{AB} = \\frac{AN}{AC}$. Avec $AM = 3$, $AB = 7{,}5$, $MB = 4{,}5$, on a $\\frac{3}{7{,}5} = 0{,}4$ mais $\\frac{3}{4{,}5} \\approx 0{,}67$."
+  - enonce: "Dans le triangle $ABC$, $M \\in [AB]$, $N \\in [AC]$, $\\frac{AM}{AB} = 0{,}4$ et $\\frac{AN}{AC} = 0{,}5$. « Donc $(MN) \\parallel (BC)$. »"
+    pourquoiFaux: "La réciproque demande l'égalité des deux rapports. Ici $0{,}4 \\neq 0{,}5$ : les droites ne sont pas parallèles."
+erreursFrequentes:
+  - erreur: "Écrire les rapports dans le désordre (grand triangle au numérateur d'un côté, petit triangle de l'autre)."
+    cause: "L'élève n'identifie pas les sommets correspondants."
+    commentAider: "Faire colorier les deux triangles de deux couleurs et nommer à chaque fois « petit triangle sur grand triangle »."
+  - erreur: "Appliquer le théorème sans les droites parallèles, ou conclure avec la réciproque à partir de mesures « à peu près égales »."
+    cause: "La condition (parallélisme / égalité exacte) est oubliée."
+    commentAider: "Faire écrire d'abord la phrase de départ : « Comme $(MN) \\parallel (BC)$… » ; en réciproque, calculer les deux rapports à part."
+expliquer:
+  - "Montrer une réduction : le petit triangle $AMN$ est une réduction du grand $ABC$. Toutes les longueurs sont multipliées par le même nombre, ici 0,4."
+  - "Dans le papillon, pivoter mentalement le petit triangle autour de $A$ : on retrouve la même figure qu'avec les triangles emboîtés."
+  - "Pour la réciproque, une comparaison : un menuisier vérifie que deux planches sont parallèles en mesurant deux rapports égaux."
+questions:
+  - question: "Quelle condition faut-il pour utiliser le théorème de Thalès ?"
+    reponseAttendue: "Deux droites sécantes coupées par deux droites parallèles."
+  - question: "Dans le triangle $ABC$ avec $(MN) \\parallel (BC)$, $M \\in [AB]$, $N \\in [AC]$, quelles fractions sont égales ?"
+    reponseAttendue: "$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$."
+  - question: "Si $\\frac{AM}{AB} = \\frac{AN}{AC}$ avec les points alignés dans le même ordre, que peut-on conclure ?"
+    reponseAttendue: "Que les droites $(MN)$ et $(BC)$ sont parallèles (réciproque de Thalès)."
+  - question: "Les rapports $\\frac{3}{8}$ et $\\frac{2}{5}$ sont-ils égaux ? Que conclure ?"
+    reponseAttendue: "Non ($0{,}375 \\neq 0{,}4$) : les droites ne sont pas parallèles."
+vocabulaire:
+  - terme: "triangles emboîtés"
+    definition: "Configuration où le petit triangle est à l'intérieur du grand, avec un sommet commun."
+  - terme: "papillon"
+    definition: "Configuration où les deux triangles sont de part et d'autre du sommet commun."
+  - terme: "réciproque"
+    definition: "Énoncé obtenu en échangeant hypothèse et conclusion : ici, des rapports égaux prouvent le parallélisme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs vérifiés (MN = 4 ; OC = 7,5 ; rapports) ; les deux configurations sont traitées, ce qui couvre l'item (extrait centré sur les triangles emboîtés)."
+  majLe: 2026-11-29

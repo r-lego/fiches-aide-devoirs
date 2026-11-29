@@ -1,0 +1,77 @@
+id: francais/conjugaison-verbes-usuels-3e
+titre: "Conjuguer être, avoir, les verbes des trois groupes et les verbes irréguliers fréquents"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.conjugaison-etre-avoir
+  - college-c4-2020.francais.3e.etude-de-la-langue.conjugaison-verbes-trois-groupes
+  - college-c4-2020.francais.3e.etude-de-la-langue.conjugaison-verbes-irreguliers
+prerequis: [francais/radical-terminaison-verbes-5e, francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/formation-temps-simples-composes-3e, francais/modes-subjonctif-3e]
+dureeLecture: 5
+enBref: >
+  Il faut connaître par cœur la conjugaison des auxiliaires être et avoir, savoir former les verbes réguliers des trois groupes, et mémoriser les verbes irréguliers du 3e groupe :
+  faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir. Les repères sont les bases verbales et les terminaisons.
+programme:
+  attendus:
+    - "Mémoriser la conjugaison d'être et d'avoir aux temps étudiés."
+    - "Conjuguer les verbes des trois groupes à toutes les personnes."
+    - "Mémoriser les verbes irréguliers du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir."
+  horsProgramme: []
+comprendre: |
+  Les verbes se classent en **trois groupes** : le 1er groupe (infinitif en -er, sauf « aller »), le 2e groupe (infinitif en -ir, avec « -issons » au présent : finir, grandir) et le 3e groupe (tous les autres).
+  **Être** et **avoir** sont les deux auxiliaires : ils servent à former les temps composés et sont aussi des verbes à part entière. Il faut les connaître par cœur (je suis, nous sommes, ils sont ; j'ai, nous avons, ils ont).
+  Les verbes du 3e groupe ont des bases verbales qui changent : « faire » (nous faisons, vous faites, ils font), « aller » (vais, allons, ir-), « dire » (vous dites), « venir » (ils viennent, je viendrai),
+  « pouvoir » (je peux, nous pouvons, je pourrai), « voir » (je verrai), « vouloir » (je veux, je voudrai), « prendre » (ils prennent), « savoir » (je sais, je saurai),
+  « falloir » (impersonnel : il faut, il fallait, il faudra) et « valoir » (il vaut, ils valent, il vaudra).
+  Pour les mémoriser, on s'appuie sur les régularités (les terminaisons du futur et du conditionnel sont les mêmes pour tous) et on s'entraîne à tous les temps étudiés.
+methode:
+  etapes:
+    - "Identifier le groupe du verbe, ou le reconnaître comme verbe irrégulier."
+    - "Choisir le temps, le mode, la personne."
+    - "Choisir la bonne base verbale (celle du radical) et la terminaison."
+    - "Pour un temps composé, choisir l'auxiliaire et le participe passé."
+    - "Se relire et réciter la série complète pour vérifier."
+  redaction: "À l'oral : « « Vouloir » au futur, 1re personne du singulier : base « voudr- » + « -ai » : je voudrai. »"
+exemples:
+  - enonce: "Conjuguer « être » au présent : « nous ___ », « ils ___ »."
+    solution: "Nous sommes, ils sont."
+  - enonce: "Conjuguer « dire » au présent : « vous ___ »."
+    solution: "Vous dites."
+    commentaire: "Forme irrégulière : « vous disez » n'existe pas."
+  - enonce: "Conjuguer « finir » (2e groupe) au présent : « nous ___ »."
+    solution: "Nous finissons."
+  - enonce: "Conjuguer « falloir » et « valoir » à la 3e personne du singulier : futur de « falloir » ; présent de « valoir »."
+    solution: "Il faudra ; il vaut."
+    commentaire: "« falloir » ne s'emploie qu'à la 3e personne du singulier (il faut, il fallait, il faudra)."
+contreExemples:
+  - enonce: "(Forme fausse) « Vous disez la vérité. »"
+    pourquoiFaux: "« dire » fait « vous dites » au présent, forme irrégulière."
+erreursFrequentes:
+  - erreur: "Appliquer la terminaison régulière à un verbe irrégulier (« il prendra » écrit « il prenera »)."
+    cause: "L'élève généralise la règle du 1er groupe."
+    commentAider: "Faire apprendre la base du futur et du conditionnel (prendr-, viendr-, voudr-, saur-, ir-…)."
+  - erreur: "Mal écrire le verbe « avoir » ou « être » (confusion « a/à », « est/et »)."
+    cause: "Les formes se prononcent comme d'autres mots."
+    commentAider: "Faire remplacer par « avait » ou « était » pour vérifier que c'est le verbe."
+expliquer:
+  - "Faire fabriquer une « carte d'identité » pour chaque verbe irrégulier (infinitif, bases verbales, formes difficiles) à garder dans le carnet de lexique."
+  - "S'entraîner par séries courtes : un verbe, un temps, toutes les personnes, à voix haute puis par écrit."
+questions:
+  - question: "Conjugue « aller » au présent à la 3e personne du pluriel."
+    reponseAttendue: "Ils vont."
+  - question: "Conjugue « pouvoir » au futur, 1re personne du singulier."
+    reponseAttendue: "Je pourrai."
+  - question: "Comment reconnaît-on un verbe du 2e groupe ?"
+    reponseAttendue: "Infinitif en -ir et « -issons » à la 1re personne du pluriel du présent (nous finissons)."
+vocabulaire:
+  - terme: "auxiliaire"
+    definition: "Verbe (être ou avoir) qui sert à former les temps composés."
+  - terme: "verbe irrégulier"
+    definition: "Verbe du 3e groupe dont les bases verbales changent et ne suivent pas un modèle simple."
+pourAllerPlusLoin: |
+  Les autres verbes du 3e groupe (courir, ouvrir, mettre…) se mémorisent aussi par séries de formes, selon les mêmes principes.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

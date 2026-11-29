@@ -1,0 +1,70 @@
+id: francais/apposition-4e
+titre: "L'apposition : la distinguer de l'épithète et du complément du nom"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.apposition
+prerequis: [francais/expansions-du-nom-6e]
+voirAussi: [francais/ponctuation-4e, francais/accord-groupe-nominal-complexe-4e]
+dureeLecture: 4
+enBref: >
+  L'apposition est un groupe de mots (souvent un groupe nominal ou un adjectif) détaché du nom qu'il précise, le plus souvent par des virgules : « Paris, capitale de la France, attire… ». On la distingue de l'épithète, collée au nom, et du complément du nom, introduit par une préposition.
+programme:
+  attendus:
+    - "Identifier l'apposition dans une phrase."
+    - "Distinguer l'apposition de l'épithète et du complément du nom."
+  horsProgramme: []
+comprendre: |
+  Le nom peut être complété de trois façons. L'**épithète** est accolée au nom : « une **vieille** maison ». Le **complément du nom** est
+  introduit par une préposition : « la ville **de Lyon** ». L'**apposition** est une précision **détachée**, séparée du nom par une virgule
+  (ou des virgules, ou parfois un deux-points) : « Lyon, **ville de gastronomie**, accueille de nombreux visiteurs. »
+  L'apposition peut être un groupe nominal (« Mon voisin, **un ancien boulanger**, nous offre du pain »), un adjectif ou un groupe
+  adjectival (« **Épuisés par la montée**, les randonneurs s'arrêtèrent »).
+  Comment la reconnaître ? Elle est détachée par la ponctuation, elle se supprime sans casser la phrase, et elle peut souvent
+  changer de place (en tête de phrase). Elle se rapporte à un nom ou à un pronom (ici, « Mon voisin », « les randonneurs »).
+  Si elle est un adjectif ou un participe passé, elle s'accorde avec le nom qu'elle précise.
+methode:
+  etapes:
+    - "Repérer le nom (ou le pronom) sur lequel porte la précision."
+    - "Regarder s'il y a une préposition (complément du nom) ou si le mot est collé au nom (épithète)."
+    - "Chercher les virgules : un groupe détaché, déplaçable ou supprimable est une apposition."
+    - "Contrôler l'accord si l'apposition est un adjectif ou un participe passé."
+exemples:
+  - enonce: "Repérer l'apposition : Mon voisin, un ancien boulanger, nous offre du pain."
+    solution: "L'apposition est « **un ancien boulanger** » : groupe nominal détaché par des virgules, qui précise « mon voisin »."
+  - enonce: "Repérer l'apposition : Épuisés par la montée, les randonneurs s'arrêtèrent."
+    solution: "« **Épuisés par la montée** » est une apposition (groupe adjectival détaché) ; elle s'accorde au masculin pluriel avec « les randonneurs »."
+  - enonce: "Donner la fonction des mots en gras : Lyon, **ville de gastronomie**, accueille une **grande** foule **de touristes**."
+    solution: "« ville de gastronomie » : apposition (détachée) ; « grande » : épithète (collée à « foule ») ; « de touristes » : complément du nom (préposition « de »)."
+    commentaire: "Les trois fonctions se côtoient dans une même phrase."
+contreExemples:
+  - enonce: "Dans « une grande maison », « grande » est en apposition. (affirmation fausse)"
+    pourquoiFaux: "« Grande » est collé au nom, sans virgule : c'est une épithète. L'apposition est détachée."
+erreursFrequentes:
+  - erreur: "Prendre un complément du nom pour une apposition."
+    cause: "Les deux précisent un nom ; l'élève ne regarde pas la préposition."
+    commentAider: "Demander : « Y a-t-il une préposition entre le nom et la précision ? » Si oui, c'est un complément du nom."
+expliquer:
+  - "Faire la comparaison avec une parenthèse : l'apposition est une remarque glissée à côté du nom, que l'on peut enlever sans changer le reste."
+  - "Demander de lire à voix haute : on marque une petite pause avant et après l'apposition, à l'endroit des virgules."
+  - "Faire déplacer la précision en début de phrase : si c'est possible, on a sans doute une apposition."
+questions:
+  - question: "Quelle est l'apposition dans « Marie, ma cousine, habite à Nice » ?"
+    reponseAttendue: "« Ma cousine »."
+  - question: "Qu'est-ce qui distingue l'apposition de l'épithète ?"
+    reponseAttendue: "L'apposition est détachée par la ponctuation ; l'épithète est collée au nom."
+  - question: "Qu'est-ce qui distingue le complément du nom de l'apposition ?"
+    reponseAttendue: "Le complément du nom est introduit par une préposition (de, à…) et n'est pas détaché."
+vocabulaire:
+  - terme: "apposition"
+    definition: "Groupe de mots détaché, qui apporte une précision sur un nom ou un pronom."
+  - terme: "épithète"
+    definition: "Adjectif (ou groupe) directement rattaché au nom, sans virgule."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

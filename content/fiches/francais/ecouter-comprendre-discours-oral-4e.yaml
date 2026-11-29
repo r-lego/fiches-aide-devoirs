@@ -1,0 +1,90 @@
+id: francais/ecouter-comprendre-discours-oral-4e
+titre: "Écouter un discours : visées, informations importantes, explicite et implicite"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.langage-oral.identifier-visees-discours-oral
+  - college-c4-2020.francais.4e.langage-oral.distinguer-explicite-implicite-oral
+prerequis:
+  - francais/ecouter-comprendre-production-orale-5e
+  - francais/ecouter-pour-comprendre-6e
+voirAussi:
+  - francais/comprendre-implicite-justifier-interpretation-4e
+dureeLecture: 4
+enBref: >
+  À l'oral, on ne peut pas revenir en arrière : il faut repérer pourquoi la personne parle (informer,
+  convaincre, divertir…), retenir l'essentiel et distinguer ce qui est dit de ce qui est seulement
+  suggéré. En 4e, l'élève s'entraîne à le faire sur des discours entendus, par exemple un reportage radio.
+programme:
+  attendus:
+    - "Identifier les visées d'un discours oral (pourquoi on parle) et repérer comment les informations sont organisées."
+    - "Mémoriser les éléments importants et distinguer informations principales et secondaires."
+    - "Distinguer ce qui est explicite (dit clairement) de ce qui est implicite, en tirant des inférences à partir de ce qui est entendu."
+  horsProgramme:
+    - "Analyse fine de procédés rhétoriques : on reste sur l'organisation des informations et sur la compréhension."
+comprendre: |
+  Écouter, ce n'est pas seulement entendre. Devant un discours (un reportage, une consigne, une présentation, une
+  interview), l'élève fait trois choses. D'abord, il se demande **pourquoi la personne parle** : c'est la **visée**
+  (informer, expliquer, convaincre, raconter, divertir). Ensuite, il repère **comment les informations sont rangées**
+  (annonce du sujet, étapes, conclusion) et retient l'essentiel : les informations **principales** (sans elles on ne
+  comprend plus) et les informations **secondaires** (détails, exemples). Enfin, il distingue l'**explicite** (ce qui est
+  dit mot pour mot) de l'**implicite** (ce qui est suggéré et qu'il faut déduire).
+  Exemple d'implicite : « Il fait un peu frais, ici » peut vouloir dire « Pouvez-vous fermer la fenêtre ? ». On
+  le comprend grâce à la situation et aux mots employés : c'est une **inférence** (une déduction à partir de ce qui a été entendu).
+  Pour aider : écouter deux fois si possible, d'abord pour le sens général, puis pour les détails, et noter quelques
+  mots-clés plutôt que des phrases entières.
+methode:
+  etapes:
+    - "Avant d'écouter : se demander qui parle, à qui, et pourquoi (la visée probable)."
+    - "Première écoute : repérer le sujet et la visée, sans noter."
+    - "Deuxième écoute : noter quelques mots-clés, dans l'ordre où les informations arrivent."
+    - "Trier : quelles informations sont principales, lesquelles sont secondaires ?"
+    - "Chercher l'implicite : qu'est-ce que la personne ne dit pas, mais fait comprendre ? Quel mot ou quel ton le montre ?"
+  redaction: "Restitution orale : « Dans ce reportage, le journaliste veut nous informer sur … Il explique d'abord …, puis …. Ce qu'il ne dit pas mais fait comprendre, c'est que … »"
+exemples:
+  - enonce: "Un bref reportage radio annonce : « Dès lundi, la piscine municipale ferme pour travaux jusqu'en mars. Les cours de natation sont déplacés à la piscine voisine. Les travaux concernent le toit et le chauffage. » Quelle est l'information principale ?"
+    solution: "La fermeture de la piscine municipale dès lundi, jusqu'en mars. Le déplacement des cours est une information importante pour les familles ; la nature des travaux (toit, chauffage) est secondaire."
+    commentaire: "Faire trier l'élève : sans quelle information ne comprend-on plus l'actualité ?"
+  - enonce: "Visée : une personne dit « Ce téléphone est le plus fin du marché : n'attendez plus ! » et une autre dit « Voici comment fonctionne un téléphone portable : une antenne capte les ondes… ». Quelle est la visée de chacune ?"
+    solution: "La première veut convaincre d'acheter (publicité) ; la seconde veut expliquer (explication scientifique ou documentaire)."
+    commentaire: "Les mots comme « n'attendez plus » (ordre, pression) signalent la visée de convaincre."
+  - enonce: "Dans un récit entendu : « Mathis a rouvert son sac à dos trois fois avant de partir, puis il a glissé la lettre dans sa poche en détournant les yeux. » Qu'est-ce qui est implicite ?"
+    solution: "Mathis est inquiet ou gêné, et il cache quelque chose (la lettre). Le texte ne le dit pas : on le déduit de ses gestes."
+    commentaire: "Inférence interne : on s'appuie uniquement sur ce qui a été entendu."
+contreExemples:
+  - enonce: "« L'implicite, c'est ce que l'élève imagine librement, même si rien dans le discours ne l'indique. »"
+    pourquoiFaux: "Une inférence doit s'appuyer sur des indices entendus (mots, gestes racontés, ton). Sans indice, ce n'est pas de l'implicite mais une invention."
+erreursFrequentes:
+  - erreur: "Tout vouloir retenir, ou ne retenir que les derniers mots entendus."
+    cause: "L'élève ne hiérarchise pas : il traite toutes les informations de la même façon, ou se souvient seulement de la fin."
+    commentAider: "Demander une seule phrase qui résume le discours, puis seulement deux ou trois détails. Entraîner avec de courtes émissions de radio."
+  - erreur: "Confondre la visée avec le sujet."
+    cause: "« De quoi ça parle ? » et « pourquoi la personne en parle ? » sont deux questions différentes."
+    commentAider: "Poser les deux questions séparément : « Le sujet, c'est… ; le but de la personne, c'est… »."
+expliquer:
+  - "Faire un jeu de devinettes : dire une phrase avec trois intonations différentes (ordre, question, plaisanterie) et demander à l'élève ce que chacune veut dire."
+  - "Comparer avec une photo : l'explicite, c'est ce qu'on voit au premier plan ; l'implicite, c'est ce que la scène laisse deviner (l'ombre, un objet à moitié caché)."
+  - "Faire écouter un court extrait deux fois, avec une consigne différente à chaque écoute (sens général, puis détails)."
+questions:
+  - question: "Pourquoi cette personne parle-t-elle : pour informer, convaincre, raconter ou expliquer ?"
+    reponseAttendue: "Une visée justifiée par un indice entendu (ordre, chiffres, récit, explication étape par étape)."
+  - question: "Peux-tu résumer en une phrase ce qui vient d'être dit ?"
+    reponseAttendue: "Une phrase qui reprend l'information principale, sans les détails secondaires."
+  - question: "Quelle information est secondaire ? Peut-on la retirer sans perdre le sens ?"
+    reponseAttendue: "Un détail ou un exemple qu'on peut supprimer sans changer l'essentiel du message."
+  - question: "Qu'est-ce que la personne ne dit pas, mais fait comprendre ?"
+    reponseAttendue: "Une déduction appuyée sur un mot, un geste raconté ou un ton (par exemple : elle est inquiète parce qu'elle répète la même question)."
+vocabulaire:
+  - terme: "visée"
+    definition: "But d'un discours : informer, expliquer, convaincre, raconter, divertir…"
+  - terme: "explicite"
+    definition: "Ce qui est dit clairement dans le texte ou le discours."
+  - terme: "implicite"
+    definition: "Ce qui n'est pas dit mais que l'on peut comprendre grâce à des indices."
+  - terme: "inférence"
+    definition: "Déduction qu'on fait à partir des indices donnés pour comprendre ce qui n'est pas dit."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

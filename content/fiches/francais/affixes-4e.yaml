@@ -1,0 +1,71 @@
+id: francais/affixes-4e
+titre: "Préfixes, suffixes et racines : orthographe et sens"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.orthographe-affixes
+  - college-c4-2020.francais.4e.etude-de-la-langue.sens-prefixes-suffixes-racines
+prerequis: [francais/composition-prefixes-suffixes-5e, francais/derivation-orthographe-5e]
+voirAussi: [francais/formation-des-mots-4e, francais/etymologie-orthographe-4e]
+dureeLecture: 4
+enBref: >
+  Un préfixe (devant le radical) ou un suffixe (après) modifie le sens ou la classe du mot. Leur orthographe est régulière mais peut changer le radical (in- devient im-, il-, ir- : impossible, illisible, irréel). Connaître quelques racines latines et grecques aide à comprendre les mots savants.
+programme:
+  attendus:
+    - "Mémoriser l'orthographe des préfixes et suffixes les plus fréquents et leur effet éventuel sur le radical."
+    - "Connaître leur sens, ainsi que celui de certaines racines latines et grecques."
+  horsProgramme: []
+comprendre: |
+  Un mot peut se décomposer : un **radical** qui porte le sens, un **préfixe** placé avant (« **im**possible »), un **suffixe** placé après
+  (« boire → buv**able** »).
+  Le préfixe modifie le sens : in- (négation), dé-, re-, pré-, anti-… Il peut modifier l'écriture : in- devient **im-** devant p, b, m
+  (impossible, imbuvable, immortel) et **il-** ou **ir-** devant l ou r (illisible, irréel).
+  Le suffixe change souvent la classe du mot : « déménager » (verbe) → « déménagement » (nom) ; « beau » (adjectif) → « beauté » (nom) ;
+  « -able » forme des adjectifs (potable, buvable).
+  Des **racines latines et grecques** servent à former des mots savants : omni- (tout) dans « omnivore » ; équi- (égal) dans « équilatéral » ; bio- (vie)
+  dans « biologie » ; -cide (qui tue) dans « insecticide » ; poly- (plusieurs) et -gone (angle) dans « polygone » ; péri- (autour) dans « périmètre ».
+methode:
+  etapes:
+    - "Décomposer le mot : préfixe, radical, suffixe."
+    - "Donner le sens de chaque partie connue."
+    - "Vérifier l'orthographe du préfixe (in-, im-, il-, ir-) et du suffixe."
+    - "Déduire le sens du mot, puis le vérifier dans le dictionnaire."
+exemples:
+  - enonce: "Décomposer et donner le sens : impossible, illisible, irréel."
+    solution: "Préfixe in- (négation) devenu im-, il-, ir- devant p, l, r : « qui n'est pas possible, lisible, réel »."
+  - enonce: "Changement de classe : déménager → ?, beau → ?"
+    solution: "Déménagement (verbe devient nom) ; beauté (adjectif devient nom)."
+  - enonce: "Quel suffixe dans « potable », « buvable » ? Quelle classe de mots ?"
+    solution: "Le suffixe -able ; il forme des adjectifs à partir de verbes."
+  - enonce: "Deviner le sens : omnivore, polygone."
+    solution: "Omnivore : qui mange de tout (omni- = tout, -vore = qui mange) ; polygone : figure à plusieurs angles (poly- = plusieurs, -gone = angle)."
+contreExemples:
+  - enonce: "inpossible, ilogique (écritures fausses)"
+    pourquoiFaux: "Devant p, le préfixe in- devient im- (impossible). Devant l, il devient il- avec deux l (illogique)."
+erreursFrequentes:
+  - erreur: "Oublier le doublement de la consonne ou changer le préfixe."
+    cause: "L'élève écrit comme il entend, sans penser au préfixe."
+    commentAider: "Faire repérer le préfixe : « in- + logique, devant l, donne il- »."
+expliquer:
+  - "Faire jouer au jeu de construction : on assemble des morceaux (préfixe + radical + suffixe) et on invente des mots, qu'on vérifie ensuite dans le dictionnaire."
+  - "Faire chercher des mots d'une même famille de racine (bio : biologie, biographie, biodiversité)."
+  - "Faire associer un suffixe à une classe : « -able » donne des adjectifs, « -ment » des noms ou des adverbes."
+questions:
+  - question: "Que veut dire « in- » dans « incapable » ?"
+    reponseAttendue: "La négation : qui n'est pas capable."
+  - question: "Comment s'écrit le contraire de « mortel » ?"
+    reponseAttendue: "Immortel (in- devient im- devant m)."
+  - question: "Que signifie « -cide » dans « insecticide » ?"
+    reponseAttendue: "Qui tue."
+vocabulaire:
+  - terme: "préfixe"
+    definition: "Élément placé avant le radical qui modifie le sens du mot."
+  - terme: "suffixe"
+    definition: "Élément placé après le radical, qui peut changer la classe du mot."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

@@ -1,0 +1,73 @@
+id: francais/conjonctions-prepositions-4e
+titre: "Prépositions et conjonctions : coordination et subordination"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjonctions-prepositions
+prerequis: [francais/prepositions-adverbes-subordonnants-5e, francais/juxtaposition-coordination-5e]
+voirAussi: [francais/juxtaposition-coordination-subordination-4e, francais/propositions-subordonnees-4e]
+dureeLecture: 4
+enBref: >
+  La préposition (à, de, dans, pour…) introduit un complément. La conjonction de coordination (mais, ou, et, donc, or, ni, car) relie des éléments de même rang. La conjonction de subordination (que, quand, parce que…) introduit une proposition subordonnée.
+programme:
+  attendus:
+    - "Nommer toutes les conjonctions de coordination."
+    - "Reconnaître les prépositions les plus fréquentes."
+    - "Distinguer la conjonction de coordination de la conjonction de subordination."
+  horsProgramme: []
+comprendre: |
+  Ce sont des mots **invariables** qui servent à relier.
+  La **préposition** introduit un complément : « un livre **de** cuisine », « partir **pour** Lyon ». Par exemple : à, de, dans, par,
+  pour, en, vers, avec, sans, sous, sur, chez, entre.
+  La **conjonction de coordination** relie des mots, des groupes ou des propositions de même rang. Il y en a sept : **mais, ou, et,
+  donc, or, ni, car** (« Mais où est donc Ornicar ? » aide à s'en souvenir).
+  La **conjonction de subordination** introduit une proposition qui dépend d'une autre : par exemple que, quand, si, comme, parce que,
+  puisque, lorsque, bien que. « Je reste parce qu'il pleut » : « parce que » rattache la subordonnée à la principale.
+  Pour les distinguer : on peut déplacer ou supprimer une proposition subordonnée avec sa conjonction ; les éléments coordonnés,
+  eux, sont de même rang et on garde la conjonction entre eux.
+methode:
+  etapes:
+    - "Repérer le petit mot invariable et se demander ce qu'il relie."
+    - "Si un complément suit (groupe nominal, infinitif), c'est probablement une préposition."
+    - "S'il relie deux éléments de même rang, c'est une conjonction de coordination (une des sept)."
+    - "S'il introduit une proposition qui dépend d'une autre, c'est une conjonction de subordination."
+exemples:
+  - enonce: "Nature du mot en gras ? Il pense **à** son voyage."
+    solution: "Préposition."
+  - enonce: "Nature du mot en gras ? Nous mangeons **et** nous rions."
+    solution: "Conjonction de coordination."
+  - enonce: "Nature du mot en gras ? Je reste ici **parce qu'**il pleut."
+    solution: "Conjonction de subordination (« parce que »)."
+  - enonce: "Donner les sept conjonctions de coordination."
+    solution: "Mais, ou, et, donc, or, ni, car."
+contreExemples:
+  - enonce: "« Quand » est une conjonction de coordination. (affirmation fausse)"
+    pourquoiFaux: "La liste des conjonctions de coordination est fermée (mais, ou, et, donc, or, ni, car). « Quand » est une conjonction de subordination : elle introduit une subordonnée."
+erreursFrequentes:
+  - erreur: "Confondre « que » conjonction et « que » pronom relatif."
+    cause: "Le mot est le même ; l'élève ne regarde pas sa fonction."
+    commentAider: "Chercher si « que » reprend un nom (relatif) ou s'il se contente d'introduire la proposition (conjonction)."
+expliquer:
+  - "Apprendre la phrase mnémotechnique « Mais où est donc Ornicar ? » en la faisant lire à voix haute."
+  - "Faire un jeu de reconstruction : couper une phrase en deux et chercher les mots qui peuvent la ressouder."
+  - "Proposer des mots à classer sur trois étiquettes : préposition, coordination, subordination."
+questions:
+  - question: "Quel mot de la liste peut relier « Il a faim » et « il mange » ?"
+    reponseAttendue: "« Donc » (ou « et », « car »… selon le sens) : ce sont des conjonctions de coordination."
+  - question: "« Avec » : préposition ou conjonction ?"
+    reponseAttendue: "Préposition (il introduit un complément)."
+  - question: "Que signifie « invariable » pour ces mots ?"
+    reponseAttendue: "Leur forme ne change pas, ni en genre ni en nombre."
+vocabulaire:
+  - terme: "préposition"
+    definition: "Mot invariable qui introduit un complément."
+  - terme: "conjonction"
+    definition: "Mot invariable qui relie des éléments : de coordination ou de subordination."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

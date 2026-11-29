@@ -79,5 +79,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Automatismes officiels repris ; exemple A(0;0) B(4;0) C(5;2) D(1;2) vérifié (parallélogramme) ; contre-exemples réellement faux ; bloc methode présent. Les exemples restent simples par rapport à « figures complexes » (mineur)."
+  majLe: 2026-11-29

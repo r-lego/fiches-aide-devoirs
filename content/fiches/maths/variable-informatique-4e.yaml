@@ -1,0 +1,83 @@
+id: maths/variable-informatique-4e
+titre: "La variable informatique dans un programme"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.algorithmique-programmation.variable-informatique
+prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/boucle-inconditionnelle-5e]
+voirAussi: [maths/boucles-conditions-4e, maths/algorithme-programme-4e]
+dureeLecture: 4
+enBref: >
+  Une variable est une « boîte » nommée qui contient une valeur, que l'on peut lire et modifier pendant l'exécution d'un
+  programme. On l'utilise dans un programme de déplacement, de construction géométrique ou de calcul pour garder une
+  valeur ou la faire évoluer.
+programme:
+  attendus:
+    - "Intégrer une variable dans un programme de déplacement, de construction géométrique ou de calcul."
+    - "Distinguer l'affectation (donner une valeur à une variable) de l'égalité mathématique, et suivre l'évolution de la variable pas à pas."
+  horsProgramme: []
+comprendre: |
+  Une **variable** est un emplacement de la mémoire de l'ordinateur auquel on donne un nom (par exemple « côté » ou
+  « total ») et dans lequel on range une valeur. On peut **affecter** une valeur à la variable (« mettre côté à 50 »), la lire
+  dans un calcul, ou la modifier (« ajouter 1 à total »).
+  L'instruction « mettre x à x + 1 » ne ressemble pas à une égalité mathématique : elle signifie « calculer l'ancienne valeur
+  de x plus 1, puis ranger le résultat dans x ». La variable n'a qu'une valeur à la fois : la nouvelle valeur remplace
+  l'ancienne.
+  Dans un programme de construction, une variable permet de changer la taille d'une figure en un seul endroit : on dessine un
+  carré de côté « côté », et on peut changer la valeur de la variable pour dessiner un autre carré. Dans un calcul, elle sert à
+  mémoriser des résultats intermédiaires. On suit ce qui se passe dans un tableau qui note la valeur de la variable après
+  chaque instruction.
+methode:
+  etapes:
+    - "Repérer les grandeurs qui varient ou qu'on veut pouvoir modifier : ce sont les candidates pour des variables."
+    - "Donner à chaque variable un nom clair et lui affecter une valeur de départ (initialisation)."
+    - "Utiliser la variable dans les instructions (longueur d'un côté, résultat d'un calcul) au lieu d'écrire le nombre."
+    - "Suivre l'exécution dans un tableau : une colonne par variable, une ligne par instruction."
+    - "Tester avec deux valeurs différentes de départ pour vérifier que le programme fonctionne dans les deux cas."
+  redaction: "On écrit : « mettre côté à 50 ; répéter 4 fois [avancer de côté ; tourner de 90] » et un tableau de suivi avec la valeur de côté."
+exemples:
+  - enonce: "x vaut 5. On exécute : « mettre x à x + 2 ». Que vaut x ensuite ?"
+    solution: "On calcule $5 + 2 = 7$ et on range 7 dans x : x vaut 7."
+  - enonce: "On exécute : « mettre côté à 40 ; répéter 4 fois [avancer de côté ; tourner de 90 degrés] ». Quelle figure est dessinée ? Que faut-il changer pour un carré de côté 60 ?"
+    solution: "Un carré de côté 40 pas. Il suffit de changer la première instruction : « mettre côté à 60 »."
+    commentaire: "Une seule modification, grâce à la variable."
+  - enonce: "Programme de calcul : « mettre total à 0 ; répéter 5 fois [mettre total à total + 3] ». Donner les valeurs successives de total."
+    solution: "3, 6, 9, 12, 15. Valeur finale : 15."
+    commentaire: "Total est modifié à chaque tour : on retrouve $5 \\times 3 = 15$."
+contreExemples:
+  - enonce: "L'instruction « mettre x à x + 1 » est impossible car x ne peut pas être égal à x + 1."
+    pourquoiFaux: "Ce n'est pas une égalité mais une affectation : on calcule la valeur de droite avec l'ancienne valeur de x, puis on range le résultat dans x. Si x vaut 4, il vaut 5 ensuite."
+  - enonce: "x vaut 3. On exécute « mettre y à x », puis « mettre x à 10 ». Alors y vaut 10."
+    pourquoiFaux: "Au moment de « mettre y à x », la valeur 3 est copiée dans y. Changer x ensuite ne modifie pas y : y vaut toujours 3."
+erreursFrequentes:
+  - erreur: "Oublier d'initialiser la variable avant de s'en servir."
+    cause: "L'élève suppose que la variable vaut 0 ou qu'elle « sait » sa valeur."
+    commentAider: "Demander : « Que vaut la variable à la première ligne ? » et écrire « mettre … à … » avant la boucle."
+  - erreur: "Placer l'initialisation dans la boucle."
+    cause: "L'élève ne distingue pas ce qui est fait une fois de ce qui est répété."
+    commentAider: "Dérouler la boucle dans un tableau : si la variable repart de sa valeur de départ à chaque tour, elle ne peut pas évoluer."
+expliquer:
+  - "Comparer avec une boîte étiquetée : on peut lire ce qu'elle contient, la vider et y mettre autre chose. Elle ne contient jamais deux valeurs à la fois."
+  - "Utiliser le score d'un jeu : « ajouter 10 au score » modifie la valeur, le nom « score » ne change pas."
+  - "Faire jouer le rôle de l'ordinateur avec une feuille de papier par variable : on barre l'ancienne valeur et on écrit la nouvelle."
+questions:
+  - question: "Si x vaut 10, que vaut x après « mettre x à x - 4 » ?"
+    reponseAttendue: "6."
+  - question: "Pourquoi utiliser une variable plutôt qu'un nombre écrit dans chaque instruction ?"
+    reponseAttendue: "Pour pouvoir changer la valeur en un seul endroit et la faire évoluer."
+  - question: "Total vaut 0. On exécute 4 fois « ajouter 5 à total ». Que vaut total ?"
+    reponseAttendue: "20."
+  - question: "Une variable peut-elle contenir deux valeurs à la fois ?"
+    reponseAttendue: "Non : la nouvelle valeur remplace l'ancienne."
+vocabulaire:
+  - terme: "variable"
+    definition: "Emplacement nommé de la mémoire qui contient une valeur pouvant changer pendant le programme."
+  - terme: "affectation"
+    definition: "Instruction qui range une valeur dans une variable."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

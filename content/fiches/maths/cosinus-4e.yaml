@@ -1,0 +1,81 @@
+id: maths/cosinus-4e
+titre: "Le cosinus d'un angle dans un triangle rectangle"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.cosinus
+prerequis: [maths/pythagore, maths/triangles-angles-6e, maths/somme-angles-triangle-5e]
+voirAussi: [maths/pythagore, maths/thales-4e]
+dureeLecture: 4
+enBref: >
+  Dans un triangle rectangle, le cosinus d'un angle aigu est le quotient de la longueur du côté adjacent à cet angle par la
+  longueur de l'hypoténuse. Connaissant deux côtés, on calcule ce quotient, puis la calculatrice donne la mesure de l'angle.
+programme:
+  attendus:
+    - "Connaître la définition du cosinus d'un angle aigu dans un triangle rectangle (côté adjacent sur hypoténuse)."
+    - "Utiliser le cosinus et la calculatrice pour déterminer la mesure d'un angle."
+  horsProgramme:
+    - "Le sinus et la tangente ne sont pas vus en 4e : seul le cosinus est au programme de cette classe."
+comprendre: |
+  Dans un triangle rectangle, le plus grand côté, en face de l'angle droit, est l'**hypoténuse**. Pour un angle aigu, le côté
+  **adjacent** est celui qui touche l'angle sans être l'hypoténuse. Le **cosinus** de l'angle est le quotient :
+  $$\cos(\widehat{B}) = \frac{\text{côté adjacent à } \widehat{B}}{\text{hypoténuse}}.$$
+  Ce quotient ne dépend que de la mesure de l'angle, pas de la taille du triangle : deux triangles rectangles
+  ayant le même angle aigu (l'un étant un agrandissement de l'autre) ont le même cosinus. C'est un nombre compris entre 0 et 1.
+  Pour trouver un angle, on calcule le quotient « adjacent sur hypoténuse », puis on utilise la touche de la calculatrice
+  (souvent notée cos⁻¹ ou arccos) qui donne l'angle dont le cosinus est ce nombre. La calculatrice doit être en mode
+  degrés.
+methode:
+  etapes:
+    - "Repérer l'angle droit, l'hypoténuse, puis le côté adjacent à l'angle cherché."
+    - "Écrire $\\cos(\\widehat{B}) = \\frac{\\text{adjacent}}{\\text{hypoténuse}}$ avec les longueurs connues."
+    - "Calculer le quotient (en gardant la valeur sans arrondir)."
+    - "Utiliser la calculatrice en mode degrés (touche cos⁻¹) pour obtenir la mesure de l'angle."
+    - "Arrondir comme demandé (souvent au dixième de degré) et conclure."
+  redaction: "« Dans le triangle ABC rectangle en A : $\\cos(\\widehat{ABC}) = \\frac{AB}{BC} = \\frac{4}{5}$, donc $\\widehat{ABC} \\approx 36{,}9°$. »"
+exemples:
+  - enonce: "ABC est un triangle rectangle en A tel que AB = 4 cm et BC = 5 cm. Calculer la mesure de l'angle $\\widehat{ABC}$, arrondie au dixième de degré."
+    solution: "$\\cos(\\widehat{ABC}) = \\frac{AB}{BC} = \\frac{4}{5} = 0{,}8$, donc $\\widehat{ABC} \\approx 36{,}9°$."
+  - enonce: "ABC est rectangle en A, avec AB = 6 cm et BC = 10 cm. Calculer $\\widehat{ABC}$ au dixième de degré."
+    solution: "$\\cos(\\widehat{ABC}) = \\frac{6}{10} = 0{,}6$, donc $\\widehat{ABC} \\approx 53{,}1°$."
+    commentaire: "On peut vérifier : l'autre angle aigu vaut $90 - 53{,}1 = 36{,}9°$."
+  - enonce: "Une échelle de 5 m est posée contre un mur ; son pied est à 2 m du mur. Quel angle fait l'échelle avec le sol (au dixième de degré) ?"
+    solution: "Le triangle formé par l'échelle, le mur et le sol est rectangle. Le côté adjacent à l'angle avec le sol mesure 2 m, l'hypoténuse (l'échelle) 5 m. $\\cos(\\alpha) = \\frac{2}{5} = 0{,}4$, donc $\\alpha \\approx 66{,}4°$."
+contreExemples:
+  - enonce: "$\\cos(\\widehat{B}) = \\frac{\\text{côté opposé}}{\\text{hypoténuse}}$."
+    pourquoiFaux: "Le cosinus se calcule avec le côté adjacent à l'angle. Avec le côté opposé, on calculerait une autre ligne trigonométrique, pas le cosinus."
+  - enonce: "Dans un triangle rectangle, $\\cos(\\widehat{B}) = \\frac{BC}{AB}$ avec BC l'hypoténuse (BC = 5, AB = 4)."
+    pourquoiFaux: "Le quotient serait $\\frac{5}{4} = 1{,}25$, supérieur à 1. Le cosinus est toujours calculé avec l'hypoténuse au dénominateur : $\\frac{4}{5} = 0{,}8$."
+erreursFrequentes:
+  - erreur: "Se tromper de côté adjacent (prendre l'hypoténuse ou le côté opposé)."
+    cause: "L'élève ne repère pas l'angle concerné, car la figure peut être tournée."
+    commentAider: "Colorier l'angle cherché, entourer l'hypoténuse, puis demander : « Quel autre côté touche l'angle ? »"
+  - erreur: "Calculatrice en radians ou en grades."
+    cause: "Le mode de la calculatrice n'a pas été vérifié."
+    commentAider: "Tester : l'angle de cosinus 0,5 doit donner 60°."
+expliquer:
+  - "Faire tracer deux triangles rectangles avec le même angle aigu (par exemple 40°) mais de tailles différentes, puis mesurer les côtés et calculer « adjacent sur hypoténuse » : on trouve presque le même nombre."
+  - "Photographier une rampe ou un toit : plus la pente est forte, plus l'angle est grand et plus le cosinus est petit."
+  - "Retenir l'ordre des mots : « adjacent sur hypoténuse », l'hypoténuse est toujours au dénominateur."
+questions:
+  - question: "Comment calcule-t-on le cosinus d'un angle aigu d'un triangle rectangle ?"
+    reponseAttendue: "Côté adjacent divisé par hypoténuse."
+  - question: "Pourquoi le cosinus d'un angle aigu est-il compris entre 0 et 1 ?"
+    reponseAttendue: "Parce que l'hypoténuse est le plus grand côté : le quotient est inférieur à 1."
+  - question: "ABC est rectangle en A, AC = 3 et BC = 6. Quel est $\\cos(\\widehat{C})$ ?"
+    reponseAttendue: "$\\frac{3}{6} = 0{,}5$, donc $\\widehat{C} = 60°$."
+  - question: "Dans quel mode doit être la calculatrice ?"
+    reponseAttendue: "En degrés."
+vocabulaire:
+  - terme: "hypoténuse"
+    definition: "Côté opposé à l'angle droit : le plus grand côté d'un triangle rectangle."
+  - terme: "côté adjacent à un angle"
+    definition: "Côté qui forme l'angle, autre que l'hypoténuse."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Seul le cosinus est attendu en 4e : sinus et tangente ajoutés dans horsProgramme."
+  majLe: 2026-11-29

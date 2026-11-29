@@ -14,9 +14,7 @@ programme:
   attendus:
     - "Lire et interpréter des données présentées dans un diagramme circulaire (part de chaque catégorie, comparaison, pourcentage)."
     - "Construire un diagramme circulaire à partir d'un tableau d'effectifs, sur papier ou avec un tableur-grapheur."
-  horsProgramme:
-    - "Les histogrammes (classes de valeurs) : ils relèvent des niveaux suivants."
-    - "Les calculs d'indicateurs (moyenne, médiane) à partir du diagramme circulaire : ce n'est pas l'objet de cette fiche."
+  horsProgramme: []
 comprendre: |
   Un diagramme circulaire montre comment un total se répartit entre plusieurs catégories. Tout le disque représente
   l'effectif total ; chaque catégorie occupe un **secteur** (une « part de camembert »). Plus l'effectif est grand,
@@ -78,3 +76,10 @@ vocabulaire:
 pourAllerPlusLoin: |
   Un diagramme circulaire convient quand il y a peu de catégories et qu'on veut comparer des parts d'un tout. Pour suivre
   une évolution dans le temps, on préfère un autre type de graphique. Ce choix n'est pas exigé à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

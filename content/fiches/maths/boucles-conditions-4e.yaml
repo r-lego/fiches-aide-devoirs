@@ -1,0 +1,81 @@
+id: maths/boucles-conditions-4e
+titre: "Écrire un script avec une boucle « répéter » et une condition « si … alors »"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.algorithmique-programmation.boucles-conditions
+  - college-c4-2020.maths.4e.algorithmique-programmation.ecrire-programme
+prerequis: [maths/boucle-inconditionnelle-5e, maths/programme-sequence-entrees-sorties-5e]
+voirAussi: [maths/variable-informatique-4e, maths/sous-problemes-blocs-4e]
+dureeLecture: 5
+enBref: >
+  Une séquence d'instructions s'exécute dans l'ordre. La boucle « répéter … fois » refait un groupe d'instructions un nombre
+  de fois connu ; la condition « si … alors » (éventuellement « sinon ») n'exécute des instructions que si un test est vrai.
+  Pour écrire un script, on le teste, on repère l'erreur et on le corrige.
+programme:
+  attendus:
+    - "Écrire une séquence d'instructions comportant une condition « si … alors » et une boucle « répéter … fois »."
+    - "Écrire, tester, corriger et exécuter un script de déplacement ou de construction géométrique utilisant instructions conditionnelles et/ou boucle."
+  horsProgramme: []
+comprendre: |
+  Un script est une **séquence** : les instructions s'exécutent l'une après l'autre. Pour éviter de recopier, on utilise une
+  **boucle** « répéter n fois » qui exécute n fois le groupe d'instructions placé à l'intérieur. Pour dessiner un
+  polygone régulier à n côtés, on répète n fois « avancer, tourner » avec une rotation de $\frac{360}{n}$ degrés.
+  Une **instruction conditionnelle** « si (condition) alors (instructions) » n'exécute les instructions que lorsque la condition est
+  vraie. On peut ajouter « sinon » pour le cas contraire. Par exemple : « si la distance au mur est inférieure à 10,
+  alors tourner de 90 degrés, sinon avancer de 5 ».
+  Écrire un programme, c'est aussi le **mettre au point** : on l'exécute, on compare à ce qu'on attendait, on repère l'instruction
+  fautive (souvent un angle ou un nombre de répétitions) et on corrige. Dérouler la boucle à la main aide à trouver l'erreur.
+methode:
+  etapes:
+    - "Décrire en français ce que le programme doit faire (figure à dessiner, action selon un test)."
+    - "Repérer le motif à répéter et le nombre de répétitions pour la boucle ; repérer le test et les deux cas pour la condition."
+    - "Écrire le script avec les blocs « répéter » et « si … alors (… sinon) »."
+    - "Exécuter, observer, et comparer avec ce qui est attendu."
+    - "Corriger les erreurs (angle, nombre de répétitions, condition) et retester."
+  redaction: "On écrit : « répéter 5 fois [avancer de 60 ; tourner de 72] » pour un pentagone régulier de côté 60 pas."
+exemples:
+  - enonce: "Écrire un script qui dessine un pentagone régulier de côté 60 pas."
+    solution: "répéter 5 fois : avancer de 60 pas ; tourner de 72 degrés. Car $360 \\div 5 = 72$."
+  - enonce: "Un robot avance de 5 pas, sauf si sa distance au mur est inférieure à 10 : dans ce cas il tourne de 90 degrés. Écrire le script avec une condition."
+    solution: "si (distance au mur < 10) alors [tourner de 90 degrés] sinon [avancer de 5 pas]."
+    commentaire: "Le test décide quelle branche est exécutée."
+  - enonce: "Un script « répéter 3 fois [avancer de 50 ; tourner de 60] » devait dessiner un triangle équilatéral, mais la figure ne se referme pas. Corriger."
+    solution: "En tournant de 60 degrés trois fois, le robot ne tourne que de 180 degrés. Il faut tourner de 120 degrés : $3 \\times 120 = 360$. Script corrigé : répéter 3 fois [avancer de 50 ; tourner de 120]."
+contreExemples:
+  - enonce: "Pour dessiner un carré, on écrit : répéter 4 fois [avancer de 50 ; tourner de 45]."
+    pourquoiFaux: "Avec 4 rotations de 45 degrés, le robot ne tourne que de 180 degrés : la figure ne se referme pas. Il faut tourner de 90 degrés."
+  - enonce: "« si x > 5 alors avancer de 10 » : si x vaut 3, le robot avance quand même."
+    pourquoiFaux: "La condition est fausse (3 n'est pas supérieur à 5) : l'instruction placée dans le « alors » n'est pas exécutée."
+erreursFrequentes:
+  - erreur: "Mettre tourner de l'angle intérieur du polygone au lieu de l'angle de rotation."
+    cause: "L'élève confond l'angle de la figure et l'angle dont le robot tourne."
+    commentAider: "Faire marcher l'élève le long d'une figure : il tourne à chaque sommet, et au total il fait un tour de 360 degrés."
+  - erreur: "Oublier le « sinon » et croire qu'une branche s'exécute automatiquement quand le test est faux."
+    cause: "L'élève imagine que l'ordinateur devine l'autre cas."
+    commentAider: "Demander : « Que se passe-t-il si la condition est fausse ? » et écrire explicitement le « sinon »."
+expliquer:
+  - "Utiliser un trajet à pied : « 4 fois : 5 pas puis un quart de tour » dessine un carré. L'élève joue le programme."
+  - "Pour la condition, prendre l'exemple d'un feu de circulation : « si le feu est vert, alors passer, sinon s'arrêter »."
+  - "Pour la mise au point, faire dérouler le programme à la main, une ligne à la fois, avec un crayon sur la figure."
+questions:
+  - question: "Quel script dessine un triangle équilatéral de côté 40 pas ?"
+    reponseAttendue: "répéter 3 fois [avancer de 40 ; tourner de 120]."
+  - question: "Quel angle de rotation pour un hexagone régulier ?"
+    reponseAttendue: "$360 \\div 6 = 60$ degrés."
+  - question: "Que fait « si la condition est vraie alors A sinon B » quand la condition est fausse ?"
+    reponseAttendue: "Il exécute B."
+  - question: "Ton script ne donne pas la figure attendue. Quelle est la première chose à faire ?"
+    reponseAttendue: "L'exécuter pas à pas (ou dérouler la boucle) pour repérer l'instruction fautive."
+vocabulaire:
+  - terme: "séquence"
+    definition: "Suite d'instructions exécutées l'une après l'autre."
+  - terme: "instruction conditionnelle"
+    definition: "Instruction exécutée seulement si un test est vrai (« si … alors … sinon … »)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

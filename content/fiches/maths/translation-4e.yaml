@@ -1,0 +1,83 @@
+id: maths/translation-4e
+titre: "La translation : effet sur une figure, frises et pavages"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.translation
+prerequis: [maths/symetrie-centrale-demi-tour-5e, maths/parallelogramme-proprietes-5e, maths/reperage-droite-plan-5e]
+voirAussi: [maths/grandeurs-geometriques-4e]
+dureeLecture: 4
+enBref: >
+  Une translation fait glisser toute une figure d'un même mouvement, sans la tourner : même direction, même sens, même
+  distance. La figure obtenue garde les mêmes longueurs, les mêmes angles, les mêmes aires, et les droites restent
+  parallèles à leur image.
+programme:
+  attendus:
+    - "Comprendre l'effet d'une translation : conservation du parallélisme, des longueurs, des aires et des angles."
+    - "Transformer une figure par translation et identifier des translations dans des frises et des pavages."
+    - "Utiliser les propriétés de conservation pour déterminer des longueurs, des aires, des angles, ou démontrer que deux droites sont parallèles."
+  horsProgramme:
+    - "La définition ponctuelle de la translation n'est pas au programme du cycle 4 : on la décrit à partir de son effet (glissement), sans notation de vecteur."
+comprendre: |
+  Une **translation** fait « glisser » une figure : tous les points se déplacent dans la même direction, dans le même
+  sens, de la même distance. On la décrit par un trajet, par exemple « 3 carreaux vers la droite et 2 vers le haut », ou
+  par une flèche : en la donnant, on sait où va chaque point. Sur un quadrillage ou dans un repère, on déplace chaque sommet
+  de la même façon.
+  La figure obtenue est l'**image** de la figure de départ. Comme on n'a ni tourné, ni retourné, ni déformé la figure :
+  les longueurs et les angles sont **conservés**, les aires aussi, et une droite est transformée en une droite
+  **parallèle**. On peut utiliser ces propriétés pour justifier une égalité de longueurs ou d'angles, ou le parallélisme de deux
+  droites.
+  On retrouve des translations dans les **frises** (un motif répété le long d'une bande) et les **pavages** (un motif qui
+  recouvre le plan sans trou).
+methode:
+  etapes:
+    - "Lire ou définir la translation : direction, sens et longueur (ou trajet en carreaux)."
+    - "Pour chaque sommet de la figure, appliquer le même déplacement pour placer son image."
+    - "Relier les images des sommets dans le même ordre que sur la figure d'origine."
+    - "Vérifier : les segments image sont parallèles et de même longueur que les segments de départ."
+    - "Pour un raisonnement, citer la propriété de conservation utilisée."
+  redaction: "« La translation conserve les longueurs, donc $A'B' = AB = 5$ cm. Elle conserve les angles, donc $\\widehat{A'B'C'} = \\widehat{ABC} = 70°$. »"
+exemples:
+  - enonce: "Sur papier quadrillé, le triangle ABC a pour sommets A(1 ; 1), B(4 ; 1), C(2 ; 3). On le translate de 3 carreaux vers la droite et 2 vers le haut. Donner les sommets de l'image."
+    solution: "A'(4 ; 3), B'(7 ; 3), C'(5 ; 5). On ajoute 3 à chaque abscisse et 2 à chaque ordonnée."
+  - enonce: "Le triangle ABC a une aire de 12 cm² et un angle $\\widehat{B}$ de 70°. Son image A'B'C' par une translation a quelle aire et quel angle en B' ?"
+    solution: "La translation conserve les aires et les angles : l'aire de A'B'C' est 12 cm² et $\\widehat{B'} = 70°$."
+  - enonce: "ABC est un triangle. On construit D, image de C par la translation qui transforme A en B. Quelle est la nature de ABDC ?"
+    solution: "La translation transforme A en B et C en D : $AB = CD$ et (AB) // (CD) (conservation des longueurs et du parallélisme). Le quadrilatère ABDC a deux côtés opposés parallèles et de même longueur : c'est un parallélogramme."
+contreExemples:
+  - enonce: "Une translation peut changer la longueur d'un segment."
+    pourquoiFaux: "Une translation est un glissement : elle conserve les longueurs. Seul un agrandissement ou une réduction les change."
+  - enonce: "L'image d'un triangle par une translation est son symétrique par rapport à un point."
+    pourquoiFaux: "Avec une symétrie centrale, la figure est retournée (demi-tour). Avec une translation, elle est seulement déplacée, sans rotation."
+erreursFrequentes:
+  - erreur: "Déplacer les sommets de façons différentes (un sommet de 3 carreaux, un autre de 4)."
+    cause: "L'élève compte les carreaux à vue, sans repérer la direction commune."
+    commentAider: "Faire tracer la flèche d'un sommet à son image, puis la reproduire à l'identique pour chaque sommet."
+  - erreur: "Tourner ou retourner la figure en la translatant."
+    cause: "L'élève confond translation et autre transformation."
+    commentAider: "Utiliser du papier calque : on le fait glisser sans le tourner."
+expliquer:
+  - "Faire glisser un calque sur la figure sans le tourner. Chaque point de la figure suit la même flèche."
+  - "Prendre l'exemple d'un tapis roulant ou d'une porte coulissante : tout se déplace de la même manière."
+  - "Regarder une frise sur un mur : le même motif est répété. Chercher la distance entre deux motifs successifs : c'est la longueur du glissement."
+questions:
+  - question: "Que conserve une translation ?"
+    reponseAttendue: "Les longueurs, les angles, les aires et le parallélisme."
+  - question: "Comment décrire une translation sur un quadrillage ?"
+    reponseAttendue: "Par un trajet : un nombre de carreaux dans une direction, puis dans une autre."
+  - question: "A(2 ; 3) est translaté de 4 carreaux vers la droite et 1 vers le bas. Quelles sont les coordonnées de son image ?"
+    reponseAttendue: "A'(6 ; 2)."
+  - question: "Dans une frise, comment reconnaît-on une translation ?"
+    reponseAttendue: "Le même motif est répété, glissé dans la même direction, de la même distance."
+vocabulaire:
+  - terme: "image"
+    definition: "Figure obtenue après la transformation."
+  - terme: "frise"
+    definition: "Motif répété régulièrement le long d'une bande."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

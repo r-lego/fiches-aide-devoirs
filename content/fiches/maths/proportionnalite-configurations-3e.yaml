@@ -1,0 +1,84 @@
+id: maths/proportionnalite-configurations-3e
+titre: "Proportionnalité en géométrie : agrandissement, réduction, triangles semblables, homothéties"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.grandeurs-mesures.proportionnalite-configurations
+prerequis: [maths/proportionnalite-definition-6e, maths/agrandissement-reduction-4e, maths/echelles-6e]
+voirAussi: [maths/grandeurs-transformations-3e, maths/proportionnalite-geometrie-3e]
+dureeLecture: 5
+enBref: >
+  Quand une figure est un agrandissement ou une réduction d'une autre (y compris par une homothétie), ou quand deux triangles
+  sont semblables, les longueurs correspondantes sont proportionnelles. Le coefficient $k$ se calcule avec deux longueurs
+  correspondantes, puis sert à trouver les longueurs manquantes.
+programme:
+  attendus:
+    - "Résoudre des problèmes en utilisant la proportionnalité en géométrie dans le cadre de certaines configurations ou transformations : agrandissement, réduction, triangles semblables, homothéties."
+    - "Calculer des longueurs à l'aide du coefficient de proportionnalité entre longueurs correspondantes."
+  horsProgramme: []
+comprendre: |
+  Dans un agrandissement ou une réduction, toutes les longueurs sont multipliées par le même nombre $k$ : c'est de la
+  **proportionnalité**. Si $k > 1$, on agrandit ; si $0 < k < 1$, on réduit. Les angles ne changent pas.
+  Deux triangles sont **semblables** quand les longueurs de leurs côtés sont proportionnelles (ou quand leurs angles sont
+  égaux deux à deux). Les côtés qui se correspondent sont ceux qui sont opposés aux angles égaux. Si ABC et DEF sont semblables
+  avec $AB = 6$ et $DE = 4$, le coefficient de réduction de ABC vers DEF est $\frac{4}{6} = \frac{2}{3}$.
+  Une homothétie de centre O et de rapport $k$ donne une figure dont les longueurs sont multipliées par $|k|$. Quand une
+  droite parallèle à un côté coupe un triangle, elle forme un petit triangle semblable au grand : c'est la configuration de Thalès.
+  Dans tous les cas, on repère deux longueurs correspondantes pour calculer $k$, puis on l'applique.
+methode:
+  etapes:
+    - "Identifier les figures qui se correspondent et les longueurs correspondantes (même position dans chaque figure)."
+    - "Calculer le coefficient $k = \\frac{\\text{longueur dans l'image}}{\\text{longueur dans la figure de départ}}$ à l'aide d'un couple de longueurs connues."
+    - "Multiplier (ou diviser) la longueur de départ par $k$ pour obtenir la longueur cherchée, ou utiliser un tableau de proportionnalité."
+    - "Conclure avec une phrase et l'unité."
+    - "Vérifier : une réduction donne des longueurs plus petites, un agrandissement des longueurs plus grandes."
+  redaction: "Sur la copie : « Les triangles ABC et DEF sont semblables, donc leurs côtés sont proportionnels : $k = \\frac{DE}{AB} = \\frac{4}{6} = \\frac{2}{3}$, donc $EF = \\frac{2}{3} \\times 9 = 6$ cm. »"
+exemples:
+  - enonce: "Une figure est agrandie avec un coefficient 1,5. Un côté mesure 8 cm. Quelle est sa longueur dans l'agrandissement ?"
+    solution: "$8 \\times 1{,}5 = 12$ cm."
+    commentaire: null
+  - enonce: "Les triangles ABC et DEF sont semblables, avec $AB = 6$ cm, $BC = 9$ cm, $AC = 12$ cm et $DE = 4$ cm (côté correspondant à AB). Calculer EF et DF."
+    solution: "$k = \\frac{DE}{AB} = \\frac{4}{6} = \\frac{2}{3}$. Donc $EF = \\frac{2}{3} \\times 9 = 6$ cm et $DF = \\frac{2}{3} \\times 12 = 8$ cm."
+    commentaire: "Vérification : $4 : 6 : 8$ correspond bien à $6 : 9 : 12$ avec le même coefficient."
+  - enonce: "Dans le triangle ABC, D est sur [AB], E est sur [AC], (DE) est parallèle à (BC), $AD = 3$ cm, $AB = 5$ cm, $BC = 8$ cm. Calculer DE."
+    solution: "Les triangles ADE et ABC sont semblables, de coefficient $\\frac{AD}{AB} = \\frac{3}{5} = 0{,}6$. Donc $DE = 0{,}6 \\times 8 = 4{,}8$ cm."
+    commentaire: "C'est la configuration de Thalès, traitée dans sa propre fiche."
+  - enonce: "Une homothétie de rapport $-2$ transforme un segment [AB] de 3 cm en [A'B']. Calculer A'B'."
+    solution: "$A'B' = |-2| \\times 3 = 6$ cm."
+    commentaire: "Le signe négatif signifie que A' et B' sont de l'autre côté du centre, mais la longueur reste positive."
+contreExemples:
+  - enonce: "« La figure est agrandie de 1,5 cm : un côté de 8 cm devient 9,5 cm. »"
+    pourquoiFaux: "Un agrandissement multiplie les longueurs : on ne leur ajoute pas la même valeur. Avec un coefficient 1,5, $8 \\times 1{,}5 = 12$ cm."
+  - enonce: "« Deux triangles ayant un seul côté dans le rapport 2/3 sont semblables. »"
+    pourquoiFaux: "Il faut que tous les côtés correspondants soient dans le même rapport. Un triangle de côtés 6, 9, 12 et un autre de côtés 4, 6, 10 ne sont pas semblables : $\\frac{10}{12} \\neq \\frac{2}{3}$."
+erreursFrequentes:
+  - erreur: "Calculer le coefficient à l'envers (diviser la longueur de départ par celle de l'image)."
+    cause: "L'élève ne dit pas dans quel sens va la transformation."
+    commentAider: "Faire écrire « de la figure ABC à la figure DEF » et vérifier : si l'image est plus petite, $k < 1$."
+  - erreur: "Associer des côtés qui ne se correspondent pas."
+    cause: "L'élève regarde la longueur des côtés plutôt que leur position."
+    commentAider: "Faire coder la figure : mêmes angles, mêmes couleurs ; le plus petit côté correspond au plus petit côté."
+expliquer:
+  - "Utiliser une carte, une maquette ou un plan : une distance de 4 cm sur le plan correspond à une distance réelle, avec un coefficient fixe. C'est la même idée."
+  - "Faire un tableau de proportionnalité avec les longueurs correspondantes, comme pour une recette : $6 \\to 4$, donc $9 \\to ?$."
+  - "Superposer un petit triangle et un grand triangle semblable (une feuille transparente) pour voir que les angles sont identiques."
+questions:
+  - question: "Un côté de 10 cm est réduit avec un coefficient de 0,4. Quelle est sa longueur ?"
+    reponseAttendue: "$10 \\times 0{,}4 = 4$ cm."
+  - question: "Deux triangles semblables : AB = 4 et A'B' = 10. Quel est le coefficient d'agrandissement ?"
+    reponseAttendue: "$k = \\frac{10}{4} = 2{,}5$."
+  - question: "Avec ce coefficient, si BC = 6 que vaut B'C' ?"
+    reponseAttendue: "$6 \\times 2{,}5 = 15$."
+vocabulaire:
+  - terme: "triangles semblables"
+    definition: "Triangles dont les longueurs des côtés sont proportionnelles (et dont les angles sont égaux deux à deux)."
+  - terme: "coefficient d'agrandissement ou de réduction"
+    definition: "Nombre par lequel on multiplie les longueurs ; supérieur à 1 pour un agrandissement, entre 0 et 1 pour une réduction."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

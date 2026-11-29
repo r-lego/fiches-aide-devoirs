@@ -15,8 +15,7 @@ programme:
     - "Simplifier une fraction pour la rendre irréductible, avec des petits nombres (en question flash) comme avec des nombres plus grands (par exemple $\\frac{340}{140}$ ou $\\frac{3102}{1407}$)."
     - "Utiliser les critères de divisibilité (2, 3, 5, 9, 10) et la décomposition en facteurs premiers pour trouver les diviseurs communs."
     - "Donner le résultat d'un calcul sur les fractions sous forme irréductible."
-  horsProgramme:
-    - "L'algorithme d'Euclide pour calculer un plus grand diviseur commun n'est pas exigé : diviser par des diviseurs communs successifs ou utiliser les facteurs premiers suffit."
+  horsProgramme: []
 comprendre: |
   Simplifier une fraction, c'est l'écrire avec un numérateur et un dénominateur plus petits **sans changer sa valeur** :
   on divise le haut et le bas par le même nombre. Ainsi $\frac{30}{66} = \frac{30 \div 6}{66 \div 6} = \frac{5}{11}$ : c'est la
@@ -81,5 +80,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

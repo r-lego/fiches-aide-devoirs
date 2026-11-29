@@ -1,0 +1,85 @@
+id: maths/evenement-declenchement-3e
+titre: "Déclencher un script par un événement"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.algorithmique-programmation.evenement-declenchement
+prerequis: [maths/scripts-boucles-conditions-3e, maths/algorithme-programme-3e]
+voirAussi: [maths/variable-informatique-3e, maths/blocs-personnalises-3e]
+dureeLecture: 4
+enBref: >
+  Un événement est ce qui déclenche un script : un clic sur le drapeau vert, l'appui sur une touche, un clic
+  sur un lutin, un message reçu. En programmant la réaction à des événements, on peut faire interagir
+  l'utilisateur et plusieurs lutins, par exemple dans un jeu.
+programme:
+  attendus:
+    - "Gérer le déclenchement d'un script en réponse à un événement (clic, touche, message, contact entre deux lutins)."
+    - "Écrire des scripts qui s'exécutent en parallèle et réagissent à ce que fait l'utilisateur."
+    - "Gérer une interaction entre deux lutins (par exemple faire dire une phrase à l'un quand l'autre le touche)."
+  horsProgramme: []
+comprendre: |
+  Dans un langage par blocs comme Scratch, chaque script commence par un bloc « chapeau » qui indique **quand** il s'exécute : c'est l'événement déclencheur.
+  Quelques événements courants : « quand le drapeau vert est cliqué » (lancement du programme), « quand la touche flèche droite est pressée »,
+  « quand ce lutin est cliqué », « quand je reçois le message … ».
+  Une même scène peut contenir plusieurs scripts qui s'exécutent **en même temps**, chacun attendant son événement : un script pour déplacer le lutin avec les flèches, un autre
+  qui compte les points, un autre qui réagit au contact avec un second lutin. On parle de scripts en parallèle.
+  Pour réagir à une situation qui peut arriver à tout moment (« le lutin touche un autre lutin »), on combine une **boucle** et une **condition** :
+  « répéter indéfiniment : si le lutin touche l'autre lutin, alors dire Aïe ». La condition n'est testée qu'au moment où l'instruction s'exécute :
+  sans boucle, elle ne serait testée qu'une seule fois, au tout début.
+  Le bloc « diffuser un message » envoie un signal que d'autres scripts reçoivent : il permet de faire coopérer plusieurs lutins.
+methode:
+  etapes:
+    - "Dire quel événement doit déclencher l'action (clic, touche, contact, message) et quelle est l'action attendue."
+    - "Choisir le bloc chapeau correspondant à l'événement, placer en dessous les instructions de l'action."
+    - "Si l'événement peut arriver à tout moment, mettre la condition dans une boucle (« répéter indéfiniment »)."
+    - "Pour plusieurs lutins ou plusieurs scripts : lister qui réagit à quoi, et utiliser des messages si les lutins doivent se coordonner."
+    - "Tester chaque événement un par un, puis ensemble ; corriger les scripts qui ne se déclenchent pas."
+  redaction: null
+exemples:
+  - enonce: "Écrire un script qui fait avancer le lutin de 10 pixels vers la droite quand on appuie sur la touche flèche droite."
+    solution: "Quand la touche flèche droite est pressée : avancer de 10 pixels (ou ajouter 10 à la position en x)."
+  - enonce: "Écrire un script qui fait dire « Bonjour ! » pendant 2 secondes quand on clique sur le lutin."
+    solution: "Quand ce lutin est cliqué : dire « Bonjour ! » pendant 2 secondes."
+  - enonce: "Deux lutins A et B. On veut que B dise « Aïe ! » pendant 1 seconde chaque fois que A le touche. Écrire le script de B."
+    solution: "Quand le drapeau vert est cliqué : répéter indéfiniment : si le lutin touche A, alors dire « Aïe ! » pendant 1 seconde."
+    commentaire: "La boucle permet de tester le contact en permanence."
+  - enonce: "Dans un jeu, un script déplace le lutin avec les flèches, un autre compte le score. Comment s'exécutent-ils ?"
+    solution: "En même temps : chacun a son bloc chapeau (événement) et ils tournent en parallèle, sans s'attendre."
+contreExemples:
+  - enonce: "« Quand le drapeau vert est cliqué : si le lutin touche B, alors dire Aïe. » Ce script réagit chaque fois que les lutins se touchent."
+    pourquoiFaux: "La condition n'est testée qu'une seule fois, au lancement. Pour réagir à tout moment, il faut la placer dans une boucle (« répéter indéfiniment »)."
+  - enonce: "« Il suffit de poser des blocs d'instructions dans l'éditeur : ils se lanceront d'eux-mêmes quand l'événement arrive. »"
+    pourquoiFaux: "Des blocs d'instructions sans bloc chapeau ne sont déclenchés par aucun événement. Il faut le bloc « quand… » qui indique le déclencheur."
+erreursFrequentes:
+  - erreur: "Oublier la boucle autour d'une condition qui doit être surveillée en permanence."
+    cause: "L'élève imagine que l'ordinateur « surveille » la condition tout seul."
+    commentAider: "Demander : « À quel moment l'ordinateur regarde-t-il si les lutins se touchent ? » Réponse : seulement quand l'instruction s'exécute, donc il faut la répéter."
+  - erreur: "Mettre le script sur le mauvais lutin (ou sur l'arrière-plan)."
+    cause: "L'élève ne distingue pas quel objet doit réagir."
+    commentAider: "Faire dire à voix haute : « Qui doit réagir ? » et placer le script sur ce lutin."
+expliquer:
+  - "Comparer avec une sonnette : l'événement « quelqu'un appuie » déclenche l'action « ça sonne ». Sans appui, rien ne se passe."
+  - "Comparer avec une salle de jeu : chaque joueur a son rôle (un lutin, un script), tous agissent en même temps et se répondent par des signaux."
+  - "Faire un tableau « événement → action » avant de programmer un jeu."
+questions:
+  - question: "Qu'est-ce qu'un événement dans un programme ?"
+    reponseAttendue: "Un déclencheur d'un script : clic sur le drapeau, appui sur une touche, clic sur un lutin, message reçu, contact…"
+  - question: "Comment faire réagir un lutin dès qu'il touche un autre lutin ?"
+    reponseAttendue: "Dans une boucle « répéter indéfiniment », une condition « si touche l'autre lutin, alors … »."
+  - question: "Pourquoi une condition « si touche… » placée sans boucle ne réagit-elle qu'une fois ?"
+    reponseAttendue: "Parce qu'elle n'est testée qu'au moment où elle s'exécute, c'est-à-dire une seule fois au début."
+  - question: "À quoi sert « diffuser un message » ?"
+    reponseAttendue: "À envoyer un signal que d'autres scripts reçoivent pour se déclencher."
+vocabulaire:
+  - terme: "événement"
+    definition: "Action ou situation (clic, touche, contact, message) qui déclenche un script."
+  - terme: "scripts en parallèle"
+    definition: "Scripts qui s'exécutent en même temps, chacun réagissant à son événement."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

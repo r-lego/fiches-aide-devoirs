@@ -1,0 +1,71 @@
+id: francais/ponctuation-4e
+titre: "Le rôle des signes de ponctuation dans la phrase"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.ponctuation
+prerequis: [francais/ponctuation-constituants-phrase-5e]
+voirAussi: [francais/paroles-rapportees-4e, francais/marques-organisation-texte-4e]
+dureeLecture: 4
+enBref: >
+  La ponctuation organise la phrase : elle marque les limites des phrases, sépare les éléments, isole un complément ou une apposition, annonce une explication ou des paroles. Déplacer une virgule peut changer le sens : « Il est mort naturellement » ne dit pas la même chose que « Il est mort, naturellement ».
+programme:
+  attendus:
+    - "Analyser le rôle syntaxique des signes de ponctuation."
+    - "Utiliser la ponctuation à bon escient, y compris pour modifier le sens d'une phrase."
+  horsProgramme: []
+comprendre: |
+  La ponctuation n'est pas décorative : elle structure la phrase.
+  Le **point** termine une phrase. La **virgule** sépare des éléments d'une énumération (« des pommes, des poires et du raisin »), détache
+  un complément déplacé en tête de phrase (« Demain, nous irons au cinéma »), encadre une apposition ou une incise (« Mon frère, un
+  sportif, gagne »). Le **point-virgule** sépare deux propositions liées par le sens. Le **deux-points** annonce une explication, une énumération
+  ou des paroles rapportées : « Il n'a rien dit : il avait peur. » Les **guillemets** et le **tiret** marquent les paroles rapportées, les
+  **parenthèses** isolent une précision, les **points de suspension** laissent la phrase en suspens.
+  Un signe peut changer le sens : « Il est mort naturellement » (de mort naturelle) et « Il est mort, naturellement » (comme on pouvait s'y
+  attendre) ne disent pas la même chose. En principe, on ne sépare pas le sujet de son verbe par une virgule seule.
+methode:
+  etapes:
+    - "Lire la phrase à voix haute en marquant les pauses : elles correspondent souvent aux signes."
+    - "Se demander pour chaque virgule : énumération, groupe déplacé, apposition ou incise ?"
+    - "Vérifier que chaque signe est justifié et qu'aucun ne sépare le sujet de son verbe."
+    - "Relire pour contrôler que le sens obtenu est celui voulu."
+exemples:
+  - enonce: "Quel est le rôle des virgules ? J'ai acheté des pommes, des poires et du raisin."
+    solution: "Elles séparent les éléments d'une énumération."
+  - enonce: "Quel est le rôle de la virgule ? Demain, nous irons au cinéma."
+    solution: "Elle détache le complément circonstanciel placé en tête de phrase."
+  - enonce: "Quelle différence de sens ? Il est mort naturellement. / Il est mort, naturellement."
+    solution: "La première : mort naturelle ; la seconde : « bien sûr, comme prévu ». La virgule isole « naturellement » comme un commentaire."
+  - enonce: "Quel est le rôle du deux-points ? Il n'a rien dit : il avait peur."
+    solution: "Il annonce l'explication de ce qui précède."
+contreExemples:
+  - enonce: "Les enfants, jouent dans le jardin. (phrase mal ponctuée)"
+    pourquoiFaux: "Une virgule seule sépare le sujet « Les enfants » de son verbe : elle est à supprimer. On écrit : « Les enfants jouent dans le jardin. »"
+erreursFrequentes:
+  - erreur: "Mettre des virgules « aux endroits où on respire »."
+    cause: "L'élève se fie à la seule respiration, qui ne coïncide pas toujours avec la structure."
+    commentAider: "Faire vérifier la fonction : énumération, groupe déplacé, apposition, incise."
+expliquer:
+  - "Faire lire un même texte sans ponctuation puis avec : l'élève constate que les signes aident à comprendre."
+  - "Jouer avec des phrases à deux sens (« Allons manger, les enfants » / « Allons manger les enfants ») pour montrer le pouvoir d'une virgule."
+  - "Faire encadrer au crayon les groupes entre virgules : ils peuvent s'effacer sans casser la phrase."
+questions:
+  - question: "À quoi sert le point-virgule ?"
+    reponseAttendue: "À séparer deux propositions liées par le sens."
+  - question: "Que fait la virgule dans « Paul, mon cousin, habite ici » ?"
+    reponseAttendue: "Elle encadre l'apposition « mon cousin »."
+  - question: "Faut-il une virgule entre le sujet et son verbe ?"
+    reponseAttendue: "En principe non (sauf pour encadrer un groupe inséré entre les deux)."
+vocabulaire:
+  - terme: "incise"
+    definition: "Courte proposition ou groupe inséré dans la phrase, entre virgules, tirets ou parenthèses."
+  - terme: "énumération"
+    definition: "Suite d'éléments de même nature séparés par des virgules."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

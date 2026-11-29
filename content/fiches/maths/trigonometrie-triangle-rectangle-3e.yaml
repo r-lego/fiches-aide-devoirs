@@ -1,0 +1,88 @@
+id: maths/trigonometrie-triangle-rectangle-3e
+titre: "Cosinus, sinus et tangente dans le triangle rectangle"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.lignes-trigonometriques
+prerequis: [maths/pythagore, maths/triangles-semblables-3e, maths/proportionnalite-geometrie-3e]
+voirAussi: [maths/thales-3e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Dans un triangle rectangle, pour un angle aigu, le cosinus est le rapport côté adjacent sur hypoténuse,
+  le sinus le rapport côté opposé sur hypoténuse, la tangente le rapport côté opposé sur côté adjacent.
+  Ils servent à calculer une longueur à partir d'un angle, ou un angle à partir de deux longueurs.
+programme:
+  attendus:
+    - "Utiliser le cosinus, le sinus et la tangente d'un angle aigu dans un triangle rectangle pour calculer une longueur."
+    - "Utiliser ces lignes trigonométriques pour calculer la mesure d'un angle (touches $\\cos^{-1}$, $\\sin^{-1}$, $\\tan^{-1}$ de la calculatrice)."
+    - "Rédiger : nommer le triangle rectangle, écrire le rapport, calculer, conclure avec l'unité."
+  horsProgramme: []
+comprendre: |
+  Dans un triangle rectangle, on choisit un des deux angles aigus, par exemple $\widehat{B}$. Les trois côtés prennent un nom par rapport à lui :
+  l'**hypoténuse** (en face de l'angle droit), le côté **adjacent** à $\widehat{B}$ (qui touche $\widehat{B}$, autre que l'hypoténuse),
+  le côté **opposé** (en face de $\widehat{B}$).
+  Les trois rapports suivants ne dépendent que de l'angle, pas de la taille du triangle (triangles semblables) :
+  $$\cos \widehat{B} = \frac{\text{adjacent}}{\text{hypoténuse}}, \qquad \sin \widehat{B} = \frac{\text{opposé}}{\text{hypoténuse}}, \qquad \tan \widehat{B} = \frac{\text{opposé}}{\text{adjacent}}.$$
+  Un moyen de retenir : « SOH CAH TOA » (Sin = Opposé/Hypoténuse, Cos = Adjacent/Hypoténuse, Tan = Opposé/Adjacent).
+  Deux usages. **Calculer une longueur** : on connaît un angle et une longueur ; on choisit le rapport qui contient la longueur connue et la longueur cherchée,
+  puis on résout l'égalité. **Calculer un angle** : on connaît deux longueurs ; on écrit le rapport, puis on utilise la touche $\cos^{-1}$, $\sin^{-1}$ ou $\tan^{-1}$ de la calculatrice
+  (réglée en degrés). Les valeurs données par la calculatrice sont approchées, on arrondit en fin de calcul.
+  Ces rapports n'ont de sens que dans un triangle rectangle.
+methode:
+  etapes:
+    - "Vérifier que le triangle est rectangle, repérer l'angle étudié et nommer hypoténuse, côté adjacent et côté opposé par rapport à lui."
+    - "Choisir le rapport (cosinus, sinus ou tangente) qui contient les deux longueurs en jeu (connue et cherchée)."
+    - "Écrire l'égalité, par exemple $\\sin \\widehat{B} = \\frac{AC}{BC}$, et remplacer par les valeurs connues."
+    - "Pour une longueur : résoudre (produit en croix) et calculer à la calculatrice. Pour un angle : utiliser $\\cos^{-1}$, $\\sin^{-1}$ ou $\\tan^{-1}$."
+    - "Arrondir seulement à la fin et conclure avec l'unité (cm) ou le degré."
+  redaction: "« Dans le triangle $ABC$ rectangle en $A$, $\\sin \\widehat{B} = \\frac{AC}{BC}$, donc $AC = BC \\times \\sin 35° = 12 \\times \\sin 35° \\approx 6{,}88$ cm. »"
+exemples:
+  - enonce: "Le triangle $ABC$ est rectangle en $A$ avec $AB = 6$ cm et $BC = 10$ cm. Calculer la mesure de $\\widehat{B}$ au degré près."
+    solution: "$AB$ est adjacent à $\\widehat{B}$, $BC$ est l'hypoténuse : $\\cos \\widehat{B} = \\frac{6}{10} = 0{,}6$. Donc $\\widehat{B} = \\cos^{-1}(0{,}6) \\approx 53°$."
+  - enonce: "Le triangle $ABC$ est rectangle en $A$, $\\widehat{B} = 35°$ et $BC = 12$ cm. Calculer $AC$ puis $AB$ au centième près."
+    solution: "$\\sin \\widehat{B} = \\frac{AC}{BC}$ donc $AC = 12 \\times \\sin 35° \\approx 6{,}88$ cm. $\\cos \\widehat{B} = \\frac{AB}{BC}$ donc $AB = 12 \\times \\cos 35° \\approx 9{,}83$ cm."
+    commentaire: "Contrôle avec Pythagore : $6{,}88^2 + 9{,}83^2 \\approx 144 = 12^2$."
+  - enonce: "Le triangle $ABC$ est rectangle en $A$, $AB = 7$ cm et $\\widehat{B} = 40°$. Calculer $AC$ au centième près."
+    solution: "$\\tan \\widehat{B} = \\frac{AC}{AB}$ donc $AC = 7 \\times \\tan 40° \\approx 5{,}87$ cm."
+  - enonce: "Dans un triangle rectangle, le côté opposé à l'angle $x$ mesure 5 cm et le côté adjacent 12 cm. Calculer $x$ au dixième de degré près."
+    solution: "$\\tan x = \\frac{5}{12} \\approx 0{,}4167$, donc $x = \\tan^{-1}\\left(\\frac{5}{12}\\right) \\approx 22{,}6°$."
+contreExemples:
+  - enonce: "« Dans un triangle rectangle, $\\cos \\widehat{B} = \\frac{\\text{côté opposé}}{\\text{hypoténuse}}$. »"
+    pourquoiFaux: "C'est le sinus. Le cosinus est le rapport du côté adjacent sur l'hypoténuse. Test : dans un triangle 3-4-5 avec $\\widehat{B}$ en face de 3, $\\sin \\widehat{B} = 0{,}6$ et $\\cos \\widehat{B} = 0{,}8$."
+  - enonce: "« Dans un triangle quelconque, on peut calculer $\\cos \\widehat{A} = \\frac{AB}{BC}$. »"
+    pourquoiFaux: "Cosinus, sinus et tangente (au sens de ce rapport de côtés) ne s'appliquent que dans un triangle rectangle, pour un angle aigu."
+erreursFrequentes:
+  - erreur: "Donner $\\widehat{B} = 0{,}6$ au lieu de $\\cos^{-1}(0{,}6) \\approx 53°$."
+    cause: "L'élève prend le rapport (un nombre sans unité) pour la mesure de l'angle."
+    commentAider: "Rappeler que le rapport est un nombre entre 0 et 1, alors que l'angle se mesure en degrés : il faut la touche $\\cos^{-1}$."
+  - erreur: "Calculatrice en mode radian, ou mauvais choix du rapport."
+    cause: "Réglage non vérifié ; côtés adjacent et opposé inversés."
+    commentAider: "Vérifier que $\\cos 60° = 0{,}5$ s'affiche. Faire marquer sur la figure H, A et O avant de choisir."
+expliquer:
+  - "Faire dessiner deux triangles rectangles de même angle de 35° mais de tailles différentes et calculer dans chacun le rapport opposé/hypoténuse : on trouve le même nombre. Ce nombre ne dépend que de l'angle."
+  - "Utiliser « SOH CAH TOA » comme une phrase à répéter ; compléter avec un petit schéma où on écrit H, O et A sur les trois côtés."
+  - "Pour l'angle, partir de « quel angle a pour cosinus 0,6 ? » : la calculatrice répond avec $\\cos^{-1}$, comme une machine à l'envers."
+questions:
+  - question: "Dans un triangle rectangle, quel côté est l'hypoténuse ?"
+    reponseAttendue: "Le côté opposé à l'angle droit, le plus long."
+  - question: "Quel rapport utilise le côté adjacent et l'hypoténuse ?"
+    reponseAttendue: "Le cosinus : $\\cos = \\frac{\\text{adjacent}}{\\text{hypoténuse}}$."
+  - question: "On connaît l'angle et le côté adjacent, on cherche le côté opposé : quel rapport choisir ?"
+    reponseAttendue: "La tangente : $\\tan = \\frac{\\text{opposé}}{\\text{adjacent}}$."
+  - question: "Pour passer d'un rapport à un angle, que fait-on à la calculatrice ?"
+    reponseAttendue: "On utilise la touche $\\cos^{-1}$, $\\sin^{-1}$ ou $\\tan^{-1}$ (en mode degrés)."
+vocabulaire:
+  - terme: "côté adjacent"
+    definition: "Côté de l'angle droit qui touche l'angle aigu étudié (autre que l'hypoténuse)."
+  - terme: "côté opposé"
+    definition: "Côté situé en face de l'angle aigu étudié."
+  - terme: "cosinus, sinus, tangente"
+    definition: "Rapports de longueurs (adjacent/hypoténuse, opposé/hypoténuse, opposé/adjacent) qui ne dépendent que de l'angle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs trigonométriques recalculés (53°, 6,88 ; 9,83 ; 5,87 ; 22,6°) : justes."
+  majLe: 2026-11-29

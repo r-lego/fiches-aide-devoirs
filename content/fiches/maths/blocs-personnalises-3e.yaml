@@ -1,0 +1,87 @@
+id: maths/blocs-personnalises-3e
+titre: "Décomposer un problème en sous-problèmes : les blocs personnalisés"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.algorithmique-programmation.sous-problemes-blocs
+prerequis: [maths/scripts-boucles-conditions-3e, maths/variable-informatique-3e]
+voirAussi: [maths/evenement-declenchement-3e]
+dureeLecture: 4
+enBref: >
+  Pour résoudre un problème compliqué, on le découpe en sous-problèmes plus simples. En programmation par
+  blocs, chaque sous-problème devient un bloc personnalisé : on le définit une fois, puis on l'appelle
+  autant de fois qu'on veut. Cela permet de reproduire un motif, par exemple dans une frise.
+programme:
+  attendus:
+    - "Décomposer un problème en sous-problèmes."
+    - "Traduire un sous-problème en créant un bloc personnalisé, puis l'utiliser dans un programme."
+    - "Construire une figure en créant un motif et en le reproduisant à l'aide d'une boucle (frise, rosace)."
+  horsProgramme: []
+comprendre: |
+  Dessiner une maison avec le lutin est un problème qu'on peut découper : « dessiner un carré » (les murs), puis « dessiner un triangle » (le toit),
+  puis les placer l'un au-dessus de l'autre. Chaque morceau est un **sous-problème**, plus simple à écrire et à vérifier.
+  Dans un langage par blocs (par exemple Scratch), on peut donner un nom à un sous-problème en créant un **bloc personnalisé** : on le **définit** une seule fois
+  (« définir carré : répéter 4 fois, avancer de 50, tourner de 90° »), puis on l'**appelle** par son nom partout où on en a besoin.
+  Un bloc peut avoir un **paramètre** (une valeur donnée à l'appel) : « carré (côté) » permet de tracer des carrés de tailles différentes avec la même définition.
+  Un bloc personnalisé n'ajoute rien à ce que sait faire le programme : il le rend plus lisible, plus court, plus facile à corriger. Une erreur se corrige à un seul endroit
+  (la définition) au lieu de plusieurs.
+  Pour une frise, on définit le motif dans un bloc, puis on répète : « répéter 5 fois : motif, avancer de 60 ». Pour une rosace, on tourne d'un angle
+  régulier entre deux répétitions : 12 motifs tournent de $\frac{360°}{12} = 30°$ chacun.
+methode:
+  etapes:
+    - "Décrire la figure ou la tâche, repérer les parties qui se répètent ou qui forment un tout."
+    - "Découper en sous-problèmes et donner un nom à chacun."
+    - "Écrire la définition de chaque bloc, avec un paramètre si la taille ou la valeur varie ; terminer en remettant le lutin dans une position qui permet l'enchaînement."
+    - "Écrire le programme principal en appelant les blocs, avec une boucle si le motif se répète."
+    - "Tester d'abord chaque bloc séparément, puis l'ensemble ; corriger la définition si nécessaire."
+  redaction: null
+exemples:
+  - enonce: "Écrire un bloc « carré (côté) » puis l'utiliser pour tracer un carré de côté 50 puis un carré de côté 80."
+    solution: "Définir carré (côté) : répéter 4 fois : avancer de côté, tourner de 90 degrés. Programme : carré (50) ; carré (80)."
+  - enonce: "Décomposer le dessin d'une maison (un carré surmonté d'un triangle équilatéral) en sous-problèmes."
+    solution: "Sous-problème 1 : bloc « carré (côté) ». Sous-problème 2 : bloc « triangle (côté) » : répéter 3 fois : avancer de côté, tourner de 120 degrés. Programme : carré, avancer de côté, puis triangle, avec les orientations adaptées."
+    commentaire: "Le point délicat est le positionnement du lutin entre les deux blocs : il faut le déplacer ou le faire tourner avant d'appeler le second."
+  - enonce: "Reproduire une frise de 5 carrés de côté 40 espacés de 60 pixels grâce à un bloc personnalisé."
+    solution: "Définir motif : carré (40), puis revenir au point de départ. Programme : répéter 5 fois : motif, avancer de 60."
+  - enonce: "Construire une rosace de 12 carrés de côté 50 avec le bloc « carré (côté) »."
+    solution: "Répéter 12 fois : carré (50), tourner de 30 degrés. Contrôle : $12 \\times 30° = 360°$."
+contreExemples:
+  - enonce: "« Définir un bloc « carré » dans l'éditeur suffit à dessiner un carré quand on lance le programme. »"
+    pourquoiFaux: "La définition ne fait que décrire ce que le bloc sait faire. Le carré n'est tracé que si le programme appelle le bloc par son nom."
+  - enonce: "Frise : « Définir motif : carré (40), avancer de 60. » puis « répéter 5 fois : motif, avancer de 60 », en pensant avoir un espacement de 60."
+    pourquoiFaux: "Le lutin avance deux fois de 60 à chaque tour (une fois dans le bloc, une fois dans la boucle), donc l'espacement est 120. Une instruction ne doit pas être comptée à deux endroits."
+erreursFrequentes:
+  - erreur: "Écrire la définition d'un bloc mais oublier de l'appeler dans le programme principal."
+    cause: "L'élève confond « définir » et « exécuter »."
+    commentAider: "Comparer avec une recette : la rédiger n'a pas préparé le plat ; il faut la suivre."
+  - erreur: "Un bloc qui laisse le lutin dans une position ou une direction inattendue, ce qui décale les figures suivantes."
+    cause: "L'élève ne regarde pas où se trouve le lutin à la fin du bloc."
+    commentAider: "Faire suivre le lutin sur papier : où est-il et dans quelle direction regarde-t-il après le bloc ? Ajouter si besoin un retour au départ."
+expliquer:
+  - "Comparer avec la cuisine : une recette complexe fait appel à des sous-recettes (la pâte, la crème). On les prépare séparément, puis on assemble."
+  - "Comparer avec un tampon : on grave le motif une fois (la définition) et on tamponne autant de fois qu'on veut (les appels)."
+  - "Commencer par découper sur papier le dessin à reproduire : « Quels morceaux reconnais-tu ? » avant d'ouvrir l'ordinateur."
+questions:
+  - question: "Qu'est-ce qu'un sous-problème ?"
+    reponseAttendue: "Une partie plus simple d'un problème, qu'on peut résoudre séparément."
+  - question: "À quoi sert un bloc personnalisé ?"
+    reponseAttendue: "À donner un nom à un sous-problème pour l'écrire une fois et l'utiliser plusieurs fois."
+  - question: "Quelle est la différence entre définir un bloc et l'appeler ?"
+    reponseAttendue: "Définir, c'est décrire ce qu'il fait ; l'appeler, c'est l'exécuter dans le programme."
+  - question: "Pour une rosace de 8 motifs, de quel angle tourne-t-on entre deux motifs ?"
+    reponseAttendue: "$\\frac{360°}{8} = 45°$."
+vocabulaire:
+  - terme: "sous-problème"
+    definition: "Partie plus simple d'un problème, qu'on résout séparément."
+  - terme: "bloc personnalisé"
+    definition: "Bloc créé par le programmeur pour regrouper des instructions sous un nom."
+  - terme: "paramètre"
+    definition: "Valeur donnée à un bloc lors de son appel (par exemple la longueur du côté)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

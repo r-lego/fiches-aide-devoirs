@@ -1,0 +1,89 @@
+id: francais/compte-rendu-expose-oral-4e
+titre: "Compte rendu, exposé et récit à l'oral, avec des supports écrits"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.langage-oral.compte-rendu-oral
+  - college-c4-2020.francais.4e.langage-oral.supports-ecrits-expression-orale
+  - college-c4-2020.francais.4e.langage-oral.raconter-une-histoire
+prerequis:
+  - francais/prendre-la-parole-5e
+  - francais/oral-dire-pour-etre-compris-6e
+voirAussi:
+  - francais/intervention-orale-avis-continue-4e
+dureeLecture: 4
+enBref: >
+  Faire un compte rendu, un exposé ou raconter une histoire à l'oral demande de choisir l'essentiel, de
+  l'organiser et de s'aider d'un support écrit (plan, mots-clés, schéma) sans le lire mot à mot. En 4e,
+  l'élève pratique régulièrement ces exercices en soignant son expression.
+programme:
+  attendus:
+    - "Pratiquer régulièrement différents types de comptes rendus et d'exposés, en s'appuyant sur les supports de son choix."
+    - "Travailler à maîtriser son expression (vocabulaire, tournures, clarté)."
+    - "Utiliser des supports écrits pour parler (notes, plan, fiche, document projeté) et savoir raconter une histoire."
+  horsProgramme:
+    - "Exiger un oral de dix minutes : à la fin de la 4e, la durée attendue en continu est d'environ cinq minutes (voir la fiche sur l'intervention continue)."
+comprendre: |
+  Un **compte rendu** oral rapporte ce que l'on a lu, vu ou fait (une expérience de sciences, un article de presse, une
+  sortie) : on dit **ce qui s'est passé ou ce qui a été dit**, dans l'ordre, sans y mêler son opinion, sauf si on la
+  signale. Un **exposé** présente le résultat d'une recherche (un métier, une personnalité, un phénomène). Raconter une
+  histoire demande en plus de soigner l'enchaînement, les personnages et le suspense.
+  Dans les trois cas, le secret est la préparation : on choisit trois ou quatre idées, on les range dans un
+  ordre simple (introduction, développement, conclusion), et on prépare un **support**. Le support aide à parler, il ne
+  remplace pas la parole : on écrit des **mots-clés** ou un plan, pas des phrases entières à lire. Un schéma, une image ou une
+  courte diapositive peuvent illustrer, sans surcharger.
+  Pour l'adulte qui aide : s'entraîner à voix haute, chronométrer, et demander à l'élève de s'adresser à quelqu'un
+  (regarder l'auditoire) plutôt qu'à sa feuille.
+methode:
+  etapes:
+    - "Préciser le type de prise de parole : compte rendu, exposé ou récit ; à qui, et combien de temps."
+    - "Rassembler quelques informations essentielles et éliminer les détails inutiles."
+    - "Construire un plan simple : annonce du sujet, deux ou trois parties, conclusion."
+    - "Préparer un support : mots-clés ou schéma, lisibles d'un coup d'œil."
+    - "S'entraîner à voix haute, en regardant l'auditoire, puis chronométrer."
+  redaction: "Phrases utiles : « Je vais vous présenter … Tout d'abord …, ensuite …, enfin …. Pour conclure, je retiens que … » ; pour un récit : « Il était une fois…, un jour…, alors…, finalement… »."
+exemples:
+  - enonce: "Compte rendu d'une expérience scientifique : « Nous avons mis un glaçon dans un verre d'eau tiède et nous avons chronométré sa fonte. » Comment l'organiser ?"
+    solution: "But de l'expérience, matériel, étapes (ce que nous avons fait), résultat (le glaçon a fondu en tant de minutes), conclusion. Le support : un petit schéma et trois mots-clés par partie."
+    commentaire: "Le compte rendu suit l'ordre de ce qui s'est passé, sans commentaire personnel superflu."
+  - enonce: "Présenter un métier à partir d'une fiche-métier : quelles informations garder pour un exposé de trois minutes ?"
+    solution: "En quoi consiste le métier, la formation, les qualités demandées, un avantage et une difficulté. On laisse de côté les détails de salaire ou de statut s'ils n'apportent rien."
+    commentaire: "Sélectionner est une compétence : on ne dit pas tout ce que l'on a trouvé."
+  - enonce: "Raconter un conte à des plus jeunes : quels outils utiliser ?"
+    solution: "Un début qui plante le décor, des personnages bien distincts (voix différentes), une montée du suspense, une fin claire. Un support possible : trois images ou quelques mots-clés dans l'ordre."
+    commentaire: "Le support sert de repère, pas de texte à lire."
+contreExemples:
+  - enonce: "« Pour un exposé, le plus sûr est d'écrire tout son texte et de le lire à voix haute. »"
+    pourquoiFaux: "Lire un texte entièrement rédigé donne un oral monotone et on ne regarde plus l'auditoire. Des mots-clés ou un plan permettent de parler, de reformuler et d'être écouté."
+erreursFrequentes:
+  - erreur: "Dire tout ce que l'on sait, sans trier, et dépasser le temps."
+    cause: "L'élève a peur d'oublier ou ne sait pas hiérarchiser ses informations."
+    commentAider: "Demander : « Si tu n'avais que trois idées, lesquelles ? » puis les placer dans le plan."
+  - erreur: "Un support surchargé (diapositive pleine de phrases) que l'on récite."
+    cause: "Le support est vu comme un texte à lire plutôt que comme une aide."
+    commentAider: "Limiter à quelques mots par partie et une image. Faire répéter en cachant le support."
+expliquer:
+  - "Comparer avec un GPS : le plan donne la route, les mots-clés les carrefours ; on conduit soi-même, on ne lit pas toute la carte."
+  - "Faire raconter le même événement en trois phrases à un camarade, puis en une minute à un adulte : on voit ce qu'on garde, ce qu'on développe."
+  - "Faire s'enregistrer pour s'écouter : débit, silences, mots répétés."
+questions:
+  - question: "Quel est le but de ta prise de parole : rapporter, expliquer ou raconter ?"
+    reponseAttendue: "Le type de prise de parole identifié, avec un public précis."
+  - question: "Quelles sont les trois idées que tu veux absolument faire passer ?"
+    reponseAttendue: "Trois idées essentielles, formulées en quelques mots."
+  - question: "Quel support peux-tu préparer pour t'aider sans le lire ?"
+    reponseAttendue: "Des mots-clés, un plan, un schéma ou une image, lisibles d'un coup d'œil."
+  - question: "Comment commencer et comment terminer ?"
+    reponseAttendue: "Une phrase qui annonce le sujet, puis une conclusion qui rappelle l'essentiel (ou une chute pour un récit)."
+vocabulaire:
+  - terme: "compte rendu"
+    definition: "Récit fidèle de ce qu'on a lu, vu, fait ou entendu."
+  - terme: "exposé"
+    definition: "Présentation organisée d'une recherche devant un auditoire."
+  - terme: "support"
+    definition: "Document (plan, mots-clés, schéma, image) qui aide à parler."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

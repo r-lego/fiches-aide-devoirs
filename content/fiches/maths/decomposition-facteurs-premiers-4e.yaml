@@ -1,0 +1,79 @@
+id: maths/decomposition-facteurs-premiers-4e
+titre: "Décomposer un nombre entier en produit de facteurs premiers"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.decomposition-facteurs-premiers
+prerequis: [maths/nombres-premiers-4e, maths/multiples-diviseurs-5e]
+voirAussi: [maths/fractions-simplifier-4e, maths/divisibilite-problemes-4e]
+dureeLecture: 4
+enBref: >
+  Tout entier supérieur ou égal à 2 s'écrit comme un produit de nombres premiers : $780 = 2^2 \times 3 \times 5 \times 13$.
+  On divise successivement par les nombres premiers 2, 3, 5, 7… tant que c'est possible.
+programme:
+  attendus:
+    - "Décomposer un nombre entier en produit de facteurs premiers, à la main ou à l'aide d'un logiciel (par exemple 780)."
+    - "Utiliser les critères de divisibilité et les nombres premiers inférieurs à 100."
+  horsProgramme: []
+comprendre: |
+  Décomposer un entier en produit de facteurs premiers, c'est l'écrire comme un produit de nombres premiers. Par exemple
+  $60 = 2 \times 2 \times 3 \times 5 = 2^2 \times 3 \times 5$. Le résultat est le même quel que soit l'ordre des divisions (à l'ordre des facteurs près).
+  Pour décomposer, on divise par le plus petit nombre premier qui convient, puis on recommence avec le quotient :
+  $780 = 2 \times 390 = 2 \times 2 \times 195 = 2^2 \times 3 \times 65 = 2^2 \times 3 \times 5 \times 13$.
+  On s'arrête quand le quotient vaut 1 (ou est premier). Les critères de divisibilité aident : un nombre pair se divise par 2 ;
+  si la somme des chiffres est divisible par 3, le nombre l'est aussi ; s'il finit par 0 ou 5, il se divise par 5.
+  Attention : $4$ et $9$ ne sont pas premiers, donc $36 = 4 \times 9$ n'est pas une décomposition en facteurs premiers ; il faut aller jusqu'à $2^2 \times 3^2$.
+  Un logiciel ou une calculatrice peuvent effectuer cette décomposition.
+methode:
+  etapes:
+    - "Tester la divisibilité par 2, puis 3, 5, 7, 11… dans l'ordre."
+    - "Diviser par le premier nombre premier qui divise, noter le facteur, puis recommencer avec le quotient."
+    - "S'arrêter quand le quotient est 1."
+    - "Écrire le produit des facteurs, avec des puissances si un facteur se répète, et vérifier en recalculant."
+  redaction: "Sur la copie : $780 = 2 \\times 390 = 2^2 \\times 195 = 2^2 \\times 3 \\times 65 = 2^2 \\times 3 \\times 5 \\times 13$."
+exemples:
+  - enonce: "Décomposer 60 en produit de facteurs premiers."
+    solution: "$60 = 2 \\times 30 = 2 \\times 2 \\times 15 = 2^2 \\times 3 \\times 5$."
+  - enonce: "Décomposer 84."
+    solution: "$84 = 2 \\times 42 = 2^2 \\times 21 = 2^2 \\times 3 \\times 7$."
+  - enonce: "Décomposer 780."
+    solution: "$780 = 2 \\times 390 = 2^2 \\times 195 = 2^2 \\times 3 \\times 65 = 2^2 \\times 3 \\times 5 \\times 13$. Vérification : $4 \\times 3 \\times 5 \\times 13 = 780$."
+  - enonce: "Décomposer 360, puis 462."
+    solution: "$360 = 2^3 \\times 3^2 \\times 5$ ($8 \\times 9 \\times 5$). $462 = 2 \\times 231 = 2 \\times 3 \\times 77 = 2 \\times 3 \\times 7 \\times 11$."
+contreExemples:
+  - enonce: "« $36 = 4 \\times 9$ est la décomposition de 36 en facteurs premiers »"
+    pourquoiFaux: "4 et 9 ne sont pas premiers : $4 = 2 \\times 2$ et $9 = 3 \\times 3$. La décomposition est $36 = 2^2 \\times 3^2$."
+erreursFrequentes:
+  - erreur: "S'arrêter trop tôt (laisser un facteur non premier, comme 15 ou 65)."
+    cause: "L'élève ne vérifie pas que chaque facteur est premier."
+    commentAider: "Faire relire chaque facteur : « Est-il premier ? » en s'aidant de la liste."
+  - erreur: "Oublier un facteur répété (écrire $60 = 2 \\times 3 \\times 5$)."
+    cause: "L'élève ne multiplie pas pour vérifier."
+    commentAider: "Faire recalculer le produit : $2 \\times 3 \\times 5 = 30 \\ne 60$."
+expliquer:
+  - "Présenter un arbre de facteurs : on casse le nombre en deux facteurs, puis chaque facteur non premier en deux autres, jusqu'à n'avoir plus que des nombres premiers au bout des branches."
+  - "Utiliser la division en colonne à droite d'une barre verticale : à gauche les quotients successifs, à droite les diviseurs premiers utilisés."
+  - "Comparer à la composition d'un nombre avec des « briques » : les nombres premiers sont les briques de base."
+questions:
+  - question: "Décompose 60 en produit de facteurs premiers."
+    reponseAttendue: "$2^2 \\times 3 \\times 5$."
+  - question: "Décompose 780."
+    reponseAttendue: "$2^2 \\times 3 \\times 5 \\times 13$."
+  - question: "Pourquoi $36 = 4 \\times 9$ n'est-elle pas une décomposition en facteurs premiers ?"
+    reponseAttendue: "Parce que 4 et 9 ne sont pas premiers."
+  - question: "Décompose 84."
+    reponseAttendue: "$2^2 \\times 3 \\times 7$."
+vocabulaire:
+  - terme: "facteur premier"
+    definition: "Nombre premier qui apparaît dans un produit."
+  - terme: "décomposition en facteurs premiers"
+    definition: "Écriture d'un entier comme produit de nombres premiers."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "enBref : formule tronquée (« :  = 2^2 ... ») rétablie en $780 = 2^2 \\times 3 \\times 5 \\times 13$."
+      - "Calculs recalculés : justes."
+  majLe: 2026-11-29

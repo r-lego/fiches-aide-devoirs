@@ -15,9 +15,7 @@ programme:
     - "Développer par simple et double distributivité, factoriser et réduire des expressions algébriques simples."
     - "Déterminer l'opposé d'une expression : $-(3x - 7) = -3x + 7$."
     - "Utiliser le calcul littéral pour traduire une propriété générale (la distributivité) ou pour valider ou réfuter une conjecture."
-  horsProgramme:
-    - "Les identités remarquables $(a + b)^2$ et $(a - b)^2$ ne figurent pas dans les attendus de 3e ; seule la différence de deux carrés (fiche voisine) est au programme."
-    - "Les expressions longues ou avec plusieurs variables : le programme parle de « cas très simples »."
+  horsProgramme: []
 comprendre: |
   La **distributivité** exprime qu'une multiplication « se distribue » sur une somme : $3(2x + 1) = 3 \times 2x + 3 \times 1 =
   6x + 3$. Pour un produit de deux sommes, on multiplie **chaque terme de la première parenthèse par chaque terme de la
@@ -83,5 +81,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

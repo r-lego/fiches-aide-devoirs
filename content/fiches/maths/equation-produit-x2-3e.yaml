@@ -15,8 +15,7 @@ programme:
     - "Résoudre une équation produit (facteurs du premier degré) en utilisant la propriété du produit nul."
     - "Résoudre des équations du type $x^2 = a$ sur des exemples simples, en donnant les solutions exactes avec une racine carrée."
     - "Se ramener à une équation produit par factorisation (par exemple $x^2 - 9 = 0$ avec $a^2 - b^2$)."
-  horsProgramme:
-    - "Les équations du second degré générales (avec un terme en $x$ et un terme en $x^2$) et le discriminant sont du lycée."
+  horsProgramme: []
 comprendre: |
   Si on multiplie deux nombres et que le résultat est $0$, alors l'un des deux nombres est $0$. C'est la propriété du
   **produit nul**. Pour résoudre $(2{,}5x - 7)(8x - 9{,}6) = 0$, on écrit : « un produit est nul si l'un de ses facteurs est
@@ -80,5 +79,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

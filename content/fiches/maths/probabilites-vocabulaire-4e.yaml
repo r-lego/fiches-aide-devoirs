@@ -16,9 +16,7 @@ programme:
     - "Employer à bon escient : expérience aléatoire, issue, événement, probabilité, événement certain, événement impossible, événement contraire."
     - "Lister les issues d'une expérience aléatoire, en fonction de ce que l'on observe (couleur, numéro…)."
     - "Savoir que la probabilité d'un événement est un nombre compris entre 0 et 1."
-  horsProgramme:
-    - "Les expériences à deux épreuves (arbres, tableaux à double entrée) : non demandées en 4e."
-    - "Les calculs de probabilité sont dans la fiche « Calculer des probabilités »."
+  horsProgramme: []
 comprendre: |
   Lancer un dé, tirer une boule dans une urne, faire tourner une roue : ce sont des **expériences aléatoires**. On
   connaît les résultats possibles, mais pas celui qui se produira. Chaque résultat possible est une **issue**.
@@ -80,3 +78,10 @@ vocabulaire:
   - terme: "événement contraire"
     definition: "Événement qui se réalise exactement quand l'événement de départ ne se réalise pas."
 pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

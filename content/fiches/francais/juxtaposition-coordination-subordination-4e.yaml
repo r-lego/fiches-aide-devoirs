@@ -1,0 +1,71 @@
+id: francais/juxtaposition-coordination-subordination-4e
+titre: "Juxtaposition, coordination, subordination dans la phrase complexe"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.juxtaposition-coordination-subordination
+prerequis: [francais/juxtaposition-coordination-5e, francais/relations-entre-propositions-5e]
+voirAussi: [francais/propositions-subordonnees-4e, francais/conjonctions-prepositions-4e]
+dureeLecture: 4
+enBref: >
+  Une phrase complexe contient plusieurs propositions (donc plusieurs verbes conjugués). Elles sont juxtaposées (ponctuation seule), coordonnées (par mais, ou, et, donc, or, ni, car) ou liées par subordination (une proposition subordonnée dépend d'une principale).
+programme:
+  attendus:
+    - "Repérer la phrase complexe formée de propositions sur le même plan reliées par juxtaposition ou coordination."
+    - "Repérer la phrase complexe dans laquelle une proposition subordonnée est régie par une proposition principale."
+    - "Distinguer proposition principale et proposition subordonnée."
+  horsProgramme: []
+comprendre: |
+  Une proposition s'organise autour d'un verbe conjugué. Une **phrase simple** en contient une ; une **phrase complexe** en contient plusieurs.
+  Il y a trois façons de relier des propositions.
+  **La juxtaposition** : aucune conjonction, seulement un signe de ponctuation (virgule, point-virgule, deux-points) :
+  « Il pleut, nous restons à la maison. » Les propositions sont sur le même plan.
+  **La coordination** : une conjonction de coordination (mais, ou, et, donc, or, ni, car) relie des propositions de même rang :
+  « Il pleut **mais** nous sortons. »
+  **La subordination** : une proposition (la **subordonnée**) dépend d'une autre (la **principale**), souvent par un mot subordonnant :
+  « Nous restons chez nous **parce qu'il pleut**. » La subordonnée complète la principale et ne peut pas fonctionner seule.
+  Attention : « Pierre et Marie chantent » est une phrase simple ; « et » relie ici deux groupes, non deux propositions.
+methode:
+  etapes:
+    - "Compter les verbes conjugués : un seul, la phrase est simple ; plusieurs, elle est complexe."
+    - "Délimiter chaque proposition."
+    - "Chercher ce qui les relie : ponctuation seule, conjonction de coordination, ou mot subordonnant."
+    - "Si une proposition dépend d'une autre, nommer la principale et la subordonnée."
+exemples:
+  - enonce: "Quel lien ? Il pleut, nous restons à la maison."
+    solution: "Juxtaposition : deux propositions séparées par une virgule."
+  - enonce: "Quel lien ? Il pleut mais nous sortons."
+    solution: "Coordination : « mais » relie deux propositions de même rang."
+  - enonce: "Quel lien ? Nous restons chez nous parce qu'il pleut."
+    solution: "Subordination : « parce qu'il pleut » est la subordonnée ; « Nous restons chez nous » est la principale."
+contreExemples:
+  - enonce: "« Pierre et Marie chantent » est une phrase complexe. (affirmation fausse)"
+    pourquoiFaux: "Il n'y a qu'un verbe conjugué (« chantent ») : c'est une phrase simple. « Et » relie deux groupes nominaux sujets."
+erreursFrequentes:
+  - erreur: "Croire qu'une phrase est complexe parce qu'elle est longue."
+    cause: "L'élève juge à la longueur et non au nombre de verbes conjugués."
+    commentAider: "Faire entourer les verbes conjugués : le nombre de verbes donne le nombre de propositions."
+expliquer:
+  - "Faire entourer chaque verbe conjugué d'une couleur, puis tracer des traits pour montrer les propositions."
+  - "Utiliser l'image des wagons : propositions juxtaposées ou coordonnées = wagons accrochés l'un à l'autre ; subordonnée = remorque qui ne roule pas seule."
+  - "Faire fabriquer trois phrases à partir des mêmes deux propositions : une par juxtaposition, une par coordination, une par subordination."
+questions:
+  - question: "Combien de propositions dans « Il rit et elle pleure » ?"
+    reponseAttendue: "Deux, coordonnées par « et »."
+  - question: "Dans « Je sors quand il ne pleut plus », laquelle est la principale ?"
+    reponseAttendue: "« Je sors »."
+  - question: "Que sépare la virgule dans « Il rit, elle pleure » ?"
+    reponseAttendue: "Deux propositions juxtaposées."
+vocabulaire:
+  - terme: "proposition"
+    definition: "Groupe de mots organisé autour d'un verbe conjugué."
+  - terme: "proposition principale"
+    definition: "Proposition dont dépend une proposition subordonnée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "questions : phrase « quand il pleut plus » incorrecte corrigée en « quand il ne pleut plus »."
+  majLe: 2026-11-29

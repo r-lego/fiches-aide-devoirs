@@ -1,0 +1,69 @@
+id: francais/orthographe-lexique-appris-3e
+titre: "Orthographier le lexique appris et s'appuyer sur les régularités"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.orthographe-lexique-appris
+prerequis: [francais/orthographe-lexicale-mots-frequents-6e, francais/derivation-orthographe-5e]
+voirAussi: [francais/orthographe-affixes-racines-3e, francais/lexique-dictionnaires-3e]
+dureeLecture: 4
+enBref: >
+  On retient l'orthographe des mots appris en les travaillant régulièrement (carnet de lexique, dictées), en cherchant les mots de la même famille et en s'appuyant sur les régularités.
+  Cela permet aussi d'écrire correctement des mots qu'on n'a jamais appris.
+programme:
+  attendus:
+    - "Orthographier correctement les mots appris (par exemple consignés dans un carnet de lexique)."
+    - "S'appuyer sur les régularités et sur la famille de mots pour orthographier des mots inconnus."
+  horsProgramme: []
+comprendre: |
+  Écrire correctement un mot ne se devine pas toujours : il faut le **mémoriser**. Les mots appris en classe, en lecture ou dans les autres disciplines sont réunis dans un **carnet de lexique**, que l'élève relit
+  et réutilise.
+  Pour mémoriser, plusieurs appuis. La **famille de mots** : une lettre muette se retrouve dans un mot de la famille (« froid / froideur », « long / longueur », « chant / chanter »). Les **régularités** :
+  par exemple les mots en -tion, ou les accents réguliers. Les **analogies** : un mot nouveau ressemble à un mot connu (« appartement » comme « appel »). L'**étymologie** et les affixes aident aussi.
+  Pour s'entraîner, on peut s'auto-dicter, copier en ne regardant le modèle que par morceaux, et réutiliser le mot dans une phrase ou un texte.
+methode:
+  etapes:
+    - "Regarder le mot, repérer sa partie difficile (lettre muette, doubles consonnes, accents)."
+    - "Chercher un mot de la même famille ou un mot qui lui ressemble pour justifier la difficulté."
+    - "Écrire le mot de mémoire, vérifier, corriger."
+    - "Noter le mot et son astuce dans le carnet de lexique."
+    - "Le réemployer dans une phrase et le revoir quelques jours plus tard."
+  redaction: "À l'oral : « Je sais qu'il y a un d à « froid » parce que je dis « froideur ». »"
+exemples:
+  - enonce: "Justifier la lettre finale de « froid » et de « long »."
+    solution: "On l'entend dans les mots de la famille : froideur, longueur."
+  - enonce: "Quel mot de la famille aide à écrire « chant » avec un t final ?"
+    solution: "« chanter », « chanteur » : le t se retrouve."
+  - enonce: "Écrire correctement un mot nouveau en s'appuyant sur une régularité : « une organisation »."
+    solution: "Nom en -tion, comme « révision », « formation »."
+contreExemples:
+  - enonce: "(Orthographe fausse) « un frois »"
+    pourquoiFaux: "La famille de mots (« froideur ») montre que la lettre finale est un d : « froid »."
+erreursFrequentes:
+  - erreur: "Écrire le mot comme on l'entend."
+    cause: "L'orthographe française garde des lettres qui ne s'entendent pas."
+    commentAider: "Faire chercher un mot de la même famille pour voir la lettre."
+  - erreur: "Apprendre sans réutiliser."
+    cause: "Le mot est mémorisé à court terme."
+    commentAider: "Faire écrire une phrase avec le mot dans le carnet et la relire quelques jours plus tard."
+expliquer:
+  - "Faire réaliser une auto-dictée : l'élève lit le mot, le cache, l'écrit, puis le vérifie."
+  - "Faire collecter ses propres erreurs dans un tableau (mot, erreur, astuce) : il construit un outil personnel."
+questions:
+  - question: "Pourquoi « lourd » s'écrit-il avec un d ?"
+    reponseAttendue: "Parce qu'on l'entend dans « lourdeur »."
+  - question: "À quoi sert le carnet de lexique ?"
+    reponseAttendue: "À regrouper les mots appris, leur orthographe et leur sens, pour les relire et les réemployer."
+  - question: "Comment retrouver la lettre muette d'un mot ?"
+    reponseAttendue: "En cherchant un mot de la même famille où elle s'entend."
+vocabulaire:
+  - terme: "carnet de lexique"
+    definition: "Cahier où l'élève note les mots appris, leur orthographe et leur sens."
+  - terme: "famille de mots"
+    definition: "Ensemble des mots qui partagent le même radical."
+pourAllerPlusLoin: |
+  On peut aussi classer les mots du carnet par thème ou par difficulté pour réviser plus efficacement avant une dictée.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

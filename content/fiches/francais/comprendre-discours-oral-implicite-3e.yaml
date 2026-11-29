@@ -1,0 +1,95 @@
+id: francais/comprendre-discours-oral-implicite-3e
+titre: "Comprendre un discours oral : visées, informations essentielles et implicite"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.langage-oral.identifier-visees-discours-oral
+  - college-c4-2020.francais.3e.langage-oral.distinguer-explicite-implicite-oral
+prerequis:
+  - francais/ecouter-comprendre-production-orale-5e
+  - francais/explicite-implicite-liens-reprises-6e
+voirAussi:
+  - francais/discours-argumentatif-procedes-3e
+  - francais/debat-oral-3e
+dureeLecture: 5
+enBref: >
+  Comprendre un discours oral, c'est savoir pourquoi la personne parle (informer, expliquer, convaincre,
+  faire rire…), retrouver les idées essentielles, et entendre ce qui n'est pas dit tout haut, comme
+  l'ironie. En 3e, l'élève distingue la thèse, les arguments et les exemples.
+programme:
+  attendus:
+    - "Identifier les visées d'un discours oral et hiérarchiser les informations qu'il contient."
+    - "Comprendre et expliquer l'implicite d'un discours oral."
+    - "Dans un discours argumentatif, identifier la thèse et distinguer les arguments des exemples."
+    - "À l'écoute d'une chronique radiophonique, reformuler les idées essentielles en traduisant l'implicite, notamment l'ironie."
+  horsProgramme: []
+comprendre: |
+  Un discours oral a toujours une **visée** : celui qui parle veut informer, expliquer, raconter, divertir,
+  convaincre ou persuader. Pour la trouver, on se demande : qui parle, à qui, dans quelle situation, et que
+  veut-il obtenir de moi ? Ensuite, il faut **hiérarchiser** : séparer l'idée principale (dans un discours
+  argumentatif, la **thèse**, c'est-à-dire ce que l'orateur défend), les **arguments** (les raisons qu'il avance)
+  et les **exemples** (les cas précis qui illustrent un argument). À l'oral, on ne peut pas revenir en arrière :
+  on prend des notes, on repère les mots qui organisent le propos (d'abord, mais, donc, en conclusion).
+  L'**implicite** est ce que le discours laisse comprendre sans le dire. Il se trouve dans le ton, les
+  sous-entendus, les exagérations. L'**ironie**, par exemple, consiste à dire autre chose que ce que l'on pense,
+  sur un ton qui le fait deviner, souvent pour se moquer : c'est la voix, l'insistance, le contexte qui
+  permettent de la repérer. Pour l'adulte qui aide : réécouter un court extrait et demander « que veut-il
+  vraiment dire ? » entraîne bien cette compétence.
+methode:
+  etapes:
+    - "Avant d'écouter, se demander qui parle, à qui, où et quand : cela aide à prévoir la visée."
+    - "Écouter une première fois pour la visée et l'idée générale ; noter quelques mots-clés."
+    - "Écouter une seconde fois pour hiérarchiser : thèse, arguments, exemples. Les mots de liaison aident à les repérer."
+    - "Se demander si le ton, les exagérations ou le contexte indiquent un sens caché (ironie, sous-entendu)."
+    - "Reformuler avec ses mots en deux ou trois phrases : « Il veut … ; il le montre avec … ; il laisse entendre que … »."
+  redaction: "Modèle de reformulation : « L'orateur cherche à convaincre que … Il avance deux arguments : … et … Il illustre le premier par l'exemple de … Quand il dit « … », il pense en réalité que … »."
+exemples:
+  - enonce: "Extrait inventé : « Il faut garder les téléphones dans les casiers pendant la pause. D'abord, les élèves se parlent davantage. Ainsi, dans un collège voisin, le CDI est plus fréquenté depuis qu'ils sont interdits en pause. » Quelle est la thèse ? Quel est l'argument ? Quel est l'exemple ?"
+    solution: "Thèse : il faut garder les téléphones dans les casiers pendant la pause. Argument : les élèves se parlent davantage. Exemple : le CDI d'un collège voisin est plus fréquenté."
+    commentaire: "Le mot « D'abord » annonce un argument ; « ainsi, dans un collège voisin » annonce un exemple."
+  - enonce: "À la radio, un chroniqueur dit, sur un ton exagérément enthousiaste : « Formidable ! Encore une heure de bouchons pour aller travailler : on ne s'ennuie jamais. » Que veut-il dire ?"
+    solution: "Il pense l'inverse de ce qu'il dit : les bouchons l'agacent. C'est de l'ironie, que révèlent le ton exagéré et le mot « formidable » appliqué à une situation désagréable."
+  - enonce: "Robert Badinter, discours à l'Assemblée nationale pour l'abolition de la peine de mort (septembre 1981). Quelle est la visée du discours ?"
+    solution: "Convaincre les députés qu'il faut abolir la peine de mort : c'est un discours argumentatif, la thèse est l'abolition."
+    commentaire: "Discours souvent écouté ou lu en classe ; l'enregistrement permet de travailler le ton et le rythme de l'orateur. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un exemple est un argument. »"
+    pourquoiFaux: "L'argument est la raison qu'on avance (« les élèves se parlent davantage ») ; l'exemple est un cas précis qui l'illustre (« dans tel collège… »). Un exemple seul ne prouve pas grand-chose s'il n'est pas relié à un argument."
+  - enonce: "« Quand quelqu'un dit le contraire de ce qu'il pense, il ment. »"
+    pourquoiFaux: "L'ironie n'est pas un mensonge : celui qui parle fait comprendre, par le ton ou le contexte, qu'il pense autre chose. L'auditoire est censé le deviner."
+erreursFrequentes:
+  - erreur: "Résumer le discours en retenant le premier ou le dernier point seulement."
+    cause: "À l'oral, on retient surtout ce qu'on vient d'entendre ; l'élève ne hiérarchise pas."
+    commentAider: "Faire noter trois mots-clés pendant l'écoute, puis demander lequel est l'idée principale et lesquels l'appuient."
+  - erreur: "Prendre une phrase ironique au premier degré."
+    cause: "L'élève ne perçoit pas le ton à l'écrit d'une transcription, ou ne connaît pas le contexte."
+    commentAider: "Réécouter en demandant : « Est-ce que cette personne le pense vraiment ? Qu'est-ce qui te le fait dire dans sa voix ? »"
+expliquer:
+  - "Comparer avec une publicité ou une vidéo : on se demande toujours « qu'est-ce qu'on veut me faire croire, faire acheter ou faire ressentir ? ». C'est la même question que pour la visée d'un discours."
+  - "Faire rejouer une même phrase (« Quel beau temps ! ») sous la pluie avec deux tons différents : l'élève entend que le ton change le sens."
+  - "Pour distinguer argument et exemple, poser la question « pourquoi ? » (réponse : l'argument) puis « par exemple ? » (réponse : l'exemple)."
+questions:
+  - question: "Pourquoi cette personne parle-t-elle : pour informer, expliquer, convaincre, faire rire ?"
+    reponseAttendue: "Une visée justifiée par la situation ou le ton (par exemple : convaincre, car l'orateur donne son avis et des raisons)."
+  - question: "Quelle est l'idée principale ? Quels arguments l'appuient ? Quels exemples les illustrent ?"
+    reponseAttendue: "Une thèse en une phrase, un ou deux arguments reformulés, un exemple précis relié à chacun."
+  - question: "Que veut vraiment dire le chroniqueur quand il dit « Formidable ! » ?"
+    reponseAttendue: "Le contraire de ce qu'il dit, justifié par le ton exagéré ou la situation décrite."
+  - question: "Reformule en deux phrases ce que tu as compris, avec tes mots."
+    reponseAttendue: "Une reformulation fidèle qui garde l'idée essentielle et, si besoin, traduit l'implicite."
+vocabulaire:
+  - terme: "visée"
+    definition: "But de celui qui parle : informer, expliquer, raconter, divertir, convaincre, persuader."
+  - terme: "thèse"
+    definition: "Idée que l'orateur défend."
+  - terme: "implicite"
+    definition: "Ce qui est compris sans être dit directement."
+  - terme: "ironie"
+    definition: "Manière de dire autre chose que ce qu'on pense, de façon à le faire deviner, souvent pour se moquer."
+pourAllerPlusLoin: |
+  Facultatif : comparer un discours écouté et sa version écrite pour voir ce que l'écrit ne conserve pas
+  (ton, rythme, silences).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

@@ -1,0 +1,68 @@
+id: francais/reseaux-de-mots-4e
+titre: "Mettre les mots en réseau : champ lexical, champ sémantique, famille, intensité"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.reseaux-de-mots
+prerequis: [francais/familles-de-mots-5e, francais/relations-de-sens-synonymes-antonymes-5e]
+voirAussi: [francais/enrichir-lexique-4e, francais/formation-des-mots-4e]
+dureeLecture: 4
+enBref: >
+  Les mots s'organisent en réseaux : le champ lexical regroupe des mots d'un même thème, la famille réunit des mots de même racine, le champ sémantique rassemble les sens d'un mot. On classe aussi les mots par degré d'intensité (appréhension, peur, terreur) et de généralité (animal, chien, caniche).
+programme:
+  attendus:
+    - "Regrouper des mots par champ lexical, famille de mots et champ sémantique."
+    - "Classer des mots par degré d'intensité et de généralité."
+  horsProgramme: []
+comprendre: |
+  Plusieurs façons de ranger les mots. Le **champ lexical** réunit des mots qui évoquent le même thème : « mer, vague, plage, navire, marin ». La **famille de mots**
+  regroupe ceux qui partagent un radical : « terre, terrain, atterrir, terrasse ». Le **champ sémantique** d'un mot regroupe ses différents sens : « tête » peut
+  désigner la partie du corps, l'esprit (« avoir la tête sur les épaules »), le début (« la tête du cortège »).
+  On peut aussi classer par **degré d'intensité** : « appréhension, peur, frayeur, terreur » montent en force ; le choix du mot exprime la nuance
+  voulue. Ou par **degré de généralité** : « animal » est plus général que « chien », lui-même plus général que « caniche ».
+  Ces réseaux enrichissent l'écriture : on évite les répétitions et on choisit le mot juste.
+methode:
+  etapes:
+    - "Chercher le thème commun (champ lexical) ou le radical commun (famille)."
+    - "Si un mot a plusieurs sens, lister ses emplois (champ sémantique)."
+    - "Pour classer par intensité, comparer la force des mots et les ordonner."
+    - "Pour la généralité, aller du plus large (animal) au plus précis (caniche)."
+exemples:
+  - enonce: "Quel champ lexical : voile, mât, quille, cap ?"
+    solution: "Celui de la navigation (marine)."
+  - enonce: "Famille de mots : terre, terrain, atterrir. Quel est le radical ?"
+    solution: "« Terr- »."
+  - enonce: "Classer par intensité croissante : terreur, appréhension, peur."
+    solution: "Appréhension, peur, terreur."
+  - enonce: "Classer du plus général au plus précis : chien, animal, caniche."
+    solution: "Animal, chien, caniche."
+contreExemples:
+  - enonce: "« Cheval, chevalier, chevaux » forment un champ lexical. (affirmation fausse)"
+    pourquoiFaux: "Ces mots ont un radical commun (cheval/chev-) : c'est une famille de mots, et non un champ lexical (qui est un thème)."
+erreursFrequentes:
+  - erreur: "Confondre champ lexical et famille de mots."
+    cause: "Les deux regroupent des mots, mais selon des critères différents (thème ou radical)."
+    commentAider: "Demander : « Les mots ont-ils le même radical ou le même thème ? »"
+expliquer:
+  - "Faire une carte mentale : un mot au centre, des branches pour ses synonymes, ses mots de la famille, ses degrés d'intensité."
+  - "Faire une échelle avec des étiquettes : l'élève range des mots de peur ou de joie du plus faible au plus fort."
+  - "Faire choisir le mot juste pour une phrase de récit selon l'effet voulu sur le lecteur."
+questions:
+  - question: "Qu'est-ce qu'un champ lexical ?"
+    reponseAttendue: "Un ensemble de mots qui évoquent le même thème."
+  - question: "Quel mot est le plus général : « rose » ou « fleur » ?"
+    reponseAttendue: "« Fleur »."
+  - question: "Quel mot est le plus fort : « inquiétude » ou « terreur » ?"
+    reponseAttendue: "« Terreur »."
+vocabulaire:
+  - terme: "champ lexical"
+    definition: "Ensemble de mots d'un même thème."
+  - terme: "champ sémantique"
+    definition: "Ensemble des sens d'un même mot."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

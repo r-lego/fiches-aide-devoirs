@@ -1,0 +1,80 @@
+id: maths/volume-pyramide-cone-4e
+titre: "Calculer le volume d'une pyramide et d'un cône"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.grandeurs-mesures.volume-pyramide-cone
+prerequis: [maths/volume-cube-pave-prisme-5e, maths/aire-disque-volume-cylindre-5e, maths/unites-volume-capacite-5e]
+voirAussi: [maths/patron-pyramide-cone-4e]
+dureeLecture: 4
+enBref: >
+  Le volume d'une pyramide ou d'un cône vaut le tiers de l'aire de sa base multipliée par sa hauteur. C'est le tiers du
+  volume du prisme ou du cylindre de même base et de même hauteur.
+programme:
+  attendus:
+    - "Connaître les formules du volume d'une pyramide et d'un cône et les utiliser."
+    - "Distinguer la hauteur du solide de l'arête latérale ou de la génératrice."
+  horsProgramme: []
+comprendre: |
+  Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cône de
+  révolution a pour base un disque et se termine par un sommet. Dans les deux cas, la **hauteur** est la distance du
+  sommet au plan de la base, mesurée perpendiculairement : ce n'est pas la longueur d'une arête ou d'une
+  génératrice (le côté incliné).
+  Le volume vaut un tiers du volume du solide « plein » de même base et de même hauteur : pour une pyramide,
+  $V = \frac{1}{3} \times \text{aire de la base} \times \text{hauteur}$ ; pour un cône,
+  $V = \frac{1}{3} \times \pi \times r^2 \times h$. Trois pyramides identiques remplissent exactement le prisme de même base et de
+  même hauteur : on peut le vérifier avec des solides creux et du sable.
+  Le résultat s'exprime en unité de volume (cm³, m³) : on prend les mesures dans la même unité.
+methode:
+  etapes:
+    - "Identifier le solide et repérer sa base et sa hauteur (pas l'arête inclinée)."
+    - "Calculer l'aire de la base (carré, rectangle, triangle, disque)."
+    - "Multiplier par la hauteur, puis diviser par 3."
+    - "Écrire le résultat avec l'unité de volume, valeur exacte ou arrondie selon la consigne."
+  redaction: "On écrit la formule avec les lettres, puis le remplacement par les nombres, puis le résultat : « $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm³ »."
+exemples:
+  - enonce: "Une pyramide a pour base un carré de 6 cm de côté et pour hauteur 10 cm. Calculer son volume."
+    solution: "Aire de la base : $6 \\times 6 = 36$ cm². $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm³."
+  - enonce: "Un cône a un rayon de base de 3 cm et une hauteur de 5 cm. Donner son volume exact puis arrondi au dixième."
+    solution: "$V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 5 = 15\\pi$ cm³, soit environ 47,1 cm³."
+  - enonce: "Un cône de révolution a un rayon de 4 cm et une hauteur de 9 cm. Quel est son volume, arrondi au dixième ?"
+    solution: "$V = \\frac{1}{3} \\times \\pi \\times 4^2 \\times 9 = 48\\pi$ cm³, soit environ 150,8 cm³."
+    commentaire: "Le volume du cylindre de même base et même hauteur serait $144\\pi$, trois fois plus grand."
+contreExemples:
+  - enonce: "Le volume d'une pyramide de base 36 cm² et de hauteur 10 cm est $36 \\times 10 = 360$ cm³."
+    pourquoiFaux: "C'est le volume du prisme de même base et de même hauteur. Il faut diviser par 3 : le volume de la pyramide est 120 cm³."
+  - enonce: "Pour un cône de hauteur 4 cm et de génératrice 5 cm, on utilise 5 cm dans la formule."
+    pourquoiFaux: "La génératrice est le côté incliné. La formule utilise la hauteur (4 cm), mesurée perpendiculairement au disque de base."
+erreursFrequentes:
+  - erreur: "Oublier le facteur $\\frac{1}{3}$."
+    cause: "L'élève applique la formule du prisme ou du cylindre vue en 5e."
+    commentAider: "Faire comparer : la pyramide tient trois fois dans le prisme de même base et même hauteur."
+  - erreur: "Confondre hauteur et arête latérale (ou génératrice)."
+    cause: "Sur le dessin en perspective, le côté incliné est celui que l'on voit le mieux."
+    commentAider: "Faire tracer en pointillés le segment qui descend à la verticale du sommet jusqu'à la base."
+expliquer:
+  - "Verser du sable d'une pyramide creuse dans un prisme de même base et de même hauteur : il faut remplir trois fois la pyramide. L'élève retrouve le facteur $\\frac{1}{3}$ par manipulation."
+  - "Comparer la tente de camping (pyramide) avec une boîte de même base et même hauteur : la tente contient bien moins d'air, un tiers."
+  - "Faire écrire la formule avec les mots (aire de la base, hauteur), pour éviter de confondre les lettres (r, h, V)."
+questions:
+  - question: "Par quel nombre faut-il multiplier le volume du prisme pour obtenir celui de la pyramide de même base et même hauteur ?"
+    reponseAttendue: "Par $\\frac{1}{3}$."
+  - question: "Une pyramide a une base de 12 cm² et une hauteur de 6 cm. Quel est son volume ?"
+    reponseAttendue: "$\\frac{1}{3} \\times 12 \\times 6 = 24$ cm³."
+  - question: "Quelle longueur utilise-t-on dans la formule : la hauteur ou la génératrice ?"
+    reponseAttendue: "La hauteur."
+  - question: "Un cône a un rayon de 2 cm et une hauteur de 6 cm. Quel est son volume exact ?"
+    reponseAttendue: "$\\frac{1}{3} \\times \\pi \\times 2^2 \\times 6 = 8\\pi$ cm³."
+vocabulaire:
+  - terme: "hauteur"
+    definition: "Distance entre le sommet et le plan de la base, mesurée perpendiculairement à la base."
+  - terme: "génératrice"
+    definition: "Segment qui joint le sommet d'un cône à un point du cercle de base."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item rattaché limité à pyramide et cône (extrait et attendus eduscol) : couvert dans le cœur (formules, exemples, questions). Prisme, cylindre et boule relèvent d'autres items ; calculs vérifiés."
+  majLe: 2026-11-29

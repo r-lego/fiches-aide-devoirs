@@ -15,8 +15,7 @@ programme:
     - "Résoudre des problèmes (notamment géométriques) dans lesquels intervient une racine carrée : côté d'un carré d'aire donnée, longueur d'un côté ou d'une diagonale avec le théorème de Pythagore."
     - "Donner la valeur exacte (par exemple $\\sqrt{17}$) puis une valeur approchée à la précision demandée, avec la calculatrice."
     - "Reconnaître les carrés parfaits usuels (de 1 à 144) pour donner une racine exacte sans calculatrice."
-  horsProgramme:
-    - "Les règles de calcul sur les radicaux ($\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}$, simplification de $\\sqrt{50}$ en $5\\sqrt{2}$) ne sont pas exigées dans les attendus de 3e."
+  horsProgramme: []
 comprendre: |
   Calculer le carré d'un nombre, c'est le multiplier par lui-même. La racine carrée fait le chemin inverse : $\sqrt{49} = 7$
   parce que $7^2 = 49$. Elle est toujours positive, et on ne peut la calculer que pour un nombre positif ou nul.
@@ -84,5 +83,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

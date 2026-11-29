@@ -12,7 +12,7 @@ enBref: >
   cela vaut pour les trois côtés ; dans un triangle rectangle, deux hauteurs sont les côtés de l'angle droit.
 programme:
   attendus:
-    - "Utiliser les propriétés des médiatrices, des hauteurs et des médianes (et le cercle circonscrit à 5e) dans le cas de triangles particuliers : isocèle, équilatéral, rectangle."
+    - "Utiliser les propriétés des médiatrices, des hauteurs et des médianes dans le cas de triangles particuliers : isocèle, équilatéral, rectangle."
     - "Dans un triangle isocèle, reconnaître que la médiatrice de la base, la hauteur et la médiane issues du sommet principal sont une même droite, axe de symétrie du triangle."
     - "Dans un triangle équilatéral, reconnaître les trois axes de symétrie, qui sont à la fois médiatrices, hauteurs et médianes."
     - "Dans un triangle rectangle, savoir que deux hauteurs sont les côtés de l'angle droit et se coupent au sommet de l'angle droit."
@@ -20,7 +20,7 @@ programme:
     - "Le centre du cercle circonscrit à un triangle rectangle (milieu de l'hypoténuse) est un objectif de 4e."
     - "La démonstration de ces propriétés n'est pas l'objet de la fiche : on les constate et on les utilise."
 comprendre: |
-  Dans un triangle quelconque, trois droites partent d'un sommet : la **médiatrice** d'un côté (perpendiculaire en son
+  Dans un triangle quelconque, trois droites remarquables sont à distinguer : la **médiatrice** d'un côté (perpendiculaire en son
   milieu), la **hauteur** (perpendiculaire au côté opposé, issue du sommet) et la **médiane** (sommet et milieu du côté
   opposé). Elles sont en général différentes.
   **Triangle isocèle en A** (AB = AC) : il a un axe de symétrie, qui passe par A et par le milieu I de la base [BC]. Cette
@@ -53,7 +53,7 @@ contreExemples:
   - enonce: "« Un triangle isocèle a trois axes de symétrie. » (faux)"
     pourquoiFaux: "Un triangle isocèle (non équilatéral) n'a qu'un seul axe de symétrie, celui qui passe par le sommet principal. Seul le triangle équilatéral en a trois."
 erreursFrequentes:
-  - erreur: "Dans un triangle isocèle en A, croire que la hauteur issue de B est aussi une médiane et un axe de symétrie."
+  - erreur: "Dans un triangle isocèle en A (non équilatéral), croire que la hauteur issue de B est aussi une médiane et un axe de symétrie."
     cause: "L'élève étend la propriété du sommet principal aux deux autres sommets."
     commentAider: "Faire plier le triangle : seul le pli passant par A superpose les deux moitiés. Vérifier au compas si la hauteur issue de B passe par le milieu de [AC]."
   - erreur: "Dans un triangle rectangle, chercher la hauteur issue du sommet de l'angle droit à l'intérieur du triangle et oublier que les côtés de l'angle droit sont déjà des hauteurs."
@@ -84,5 +84,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « trois droites partent d'un sommet » inexact pour la médiatrice, reformulé."
+      - "programme.attendus[0] : mention ambiguë « cercle circonscrit à 5e » retirée ; erreursFrequentes[0] : précisé « non équilatéral »."
+      - "Médiatrices, hauteurs et médianes couvertes dans le cœur pour isocèle, équilatéral, rectangle (rectangle : hauteurs et médiane ; cercle circonscrit du rectangle correctement hors programme 5e). Calculs recalculés (hauteur 5,2 ; aires 15,6 et 6/3 cm²)."
+  majLe: 2026-11-29

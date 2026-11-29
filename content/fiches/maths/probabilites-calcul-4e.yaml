@@ -15,9 +15,7 @@ programme:
   attendus:
     - "Calculer une probabilité dans un cas d'équiprobabilité (dé, urne, roue, cible par rapport aux aires), ou à partir de probabilités admises (osselets, par exemple)."
     - "Exprimer une probabilité sous forme de fraction, de nombre décimal ou de pourcentage, et passer d'une écriture à l'autre."
-  horsProgramme:
-    - "Les expériences à plusieurs épreuves et les arbres de probabilités."
-    - "La loi des grands nombres énoncée comme un théorème."
+  horsProgramme: []
 comprendre: |
   Si les issues d'une expérience sont **équiprobables** (elles ont autant de chances les unes que les autres : dé
   équilibré, boules indiscernables au toucher), la probabilité d'un événement A se calcule ainsi :
@@ -82,3 +80,10 @@ vocabulaire:
 pourAllerPlusLoin: |
   Quand on répète beaucoup une expérience, la fréquence observée d'un événement se rapproche de sa probabilité. On peut
   le vérifier avec un tableur, qui simule des lancers de dé. Ce n'est pas un attendu de la fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

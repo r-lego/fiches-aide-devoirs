@@ -1,0 +1,70 @@
+id: francais/phrase-impersonnelle-4e
+titre: "La phrase à la forme impersonnelle"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.phrase-impersonnelle
+prerequis: [francais/formes-de-phrases-exclamative-negative-5e]
+voirAussi: [francais/types-formes-phrase-4e, francais/voix-passive-4e]
+dureeLecture: 4
+enBref: >
+  Dans une phrase impersonnelle, le sujet est un « il » qui ne désigne personne ; ce qui est dit se trouve dans un complément du verbe, avec lequel le verbe ne s'accorde pas. Exemples : « Il pleut », « Il faut partir », « Il manque un bouton ».
+programme:
+  attendus:
+    - "Identifier la forme impersonnelle (verbe impersonnel ou construction impersonnelle)."
+    - "Distinguer un « il » impersonnel d'un « il » qui désigne une personne ou une chose."
+    - "Comprendre l'effet de sens : présenter un fait sans l'attribuer à un acteur."
+  horsProgramme: []
+comprendre: |
+  Dans « Paul mange une pomme », le sujet « Paul » est quelqu'un. Dans « Il pleut », le « il » ne représente rien : on ne peut pas le
+  remplacer par un nom. C'est un sujet **impersonnel**, et la phrase est à la **forme impersonnelle**.
+  Certains verbes ne s'emploient qu'ainsi (« il pleut », « il faut », « il s'agit de »). D'autres s'emploient aussi de façon
+  personnelle, mais peuvent prendre une construction impersonnelle : « Un accident est arrivé » devient « **Il** est arrivé **un accident** ».
+  Le groupe « un accident » est alors le **complément du verbe impersonnel** ; il ne commande pas l'accord : on écrit « Il manque deux boutons ».
+  Pour distinguer, on essaie de remplacer « il » par un nom : « Il produit une farine de qualité » (la minoterie la produit) est
+  personnelle ; « Il se produit un événement incroyable » est impersonnelle. Cette forme sert à présenter un fait sans insister sur
+  celui qui agit.
+methode:
+  etapes:
+    - "Repérer le « il » sujet."
+    - "Essayer de le remplacer par un nom ou un autre pronom : si c'est impossible, « il » est impersonnel."
+    - "Trouver le complément du verbe impersonnel (ce qui est réellement dit), s'il y en a un."
+    - "Vérifier que le verbe reste au singulier."
+exemples:
+  - enonce: "Phrase impersonnelle ? Il pleut depuis ce matin."
+    solution: "Oui : « il » ne représente rien et ne peut pas être remplacé."
+  - enonce: "Transformer en phrase impersonnelle : Un accident est arrivé."
+    solution: "« Il est arrivé un accident. » (« un accident » complète le verbe impersonnel)."
+  - enonce: "Quelle phrase est impersonnelle ? Il produit une farine de qualité. / Il se produit un événement incroyable."
+    solution: "La seconde. Dans la première, « il » désigne quelque chose ou quelqu'un (une minoterie, par exemple)."
+contreExemples:
+  - enonce: "Dans « Il mange une pomme », la phrase est à la forme impersonnelle. (affirmation fausse)"
+    pourquoiFaux: "« Il » désigne ici quelqu'un (Paul, mon frère…) : on peut le remplacer par un nom. Ce n'est pas un sujet impersonnel."
+erreursFrequentes:
+  - erreur: "Écrire « Il manquent deux boutons » (phrase fausse) en accordant avec le complément."
+    cause: "L'élève prend le complément pour le sujet."
+    commentAider: "Rappeler que le sujet est « il » : on écrit « Il manque deux boutons »."
+expliquer:
+  - "Proposer le jeu du remplacement : on essaie « Paul », « le chat » à la place de « il » ; si la phrase est absurde, c'est un « il » impersonnel."
+  - "Comparer deux phrases : « Le temps est beau » et « Il fait beau » : la seconde ne désigne personne qui agit."
+  - "Lire un bulletin météo ou un règlement : on y trouve beaucoup de « il » impersonnels."
+questions:
+  - question: "Dans « Il faut partir », que représente « il » ?"
+    reponseAttendue: "Rien : c'est un sujet impersonnel."
+  - question: "Comment accorder « Il (manquer) deux élèves » ?"
+    reponseAttendue: "« Il manque deux élèves » : le verbe reste au singulier."
+  - question: "Transformer en impersonnelle : Des voitures passent."
+    reponseAttendue: "« Il passe des voitures. »"
+vocabulaire:
+  - terme: "sujet impersonnel"
+    definition: "Le « il » qui ne désigne personne dans une phrase impersonnelle."
+  - terme: "complément du verbe impersonnel"
+    definition: "Groupe qui dit ce qui se passe, après le verbe ; il ne commande pas l'accord."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

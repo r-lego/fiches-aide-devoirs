@@ -1,0 +1,72 @@
+id: francais/voix-passive-3e
+titre: "La voix passive et ses effets de sens"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.voix-passive
+prerequis: [francais/formes-de-phrases-exclamative-negative-5e, francais/complements-du-verbe-6e]
+voirAussi: [francais/formation-temps-simples-composes-3e]
+dureeLecture: 5
+enBref: >
+  À la voix passive, le sujet subit l'action : le COD de la phrase active devient sujet, le verbe se forme avec l'auxiliaire être et le participe passé accordé avec le sujet,
+  et l'ancien sujet devient complément d'agent. Ce choix permet de mettre en valeur ce qui subit l'action ou de taire qui la fait.
+programme:
+  attendus:
+    - "Construire le passif à partir d'une phrase active, à différents temps, y compris aux temps composés."
+    - "Analyser ses effets de sens (mise en valeur, effacement de l'agent)."
+  horsProgramme: []
+comprendre: |
+  À la **voix active**, le sujet fait l'action : « Le jardinier a taillé les rosiers. » À la **voix passive**, le sujet subit l'action : « Les rosiers ont été taillés par le jardinier. »
+  Pour passer de l'actif au passif : le **COD** devient **sujet** (« les rosiers »), le verbe devient **être (au même temps que le verbe actif) + participe passé**, accordé avec le nouveau sujet,
+  et l'ancien sujet devient **complément d'agent**, introduit par « par » (parfois « de »). Seuls les verbes qui ont un COD peuvent se mettre au passif.
+  Au temps composé, le passif contient deux participes : « a été taillé ». Le complément d'agent est facultatif : « Les rosiers ont été taillés. » Cela permet de **cacher qui agit** ou de ne pas le dire.
+  Le passif change donc le sens du message : il met en avant ce qui subit l'action (« Une vitre a été brisée »), ou rend l'agent anonyme.
+methode:
+  etapes:
+    - "Repérer le sujet, le verbe et le COD de la phrase active."
+    - "Mettre le COD en position de sujet, au même nombre."
+    - "Former le verbe : être au temps du verbe actif + participe passé du verbe, accordé avec le nouveau sujet."
+    - "Transformer l'ancien sujet en complément d'agent (par…) ou le supprimer."
+    - "Dire quel effet produit le passif (mise en valeur du sujet, effacement de l'agent)."
+  redaction: "À l'oral : « Actif : le jardinier (sujet) a taillé (verbe) les rosiers (COD). Passif : les rosiers (sujet) ont été taillés par le jardinier (complément d'agent). »"
+exemples:
+  - enonce: "Passer au passif : « Le chat mange la souris. »"
+    solution: "« La souris est mangée par le chat. »"
+    commentaire: "Présent actif → présent de « être » + participe passé accordé."
+  - enonce: "Passer au passif : « Le jardinier a taillé les rosiers. »"
+    solution: "« Les rosiers ont été taillés par le jardinier. »"
+    commentaire: "Passé composé actif → passé composé de « être » (« ont été ») + participe passé accordé avec « les rosiers »."
+  - enonce: "Passer au passif sans complément d'agent : « On a brisé la vitre. »"
+    solution: "« La vitre a été brisée. »"
+    commentaire: "L'agent n'est pas dit : effet de sens du passif."
+contreExemples:
+  - enonce: "(Analyse fausse) « Elle est partie » est une phrase à la voix passive."
+    pourquoiFaux: "« partir » n'a pas de COD et « est partie » est un passé composé avec l'auxiliaire être : la phrase est active."
+erreursFrequentes:
+  - erreur: "Ne pas accorder le participe passé avec le nouveau sujet (« Les rosiers ont été taillé »)."
+    cause: "L'élève oublie que le sujet a changé."
+    commentAider: "Entourer le nouveau sujet et rappeler : avec être, le participe passé s'accorde avec le sujet."
+  - erreur: "Choisir le mauvais temps pour « être »."
+    cause: "L'élève ne conjugue pas « être » au même temps que le verbe actif."
+    commentAider: "Repérer le temps du verbe actif (« a taillé » : passé composé) et conjuguer « être » à ce temps (« ont été »)."
+expliquer:
+  - "Faire dessiner la scène : qui fait l'action ? Qui la subit ? À l'actif, on parle de celui qui agit ; au passif, on parle de ce qui subit."
+  - "Faire transformer plusieurs phrases au passif à des temps différents, puis comparer l'effet : par exemple, un titre de journal (« Un tableau a été volé »)."
+questions:
+  - question: "Mets au passif : « Les élèves ont rangé les livres. »"
+    reponseAttendue: "« Les livres ont été rangés par les élèves. »"
+  - question: "Pourquoi peut-on dire « Une vitre a été brisée » sans dire par qui ?"
+    reponseAttendue: "Parce que le complément d'agent est facultatif ; le passif permet de ne pas nommer l'agent."
+  - question: "Quel auxiliaire sert à former le passif ?"
+    reponseAttendue: "L'auxiliaire être, suivi du participe passé."
+vocabulaire:
+  - terme: "voix passive"
+    definition: "Construction où le sujet subit l'action, avec être + participe passé."
+  - terme: "complément d'agent"
+    definition: "Complément du verbe passif qui désigne celui qui fait l'action, introduit par « par » (parfois « de »)."
+pourAllerPlusLoin: |
+  Le passif peut s'employer avec un complément d'agent introduit par « de » (« Elle est aimée de tous »), surtout dans la langue soignée.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

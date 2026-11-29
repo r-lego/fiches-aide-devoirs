@@ -80,10 +80,14 @@ vocabulaire:
   - terme: "action accomplie"
     definition: "Action terminée, rendue par un temps composé."
 pourAllerPlusLoin: |
-  Le présent peut aussi servir à raconter une histoire passée pour la rendre plus vivante (présent de narration). Ce n'est pas à exiger en 5e.
-  Le conditionnel a lui aussi des valeurs (hypothèse, demande polie comme « je voudrais ») : elles sont étudiées en 4e.
+  Le présent peut aussi servir à raconter une histoire passée pour la rendre plus vivante (présent de narration). Non nommé dans l'extrait de 5e : à ne pas exiger sans indication de l'enseignant.
+  Le conditionnel a lui aussi des valeurs (hypothèse, demande polie comme « je voudrais ») : non nommées dans l'extrait de 5e : à aborder seulement si l'enseignant les a vues.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : pourAllerPlusLoin, « valeurs du conditionnel étudiées en 4e » était une restriction de niveau non étayée (le conditionnel figure déjà dans la morphologie 5e) ; reformulé prudemment ; idem pour le présent de narration."
+      - "Vérifié : exemples et conjugaisons justes (pleuvait, sommes sortis, tourne, prenait, avait fini) ; contre-exemples faux ; rattachement unique couvert."
+  majLe: 2026-11-29

@@ -1,0 +1,71 @@
+id: francais/morphologie-verbale-4e
+titre: "La morphologie verbale : radical, terminaison et formation des temps simples"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.morphologie-verbale
+  - college-c4-2020.francais.4e.etude-de-la-langue.formation-temps-simples
+prerequis: [francais/radical-terminaison-verbes-5e, francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/temps-composes-4e, francais/conjugaison-indicatif-4e]
+dureeLecture: 4
+enBref: >
+  Une forme verbale se décompose en radical (qui porte le sens) et terminaison (qui indique le mode, le temps et la personne). En connaissant les bases du verbe (infinitif, nous du présent, ils du présent), on construit les temps simples sans apprendre chaque forme par cœur.
+programme:
+  attendus:
+    - "Décomposer une forme verbale en radical et terminaison (marques de mode/temps et de personne)."
+    - "Former les temps simples de l'indicatif, de l'impératif présent, du subjonctif présent et du conditionnel présent à partir des bases verbales."
+  horsProgramme: []
+comprendre: |
+  Chaque forme verbale se découpe en deux : le **radical**, qui porte le sens (chant-), et la **terminaison**, qui porte les marques.
+  Dans « nous chant**ions** », la terminaison -ions contient la marque de l'imparfait (-i-) et celle de la 1re personne du pluriel (-ons).
+  On gagne du temps en partant de **bases** connues :
+  - **futur** : infinitif + -ai, -as, -a, -ons, -ez, -ont (« je finirai ») ;
+  - **conditionnel présent** : radical du futur + terminaisons de l'imparfait (« je finirais ») ;
+  - **imparfait** : radical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient (« nous finissons » donne « je finissais ») ;
+  - **subjonctif présent** : radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent (« ils finissent » donne « que je finisse »).
+  Les écarts viennent des radicaux irréguliers (aller : j'irai ; avoir : j'aurai).
+methode:
+  etapes:
+    - "Isoler le radical en enlevant la terminaison."
+    - "Reconnaître dans la terminaison la marque du temps ou du mode, puis celle de la personne."
+    - "Pour former un temps, partir de la bonne base (infinitif, nous ou ils du présent)."
+    - "Ajouter les terminaisons du temps et vérifier à l'oral."
+exemples:
+  - enonce: "Décomposer : nous chantions."
+    solution: "Radical chant- ; terminaison -ions : -i- marque de l'imparfait, -ons marque de la 1re personne du pluriel."
+  - enonce: "Former le futur de « finir » à la 1re personne."
+    solution: "Je finirai : infinitif « finir » + -ai."
+  - enonce: "Former l'imparfait de « finir » à la 1re personne."
+    solution: "Je finissais : radical de « nous finissons » (finiss-) + -ais."
+  - enonce: "Former le conditionnel présent de « aller » (je) et le subjonctif présent de « finir » (que je)."
+    solution: "J'irais (radical du futur « ir- » + -ais) ; que je finisse (radical de « ils finissent » + -e)."
+contreExemples:
+  - enonce: "Je chanterai : imparfait de chanter. (affirmation fausse)"
+    pourquoiFaux: "« Je chanterai » est le futur ; l'imparfait est « je chantais » (radical chant- + -ais)."
+erreursFrequentes:
+  - erreur: "Confondre futur (-rai) et conditionnel (-rais)."
+    cause: "Les deux formes ont le même radical ; seules les terminaisons changent."
+    commentAider: "Prononcer « je chanterai » et « je chanterais » côte à côte : le son [e] ou [ɛ] fait entendre la différence."
+expliquer:
+  - "Faire un jeu de construction : le radical est le « mot », la terminaison est une étiquette à coller ; on change l'étiquette pour changer de temps ou de personne."
+  - "Faire souligner les terminaisons en couleur dans un texte conjugué : l'élève voit les régularités."
+  - "Partir toujours de « nous » ou « ils » au présent avant de former un temps : cela évite beaucoup d'erreurs de radical."
+questions:
+  - question: "Quel est le radical de « vous finissez » ?"
+    reponseAttendue: "Finiss-."
+  - question: "Comment former le futur de « aimer » ?"
+    reponseAttendue: "J'aimerai : infinitif + -ai."
+  - question: "Quelle base sert à former le subjonctif présent ?"
+    reponseAttendue: "Le radical de « ils » au présent."
+vocabulaire:
+  - terme: "radical"
+    definition: "Partie du verbe qui porte le sens et qui varie peu."
+  - terme: "terminaison"
+    definition: "Partie finale du verbe qui indique le mode, le temps et la personne."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

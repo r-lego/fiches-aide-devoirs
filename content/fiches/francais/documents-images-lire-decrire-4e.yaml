@@ -1,0 +1,88 @@
+id: francais/documents-images-lire-decrire-4e
+titre: "Lire des documents non littéraires et décrire une image fixe ou mobile"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.documents-non-litteraires
+  - college-c4-2020.francais.4e.lecture.analyse-image
+prerequis:
+  - francais/lire-documents-images-6e
+voirAussi:
+  - francais/culture-litteraire-informer-s-informer-deformer-4e
+dureeLecture: 5
+enBref: >
+  Journaux, revues, encyclopédies, schémas, tableaux, photographies, films : chaque document a ses
+  caractéristiques. L'élève apprend à nommer les différents documents d'un même support, à comprendre comment ils se complètent,
+  et à décrire une image avec un vocabulaire précis (cadrage, plans, couleurs, point de vue).
+programme:
+  attendus:
+    - "Identifier et nommer, sur un même support, des documents de genres différents (article, illustration, schéma, photographie…) et comprendre leur mise en relation (illustration, ajout d'information)."
+    - "Mettre l'accent sur la cohérence textuelle et sur la mise en relation de différents documents."
+    - "Décrire une image fixe ou mobile avec un vocabulaire adapté (formes, couleurs, contrastes, plans, cadrage, point de vue) et comprendre qu'elle est une figuration du monde."
+  horsProgramme:
+    - "Analyse approfondie de l'histoire du cinéma ou de la photographie : on décrit et on compare."
+comprendre: |
+  Une page de journal ou d'encyclopédie est un **document composite** : elle mêle des titres, des articles, des
+  photographies, des schémas, des légendes. Chaque élément a sa **fonction** : le titre accroche, l'article informe, le schéma explique,
+  la photographie illustre ou témoigne, la légende précise. Lire, c'est repérer chaque élément et comprendre **comment ils
+  se complètent** (l'image illustre le texte, ou ajoute une information).
+  Une **image** (peinture, photographie, plan de film) ne montre pas le monde « tel quel » : c'est une **figuration**, un choix de celui qui la fait.
+  Pour la décrire, on utilise un vocabulaire précis : les **formes** et les **couleurs**, les **contrastes** (clair/sombre), le
+  **cadrage** (ce qu'on voit et ce qui est hors cadre), les **plans** (plan d'ensemble pour le décor, plan rapproché ou gros plan pour un visage) et le
+  **point de vue** (vu d'en haut, d'en bas, de face). Pour une image mobile, on observe aussi le montage et le son.
+  Pour l'adulte : décrire d'abord (ce qu'on voit), interpréter ensuite (ce que cela fait ressentir ou penser).
+methode:
+  etapes:
+    - "Identifier le support (journal, revue, site, encyclopédie) et son but : informer, expliquer, convaincre."
+    - "Repérer chaque élément : titre, article, schéma, photographie, légende."
+    - "Relier les éléments : que montre l'image par rapport au texte ? Ajoute-t-elle une information ?"
+    - "Décrire une image : formes, couleurs, contrastes, plan, cadrage, point de vue."
+    - "Interpréter : quel effet l'auteur recherche-t-il ?"
+  redaction: "Modèle : « Cette photographie en plan rapproché montre … Les couleurs sombres créent une impression de … Elle illustre l'article en … »"
+exemples:
+  - enonce: "Une page de revue comporte un titre, un texte, une photographie avec légende et un schéma. Quel est le rôle de chaque élément ?"
+    solution: "Le titre annonce le sujet ; le texte informe ; la photographie illustre et la légende précise ce qu'on voit ; le schéma explique un mécanisme que le texte décrit."
+    commentaire: "On vérifie que chaque élément apporte quelque chose : illustration ou information en plus."
+  - enonce: "Décrire une photographie d'un enfant vu en gros plan, de face, avec un fond flou."
+    solution: "Gros plan : le visage occupe presque tout le cadre ; le fond flou isole l'enfant. Le point de vue de face crée de la proximité avec le spectateur."
+    commentaire: "Un vocabulaire précis (plan, fond flou, point de vue) évite le vague « on voit un enfant »."
+  - enonce: "Comparer deux journaux télévisés sur le même événement : l'un montre longuement les images, l'autre commente surtout."
+    solution: "Le premier donne plus de place à l'image, qui fait ressentir l'événement ; le second privilégie le discours, qui l'explique. On regarde la place des images au regard du discours."
+    commentaire: "Un même fait peut être présenté différemment selon le choix des images et des mots."
+contreExemples:
+  - enonce: "« Une photographie de presse montre toujours exactement la réalité, sans aucun choix. »"
+    pourquoiFaux: "Le photographe choisit le cadrage, le moment et le point de vue ; la légende oriente aussi la lecture. Une image est une figuration du monde, pas un simple reflet."
+erreursFrequentes:
+  - erreur: "Lire seulement le texte et ignorer les images, schémas et légendes."
+    cause: "L'élève pense que l'information importante est seulement dans le texte."
+    commentAider: "Demander : « Qu'apprend-on en plus avec le schéma ou la photo ? » et lui faire repérer la légende."
+  - erreur: "Décrire une image de manière vague (« c'est beau », « il y a des gens »)."
+    cause: "L'élève ne dispose pas du vocabulaire (plan, cadrage, contraste)."
+    commentAider: "Fournir une liste de mots utiles et décrire une image ensemble, en partant du premier plan jusqu'à l'arrière-plan."
+expliquer:
+  - "Comparer le cadrage à un viseur d'appareil photo : en reculant ou en s'approchant, on ne montre pas la même chose."
+  - "Cacher la légende d'une photo, demander de deviner ce qu'elle dit, puis la lire pour comparer."
+  - "Faire dessiner une même scène vue d'en haut, de face, puis d'en bas, pour sentir l'effet du point de vue."
+questions:
+  - question: "Quels documents trouves-tu sur cette page ? À quoi sert chacun ?"
+    reponseAttendue: "Titre, article, photographie, schéma, légende, avec leur fonction (annoncer, informer, illustrer, expliquer)."
+  - question: "Que montre l'image qui n'est pas dans le texte ?"
+    reponseAttendue: "Une information complémentaire (lieu, détail, ambiance) ou une illustration du texte."
+  - question: "Quel plan est utilisé ? Qu'est-ce que cela change ?"
+    reponseAttendue: "Plan d'ensemble (décor), plan rapproché ou gros plan (visage, émotion), avec l'effet produit."
+  - question: "Quelles couleurs dominent, et quelle impression donnent-elles ?"
+    reponseAttendue: "Une description des couleurs et de leur effet (couleurs chaudes ou froides, contraste clair/sombre)."
+vocabulaire:
+  - terme: "document composite"
+    definition: "Document qui réunit plusieurs éléments (textes, images, schémas)."
+  - terme: "cadrage"
+    definition: "Choix de ce qui est montré dans l'image et de ce qui reste hors cadre."
+  - terme: "plan"
+    definition: "Distance à laquelle on voit le sujet (d'ensemble, rapproché, gros plan)."
+  - terme: "point de vue"
+    definition: "Position d'où l'on regarde la scène (de face, en plongée, en contre-plongée)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

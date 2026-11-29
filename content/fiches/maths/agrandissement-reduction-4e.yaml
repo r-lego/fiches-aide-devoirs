@@ -1,0 +1,81 @@
+id: maths/agrandissement-reduction-4e
+titre: "Agrandissement et réduction : longueurs, aires et volumes"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.grandeurs-mesures.agrandissement-reduction-calculs
+  - college-c4-2020.maths.4e.donnees-fonctions.proportionnalite-geometrie
+prerequis: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e, maths/volume-cube-pave-prisme-5e]
+voirAussi: [maths/thales-4e]
+dureeLecture: 5
+enBref: >
+  Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les
+  volumes par k³. Les angles ne changent pas. Les longueurs de la figure et de son agrandissement sont proportionnelles.
+programme:
+  attendus:
+    - "Utiliser un rapport d'agrandissement ou de réduction pour calculer des longueurs, des aires, des volumes."
+    - "Résoudre des problèmes de proportionnalité en géométrie : calculer une longueur manquante dans un agrandissement ou une réduction."
+  horsProgramme: []
+comprendre: |
+  Agrandir ou réduire une figure, c'est la transformer en gardant sa forme : les angles ne changent pas et toutes les
+  longueurs sont multipliées par le même nombre $k$, le **rapport**. Si $k > 1$, c'est un agrandissement ; si $k < 1$,
+  une réduction. Les longueurs de la figure d'origine et celles de la nouvelle figure sont donc proportionnelles, et $k$ est
+  le coefficient de proportionnalité.
+  Pour les aires, comme on multiplie deux longueurs, l'aire est multipliée par $k \times k = k^2$. Pour les volumes, qui
+  mettent en jeu trois longueurs, le volume est multiplié par $k^3$. Si l'on double toutes les dimensions d'un pavé,
+  son aire de face est multipliée par 4 et son volume par 8.
+  On retrouve le rapport en divisant une longueur de la nouvelle figure par la longueur correspondante de la figure
+  d'origine. L'échelle d'une maquette ou d'un plan est un rapport de réduction.
+methode:
+  etapes:
+    - "Repérer deux longueurs correspondantes (une dans chaque figure) et calculer le rapport $k$ = nouvelle longueur ÷ ancienne longueur (si $k$ n'est pas donné)."
+    - "Pour une longueur : multiplier par $k$ ; pour une aire : multiplier par $k^2$ ; pour un volume : multiplier par $k^3$."
+    - "Pour retrouver l'ancienne valeur, diviser par $k$, $k^2$ ou $k^3$."
+    - "Vérifier la cohérence : un agrandissement donne des valeurs plus grandes, une réduction des valeurs plus petites."
+    - "Conclure avec l'unité (cm, cm², cm³)."
+  redaction: "On écrit : « Le rapport de l'agrandissement est $k = 3$, donc l'aire est multipliée par $3^2 = 9$. »"
+exemples:
+  - enonce: "Un triangle de côtés 3 cm, 4 cm, 5 cm est agrandi avec un rapport $k = 3$. Donner les côtés du nouveau triangle."
+    solution: "$3 \\times 3 = 9$ cm ; $4 \\times 3 = 12$ cm ; $5 \\times 3 = 15$ cm."
+  - enonce: "Un rectangle d'aire 40 cm² est réduit avec un rapport de 0,5. Quelle est l'aire du rectangle obtenu ?"
+    solution: "L'aire est multipliée par $0{,}5^2 = 0{,}25$ : $40 \\times 0{,}25 = 10$ cm²."
+  - enonce: "Un pavé droit de dimensions 12 cm, 6 cm, 4 cm (volume 288 cm³) est réduit au tiers. Donner les nouvelles dimensions et le nouveau volume."
+    solution: "Dimensions : 4 cm, 2 cm et $\\frac{4}{3}$ cm. Volume : $288 \\times \\left(\\frac{1}{3}\\right)^3 = \\frac{288}{27} = \\frac{32}{3} \\approx 10{,}7$ cm³."
+    commentaire: "On peut aussi multiplier les dimensions : $4 \\times 2 \\times \\frac{4}{3} = \\frac{32}{3}$."
+  - enonce: "Un réservoir a un volume de 8 m³. Sa maquette est à l'échelle 1/10. Quel est le volume de la maquette, en litres ?"
+    solution: "Rapport $k = \\frac{1}{10}$, donc volume multiplié par $\\frac{1}{1\\,000}$ : $8 \\div 1\\,000 = 0{,}008$ m³, soit 8 L."
+contreExemples:
+  - enonce: "On agrandit une figure avec un rapport 2 : son aire est multipliée par 2."
+    pourquoiFaux: "L'aire est multipliée par $2^2 = 4$ : un carré de côté 1 (aire 1) devient un carré de côté 2 (aire 4)."
+  - enonce: "On agrandit un triangle avec un rapport 2 : ses angles sont doublés."
+    pourquoiFaux: "Un agrandissement conserve les angles. Un triangle de 60 degrés reste de 60 degrés."
+erreursFrequentes:
+  - erreur: "Multiplier l'aire ou le volume par $k$ au lieu de $k^2$ ou $k^3$."
+    cause: "L'élève applique le rapport qu'il connaît (celui des longueurs) à toutes les grandeurs."
+    commentAider: "Dessiner un carré 1 × 1, puis 2 × 2, et faire compter les petits carrés : on en trouve 4."
+  - erreur: "Calculer $k$ à l'envers (ancienne longueur ÷ nouvelle)."
+    cause: "L'élève ne sait pas lequel des deux est « le plus grand »."
+    commentAider: "Prévoir : si la figure est agrandie, $k$ doit être supérieur à 1."
+expliquer:
+  - "Utiliser des cubes assemblés : un cube d'arête 1 cm, puis un cube d'arête 2 cm fait de 8 petits cubes. Le volume est multiplié par 8, c'est-à-dire $2^3$."
+  - "Comparer avec une photocopie à 200 % : les longueurs sont doublées, mais il faut 4 fois plus d'encre pour remplir une surface."
+  - "Utiliser un plan et mesurer plusieurs longueurs : le rapport entre une longueur sur le plan et la longueur réelle est toujours le même."
+questions:
+  - question: "Un rapport de réduction est 0,5. Par quel nombre l'aire est-elle multipliée ?"
+    reponseAttendue: "Par $0{,}5^2 = 0{,}25$."
+  - question: "Un segment de 6 cm devient un segment de 9 cm. Quel est le rapport ?"
+    reponseAttendue: "$9 \\div 6 = 1{,}5$ : c'est un agrandissement."
+  - question: "On triple les dimensions d'un cube. Par combien est multiplié son volume ?"
+    reponseAttendue: "Par $3^3 = 27$."
+  - question: "Un agrandissement de rapport 2 change-t-il les angles ?"
+    reponseAttendue: "Non, les angles sont conservés."
+vocabulaire:
+  - terme: "rapport d'agrandissement ou de réduction"
+    definition: "Nombre par lequel on multiplie toutes les longueurs : supérieur à 1 pour agrandir, inférieur à 1 pour réduire."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

@@ -15,9 +15,7 @@ programme:
     - "Calculer la médiane d'une série d'effectif total inférieur ou égal à 30, effectif pair ou impair, donnée en données brutes, en tableau ou en diagramme en bâtons."
     - "Interpréter la médiane : au moins la moitié des valeurs sont inférieures ou égales, et au moins la moitié supérieures ou égales."
     - "Distinguer la médiane et la moyenne (indicateurs de position, rappel de la moyenne vue en 5e)."
-  horsProgramme:
-    - "Les quartiles et l'étendue ne sont pas l'objet de cet item."
-    - "Les séries à effectif total grand ou regroupées en classes."
+  horsProgramme: []
 comprendre: |
   La **médiane** est une valeur « du milieu » : si on range toutes les valeurs de la plus petite à la plus grande, la
   médiane coupe la liste en deux groupes de même taille. C'est un indicateur de position, comme la moyenne, mais ils ne
@@ -45,7 +43,7 @@ exemples:
     commentaire: "Effectif pair : la médiane peut ne pas être une valeur de la série."
   - enonce: "Notes d'un devoir : 8 (2 élèves), 10 (3 élèves), 12 (4 élèves), 15 (1 élève). Calculer la médiane."
     solution: "L'effectif total est 10. La liste rangée est : 8 ; 8 ; 10 ; 10 ; 10 ; 12 ; 12 ; 12 ; 12 ; 15. Les valeurs du milieu (5e et 6e) sont 10 et 12 : médiane $= \\frac{10+12}{2} = 11$. Interprétation : au moins 5 élèves sur 10 ont 11 ou moins, et au moins 5 ont 11 ou plus."
-    commentaire: "Pour un tableau, on peut cumuler les effectifs : 2, 5, 9, 10. La 5e valeur est la dernière des 10, la 6e est la première des 12."
+    commentaire: "Pour un tableau, on peut cumuler les effectifs : 2, 5, 9, 10. La 5e valeur est la dernière des 10, la 6e est la première des 12. Un diagramme en bâtons se lit de la même façon : la hauteur de chaque bâton donne l'effectif de la valeur."
   - enonce: "Série : 1 ; 2 ; 3 ; 4 ; 50. Comparer la moyenne et la médiane."
     solution: "Moyenne : $\\frac{1+2+3+4+50}{5} = \\frac{60}{5} = 12$. Médiane : 3. La valeur 50 tire la moyenne vers le haut mais pas la médiane."
     commentaire: "La médiane décrit mieux la situation « typique » quand il y a une valeur très éloignée."
@@ -75,6 +73,8 @@ questions:
     reponseAttendue: "Rangées : 3 ; 4 ; 5 ; 7 ; 9. La médiane est 5."
   - question: "Quelle est la médiane de 2 ; 6 ; 4 ; 8 ?"
     reponseAttendue: "Rangées : 2 ; 4 ; 6 ; 8. La médiane est $\\frac{4+6}{2} = 5$."
+  - question: "Quelle est la moyenne de 3 ; 7 ; 4 ; 9 ; 5, et est-elle égale à la médiane ?"
+    reponseAttendue: "Moyenne : $\\frac{3+7+4+9+5}{5} = \\frac{28}{5} = 5{,}6$. La médiane vaut 5 : les deux indicateurs sont proches ici mais ne sont pas égaux."
   - question: "La médiane d'une série de notes vaut 11. Que peut-on en conclure ?"
     reponseAttendue: "Au moins la moitié des élèves ont 11 ou moins, et au moins la moitié ont 11 ou plus."
 vocabulaire:
@@ -85,3 +85,11 @@ vocabulaire:
 pourAllerPlusLoin: |
   Pour une série plus grande ou groupée en classes, on utilise les quartiles et on place la médiane sur un graphique.
   Ces notions ne sont pas demandées en 4e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Intitulé officiel couvrant aussi la moyenne : ajout d'une question moyenne/médiane (série 3 ; 7 ; 4 ; 9 ; 5) et d'une mention du diagramme en bâtons (attendu eduscol) dans l'exemple 3."
+  majLe: 2026-11-29

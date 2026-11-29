@@ -1,0 +1,86 @@
+id: maths/variable-informatique-3e
+titre: "La variable informatique dans un programme"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.algorithmique-programmation.variable-informatique
+prerequis: [maths/scripts-boucles-conditions-3e, maths/programme-sequence-entrees-sorties-5e, maths/fonction-vocabulaire-notations-3e]
+voirAussi: [maths/blocs-personnalises-3e]
+dureeLecture: 4
+enBref: >
+  Une variable informatique est une « boîte » qui porte un nom et contient une valeur, que le programme peut
+  lire, remplacer ou modifier. On l'utilise pour mémoriser un score, une longueur de côté ou un nombre saisi
+  par l'utilisateur, et pour que le programme s'adapte sans le réécrire.
+programme:
+  attendus:
+    - "Intégrer une variable dans un programme de déplacement, de construction géométrique ou de calcul."
+    - "Créer une variable, lui donner une valeur, la modifier et l'utiliser dans une instruction."
+    - "Faire saisir une valeur par l'utilisateur (par exemple la longueur d'un côté) et la mémoriser dans une variable."
+  horsProgramme: []
+comprendre: |
+  Une **variable** en programmation est une boîte étiquetée : le nom sur l'étiquette (par exemple `score` ou `côté`), la valeur dans la boîte. Trois opérations de base :
+  - **donner une valeur** (« mettre côté à 100 ») : on écrase l'ancienne valeur ;
+  - **modifier** (« ajouter 1 à score ») : la nouvelle valeur dépend de l'ancienne ;
+  - **utiliser** la variable dans une instruction (« avancer de côté »).
+  Une variable garde sa valeur tant qu'on ne la change pas, même si on a utilisé la valeur dans un calcul. Si `a` vaut 3 et qu'on donne à `b` la valeur $a + 1$,
+  `b` vaut 4 ; si on change ensuite `a` en 10, `b` reste à 4 (elle ne se met pas à jour toute seule, contrairement à une formule de tableur).
+  Les variables rendent les programmes **souples** : pour un carré, on écrit « répéter 4 fois : avancer de `côté`, tourner de 90° » ; en changeant la valeur de `côté`,
+  on change la taille sans réécrire le script. On peut aussi demander une valeur à l'utilisateur (« demander… et attendre »), la réponse arrive alors dans une variable.
+  En construction géométrique, une variable qui augmente à chaque tour de boucle permet de tracer une spirale ; dans un jeu, une variable compte les points.
+methode:
+  etapes:
+    - "Repérer ce qui change dans le programme (taille, score, nombre saisi) : cela devient une variable avec un nom parlant."
+    - "Créer la variable et lui donner une valeur de départ (initialiser) avant de l'utiliser."
+    - "Utiliser la variable dans les instructions à la place d'un nombre fixe (par exemple « avancer de côté »)."
+    - "Modifier la variable si nécessaire (ajouter, soustraire, multiplier) au bon endroit, souvent dans la boucle."
+    - "Exécuter à la main en suivant la valeur de la variable à chaque étape (tableau de suivi), puis tester."
+  redaction: null
+exemples:
+  - enonce: "Écrire un script qui trace un carré dont la taille est donnée par l'utilisateur."
+    solution: "Demander « Quelle est la longueur du côté ? » et attendre ; mettre `côté` à la réponse ; répéter 4 fois : avancer de `côté`, tourner de 90 degrés."
+    commentaire: "Le carré change de taille sans changer le script."
+  - enonce: "Programme de calcul : demander un nombre, mettre `résultat` à (réponse $\\times 3 + 2$), dire `résultat`. Que dit le lutin si l'utilisateur donne 4 ?"
+    solution: "$4 \\times 3 + 2 = 14$ : le lutin dit 14."
+  - enonce: "Un compteur : mettre `score` à 0, puis chaque fois qu'on clique sur le lutin, ajouter 1 à `score`. Que vaut `score` après 5 clics ?"
+    solution: "$0 + 5 \\times 1 = 5$."
+  - enonce: "Script : mettre `c` à 10 ; répéter 5 fois : avancer de `c`, tourner de 90 degrés, ajouter 10 à `c`. Quelle distance totale parcourt le lutin ?"
+    solution: "Valeurs de `c` utilisées : 10, 20, 30, 40, 50. Distance totale : $10 + 20 + 30 + 40 + 50 = 150$ pixels."
+    commentaire: "Le lutin trace une spirale carrée, car chaque côté est plus long que le précédent."
+contreExemples:
+  - enonce: "`côté` vaut 3. « Ajouter 5 à `côté` » donne le même résultat que « mettre `côté` à 5 »."
+    pourquoiFaux: "Ajouter 5 à `côté` donne $3 + 5 = 8$ ; mettre `côté` à 5 donne 5. « Ajouter » modifie la valeur à partir de l'ancienne, « mettre à » la remplace."
+  - enonce: "On met `a` à 3, puis `b` à $a + 1$ (donc 4), puis `a` à 10. « Maintenant `b` vaut 11. »"
+    pourquoiFaux: "Une variable garde sa valeur tant qu'on ne la change pas : `b` a mémorisé 4 et reste à 4 ; elle ne suit pas les changements de `a`."
+erreursFrequentes:
+  - erreur: "Utiliser une variable sans lui avoir donné de valeur au départ (ou oublier de la remettre à 0 en début de programme)."
+    cause: "L'élève suppose que la variable « vaut 0 » ou garde l'ancienne valeur d'une exécution précédente."
+    commentAider: "Prendre l'habitude d'initialiser toutes les variables sous le bloc de départ du programme."
+  - erreur: "Confondre le nom de la variable et sa valeur."
+    cause: "L'élève lit « côté » comme un mot et non comme « la valeur contenue dans la boîte `côté` »."
+    commentAider: "Faire dessiner la boîte avec son étiquette ; le nom est sur la boîte, la valeur à l'intérieur."
+expliquer:
+  - "Utiliser une boîte étiquetée : dans la boîte « score » on met un papier avec un nombre. Pour ajouter 1, on lit le papier, on le remplace par un nombre plus grand de 1."
+  - "Faire un tableau de suivi sur papier : une colonne par variable, une ligne par tour de boucle. On y note la valeur après chaque instruction."
+  - "Montrer qu'avec une variable pour la taille, on peut dessiner trois carrés de tailles différentes avec un seul script."
+questions:
+  - question: "Qu'est-ce qu'une variable informatique ?"
+    reponseAttendue: "Une boîte qui porte un nom et contient une valeur que le programme peut lire ou modifier."
+  - question: "Que fait « ajouter 1 à score » ?"
+    reponseAttendue: "Il augmente la valeur actuelle de `score` de 1."
+  - question: "`n` vaut 7. On exécute « mettre `n` à `n` $\\times 2$ ». Que vaut `n` ?"
+    reponseAttendue: "14."
+  - question: "Pourquoi utiliser une variable pour la longueur d'un côté plutôt qu'un nombre fixe ?"
+    reponseAttendue: "Pour changer la taille de la figure en modifiant une seule valeur, sans réécrire le script."
+vocabulaire:
+  - terme: "variable (informatique)"
+    definition: "Espace de mémoire portant un nom et contenant une valeur qu'on peut lire ou modifier."
+  - terme: "initialiser"
+    definition: "Donner à une variable sa valeur de départ avant de l'utiliser."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

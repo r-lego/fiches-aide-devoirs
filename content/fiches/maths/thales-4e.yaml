@@ -1,0 +1,81 @@
+id: maths/thales-4e
+titre: "Le théorème de Thalès et sa réciproque (triangles emboîtés)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.thales
+  - college-c4-2020.maths.4e.donnees-fonctions.proportionnalite-geometrie
+prerequis: [maths/proportionnalite-coefficient-procedures-5e, maths/quatrieme-proportionnelle-4e, maths/agrandissement-reduction-4e]
+voirAussi: [maths/pythagore, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Dans un triangle ABC, si une droite parallèle à (BC) coupe [AB] en M et [AC] en N, alors les côtés du petit triangle AMN
+  sont proportionnels à ceux de ABC : AM/AB = AN/AC = MN/BC. La réciproque permet de prouver que deux droites sont parallèles.
+programme:
+  attendus:
+    - "Utiliser le théorème de Thalès dans la configuration des triangles emboîtés pour calculer une longueur."
+    - "Utiliser la réciproque pour justifier que deux droites sont parallèles, ou ne le sont pas."
+    - "Rédiger la démonstration en citant le théorème et ses conditions."
+  horsProgramme:
+    - "La configuration dite « du papillon » (triangles opposés par le sommet) : en 4e, les attendus portent sur les triangles emboîtés."
+comprendre: |
+  Dans un triangle ABC, on place un point M sur le côté [AB] et un point N sur le côté [AC] de sorte que la droite (MN) soit
+  parallèle à (BC). Les triangles AMN et ABC sont « emboîtés » : le petit est une réduction du grand, donc leurs côtés sont
+  proportionnels. C'est le **théorème de Thalès** :
+  $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}.$$
+  On peut le voir comme un tableau de proportionnalité entre les côtés du petit triangle et ceux du grand. Il permet de calculer une
+  longueur manquante quand on connaît les autres.
+  La **réciproque** va dans l'autre sens : si les points A, M, B sont alignés dans le même ordre que A, N, C et si
+  $\frac{AM}{AB} = \frac{AN}{AC}$, alors les droites (MN) et (BC) sont parallèles. On calcule les deux quotients séparément : s'ils
+  sont différents, les droites ne sont pas parallèles.
+methode:
+  etapes:
+    - "Repérer le triangle ABC, les points M et N sur deux côtés, et vérifier que (MN) et (BC) sont parallèles (pour le théorème)."
+    - "Écrire l'égalité des trois rapports avec les points dans le bon ordre : le sommet commun A, le petit côté au numérateur, le grand côté au dénominateur."
+    - "Remplacer par les longueurs connues et résoudre pour trouver la longueur manquante (produit en croix ou coefficient)."
+    - "Pour la réciproque : calculer séparément $\\frac{AM}{AB}$ et $\\frac{AN}{AC}$, les comparer, vérifier l'alignement dans le même ordre."
+    - "Conclure par une phrase."
+  redaction: "« Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). D'après le théorème de Thalès : $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$. »"
+exemples:
+  - enonce: "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). On a AB = 6 cm, AM = 2 cm, AC = 9 cm. Calculer AN."
+    solution: "D'après le théorème de Thalès, $\\frac{AM}{AB} = \\frac{AN}{AC}$, soit $\\frac{2}{6} = \\frac{AN}{9}$. Donc $AN = \\frac{2 \\times 9}{6} = 3$ cm."
+  - enonce: "Même configuration : AB = 5 cm, AM = 2 cm, BC = 10 cm. Calculer MN."
+    solution: "$\\frac{AM}{AB} = \\frac{MN}{BC}$, soit $\\frac{2}{5} = \\frac{MN}{10}$. Donc $MN = \\frac{2 \\times 10}{5} = 4$ cm."
+  - enonce: "Dans le triangle ABC, M est sur [AB], N est sur [AC], avec AM = 2,4 cm, AB = 4 cm, AN = 3 cm et AC = 5 cm. Les droites (MN) et (BC) sont-elles parallèles ?"
+    solution: "$\\frac{AM}{AB} = \\frac{2{,}4}{4} = 0{,}6$ et $\\frac{AN}{AC} = \\frac{3}{5} = 0{,}6$. Les rapports sont égaux, et les points A, M, B d'une part, A, N, C d'autre part, sont alignés dans le même ordre. D'après la réciproque du théorème de Thalès, (MN) // (BC)."
+contreExemples:
+  - enonce: "Avec AM = 2, AB = 5, AN = 3 et AC = 8, les droites (MN) et (BC) sont parallèles."
+    pourquoiFaux: "$\\frac{2}{5} = 0{,}4$ et $\\frac{3}{8} = 0{,}375$ : les rapports sont différents, donc (MN) et (BC) ne sont pas parallèles."
+  - enonce: "On a $\\frac{AM}{AB} = \\frac{MN}{AC}$."
+    pourquoiFaux: "Les rapports doivent mettre en correspondance les côtés de même position : MN correspond à BC, pas à AC. On a $\\frac{AM}{AB} = \\frac{MN}{BC}$."
+erreursFrequentes:
+  - erreur: "Appliquer Thalès sans que les droites soient parallèles."
+    cause: "L'élève voit deux triangles et écrit des rapports sans condition."
+    commentAider: "Demander à chaque fois : « Quelle phrase de l'énoncé dit que les droites sont parallèles ? »"
+  - erreur: "Mélanger numérateur et dénominateur (petit sur grand d'un côté, grand sur petit de l'autre)."
+    cause: "L'élève n'organise pas les longueurs."
+    commentAider: "Faire un tableau : une ligne pour le petit triangle (AM, AN, MN), une ligne pour le grand (AB, AC, BC)."
+expliquer:
+  - "Dessiner un triangle sur un quadrillage et tracer une parallèle à un côté : le petit triangle est une réduction du grand, comme sur une photocopie réduite."
+  - "Utiliser l'ombre : un bâton et un arbre au soleil forment deux triangles emboîtés, ce qui permet de calculer la hauteur de l'arbre."
+  - "Demander à l'élève de remplir un tableau de proportionnalité à deux lignes avec les longueurs du petit et du grand triangle."
+questions:
+  - question: "Quelle condition faut-il pour utiliser le théorème de Thalès ?"
+    reponseAttendue: "Les droites (MN) et (BC) sont parallèles."
+  - question: "Écris l'égalité des trois rapports du théorème de Thalès."
+    reponseAttendue: "$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$."
+  - question: "À quoi sert la réciproque de Thalès ?"
+    reponseAttendue: "À démontrer que deux droites sont parallèles."
+  - question: "Si les deux rapports ne sont pas égaux, que peut-on dire ?"
+    reponseAttendue: "Les droites ne sont pas parallèles."
+vocabulaire:
+  - terme: "triangles emboîtés"
+    definition: "Deux triangles qui ont un sommet commun et dont l'un est contenu dans l'autre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Attendus 4e limités aux triangles emboîtés : configuration du papillon ajoutée dans horsProgramme."
+  majLe: 2026-11-29

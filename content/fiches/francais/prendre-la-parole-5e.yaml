@@ -49,7 +49,7 @@ exemples:
     commentaire: "On reprend l'idée de l'autre (c'est prendre en compte son point de vue), on donne son avis avec un argument et un exemple, sans attaquer la personne."
 contreExemples:
   - enonce: "« Pour bien parler, il faut apprendre son texte par cœur et le réciter. »"
-    pourquoiFaux: "Un texte récité manque souvent de naturel et fait peur à l'oubli. Quelques mots-clés suffisent pour garder le fil en parlant avec ses propres mots."
+    pourquoiFaux: "Un texte récité manque souvent de naturel et fait craindre l'oubli. Quelques mots-clés suffisent pour garder le fil en parlant avec ses propres mots."
   - enonce: "« Dans un débat, on gagne en parlant plus fort que les autres. »"
     pourquoiFaux: "Un débat n'est pas un concours de volume : il repose sur l'écoute et des arguments. Couper la parole ou crier ne convainc pas."
 erreursFrequentes:
@@ -83,5 +83,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : contreExemples, « fait peur à l'oubli » remplacé par « fait craindre l'oubli » (tournure incorrecte)."
+      - "Vérifié : les quatre attendus de l'extrait 5e (oral adapté, parole seul fluide, dialogue, débat) sont couverts dans le cœur de la fiche ; aucune notion de 4e (prise de parole sans préparation) exigée."
+  majLe: 2026-11-29

@@ -43,7 +43,7 @@ exemples:
     commentaire: "Le centre peut tomber à l'extérieur du triangle quand le triangle est très « aplati » : ce n'est pas une erreur."
 contreExemples:
   - enonce: "« Le cercle circonscrit à ABC est le cercle de centre A qui passe par B et C. »"
-    pourquoiFaux: "Un tel cercle ne passe en général pas par le troisième sommet A, qui est son centre. Le centre du cercle circonscrit est équidistant des trois sommets : c'est le point O commun aux médiatrices."
+    pourquoiFaux: "Un cercle de centre A ne peut pas passer par A, qui est son centre : il ne contiendrait que deux des trois sommets. Le centre du cercle circonscrit est équidistant des trois sommets : c'est le point O commun aux médiatrices."
   - enonce: "« Pour construire le cercle circonscrit, on trace les trois médiatrices et on prend leur milieu. »"
     pourquoiFaux: "Les trois médiatrices passent déjà par un seul point O : c'est le centre, il n'y a pas de milieu à chercher."
 erreursFrequentes:
@@ -73,5 +73,9 @@ pourAllerPlusLoin: "En construisant plusieurs triangles ayant un angle droit, on
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "contreExemples[0] : explication fausse (« ne passe pas par le sommet A, qui est son centre ») corrigée : un cercle de centre A ne peut pas passer par A."
+      - "Rattachement à l'item parent « Triangles » dont seuls les sous-items médiatrices concourantes et cercle circonscrit sont traités ici (les autres le sont par maths/triangles-angles-6e) : acceptable."
+  majLe: 2026-11-29

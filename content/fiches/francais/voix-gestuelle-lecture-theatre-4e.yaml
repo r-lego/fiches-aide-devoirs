@@ -1,0 +1,84 @@
+id: francais/voix-gestuelle-lecture-theatre-4e
+titre: "Lire à voix haute, dire un texte de mémoire, jouer au théâtre"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.langage-oral.ressources-voix-gestuelle
+  - college-c4-2020.francais.4e.langage-oral.lecture-voix-haute-theatre
+prerequis:
+  - francais/lire-reciter-voix-corps-5e
+  - francais/lire-a-voix-haute-fluidite-6e
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  L'élève lit à voix haute de façon claire, récite de mémoire un texte de 15 à 20 lignes en jouant de sa voix, de
+  sa respiration, de son regard et de sa gestuelle, et s'engage dans un jeu théâtral, par exemple une lecture à plusieurs voix.
+programme:
+  attendus:
+    - "Lire un texte à haute voix de manière claire et intelligible."
+    - "Réciter un texte mémorisé d'environ 15 à 20 lignes en utilisant les ressources de la voix, de la respiration, du regard et éventuellement de la gestuelle."
+    - "S'engager dans un jeu théâtral (par exemple, une lecture expressive à plusieurs voix d'une scène de théâtre) ; éventuellement enregistrer sa lecture avec un accompagnement sonore."
+  horsProgramme:
+    - "Exiger la récitation de textes plus longs (20 à 25 lignes) : c'est l'attendu de 3e."
+comprendre: |
+  Lire ou dire un texte à voix haute, c'est le **faire comprendre** à quelqu'un. Pour cela, l'élève comprend d'abord le sens
+  de ce qu'il lit : on ne peut pas bien dire ce qu'on ne comprend pas. Ensuite il joue avec les **ressources de la voix** :
+  le volume, le rythme (plus lent, plus rapide), les silences, la hauteur et l'intonation. La **respiration** aide à tenir les phrases
+  et à ne pas s'essouffler, le **regard** relie l'élève à l'auditoire, la **gestuelle** accompagne le texte sans le
+  surcharger. Pour **dire de mémoire**, on apprend par morceaux (par exemple deux vers ou trois phrases à la fois) et on
+  répète à voix haute, pas seulement dans sa tête. Au **théâtre**, on joue un personnage : sa voix, son attitude,
+  ses déplacements montrent ses sentiments. Une scène peut être lue à plusieurs voix.
+  Pour l'adulte qui aide : écouter, encourager, et proposer de refaire une phrase avec une autre intonation : l'élève entend la différence.
+methode:
+  etapes:
+    - "Lire le texte en silence et comprendre : qui parle, à qui, quel sentiment ?"
+    - "Repérer les mots importants, les pauses (aux virgules, aux points) et les changements de ton."
+    - "S'entraîner à voix haute, lentement, en soignant l'articulation."
+    - "Pour mémoriser : apprendre par petits morceaux, répéter chaque jour, puis dire sans le texte."
+    - "Dire devant quelqu'un : se tenir droit, respirer, regarder l'auditoire, accompagner d'un geste simple."
+  redaction: null
+exemples:
+  - enonce: "Lire la phrase « Je ne partirai pas ! » avec trois sentiments : la colère, la peur, la tristesse."
+    solution: "Colère : voix forte, rythme rapide. Peur : voix basse et hésitante. Tristesse : voix lente, plus grave, avec une pause avant « pas »."
+    commentaire: "Une même phrase change de sens selon le ton."
+  - enonce: "Mémoriser un poème de 16 lignes (par exemple une fable). Comment s'y prendre ?"
+    solution: "Découper en quatre morceaux de quatre lignes, apprendre un morceau par jour, le dire à voix haute, puis enchaîner les morceaux déjà appris."
+    commentaire: "Un texte du patrimoine de 15 à 20 lignes se retient bien par morceaux répétés."
+  - enonce: "Lecture à plusieurs voix d'une scène de théâtre : comment se répartir ?"
+    solution: "Chacun lit un personnage ; un élève lit les indications de mise en scène (les didascalies). On respecte les silences et on regarde son partenaire."
+    commentaire: "Les didascalies sont lues par un narrateur ou parfois suivies sans être lues."
+contreExemples:
+  - enonce: "« Pour bien lire à voix haute, il faut lire le plus vite possible sans se tromper. »"
+    pourquoiFaux: "Lire vite empêche de faire comprendre. Une lecture claire a un rythme adapté, des pauses et une bonne articulation."
+erreursFrequentes:
+  - erreur: "Réciter d'une voix monotone, les yeux au plafond, comme une liste de mots."
+    cause: "L'élève se concentre uniquement sur la mémoire et pas sur le sens."
+    commentAider: "Demander de dire ce que le texte raconte, puis de choisir les mots à faire entendre. Refaire en regardant la personne."
+  - erreur: "Parler trop bas ou trop vite par timidité."
+    cause: "Le stress raccourcit la respiration."
+    commentAider: "Faire respirer lentement avant de commencer, et dire la première phrase en s'adressant à quelqu'un dans le fond de la pièce."
+expliquer:
+  - "Comparer avec un instrument de musique : la voix a son volume, son rythme, ses silences, comme une mélodie."
+  - "Faire dire une phrase simple (« Il pleut. ») de plusieurs façons : joyeux, ironique, triste."
+  - "Enregistrer sa lecture sur téléphone pour s'écouter et refaire en corrigeant un point."
+questions:
+  - question: "Qu'est-ce qui est important à faire entendre dans cette phrase ?"
+    reponseAttendue: "Un ou deux mots-clés justifiés par le sens (un sentiment, une opposition)."
+  - question: "Où places-tu une pause, et pourquoi ?"
+    reponseAttendue: "À une virgule, à la fin d'une phrase ou avant un mot important, pour faire attendre ou souligner."
+  - question: "Comment as-tu appris ton texte par cœur ?"
+    reponseAttendue: "Par petits morceaux, à voix haute, avec des répétitions régulières."
+  - question: "Quel sentiment doit montrer le personnage que tu joues, et par quel moyen ?"
+    reponseAttendue: "Un sentiment précis, montré par la voix, le regard ou un geste."
+vocabulaire:
+  - terme: "articuler"
+    definition: "Prononcer clairement chaque mot pour être bien compris."
+  - terme: "intonation"
+    definition: "Façon dont la voix monte ou descend pour exprimer un sens ou un sentiment."
+  - terme: "didascalies"
+    definition: "Indications de l'auteur dans une pièce de théâtre (gestes, ton, décor), non prononcées par les personnages."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

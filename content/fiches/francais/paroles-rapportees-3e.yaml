@@ -1,0 +1,74 @@
+id: francais/paroles-rapportees-3e
+titre: "Insérer des paroles rapportées : discours direct, indirect et indirect libre"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.paroles-rapportees
+prerequis: [francais/discours-direct-indirect-5e, francais/ponctuation-constituants-phrase-5e]
+voirAussi: [francais/ponctuation-3e]
+dureeLecture: 5
+enBref: >
+  Rapporter des paroles, c'est les intégrer dans un récit : au discours direct (guillemets, tirets), au discours indirect (proposition subordonnée, changements de pronoms et de temps)
+  ou au discours indirect libre (paroles ou pensées mêlées au récit, sans verbe introducteur). On les choisit selon l'effet voulu.
+programme:
+  attendus:
+    - "Insérer dans un texte des paroles rapportées au discours direct et au discours indirect."
+    - "Passer d'une forme à l'autre en faisant les changements nécessaires (pronoms, temps, indications de temps et de lieu, ponctuation)."
+    - "Reconnaître le discours indirect libre et pouvoir l'employer éventuellement."
+  horsProgramme: []
+comprendre: |
+  Au **discours direct**, les paroles sont reproduites telles quelles, entre guillemets ou après un tiret, avec un verbe introducteur et une ponctuation propre :
+  « Léa dit : « J'ai faim. » »
+  Au **discours indirect**, le narrateur raconte les paroles dans une proposition subordonnée, sans guillemets : « Léa dit qu'elle a faim. » Il faut alors adapter :
+  les **pronoms** (« j' » devient « elle »), les **temps** si le verbe introducteur est au passé (« J'ai faim » devient « qu'elle avait faim »), les **indications de temps et de lieu**
+  (« demain » devient « le lendemain », « ici » devient « là »), et la ponctuation (plus de guillemets ; la question devient interrogative indirecte, sans point d'interrogation).
+  Le **discours indirect libre** mêle les paroles ou les pensées du personnage au récit, sans guillemets ni verbe introducteur : « Elle ouvrit la lettre. Comment avait-il pu oublier ? Elle ne lui pardonnerait jamais. »
+  On garde les temps et les pronoms du récit, mais on conserve le ton de la parole (exclamation, question).
+methode:
+  etapes:
+    - "Choisir la forme selon l'effet voulu : direct (vivant), indirect (rapide), indirect libre (proche des pensées)."
+    - "Discours direct : verbe introducteur, deux-points, guillemets (ou tiret), majuscule, ponctuation de la phrase de paroles."
+    - "Discours indirect : conjonction « que » ou « si » (ou mot interrogatif), pronoms et temps adaptés, indications de temps et de lieu adaptées."
+    - "Discours indirect libre : supprimer guillemets et verbe introducteur, garder temps et pronoms du récit, conserver la ponctuation expressive."
+  redaction: "Modèle : « Tom demanda à Inès : « Viendras-tu demain ? » » devient « Tom demanda à Inès si elle viendrait le lendemain. »"
+exemples:
+  - enonce: "Passer au discours indirect : Léa dit : « J'ai faim. »"
+    solution: "Léa dit qu'elle a faim."
+    commentaire: "Le verbe introducteur est au présent : le temps ne change pas. « J' » devient « elle »."
+  - enonce: "Passer au discours indirect : Tom demanda à Inès : « Viendras-tu demain ? »"
+    solution: "Tom demanda à Inès si elle viendrait le lendemain."
+    commentaire: "Le futur devient un conditionnel (futur dans le passé), « tu » devient « elle », « demain » devient « le lendemain », le point d'interrogation disparaît."
+  - enonce: "Repérer le discours indirect libre : « Marc regarda la pluie tomber. Quel temps horrible ! Il ne sortirait pas. »"
+    solution: "« Quel temps horrible ! » est une pensée de Marc intégrée au récit sans verbe introducteur ni guillemets ; « Il ne sortirait pas » garde le temps du récit."
+    commentaire: "On reconnaît l'exclamation et le ton de la pensée."
+contreExemples:
+  - enonce: "(Phrase fausse) « Léa dit : qu'elle a faim. »"
+    pourquoiFaux: "On mélange les deux formes : avec deux-points, c'est du discours direct (« J'ai faim »). Avec « que », c'est du discours indirect, sans deux-points : « Léa dit qu'elle a faim. »"
+erreursFrequentes:
+  - erreur: "Oublier de changer les pronoms ou le temps en passant au discours indirect."
+    cause: "L'élève recopie les paroles en ajoutant « que »."
+    commentAider: "Faire raconter la scène par le narrateur : « Qui parle ? De qui ? Quand ? »"
+  - erreur: "Ne pas reconnaître le discours indirect libre faute de guillemets."
+    cause: "L'élève cherche une marque visible."
+    commentAider: "Chercher une phrase qui exprime clairement la pensée ou la parole d'un personnage (exclamation, question) sans verbe comme « dire » ou « penser »."
+expliquer:
+  - "Faire un test de la caméra : au discours direct, on entend le personnage ; à l'indirect, c'est le narrateur qui résume ; à l'indirect libre, le narrateur « glisse » dans la tête du personnage."
+  - "Faire jouer un petit dialogue à deux voix, puis le faire raconter par un narrateur : l'élève voit les changements de pronoms et de temps."
+questions:
+  - question: "Comment passer de « Elle avait dit : « Je viendrai demain » » au discours indirect ?"
+    reponseAttendue: "« Elle avait dit qu'elle viendrait le lendemain » : pronom, temps (futur devenu conditionnel) et « demain » changent."
+  - question: "Quelles marques indiquent un discours direct ?"
+    reponseAttendue: "Guillemets ou tirets, deux-points, verbe introducteur, majuscule."
+  - question: "Qu'est-ce qui distingue le discours indirect libre ?"
+    reponseAttendue: "Pas de verbe introducteur ni de guillemets : les paroles ou pensées sont mêlées au récit, avec les temps du récit."
+vocabulaire:
+  - terme: "discours indirect libre"
+    definition: "Façon de rapporter paroles ou pensées sans guillemets ni verbe introducteur, avec les temps et pronoms du récit."
+  - terme: "verbe introducteur"
+    definition: "Verbe qui annonce les paroles (dire, demander, répondre…)."
+pourAllerPlusLoin: |
+  Le discours narrativisé résume les paroles dans le récit (« Il raconta son voyage ») sans les citer. Il n'est pas au programme du niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

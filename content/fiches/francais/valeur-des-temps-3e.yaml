@@ -1,0 +1,69 @@
+id: francais/valeur-des-temps-3e
+titre: "La valeur des temps : accompli, non accompli, borné, non borné"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.valeur-des-temps
+prerequis: [francais/valeur-des-temps-6e, francais/valeurs-temporelles-aspectuelles-5e]
+voirAussi: [francais/formation-temps-simples-composes-3e]
+dureeLecture: 5
+enBref: >
+  Le temps d'un verbe dit aussi comment l'action est vue : en cours (non accompli) ou terminée (accompli), embrassée en totalité (borné) ou non (non borné).
+  Imparfait et passé simple s'opposent ainsi : « elle lisait une page » / « elle lut une page ». Cela explique l'arrière-plan et le premier plan d'un récit.
+programme:
+  attendus:
+    - "Observer l'opposition entre temps simples (non accompli) et temps composés (accompli)."
+    - "Observer l'opposition entre temps qui embrassent l'action dans sa totalité (borné) et temps qui ne le font pas (non borné)."
+    - "Observer l'incidence de la valeur des temps sur leurs emplois (premier plan, arrière-plan)."
+  horsProgramme: []
+comprendre: |
+  Un temps verbal ne dit pas seulement « quand » : il dit aussi « comment l'action est vue ».
+  **Accompli / non accompli** : un temps simple présente l'action en cours (« Il mange »), un temps composé la présente achevée (« Il a mangé »). Au futur, on retrouve la même idée : « Il mangera » / « Il aura mangé ».
+  **Borné / non borné** : le passé simple (et le passé composé) embrasse l'action du début à la fin, avec des limites : « Elle lut une page » (elle est arrivée au bout). L'imparfait la montre en cours, sans limites : « Elle lisait une page » (on ne sait pas si elle a fini).
+  Ces valeurs expliquent les emplois : dans un récit, l'**imparfait** donne le décor, l'**arrière-plan** (« Il pleuvait, la nuit tombait »), le **passé simple** raconte les événements, le **premier plan** (« Soudain, elle sortit »).
+  Choisir un temps, c'est donc choisir une façon de regarder l'action.
+methode:
+  etapes:
+    - "Identifier le temps du verbe et sa valeur : action en cours ou achevée ?"
+    - "Se demander si l'action est vue avec un début et une fin (borné) ou sans limite (non borné)."
+    - "Dans un récit, distinguer ce qui forme le décor (imparfait) et ce qui fait avancer l'histoire (passé simple, passé composé)."
+    - "Réécrire en changeant le temps et comparer l'effet."
+  redaction: "À l'oral : « « lut » est un passé simple, l'action est bornée ; « lisait » est un imparfait, l'action est en cours. »"
+exemples:
+  - enonce: "Comparer : « Elle lut une page. » et « Elle lisait une page. »"
+    solution: "Avec « lut » (passé simple), la page est lue en entier : action bornée. Avec « lisait » (imparfait), l'action est en cours, on ne sait pas si elle est finie : non borné."
+  - enonce: "Comparer : « Quand j'arrive, il mange. » et « Quand j'arrive, il a déjà mangé. »"
+    solution: "« mange » : non accompli, le repas est en cours. « a mangé » : accompli, le repas est terminé."
+  - enonce: "Relever l'arrière-plan et le premier plan : « Il pleuvait. Soudain, un cri retentit. »"
+    solution: "« Il pleuvait » : imparfait, arrière-plan (décor). « retentit » : passé simple, premier plan (événement)."
+contreExemples:
+  - enonce: "(Affirmation fausse) « L'imparfait et le passé simple ont exactement le même sens, seule la forme change. »"
+    pourquoiFaux: "Ils ne donnent pas la même vision de l'action : l'imparfait la montre en cours, le passé simple la montre achevée et limitée."
+erreursFrequentes:
+  - erreur: "Employer l'imparfait pour tous les événements d'un récit."
+    cause: "L'élève ne distingue pas ce qui fait avancer l'histoire de ce qui en est le décor."
+    commentAider: "Faire raconter d'abord ce qui se passe, puis ce qu'on voit autour, et choisir le temps pour chaque partie."
+  - erreur: "Confondre accompli et passé."
+    cause: "Tous les temps composés parlent d'un fait terminé, mais pas toujours du passé."
+    commentAider: "Montrer le futur antérieur (« quand il aura fini… ») : accompli, mais futur."
+expliquer:
+  - "Comparer au cinéma : l'imparfait est un plan large qui filme le décor ; le passé simple est un gros plan sur l'action qui avance."
+  - "Faire réécrire un court récit en changeant imparfait et passé simple, puis lire à voix haute pour sentir la différence."
+questions:
+  - question: "Quel temps utilise-t-on pour décrire le décor d'un récit au passé ?"
+    reponseAttendue: "L'imparfait (arrière-plan)."
+  - question: "Quel est le temps de « elle a fini » : accompli ou non accompli ?"
+    reponseAttendue: "Accompli : c'est un temps composé."
+  - question: "Quelle différence entre « elle chanta » et « elle chantait » ?"
+    reponseAttendue: "« chanta » : action bornée, vue en entier ; « chantait » : action en cours, sans limites."
+vocabulaire:
+  - terme: "aspect"
+    definition: "Façon dont le temps du verbe présente l'action : accomplie ou non, bornée ou non."
+  - terme: "arrière-plan / premier plan"
+    definition: "Dans un récit, ce qui forme le décor (imparfait) et ce qui fait avancer l'action (passé simple, passé composé)."
+pourAllerPlusLoin: |
+  Le passé composé se comporte souvent comme un passé simple dans la conversation et comme un accompli dans le présent : l'aspect dépend du contexte.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

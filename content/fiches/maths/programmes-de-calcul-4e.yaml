@@ -1,0 +1,79 @@
+id: maths/programmes-de-calcul-4e
+titre: "Programmes de calcul : démontrer que deux programmes sont équivalents"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.programmes-de-calcul
+prerequis: [maths/programme-formules-expressions-5e, maths/distributivite-simple-4e]
+voirAussi: [maths/mise-en-equation-4e]
+dureeLecture: 4
+enBref: >
+  Un programme de calcul se traduit par une expression avec une lettre pour le nombre choisi. Deux programmes sont équivalents
+  si leurs expressions, une fois développées et réduites, sont égales. Quelques essais ne prouvent rien : il faut le montrer avec la lettre.
+programme:
+  attendus:
+    - "Traduire un programme de calcul par une expression littérale."
+    - "Démontrer l'équivalence de deux programmes de calcul (par exemple triple + 15 et +5 puis ×3)."
+    - "Utiliser le calcul littéral pour valider ou réfuter une conjecture."
+  horsProgramme: []
+comprendre: |
+  Un programme de calcul est une suite d'instructions : « choisir un nombre, le tripler, ajouter 15 ». Si on appelle $x$ le nombre choisi, on obtient
+  $3x + 15$. Un autre programme : « choisir un nombre, lui ajouter 5, multiplier le résultat par 3 » donne $(x + 5) \times 3 = 3(x + 5)$.
+  Pour savoir si ces deux programmes donnent toujours le même résultat, on développe : $3(x + 5) = 3x + 15$. Les deux expressions sont égales
+  quel que soit $x$ : les programmes sont **équivalents**. On l'a démontré.
+  Des essais sur quelques nombres ne suffisent pas : ils peuvent seulement **réfuter**. Si un seul nombre donne des résultats différents, les programmes
+  ne sont pas équivalents. Ainsi « doubler puis ajouter 6 » ($2x + 6$) et « multiplier par 6 » ($6x$) donnent le même résultat pour 1,5, mais pas pour 2 ($10$ et $12$).
+  Le calcul littéral permet aussi de prouver un résultat général, par exemple que la somme de trois entiers consécutifs est un multiple de 3 :
+  $n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)$.
+methode:
+  etapes:
+    - "Appeler $x$ le nombre choisi."
+    - "Écrire l'expression obtenue après chaque instruction."
+    - "Développer et réduire chaque expression finale."
+    - "Comparer : si les expressions sont égales, les programmes sont équivalents ; sinon, trouver un nombre qui donne deux résultats différents."
+  redaction: "Sur la copie : « Programme A : $3x + 15$. Programme B : $3(x + 5) = 3x + 15$. Les deux expressions sont égales pour tout $x$ : les programmes sont équivalents. »"
+exemples:
+  - enonce: "Comparer : (A) choisir un nombre, le tripler puis ajouter 15 ; (B) choisir un nombre, lui ajouter 5 puis multiplier le résultat par 3."
+    solution: "(A) $3x + 15$. (B) $(x + 5) \\times 3 = 3x + 15$. Les programmes sont équivalents."
+  - enonce: "Programme : choisir un nombre, le multiplier par 3, ajouter 6, diviser par 3. Que fait-il ?"
+    solution: "$\\frac{3x + 6}{3} = x + 2$ : le programme revient à ajouter 2 au nombre choisi."
+  - enonce: "Les programmes « doubler puis ajouter 6 » et « multiplier par 6 » sont-ils équivalents ?"
+    solution: "Pour $x = 2$ : $2 \\times 2 + 6 = 10$ et $6 \\times 2 = 12$. Résultats différents : pas équivalents (même si pour $x = 1{,}5$ on trouve 9 dans les deux cas)."
+  - enonce: "Démontrer que la somme de trois entiers consécutifs est un multiple de 3."
+    solution: "$n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)$, multiple de 3."
+contreExemples:
+  - enonce: "« Pour $x = 2$ les deux programmes donnent 21, donc ils sont équivalents »"
+    pourquoiFaux: "Un seul essai (ou même plusieurs) ne démontre rien. Exemple : $2x + 6$ et $6x$ donnent le même résultat pour $x = 1{,}5$, mais pas pour $x = 2$."
+erreursFrequentes:
+  - erreur: "Se contenter de tester quelques nombres pour conclure."
+    cause: "L'élève confond « vérifier sur des exemples » et « démontrer »."
+    commentAider: "Demander : « Est-ce que ça marche pour tous les nombres ? Comment le savoir sans les essayer tous ? »"
+  - erreur: "Oublier les parenthèses quand on ajoute avant de multiplier (écrire $x + 5 \\times 3$)."
+    cause: "La traduction ne respecte pas l'ordre des instructions."
+    commentAider: "Faire écrire une expression après chaque instruction."
+expliquer:
+  - "Faire jouer au « jeu de devinette » : on propose le programme à plusieurs élèves, ils annoncent le résultat, on retrouve le nombre de départ avec l'expression."
+  - "Comparer l'aire d'un rectangle de largeur 3 et de longueur $x + 5$ avec la somme de deux rectangles : $3x + 15$."
+  - "Faire repérer qu'une lettre représente n'importe quel nombre : démontrer, c'est raisonner sur la lettre."
+questions:
+  - question: "Écris l'expression du programme « choisir un nombre, le tripler, puis ajouter 15 »."
+    reponseAttendue: "$3x + 15$."
+  - question: "Écris l'expression de « choisir un nombre, lui ajouter 5, multiplier par 3 »."
+    reponseAttendue: "$3(x + 5) = 3x + 15$."
+  - question: "Ces deux programmes sont-ils équivalents ?"
+    reponseAttendue: "Oui, car les expressions développées sont égales."
+  - question: "Pourquoi tester avec 2 ne suffit-il pas à démontrer ?"
+    reponseAttendue: "Parce qu'on n'a testé qu'un nombre : il faut raisonner avec la lettre."
+vocabulaire:
+  - terme: "programmes équivalents"
+    definition: "Programmes qui donnent le même résultat quel que soit le nombre choisi."
+  - terme: "expression littérale"
+    definition: "Expression qui contient une lettre pour désigner un nombre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

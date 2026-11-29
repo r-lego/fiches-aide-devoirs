@@ -1,0 +1,87 @@
+id: francais/comprendre-implicite-justifier-interpretation-4e
+titre: "Comprendre l'implicite d'un texte et justifier son interprétation"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.comprehension-ecrit-autonome
+  - college-c4-2020.francais.4e.lecture.justifier-interpretation
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+  - francais/justifier-reponse-s-appuyer-texte-6e
+voirAussi:
+  - francais/ecouter-comprendre-discours-oral-4e
+dureeLecture: 5
+enBref: >
+  Un texte dit rarement tout. L'élève apprend à repérer l'implicite, à combler une ellipse narrative, à deviner ce que pensent les
+  personnages (inférences), à vérifier lui-même sa compréhension, puis à justifier son interprétation
+  en citant précisément le texte.
+programme:
+  attendus:
+    - "Affiner le repérage et la compréhension de l'implicite ; combler les ellipses narratives ; expliciter les pensées des personnages à partir de son interprétation du texte ; faire des inférences."
+    - "Recourir à des stratégies pour vérifier seul sa compréhension (par exemple formuler des hypothèses, puis les valider ou les invalider)."
+    - "Justifier son interprétation en s'appuyant précisément sur le texte (citation courte, explication)."
+  horsProgramme:
+    - "Exiger une analyse stylistique détaillée : c'est l'objet d'une autre fiche, sur les effets de la langue littéraire."
+comprendre: |
+  Dans un récit, **tout n'est pas écrit**. L'auteur compte sur le lecteur pour deviner. On parle d'**implicite** : ce
+  qui n'est pas dit mais qu'on peut comprendre. Trois cas fréquents. D'abord l'**ellipse narrative** : le récit saute un
+  moment de l'histoire (« Dix ans plus tard… ») et le lecteur imagine ce qui s'est passé entre-temps. Ensuite les **pensées des
+  personnages** : un geste (« il serra les poings ») ou une réplique laisse deviner un sentiment sans le nommer. Enfin les
+  **inférences** : des déductions à partir d'indices du texte (des mots, une description, un détail répété).
+  Pour être sûr de sa compréhension, un lecteur autonome s'arrête de temps en temps, **résume**, formule des
+  **hypothèses** sur la suite, puis les vérifie en lisant (anticipation). Et pour défendre ce qu'il comprend, il **justifie** :
+  il affirme, **cite** un court passage entre guillemets, puis **explique** en quoi ce passage prouve son idée.
+  Pour l'adulte : toujours demander « Où est-ce écrit ? », un avis non appuyé n'est pas une interprétation.
+methode:
+  etapes:
+    - "Lire le passage et se demander : que dit le texte clairement ? Qu'est-ce qui est laissé de côté ?"
+    - "Repérer les indices : mots, gestes, descriptions, répétitions, saut dans le temps."
+    - "Formuler une hypothèse : ce que le personnage pense, ou ce qui s'est passé pendant l'ellipse."
+    - "Vérifier avec la suite du texte : l'hypothèse est-elle validée ou invalidée ?"
+    - "Rédiger : j'affirme, je cite entre guillemets (court), j'explique."
+  redaction: "Modèle : « Le personnage est inquiet. En effet, le texte dit : « il relut trois fois la lettre ». Cette répétition montre qu'il n'arrive pas à croire ce qu'il lit. »"
+exemples:
+  - enonce: "« Élise tendit le bulletin à sa mère sans un mot, puis monta dans sa chambre en fermant doucement la porte. » Que ressent Élise ?"
+    solution: "Elle est probablement déçue ou gênée par ses résultats. Indices : elle ne dit rien (« sans un mot ») et s'isole (« monta dans sa chambre »)."
+    commentaire: "Le sentiment n'est pas nommé : on le déduit des gestes."
+  - enonce: "« En septembre, Hugo ne savait pas nager. Au mois de juin, il traversait la piscine en souriant. » Que s'est-il passé entre les deux phrases ?"
+    solution: "Hugo a appris à nager pendant l'année, sans doute en s'entraînant. L'ellipse saute neuf mois ; le texte ne le dit pas, mais le résultat (« traversait la piscine ») le prouve."
+    commentaire: "Combler une ellipse, c'est imaginer ce qui est vraisemblable, avec des indices."
+  - enonce: "Arrêt sur un chapitre : « Le facteur sonne, Louise cache une enveloppe. » Quelle hypothèse faire pour la suite, et comment la vérifier ?"
+    solution: "Hypothèse : l'enveloppe contient un secret ou une mauvaise nouvelle. On lit le chapitre suivant pour voir si Louise l'ouvre, la cache encore ou la montre ; on valide ou on invalide."
+    commentaire: "Anticiper puis vérifier est une stratégie de lecture."
+contreExemples:
+  - enonce: "« Élise est en colère parce que je pense que sa mère est injuste. » (Rien dans le texte ne le suggère.)"
+    pourquoiFaux: "Cette interprétation ne s'appuie sur aucun indice du texte ; on a inventé. Une interprétation doit pouvoir se justifier par une citation."
+erreursFrequentes:
+  - erreur: "Paraphraser le texte au lieu d'interpréter."
+    cause: "L'élève redit ce qui est écrit et pense avoir répondu."
+    commentAider: "Demander : « Qu'est-ce que cela montre ? Que ressent-il ? Qu'est-ce que l'auteur veut faire comprendre ? »"
+  - erreur: "Citer un passage trop long, ou sans l'expliquer."
+    cause: "Le passage est copié pour faire « preuve », sans lien avec l'idée."
+    commentAider: "Réduire la citation à quelques mots et ajouter une phrase qui commence par « Cela montre que… »."
+expliquer:
+  - "Comparer avec un détective : il n'a pas d'aveu, mais des indices (un geste, un mot) qui permettent de conclure."
+  - "Jouer avec une image : cacher la moitié d'une photo et demander ce qu'on peut deviner, puis dévoiler pour vérifier."
+  - "Faire souligner dans un passage les mots qui donnent des indices, avec deux couleurs : ce qui est dit / ce qu'on déduit."
+questions:
+  - question: "Que ressent le personnage ? Le texte le dit-il, ou le devine-t-on ?"
+    reponseAttendue: "Un sentiment déduit des gestes ou des paroles ; l'élève précise que le texte ne le nomme pas."
+  - question: "Qu'est-ce qui s'est passé pendant le saut dans le temps ?"
+    reponseAttendue: "Une hypothèse vraisemblable, appuyée sur ce qui est dit avant et après."
+  - question: "Où est-ce écrit ? Quel mot te fait penser cela ?"
+    reponseAttendue: "Un mot ou une courte citation précise du texte, mise entre guillemets."
+  - question: "Ton hypothèse est-elle validée par la suite ?"
+    reponseAttendue: "Oui ou non, avec l'élément du texte qui permet de trancher."
+vocabulaire:
+  - terme: "ellipse narrative"
+    definition: "Moment de l'histoire que le récit passe sous silence."
+  - terme: "inférence"
+    definition: "Déduction faite à partir des indices du texte."
+  - terme: "implicite"
+    definition: "Ce que le texte ne dit pas, mais laisse comprendre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

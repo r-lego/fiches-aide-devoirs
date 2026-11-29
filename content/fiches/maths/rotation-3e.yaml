@@ -1,0 +1,87 @@
+id: maths/rotation-3e
+titre: "La rotation : construire l'image d'une figure"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.rotation
+prerequis: [maths/symetrie-centrale-demi-tour-5e, maths/angles-6e, maths/cercle-disque-6e]
+voirAussi: [maths/homothetie-3e, maths/grandeurs-geometriques-3e]
+dureeLecture: 4
+enBref: >
+  Une rotation fait tourner une figure autour d'un point (le centre) d'un angle donné, dans un sens donné.
+  Elle conserve les longueurs, les angles et les aires. On l'utilise pour construire des figures et on la
+  repère dans les frises, les pavages et les rosaces.
+programme:
+  attendus:
+    - "Construire l'image d'un point, d'un segment ou d'une figure par une rotation de centre et d'angle donnés."
+    - "Comprendre l'effet d'une rotation : conservation des longueurs, des angles, des aires, du parallélisme."
+    - "Identifier des rotations dans des frises, des pavages et des rosaces."
+  horsProgramme:
+    - "La définition ponctuelle d'une rotation : le programme officiel indique qu'elle ne figure pas au programme ; l'approche est fondée sur l'observation de l'effet (papier calque, quadrillage, logiciel)."
+comprendre: |
+  Pour tourner une figure, on se donne un **centre** $O$, un **angle** (par exemple 60°) et un **sens** (le sens des aiguilles d'une montre ou le sens contraire).
+  Chaque point $A$ de la figure se déplace sur un cercle de centre $O$ : l'image $A'$ vérifie $OA' = OA$ et l'angle $\widehat{AOA'}$ vaut l'angle de la rotation.
+  Le centre $O$ ne bouge pas.
+  Pour construire l'image d'un point : tracer le segment $[OA]$, mesurer l'angle avec le rapporteur dans le bon sens, placer $A'$ sur cette demi-droite avec $OA' = OA$ au compas.
+  Pour un polygone, on construit l'image de chaque sommet puis on les relie.
+  On n'a pas besoin de définir la rotation précisément : on retient surtout ses effets. Une rotation conserve les **longueurs**, les **angles**, les **aires** et le **parallélisme**.
+  La figure obtenue est « la même, tournée » : un carré reste un carré, un triangle de 5 cm de côté est un triangle de 5 cm.
+  Une rotation d'angle 180° est la symétrie centrale.
+  On rencontre des rotations dans les frises, les pavages et les rosaces : une rosace à 8 motifs identiques se reconstitue avec des rotations successives d'angle $\frac{360°}{8} = 45°$.
+methode:
+  etapes:
+    - "Repérer le centre $O$, l'angle et le sens de la rotation."
+    - "Pour chaque sommet $A$ : tracer $[OA]$, reporter l'angle au rapporteur dans le bon sens, puis placer $A'$ avec $OA' = OA$ au compas."
+    - "Relier les points images dans le même ordre que la figure de départ."
+    - "Vérifier par la conservation : les longueurs de la figure image sont égales à celles de la figure de départ, les angles aussi."
+    - "Pour une rosace ou un pavage : diviser 360° par le nombre de motifs pour trouver l'angle."
+  redaction: null
+exemples:
+  - enonce: "Construire l'image $A'$ du point $A$ par la rotation de centre $O$, d'angle 60°, dans le sens des aiguilles d'une montre, avec $OA = 4$ cm."
+    solution: "On trace $[OA]$, on mesure 60° avec le rapporteur dans le sens horaire, et on place $A'$ sur cette demi-droite avec $OA' = 4$ cm. Le triangle $OAA'$ est isocèle en $O$ avec un angle de 60° : il est équilatéral, donc $AA' = 4$ cm."
+  - enonce: "Le triangle $ABC$ a pour côtés $AB = 5$ cm, $BC = 6$ cm et un angle droit en $B$. Que valent $A'B'$, $B'C'$ et $\\widehat{A'B'C'}$ pour son image par une rotation ?"
+    solution: "$A'B' = 5$ cm, $B'C' = 6$ cm et $\\widehat{A'B'C'} = 90°$ : une rotation conserve les longueurs et les angles."
+  - enonce: "Une rosace est formée de 8 pétales identiques répartis autour d'un point $O$. De quel angle faut-il tourner un pétale pour obtenir le suivant ?"
+    solution: "$\\frac{360°}{8} = 45°$ : on obtient la rosace avec des rotations de centre $O$ et d'angle 45°, 90°, 135°…"
+  - enonce: "Un rectangle de 6 cm sur 3 cm est tourné de 90° autour d'un point. Quelle est l'aire du rectangle obtenu ?"
+    solution: "$6 \\times 3 = 18$ cm² : une rotation conserve les aires. Le rectangle est le même, simplement tourné."
+contreExemples:
+  - enonce: "« L'image d'un segment $[AB]$ par une rotation est toujours parallèle à $[AB]$. »"
+    pourquoiFaux: "Le segment tourne : son image n'est parallèle à l'original que pour certains angles (180°, par exemple). Pour une rotation de 60°, $[A'B']$ forme un angle de 60° avec $[AB]$."
+  - enonce: "« Une rotation de 90° dans le sens horaire donne le même résultat que dans le sens contraire. »"
+    pourquoiFaux: "Les deux images sont différentes : elles sont symétriques par rapport au centre. Le sens est une donnée de la rotation."
+erreursFrequentes:
+  - erreur: "Tourner dans le mauvais sens, ou mesurer l'angle à partir de la mauvaise demi-droite."
+    cause: "L'élève ne vérifie pas le sens, ou mal lit les graduations du rapporteur."
+    commentAider: "Faire repérer avec le calque : on pique le centre avec la pointe du compas et on tourne le calque dans le sens demandé."
+  - erreur: "Ne pas conserver la distance au centre ($OA' \\neq OA$)."
+    cause: "L'élève reporte l'angle mais pas la longueur."
+    commentAider: "Faire tracer d'abord le cercle de centre $O$ passant par $A$ : $A'$ est sur ce cercle."
+expliquer:
+  - "Utiliser une aiguille d'horloge : le bout de l'aiguille décrit un cercle autour du centre et la distance au centre ne change pas. Un quart de tour = 90°."
+  - "Utiliser un calque : décalquer la figure, piquer le centre avec un crayon, tourner le calque de l'angle voulu et repasser : on voit directement l'image."
+  - "Observer des rosaces, des moulins à vent, des roues : repérer le centre et l'angle qui amène un motif sur le suivant."
+questions:
+  - question: "Quelles sont les trois informations nécessaires pour définir une rotation ?"
+    reponseAttendue: "Le centre, l'angle et le sens."
+  - question: "Que devient le centre d'une rotation ?"
+    reponseAttendue: "Il ne bouge pas : il est son propre image."
+  - question: "Une rotation conserve-t-elle les aires ? les longueurs ?"
+    reponseAttendue: "Oui pour les deux, ainsi que les angles."
+  - question: "Une rosace de 12 motifs identiques : quel angle entre deux motifs consécutifs ?"
+    reponseAttendue: "$\\frac{360°}{12} = 30°$."
+vocabulaire:
+  - terme: "rotation"
+    definition: "Transformation qui fait tourner une figure autour d'un point (le centre), d'un angle et dans un sens donnés."
+  - terme: "centre de la rotation"
+    definition: "Point fixe autour duquel la figure tourne."
+  - terme: "rosace"
+    definition: "Figure formée d'un motif répété par rotations autour d'un centre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

@@ -1,0 +1,77 @@
+id: francais/variations-registres-langue-3e
+titre: "Niveaux de langue et variations de la langue"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.niveaux-de-langue-oral-ecrit
+  - college-c4-2020.francais.3e.etude-de-la-langue.variations-de-la-langue
+prerequis: [francais/registres-de-langue-5e, francais/polysemie-variations-de-sens-5e, francais/neologisme-5e]
+voirAussi: [francais/transposer-oral-ecrit-3e, francais/formation-mots-sens-affixes-3e]
+dureeLecture: 5
+enBref: >
+  Une même idée peut se dire en registre familier, courant ou soutenu, selon la situation. La langue varie aussi selon l'époque (évolution du sens des
+  mots), le lieu, le contexte, le moyen de communication, et s'enrichit par néologie et emprunts. En 3e, on sait employer du lexique soutenu à l'oral scolaire.
+programme:
+  attendus:
+    - "Reconnaître les niveaux de langue (familier, courant, soutenu) et ce qui les caractérise (lexique, syntaxe)."
+    - "Recourir, à l'oral scolaire, à des éléments lexicaux de niveau soutenu."
+    - "Observer la variation de la langue : différentes manières d'exprimer une même idée, évolution du sens des mots, néologie, emprunts, variation selon le lieu, le contexte, le moyen de communication."
+  horsProgramme: []
+comprendre: |
+  On ne parle pas de la même façon à un ami, à un enseignant, ou dans un discours : c'est ce qu'on appelle les **niveaux de langue** (ou registres de langue).
+  Le **familier** (« bagnole », « Je suis crevé ») est celui de la conversation entre proches. Le **courant** (« voiture », « Je suis fatigué ») convient à la plupart des
+  situations. Le **soutenu** (« automobile », « Je suis épuisé ») est précis et recherché : on le choisit dans un exposé, une lecture ou un écrit formel.
+  Le niveau se reconnaît au **lexique** et à la **syntaxe** (« Qu'as-tu dit ? » plutôt que « T'as dit quoi ? »).
+  À l'oral scolaire, on évite le familier et on peut enrichir son propos avec quelques mots soutenus choisis à bon escient (« demeure » pour « maison », « s'exprimer » pour « causer »).
+  La langue **varie** aussi : dans le temps (le sens des mots évolue : « souris » désigne un animal, puis un objet d'ordinateur), selon le lieu, le contexte, ou le moyen
+  de communication (SMS, lettre, discours). Elle s'enrichit par la **néologie** (mots nouveaux comme « courriel ») et les **emprunts** à d'autres langues (« week-end », « pizza »).
+methode:
+  etapes:
+    - "Repérer la situation de communication : qui parle, à qui, où, pourquoi."
+    - "Observer le lexique et la syntaxe pour situer le niveau de langue du texte."
+    - "Chercher des synonymes d'un autre niveau (familier, courant, soutenu) pour les mots clés."
+    - "Choisir le niveau adapté à la situation et réécrire ou redire l'énoncé."
+  redaction: "À l'oral : « Dans « bagnole », le mot est familier ; en situation d'exposé, je dis « voiture » (courant) ou « automobile » (soutenu). »"
+exemples:
+  - enonce: "Classer ces mots par niveau de langue : bouquin, livre, ouvrage."
+    solution: "« bouquin » : familier ; « livre » : courant ; « ouvrage » : soutenu."
+    commentaire: "Un même objet, trois mots, trois situations."
+  - enonce: "Reformuler en niveau soutenu pour un exposé : « Le héros a un mal fou à se débrouiller. »"
+    solution: "« Le héros éprouve de grandes difficultés à surmonter l'épreuve. »"
+    commentaire: "On remplace des expressions familières par du lexique plus précis."
+  - enonce: "Quel type de variation illustre le mot « week-end » ?"
+    solution: "Un emprunt à l'anglais, entré dans l'usage du français."
+    commentaire: "Voir aussi « courriel » (néologie : courrier + électronique) pour un mot inventé."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Le registre soutenu est toujours meilleur que le registre courant. »"
+    pourquoiFaux: "Le bon niveau dépend de la situation : un mot soutenu employé à tort est déplacé. Le registre courant convient à la plupart des situations."
+erreursFrequentes:
+  - erreur: "Employer un mot soutenu à contresens ou en le déformant."
+    cause: "L'élève veut « faire savant » sans en connaître le sens exact."
+    commentAider: "Faire chercher le mot dans un dictionnaire (sens, exemple, registre) avant de l'employer."
+  - erreur: "Penser que le familier est « faux »."
+    cause: "Confusion entre niveau de langue et correction."
+    commentAider: "Montrer que le familier est correct entre amis et inadapté à l'oral scolaire : tout dépend de la situation."
+expliquer:
+  - "Comparer des vêtements et des registres : on ne s'habille pas pareil pour un anniversaire entre amis et pour une cérémonie ; de même, on ne choisit pas les mêmes mots. Ce n'est pas bon ou mauvais, c'est adapté ou non."
+  - "Faire faire des « échelles » : à partir d'un mot courant (manger), chercher un mot familier (bouffer) et un mot soutenu (se nourrir, déguster)."
+questions:
+  - question: "Donne un mot courant et un mot soutenu pour « maison »."
+    reponseAttendue: "Par exemple : « maison » (courant), « demeure » ou « résidence » (soutenu)."
+  - question: "Pourquoi évite-t-on le registre familier à l'oral scolaire ?"
+    reponseAttendue: "Parce que la situation est formelle : on s'adresse à un enseignant ou à un public, il faut un registre courant ou soutenu."
+  - question: "Qu'est-ce qu'un emprunt ? Donne un exemple."
+    reponseAttendue: "Un mot venu d'une autre langue et entré dans le français, par exemple « week-end » (anglais) ou « pizza » (italien)."
+vocabulaire:
+  - terme: "niveau de langue"
+    definition: "Façon de parler ou d'écrire, familière, courante ou soutenue, selon la situation (aussi appelé registre de langue)."
+  - terme: "néologie"
+    definition: "Création d'un mot nouveau."
+  - terme: "emprunt"
+    definition: "Mot venu d'une autre langue et utilisé en français."
+pourAllerPlusLoin: |
+  On peut chercher l'évolution du sens de quelques mots à travers un dictionnaire historique, ou comparer des expressions régionales : ces activités enrichissent la réflexion mais ne sont pas exigées pour la maîtrise du registre soutenu à l'oral.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

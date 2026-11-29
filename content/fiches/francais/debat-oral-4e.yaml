@@ -1,0 +1,87 @@
+id: francais/debat-oral-4e
+titre: "Participer à un débat : argumenter, écouter, animer et arbitrer"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.langage-oral.relations-echange-oral
+  - college-c4-2020.francais.4e.langage-oral.participer-debat
+  - college-c4-2020.francais.4e.langage-oral.animer-arbitrer-debat
+prerequis:
+  - francais/participer-echanges-verbaux-6e
+  - francais/prendre-la-parole-5e
+voirAussi:
+  - francais/discours-argumentatif-procedes-modalisation-4e
+dureeLecture: 4
+enBref: >
+  Dans un débat, l'élève expose ses idées, argumente pour convaincre et écoute les autres en tenant compte de
+  leurs arguments, même s'il n'est pas d'accord. Il peut aussi endosser un rôle : animateur, contradicteur,
+  gardien du temps, rapporteur.
+programme:
+  attendus:
+    - "Participer à un débat sur un sujet donné : exposer ses idées et argumenter avec conviction face à ses pairs."
+    - "Prendre en compte la parole de l'autre et son opinion, même différente de la sienne."
+    - "Assumer différents rôles dans un débat (animateur, contradicteur, gardien du temps ou de l'ordre, rapporteur) ; construire des relations respectueuses dans un échange, une conversation, une situation de recherche."
+  horsProgramme:
+    - "Techniques de joute oratoire ou de rhétorique avancée : on attend de la clarté, de l'écoute et des arguments justifiés."
+comprendre: |
+  Un débat n'est pas une dispute : on cherche à **comprendre** et à **convaincre** par des arguments, pas à crier plus
+  fort. Chacun prend la parole à son tour, expose une **opinion** (ce que je pense) et donne des **arguments** (les
+  raisons) appuyés sur des **exemples**. Il faut aussi **écouter** : reformuler ce que l'autre vient de dire (« Si je
+  comprends bien, tu penses que… ») et répondre à son argument, voire reconnaître qu'il est juste.
+  Pour que le débat fonctionne, on distribue des rôles : l'**animateur** donne la parole et relance, l'**arbitre ou
+  gardien de l'ordre** veille au respect des règles, le **gardien du temps** surveille les durées, le **rapporteur**
+  résume à la fin les idées échangées. Les règles de politesse comptent : ne pas couper la parole, parler à son tour, critiquer des idées et pas des personnes.
+  Pour l'adulte : s'entraîner à la maison sur des sujets du quotidien (« Faut-il des écrans le soir ? »).
+methode:
+  etapes:
+    - "Bien comprendre la question posée et choisir sa position."
+    - "Trouver deux ou trois arguments et un exemple pour chacun."
+    - "Prendre la parole à son tour : opinion, argument, exemple."
+    - "Écouter l'autre, reformuler, puis répondre à son argument (accord, désaccord justifié)."
+    - "Si on a un rôle : animer (distribuer la parole), arbitrer (rappeler les règles), chronométrer ou rapporter."
+  redaction: "Phrases utiles : « Je pense que … parce que … par exemple … » ; « Je ne suis pas d'accord avec … car … » ; « Tu as raison sur …, mais … » ; en animateur : « Qui souhaite répondre ? Merci de ne pas couper la parole. »"
+exemples:
+  - enonce: "Débat : « Le portable devrait-il être autorisé au collège ? » Un élève dit : « Oui, parce que c'est pratique. » Comment mieux argumenter ?"
+    solution: "« Je pense que oui, parce qu'on peut chercher un mot dans le dictionnaire ou prévenir ses parents en cas de retard ; par exemple, hier, mon bus était en retard et j'ai pu les appeler. » Une opinion, un argument et un exemple."
+    commentaire: "« C'est pratique » est trop vague : l'argument gagne à être précisé et illustré."
+  - enonce: "Un camarade défend l'avis opposé. Comment lui répondre en tenant compte de ce qu'il dit ?"
+    solution: "« Si je comprends bien, tu dis que le portable distrait en classe. Je suis d'accord que c'est un risque, mais on peut l'éteindre pendant les cours et l'utiliser à la récréation. »"
+    commentaire: "On reformule, on reconnaît ce qui est juste, puis on répond."
+  - enonce: "Dans un débat de classe, quels rôles peut-on distribuer ?"
+    solution: "Animateur (donne la parole), contradicteur (propose un avis opposé pour faire avancer la discussion), gardien du temps, gardien de l'ordre, rapporteur (résume à la fin)."
+    commentaire: "Changer de rôle d'un débat à l'autre permet à chacun de s'exercer."
+contreExemples:
+  - enonce: "« Dans un débat, celui qui parle le plus fort ou le plus longtemps gagne. »"
+    pourquoiFaux: "Un débat se gagne par la qualité des arguments et l'écoute de l'autre, pas par le volume ni la durée. Couper la parole ou se moquer nuit à la discussion."
+erreursFrequentes:
+  - erreur: "Répéter son opinion sans donner de raison."
+    cause: "L'élève confond opinion et argument."
+    commentAider: "Compléter chaque opinion avec « parce que… » puis « par exemple… »."
+  - erreur: "Ne pas écouter l'autre et attendre son tour pour parler."
+    cause: "L'élève est concentré sur ce qu'il va dire."
+    commentAider: "Demander de reformuler en une phrase l'argument précédent avant de répondre."
+expliquer:
+  - "Comparer avec un match de tennis : on renvoie la balle (l'argument de l'autre) au lieu d'en lancer une autre ; si on ne regarde pas la balle, on la rate."
+  - "Faire jouer un mini-débat en trois minutes sur un sujet léger (le meilleur goûter ?) avec un animateur et un gardien du temps."
+  - "Inverser les positions : défendre quelques instants l'avis opposé pour comprendre ses raisons."
+questions:
+  - question: "Quelle est ton opinion, et quelle est ta meilleure raison ?"
+    reponseAttendue: "Une opinion claire, suivie d'un argument avec « parce que »."
+  - question: "Peux-tu donner un exemple qui illustre cet argument ?"
+    reponseAttendue: "Un exemple concret, vécu ou connu, en lien direct avec l'argument."
+  - question: "Qu'a dit l'autre ? Es-tu d'accord avec une partie de ses arguments ?"
+    reponseAttendue: "Une reformulation fidèle, puis un accord partiel ou un désaccord justifié."
+  - question: "Si tu es animateur, que dois-tu faire quand deux personnes parlent en même temps ?"
+    reponseAttendue: "Rappeler la règle, donner la parole à tour de rôle, demander de reformuler."
+vocabulaire:
+  - terme: "argument"
+    definition: "Raison donnée pour défendre une opinion."
+  - terme: "contradicteur"
+    definition: "Personne qui propose un avis opposé pour faire avancer la discussion."
+  - terme: "reformuler"
+    definition: "Redire avec ses propres mots ce que l'autre a dit."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

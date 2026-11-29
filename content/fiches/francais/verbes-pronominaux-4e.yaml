@@ -1,0 +1,76 @@
+id: francais/verbes-pronominaux-4e
+titre: "Les verbes pronominaux"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.verbes-pronominaux
+prerequis: [francais/radical-terminaison-verbes-5e]
+voirAussi: [francais/temps-composes-4e, francais/accord-participe-passe]
+dureeLecture: 4
+enBref: >
+  Un verbe pronominal se conjugue avec un pronom de la même personne que le sujet (je me lave, nous nous lavons). Aux temps composés, il se conjugue avec l'auxiliaire être. On distingue les verbes essentiellement pronominaux, réfléchis, réciproques et de sens passif.
+programme:
+  attendus:
+    - "Reconnaître un verbe pronominal et le conjuguer à plusieurs temps."
+    - "Distinguer les principaux emplois : essentiellement pronominaux, réfléchis, réciproques, sens passif."
+    - "Employer l'auxiliaire être aux temps composés."
+  horsProgramme: []
+comprendre: |
+  Un verbe pronominal se construit avec un pronom (me, te, se, nous, vous) qui reprend le sujet : « je **me** lave », « tu **te** laves »,
+  « il **se** lave », « nous **nous** lavons », « vous **vous** lavez », « ils **se** lavent ».
+  On distingue quatre emplois. Les verbes **essentiellement pronominaux** n'existent que sous cette forme : « se souvenir », « s'évanouir », « se
+  moquer ». Les verbes **réfléchis** : le sujet agit sur lui-même (« Elle se lave »). Les verbes **réciproques** : plusieurs sujets agissent
+  l'un sur l'autre (« Ils se parlent »). Les verbes de **sens passif** : « Ce livre se vend bien » (il est vendu).
+  Aux temps composés, l'auxiliaire est **être** : « elle s'est lavée », « nous nous sommes souvenus ». Le participe passé s'accorde avec le sujet
+  pour les verbes essentiellement pronominaux (« elles se sont évanouies ») ; pour les autres, il s'accorde avec le pronom « se » quand
+  celui-ci est complément d'objet direct ; avec le sens passif, il s'accorde avec le sujet (« Ces livres se sont bien vendus »).
+methode:
+  etapes:
+    - "Repérer le pronom devant le verbe et vérifier qu'il est de la même personne que le sujet."
+    - "Conjuguer le pronom et le verbe ensemble."
+    - "Aux temps composés, utiliser l'auxiliaire être."
+    - "Accorder le participe passé (sujet pour les essentiellement pronominaux ; pronom COD sinon)."
+exemples:
+  - enonce: "Conjuguer « se laver » au présent."
+    solution: "Je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent."
+  - enonce: "Mettre au passé composé : Elle se lave."
+    solution: "Elle s'est lavée."
+    commentaire: "Auxiliaire être ; le pronom « se » est complément d'objet direct : le participe s'accorde."
+  - enonce: "Mettre au passé composé : Elles s'évanouissent."
+    solution: "Elles se sont évanouies."
+    commentaire: "« S'évanouir » est essentiellement pronominal : accord avec le sujet."
+  - enonce: "Nature de l'emploi : Ils se parlent. Ce livre se vend bien."
+    solution: "« Se parler » : réciproque ; « se vend » : sens passif."
+contreExemples:
+  - enonce: "Elle a s'est lavée. / Elle a se lavée. (phrases fausses)"
+    pourquoiFaux: "Les verbes pronominaux se conjuguent avec être, jamais avec « avoir » : « Elle s'est lavée. »"
+erreursFrequentes:
+  - erreur: "Employer l'auxiliaire avoir avec un verbe pronominal."
+    cause: "L'élève oublie que le pronom fait partie du verbe."
+    commentAider: "Faire conjuguer en gardant le pronom : « je me suis lavé, tu t'es lavé… »"
+expliquer:
+  - "Faire jouer la scène : un enfant se lave (réfléchi), deux enfants se parlent (réciproque) ; les verbes pronominaux se mettent en scène facilement."
+  - "Faire conjuguer à voix haute en gardant toujours le pronom : « je me, tu te, il se… »."
+  - "Comparer avec un miroir : le pronom « se » renvoie au sujet comme un reflet."
+questions:
+  - question: "Quel est le pronom de « nous » devant le verbe ?"
+    reponseAttendue: "« Nous » : « nous nous lavons »."
+  - question: "Avec quel auxiliaire conjugue-t-on un verbe pronominal au passé composé ?"
+    reponseAttendue: "Avec être."
+  - question: "« Se souvenir » : réfléchi ou essentiellement pronominal ?"
+    reponseAttendue: "Essentiellement pronominal : il n'existe pas sans « se »."
+vocabulaire:
+  - terme: "verbe pronominal"
+    definition: "Verbe conjugué avec un pronom qui reprend le sujet (me, te, se, nous, vous)."
+  - terme: "réciproque"
+    definition: "Se dit d'un verbe pronominal dont les sujets agissent l'un sur l'autre."
+pourAllerPlusLoin: |
+  Dans certaines phrases, « se » n'est pas COD (« elles se sont parlé ») ou un autre complément suit le verbe (« elle s'est lavé les mains »).
+  L'accord du participe est alors différent : on l'étudie plus finement quand les élèves maîtrisent les cas simples.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Ajouté dans comprendre l'accord du sens passif (avec le sujet)."
+  majLe: 2026-11-29

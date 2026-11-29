@@ -1,0 +1,74 @@
+id: francais/transposer-oral-ecrit-3e
+titre: "Transposer un énoncé de l'oral à l'écrit et inversement"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.transposer-oral-ecrit
+prerequis: [francais/grammaire-ecrit-oral-5e, francais/registres-de-langue-5e]
+voirAussi: [francais/variations-registres-langue-3e]
+dureeLecture: 4
+enBref: >
+  L'oral et l'écrit n'obéissent pas aux mêmes habitudes : à l'oral on hésite, on répète, on supprime des mots, on emploie un registre familier ; à l'écrit
+  on construit des phrases complètes, avec négation, ponctuation et orthographe. Transposer, c'est réécrire (ou redire) en adaptant ces choix.
+programme:
+  attendus:
+    - "Transposer un énoncé oral à l'écrit : phrases complètes, syntaxe et lexique adaptés à l'écrit, ponctuation."
+    - "Transposer un énoncé écrit à l'oral : phrases plus courtes, reprises, intonation, liaisons et élisions."
+    - "Mesurer les écarts de syntaxe et de niveau de langue entre l'oral et l'écrit."
+  horsProgramme: []
+comprendre: |
+  À l'oral, on parle avec une personne présente, qui peut nous interrompre : on commence une phrase, on la reprend, on dit « euh », on laisse tomber des
+  mots (« Y a pas de souci », « T'as vu ? »), on emploie un registre souvent familier et la voix, les gestes et le contexte aident à comprendre.
+  À l'écrit, le lecteur est absent : tout doit être dans le texte. On écrit des phrases complètes, on garde le « ne » de la négation, on ponctue, on
+  accorde, on choisit un registre adapté à la situation (souvent le registre courant).
+  **Transposer de l'oral à l'écrit**, c'est donc supprimer les hésitations et les répétitions inutiles, compléter les phrases, remplacer les mots familiers, ponctuer.
+  **De l'écrit à l'oral**, on fait l'inverse : on raccourcit les phrases trop longues, on répète une idée importante, on soigne l'intonation. L'écrit agit
+  aussi sur l'oral par les **liaisons** (« les enfants_ont »), et l'oral sur l'écrit par l'**élision** (« l'ami », « j'ai »).
+methode:
+  etapes:
+    - "Lire (ou écouter) l'énoncé de départ et repérer à qui il s'adresse et dans quelle situation."
+    - "Repérer les marques de l'oral : mots familiers, négation sans « ne », hésitations, répétitions, phrases inachevées."
+    - "Réécrire en phrases complètes, avec négation complète, ponctuation et registre adapté."
+    - "Relire à voix haute pour vérifier que le sens est resté le même, puis vérifier l'orthographe."
+  redaction: "Transposition modèle : « T'as vu le prof ? Il est pas là. » devient « As-tu vu le professeur ? Il n'est pas là. »"
+exemples:
+  - enonce: "Transposer à l'écrit (registre courant) : « Y a pas de souci, on se retrouve devant l'école. »"
+    solution: "« Il n'y a pas de problème : nous nous retrouvons devant l'école. »"
+    commentaire: "Le « ne » de la négation est rétabli, « y a » devient « il y a », « on » devient « nous » si on veut un style plus soigné, « souci » est remplacé par un mot plus neutre."
+  - enonce: "Transposer à l'écrit : « Alors euh, ben, hier, j'suis allée au, au cinéma avec ma sœur. »"
+    solution: "« Hier, je suis allée au cinéma avec ma sœur. »"
+    commentaire: "On supprime les hésitations et la répétition, on rétablit « je suis »."
+  - enonce: "Transposer à l'oral pour un exposé : « Après avoir constaté que les résultats, qui avaient été obtenus en laboratoire, étaient insuffisants, les chercheurs ont repris leurs travaux. »"
+    solution: "« Les résultats obtenus en laboratoire étaient insuffisants. Les chercheurs ont donc repris leurs travaux. »"
+    commentaire: "À l'oral, une phrase trop longue est difficile à suivre : on la coupe en deux phrases courtes."
+contreExemples:
+  - enonce: "(Transposition fausse) « Y a pas de souci » transposé en « Y a pas de souci » dans une lettre à la directrice."
+    pourquoiFaux: "La phrase est recopiée telle quelle : elle garde la syntaxe et le registre familier de l'oral. Dans une lettre formelle, on écrit par exemple « Il n'y a aucun problème »."
+erreursFrequentes:
+  - erreur: "Écrire comme on parle (« j'sais pas », « t'as »)."
+    cause: "L'élève écrit ce qu'il entend et ne pense pas au lecteur absent."
+    commentAider: "Faire relire le texte comme si on l'envoyait à quelqu'un qu'on ne connaît pas : que manque-t-il pour être compris ?"
+  - erreur: "Tout supprimer à l'oral et lire un texte écrit sans pause."
+    cause: "L'élève croit que l'écrit peut se dire tel quel."
+    commentAider: "Faire marquer les pauses au crayon et raccourcir les phrases les plus longues."
+expliquer:
+  - "Faire enregistrer l'élève qui raconte sa journée, puis transcrire mot à mot : il voit les hésitations, les répétitions et les mots qu'on ne mettrait pas à l'écrit."
+  - "Faire jouer deux situations : un message à un ami, puis la même information dans un courrier à un directeur. L'élève constate que les mots et la syntaxe changent selon le destinataire."
+questions:
+  - question: "Pourquoi ne peut-on pas écrire « Y a pas de souci » dans une lettre officielle ?"
+    reponseAttendue: "Parce que c'est du registre familier, avec une syntaxe orale (« ne » absent, « il » absent)."
+  - question: "Que faut-il retirer en passant de l'oral à l'écrit dans « Alors euh, ben, hier... » ?"
+    reponseAttendue: "Les hésitations (« euh », « ben »), les répétitions et les mots de remplissage."
+  - question: "Comment adapter une longue phrase écrite pour la dire à l'oral ?"
+    reponseAttendue: "La couper en phrases courtes, marquer des pauses, répéter les idées importantes."
+vocabulaire:
+  - terme: "transposition"
+    definition: "Réécriture d'un énoncé pour l'adapter à un autre moyen de communication (de l'oral à l'écrit ou inversement)."
+  - terme: "élision"
+    definition: "Disparition d'une voyelle finale devant une voyelle ou un h muet, marquée par l'apostrophe (l'ami)."
+pourAllerPlusLoin: |
+  On peut aussi comparer des corpus écrits et oraux (extraits de théâtre, de bandes dessinées) pour voir comment les auteurs imitent l'oral.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

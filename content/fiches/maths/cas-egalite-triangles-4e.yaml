@@ -1,0 +1,80 @@
+id: maths/cas-egalite-triangles-4e
+titre: "Les cas d'égalité des triangles"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.cas-egalite-triangles
+prerequis: [maths/construire-triangles-5e, maths/somme-angles-triangle-5e]
+voirAussi: [maths/rediger-une-demonstration, maths/protocole-construction-4e]
+dureeLecture: 5
+enBref: >
+  Deux triangles sont égaux s'ils sont superposables. Il suffit de le vérifier dans trois cas : trois côtés égaux deux à
+  deux, un angle égal compris entre deux côtés égaux deux à deux, ou un côté égal compris entre deux angles égaux deux à deux.
+programme:
+  attendus:
+    - "Connaître les trois cas d'égalité des triangles et les utiliser pour justifier que deux triangles sont égaux."
+    - "Faire le lien avec la construction d'un triangle à partir de longueurs de côtés et/ou de mesures d'angles."
+    - "En déduire l'égalité d'angles ou de longueurs correspondants."
+  horsProgramme: []
+comprendre: |
+  Deux triangles sont **égaux** (on dit aussi superposables ou isométriques) quand on peut poser l'un exactement sur l'autre :
+  leurs côtés et leurs angles correspondants sont égaux. Vérifier toutes les mesures serait long : trois données bien choisies
+  suffisent.
+  **Premier cas** : les trois côtés sont égaux deux à deux. **Deuxième cas** : deux côtés égaux deux à deux **et** l'angle
+  compris entre ces deux côtés est égal. **Troisième cas** : un côté égal et les deux angles adjacents à ce côté égaux.
+  Ces cas correspondent aux données qui permettent de construire un triangle de façon unique : trois côtés, deux côtés et
+  l'angle entre eux, un côté et ses deux angles.
+  Attention : trois angles égaux ne suffisent pas (un agrandissement a les mêmes angles), et deux côtés avec un angle qui n'est pas
+  compris entre eux ne suffisent pas toujours.
+  Une fois l'égalité établie, on peut dire que les autres angles et côtés correspondants sont égaux.
+methode:
+  etapes:
+    - "Repérer deux triangles et écrire leurs sommets qui se correspondent."
+    - "Relever les égalités connues (côtés ou angles), y compris un côté commun."
+    - "Repérer si ces égalités correspondent à l'un des trois cas (en vérifiant que l'angle est bien compris entre les deux côtés)."
+    - "Conclure : « Les triangles sont égaux d'après le cas … »."
+    - "Déduire les égalités demandées pour les éléments correspondants."
+  redaction: "On écrit : « Dans les triangles ABC et CDA : $AB = CD$, $BC = DA$ et [AC] est commun. D'après le cas des trois côtés égaux, les triangles sont égaux. »"
+exemples:
+  - enonce: "Les triangles ABC et DEF vérifient $AB = DE = 5$ cm, $AC = DF = 4$ cm et $\\widehat{BAC} = \\widehat{EDF} = 50°$. Sont-ils égaux ?"
+    solution: "Deux côtés sont égaux deux à deux et l'angle compris entre eux ($\\widehat{A}$ entre [AB] et [AC], $\\widehat{D}$ entre [DE] et [DF]) est égal : les triangles sont égaux (deuxième cas)."
+  - enonce: "Dans le triangle ABC, $\\widehat{B} = 40°$ et $\\widehat{C} = 70°$ ; dans le triangle DEF, $\\widehat{E} = 40°$ et $\\widehat{F} = 70°$, et $BC = EF = 6$ cm. Sont-ils égaux ?"
+    solution: "Le côté [BC] est compris entre les angles $\\widehat{B}$ et $\\widehat{C}$ ; [EF] est compris entre $\\widehat{E}$ et $\\widehat{F}$. Les triangles sont égaux (troisième cas)."
+  - enonce: "ABCD est un quadrilatère tel que $AB = CD$ et $BC = DA$. Montrer que les angles $\\widehat{ABC}$ et $\\widehat{CDA}$ sont égaux."
+    solution: "Les triangles ABC et CDA ont $AB = CD$, $BC = DA$ et le côté [AC] en commun : ils sont égaux (trois côtés). Leurs angles correspondants sont égaux, donc $\\widehat{ABC} = \\widehat{CDA}$."
+    commentaire: "Le côté commun [AC] compte comme une égalité : $AC = CA$."
+contreExemples:
+  - enonce: "Deux triangles ont leurs trois angles égaux (30°, 60°, 90°), donc ils sont égaux."
+    pourquoiFaux: "Un triangle 30°-60°-90° de 3 cm d'hypoténuse et un autre de 6 cm ont les mêmes angles mais ne sont pas superposables."
+  - enonce: "Deux triangles ont un angle de 30° et deux côtés égaux, donc ils sont égaux (l'angle n'est pas compris entre les deux côtés)."
+    pourquoiFaux: "Avec un angle de 30°, un côté de 10 cm adjacent à cet angle et un côté de 6 cm opposé à cet angle, on peut tracer deux triangles différents : ils ne sont pas égaux."
+erreursFrequentes:
+  - erreur: "Utiliser le deuxième cas avec un angle qui n'est pas compris entre les deux côtés."
+    cause: "L'élève retient « deux côtés et un angle » sans la condition de position."
+    commentAider: "Faire dessiner : l'angle doit être « entre » les deux côtés, au sommet où ils se rejoignent."
+  - erreur: "Écrire l'égalité en mettant les sommets dans un ordre qui ne correspond pas."
+    cause: "L'élève nomme les triangles dans l'ordre de l'alphabet."
+    commentAider: "Faire écrire la correspondance sommet par sommet (A ↔ C, B ↔ D, C ↔ A)."
+expliquer:
+  - "Découper deux triangles dans du papier calque ou du carton : s'ils se superposent exactement, ils sont égaux."
+  - "Faire construire à l'élève un triangle avec trois longueurs données, puis comparer avec un camarade : tous les triangles obtenus sont identiques."
+  - "Montrer qu'avec trois angles seulement, on peut obtenir des triangles de toutes les tailles."
+questions:
+  - question: "Que veut dire « deux triangles sont égaux » ?"
+    reponseAttendue: "Ils sont superposables : mêmes côtés et mêmes angles correspondants."
+  - question: "Cite les trois cas d'égalité."
+    reponseAttendue: "Trois côtés égaux ; deux côtés et l'angle compris entre eux ; un côté et les deux angles adjacents."
+  - question: "Deux triangles ont trois angles égaux. Sont-ils égaux ?"
+    reponseAttendue: "Pas forcément : l'un peut être un agrandissement de l'autre."
+  - question: "À quoi sert de montrer que deux triangles sont égaux ?"
+    reponseAttendue: "À déduire que leurs côtés et angles correspondants sont égaux."
+vocabulaire:
+  - terme: "triangles égaux"
+    definition: "Triangles superposables : leurs côtés et angles correspondants sont égaux."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

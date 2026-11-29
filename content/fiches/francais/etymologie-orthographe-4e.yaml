@@ -1,0 +1,68 @@
+id: francais/etymologie-orthographe-4e
+titre: "Utiliser l'étymologie pour orthographier des mots de même racine"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.etymologie-orthographe
+prerequis: [francais/etymologie-5e, francais/familles-de-mots-5e]
+voirAussi: [francais/affixes-4e, francais/formation-des-mots-4e]
+dureeLecture: 4
+enBref: >
+  L'étymologie explique la lettre muette ou la graphie d'un mot : « temps » prend un p parce qu'on le retrouve dans « temporel », « doigt » un g à cause de « digital ». Un même étymon latin a souvent donné plusieurs mots (manus : manuel, manuscrit, maintenir).
+programme:
+  attendus:
+    - "Utiliser sa connaissance de l'étymologie pour orthographier des mots ayant la même racine."
+    - "Repérer des étymons ayant donné plusieurs mots."
+  horsProgramme: []
+comprendre: |
+  L'**étymologie** est l'origine d'un mot. Beaucoup de mots français viennent du latin ou du grec, et leur orthographe garde la trace de leur origine.
+  Une lettre muette se justifie souvent par un mot de la **même famille** où elle se prononce : « temps » prend un p parce qu'on entend le p dans
+  « tem**p**orel » ; « doigt » garde un g qu'on entend dans « di**g**ital » ; « corps » prend un p comme dans « cor**p**orel ».
+  Un même **étymon** (mot latin ou grec d'origine) a parfois donné plusieurs mots : « manus » (la main) a donné « manuel », « manuscrit », « manœuvre »,
+  « maintenir » (tenir avec la main). Repérer ces familles aide à mémoriser l'orthographe et à deviner le sens.
+  Pour s'en servir : devant un mot dont on ne connaît pas la graphie, on cherche un mot de la même famille et on regarde la lettre qui se fait entendre.
+methode:
+  etapes:
+    - "Repérer la difficulté orthographique (lettre muette, graphie surprenante)."
+    - "Chercher un mot de la même famille où la lettre se prononce."
+    - "En déduire l'orthographe et noter l'étymon dans le carnet de lexique."
+    - "Vérifier dans le dictionnaire (rubrique étymologie)."
+exemples:
+  - enonce: "Pourquoi « temps » prend-il un p ?"
+    solution: "Parce qu'on retrouve ce p dans « temporel » (même famille, même étymon)."
+  - enonce: "Pourquoi « doigt » prend-il un g ?"
+    solution: "À cause de « digital » (même famille)."
+  - enonce: "Quels mots dérivent du latin « manus » ?"
+    solution: "Par exemple « manuel », « manuscrit », « manœuvre », « maintenir »."
+  - enonce: "Pourquoi « corps » prend-il un p ?"
+    solution: "Parce qu'on l'entend dans « corporel » (famille de « corps »)."
+contreExemples:
+  - enonce: "« Tout mot français qui se termine par un son [ã] s'écrit -ant. » (affirmation fausse)"
+    pourquoiFaux: "L'orthographe d'une lettre finale ne se devine pas par le son seul : « temps », « dent », « vent » ne s'écrivent pas -ant. On cherche un mot de la même famille (« temporel », « dentiste », « venteux »)."
+erreursFrequentes:
+  - erreur: "Écrire « tant » pour « temps »."
+    cause: "L'élève s'en tient au son final, sans penser à la famille de mots."
+    commentAider: "Faire chercher le mot de la même famille : « temporel » fait entendre le p."
+expliquer:
+  - "Faire un arbre généalogique du mot : l'étymon latin au centre, les mots de la famille autour."
+  - "Faire rechercher dans un dictionnaire la rubrique « étymologie » d'un mot et expliquer la lettre muette."
+  - "Faire regrouper dans le carnet de lexique des mots de même racine (manuel, manuscrit)."
+questions:
+  - question: "Quel mot de la même famille explique le g de « long » ?"
+    reponseAttendue: "« Longueur » ou « allonger » : on y entend le g de « long » (longue)."
+  - question: "Qu'est-ce qu'un étymon ?"
+    reponseAttendue: "Le mot d'origine (latin ou grec) dont plusieurs mots français sont issus."
+  - question: "Où trouver l'étymologie d'un mot ?"
+    reponseAttendue: "Dans un dictionnaire, souvent entre crochets ou après la définition."
+vocabulaire:
+  - terme: "étymologie"
+    definition: "Origine d'un mot."
+  - terme: "étymon"
+    definition: "Mot d'origine, souvent latin ou grec, dont un mot est issu."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

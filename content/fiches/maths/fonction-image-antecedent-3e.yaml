@@ -1,0 +1,88 @@
+id: maths/fonction-image-antecedent-3e
+titre: "Déterminer l'image et l'antécédent d'un nombre par une fonction"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.image-fonction
+  - college-c4-2020.maths.3e.donnees-fonctions.antecedent-fonction
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/fonction-modes-representation-3e, maths/equations-simples-5e]
+voirAussi: [maths/equation-premier-degre-3e, maths/equation-produit-x2-3e]
+dureeLecture: 5
+enBref: >
+  L'image d'un nombre se trouve en calculant avec l'expression, ou en lisant un tableau, un graphique ou
+  un programme de calcul. Un antécédent se lit sur un graphique ou un tableau (on part du résultat), ou
+  se calcule en résolvant une équation : l'antécédent de 10 par f est la solution de f(x) = 10.
+programme:
+  attendus:
+    - "Déterminer l'image d'un nombre à partir de tous les modes de représentation : expression, tableau de valeurs, graphique, programme de calcul."
+    - "Déterminer un antécédent à partir d'une représentation graphique ou d'un tableau de valeurs."
+    - "Déterminer algébriquement un antécédent quand cela se ramène à une équation du premier degré (précisé dans les attendus de fin d'année)."
+  horsProgramme: []
+comprendre: |
+  **Image** : on connaît le nombre de départ $x$, on cherche le résultat. Avec une expression, on remplace $x$ et on calcule ;
+  avec un tableau, on lit la case en face de $x$ ; avec un graphique, on part de $x$ sur l'axe horizontal, on rejoint la courbe puis on lit
+  sur l'axe vertical ; avec un programme de calcul, on l'applique au nombre.
+  **Antécédent** : c'est le chemin inverse. On connaît le résultat $y$, on cherche le ou les nombres de départ. Sur un graphique, on part de
+  $y$ sur l'axe vertical, on trace l'horizontale et on lit les abscisses des points d'intersection avec la courbe. Dans un tableau, on
+  cherche $y$ dans la ligne des résultats et on lit le nombre au-dessus.
+  Avec une expression, l'antécédent de $y$ est un nombre $x$ tel que $f(x) = y$ : on résout cette équation. Par exemple, pour
+  $f(x) = -3x - 4$ et $y = 10$, il faut $-3x - 4 = 10$.
+  Il peut y avoir plusieurs antécédents (par exemple 4 a les antécédents 2 et $-2$ par la fonction « carré »), un seul, ou aucun.
+  Un nombre a toujours une seule image, mais pas toujours un seul antécédent.
+methode:
+  etapes:
+    - "Dire si l'on cherche une image (on connaît $x$) ou un antécédent (on connaît le résultat)."
+    - "Image avec l'expression : remplacer $x$ par la valeur et calculer. Avec un tableau ou un graphique : lire la valeur."
+    - "Antécédent sur un graphique : tracer l'horizontale à la hauteur du résultat, relever les abscisses des points d'intersection."
+    - "Antécédent avec l'expression : écrire l'équation $f(x) = \\text{résultat}$ et la résoudre ; pour un produit nul, utiliser le fait qu'un produit est nul si l'un des facteurs est nul."
+    - "Vérifier en calculant l'image de l'antécédent trouvé, puis conclure."
+  redaction: "« On cherche l'antécédent de 10 par $f$ : on résout $-3x - 4 = 10$, soit $-3x = 14$, donc $x = -\\frac{14}{3}$. L'antécédent de 10 par $f$ est $-\\frac{14}{3}$. »"
+exemples:
+  - enonce: "Soit $f(x) = -3x - 4$. Calculer l'image de 2."
+    solution: "$f(2) = -3 \\times 2 - 4 = -6 - 4 = -10$. L'image de 2 est $-10$."
+  - enonce: "Un tableau de valeurs donne : $x = -2\\,;\\,0\\,;\\,3\\,;\\,5$ et $f(x) = 4\\,;\\,1\\,;\\,-5\\,;\\,-9$. Quelle est l'image de 3 ? Quel est un antécédent de 1 ?"
+    solution: "L'image de 3 est $-5$. L'antécédent de 1 est 0, car $f(0) = 1$."
+  - enonce: "Soit $f(x) = -3x - 4$. Déterminer l'antécédent de 10 par $f$."
+    solution: "On résout $-3x - 4 = 10$ : $-3x = 14$, donc $x = -\\frac{14}{3}$. Vérification : $-3 \\times \\left(-\\frac{14}{3}\\right) - 4 = 14 - 4 = 10$."
+    commentaire: "Un antécédent n'est pas toujours un nombre entier."
+  - enonce: "Soit $g(x) = (3x + 6)(x - 9)$. Déterminer les antécédents de 0 par $g$."
+    solution: "On résout $(3x + 6)(x - 9) = 0$. Un produit est nul si l'un de ses facteurs est nul : $3x + 6 = 0$, soit $x = -2$ ; ou $x - 9 = 0$, soit $x = 9$. Les antécédents de 0 sont $-2$ et 9."
+    commentaire: "Il y a ici deux antécédents. Ce cas utilise l'annulation d'un produit, vue séparément."
+contreExemples:
+  - enonce: "« L'antécédent de 10 par $f(x) = -3x - 4$ est $f(10) = -34$. »"
+    pourquoiFaux: "$f(10)$ est l'image de 10. L'antécédent de 10 est le nombre $x$ dont l'image est 10 : il faut résoudre $f(x) = 10$ (on trouve $-\\frac{14}{3}$)."
+  - enonce: "Un tableau donne $f(-2) = 4$ et $f(2) = 4$. « Donc 4 a un seul antécédent. »"
+    pourquoiFaux: "$-2$ et 2 ont tous deux pour image 4, donc 4 a au moins deux antécédents."
+erreursFrequentes:
+  - erreur: "Confondre image et antécédent, et calculer $f(\\text{résultat})$ au lieu de résoudre une équation."
+    cause: "Le mot « antécédent » est nouveau ; l'élève remplace $x$ par le nombre donné par réflexe."
+    commentAider: "Demander : « Le nombre donné est-il le nombre de départ ou le résultat ? » Si c'est le résultat, on cherche $x$ tel que $f(x)$ égale ce nombre."
+  - erreur: "Sur un graphique, lire l'ordonnée au lieu de l'abscisse pour un antécédent (ou l'inverse pour une image)."
+    cause: "L'élève ne distingue pas les deux axes."
+    commentAider: "Faire tracer des flèches : image = on part de l'axe horizontal et on lit sur le vertical ; antécédent = on part du vertical et on lit sur l'horizontal."
+expliquer:
+  - "Utiliser la machine à calculer : l'image se calcule en suivant la machine dans le sens normal ; l'antécédent revient à se demander « quel nombre faut-il mettre pour obtenir ce résultat ? »."
+  - "Sur un graphique, matérialiser avec une règle ou un crayon l'horizontale à la hauteur voulue, qu'on déplace jusqu'à toucher la courbe."
+  - "Toujours finir par une vérification : on remet l'antécédent trouvé dans $f$ et on doit retrouver le résultat."
+questions:
+  - question: "Soit $f(x) = 4x + 1$. Quelle est l'image de 3 ?"
+    reponseAttendue: "$4 \\times 3 + 1 = 13$."
+  - question: "Soit $f(x) = 4x + 1$. Quel est l'antécédent de 9 ?"
+    reponseAttendue: "$4x + 1 = 9$, donc $4x = 8$ et $x = 2$."
+  - question: "Sur un graphique, comment trouve-t-on un antécédent de 5 ?"
+    reponseAttendue: "On part de 5 sur l'axe vertical, on trace l'horizontale jusqu'à la courbe, puis on lit l'abscisse du point rencontré."
+  - question: "Un nombre peut-il avoir plusieurs antécédents ? plusieurs images ?"
+    reponseAttendue: "Plusieurs antécédents : oui (par exemple 4 par la fonction « carré »). Plusieurs images : non, une seule."
+vocabulaire:
+  - terme: "image"
+    definition: "Résultat obtenu pour un nombre de départ donné."
+  - terme: "antécédent"
+    definition: "Nombre de départ qui donne un résultat donné ; il se lit sur un graphique ou se calcule en résolvant une équation."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

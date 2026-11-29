@@ -1,0 +1,70 @@
+id: francais/valeur-des-temps-4e
+titre: "La valeur des temps : accompli ou non, borné ou non, premier plan et arrière-plan"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.valeur-des-temps
+prerequis: [francais/valeurs-temporelles-aspectuelles-5e, francais/valeur-des-temps-6e]
+voirAussi: [francais/emplois-des-modes-4e, francais/temps-composes-4e]
+dureeLecture: 4
+enBref: >
+  Le temps ne dit pas seulement quand : il dit aussi comment l'action est vue. Un temps simple présente l'action en cours (non accompli), un temps composé comme accomplie. L'imparfait ne borne pas l'action, le passé simple la présente dans sa totalité. D'où premier plan (passé simple) et arrière-plan (imparfait).
+programme:
+  attendus:
+    - "Distinguer temps simples (non accompli) et temps composés (accompli)."
+    - "Distinguer temps qui embrassent l'action dans sa totalité (borné) et ceux qui ne le font pas (non borné)."
+    - "Observer l'effet sur les emplois : premier plan et arrière-plan."
+  horsProgramme: []
+comprendre: |
+  Comparer « il mange » et « il a mangé » : dans le premier cas l'action est en train de se faire (**non accompli**), dans le second elle est
+  terminée (**accompli**). En général, les temps simples présentent l'action non accomplie, les temps composés comme accomplie.
+  Autre opposition, au passé : « elle lisait une page » et « elle lut une page ». L'**imparfait** montre l'action en cours, sans début ni fin : elle
+  n'est pas **bornée**. Le **passé simple** (ou le passé composé) la présente dans sa totalité, du début à la fin : elle est bornée.
+  Cela explique leur rôle dans un récit : le passé simple fait avancer l'histoire (**premier plan**) ; l'imparfait décrit le décor ou
+  une action de fond (**arrière-plan**) : « Il pleuvait quand il ouvrit la porte. » Le plus-que-parfait indique une action déjà
+  accomplie avant une autre : « Il avait plu toute la nuit ; le sol était mouillé. »
+methode:
+  etapes:
+    - "Repérer le temps de chaque verbe."
+    - "Se demander si l'action est en cours ou terminée (accompli / non accompli)."
+    - "Se demander si elle est vue en entier ou en cours de déroulement (borné / non borné)."
+    - "Dans un récit, classer les verbes en premier plan (actions qui font avancer) ou arrière-plan (décor, circonstances)."
+exemples:
+  - enonce: "Accompli ou non ? Il mange. / Il a mangé."
+    solution: "Non accompli ; accompli."
+  - enonce: "Borné ou non ? Elle lisait une page. / Elle lut une page."
+    solution: "Non borné (imparfait) ; borné (passé simple)."
+  - enonce: "Premier plan ou arrière-plan ? Il pleuvait quand il ouvrit la porte."
+    solution: "« Pleuvait » : arrière-plan (imparfait) ; « ouvrit » : premier plan (passé simple)."
+  - enonce: "Quelle action est antérieure ? Il avait plu toute la nuit ; le sol était mouillé."
+    solution: "« Il avait plu » (plus-que-parfait) : action accomplie avant le moment décrit."
+contreExemples:
+  - enonce: "« Le passé simple et l'imparfait expriment la même durée. » (affirmation fausse)"
+    pourquoiFaux: "L'imparfait montre l'action en cours (non bornée) ; le passé simple la présente dans sa totalité, d'un début à une fin."
+erreursFrequentes:
+  - erreur: "Employer l'imparfait pour une action ponctuelle qui fait avancer le récit."
+    cause: "L'élève retient « imparfait = passé » sans la différence de point de vue."
+    commentAider: "Demander : « L'action fait-elle avancer l'histoire ou décrit-elle le décor ? »"
+expliquer:
+  - "Comparer à une caméra : l'imparfait filme un plan large sur le décor, le passé simple zoome sur l'action qui compte."
+  - "Faire raconter la même scène en deux versions : une avec des imparfaits seulement, une avec des passés simples, et comparer l'effet."
+  - "Faire souligner en deux couleurs les verbes d'un récit : actions (premier plan) et descriptions (arrière-plan)."
+questions:
+  - question: "Quel temps sert à décrire le décor dans un récit ?"
+    reponseAttendue: "L'imparfait (arrière-plan)."
+  - question: "« J'avais fini quand il est arrivé » : quelle action est accomplie la première ?"
+    reponseAttendue: "« J'avais fini »."
+  - question: "Que signifie « borné » ?"
+    reponseAttendue: "Qui a un début et une fin, vu en totalité."
+vocabulaire:
+  - terme: "accompli"
+    definition: "Action présentée comme terminée (temps composés)."
+  - terme: "borné"
+    definition: "Action présentée avec un début et une fin, vue dans sa totalité."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

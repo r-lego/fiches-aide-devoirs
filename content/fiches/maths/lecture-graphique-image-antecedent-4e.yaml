@@ -1,0 +1,81 @@
+id: maths/lecture-graphique-image-antecedent-4e
+titre: "Lire un graphique : trouver une valeur ou une valeur de départ"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.lire-graphique-dependance
+prerequis: [maths/dependance-grandeurs-representations-4e, maths/graphique-cartesien-points-5e]
+voirAussi: [maths/proportionnalite-graphique-4e]
+dureeLecture: 4
+enBref: >
+  Sur un graphique qui représente la dépendance de deux grandeurs, on lit une valeur de l'axe vertical à partir d'une
+  valeur de l'axe horizontal (l'image), ou l'inverse (un antécédent). On suit les lignes du quadrillage jusqu'à la courbe,
+  puis on interprète la valeur avec son unité.
+programme:
+  attendus:
+    - "Lire sur un graphique la valeur de l'ordonnée correspondant à une abscisse donnée, et réciproquement."
+    - "Interpréter la valeur lue dans le contexte (avec l'unité) et décrire l'évolution : augmente, diminue, constante."
+  horsProgramme: []
+comprendre: |
+  Un graphique relie deux grandeurs : sur l'axe horizontal (**abscisses**), par exemple le temps ; sur l'axe vertical
+  (**ordonnées**), par exemple la température. Chaque point de la courbe associe une valeur de l'axe horizontal à une
+  valeur de l'axe vertical.
+  Pour savoir la température au bout de 6 minutes, on part de 6 sur l'axe horizontal, on monte jusqu'à la courbe, puis on
+  lit la valeur sur l'axe vertical : c'est l'**image** de 6. Pour savoir au bout de combien de temps on atteint 140 degrés,
+  on part de 140 sur l'axe vertical, on va vers la courbe, puis on descend sur l'axe horizontal : on obtient un
+  **antécédent** de 140. Il peut y en avoir plusieurs, ou aucun.
+  On lit aussi comment la grandeur évolue : quand la courbe monte, la grandeur de l'axe vertical augmente ; quand elle est
+  horizontale, elle est constante ; quand elle descend, elle diminue.
+methode:
+  etapes:
+    - "Lire les titres des axes et leurs unités, repérer la graduation de chacun."
+    - "Pour une valeur donnée sur l'axe horizontal : tracer (en pointillés) la verticale, jusqu'à la courbe, puis lire sur l'axe vertical."
+    - "Pour une valeur donnée sur l'axe vertical : tracer l'horizontale jusqu'à la courbe, puis lire sur l'axe horizontal."
+    - "Écrire la réponse avec l'unité dans une phrase."
+    - "Décrire l'évolution : augmente, diminue ou reste constante sur un intervalle."
+  redaction: "On écrit : « D'après le graphique, au bout de 6 minutes, la température du four est de 110 °C. »"
+exemples:
+  - enonce: "Le graphique donne la température d'un four (en °C) en fonction du temps (en min). La courbe est faite de segments joignant les points (0 ; 20), (4 ; 80), (8 ; 140), (12 ; 180). Quelle est la température au bout de 4 minutes ?"
+    solution: "Le point d'abscisse 4 a pour ordonnée 80. Au bout de 4 minutes, la température est de 80 °C."
+  - enonce: "Avec le même graphique, au bout de combien de temps la température atteint-elle 140 °C ?"
+    solution: "Le point d'ordonnée 140 a pour abscisse 8. La température atteint 140 °C au bout de 8 minutes."
+  - enonce: "Toujours avec ce graphique : quelle est la température au bout de 6 minutes, et la montée est-elle plus rapide avant ou après 8 minutes ?"
+    solution: "Entre 4 et 8 minutes, la température passe de 80 à 140 °C : au milieu (6 min), elle est de 110 °C. Avant 8 minutes, elle gagne 15 °C par minute ($\\frac{60}{4}$) ; après, 10 °C par minute ($\\frac{40}{4}$) : la montée est plus rapide avant 8 minutes."
+    commentaire: "Une courbe plus pentue signifie une variation plus rapide."
+contreExemples:
+  - enonce: "Au bout de 110 minutes, la température du four est de 6 °C (on a lu l'abscisse à la place de l'ordonnée)."
+    pourquoiFaux: "La température est sur l'axe vertical et le temps sur l'axe horizontal : 110 °C correspond à 6 minutes, pas l'inverse."
+  - enonce: "La courbe descend entre 10 et 20 minutes, donc le temps diminue."
+    pourquoiFaux: "Le temps augmente toujours de gauche à droite ; c'est la grandeur de l'axe vertical (par exemple la température) qui diminue."
+erreursFrequentes:
+  - erreur: "Lire la graduation sans tenir compte de l'échelle (un carreau ne vaut pas toujours 1)."
+    cause: "L'élève compte les carreaux au lieu de lire les graduations."
+    commentAider: "Faire repérer deux graduations voisines et calculer ce que vaut un carreau."
+  - erreur: "Donner la valeur sans unité."
+    cause: "L'élève oublie que la lecture a un sens physique."
+    commentAider: "Faire relire la question et reprendre l'unité de l'axe correspondant."
+expliquer:
+  - "Utiliser une carte routière de la vie courante : on lit un nom sur la colonne, un nom sur la ligne, on suit les deux lignes jusqu'à se croiser. Pour un graphique, on suit une ligne jusqu'à la courbe."
+  - "Poser une règle ou un crayon à l'horizontale ou à la verticale pour guider le regard."
+  - "Faire inventer une histoire qui correspond à la courbe (un four qui chauffe puis se stabilise), pour donner du sens à l'évolution."
+questions:
+  - question: "Sur l'axe horizontal, on lit le temps. Comment trouve-t-on la température à 8 minutes ?"
+    reponseAttendue: "On monte depuis 8 jusqu'à la courbe, puis on lit sur l'axe vertical."
+  - question: "Comment trouver au bout de quel temps on atteint une température donnée ?"
+    reponseAttendue: "On part de la température sur l'axe vertical, on rejoint la courbe, puis on lit le temps sur l'axe horizontal."
+  - question: "Une courbe est horizontale entre deux instants : que peut-on dire ?"
+    reponseAttendue: "La grandeur de l'axe vertical est constante entre ces deux instants."
+  - question: "Pourquoi écrire l'unité dans la réponse ?"
+    reponseAttendue: "Parce qu'une valeur lue sans unité n'a pas de sens (110 quoi ?)."
+vocabulaire:
+  - terme: "image"
+    definition: "Valeur lue sur l'axe vertical qui correspond à une valeur donnée de l'axe horizontal."
+  - terme: "antécédent"
+    definition: "Valeur de l'axe horizontal qui correspond à une valeur donnée de l'axe vertical."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

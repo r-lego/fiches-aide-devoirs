@@ -1,0 +1,79 @@
+id: maths/protocole-construction-4e
+titre: "Écrire et mettre en œuvre un protocole de construction"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.protocole-construction
+prerequis: [maths/construire-triangles-5e, maths/mediatrices-cercle-circonscrit-5e, maths/lexique-codage-figures-6e]
+voirAussi: [maths/cas-egalite-triangles-4e, maths/translation-4e, maths/boucles-conditions-4e]
+dureeLecture: 4
+enBref: >
+  Un protocole de construction est la liste ordonnée des étapes qui permettent de tracer une figure : chaque phrase indique
+  quel objet on construit et avec quel instrument ou quelle propriété. Il doit être assez précis pour qu'une autre personne trace la même figure.
+programme:
+  attendus:
+    - "Mettre en œuvre un protocole de construction donné (compas, règle, équerre, rapporteur ou logiciel de géométrie dynamique)."
+    - "Écrire un protocole de construction d'une figure, en s'appuyant sur les propriétés connues (triangles, théorème de Pythagore, Thalès, cosinus, translation)."
+  horsProgramme: []
+comprendre: |
+  Un **protocole de construction** (ou programme de construction) décrit une figure par des étapes : « Tracer le segment [AB]
+  de 6 cm. Tracer le cercle de centre A et de rayon 4 cm… ». Chaque étape doit utiliser des objets déjà construits.
+  Pour le **mettre en œuvre**, on lit les étapes dans l'ordre et on trace à main levée une figure pour se repérer, puis on
+  construit avec soin. Pour en **écrire un**, on part de la figure, on repère ce que l'on sait construire (un
+  triangle avec ses trois côtés, un angle donné, un cercle de rayon donné, une parallèle, une translation…), puis on
+  l'organise en étapes ordonnées. On s'aide d'un schéma à main levée codé.
+  Un bon protocole précise : les noms des points, les longueurs ou angles, les instruments, et les propriétés utilisées. Il peut
+  servir aussi à construire la figure sur un logiciel de géométrie dynamique.
+methode:
+  etapes:
+    - "Faire un schéma à main levée de la figure, en codant les longueurs et les angles connus."
+    - "Choisir un point de départ et une première construction possible (un segment, un cercle…)."
+    - "Écrire une étape par phrase, chacune appuyée sur des objets déjà construits."
+    - "Préciser les longueurs, les angles, les instruments ou les propriétés utilisées."
+    - "Vérifier en traçant la figure, en suivant seulement le protocole, et mesurer pour contrôler."
+  redaction: "On numérote les étapes : « 1. Tracer [AB] de 5 cm. 2. Tracer le cercle de centre A de rayon 5 cm. 3. Tracer le cercle de centre B de rayon 5 cm. 4. Nommer C un point d'intersection des deux cercles. 5. Tracer [AC] et [BC]. »"
+exemples:
+  - enonce: "Écrire un protocole de construction d'un triangle équilatéral ABC de côté 5 cm."
+    solution: "1. Tracer [AB] de 5 cm. 2. Tracer le cercle de centre A de rayon 5 cm. 3. Tracer le cercle de centre B de rayon 5 cm. 4. Nommer C un point d'intersection des deux cercles. 5. Tracer [AC] et [BC]."
+    commentaire: "AC = AB = BC = 5 cm : on utilise les rayons des cercles."
+  - enonce: "Mettre en œuvre : « Tracer un cercle de centre O et de rayon 3 cm. Placer un point A sur ce cercle. Tracer la perpendiculaire à (OA) passant par A. Placer sur cette droite le point B tel que AB = 4 cm. Tracer [OB]. » Quelle est la longueur OB ?"
+    solution: "Le triangle OAB est rectangle en A, avec OA = 3 cm et AB = 4 cm. D'après le théorème de Pythagore, $OB^2 = 3^2 + 4^2 = 25$, donc $OB = 5$ cm."
+    commentaire: "On peut contrôler la figure en mesurant OB."
+  - enonce: "Écrire un protocole de construction d'un parallélogramme ABDC à partir d'un triangle ABC, en utilisant une translation."
+    solution: "1. Construire le triangle ABC. 2. Construire le point D, image de C par la translation qui transforme A en B. 3. Tracer [BD] et [CD]. ABDC est un parallélogramme."
+    commentaire: "On utilise la conservation des longueurs et du parallélisme par la translation."
+contreExemples:
+  - enonce: "Protocole : « Tracer un triangle ABC. Tracer la hauteur. » (protocole suffisant)"
+    pourquoiFaux: "Il manque les longueurs du triangle (on ne peut pas le construire de façon unique) et la hauteur n'est pas précisée : issue de quel sommet ?"
+  - enonce: "« Tracer le cercle de centre B passant par C avant d'avoir construit B ou C. » (étapes dans un ordre quelconque)"
+    pourquoiFaux: "On ne peut utiliser un point que s'il a déjà été construit. Les étapes doivent être ordonnées."
+erreursFrequentes:
+  - erreur: "Écrire des phrases vagues (« tracer un cercle ») sans centre ni rayon."
+    cause: "L'élève sait ce qu'il fait mais ne l'écrit pas pour un lecteur extérieur."
+    commentAider: "Faire suivre le protocole par un camarade : s'il hésite, la phrase manque de précision."
+  - erreur: "Utiliser une mesure à l'œil (« placer C environ ici »)."
+    cause: "Confusion entre dessin et construction."
+    commentAider: "Chercher quelle propriété donne le point exactement (intersection de cercles, perpendiculaire, parallèle…)."
+expliquer:
+  - "Comparer avec une recette de cuisine : les étapes doivent être dans l'ordre et assez précises pour que quelqu'un d'autre réussisse."
+  - "Faire un jeu : un élève dicte un protocole sans montrer sa figure, l'autre trace, puis on compare les deux figures."
+  - "Utiliser un logiciel de géométrie dynamique pour vérifier : si on déplace un point de départ, la figure doit rester correcte."
+questions:
+  - question: "Pourquoi faut-il faire d'abord un schéma à main levée ?"
+    reponseAttendue: "Pour repérer les objets, les données et l'ordre possible des constructions."
+  - question: "Quelles informations doit contenir une phrase « Tracer un cercle » ?"
+    reponseAttendue: "Le centre et le rayon (ou un point par lequel il passe)."
+  - question: "Comment placer le troisième sommet d'un triangle dont on connaît les trois côtés ?"
+    reponseAttendue: "À l'intersection de deux cercles centrés sur les extrémités d'un côté, avec les deux autres longueurs comme rayons."
+  - question: "Comment vérifier un protocole que l'on a écrit ?"
+    reponseAttendue: "En le faisant suivre ou en traçant la figure uniquement avec les étapes écrites, puis en mesurant."
+vocabulaire:
+  - terme: "protocole de construction"
+    definition: "Liste ordonnée des étapes qui permettent de tracer une figure."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

@@ -1,0 +1,73 @@
+id: francais/conjugaison-conditionnel-3e
+titre: "Le conditionnel : présent et passé"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.conjugaison-conditionnel
+prerequis: [francais/imperatif-conditionnel-6e, francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/modes-subjonctif-3e, francais/conjugaison-verbes-usuels-3e]
+dureeLecture: 4
+enBref: >
+  Le conditionnel présent se forme avec la base du futur et les terminaisons de l'imparfait (je chanterais). Le conditionnel passé se forme avec l'auxiliaire au conditionnel présent
+  et le participe passé (j'aurais chanté). Il exprime l'hypothèse, le souhait poli, le regret, ou un fait incertain.
+programme:
+  attendus:
+    - "Former et reconnaître le conditionnel présent et le conditionnel passé."
+    - "Mémoriser le conditionnel passé et ses formes pour être, avoir et les verbes réguliers et irréguliers étudiés."
+  horsProgramme: []
+comprendre: |
+  Le programme présente le **conditionnel** parmi les modes de conjugaison. Le **conditionnel présent** se forme avec la **base du futur** et les **terminaisons de l'imparfait** :
+  « je chanter**ais** », « tu finir**ais** », « il prendr**ait** », « nous viendr**ions** ». Le **conditionnel passé** se forme avec l'**auxiliaire être ou avoir au conditionnel présent** + le **participe passé** :
+  « j'aurais chanté », « elle serait venue ».
+  Il sert à exprimer une **hypothèse** (« Si j'avais le temps, je viendrais »), un **regret** ou un **reproche** (« Tu aurais pu me prévenir »), une demande **polie** (« Pourriez-vous m'aider ? »),
+  ou un fait dont on n'est pas sûr (« Selon la presse, il serait parti »).
+  Avec « si », on retrouve des correspondances : « si + imparfait » appelle le conditionnel présent ; « si + plus-que-parfait » appelle le conditionnel passé (« Si j'avais su, je serais venu »).
+  Attention à ne pas confondre le conditionnel présent (« je chanterais ») et le futur (« je chanterai ») : la terminaison n'est pas la même.
+methode:
+  etapes:
+    - "Chercher la base du futur du verbe (chanter-, finir-, viendr-)."
+    - "Ajouter la terminaison de l'imparfait : -ais, -ais, -ait, -ions, -iez, -aient."
+    - "Pour le conditionnel passé : conjuguer l'auxiliaire (être ou avoir) au conditionnel présent, puis ajouter le participe passé (accordé si l'auxiliaire est être)."
+    - "Vérifier le sens : hypothèse, souhait, regret, politesse."
+  redaction: "À l'oral : « Conditionnel passé de « venir » à « elle » : « serait » (être au conditionnel) + « venue » (accordé) : elle serait venue. »"
+exemples:
+  - enonce: "Conjuguer « finir » au conditionnel présent à la 2e personne du singulier."
+    solution: "Tu finirais."
+    commentaire: "Base du futur « finir- » + terminaison « -ais »."
+  - enonce: "Conjuguer « venir » au conditionnel présent à la 1re personne du pluriel."
+    solution: "Nous viendrions."
+    commentaire: "Base du futur « viendr- » + « -ions »."
+  - enonce: "Compléter : « Si j'avais su, je ___ (venir, conditionnel passé). »"
+    solution: "Je serais venu."
+    commentaire: "Auxiliaire être au conditionnel présent + participe passé « venu »."
+  - enonce: "Conjuguer « pouvoir » au conditionnel passé à la 3e personne du pluriel."
+    solution: "Ils auraient pu."
+contreExemples:
+  - enonce: "(Phrase fausse) « Si j'aurais su, je serais venu. »"
+    pourquoiFaux: "Après « si » on n'emploie pas le conditionnel : on utilise le plus-que-parfait. « Si j'avais su, je serais venu. »"
+erreursFrequentes:
+  - erreur: "Confondre futur et conditionnel présent (« je chanterai » / « je chanterais »)."
+    cause: "Les deux formes ont la même base et se prononcent presque de la même façon."
+    commentAider: "Remplacer le sujet par « nous » : « nous chanterons » (futur) / « nous chanterions » (conditionnel)."
+  - erreur: "Ne pas accorder le participe passé avec « être » au conditionnel passé."
+    cause: "L'élève oublie la règle d'accord."
+    commentAider: "Rappeler : avec être, le participe s'accorde avec le sujet (« elle serait venue »)."
+expliquer:
+  - "Faire jouer une situation : « Si j'avais un million… » : l'élève produit des conditionnels présent pour rêver, puis des conditionnels passé pour regretter (« J'aurais dû… »)."
+  - "Tableau comparatif : futur / conditionnel présent / conditionnel passé pour un même verbe."
+questions:
+  - question: "Quelle est la terminaison du conditionnel présent à la 1re personne du pluriel ?"
+    reponseAttendue: "-ions (nous chanterions)."
+  - question: "Comment forme-t-on le conditionnel passé de « manger » à « elle » ?"
+    reponseAttendue: "Elle aurait mangé."
+  - question: "Quelle phrase est correcte : « si j'aurais su » ou « si j'avais su » ?"
+    reponseAttendue: "« si j'avais su » : après « si », pas de conditionnel."
+vocabulaire:
+  - terme: "conditionnel"
+    definition: "Forme verbale (présent ou passé) qui exprime l'hypothèse, le souhait, le regret ou la politesse."
+pourAllerPlusLoin: |
+  Certaines grammaires analysent le conditionnel comme un temps de l'indicatif ; en classe, on suit la présentation de l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

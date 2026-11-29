@@ -1,0 +1,78 @@
+id: maths/divisibilite-problemes-4e
+titre: "Problèmes de divisibilité : bouquets, engrenages, phénomènes qui se répètent"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.divisibilite-problemes
+prerequis: [maths/decomposition-facteurs-premiers-4e, maths/multiples-diviseurs-5e]
+voirAussi: [maths/fractions-simplifier-4e]
+dureeLecture: 5
+enBref: >
+  Quand il faut partager ou regrouper en parts identiques sans reste, on cherche les diviseurs communs de deux nombres.
+  Quand deux phénomènes se répètent à intervalles réguliers, on cherche leurs multiples communs. Les décompositions
+  en facteurs premiers aident à les trouver.
+programme:
+  attendus:
+    - "Modéliser et résoudre des problèmes simples mettant en jeu la divisibilité et les nombres premiers."
+    - "Trouver les diviseurs communs de deux nombres (partages) et leurs multiples communs (phénomènes périodiques, engrenages)."
+  horsProgramme: []
+comprendre: |
+  Deux grandes familles de problèmes apparaissent.
+  **Partager en parts identiques** (bouquets, rangées, paquets) : on cherche les **diviseurs communs** des quantités. Un fleuriste a 434 roses et
+  620 tulipes et veut faire des bouquets identiques en utilisant toutes les fleurs. Avec $434 = 2 \times 7 \times 31$ et $620 = 2^2 \times 5 \times 31$, les diviseurs
+  communs sont ceux de $2 \times 31 = 62$ : 1, 2, 31 et 62. Il peut donc faire 1, 2, 31 ou 62 bouquets. Avec 62 bouquets : $434 \div 62 = 7$ roses et
+  $620 \div 62 = 10$ tulipes par bouquet.
+  **Phénomènes qui se répètent** (deux feux qui clignotent, deux engrenages) : on cherche les **multiples communs**. Si un feu clignote toutes les 12 s et l'autre
+  toutes les 18 s, ils clignotent ensemble toutes les 36 s (plus petit multiple commun). Pour deux roues de 12 et 20 dents, elles reviennent dans la position
+  de départ après 60 dents : la première a fait 5 tours, la seconde 3 tours.
+  La décomposition en facteurs premiers donne les diviseurs communs (facteurs en commun) et les multiples communs (tous les facteurs, avec le plus grand exposant).
+methode:
+  etapes:
+    - "Traduire la situation : partage en parts identiques (diviseurs communs) ou répétition (multiples communs) ?"
+    - "Décomposer les nombres en facteurs premiers ou lister les diviseurs/multiples."
+    - "Trouver les diviseurs communs ou le plus petit multiple commun."
+    - "Interpréter dans le contexte (nombre de bouquets, de tours, temps écoulé) et répondre par une phrase."
+  redaction: "Sur la copie : « $434 = 2 \\times 7 \\times 31$ et $620 = 2^2 \\times 5 \\times 31$. Les diviseurs communs sont ceux de 62 : 1, 2, 31, 62. Le fleuriste peut faire 1, 2, 31 ou 62 bouquets. »"
+exemples:
+  - enonce: "Un fleuriste dispose de 434 roses et 620 tulipes. Il veut réaliser des bouquets tous identiques en utilisant toutes les fleurs. Quelles compositions sont possibles ?"
+    solution: "$434 = 2 \\times 7 \\times 31$ ; $620 = 2^2 \\times 5 \\times 31$. Diviseurs communs : 1, 2, 31, 62. Possibilités : 1 bouquet (434 roses, 620 tulipes), 2 bouquets (217 et 310), 31 bouquets (14 et 20), 62 bouquets (7 et 10)."
+  - enonce: "Deux feux clignotent, l'un toutes les 12 s, l'autre toutes les 18 s. Ils s'allument ensemble à 0 s. Quand le refont-ils ?"
+    solution: "Multiples de 12 : 12, 24, 36… Multiples de 18 : 18, 36… Ils se retrouvent au bout de 36 s."
+  - enonce: "Deux roues dentées de 12 et de 20 dents s'engrènent. Combien de tours chacune doit-elle faire pour revenir dans sa position de départ ?"
+    solution: "Plus petit multiple commun de 12 et 20 : 60. La première fait $60 \\div 12 = 5$ tours, la seconde $60 \\div 20 = 3$ tours."
+contreExemples:
+  - enonce: "« 434 roses et 620 tulipes : on peut faire 5 bouquets identiques en utilisant toutes les fleurs »"
+    pourquoiFaux: "5 ne divise pas 434 ($434 = 5 \\times 86 + 4$), donc on ne peut pas répartir les roses sans reste."
+erreursFrequentes:
+  - erreur: "Chercher des multiples communs quand il faut des diviseurs communs (ou l'inverse)."
+    cause: "L'élève ne distingue pas « partager » et « se répéter »."
+    commentAider: "Demander : « Est-ce qu'on coupe en parts égales (diviseurs) ou est-ce qu'on attend le retour d'un phénomène (multiples) ? »"
+  - erreur: "S'arrêter à un seul diviseur commun et oublier les autres compositions."
+    cause: "L'élève ne liste pas tous les diviseurs communs."
+    commentAider: "Lister tous les diviseurs du plus grand diviseur commun trouvé."
+expliquer:
+  - "Faire un dessin : 434 jetons et 620 jetons à répartir dans des boîtes identiques, sans reste."
+  - "Pour les feux, dessiner une frise du temps et marquer les clignotements de chaque feu avec deux couleurs."
+  - "Pour les roues, marquer une dent à la main : on compte les dents qui passent."
+questions:
+  - question: "Combien de bouquets identiques peut-on faire avec 434 roses et 620 tulipes ?"
+    reponseAttendue: "1, 2, 31 ou 62 bouquets."
+  - question: "Dans le cas de 62 bouquets, quelle est la composition d'un bouquet ?"
+    reponseAttendue: "7 roses et 10 tulipes."
+  - question: "Deux feux clignotent toutes les 12 s et toutes les 18 s. Quand clignotent-ils ensemble ?"
+    reponseAttendue: "Toutes les 36 s."
+  - question: "Pourquoi ne peut-on pas faire 5 bouquets avec 434 roses ?"
+    reponseAttendue: "Parce que 434 n'est pas divisible par 5."
+vocabulaire:
+  - terme: "diviseur commun"
+    definition: "Nombre qui divise à la fois deux entiers."
+  - terme: "multiple commun"
+    definition: "Nombre qui est un multiple de chacun des deux entiers."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

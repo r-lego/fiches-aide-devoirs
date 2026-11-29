@@ -1,0 +1,78 @@
+id: francais/formation-temps-simples-composes-3e
+titre: "Former les temps simples et les temps composés"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.formation-temps-simples
+  - college-c4-2020.francais.3e.etude-de-la-langue.temps-composes
+prerequis: [francais/morphologie-temps-simples-composes-5e, francais/temps-composes-6e, francais/radical-terminaison-verbes-5e]
+voirAussi: [francais/conjugaison-verbes-usuels-3e, francais/voix-passive-3e]
+dureeLecture: 5
+enBref: >
+  Un verbe conjugué se décompose en radical et terminaison (marque de temps, marque de personne). Les temps simples se forment à partir des bases verbales du verbe ;
+  les temps composés associent l'auxiliaire être ou avoir, conjugué à un temps simple, et le participe passé (é, i, u ou forme à consonne finale).
+programme:
+  attendus:
+    - "Former les temps simples à partir des bases verbales (indicatif, impératif présent, subjonctif présent, conditionnel présent)."
+    - "Construire les temps composés correspondant aux temps simples et connaître les formes du participe passé (é, i, u et formes avec consonne finale)."
+    - "Maîtriser la formation des temps simples et des temps composés à tous les modes."
+  horsProgramme: []
+comprendre: |
+  Une forme verbale se découpe en **radical** (qui porte le sens) et **terminaison** (qui porte le temps et la personne) : « chant- » + « -erons » : nous chanterons. Un verbe peut avoir
+  plusieurs **bases verbales** : « prendre » a pren- (nous prenons), prend- (il prend), pr- (ils prennent) et prendr- (futur et conditionnel : je prendrai).
+  Connaître les bases permet de former les temps **simples** : présent, imparfait, passé simple, futur, conditionnel présent, subjonctif présent, impératif présent.
+  Les **temps composés** se forment avec l'**auxiliaire** (être ou avoir) conjugué à un temps simple, suivi du **participe passé**. À chaque temps simple de l'indicatif correspond
+  un temps composé : présent → passé composé (j'ai fini), imparfait → plus-que-parfait (j'avais fini), passé simple → passé antérieur (j'eus fini), futur → futur antérieur (j'aurai fini).
+  Le participe passé a des formes en **é** (chanté), **i** (fini), **u** (vendu) et des formes à consonne finale (pris, mis, écrit, ouvert, fait, dit). Ces mêmes principes s'appliquent aux modes du subjonctif, du conditionnel et de l'impératif.
+methode:
+  etapes:
+    - "Repérer le temps et le mode demandés, et la personne."
+    - "Pour un temps simple : choisir la bonne base verbale, puis ajouter la terminaison correspondante."
+    - "Pour un temps composé : choisir l'auxiliaire (être ou avoir), le conjuguer au temps simple correspondant."
+    - "Écrire le participe passé (é, i, u, ou forme à consonne finale) et l'accorder si nécessaire."
+    - "Relire en vérifiant le sujet et la terminaison."
+  redaction: "À l'oral : « Futur de « finir » à « nous » : radical « finir- », terminaison « -ons » : nous finirons. »"
+exemples:
+  - enonce: "Conjuguer « finir » au futur, à la 1re personne du pluriel."
+    solution: "Nous finirons."
+    commentaire: "Base verbale « finir- » (infinitif) + terminaison « -ons »."
+  - enonce: "Conjuguer « prendre » à l'imparfait, à la 2e personne du pluriel."
+    solution: "Vous preniez."
+    commentaire: "Base « pren- » (celle de « nous prenons ») + terminaison « -iez »."
+  - enonce: "Conjuguer « partir » au plus-que-parfait, à la 3e personne du pluriel (ils)."
+    solution: "Ils étaient partis."
+    commentaire: "Auxiliaire être à l'imparfait + participe passé « parti » accordé avec le sujet."
+  - enonce: "Conjuguer « écrire » au futur antérieur, à la 3e personne du singulier (elle)."
+    solution: "Elle aura écrit."
+    commentaire: "Auxiliaire avoir au futur + participe passé « écrit » (forme à consonne finale)."
+contreExemples:
+  - enonce: "(Forme fausse) « Elle a prit un livre. »"
+    pourquoiFaux: "Le participe passé de « prendre » est « pris » (forme à consonne finale), pas « prit », qui est le passé simple."
+erreursFrequentes:
+  - erreur: "Confondre participe passé et forme du passé simple (« il a prit »)."
+    cause: "Les deux formes se prononcent presque de la même manière."
+    commentAider: "Remplacer par un verbe du 1er groupe : « il a chanté » ; on obtient un participe en « é » : on écrit « pris » avec un s."
+  - erreur: "Choisir le mauvais auxiliaire."
+    cause: "L'élève ne sait pas quels verbes se conjuguent avec être."
+    commentAider: "Rappeler les verbes de mouvement ou de changement d'état (partir, venir, arriver, naître…) et les formes pronominales, qui se conjuguent avec être."
+expliquer:
+  - "Comparer la conjugaison à un jeu de construction : le radical est la base, la terminaison la pièce qui se pose dessus. On change de pièce pour changer de temps ou de personne."
+  - "Faire construire un tableau à quatre colonnes : présent, passé composé, imparfait, plus-que-parfait pour un même verbe : l'élève voit que le temps composé reprend la forme du temps simple de l'auxiliaire."
+questions:
+  - question: "Comment forme-t-on le plus-que-parfait ?"
+    reponseAttendue: "Auxiliaire être ou avoir à l'imparfait + participe passé."
+  - question: "Quel est le participe passé de « ouvrir » et de « mettre » ?"
+    reponseAttendue: "« ouvert » et « mis »."
+  - question: "Quel temps composé correspond au futur ?"
+    reponseAttendue: "Le futur antérieur (j'aurai fini)."
+vocabulaire:
+  - terme: "base verbale"
+    definition: "Forme du radical d'un verbe qui sert à former certains temps (pren-, prend-, prendr-)."
+  - terme: "temps composé"
+    definition: "Temps formé d'un auxiliaire conjugué et du participe passé."
+pourAllerPlusLoin: |
+  Les verbes pronominaux se conjuguent avec l'auxiliaire être et leur participe passé suit des règles d'accord particulières.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,75 @@
+id: maths/fractions-simplifier-4e
+titre: "Simplifier une fraction pour la rendre irréductible"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.fractions-simplifier
+prerequis: [maths/egalite-fractions-4e, maths/decomposition-facteurs-premiers-4e]
+voirAussi: [maths/rationnels-operations-4e]
+dureeLecture: 4
+enBref: >
+  Simplifier une fraction, c'est diviser son numérateur et son dénominateur par un même diviseur commun. Elle est irréductible quand
+  le numérateur et le dénominateur n'ont plus d'autre diviseur commun que 1 : $\frac{140}{135} = \frac{28}{27}$.
+programme:
+  attendus:
+    - "Simplifier une fraction pour la rendre irréductible (par exemple $\\frac{140}{135}$)."
+    - "Utiliser les nombres premiers et les critères de divisibilité pour trouver des diviseurs communs."
+  horsProgramme: []
+comprendre: |
+  Diviser le numérateur et le dénominateur par le même nombre non nul donne une fraction égale : $\frac{24}{36} = \frac{24 \div 12}{36 \div 12} = \frac{2}{3}$.
+  Simplifier, c'est faire cette division pour obtenir une fraction plus simple. La fraction est **irréductible** quand on ne peut plus
+  simplifier : numérateur et dénominateur n'ont alors pas d'autre diviseur commun que 1.
+  Pour simplifier, on cherche des diviseurs communs avec les critères de divisibilité (2, 3, 5, 9, 10) ou avec la décomposition en facteurs
+  premiers : $\frac{462}{630} = \frac{2 \times 3 \times 7 \times 11}{2 \times 3^2 \times 5 \times 7} = \frac{11}{15}$, on barre les facteurs communs.
+  On peut simplifier en plusieurs fois (par 5, puis par 2…) : on obtient le même résultat final, si on va jusqu'au bout.
+  Exemple : $\frac{140}{135}$ : les deux nombres sont multiples de 5, donc $\frac{140}{135} = \frac{28}{27}$. Comme $28 = 2^2 \times 7$ et $27 = 3^3$, aucun facteur n'est commun : la fraction est irréductible.
+methode:
+  etapes:
+    - "Chercher un diviseur commun au numérateur et au dénominateur (critères de divisibilité, nombres premiers)."
+    - "Diviser le numérateur et le dénominateur par ce diviseur."
+    - "Recommencer jusqu'à ce qu'il n'y ait plus de diviseur commun autre que 1."
+    - "Vérifier avec la décomposition en facteurs premiers que la fraction obtenue est irréductible."
+  redaction: "Sur la copie : $\\frac{140}{135} = \\frac{140 \\div 5}{135 \\div 5} = \\frac{28}{27}$, fraction irréductible."
+exemples:
+  - enonce: "Simplifier $\\frac{24}{36}$."
+    solution: "$\\frac{24}{36} = \\frac{12}{18} = \\frac{2}{3}$ (en divisant par 12 d'un coup)."
+  - enonce: "Simplifier $\\frac{140}{135}$."
+    solution: "$\\frac{140}{135} = \\frac{28}{27}$ en divisant par 5. Irréductible car $28 = 2^2 \\times 7$ et $27 = 3^3$."
+  - enonce: "Rendre irréductible $\\frac{462}{630}$."
+    solution: "$462 = 2 \\times 3 \\times 7 \\times 11$ et $630 = 2 \\times 3^2 \\times 5 \\times 7$, donc $\\frac{462}{630} = \\frac{11}{3 \\times 5} = \\frac{11}{15}$."
+contreExemples:
+  - enonce: "« $\\frac{12}{18} = \\frac{6}{12}$ car on a retiré 6 en haut et en bas »"
+    pourquoiFaux: "Soustraire le même nombre ne conserve pas la valeur : $\\frac{12}{18} = \\frac{2}{3} \\approx 0{,}67$ alors que $\\frac{6}{12} = 0{,}5$. Il faut diviser par un diviseur commun (ici 6) : $\\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}$."
+erreursFrequentes:
+  - erreur: "Soustraire le même nombre en haut et en bas ($\\frac{8}{12} = \\frac{4}{8}$)."
+    cause: "L'élève confond simplifier (diviser) et réduire (soustraire)."
+    commentAider: "Faire vérifier avec la calculatrice : $\\frac{8}{12} \\approx 0{,}67$ et $\\frac{4}{8} = 0{,}5$."
+  - erreur: "S'arrêter alors que la fraction n'est pas irréductible."
+    cause: "L'élève ne cherche pas systématiquement tous les facteurs communs."
+    commentAider: "Utiliser la décomposition en facteurs premiers pour contrôler."
+expliquer:
+  - "Partir de la barre de chocolat : $\\frac{6}{8}$ de tablette est la même quantité que $\\frac{3}{4}$, avec des parts plus grosses (on regroupe les carrés deux par deux)."
+  - "Faire écrire les décompositions en facteurs premiers en haut et en bas, puis barrer les facteurs communs."
+  - "Faire vérifier à la calculatrice que la fraction obtenue a la même écriture décimale."
+questions:
+  - question: "Simplifie $\\frac{24}{36}$."
+    reponseAttendue: "$\\frac{2}{3}$."
+  - question: "Simplifie $\\frac{140}{135}$."
+    reponseAttendue: "$\\frac{28}{27}$ (divisés par 5), irréductible."
+  - question: "Comment sait-on qu'une fraction est irréductible ?"
+    reponseAttendue: "Quand numérateur et dénominateur n'ont pas d'autre diviseur commun que 1."
+  - question: "La fraction $\\frac{15}{28}$ est-elle irréductible ?"
+    reponseAttendue: "Oui : $15 = 3 \\times 5$ et $28 = 2^2 \\times 7$ n'ont aucun facteur commun."
+vocabulaire:
+  - terme: "fraction irréductible"
+    definition: "Fraction qu'on ne peut plus simplifier."
+  - terme: "diviseur commun"
+    definition: "Nombre qui divise à la fois le numérateur et le dénominateur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

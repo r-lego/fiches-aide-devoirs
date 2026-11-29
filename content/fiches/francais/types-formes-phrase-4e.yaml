@@ -1,0 +1,73 @@
+id: francais/types-formes-phrase-4e
+titre: "Types et formes de phrase"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.types-formes-phrase
+prerequis: [francais/types-de-phrases-5e, francais/formes-de-phrases-exclamative-negative-5e]
+voirAussi: [francais/phrase-impersonnelle-4e, francais/voix-passive-4e]
+dureeLecture: 4
+enBref: >
+  Toute phrase a un type (déclaratif, interrogatif ou impératif) et peut prendre une ou plusieurs formes (négative, passive, exclamative, impersonnelle). Une phrase peut donc être, par exemple, impérative et négative et exclamative à la fois.
+programme:
+  attendus:
+    - "Identifier le type d'une phrase : déclaratif, interrogatif, impératif."
+    - "Identifier ses formes : négative, passive, exclamative, impersonnelle."
+    - "Combiner type et formes dans l'analyse d'une même phrase."
+  horsProgramme: []
+comprendre: |
+  Le **type** dit ce que fait la phrase. Le déclaratif informe (« Tu viens. »), l'interrogatif pose une question (« Viens-tu ? »),
+  l'impératif donne un ordre ou un conseil (« Viens. »). Chaque phrase a un seul type.
+  Les **formes** viennent s'ajouter au type. La forme **négative** emploie « ne… pas » et les mots voisins ; la forme **exclamative** exprime
+  une émotion (point d'exclamation, mot exclamatif) ; la forme **passive** met en tête ce qui subit l'action (« Le chien est
+  caressé par l'enfant ») ; la forme **impersonnelle** a pour sujet un « il » qui ne désigne personne (« Il pleut »).
+  L'exclamation n'est donc pas un type mais une forme. Une phrase sans forme particulière (déclarative, positive, active, non exclamative)
+  est la phrase de base : on ne parle pas de « forme positive » ni de « forme active ».
+  Ainsi « Ne mange pas ça ! » est de type impératif, à la forme négative et exclamative.
+methode:
+  etapes:
+    - "Chercher le type : la phrase informe, interroge ou ordonne ?"
+    - "Chercher la négation (ne… pas, ne… jamais…)."
+    - "Chercher l'exclamation (point d'exclamation, « quel », « comme »)."
+    - "Chercher le passif (être + participe passé, complément d'agent) et l'impersonnel (« il » sans référent)."
+exemples:
+  - enonce: "Donner le type : Viens-tu demain ?"
+    solution: "Type interrogatif."
+  - enonce: "Analyser : Ne mange pas ça !"
+    solution: "Type impératif ; formes négative et exclamative."
+  - enonce: "Analyser : Quel beau temps il fait !"
+    solution: "Type déclaratif ; forme exclamative."
+  - enonce: "Analyser : Il est arrivé un accident."
+    solution: "Type déclaratif ; forme impersonnelle."
+    commentaire: "« Il » ne désigne personne : c'est le sujet impersonnel."
+contreExemples:
+  - enonce: "Je me demande s'il viendra. (phrase déclarative, contrairement aux apparences)"
+    pourquoiFaux: "Elle contient une question rapportée (subordonnée interrogative indirecte), mais la phrase entière informe : elle est de type déclaratif, sans point d'interrogation."
+erreursFrequentes:
+  - erreur: "Dire que l'exclamative est un type de phrase."
+    cause: "On confond le point d'exclamation, très visible, avec le type de la phrase."
+    commentAider: "Rappeler : l'exclamation est une forme ; la phrase « Quel beau temps ! » reste déclarative."
+expliquer:
+  - "Faire une affiche à deux colonnes : à gauche les trois types (on n'en choisit qu'un), à droite les formes (on peut en cumuler plusieurs)."
+  - "Faire transformer une phrase : « Tu manges » devient « Manges-tu ? » (type) puis « Ne manges-tu pas ? » (forme négative en plus)."
+  - "Partir de la voix : une phrase a toujours une mélodie qui trahit son type (montante pour la question, descendante pour l'ordre)."
+questions:
+  - question: "Quel est le type de « Range ta chambre. » ?"
+    reponseAttendue: "Impératif."
+  - question: "Combien de types de phrases existe-t-il, et lesquels ?"
+    reponseAttendue: "Trois : déclaratif, interrogatif, impératif."
+  - question: "« Il ne pleut pas ! » : quelles formes ?"
+    reponseAttendue: "Négative, impersonnelle et exclamative."
+vocabulaire:
+  - terme: "type de phrase"
+    definition: "Ce que fait la phrase : déclarative, interrogative ou impérative."
+  - terme: "forme de phrase"
+    definition: "Façon particulière de construire la phrase : négative, passive, exclamative, impersonnelle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

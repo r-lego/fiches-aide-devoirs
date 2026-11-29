@@ -1,0 +1,91 @@
+id: francais/exprimer-avis-oeuvre-oral-ecrit-3e
+titre: "Donner son avis sur une œuvre, à l'oral et à l'écrit"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.langage-oral.partager-point-de-vue-oral
+  - college-c4-2020.francais.3e.ecriture.formuler-reception-oeuvre
+  - college-c4-2020.francais.3e.ecriture.communiquer-par-ecrit
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+  - francais/prendre-la-parole-5e
+voirAussi:
+  - francais/ecrire-texte-argumentatif-3e
+  - francais/choisir-lire-oeuvres-3e
+dureeLecture: 5
+enBref: >
+  Donner son avis sur un livre, un film ou un tableau, ce n'est pas dire « j'aime » ou « je n'aime pas » :
+  il faut exprimer une émotion ou une impression, la justifier avec des éléments précis de l'œuvre, et
+  employer des mots justes, en pensant à celui qui lit ou qui écoute.
+programme:
+  attendus:
+    - "Exprimer un avis personnel à propos d'une œuvre ou d'une situation avec un vocabulaire précis, en visant à faire partager son point de vue."
+    - "Rendre compte d'une émotion ou d'une impression devant une œuvre littéraire ou artistique ; entre deux œuvres, présenter et justifier une préférence."
+    - "Formuler par écrit sa réception d'une œuvre."
+    - "Communiquer par écrit un sentiment, un point de vue, un jugement argumenté en tenant compte du destinataire et en respectant les principales normes de la langue écrite."
+  horsProgramme: []
+comprendre: |
+  Une œuvre provoque une **réaction** : plaisir, surprise, ennui, émotion. Donner son avis consiste à dire cette
+  réaction (**ce que je ressens**), puis à la **justifier** (**pourquoi, grâce à quoi dans l'œuvre**) : une scène, un
+  personnage, une image, un passage, une façon d'écrire. Un avis argumenté se reconnaît à ses raisons et à ses
+  exemples précis. Le **vocabulaire** compte : « bien » ou « nul » disent peu, alors que « émouvant »,
+  « haletant », « drôle », « poignant », « déroutant » précisent l'effet. Il faut aussi tenir compte du
+  **destinataire** : on ne parle pas de la même façon à un ami (lettre, message), à la classe (oral) ou dans un
+  blog (article). À l'écrit, on soigne l'orthographe et la ponctuation. Quand on compare deux œuvres,
+  on dit laquelle on préfère et on explique ce qui les distingue, sans dévaloriser l'autre. Pour l'adulte
+  qui aide : demander « qu'est-ce qui t'a marqué ? » puis « où, dans le livre, le vois-tu ? ».
+methode:
+  etapes:
+    - "Dire l'impression d'ensemble en une phrase (ce que j'ai ressenti)."
+    - "Trouver deux raisons, chacune appuyée sur un élément précis de l'œuvre (scène, personnage, image, mot cité)."
+    - "Choisir des mots précis pour décrire l'effet produit et éviter « bien », « nul », « super »."
+    - "Adapter le ton et la forme au destinataire (ami, classe, lecteurs d'un site) ; à l'oral, regarder les auditeurs."
+    - "Conclure en donnant envie, ou non, de découvrir l'œuvre ; à l'écrit, relire pour corriger orthographe et ponctuation."
+  redaction: "Modèle : « J'ai été touché(e) par … D'abord, parce que … (exemple précis). Ensuite, parce que … (exemple précis). C'est pourquoi je recommande / je ne recommande pas ce livre à … »"
+exemples:
+  - enonce: "Écrire à un ami pour lui recommander un roman lu en lecture cursive."
+    solution: "« Cher Hugo, je viens de lire … et je te le conseille : l'histoire m'a tenu en haleine parce que le héros doit choisir entre deux amis, comme dans le chapitre 7. Les personnages sont crédibles et le style est simple. À bientôt ! »"
+    commentaire: "Le destinataire est un ami : ton direct, formule d'appel et de fin. Le titre exact est celui du livre lu."
+  - enonce: "Dire à l'oral son impression devant un tableau, par exemple Claude Monet, *Impression, soleil levant* (1872)."
+    solution: "« Ce tableau me donne une impression de calme : les couleurs sont douces (bleus, gris), le soleil orange est le seul point vif, et les formes sont floues, comme dans la brume du matin. »"
+    commentaire: "L'impression est justifiée par des éléments visibles : couleurs, contraste, formes."
+  - enonce: "Entre deux œuvres (par exemple *Impression, soleil levant* de Monet, 1872, et *Le Cri* de Munch, 1893), présenter et justifier une préférence."
+    solution: "« Je préfère Monet : les couleurs m'apaisent, alors que le visage du *Cri* et le ciel rouge m'angoissent. Munch m'impressionne pourtant par la force de son émotion. »"
+    commentaire: "On préfère une œuvre sans dénigrer l'autre : on reconnaît ce qui est réussi."
+contreExemples:
+  - enonce: "« J'ai bien aimé ce livre parce que c'est bien. »"
+    pourquoiFaux: "Cet avis n'est pas justifié : « c'est bien » répète « j'ai aimé ». Il manque une raison précise tirée de l'œuvre et un mot plus exact."
+  - enonce: "« Un avis personnel n'a pas besoin d'exemples, puisque chacun a le droit de penser ce qu'il veut. »"
+    pourquoiFaux: "On a le droit de ne pas aimer, mais pour faire partager son point de vue, il faut l'appuyer sur des éléments de l'œuvre. Sans exemples, l'avis ne convainc pas."
+erreursFrequentes:
+  - erreur: "Raconter l'histoire au lieu de donner son avis."
+    cause: "L'élève confond résumé et réception de l'œuvre."
+    commentAider: "Lui demander de barrer toute phrase qui raconte seulement, et de garder celles qui disent ce qu'il pense ou ressent."
+  - erreur: "Employer toujours le même vocabulaire pauvre (« bien », « sympa », « nul »)."
+    cause: "Il manque des mots pour nommer l'effet produit."
+    commentAider: "Fournir une petite liste (émouvant, drôle, inquiétant, captivant, lent, surprenant) et lui faire choisir le mot le plus juste."
+expliquer:
+  - "Comparer avec un conseil de film à un ami : on ne dit pas seulement « c'est bien », on explique ce qui plaît pour qu'il décide. C'est la même chose pour l'avis écrit."
+  - "Faire tenir un petit carnet de lecture où l'élève note, après chaque chapitre, une émotion et une phrase qui l'a marqué. Il y puisera ses exemples."
+  - "Faire écrire le même avis pour deux destinataires (un ami, un professeur) et comparer le ton."
+questions:
+  - question: "Quelle impression cette œuvre te laisse-t-elle ? En un mot ?"
+    reponseAttendue: "Un sentiment ou une impression précise (émerveillement, malaise, amusement…)."
+  - question: "Qu'est-ce qui, dans l'œuvre, te fait ressentir cela ?"
+    reponseAttendue: "Un élément précis : scène, personnage, couleur, phrase citée."
+  - question: "À qui destines-tu ton avis, et comment cela change-t-il ta façon de l'écrire ?"
+    reponseAttendue: "Le destinataire détermine le ton, le niveau de langue, la forme (lettre, message, article)."
+  - question: "Entre deux œuvres, laquelle préfères-tu et pourquoi ?"
+    reponseAttendue: "Une préférence claire, deux raisons liées aux œuvres, et un point reconnu à l'autre."
+vocabulaire:
+  - terme: "réception d'une œuvre"
+    definition: "Effet d'une œuvre sur celui qui la lit, la voit ou l'écoute : ce qu'il ressent et comprend."
+  - terme: "destinataire"
+    definition: "Personne à qui l'on s'adresse en écrivant ou en parlant."
+  - terme: "argumenter un avis"
+    definition: "Justifier son opinion par des raisons et des exemples."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

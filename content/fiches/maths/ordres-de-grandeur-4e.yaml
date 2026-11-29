@@ -81,5 +81,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Ordres de grandeur vérifiés (atome 10^-10 m, bactérie 10^-6 m, piscine 50 m, Terre-Lune 4×10^5 km, lumière 3×10^8 m/s, Terre 4×10^7 m) et calculs recalculés : justes."
+  majLe: 2026-11-29

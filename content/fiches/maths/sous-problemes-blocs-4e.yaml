@@ -1,0 +1,83 @@
+id: maths/sous-problemes-blocs-4e
+titre: "Décomposer un problème en sous-problèmes et créer un bloc personnalisé"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.algorithmique-programmation.sous-problemes-blocs
+prerequis: [maths/boucles-conditions-4e, maths/variable-informatique-4e]
+voirAussi: [maths/protocole-construction-4e]
+dureeLecture: 4
+enBref: >
+  Pour un problème compliqué, on le découpe en sous-problèmes plus simples. Chaque sous-problème peut devenir un bloc
+  personnalisé, que l'on écrit une fois et que l'on utilise autant de fois que nécessaire dans le programme principal.
+programme:
+  attendus:
+    - "Décomposer un problème en sous-problèmes."
+    - "Traduire un sous-problème en créant un bloc personnalisé et l'utiliser dans un programme."
+  horsProgramme: []
+comprendre: |
+  Dessiner une maison avec le robot est plus facile si on le découpe : « dessiner un carré (les murs) » puis « dessiner un triangle
+  (le toit) ». Chaque morceau est un **sous-problème** plus simple, que l'on peut tester seul.
+  Dans un langage à blocs, on enferme le script d'un sous-problème dans un **bloc personnalisé**, qui reçoit un nom
+  (« carré »). Une fois créé, on l'utilise comme n'importe quel bloc : le programme principal devient court et lisible
+  (« carré, avancer, triangle »). On peut donner au bloc un **paramètre** (par exemple la taille du côté), ce qui le
+  rend réutilisable pour des figures de tailles différentes.
+  Avantages : moins de blocs à écrire, des erreurs plus faciles à repérer (on teste chaque bloc séparément), et un programme
+  plus clair. Le programme principal ne contient plus que l'enchaînement des blocs.
+methode:
+  etapes:
+    - "Décrire le problème, puis le découper en parties simples (figures, calculs)."
+    - "Pour chaque partie répétée ou autonome, créer un bloc personnalisé avec un nom clair (et un paramètre si la taille varie)."
+    - "Écrire et tester chaque bloc séparément."
+    - "Assembler les blocs dans le programme principal, dans l'ordre."
+    - "Tester l'ensemble et corriger le bloc fautif si besoin."
+  redaction: "On écrit : « définir carré (côté) : répéter 4 fois [avancer de côté ; tourner de 90] ». Programme principal : « carré (50) ; avancer de 50 ; triangle (50) »."
+exemples:
+  - enonce: "On veut dessiner une maison : un carré de 50 pas de côté surmonté d'un triangle équilatéral de même côté. Proposer une décomposition."
+    solution: "Deux sous-problèmes : « carré (côté) » et « triangle (côté) ». Bloc carré : répéter 4 fois [avancer de côté ; tourner de 90]. Bloc triangle : répéter 3 fois [avancer de côté ; tourner de 120]. Le programme principal les appelle l'un après l'autre avec 50, après avoir positionné le robot."
+    commentaire: "Le robot doit être orienté correctement entre les deux blocs : c'est une étape du programme principal."
+  - enonce: "Écrire le bloc « carré (côté) » puis un programme qui dessine deux carrés côte à côte, de côtés 30 et 60 pas."
+    solution: "définir carré (côté) : répéter 4 fois [avancer de côté ; tourner de 90]. Programme : carré (30) ; avancer de 30 ; carré (60)."
+  - enonce: "Pourquoi créer un bloc « carré » pour dessiner une frise de 5 carrés égaux plutôt que de tout écrire dans le programme principal ?"
+    solution: "Le bloc est écrit une seule fois : le programme principal est « répéter 5 fois [carré ; avancer de côté] ». On évite de recopier 5 fois quatre instructions et on corrige une erreur en un seul endroit."
+contreExemples:
+  - enonce: "Un bloc personnalisé s'exécute dès qu'on l'a défini."
+    pourquoiFaux: "Définir un bloc ne l'exécute pas : il faut l'appeler dans le programme principal pour qu'il s'exécute."
+  - enonce: "Les blocs « carré (50) » et « carré (30) » nécessitent deux blocs différents."
+    pourquoiFaux: "Avec un paramètre « côté », un seul bloc « carré (côté) » convient pour toutes les tailles."
+erreursFrequentes:
+  - erreur: "Définir le bloc mais oublier de l'appeler."
+    cause: "L'élève pense que la définition suffit."
+    commentAider: "Comparer avec une recette écrite dans un livre : tant qu'on ne la suit pas, rien n'est cuisiné."
+  - erreur: "Mettre dans le bloc des instructions qui ne font pas partie du sous-problème (par exemple le déplacement vers la figure suivante)."
+    cause: "L'élève mélange les rôles du bloc et du programme principal."
+    commentAider: "Demander : « Que dessine ce bloc, rien que lui ? » et déplacer le reste dans le programme principal."
+expliquer:
+  - "Comparer avec un plan de montage de meuble : on assemble d'abord le tiroir, puis le cadre, puis on les réunit."
+  - "Faire dessiner un bonhomme : tête, corps, bras, jambes. Chaque partie est un bloc, qui peut être testé seul."
+  - "Utiliser un bloc avec paramètre comme un emporte-pièce de taille réglable : on choisit la taille à chaque utilisation."
+questions:
+  - question: "À quoi sert un bloc personnalisé ?"
+    reponseAttendue: "À enfermer un sous-problème dans un bloc nommé que l'on peut réutiliser."
+  - question: "Comment dessiner des carrés de tailles différentes avec un seul bloc ?"
+    reponseAttendue: "Avec un paramètre « côté »."
+  - question: "Quelle différence entre définir un bloc et l'appeler ?"
+    reponseAttendue: "Définir écrit le bloc, l'appeler l'exécute."
+  - question: "Comment décomposer le dessin d'une maison (murs et toit) ?"
+    reponseAttendue: "Un bloc pour le carré (les murs) et un pour le triangle (le toit)."
+vocabulaire:
+  - terme: "bloc personnalisé"
+    definition: "Bloc créé par le programmeur pour regrouper les instructions d'un sous-problème."
+  - terme: "paramètre"
+    definition: "Valeur donnée à un bloc lors de son appel (par exemple la longueur du côté)."
+pourAllerPlusLoin: |
+  Dans les attendus de fin de 4e, seuls les niveaux 1 et 2 d'algorithmique-programmation sont exigés ; la décomposition en
+  sous-problèmes avec bloc personnalisé relève du niveau 3, que certains élèves abordent. Le paramètre d'un bloc (taille du
+  côté, par exemple) est un prolongement : il n'est pas cité dans les attendus officiels.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Niveau 3 d'algorithmique (sous-problèmes, bloc personnalisé) : non exigé en fin de 4e (attendus eduscol = niveaux 1 et 2). Précisé dans pourAllerPlusLoin ; « avec ou sans paramètre » retiré des attendus officiels (paramètre non cité)."
+  majLe: 2026-11-29

@@ -1,0 +1,89 @@
+id: maths/grandeurs-composees-conversions-3e
+titre: "Grandeurs composées, conversions d'unités et cohérence des unités"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.grandeurs-mesures.grandeurs-composees
+  - college-c4-2020.maths.3e.grandeurs-mesures.conversions-grandeurs-composees
+  - college-c4-2020.maths.3e.grandeurs-mesures.coherence-unites
+prerequis: [maths/unites-volume-capacite-5e, maths/conversions-grandeurs-composees-4e, maths/durees-horaires-6e]
+voirAussi: [maths/puissances-exposants-negatifs-notation-scientifique-3e]
+dureeLecture: 5
+enBref: >
+  Une grandeur quotient (vitesse en km/h, débit en m³/s) compare deux grandeurs ; une grandeur produit (kWh) les multiplie.
+  Pour convertir, on convertit chaque unité séparément (1 m/s = 3,6 km/h). On vérifie toujours la cohérence : distance =
+  vitesse × durée donne des km si la vitesse est en km/h et la durée en h.
+programme:
+  attendus:
+    - "Mener des calculs sur des grandeurs mesurables, notamment des grandeurs composées (vitesse, débit), et exprimer les résultats dans les unités adaptées."
+    - "Résoudre des problèmes utilisant des conversions d'unités sur des grandeurs composées."
+    - "Vérifier la cohérence des résultats du point de vue des unités, pour des grandeurs simples ou composées."
+  horsProgramme: []
+comprendre: |
+  Une **grandeur quotient** s'obtient en divisant deux grandeurs : la vitesse est une distance divisée par une durée
+  ($v = \frac{d}{t}$, en km/h ou en m/s), le débit un volume divisé par une durée (m³/s, L/h). Une **grandeur produit** s'obtient
+  en multipliant : l'énergie consommée est une puissance multipliée par une durée (1 kWh = 1 kW pendant 1 h).
+  Pour **convertir** une grandeur composée, on convertit séparément chaque unité. Pour 5 m/s : en 1 heure, soit 3 600 s,
+  on parcourt $5 \times 3\,600 = 18\,000$ m $= 18$ km ; donc 5 m/s = 18 km/h. En général, 1 m/s = 3,6 km/h.
+  Attention aux durées : 15 min = 0,25 h (pas 0,15 h) ; 1 h 30 = 1,5 h.
+  Pour la **cohérence**, on regarde les unités : une distance (km) = vitesse (km/h) × durée (h). Si la vitesse est en km/h et
+  la durée en secondes, il faut d'abord convertir. Et on répond avec l'unité adaptée à la question.
+methode:
+  etapes:
+    - "Identifier la relation entre les grandeurs (par exemple $d = v \\times t$, $v = \\frac{d}{t}$, $t = \\frac{d}{v}$) et les unités données."
+    - "Convertir les données pour qu'elles soient cohérentes entre elles (durée en heures avec une vitesse en km/h)."
+    - "Calculer, en écrivant les unités à chaque ligne."
+    - "Convertir le résultat dans l'unité demandée (litres, km/h…) si besoin."
+    - "Vérifier la cohérence des unités et l'ordre de grandeur du résultat, puis conclure par une phrase."
+  redaction: "Sur la copie : $v = \\frac{150\\ \\text{km}}{1{,}5\\ \\text{h}} = 100\\ \\text{km/h}$."
+exemples:
+  - enonce: "Convertir 5 m/s en km/h."
+    solution: "En 1 h = 3 600 s, on parcourt $5 \\times 3\\,600 = 18\\,000$ m $= 18$ km. Donc 5 m/s = 18 km/h."
+    commentaire: "On retrouve 1 m/s = 3,6 km/h."
+  - enonce: "Un conducteur met 1 s avant de commencer à freiner quand il voit un obstacle. Quelle distance parcourt-il pendant cette durée s'il roule à 80 km/h ?"
+    solution: "80 km/h = $\\frac{80\\,000}{3\\,600}$ m/s $\\approx 22{,}2$ m/s. En 1 s, il parcourt environ 22 m."
+    commentaire: "Cohérence : $22{,}2\\ \\text{m/s} \\times 1\\ \\text{s} = 22{,}2$ m."
+  - enonce: "Le débit moyen de la Seine sous le pont de l'Alma est 328 m³/s. Combien de litres d'eau passent sous ce pont en 3 min ?"
+    solution: "3 min = 180 s. Volume : $328 \\times 180 = 59\\,040$ m³. Comme 1 m³ = 1 000 L, cela fait $59\\,040\\,000$ L, soit environ $5{,}9 \\times 10^7$ L."
+    commentaire: "On convertit la durée en secondes pour être cohérent avec le débit en m³/s."
+  - enonce: "Un train parcourt 150 km en 1 h 30. Quelle est sa vitesse moyenne ?"
+    solution: "1 h 30 = 1,5 h. $v = \\frac{150}{1{,}5} = 100$ km/h."
+    commentaire: "Erreur à éviter : lire 1 h 30 comme 1,30 h."
+contreExemples:
+  - enonce: "« Un cycliste parcourt 20 km en 15 min : sa vitesse est $\\frac{20}{15} \\approx 1{,}33$ km/h. »"
+    pourquoiFaux: "15 min = 0,25 h, donc $v = \\frac{20}{0{,}25} = 80$ km/h. Avec 1,33 km/h, il irait moins vite qu'un piéton."
+  - enonce: "« 1 m/s = 1 km/h »"
+    pourquoiFaux: "1 m/s fait 3 600 m en une heure, soit 3,6 km/h."
+erreursFrequentes:
+  - erreur: "Convertir une durée en écrivant les minutes comme des centièmes d'heure (45 min = 0,45 h)."
+    cause: "L'élève confond le système décimal et le système sexagésimal des durées."
+    commentAider: "Passer par la proportionnalité : 45 min est les $\\frac{45}{60}$ d'une heure, soit 0,75 h."
+  - erreur: "Oublier de convertir le résultat ou mélanger des unités (km avec des m/s)."
+    cause: "L'élève calcule sur les nombres sans suivre les unités."
+    commentAider: "Faire écrire l'unité à côté de chaque nombre et vérifier que, dans $d = v \\times t$, les unités se « simplifient » correctement."
+expliquer:
+  - "Raisonner avec une unité de temps : « à 5 m/s, combien de mètres en 1 minute ? en 1 heure ? ». L'élève comprend que passer de m/s à km/h revient à multiplier par 3 600 puis diviser par 1 000."
+  - "Utiliser le tableau de proportionnalité pour les durées : 60 min ↔ 1 h, 15 min ↔ ? h."
+  - "Vérifier par le bon sens : un train à 100 km/h, une voiture en ville à 50 km/h, un marcheur à 5 km/h : l'élève compare ses résultats à ce qu'il connaît."
+questions:
+  - question: "Convertir 36 km/h en m/s."
+    reponseAttendue: "36 km/h = 36 000 m en 3 600 s = 10 m/s."
+  - question: "Exprimer 45 min en heures."
+    reponseAttendue: "0,75 h."
+  - question: "Un robinet débite 2 L/s. Quel est son débit en L/min ?"
+    reponseAttendue: "$2 \\times 60 = 120$ L/min."
+  - question: "Une voiture roule à 72 km/h : quelle distance parcourt-elle en 10 s ?"
+    reponseAttendue: "72 km/h = 20 m/s ; en 10 s : 200 m."
+vocabulaire:
+  - terme: "grandeur quotient"
+    definition: "Grandeur obtenue en divisant deux grandeurs (vitesse, débit)."
+  - terme: "grandeur produit"
+    definition: "Grandeur obtenue en multipliant deux grandeurs (kilowattheure)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

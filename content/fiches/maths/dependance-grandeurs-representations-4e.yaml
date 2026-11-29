@@ -1,0 +1,83 @@
+id: maths/dependance-grandeurs-representations-4e
+titre: "Représenter la dépendance de deux grandeurs : formule, tableau, graphique"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.dependance-grandeurs-graphique
+prerequis: [maths/formule-dependance-5e, maths/en-fonction-de-tableau-valeurs-5e, maths/graphique-cartesien-points-5e]
+voirAussi: [maths/lecture-graphique-image-antecedent-4e]
+dureeLecture: 5
+enBref: >
+  Quand une grandeur dépend d'une autre, on peut décrire cette dépendance par une formule, un tableau de valeurs, un
+  programme de calcul ou un graphique. Passer de l'un à l'autre permet de calculer des valeurs et de les placer dans un
+  repère pour visualiser la situation.
+programme:
+  attendus:
+    - "Produire une formule littérale représentant la dépendance de deux grandeurs."
+    - "Dresser un tableau de valeurs à partir d'une formule ou d'un programme de calcul."
+    - "Représenter la dépendance de deux grandeurs par un graphique : placer les points, les relier quand c'est pertinent."
+  horsProgramme: []
+comprendre: |
+  Deux grandeurs sont **dépendantes** quand la valeur de l'une détermine la valeur de l'autre : le périmètre d'un
+  carré dépend de son côté, la température d'un four dépend du temps. On peut décrire cette dépendance de plusieurs
+  façons qui racontent la même chose : un **programme de calcul** (« multiplier par 4 »), une **formule**
+  ($p = 4 \times c$), un **tableau de valeurs** (quelques valeurs calculées) ou un **graphique** (les points
+  du tableau dans un repère).
+  Pour passer de la formule au graphique, on choisit des valeurs de la première grandeur, on calcule les valeurs
+  correspondantes, puis on place chaque point : la première grandeur est sur l'axe horizontal (abscisses), la seconde sur
+  l'axe vertical (ordonnées). On relie les points lorsque les grandeurs peuvent prendre toutes les valeurs intermédiaires.
+  Un graphique n'est pas toujours une droite : cela dépend de la formule.
+methode:
+  etapes:
+    - "Identifier les deux grandeurs et dire laquelle dépend de l'autre."
+    - "Écrire une formule (ou un programme de calcul) qui donne la seconde à partir de la première."
+    - "Choisir des valeurs de la première grandeur et calculer les valeurs correspondantes dans un tableau."
+    - "Choisir les échelles des axes, placer les points, les relier s'il y a lieu."
+    - "Titrer le graphique et nommer les axes avec leurs unités."
+  redaction: "On présente un tableau à deux lignes (valeur choisie, valeur calculée), puis le graphique avec ses axes nommés et gradués."
+exemples:
+  - enonce: "Le périmètre $p$ d'un carré dépend de son côté $c$. Écrire une formule et compléter un tableau pour $c$ = 1, 2, 3, 5 (en cm)."
+    solution: "$p = 4 \\times c$. Tableau : $c$ = 1, 2, 3, 5 donne $p$ = 4, 8, 12, 20. Les points sont alignés avec l'origine."
+  - enonce: "Programme de calcul : on choisit un nombre, on le multiplie par 3 puis on ajoute 2. Donner les résultats pour 0, 1, 2 et 4."
+    solution: "0 donne 2 ; 1 donne 5 ; 2 donne 8 ; 4 donne 14. Formule : $3 \\times x + 2$."
+    commentaire: "Les points sont alignés mais la droite ne passe pas par l'origine : il n'y a pas proportionnalité."
+  - enonce: "On retire quatre carrés de côté $x$ cm aux quatre coins d'un rectangle de 20 cm sur 13 cm. Exprimer l'aire restante $A$, puis calculer $A$ pour $x$ = 1, 2, 3, 4."
+    solution: "$A = 20 \\times 13 - 4 \\times x \\times x = 260 - 4x^2$. Pour $x$ = 1, 2, 3, 4 : 256, 244, 224, 196 (en cm²). En plaçant ces points, on voit que la courbe n'est pas une droite."
+    commentaire: "Chaque calcul : $260 - 4 = 256$ ; $260 - 16 = 244$ ; $260 - 36 = 224$ ; $260 - 64 = 196$."
+contreExemples:
+  - enonce: "Pour $A = 260 - 4x^2$, si $x$ passe de 1 à 2, alors $A$ diminue de 4 (parce que 4 × 1)."
+    pourquoiFaux: "$A$ passe de 256 à 244 : elle diminue de 12, et non de 4. La dépendance n'est pas proportionnelle : un même pas sur $x$ n'entraîne pas le même changement sur $A$."
+  - enonce: "On peut relier les points d'un graphique donnant le nombre de personnes dans une salle chaque heure."
+    pourquoiFaux: "Entre deux relevés, le nombre de personnes ne varie pas de façon régulière et on ne connaît pas les valeurs intermédiaires : relier les points n'a pas de sens ici."
+erreursFrequentes:
+  - erreur: "Inverser les axes : placer la variable choisie en ordonnée."
+    cause: "L'élève ne distingue pas la grandeur qui varie librement de celle qui en dépend."
+    commentAider: "Rappeler la règle : ce que l'on choisit (le temps, le côté) va en abscisse, ce que l'on calcule va en ordonnée."
+  - erreur: "Choisir des graduations irrégulières sur un axe."
+    cause: "L'élève place chaque point à son goût sans règle."
+    commentAider: "Faire écrire une graduation régulière (1 carreau = 2 unités par exemple) avant de placer les points."
+expliquer:
+  - "Utiliser le distributeur de boissons : on appuie sur une touche (entrée), on obtient une boisson (sortie). Un programme de calcul fonctionne de la même manière."
+  - "Faire remplir le tableau d'abord à la main puis le comparer au graphique : chaque colonne du tableau devient un point."
+  - "Relier à la vie courante : tarif de stationnement en fonction de la durée, température au cours de la journée."
+questions:
+  - question: "Dans le tableau d'une formule, laquelle des deux grandeurs va en abscisse ?"
+    reponseAttendue: "La grandeur dont on choisit les valeurs (celle dont dépend l'autre)."
+  - question: "Calcule $3x + 2$ pour $x = 5$."
+    reponseAttendue: "$3 \\times 5 + 2 = 17$."
+  - question: "Comment placer le point de coordonnées (2 ; 8) ?"
+    reponseAttendue: "On se place à 2 sur l'axe horizontal, on monte jusqu'à 8 sur l'axe vertical."
+  - question: "Les points d'un graphique sont alignés. Peut-on affirmer que c'est de la proportionnalité ?"
+    reponseAttendue: "Non : il faut aussi que la droite passe par l'origine."
+vocabulaire:
+  - terme: "programme de calcul"
+    definition: "Suite d'opérations appliquées à un nombre de départ pour obtenir un résultat."
+  - terme: "abscisse, ordonnée"
+    definition: "Les deux coordonnées d'un point : la position sur l'axe horizontal, puis la position sur l'axe vertical."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

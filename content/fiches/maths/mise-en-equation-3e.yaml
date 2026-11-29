@@ -15,8 +15,7 @@ programme:
     - "Résoudre des problèmes qui se ramènent à une équation (nombres, géométrie, tarifs, autres disciplines)."
     - "Choisir et nommer l'inconnue, traduire l'énoncé en équation, résoudre, vérifier la cohérence, conclure."
     - "Interpréter la solution dans le contexte (par exemple un nombre de mois entier, une longueur positive)."
-  horsProgramme:
-    - "Les problèmes menant à des équations du second degré générales ou à des systèmes ne sont pas au programme de 3e (les systèmes relèvent du lycée dans ce programme)."
+  horsProgramme: []
 comprendre: |
   Mettre un problème en équation, c'est le traduire en langage mathématique. Le travail se fait en quatre temps.
   1. **Choisir l'inconnue** : « Soit $x$ la largeur du rectangle (en cm) ». On dit toujours ce que représente la lettre,
@@ -81,5 +80,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

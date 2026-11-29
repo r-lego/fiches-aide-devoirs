@@ -7,10 +7,9 @@ prerequis: [francais/morphologie-temps-simples-composes-5e, francais/fonctions-g
 voirAussi: [francais/attribut-du-sujet-5e, francais/determinants-pronoms-5e]
 dureeLecture: 5
 enBref: >
-  Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. Avec l'auxiliaire avoir, il ne s'accorde pas avec le
-  sujet : il s'accorde avec le COD seulement si celui-ci est placé avant le verbe (« je les ai vus »), mais pas avec un COI
-  (« je leur ai parlé »). Certains verbes (rester, devenir, tomber, naitre…) se conjuguent avec être et sont suivis d'un
-  attribut du sujet : « elle est tombée malade ».
+  Avec être, le participe passé s'accorde avec le sujet (« elle est tombée malade »). Avec avoir, il s'accorde avec le COD
+  seulement s'il est placé avant le verbe (« je les ai vus »), jamais avec le sujet ni avec un COI (« je leur ai parlé »).
+  Attention : dans « elles ont été », « été » ne change pas.
 programme:
   attendus:
     - "Justifier l'accord du participe passé employé avec l'auxiliaire être : accord avec le sujet."
@@ -22,17 +21,16 @@ programme:
 comprendre: |
   Le participe passé forme les temps composés, après l'auxiliaire **être** ou **avoir**. Tout se joue sur cet auxiliaire.
   **Avec être**, il s'accorde avec le **sujet**, comme un adjectif : « Elles sont parties. »
-  Ne pas confondre l'**auxiliaire** être et le **verbe attributif** être : dans « Elles sont tristes », « sont » est un verbe attributif
-  (« tristes » est attribut du sujet) ; au passé composé, ce verbe prend l'auxiliaire avoir et « été » ne change jamais : « Elles ont été tristes. »
-  Les **verbes attributifs** (être, devenir, rester, sembler, paraitre…) relient le sujet à un attribut. Certains verbes sont attributifs
-  **occasionnellement** : tomber, naitre, arriver… En général ils expriment un mouvement ou un événement, mais ici ils attribuent une qualité au sujet :
-  « Elle est tombée malade » (= elle est devenue malade). Avec l'auxiliaire être, le participe s'accorde avec le sujet : « Mes sœurs sont restées calmes. »
-  Avec sembler et paraitre, l'auxiliaire est avoir : « Elles ont semblé calmes » (pas d'accord).
+  Ne pas confondre l'**auxiliaire** être et le **verbe attributif** être : dans « Elles sont tristes », « tristes » est attribut du sujet ;
+  au passé composé, ce verbe prend avoir et « été » ne change jamais : « Elles ont été tristes. »
+  Les **verbes attributifs** (être, devenir, rester, sembler, paraitre…) relient le sujet à un attribut. Certains le sont
+  **occasionnellement** : tomber, naitre… « Elle est tombée malade » (= devenue malade). Avec être, le participe s'accorde avec le sujet :
+  « Mes sœurs sont restées calmes. » Avec sembler, l'auxiliaire est avoir : « Elles ont semblé calmes » (pas d'accord).
   **Avec avoir**, il ne s'accorde pas avec le sujet. Il s'accorde avec le **COD** si ce COD est placé **avant** le verbe. Ce COD est souvent un
   pronom personnel : me (m'), te (t'), le, la (l'), nous, vous, les. « Les clés, je **les** ai trouvées. » Si le COD est après le verbe, ou s'il n'y en a pas, le participe ne change pas :
   « J'ai trouvé les clés. »
-  Attention au **COI** : introduit par « à » ou « de », il ne provoque pas d'accord, même placé avant. « Ces voisines, je **leur** ai parlé. » (« parler à quelqu'un » : COI.)
-  Pour trouver le COD, on pose « quoi ? » ou « qui ? » après le verbe, et on essaie de le remplacer par « le, la, les ».
+  Un **COI** (introduit par « à » ou « de ») ne provoque pas d'accord, même placé avant : « Ces voisines, je **leur** ai parlé. »
+  Pour trouver le COD, on pose « quoi ? » ou « qui ? » après le verbe.
 methode:
   etapes:
     - "Repérer le participe passé et son auxiliaire : être ou avoir. Attention : « elles ont été » a l'auxiliaire avoir, « été » est invariable."
@@ -48,9 +46,6 @@ exemples:
   - enonce: "Identifier : dans « Elle est tombée malade », quel est l'attribut du sujet, et comment s'accorde « tombé… » ?"
     solution: "« Malade » est l'attribut du sujet « elle » : « tomber » est ici employé comme verbe attributif (= devenir malade). Auxiliaire être, accord avec le sujet : « tombée »."
     commentaire: "Avec le sens de « chuter » (« elle est tombée dans l'escalier »), « tomber » n'est pas attributif, mais l'accord est le même avec être."
-  - enonce: "Accorder : « Lola a **chanté…** une chanson. »"
-    solution: "Lola a **chanté** une chanson."
-    commentaire: "Auxiliaire avoir : le COD « une chanson » est placé après le verbe, donc pas d'accord."
   - enonce: "Accorder : « Tes clés, je les ai **trouvé…** hier. »"
     solution: "Tes clés, je les ai **trouvées** hier."
     commentaire: "« Les » est un pronom personnel COD, il remplace « tes clés » (féminin pluriel) et il est placé avant le verbe."
@@ -99,5 +94,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Vérifié : exemples, contre-exemples et accords justes ; pronoms COD listés complets ; verbes attributifs et emploi occasionnellement attributif traités ; horsProgramme (pronominaux, participes suivis d'un infinitif) non exigé par l'item."
+      - "Mineur : le COD antéposé non pronominal (« Quelles clés as-tu trouvées ? ») et le relatif « que » ne sont qu'évoqués (pourAllerPlusLoin) ; non bloquant, l'item met l'accent sur le pronom personnel COD."
+  majLe: 2026-11-29

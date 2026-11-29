@@ -1,0 +1,94 @@
+id: francais/debat-oral-3e
+titre: "Participer à un débat, l'animer et l'arbitrer"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.langage-oral.relations-echange-oral
+  - college-c4-2020.francais.3e.langage-oral.participer-debat
+  - college-c4-2020.francais.3e.langage-oral.animer-arbitrer-debat
+prerequis:
+  - francais/participer-echanges-verbaux-6e
+  - francais/prendre-la-parole-5e
+voirAussi:
+  - francais/discours-argumentatif-procedes-3e
+  - francais/comprendre-discours-oral-implicite-3e
+dureeLecture: 5
+enBref: >
+  Dans un débat, on défend une opinion avec des arguments et des exemples, on écoute l'autre et on lui
+  répond, en nuançant et en reliant ses idées par des mots de liaison. En 3e, l'élève peut aussi animer
+  le débat : poser le problème et donner la parole de façon équitable.
+programme:
+  attendus:
+    - "Construire des relations avec autrui dans un échange, une conversation, une situation de recherche."
+    - "Participer à un débat, exprimer une opinion argumentée et réagir à une opinion différente."
+    - "Convaincre et persuader en utilisant des arguments et des exemples ; recourir à des modalisateurs pour nuancer et à des mots de liaison pour organiser son propos."
+    - "Animer ou arbitrer un débat au sein de la classe : poser clairement la problématique, distribuer la parole de manière équitable et impartiale."
+  horsProgramme: []
+comprendre: |
+  Un débat est un échange organisé autour d'une question qui divise : chacun donne son **opinion** et la soutient
+  par des **arguments** (des raisons) et des **exemples**. Débattre n'est pas se disputer : on cherche à
+  convaincre (par des raisons) ou à persuader (en touchant la sensibilité), sans ridiculiser l'autre. Pour
+  organiser sa prise de parole, on utilise des **mots de liaison** (d'abord, mais, en effet, cependant, donc) ;
+  pour nuancer, des **modalisateurs** (peut-être, sans doute, il me semble que, probablement) qui disent
+  son degré de certitude. Réagir à une opinion différente, c'est reformuler ce que l'autre a dit (« Si je comprends
+  bien… »), dire en quoi on est d'accord ou non, puis avancer son idée. L'**animateur** pose la question du
+  débat, rappelle les règles, distribue la parole équitablement, relance, résume. L'**arbitre** veille aux règles et
+  reste impartial : il ne donne pas son avis. Pour l'adulte qui aide : proposer un sujet de la vie quotidienne et
+  jouer le contradicteur poli.
+methode:
+  etapes:
+    - "Avant : réfléchir au sujet, choisir une position, noter deux arguments et un exemple pour chacun."
+    - "Pendant : écouter l'autre, noter ses arguments, demander la parole et attendre son tour."
+    - "Réagir : reformuler l'idée de l'autre, dire accord ou désaccord, puis donner son argument et son exemple."
+    - "Nuancer et relier : employer des modalisateurs et des mots de liaison ; rester poli et précis."
+    - "Si l'on anime : poser la question, rappeler les règles, donner la parole équitablement, relancer, conclure par un résumé neutre."
+  redaction: null
+exemples:
+  - enonce: "Sujet : « Faut-il limiter le temps passé devant les écrans ? » Formuler une prise de parole pour la thèse « oui »."
+    solution: "« À mon avis, il faut le limiter. D'abord, trop d'écrans fatigue et réduit le sommeil : par exemple, un élève qui se couche tard arrive épuisé en classe. Il me semble donc que fixer des horaires aiderait chacun. »"
+    commentaire: "« D'abord » organise, « par exemple » introduit l'exemple, « il me semble » nuance."
+  - enonce: "Un camarade a dit : « Les écrans, c'est inutile pour travailler. » Réagir de façon constructive."
+    solution: "« Si je comprends bien, tu penses qu'ils ne servent pas à travailler. Je ne suis pas tout à fait d'accord : par exemple, on peut y trouver un dictionnaire ou revoir un cours. Mais je reconnais qu'ils distraient souvent. »"
+    commentaire: "On reformule, on nuance, on reconnaît ce qui est juste chez l'autre."
+  - enonce: "Animer ce débat : quelle première intervention de l'animateur ?"
+    solution: "« Notre question est : faut-il limiter le temps passé devant les écrans ? Chacun parlera deux minutes, sans interrompre. Je donne d'abord la parole à ceux qui n'ont pas encore parlé. »"
+    commentaire: "L'animateur pose clairement la problématique et annonce une répartition équitable de la parole."
+contreExemples:
+  - enonce: "« Pour gagner un débat, il faut couper la parole et parler plus fort que les autres. »"
+    pourquoiFaux: "Un débat demande d'écouter et de répondre aux idées de l'autre ; couper la parole empêche l'échange et affaiblit l'argumentation. On vise à faire réfléchir, pas à imposer sa voix."
+  - enonce: "« L'animateur doit donner son avis pour relancer le débat. »"
+    pourquoiFaux: "L'animateur ou l'arbitre doit rester impartial : il pose la question, distribue la parole, relance par une question neutre. S'il donne son avis, il prend parti et perd sa place d'arbitre."
+erreursFrequentes:
+  - erreur: "Donner une opinion sans argument (« parce que c'est comme ça », « c'est nul »)."
+    cause: "L'élève confond avoir un avis et le justifier."
+    commentAider: "Poser toujours « Pourquoi ? » puis « Peux-tu donner un exemple ? » jusqu'à obtenir un argument et un exemple."
+  - erreur: "Ne pas répondre à ce que l'autre a dit et répéter sa propre idée."
+    cause: "L'élève prépare sa prise de parole et n'écoute pas vraiment."
+    commentAider: "Lui faire reformuler l'idée précédente avant de parler : « Tu viens de dire que… ; moi je pense que… »."
+expliquer:
+  - "Comparer avec un match de tennis : on renvoie la balle (l'argument de l'autre) au lieu de jouer seul contre le mur. L'animateur est l'arbitre : il compte les points sans jouer."
+  - "Pour s'entraîner à nuancer, faire reformuler une phrase tranchée (« Les écrans sont mauvais ») en phrase nuancée (« Les écrans peuvent être mauvais quand… »)."
+  - "Faire un débat « à rôles inversés » : défendre une fois l'avis qu'on n'a pas. Cela apprend à comprendre l'autre."
+questions:
+  - question: "Quelle est ta position et quels sont tes deux arguments ?"
+    reponseAttendue: "Une opinion claire, deux raisons distinctes, chacune illustrée par un exemple."
+  - question: "Comment réponds-tu à un camarade qui n'est pas d'accord avec toi ?"
+    reponseAttendue: "Il reformule, dit ce qu'il accepte, puis avance un argument différent sans attaquer la personne."
+  - question: "Cite un modalisateur et un mot de liaison que tu peux utiliser."
+    reponseAttendue: "Par exemple : « peut-être », « il me semble » ; « d'abord », « mais », « donc », « en effet »."
+  - question: "Si tu animes le débat, que dis-tu au début et comment répartis-tu la parole ?"
+    reponseAttendue: "Il pose la question, rappelle les règles, donne la parole de façon équitable et impartiale."
+vocabulaire:
+  - terme: "argument"
+    definition: "Raison avancée pour soutenir une opinion."
+  - terme: "modalisateur"
+    definition: "Mot ou expression qui indique le degré de certitude ou l'avis de celui qui parle (peut-être, sans doute, il me semble que)."
+  - terme: "problématique"
+    definition: "Question à laquelle le débat essaie de répondre."
+  - terme: "impartial"
+    definition: "Qui ne prend pas parti."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

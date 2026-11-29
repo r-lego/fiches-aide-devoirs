@@ -1,0 +1,79 @@
+id: maths/equation-solution-4e
+titre: "Inconnue, équation, identité : tester si un nombre est solution"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.equation-solution
+prerequis: [maths/substitution-egalite-5e, maths/equations-simples-5e]
+voirAussi: [maths/equation-premier-degre-4e, maths/mise-en-equation-4e]
+dureeLecture: 4
+enBref: >
+  Une équation est une égalité avec une inconnue. Un nombre en est solution si, en le mettant à la place de l'inconnue, les deux membres
+  sont égaux. Une identité est une égalité vraie pour toutes les valeurs de la lettre.
+programme:
+  attendus:
+    - "Distinguer inconnue, équation, indéterminée et identité."
+    - "Tester si un nombre est solution d'une équation (par exemple 4 pour $5x - 6 = 3x + 2$)."
+  horsProgramme: []
+comprendre: |
+  Dans $3x + 2 = 8$, la lettre $x$ est une **inconnue** : on cherche pour quelle valeur l'égalité est vraie. Cette égalité s'appelle une **équation**.
+  Un nombre est une **solution** quand, en remplaçant $x$ par ce nombre, les deux membres ont la même valeur. Pour tester si 4 est solution de
+  $5x - 6 = 3x + 2$ : à gauche, $5 \times 4 - 6 = 14$ ; à droite, $3 \times 4 + 2 = 14$. Les deux membres sont égaux : 4 est solution.
+  Pour $3x + 2 = 8$ : $3 \times 4 + 2 = 14 \ne 8$, donc 4 n'est pas solution (la solution est 2).
+  Une **identité** est une égalité vraie pour toutes les valeurs de la lettre : $2(x + 3) = 2x + 6$. Ici la lettre joue le rôle d'une **indéterminée** (un nombre quelconque).
+  Une équation, au contraire, n'est vraie que pour certaines valeurs (parfois plusieurs, parfois aucune) : par exemple $x^2 - 9 = 3x - 5$ est vraie pour 4
+  ($16 - 9 = 7$ et $12 - 5 = 7$).
+methode:
+  etapes:
+    - "Remplacer l'inconnue par le nombre testé dans le membre de gauche, et calculer."
+    - "Remplacer l'inconnue par le même nombre dans le membre de droite, et calculer."
+    - "Comparer les deux résultats."
+    - "Conclure : s'ils sont égaux, le nombre est solution ; sinon il ne l'est pas."
+  redaction: "Sur la copie : « Pour $x = 4$ : $5x - 6 = 14$ et $3x + 2 = 14$. Les deux membres sont égaux, donc 4 est solution. »"
+exemples:
+  - enonce: "4 est-il solution de $3x + 2 = 8$ ?"
+    solution: "Pour $x = 4$ : $3 \\times 4 + 2 = 14$, différent de 8. Non."
+  - enonce: "4 est-il solution de $5x - 6 = 3x + 2$ ?"
+    solution: "$5 \\times 4 - 6 = 14$ et $3 \\times 4 + 2 = 14$ : oui."
+  - enonce: "4 est-il solution de $x^2 - 9 = 3x - 5$ ?"
+    solution: "$4^2 - 9 = 7$ et $3 \\times 4 - 5 = 7$ : oui."
+  - enonce: "L'égalité $2(x + 3) = 2x + 6$ est-elle une équation ou une identité ?"
+    solution: "Une identité : en développant le membre de gauche, on trouve $2x + 6$ pour toute valeur de $x$."
+contreExemples:
+  - enonce: "« 2 est solution de $3x = 6$, donc $3x = 6$ est vraie pour tout $x$ »"
+    pourquoiFaux: "Pour $x = 1$ : $3 \\times 1 = 3 \\ne 6$. L'égalité n'est vraie que pour $x = 2$ : c'est une équation, pas une identité."
+erreursFrequentes:
+  - erreur: "Remplacer seulement dans un membre."
+    cause: "L'élève calcule un côté et se contente du résultat."
+    commentAider: "Faire écrire deux lignes : « membre de gauche = … », « membre de droite = … »."
+  - erreur: "Confondre une solution trouvée avec une identité."
+    cause: "Une égalité vraie pour une valeur est interprétée comme vraie pour toutes."
+    commentAider: "Tester une deuxième valeur."
+expliquer:
+  - "Comparer à une balance : l'équation est une balance en équilibre pour certaines valeurs seulement ; tester, c'est mettre la valeur dans les deux plateaux."
+  - "Utiliser un tableur ou un tableau de valeurs : essayer $x = 0, 1, 2, 3, 4$ pour $5x - 6$ et $3x + 2$, et voir où les deux colonnes coïncident."
+  - "Distinguer clairement les mots : la lettre est une inconnue dans une équation et un nombre quelconque dans une identité."
+questions:
+  - question: "4 est-il solution de $3x + 2 = 8$ ?"
+    reponseAttendue: "Non : $3 \\times 4 + 2 = 14 \\ne 8$."
+  - question: "4 est-il solution de $5x - 6 = 3x + 2$ ?"
+    reponseAttendue: "Oui : les deux membres valent 14."
+  - question: "4 est-il solution de $x^2 - 9 = 3x - 5$ ?"
+    reponseAttendue: "Oui : les deux membres valent 7."
+  - question: "$2(x + 3) = 2x + 6$ est-elle une équation ou une identité ?"
+    reponseAttendue: "Une identité : vraie pour tout $x$."
+vocabulaire:
+  - terme: "équation"
+    definition: "Égalité contenant une inconnue, qui n'est vraie que pour certaines valeurs de cette inconnue."
+  - terme: "solution"
+    definition: "Valeur de l'inconnue pour laquelle l'égalité est vraie."
+  - terme: "identité"
+    definition: "Égalité vraie quelle que soit la valeur de la lettre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

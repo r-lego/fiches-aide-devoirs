@@ -14,8 +14,7 @@ programme:
   attendus:
     - "Reconnaître un événement certain, impossible, ou l'événement contraire d'un événement donné."
     - "Utiliser la relation entre la probabilité d'un événement et celle de son contraire pour calculer une probabilité."
-  horsProgramme:
-    - "Les événements « A ou B » et « A et B » (réunion, intersection) : non demandés en 4e."
+  horsProgramme: []
 comprendre: |
   Un événement est **certain** quand il se réalise toujours : sa probabilité est 1. Il est **impossible** quand il ne
   se réalise jamais : sa probabilité est 0.
@@ -72,3 +71,10 @@ vocabulaire:
   - terme: "événement contraire"
     definition: "Événement qui se réalise exactement quand l'événement de départ ne se réalise pas."
 pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

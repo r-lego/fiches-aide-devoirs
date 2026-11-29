@@ -88,5 +88,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Triangles particuliers traités : isocèle et équilatéral ; cercle circonscrit du triangle rectangle correctement laissé en pourAllerPlusLoin (objectif de 4e dans le programme) ; propriétés et contre-exemples vérifiés ; aucune correction."
+  majLe: 2026-11-29

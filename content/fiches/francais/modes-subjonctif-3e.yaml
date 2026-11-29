@@ -1,0 +1,79 @@
+id: francais/modes-subjonctif-3e
+titre: "Les emplois des modes et la conjugaison du subjonctif"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.conjugaison-subjonctif
+  - college-c4-2020.francais.3e.etude-de-la-langue.emplois-des-modes
+prerequis: [francais/modes-indicatif-imperatif-5e, francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/conjugaison-conditionnel-3e, francais/conjugaison-verbes-usuels-3e]
+dureeLecture: 5
+enBref: >
+  L'indicatif présente des faits, l'impératif donne un ordre, le conditionnel exprime l'hypothèse. Le subjonctif exprime un souhait, un désir, un commandement, un doute,
+  et s'emploie après certaines conjonctions (à condition que, bien que, pour que, de crainte que…). Il existe au présent, au passé, à l'imparfait et au plus-que-parfait.
+programme:
+  attendus:
+    - "Connaître les principaux emplois des modes indicatif, impératif, conditionnel et subjonctif."
+    - "Élargir sa connaissance des emplois du subjonctif : souhait, désir, commandement, doute, et après certaines conjonctions (à condition que, bien que, pour que, de crainte que…)."
+    - "Identifier le subjonctif présent, passé, imparfait et plus-que-parfait."
+  horsProgramme: []
+comprendre: |
+  Le **mode** indique l'attitude de celui qui parle. L'**indicatif** présente un fait réel (« Il vient »). L'**impératif** donne un ordre ou un conseil (« Viens ! »). Le **conditionnel** exprime
+  une hypothèse ou une politesse (« Il viendrait »). Le **subjonctif** exprime ce qui est souhaité, voulu, ordonné, douteux, ou ce qui est introduit par certaines conjonctions : « Je veux qu'il **vienne** »,
+  « Je doute qu'il **vienne** », « Bien qu'il **pleuve**, nous sortons », « Pour qu'elle **réussisse** ». Il suit en général « que » ou une conjonction comme « bien que », « à condition que », « pour que », « de crainte que ».
+  Le subjonctif a quatre temps. Le **présent** (que je chante, que tu finisses, que nous soyons) ; le **passé** (auxiliaire au subjonctif présent + participe passé : qu'il ait chanté, qu'elle soit venue) ;
+  l'**imparfait** (que je chantasse, qu'il chantât, que nous chantassions) ; le **plus-que-parfait** (que j'eusse chanté, qu'il fût venu). L'imparfait et le plus-que-parfait se rencontrent surtout à l'écrit littéraire.
+  Au présent, être et avoir sont irréguliers : que je sois, que tu sois, qu'il soit, que nous soyons ; que j'aie, que tu aies, qu'il ait, que nous ayons.
+methode:
+  etapes:
+    - "Repérer le verbe introducteur ou la conjonction qui appelle le subjonctif (vouloir que, douter que, bien que, pour que…)."
+    - "Décider du temps : présent, ou passé si l'action est accomplie."
+    - "Former le subjonctif présent : base du verbe à « ils » au présent + terminaisons -e, -es, -e, -ions, -iez, -ent (sauf être et avoir)."
+    - "Former le subjonctif passé : auxiliaire au subjonctif présent + participe passé."
+    - "Relire le sens : souhait, doute, ordre, concession, but…"
+  redaction: "À l'oral : « « bien que » est suivi du subjonctif : bien qu'il pleuve. »"
+exemples:
+  - enonce: "Compléter : « Je veux que tu ___ (venir) avec nous. »"
+    solution: "Je veux que tu viennes avec nous."
+    commentaire: "Souhait ou volonté : subjonctif présent. Base « vienn- » (ils viennent) + -es."
+  - enonce: "Compléter : « Bien qu'il ___ (pleuvoir), nous sortons. »"
+    solution: "Bien qu'il pleuve, nous sortons."
+    commentaire: "« bien que » est suivi du subjonctif."
+  - enonce: "Compléter : « Je doute qu'elle ___ (arriver, subjonctif passé) déjà. »"
+    solution: "Je doute qu'elle soit déjà arrivée."
+    commentaire: "Auxiliaire être au subjonctif présent + participe passé accordé."
+  - enonce: "Reconnaître le temps : « Il fallait qu'il fût présent. »"
+    solution: "« fût » est le subjonctif imparfait de « être » (qu'il fût)."
+contreExemples:
+  - enonce: "(Phrase fausse) « Je veux que tu viens avec nous. »"
+    pourquoiFaux: "Après « vouloir que », on emploie le subjonctif : « que tu viennes »."
+  - enonce: "(Phrase fausse) « Bien qu'il pleut, nous sortons. »"
+    pourquoiFaux: "« bien que » est suivi du subjonctif : « bien qu'il pleuve »."
+erreursFrequentes:
+  - erreur: "Employer l'indicatif après « que » de souhait ou de doute."
+    cause: "À l'oral, l'indicatif et le subjonctif se confondent souvent pour les verbes du 1er groupe."
+    commentAider: "Faire remplacer par un verbe du 3e groupe (« prendre », « faire ») pour entendre la différence (« qu'il prenne »)."
+  - erreur: "Écrire « que je soit » ou « qu'il ait » pour « que je sois »."
+    cause: "Confusion des terminaisons d'être et d'avoir."
+    commentAider: "Faire apprendre les deux séries par cœur."
+expliquer:
+  - "Comparer l'indicatif et le subjonctif par l'attitude : « Je sais qu'il vient » (certitude) / « Je doute qu'il vienne » (doute). Faire inventer des couples de phrases."
+  - "Faire constituer une liste personnelle des conjonctions suivies du subjonctif (bien que, pour que, à condition que, de crainte que…) pour les retrouver dans un texte."
+questions:
+  - question: "Quel mode choisit-on après « Je souhaite que… » ?"
+    reponseAttendue: "Le subjonctif : je souhaite qu'il réussisse."
+  - question: "Écris « que nous » + être au subjonctif présent."
+    reponseAttendue: "Que nous soyons."
+  - question: "Pourquoi écrit-on « bien qu'il soit malade » ?"
+    reponseAttendue: "Parce que « bien que » est suivi du subjonctif."
+vocabulaire:
+  - terme: "mode"
+    definition: "Façon dont le verbe présente l'action selon l'attitude de celui qui parle (indicatif, impératif, conditionnel, subjonctif…)."
+  - terme: "subjonctif"
+    definition: "Mode qui exprime le souhait, le doute, l'ordre, et qui s'emploie après certaines conjonctions."
+pourAllerPlusLoin: |
+  Le subjonctif imparfait et plus-que-parfait sont rares à l'oral ; on les repère dans des textes littéraires et on s'en sert pour comprendre un récit.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

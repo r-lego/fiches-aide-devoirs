@@ -1,0 +1,79 @@
+id: maths/reperage-espace-4e
+titre: "Se repérer dans l'espace : abscisse, ordonnée, altitude"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.reperage-abscisse-ordonnee-altitude
+prerequis: [maths/reperage-droite-plan-5e, maths/volume-cube-pave-prisme-5e]
+voirAussi: [maths/patron-pyramide-cone-4e]
+dureeLecture: 4
+enBref: >
+  Dans l'espace, un point se repère par trois nombres : l'abscisse, l'ordonnée et l'altitude. Dans un pavé droit, on
+  choisit un sommet comme origine et trois arêtes qui en partent comme axes, puis on lit ou on place les points avec leurs
+  coordonnées.
+programme:
+  attendus:
+    - "Utiliser le vocabulaire du repérage : abscisse, ordonnée, altitude."
+    - "Lire les coordonnées d'un point dans un repère de l'espace et placer un point de coordonnées données, notamment dans un pavé droit."
+  horsProgramme: []
+comprendre: |
+  Dans le plan, deux nombres suffisent pour placer un point : l'abscisse (position sur l'axe horizontal) et l'ordonnée
+  (position sur l'axe vertical). Dans l'espace, il en faut un troisième : l'**altitude**, qui dit à quelle hauteur est le point.
+  Un point s'écrit $(x\,;\,y\,;\,z)$ avec l'abscisse, l'ordonnée et l'altitude, dans cet ordre.
+  Pour se repérer dans un pavé droit, on prend comme **origine** un sommet et comme axes les trois arêtes qui partent de
+  ce sommet : une pour l'abscisse, une pour l'ordonnée et une pour l'altitude (vers le haut). L'unité est donnée sur chaque axe.
+  Le repère est précisé par l'énoncé ou la figure : il faut le lire avant d'utiliser les coordonnées.
+  Pour placer un point comme $(2\,;\,3\,;\,1)$ : on avance de 2 sur le premier axe, de 3 sur le deuxième, puis on monte de 1.
+methode:
+  etapes:
+    - "Repérer l'origine et les trois axes sur la figure, avec leurs unités."
+    - "Pour lire un point : avancer le long du premier axe (abscisse), puis du deuxième (ordonnée), puis monter (altitude)."
+    - "Écrire les coordonnées dans l'ordre (abscisse ; ordonnée ; altitude)."
+    - "Pour placer un point : suivre le même chemin, dans le même ordre, en utilisant les arêtes du pavé ou des pointillés."
+    - "Vérifier sur la figure que le point est dans le pavé, ou sur la face attendue."
+  redaction: "On écrit : « Dans ce repère, le point G a pour coordonnées $(4\\,;\\,3\\,;\\,2)$. »"
+exemples:
+  - enonce: "Dans le pavé droit ABCDEFGH, on choisit A pour origine, [AB] pour l'axe des abscisses (B est à 4 unités), [AD] pour l'axe des ordonnées (D est à 3 unités), [AE] pour l'axe des altitudes (E est à 2 unités). Donner les coordonnées de A, B, D et E."
+    solution: "A$(0\\,;\\,0\\,;\\,0)$ ; B$(4\\,;\\,0\\,;\\,0)$ ; D$(0\\,;\\,3\\,;\\,0)$ ; E$(0\\,;\\,0\\,;\\,2)$."
+  - enonce: "Avec le même repère, donner les coordonnées de G, sommet opposé à A."
+    solution: "G est à 4 unités sur le premier axe, 3 sur le deuxième, et à l'altitude 2 : G$(4\\,;\\,3\\,;\\,2)$."
+  - enonce: "Dans ce repère, placer le point M$(2\\,;\\,3\\,;\\,1)$ et dire sur quelle face du pavé il se trouve."
+    solution: "On avance de 2 selon [AB], de 3 selon [AD], puis on monte de 1. Comme l'ordonnée vaut 3, qui est la longueur de [AD], le point est sur la face du pavé qui contient les sommets C, D, G et H."
+    commentaire: "Une coordonnée égale à la dimension du pavé place le point sur une face du bord."
+contreExemples:
+  - enonce: "Le point de coordonnées $(3\\,;\\,4\\,;\\,2)$ est dans le pavé de l'exemple 1 (dimensions 4, 3 et 2)."
+    pourquoiFaux: "L'ordonnée 4 dépasse la largeur du pavé (3) : le point est en dehors du pavé."
+  - enonce: "Les coordonnées $(1\\,;\\,2\\,;\\,3)$ et $(2\\,;\\,1\\,;\\,3)$ désignent le même point."
+    pourquoiFaux: "L'ordre compte : abscisse, ordonnée, altitude. Ce sont deux points différents."
+erreursFrequentes:
+  - erreur: "Intervertir l'abscisse et l'ordonnée."
+    cause: "L'élève ne retient pas l'ordre des coordonnées, ou lit le repère sans regarder les axes."
+    commentAider: "Faire écrire sur la figure « x » et « y » le long des axes, puis suivre le trajet dans l'ordre."
+  - erreur: "Oublier l'altitude et ne donner que deux coordonnées."
+    cause: "L'élève garde l'habitude du repère du plan."
+    commentAider: "Demander : « À quelle hauteur est le point ? »"
+expliquer:
+  - "Comparer avec un immeuble : on donne la rue et le numéro (deux nombres pour le plan), puis l'étage (altitude)."
+  - "Utiliser une boîte de chaussures comme pavé : coller trois bandes graduées le long de trois arêtes et placer des petits points à la pâte à modeler."
+  - "Partir de la carte d'un randonneur : deux coordonnées pour situer un point sur la carte, puis l'altitude pour savoir à quelle hauteur il est."
+questions:
+  - question: "Combien faut-il de nombres pour repérer un point de l'espace ?"
+    reponseAttendue: "Trois : l'abscisse, l'ordonnée et l'altitude."
+  - question: "Dans quel ordre écrit-on les coordonnées ?"
+    reponseAttendue: "Abscisse, ordonnée, altitude."
+  - question: "Quelles sont les coordonnées de l'origine ?"
+    reponseAttendue: "$(0\\,;\\,0\\,;\\,0)$."
+  - question: "Que signifie l'altitude 0 pour un point ?"
+    reponseAttendue: "Il est dans le plan de base du repère (sur le « sol »)."
+vocabulaire:
+  - terme: "altitude"
+    definition: "Troisième coordonnée d'un point de l'espace : sa hauteur par rapport au plan de base."
+  - terme: "origine"
+    definition: "Point de départ du repère, de coordonnées $(0\\,;\\,0\\,;\\,0)$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

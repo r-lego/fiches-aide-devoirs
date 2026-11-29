@@ -1,0 +1,72 @@
+id: francais/degres-adjectif-4e
+titre: "Les degrés de l'adjectif : comparatif et superlatif"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.degres-adjectif
+prerequis: [francais/determinants-pronoms-5e]
+voirAussi: [francais/accord-groupe-nominal-complexe-4e]
+dureeLecture: 4
+enBref: >
+  L'adjectif peut exprimer une qualité plus ou moins forte. Le comparatif compare (plus, aussi, moins… que). Le superlatif exprime le degré le plus haut ou le plus bas (le plus, le moins) ou très élevé (très, extrêmement). Attention à « bon » : meilleur.
+programme:
+  attendus:
+    - "Identifier le comparatif (supériorité, égalité, infériorité) et le superlatif."
+    - "Employer correctement ces degrés, y compris « meilleur »."
+  horsProgramme: []
+comprendre: |
+  Un adjectif qualifie un nom : « grande ». On peut aussi dire à quel degré.
+  Le **comparatif** compare deux éléments : « Léa est **plus** grande **que** Paul » (supériorité), « aussi grande que » (égalité),
+  « **moins** grande que » (infériorité). Le deuxième terme est introduit par « que ».
+  Le **superlatif relatif** situe un élément au sommet ou en bas d'un ensemble : « C'est **le plus** beau jardin du quartier ».
+  Le **superlatif absolu** exprime un degré très élevé sans comparaison : « Ce jardin est **très** beau, **extrêmement** beau ».
+  L'adjectif s'accorde toujours avec le nom ; dans « les filles les plus rapides », « plus » reste invariable, mais l'article
+  s'accorde.
+  Un cas particulier : le comparatif de supériorité de « bon » est « **meilleur** » (« ce gâteau est meilleur que l'autre »), et non
+  « plus bon ».
+methode:
+  etapes:
+    - "Repérer l'adjectif."
+    - "Chercher les mots de degré : plus, aussi, moins, très, le plus, le moins."
+    - "Distinguer : comparaison avec « que » (comparatif) ou classement dans un ensemble (superlatif relatif), ou simple intensité (superlatif absolu)."
+    - "Vérifier l'accord de l'adjectif, et « meilleur » à la place de « plus bon »."
+exemples:
+  - enonce: "Quel degré ? Léa est plus grande que Paul."
+    solution: "Comparatif de supériorité."
+  - enonce: "Quel degré ? Cette route est aussi longue que l'autre."
+    solution: "Comparatif d'égalité."
+  - enonce: "Quel degré ? C'est le plus beau jardin du quartier."
+    solution: "Superlatif relatif (le plus)."
+  - enonce: "Quel degré ? Ce gâteau est extrêmement bon."
+    solution: "Superlatif absolu (« extrêmement » : très haut degré, sans comparaison)."
+contreExemples:
+  - enonce: "Ce gâteau est plus bon que l'autre. (phrase fausse)"
+    pourquoiFaux: "Le comparatif de supériorité de « bon » est « meilleur » : « Ce gâteau est meilleur que l'autre. »"
+erreursFrequentes:
+  - erreur: "Dire « plus bon » ou « plus mieux »."
+    cause: "L'élève applique la règle « plus + adjectif » à tous les adjectifs."
+    commentAider: "Rappeler les formes à retenir : bon, meilleur ; bien (adverbe), mieux."
+expliquer:
+  - "Dessiner une échelle : le comparatif met deux éléments sur l'échelle, le superlatif désigne celui qui est au plus haut ou au plus bas."
+  - "Faire un jeu de classements (« Quel est le plus rapide de la classe ? ») : la réponse utilise un superlatif."
+  - "Faire remplacer « très » par d'autres mots d'intensité (« extrêmement », « fort ») pour sentir le superlatif absolu."
+questions:
+  - question: "Mets au comparatif d'infériorité : « Ce livre est intéressant » (par rapport à l'autre)."
+    reponseAttendue: "« Ce livre est moins intéressant que l'autre. »"
+  - question: "Quel est le comparatif de « bon » ?"
+    reponseAttendue: "Meilleur."
+  - question: "Dans « les plus petites », quel mot est invariable ?"
+    reponseAttendue: "« plus » : l'article « les » s'accorde, l'adjectif « petites » aussi."
+vocabulaire:
+  - terme: "comparatif"
+    definition: "Degré de l'adjectif qui compare deux éléments (plus, aussi, moins… que)."
+  - terme: "superlatif"
+    definition: "Degré le plus haut ou le plus bas (le plus, le moins), ou très élevé (très, extrêmement)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

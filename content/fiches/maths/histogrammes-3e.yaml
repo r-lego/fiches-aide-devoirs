@@ -3,7 +3,7 @@ titre: "Lire, interpréter et construire un histogramme"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.histogrammes
-prerequis: [maths/statistiques-recueillir-representer-5e, maths/effectifs-frequences-5e]
+prerequis: [maths/statistiques-recueillir-representer-5e, maths/lecture-tableaux-diagrammes-6e]
 voirAussi: [maths/effectifs-frequences-3e, maths/etendue-3e]
 dureeLecture: 4
 enBref: >
@@ -84,5 +84,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

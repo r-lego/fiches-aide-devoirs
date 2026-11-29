@@ -1,0 +1,82 @@
+id: maths/patron-pyramide-cone-4e
+titre: "Pyramide et cône : perspective cavalière et patron"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.patron-pyramide-cone
+prerequis: [maths/perspective-cavaliere-patron-5e, maths/aire-disque-volume-cylindre-5e]
+voirAussi: [maths/volume-pyramide-cone-4e]
+dureeLecture: 5
+enBref: >
+  Le patron d'une pyramide est formé de sa base et de ses faces triangulaires. Le patron d'un cône de révolution est formé
+  d'un disque et d'un secteur de disque dont l'arc a la même longueur que le périmètre du disque de base. En
+  perspective cavalière, on dessine en pointillés ce qui est caché.
+programme:
+  attendus:
+    - "Construire et mettre en relation une représentation en perspective cavalière et un patron d'une pyramide, d'un cône de révolution."
+    - "Reconnaître et justifier qu'un patron est correct (formes et longueurs qui se correspondent)."
+  horsProgramme: []
+comprendre: |
+  Une **pyramide** a une base (un polygone) et des faces latérales triangulaires qui se rejoignent au sommet. Son patron est
+  la base à laquelle on accole les triangles, un par côté de la base. Les longueurs qui se rejoignent au pliage doivent être
+  égales : l'arête d'un triangle doit avoir la même longueur que celle du triangle voisin.
+  Un **cône de révolution** a pour base un disque et pour face latérale une surface courbe. Une fois déroulée, cette
+  surface est un **secteur de disque** dont le rayon est la génératrice du cône ; la longueur de son arc est égale au
+  périmètre du disque de base ($2 \pi r$). L'angle du secteur, en degrés, vaut donc $360 \times \frac{r}{g}$, avec $r$ le
+  rayon de base et $g$ la génératrice.
+  En **perspective cavalière**, les arêtes visibles sont en traits pleins, les arêtes cachées en pointillés, et les
+  proportions des faces vues de face sont conservées.
+methode:
+  etapes:
+    - "Identifier le solide : forme de la base, nombre de faces latérales, longueurs connues."
+    - "Pour une pyramide : tracer la base, puis accoler un triangle sur chaque côté en respectant les longueurs des arêtes."
+    - "Pour un cône : tracer le disque de base, puis le secteur de disque de rayon égal à la génératrice."
+    - "Calculer l'angle du secteur pour un cône : $360 \\times \\frac{r}{g}$."
+    - "Vérifier que les arêtes qui se touchent au pliage ont la même longueur."
+  redaction: "On écrit : « L'angle du secteur est $360 \\times \\frac{3}{5} = 216$ degrés. »"
+exemples:
+  - enonce: "Décrire le patron d'une pyramide à base carrée de côté 4 cm dont les arêtes latérales mesurent 5 cm."
+    solution: "Le patron est un carré de 4 cm de côté, avec sur chaque côté un triangle isocèle dont la base mesure 4 cm et les deux autres côtés 5 cm."
+    commentaire: "Il y a 5 faces au total : 1 carré et 4 triangles."
+  - enonce: "Décrire le patron d'un tétraèdre dont toutes les arêtes mesurent 6 cm."
+    solution: "Le patron est formé de 4 triangles équilatéraux de côté 6 cm, accolés par exemple en un grand triangle équilatéral de côté 12 cm partagé en 4."
+  - enonce: "Un cône de révolution a pour rayon de base 3 cm et pour génératrice 5 cm. Quel est l'angle du secteur de son patron ?"
+    solution: "$360 \\times \\frac{3}{5} = 216$ degrés. Vérification : l'arc mesure $\\frac{216}{360} \\times 2\\pi \\times 5 = 6\\pi$ cm, et le périmètre de la base vaut $2\\pi \\times 3 = 6\\pi$ cm."
+    commentaire: "Le disque de base a 3 cm de rayon ; le secteur a 5 cm de rayon."
+contreExemples:
+  - enonce: "Le patron d'une pyramide à base carrée est formé de 5 carrés."
+    pourquoiFaux: "Les faces latérales d'une pyramide sont des triangles. Avec cinq carrés, on obtiendrait un cube ouvert, pas une pyramide."
+  - enonce: "Le patron d'un cône est un disque et un triangle."
+    pourquoiFaux: "Le cône a une face latérale courbe : une fois déroulée, elle forme un secteur de disque, pas un triangle."
+erreursFrequentes:
+  - erreur: "Donner au secteur du patron du cône le rayon de la base au lieu de la génératrice."
+    cause: "L'élève confond les deux disques (la base et le disque dont est extrait le secteur)."
+    commentAider: "Faire découper un cône en papier le long d'une génératrice et l'étaler : le rayon du secteur est la longueur du côté incliné."
+  - erreur: "Dessiner des arêtes cachées en traits pleins en perspective cavalière."
+    cause: "L'élève dessine tout ce qu'il imagine sans tenir compte de ce qui est vu."
+    commentAider: "Demander : « Peux-tu voir cette arête si le solide est opaque ? » Sinon, pointillés."
+expliquer:
+  - "Faire fabriquer un cône avec une part de pizza en papier : on enroule le secteur et on colle les bords. L'élève voit que l'arc devient le tour du disque de base."
+  - "Faire une pyramide avec des triangles en carton scotchés au carré : on constate que les arêtes qui se rejoignent doivent avoir la même longueur."
+  - "Faire dessiner le même cône en perspective cavalière, puis le patron, et les associer."
+questions:
+  - question: "Combien de faces a une pyramide dont la base a 5 côtés ?"
+    reponseAttendue: "6 faces : la base et 5 triangles."
+  - question: "Quelle forme prend la face latérale d'un cône de révolution une fois dépliée ?"
+    reponseAttendue: "Un secteur de disque."
+  - question: "Quel rayon a ce secteur ?"
+    reponseAttendue: "La génératrice du cône."
+  - question: "En perspective cavalière, comment dessine-t-on les arêtes cachées ?"
+    reponseAttendue: "En pointillés."
+vocabulaire:
+  - terme: "patron"
+    definition: "Figure plane qui, une fois découpée et pliée, donne le solide."
+  - terme: "secteur de disque"
+    definition: "Part de disque limitée par deux rayons et un arc de cercle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

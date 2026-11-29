@@ -1,0 +1,71 @@
+id: francais/marques-organisation-texte-3e
+titre: "Reprises, connecteurs et marques d'organisation du texte"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.marques-organisation-texte
+prerequis: [francais/progression-coherence-texte-5e, francais/explicite-implicite-liens-reprises-6e]
+voirAussi: [francais/ponctuation-3e]
+dureeLecture: 5
+enBref: >
+  Un texte cohérent s'appuie sur des reprises (pronoms, synonymes, groupes nominaux) qui évitent les répétitions, sur des connecteurs (temps, lieu, cause, conséquence, opposition, addition…)
+  et sur une organisation visible (paragraphes, typographie, ponctuation). Les repérer aide à lire ; les employer aide à écrire.
+programme:
+  attendus:
+    - "Repérer et utiliser les éléments de reprise (pronoms, synonymes, groupes nominaux, reprises par un nom plus général)."
+    - "Repérer et utiliser tous les connecteurs (temps, lieu, cause, conséquence, opposition, addition…)."
+    - "Repérer les marques d'organisation du texte : mise en page, typographie, ponctuation."
+  horsProgramme: []
+comprendre: |
+  Pour qu'un texte soit compréhensible, il faut que les phrases soient reliées entre elles.
+  Les **éléments de reprise** désignent la même personne ou chose sans répéter le mot : « Marie » devient « elle », « la jeune fille », « l'héroïne ». Ils assurent la continuité.
+  Les **connecteurs** relient les phrases ou les paragraphes et indiquent la relation : le temps (« ensuite », « enfin »), le lieu (« là-bas »), la cause (« parce que », « car »),
+  la conséquence (« donc », « c'est pourquoi »), l'opposition (« mais », « pourtant »), l'addition (« de plus »).
+  Enfin, l'**organisation** du texte se voit : paragraphes séparés par un retour à la ligne, titres, alinéas, majuscules, ponctuation.
+  Dans un texte argumentatif ou un récit, ces marques guident le lecteur et lui permettent de suivre le fil des idées.
+methode:
+  etapes:
+    - "Lire le texte en soulignant d'une couleur les mots qui reprennent un même personnage ou un même thème."
+    - "Entourer les connecteurs et dire quelle relation ils marquent (temps, cause, conséquence, opposition…)."
+    - "Repérer les paragraphes et se demander quelle idée chacun développe."
+    - "Pour écrire : varier les reprises et choisir le connecteur qui correspond à la relation voulue."
+  redaction: "À l'oral : « « donc » marque la conséquence ; « elle » reprend « Marie » ; les paragraphes séparent les étapes du récit. »"
+exemples:
+  - enonce: "Relever les reprises de « Marie » : « Marie ouvrit la porte. La jeune fille entra. Elle sourit. »"
+    solution: "« La jeune fille » (groupe nominal) et « elle » (pronom personnel) reprennent « Marie »."
+  - enonce: "Quelle relation marque chaque connecteur : « Il a plu ; pourtant nous sommes sortis, donc nous sommes rentrés trempés » ?"
+    solution: "« pourtant » : opposition ; « donc » : conséquence."
+  - enonce: "Ajouter un connecteur qui convient : « Léa est en retard, ___ elle a raté son bus. »"
+    solution: "« car » ou « parce qu'elle a raté son bus » (cause)."
+    commentaire: "On choisit le connecteur selon la relation voulue : cause ici."
+contreExemples:
+  - enonce: "(Emploi faux) « Il a plu, donc nous sommes sortis sans parapluie, car nous sommes restés à la maison. »"
+    pourquoiFaux: "Les connecteurs sont mal choisis : « donc » et « car » ne marquent pas les relations voulues et la phrase se contredit."
+erreursFrequentes:
+  - erreur: "Répéter toujours le même mot ou le même pronom."
+    cause: "L'élève ne dispose pas de reprises variées."
+    commentAider: "Faire chercher des synonymes et des groupes nominaux pour reprendre un personnage."
+  - erreur: "Employer un connecteur sans la relation correspondante."
+    cause: "L'élève confond cause et conséquence."
+    commentAider: "Faire reformuler avec « parce que » (cause) puis « donc » (conséquence) pour vérifier le sens."
+expliquer:
+  - "Comparer un texte à un collier : les phrases sont les perles, les connecteurs et les reprises le fil. Sans fil, les perles tombent."
+  - "Faire surligner d'une couleur chaque personnage, d'une autre chaque connecteur : l'élève voit la structure du texte."
+questions:
+  - question: "Quel connecteur marque la conséquence ?"
+    reponseAttendue: "Par exemple « donc », « c'est pourquoi », « alors »."
+  - question: "Comment éviter de répéter « le chien » dans un texte ?"
+    reponseAttendue: "Par un pronom (« il »), un synonyme (« l'animal ») ou un groupe nominal (« le fidèle compagnon »)."
+  - question: "À quoi servent les paragraphes ?"
+    reponseAttendue: "À séparer les idées ou les étapes d'un texte, et à guider le lecteur."
+vocabulaire:
+  - terme: "connecteur"
+    definition: "Mot ou groupe de mots qui relie des phrases ou des idées en indiquant leur relation (temps, cause, conséquence, opposition…)."
+  - terme: "reprise"
+    definition: "Mot ou groupe qui désigne à nouveau une personne ou une chose déjà citée."
+pourAllerPlusLoin: |
+  Des marques de modalisation (« peut-être », « sans doute », « il me semble que ») indiquent le degré de certitude de celui qui parle ou écrit : elles font partie de l'organisation du propos.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,92 @@
+id: francais/genres-litteraires-caracteristiques-4e
+titre: "Les genres littéraires et leurs caractéristiques : roman, nouvelle, théâtre, poésie"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.lire-oeuvres-genres
+  - college-c4-2020.francais.4e.lecture.caracteristiques-esthetique-genres
+prerequis:
+  - francais/apprehender-une-oeuvre-5e
+  - francais/lire-une-oeuvre-6e
+voirAussi:
+  - francais/situer-oeuvre-epoque-contexte-4e
+dureeLecture: 5
+enBref: >
+  Chaque genre (roman, nouvelle, théâtre, poésie…) a ses caractéristiques. En 4e, l'élève les affine, par exemple en
+  distinguant le merveilleux du réalisme et en repérant le glissement du fantastique, et lit des textes plus difficiles où
+  l'implicite, les visées, les références à d'autres œuvres et le contexte de création comptent.
+programme:
+  attendus:
+    - "Affiner ses connaissances des caractéristiques propres à chaque genre (récit, théâtre, poésie) et reconnaître l'esthétique d'un genre (merveilleux, réalisme, fantastique…)."
+    - "Découvrir des textes et documents plus difficiles, où l'implicite, la nature des visées, les références intertextuelles et les contextes culturels de production sont repérés et compris."
+    - "Lire des œuvres de genres variés (par exemple une nouvelle, une pièce de théâtre, un roman, un recueil de poèmes)."
+  horsProgramme:
+    - "Classements de mouvements littéraires détaillés ou théorie des genres : on reste sur des repères simples."
+comprendre: |
+  Un **genre littéraire** est une famille d'œuvres qui partagent des traits communs. Le **roman** est un long récit
+  de fiction ; la **nouvelle** est un récit bref, centré sur peu de personnages, avec souvent une chute finale. Le
+  **théâtre** est écrit pour être joué : dialogues, didascalies, actes et scènes ; on distingue par exemple la
+  **tragédie** (issue fatale, sentiments forts), la **comédie** (qui fait rire, peint les défauts) et le **drame**. La
+  **poésie** joue avec les sons, les images et le rythme.
+  À cela s'ajoutent des **esthétiques** : le **merveilleux** (le surnaturel est accepté comme normal : fées, magie), le **réalisme**
+  (le récit cherche à représenter la réalité) et le **fantastique** (un événement inexplicable surgit dans un monde réel, et le lecteur
+  hésite entre explication naturelle et surnaturelle). Les textes plus difficiles contiennent de l'**implicite**, une **visée** (divertir,
+  critiquer, émouvoir) et parfois des **références** à d'autres œuvres (intertextualité).
+  Pour l'adulte : demander à l'élève quel genre il lit et ce qui le lui indique (indices simples : dialogues, vers, durée, chute).
+methode:
+  etapes:
+    - "Repérer le genre à l'aide d'indices : dialogues et didascalies, vers, récit court ou long."
+    - "Repérer l'esthétique : le monde est-il réaliste, merveilleux, ou réel avec un événement étrange ?"
+    - "Chercher la visée : que veut l'auteur ? Faire rire, critiquer, faire peur, émouvoir ?"
+    - "Relever un passage où l'on voit le genre à l'œuvre (une chute, une réplique, une image)."
+    - "Rédiger : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « Ce texte est une nouvelle fantastique : le narrateur décrit un monde réel, puis un événement inexplicable. L'auteur écrit : « … ». Cela crée un doute chez le lecteur. »"
+exemples:
+  - enonce: "Charles Perrault, *Histoires ou contes du temps passé* (1697), par exemple « Cendrillon » : de quel genre et de quelle esthétique s'agit-il ?"
+    solution: "Des contes, dans l'esthétique du merveilleux : la marraine fée et la citrouille changée en carrosse sont acceptées comme naturelles dans cet univers."
+    commentaire: "Exemple souvent étudié, à confirmer avec le choix de l'enseignant."
+  - enonce: "Guy de Maupassant, « La Parure » (1884) : quelle esthétique, et quel est l'effet de la chute ?"
+    solution: "Une nouvelle réaliste : un décor et des personnages de la société du XIXe siècle. La chute finale surprend et donne une leçon sur les apparences."
+    commentaire: "Maupassant est souvent étudié en 4e pour le réalisme. À confirmer avec le choix de l'enseignant."
+  - enonce: "Guy de Maupassant, *Le Horla* (1886, version longue en 1887) : pourquoi parle-t-on de fantastique ?"
+    solution: "Le narrateur raconte sa vie réelle, puis des phénomènes étranges (un verre d'eau vidé, une présence) : le lecteur hésite entre folie et être invisible. Ce doute est la marque du fantastique."
+    commentaire: "Œuvre souvent proposée comme nouvelle fantastique. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Le fantastique et le merveilleux, c'est la même chose. »"
+    pourquoiFaux: "Dans le merveilleux, le surnaturel est accepté comme normal (fées, magie). Dans le fantastique, le surnaturel surgit dans un monde réel et le lecteur hésite devant l'explication."
+  - enonce: "« Une nouvelle est un roman un peu court. »"
+    pourquoiFaux: "La nouvelle est un genre différent : récit bref, peu de personnages, une action resserrée et souvent une chute, quand le roman a le temps de développer l'intrigue."
+erreursFrequentes:
+  - erreur: "Dire qu'un texte est fantastique dès qu'il y a de la magie."
+    cause: "L'élève confond merveilleux et fantastique."
+    commentAider: "Demander : « Le monde de l'histoire est-il le nôtre ? Le personnage est-il surpris ou trouve-t-il cela normal ? »"
+  - erreur: "Ne pas voir la visée de l'auteur et résumer seulement."
+    cause: "L'élève lit pour l'histoire, sans se demander pourquoi l'auteur l'écrit."
+    commentAider: "Poser : « Que veut-il nous faire penser ou ressentir ? Quel passage le montre ? »"
+expliquer:
+  - "Comparer les genres à des types de films : un film d'aventure, un film d'horreur, un film historique n'attendent pas les mêmes choses du spectateur."
+  - "Faire un tableau à trois colonnes (merveilleux, réalisme, fantastique) avec la question « le monde est-il le nôtre ? » et le remplir pour des histoires connues."
+  - "Demander à l'élève d'inventer en trois phrases le début d'une histoire fantastique, puis d'en faire un conte merveilleux."
+questions:
+  - question: "De quel genre s'agit-il : roman, nouvelle, théâtre, poésie ? Qu'est-ce qui l'indique ?"
+    reponseAttendue: "Un genre identifié à des indices (dialogues et didascalies, vers, récit bref avec chute…)."
+  - question: "Le monde décrit est-il le nôtre ? Un événement inexplicable survient-il ?"
+    reponseAttendue: "Réaliste (monde reconnaissable), merveilleux (surnaturel accepté) ou fantastique (surnaturel dans le réel, avec doute)."
+  - question: "Que veut faire l'auteur : divertir, critiquer, faire peur, émouvoir ?"
+    reponseAttendue: "Une visée justifiée par un passage précis."
+  - question: "Quel passage montre le mieux les caractéristiques de ce genre ?"
+    reponseAttendue: "Un court passage cité (une chute, une réplique, une description) et expliqué."
+vocabulaire:
+  - terme: "nouvelle"
+    definition: "Récit bref de fiction, qui se termine souvent par une chute."
+  - terme: "merveilleux"
+    definition: "Univers où le surnaturel est accepté comme normal."
+  - terme: "fantastique"
+    definition: "Genre où un événement inexplicable surgit dans le réel et fait hésiter le lecteur."
+  - terme: "intertextualité"
+    definition: "Références d'un texte à d'autres textes ou œuvres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

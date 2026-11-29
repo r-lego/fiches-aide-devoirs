@@ -1,0 +1,71 @@
+id: francais/lexique-dictionnaires-3e
+titre: "Enrichir son lexique et utiliser dictionnaires et outils numériques"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.enrichir-lexique
+  - college-c4-2020.francais.3e.etude-de-la-langue.dictionnaires-outils-numeriques
+prerequis: [francais/memoriser-reemployer-mots-5e, francais/deduire-sens-mot-dictionnaire-5e, francais/strategies-mot-inconnu-6e]
+voirAussi: [francais/orthographe-lexique-appris-3e, francais/sens-des-mots-3e]
+dureeLecture: 4
+enBref: >
+  On enrichit son lexique en lisant, en écrivant et grâce aux autres disciplines : on note les mots nouveaux dans un carnet, on cherche leur sens dans un dictionnaire (papier ou numérique)
+  et on les réemploie à l'écrit et à l'oral.
+programme:
+  attendus:
+    - "Enrichir son lexique par les lectures, par l'écriture et par les diverses activités conduites dans toutes les disciplines."
+    - "Utiliser différents types de dictionnaires (papier, numériques) et d'autres outils numériques."
+    - "Réutiliser à bon escient, à l'écrit et à l'oral, le lexique appris."
+  horsProgramme: []
+comprendre: |
+  Pour enrichir son vocabulaire, il faut **rencontrer** des mots nouveaux (lectures, textes, cours de toutes les disciplines), les **comprendre**, les **noter** et les **réemployer**.
+  Un **carnet de lexique** sert à garder le mot, son sens, une phrase d'exemple et, si utile, sa famille ou ses synonymes.
+  Le **dictionnaire** est l'outil principal. Un article contient l'**entrée** (le mot), sa **nature**, ses **sens** numérotés, des **exemples**, parfois l'**étymologie** et le **registre** (familier, soutenu). Il existe des dictionnaires de langue, des dictionnaires de synonymes, des dictionnaires
+  d'expressions, des dictionnaires en ligne.
+  Les **outils numériques** (dictionnaires en ligne, traitement de texte, correcteur orthographique) sont utiles mais demandent du recul : un correcteur peut manquer une erreur ou en proposer une mauvaise.
+  Enfin, un mot n'est vraiment acquis que lorsqu'on l'emploie : dans une phrase, dans un texte, à l'oral.
+methode:
+  etapes:
+    - "Repérer un mot inconnu et essayer d'abord de deviner son sens avec le contexte et la formation du mot."
+    - "Chercher le mot dans un dictionnaire papier ou numérique ; choisir le sens qui correspond au contexte."
+    - "Noter dans le carnet de lexique : mot, sens, exemple, famille ou synonymes."
+    - "Réemployer le mot dans une phrase ou un texte, puis le revoir régulièrement."
+  redaction: "Fiche de carnet : « éphémère (adjectif) : qui ne dure pas longtemps. Exemple : une joie éphémère. »"
+exemples:
+  - enonce: "Lire un article de dictionnaire : « affable (adjectif) : aimable, poli avec les autres. »"
+    solution: "Entrée « affable » ; nature : adjectif ; sens : aimable, poli. On peut écrire une phrase : « Le directeur est affable avec les élèves. »"
+  - enonce: "Compléter une fiche de carnet pour « éphémère »."
+    solution: "« éphémère (adjectif) : qui ne dure pas longtemps. Exemple : une gloire éphémère. Contraire : durable. »"
+  - enonce: "Que faire quand le correcteur orthographique ne signale rien dans « il a manger » ?"
+    solution: "Relire soi-même : après « a » (avoir), on attend un participe passé « mangé ». Un correcteur peut laisser passer ce type d'erreur."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Si le correcteur ne souligne rien, le texte est correct. »"
+    pourquoiFaux: "Le correcteur peut laisser passer des erreurs (homophones, accords) : une relecture personnelle reste nécessaire."
+erreursFrequentes:
+  - erreur: "Recopier la première définition d'un article sans vérifier le contexte."
+    cause: "L'élève ne sait pas que les mots ont plusieurs sens."
+    commentAider: "Faire relire la phrase de départ et tester chaque sens."
+  - erreur: "Noter un mot sans jamais le réemployer."
+    cause: "Le carnet devient une liste."
+    commentAider: "Demander une phrase personnelle avec le mot et la relire une semaine plus tard."
+expliquer:
+  - "Comparer le carnet de lexique à un album : on y colle les « trouvailles » avec des exemples, on le feuillette pour les retrouver."
+  - "Faire un défi : chaque semaine, réemployer trois mots du carnet dans un texte ou à l'oral."
+questions:
+  - question: "Que trouve-t-on dans un article de dictionnaire ?"
+    reponseAttendue: "L'entrée, la nature, les sens, des exemples, parfois l'étymologie et le registre."
+  - question: "Pourquoi un correcteur orthographique ne suffit-il pas ?"
+    reponseAttendue: "Il peut laisser passer des erreurs ou en proposer de fausses ; il faut relire."
+  - question: "Comment réutiliser un mot nouveau ?"
+    reponseAttendue: "L'employer dans une phrase, un texte écrit ou une prise de parole."
+vocabulaire:
+  - terme: "entrée"
+    definition: "Le mot cherché dans un dictionnaire, en tête de l'article."
+  - terme: "carnet de lexique"
+    definition: "Cahier où l'on note les mots nouveaux, leur sens et un exemple."
+pourAllerPlusLoin: |
+  On peut aussi comparer plusieurs dictionnaires (de langue, de synonymes, d'expressions) pour voir ce que chacun apporte.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,83 @@
+id: francais/intervention-orale-avis-continue-4e
+titre: "Parler cinq minutes en continu et faire partager son avis sur une œuvre"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.langage-oral.intervention-orale-continue
+  - college-c4-2020.francais.4e.langage-oral.partager-point-de-vue-oral
+prerequis:
+  - francais/prendre-la-parole-5e
+voirAussi:
+  - francais/compte-rendu-expose-oral-4e
+dureeLecture: 4
+enBref: >
+  En fin de 4e, l'élève doit pouvoir parler environ cinq minutes d'affilée : présenter une œuvre,
+  exposer une recherche ou défendre un point de vue. Il exprime ses sensations et formule un avis personnel
+  avec un vocabulaire précis, en le justifiant.
+programme:
+  attendus:
+    - "Élaborer et prononcer une intervention continue d'environ cinq minutes à la fin de l'année (présentation d'une œuvre, exposé d'une recherche, défense d'un point de vue)."
+    - "Exprimer ses sentiments et sensations à la découverte d'une œuvre, puis formuler un avis personnel avec un vocabulaire de plus en plus précis et étendu."
+    - "Organiser son avis de façon claire, par exemple à propos d'un film."
+  horsProgramme:
+    - "Parler dix minutes en continu : c'est l'attendu de fin de 3e."
+comprendre: |
+  Parler cinq minutes sans interruption est un vrai défi : cela demande un plan et de l'entraînement. Le programme cite trois
+  situations : **présenter une œuvre** (littéraire ou artistique), **exposer les résultats d'une recherche**, **défendre
+  un point de vue**. Pour un avis sur un film, un tableau ou un livre, on distingue deux choses : ce que **j'ai ressenti**
+  (émotion, surprise, ennui, admiration) et ce que **j'en pense** (un avis), toujours **justifié** par des éléments précis de l'œuvre.
+  Dire « c'est bien » ne suffit pas : on cherche des mots plus précis (« captivant », « émouvant », « déroutant », « trop long
+  au milieu ») et on explique pourquoi, en citant une scène, une image, un détail.
+  Pour l'adulte qui aide : demander à l'élève de classer ses idées (présentation, ce que j'ai aimé, ce que j'ai moins aimé,
+  conclusion), de s'exercer devant quelqu'un, et d'enrichir progressivement son vocabulaire des émotions.
+methode:
+  etapes:
+    - "Présenter l'œuvre en quelques phrases : titre, auteur ou réalisateur, sujet."
+    - "Dire ce qu'on a ressenti en employant des mots précis."
+    - "Donner un avis personnel clair, avec deux ou trois raisons appuyées sur l'œuvre (un moment, un personnage, une image)."
+    - "Conclure : à qui conseille-t-on cette œuvre, et pourquoi ?"
+    - "S'entraîner avec un chronomètre pour tenir environ cinq minutes, en regardant l'auditoire."
+  redaction: "Phrases utiles : « J'ai ressenti …  quand … » ; « À mon avis, … parce que … » ; « Ce qui m'a le plus marqué, c'est … » ; « Je conseille / je ne conseille pas ce film parce que … »."
+exemples:
+  - enonce: "Avis sur un film : « C'était bien. »"
+    solution: "Version plus précise : « J'ai trouvé ce film captivant parce que l'histoire m'a tenu en haleine : dans la scène de la poursuite, la musique accélère avec les images. Seule la fin m'a paru trop rapide. »"
+    commentaire: "On remplace un mot vague par un mot précis et on appuie l'avis sur une scène."
+  - enonce: "Plan d'une présentation de cinq minutes sur un roman lu en lecture cursive."
+    solution: "1. Présentation (auteur, titre, résumé sans la fin). 2. Ce que j'ai aimé (deux raisons, une citation courte). 3. Ce que j'ai moins aimé. 4. Conclusion et conseil de lecture."
+    commentaire: "Quatre parties d'une à deux minutes : on arrive à environ cinq minutes."
+  - enonce: "Face à un tableau, exprimer ce qu'on ressent."
+    solution: "« Ce tableau m'a donné une impression de calme à cause des couleurs douces et de la lumière ; mais le personnage au fond me paraît inquiétant. » On décrit d'abord ce que l'on voit, puis ce que l'on ressent."
+    commentaire: "Mêmes outils pour une œuvre picturale que pour un texte."
+contreExemples:
+  - enonce: "« Donner son avis, c'est dire si on aime ou pas, sans avoir à expliquer. »"
+    pourquoiFaux: "Un avis oral demandé en classe doit être justifié par des éléments de l'œuvre ; sinon c'est une simple réaction, qui ne fait pas partager son point de vue."
+erreursFrequentes:
+  - erreur: "Raconter toute l'histoire au lieu de donner son avis."
+    cause: "L'élève confond résumer et présenter une œuvre en la commentant."
+    commentAider: "Fixer une limite : au plus une minute de résumé. Demander : « Et toi, qu'en penses-tu ? »"
+  - erreur: "S'arrêter après une minute, faute d'idées."
+    cause: "L'oral n'est pas assez préparé : peu d'idées, pas de plan."
+    commentAider: "Construire ensemble un plan en quatre parties et chercher deux raisons précises par avis."
+expliquer:
+  - "Comparer avec un conseil entre amis : « Va voir ce film, il est génial » ne convainc pas ; « Va voir ce film, la scène du train est incroyable » donne envie."
+  - "Faire une « liste d'émotions » (joie, surprise, tristesse, peur, colère, ennui…) puis chercher pour chacune trois mots plus précis."
+  - "S'entraîner par paliers : une minute, deux, puis cinq, avec le plan sous les yeux puis sans."
+questions:
+  - question: "En une phrase, de quoi parle l'œuvre que tu présentes ?"
+    reponseAttendue: "Une phrase claire sur le sujet, sans dévoiler la fin."
+  - question: "Qu'as-tu ressenti ? Peux-tu trouver un mot plus précis que « bien » ou « nul » ?"
+    reponseAttendue: "Un mot d'émotion ou d'appréciation précis (captivant, touchant, déroutant, lent…)."
+  - question: "Quelle scène ou quel passage justifie ton avis ?"
+    reponseAttendue: "Un moment précis, décrit en une ou deux phrases."
+  - question: "Comment vas-tu organiser tes cinq minutes ?"
+    reponseAttendue: "Un plan en trois ou quatre parties, avec une introduction et une conclusion."
+vocabulaire:
+  - terme: "prise de parole continue"
+    definition: "Intervention orale qui dure plusieurs minutes sans être interrompue."
+  - terme: "avis personnel"
+    definition: "Jugement que l'on porte soi-même sur une œuvre et que l'on justifie."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

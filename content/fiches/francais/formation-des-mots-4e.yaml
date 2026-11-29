@@ -1,0 +1,72 @@
+id: francais/formation-des-mots-4e
+titre: "La formation des mots : dérivation, composition, néologie, emprunts"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.formation-des-mots
+prerequis: [francais/composition-prefixes-suffixes-5e, francais/neologisme-5e, francais/etymologie-5e]
+voirAussi: [francais/affixes-4e, francais/variations-de-la-langue-4e]
+dureeLecture: 5
+enBref: >
+  Les mots se forment par dérivation (préfixe ou suffixe ajouté au radical), par composition (deux mots réunis), par néologie (création) ou par emprunt à une autre langue. La dérivation peut changer la classe du mot (déménager, déménagement) et l'orthographe du radical.
+programme:
+  attendus:
+    - "Observer la dérivation et la composition."
+    - "Repérer les mots formés par néologie et les emprunts, en regardant leur graphie (éléments latins, grecs ou étrangers)."
+    - "Mettre en évidence les changements de classe produits par la dérivation."
+  horsProgramme: []
+comprendre: |
+  Quatre procédés principaux fabriquent des mots.
+  La **dérivation** ajoute un préfixe ou un suffixe à un radical : « faire → **dé**faire », « boire → buv**able** ». Elle peut changer la classe du mot :
+  « déménager » (verbe) → « déménagement » (nom), avec parfois des changements d'orthographe.
+  La **composition** réunit deux mots : « chou-fleur », « taille-crayon », « autoroute ». On trouve aussi des **locutions** : groupes figés
+  qui jouent le rôle d'un mot (« pomme de terre », « tout à coup »).
+  La **néologie** crée un mot nouveau (« courriel »). L'**emprunt** prend un mot à une autre langue (« sandwich », anglais).
+  Les mots savants s'appuient sur des éléments latins ou grecs ; leur graphie garde des traces de leur origine : « ph » dans « photographie »,
+  « y » dans « synonyme ».
+methode:
+  etapes:
+    - "Chercher un radical connu dans le mot."
+    - "Repérer préfixe et suffixe (dérivation) ou deux mots réunis (composition)."
+    - "Si le mot est inconnu, chercher s'il s'agit d'un emprunt ou d'une création récente."
+    - "Noter la classe du mot et ses changements éventuels."
+exemples:
+  - enonce: "Dérivation ou composition ? défaire, chou-fleur."
+    solution: "« Défaire » : dérivation (préfixe dé- + faire) ; « chou-fleur » : composition (deux mots)."
+  - enonce: "Changement de classe : déménager → déménagement."
+    solution: "Un verbe devient un nom : le suffixe -ment fait changer de classe."
+  - enonce: "Quel procédé ? Courriel, sandwich."
+    solution: "« Courriel » : néologie ; « sandwich » : emprunt à l'anglais."
+  - enonce: "Locution : « pomme de terre », « tout à coup ». Quel point commun ?"
+    solution: "Chacune est un groupe figé de mots qui joue le rôle d'un seul mot."
+contreExemples:
+  - enonce: "« Défaire » est un mot composé de deux mots. (affirmation fausse)"
+    pourquoiFaux: "« Dé- » est un préfixe, non un mot : « défaire » est un mot dérivé."
+erreursFrequentes:
+  - erreur: "Confondre dérivation et composition."
+    cause: "Les deux fabriquent des mots avec plusieurs éléments."
+    commentAider: "Demander : « Chaque partie peut-elle exister seule, comme un mot ? » Si oui, composition."
+expliquer:
+  - "Faire un « arbre de mots » avec le radical au centre et les mots dérivés sur les branches."
+  - "Faire inventer des néologismes avec des préfixes (« sur- », « re- ») et les valider avec le dictionnaire."
+  - "Chercher dans la cuisine ou la rue des mots empruntés (« sandwich », « pizza », « week-end »)."
+questions:
+  - question: "Quel élément est ajouté dans « malheureux » ?"
+    reponseAttendue: "Le préfixe mal-."
+  - question: "Que forme « -able » ?"
+    reponseAttendue: "Des adjectifs, à partir de verbes."
+  - question: "Que désigne un emprunt ?"
+    reponseAttendue: "Un mot pris à une autre langue."
+vocabulaire:
+  - terme: "dérivation"
+    definition: "Formation d'un mot par ajout d'un préfixe ou d'un suffixe."
+  - terme: "composition"
+    definition: "Formation d'un mot par réunion de deux mots."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Corrigé : « malheureux » devenu « malheureux » (questions) ; aide de erreursFrequentes reformulée (« seule » mal accordé)."
+  majLe: 2026-11-29

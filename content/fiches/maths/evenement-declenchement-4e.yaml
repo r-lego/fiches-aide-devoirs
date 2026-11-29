@@ -1,0 +1,79 @@
+id: maths/evenement-declenchement-4e
+titre: "Déclencher un script par un événement"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.algorithmique-programmation.evenement-declenchement
+prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/sequences-instructions-6e]
+voirAussi: [maths/boucles-conditions-4e]
+dureeLecture: 3
+enBref: >
+  Dans un langage à blocs comme Scratch, un script ne démarre pas tout seul : il est déclenché par un événement (clic sur le
+  drapeau vert, appui sur une touche, clic sur un lutin…). Chaque script « attend » son événement, puis exécute ses
+  instructions.
+programme:
+  attendus:
+    - "Gérer le déclenchement d'un script en réponse à un événement (clic, touche du clavier, message…)."
+    - "Prévoir ce qui se passe quand plusieurs événements déclenchent chacun un script."
+  horsProgramme: []
+comprendre: |
+  Dans un programme à blocs, un **script** est un empilement de blocs. Il commence par un bloc « chapeau » qui indique à quel
+  **événement** il répond : « quand le drapeau vert est cliqué », « quand la touche espace est pressée », « quand ce lutin
+  est cliqué »… Tant que l'événement ne se produit pas, le script ne fait rien.
+  On peut écrire plusieurs scripts dans un même programme, chacun attendant son événement. Quand l'utilisateur appuie sur la
+  flèche droite, seul le script lié à cette touche s'exécute. Les événements rendent les programmes **interactifs** : un jeu
+  réagit aux touches ou aux clics du joueur.
+  Pour écrire un tel programme, on commence par lister les événements possibles (les touches utilisées, les clics) et on
+  associe à chacun une action. Pour tester, on déclenche chaque événement et on vérifie le résultat.
+methode:
+  etapes:
+    - "Lister les événements que le programme doit gérer (drapeau vert, touches, clics)."
+    - "Pour chaque événement, écrire l'action attendue en une phrase."
+    - "Créer un script par événement : bloc de départ qui correspond à l'événement, puis les instructions."
+    - "Tester chaque événement un par un, puis plusieurs à la suite."
+    - "Corriger : un événement qui ne réagit pas indique un bloc de départ mal choisi."
+  redaction: "On décrit chaque script ainsi : « Quand la touche flèche droite est pressée : avancer de 10 pas. »"
+exemples:
+  - enonce: "Un lutin doit avancer de 10 pas quand on appuie sur la flèche droite et reculer de 10 pas quand on appuie sur la flèche gauche. Combien de scripts faut-il et comment commencent-ils ?"
+    solution: "Deux scripts. Le premier commence par « quand la touche flèche droite est pressée » puis « avancer de 10 pas ». Le second commence par « quand la touche flèche gauche est pressée » puis « avancer de -10 pas » (ou reculer de 10)."
+  - enonce: "Un script commence par « quand le drapeau vert est cliqué » et contient « aller à x : 0 y : 0 ». Quand s'exécute-t-il ?"
+    solution: "Uniquement quand on clique sur le drapeau vert. Il replace le lutin au centre de la scène."
+  - enonce: "Un script « quand ce lutin est cliqué » fait dire « Bonjour ! » au lutin pendant 2 secondes. On clique trois fois de suite, lentement, sur le lutin. Que se passe-t-il ?"
+    solution: "À chaque clic, le script est déclenché et le lutin dit « Bonjour ! » pendant 2 secondes : on le voit réagir trois fois."
+contreExemples:
+  - enonce: "Si on écrit un script sans bloc de départ, il s'exécute au clic sur le drapeau vert."
+    pourquoiFaux: "Un script sans bloc événement ne démarre pas de lui-même (il ne s'exécute que si on clique directement dessus dans l'éditeur). Il faut un bloc de départ qui précise l'événement."
+  - enonce: "Appuyer sur la flèche droite déclenche tous les scripts du programme."
+    pourquoiFaux: "Seuls les scripts dont le bloc de départ est « quand la touche flèche droite est pressée » sont déclenchés."
+erreursFrequentes:
+  - erreur: "Mettre tous les blocs dans un seul script, avec plusieurs blocs de départ empilés."
+    cause: "L'élève veut tout regrouper."
+    commentAider: "Rappeler qu'un script a un seul bloc de départ : un événement, un script."
+  - erreur: "Oublier de cliquer sur le drapeau vert (ou de tester le bon événement)."
+    cause: "L'élève ne se rappelle pas quel événement lance le programme."
+    commentAider: "Faire écrire sur papier la liste « événement → action » avant de tester."
+expliquer:
+  - "Comparer avec une sonnette : rien ne se passe tant qu'on n'appuie pas, puis une action démarre."
+  - "Faire un jeu « Jacques a dit » : l'élève joue le lutin et réagit seulement aux ordres précis (un « événement ») donnés par l'adulte."
+  - "Utiliser un jeu vidéo connu : lister les touches et ce qu'elles déclenchent."
+questions:
+  - question: "Qu'est-ce qui déclenche un script ?"
+    reponseAttendue: "Un événement : drapeau vert, touche, clic…"
+  - question: "Peut-on avoir plusieurs scripts dans un programme ?"
+    reponseAttendue: "Oui, chacun attend son propre événement."
+  - question: "Quel bloc de départ pour un script qui doit se lancer au clic sur le lutin ?"
+    reponseAttendue: "« quand ce lutin est cliqué »."
+  - question: "Pourquoi tester chaque événement séparément ?"
+    reponseAttendue: "Pour vérifier que chaque script réagit comme prévu et trouver plus facilement une erreur."
+vocabulaire:
+  - terme: "événement"
+    definition: "Action de l'utilisateur ou du programme (clic, touche, message) qui déclenche un script."
+  - terme: "script"
+    definition: "Suite de blocs qui commence par un bloc événement."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

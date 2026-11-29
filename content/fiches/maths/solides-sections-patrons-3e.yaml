@@ -1,0 +1,90 @@
+id: maths/solides-sections-patrons-3e
+titre: "Solides : patrons, vues et sections planes"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.solides-representations
+prerequis: [maths/perspective-cavaliere-patron-5e, maths/volumes-6e, maths/pythagore]
+voirAussi: [maths/reperage-sphere-3e]
+dureeLecture: 5
+enBref: >
+  Un solide (pavé, cube, prisme, cylindre, pyramide, cône, boule) se représente de plusieurs façons : en
+  perspective cavalière, par ses vues de face et de dessus, par son patron. On peut aussi le couper par
+  un plan : la section obtenue est une figure plane (par exemple un disque pour une boule).
+programme:
+  attendus:
+    - "Reconnaître les solides : pavé droit, cube, prisme, cylindre, pyramide, cône, boule."
+    - "Construire et mettre en relation différentes représentations d'un solide : perspective cavalière, vues de face et de dessus, patron."
+    - "Reconnaître et représenter la section d'un solide par un plan."
+  horsProgramme: []
+comprendre: |
+  Un **patron** est une figure plane qui, une fois pliée, donne le solide : 6 rectangles pour un pavé droit, 4 triangles et un carré
+  pour une pyramide à base carrée, deux disques et un rectangle pour un cylindre. Pour un cylindre de rayon $r$ et de hauteur $h$, le
+  rectangle a pour dimensions $h$ et $2\pi r$ (le périmètre du disque).
+  La **perspective cavalière** dessine le solide en volume : les arêtes cachées sont en pointillés, les faces de face gardent leur forme réelle, les arêtes
+  qui fuient sont dessinées en biais et raccourcies. Les **vues** de face et de dessus montrent le solide tel qu'on le voit selon une direction.
+  Une **section plane** est la figure obtenue quand un plan coupe le solide. Quelques cas à retenir :
+  - pavé coupé par un plan parallèle à une face : un rectangle égal à cette face ;
+  - cylindre coupé par un plan parallèle à la base : un disque de même rayon ; parallèle à l'axe : un rectangle ;
+  - cône ou pyramide coupés par un plan parallèle à la base : une réduction de la base (disque pour le cône) ;
+  - boule coupée par un plan : toujours un disque ; si le plan passe par le centre, son bord est un grand cercle.
+  Pour la boule, si le plan est à la distance $d$ du centre et si le rayon est $R$, le disque a pour rayon $\sqrt{R^2 - d^2}$ (Pythagore).
+methode:
+  etapes:
+    - "Nommer le solide et identifier ses faces (nombre, forme)."
+    - "Pour un patron : dessiner chaque face avec ses dimensions, en veillant à ce que les côtés à coller aient la même longueur."
+    - "Pour une section : repérer la position du plan (parallèle à une face, à la base, à l'axe, ou passant par le centre) et en déduire la figure."
+    - "Pour calculer une dimension de la section : se ramener à une figure plane (rectangle, cercle, triangle rectangle avec Pythagore)."
+    - "Vérifier la cohérence (dimensions, nombre de faces) et conclure."
+  redaction: null
+exemples:
+  - enonce: "Quel patron faut-il pour un pavé droit ?"
+    solution: "Six rectangles, deux à deux identiques (devant/derrière, dessus/dessous, côtés), disposés de façon à se replier sans se chevaucher."
+  - enonce: "Un cylindre a pour rayon 3 cm et pour hauteur 8 cm. Quelles sont les dimensions de son patron ?"
+    solution: "Deux disques de rayon 3 cm, et un rectangle de hauteur 8 cm et de longueur $2\\pi \\times 3 = 6\\pi \\approx 18{,}85$ cm."
+    commentaire: "La longueur du rectangle est le périmètre d'un disque de base."
+  - enonce: "On coupe un cube d'arête 4 cm par un plan parallèle à une face. Quelle est la section ?"
+    solution: "Un carré de côté 4 cm, égal aux faces du cube."
+  - enonce: "Une boule de rayon 5 cm est coupée par un plan situé à 3 cm de son centre. Quelle est la section ? Calculer son rayon."
+    solution: "La section est un disque. Avec le centre O de la boule, le centre H du disque et un point M de son bord : OHM est rectangle en H avec $OM = 5$ et $OH = 3$. $HM^2 = 5^2 - 3^2 = 16$, donc $HM = 4$ cm."
+    commentaire: "Si le plan passait par le centre, le rayon serait 5 cm : c'est un grand cercle."
+contreExemples:
+  - enonce: "« La section d'une boule par un plan peut être un rectangle. »"
+    pourquoiFaux: "La section d'une boule par un plan est toujours un disque (ou un point si le plan est tangent) : il n'y a aucun coin dans la boule."
+  - enonce: "Un cylindre de rayon 3 cm et de hauteur 8 cm. « Le rectangle du patron mesure 8 cm sur 3 cm. »"
+    pourquoiFaux: "La longueur du rectangle est le tour de la base : $2\\pi r = 6\\pi \\approx 18{,}85$ cm, et non le rayon."
+erreursFrequentes:
+  - erreur: "Dessiner un patron dont les côtés à coller n'ont pas la même longueur."
+    cause: "L'élève dessine face par face sans penser au repliage."
+    commentAider: "Faire découper et plier le patron : si ça ne ferme pas, repérer les arêtes de longueurs différentes."
+  - erreur: "Dessiner en perspective cavalière les faces de face déformées, ou oublier les pointillés."
+    cause: "Les règles de la perspective ne sont pas encore automatiques."
+    commentAider: "Rappeler : la face de face est dessinée en vraie grandeur, les arêtes cachées en pointillés."
+expliquer:
+  - "Utiliser un vrai pavé ou une boîte à découper pour faire dérouler le patron et pour couper une pomme de terre ou de la pâte à modeler avec un fil : la section apparaît."
+  - "Pour le cylindre, enrouler une feuille rectangulaire : la longueur de la feuille devient le tour du cylindre."
+  - "Utiliser un logiciel de géométrie dynamique pour faire tourner le solide et déplacer le plan de coupe."
+questions:
+  - question: "Quel est le patron d'un cylindre ?"
+    reponseAttendue: "Deux disques et un rectangle dont une dimension est la hauteur et l'autre le périmètre d'un disque."
+  - question: "Quelle est la section d'un pavé par un plan parallèle à une face ?"
+    reponseAttendue: "Un rectangle égal à cette face."
+  - question: "Quelle est la section d'une boule par un plan ?"
+    reponseAttendue: "Un disque."
+  - question: "Quand la section d'une boule est-elle bordée par un grand cercle ?"
+    reponseAttendue: "Quand le plan passe par le centre de la boule."
+vocabulaire:
+  - terme: "patron"
+    definition: "Figure plane qui, pliée, donne le solide."
+  - terme: "section plane"
+    definition: "Figure obtenue quand un plan coupe un solide."
+  - terme: "perspective cavalière"
+    definition: "Dessin en volume d'un solide, avec arêtes cachées en pointillés et fuyantes dessinées en biais."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

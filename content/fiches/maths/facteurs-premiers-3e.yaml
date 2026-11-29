@@ -15,8 +15,7 @@ programme:
     - "Décomposer un entier naturel en produit de facteurs premiers, à la main (ou avec un tableur ou un logiciel de programmation)."
     - "Connaître les critères de divisibilité par 2, 3, 5, 9 et 10, et la liste des nombres premiers inférieurs ou égaux à 30 ; savoir déterminer les nombres premiers inférieurs ou égaux à 100."
     - "Écrire la décomposition avec des puissances ($2^2 \\times 3 \\times 5$)."
-  horsProgramme:
-    - "Les algorithmes avancés de factorisation et la recherche de très grands nombres premiers ne sont pas au programme."
+  horsProgramme: []
 comprendre: |
   Un entier supérieur ou égal à 2 est **premier** s'il n'a que deux diviseurs, 1 et lui-même : 2, 3, 5, 7, 11, 13… Le
   nombre 1 n'est pas premier (il n'a qu'un diviseur). Les nombres premiers jusqu'à 100 sont : 2, 3, 5, 7, 11, 13, 17, 19, 23,
@@ -84,5 +83,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

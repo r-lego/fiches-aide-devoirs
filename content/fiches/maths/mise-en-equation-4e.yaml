@@ -1,0 +1,79 @@
+id: maths/mise-en-equation-4e
+titre: "Mettre un problème en équation"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.mise-en-equation
+prerequis: [maths/equations-simples-5e, maths/traduire-expression-5e]
+voirAussi: [maths/equation-solution-4e, maths/equation-premier-degre-4e]
+dureeLecture: 5
+enBref: >
+  Mettre un problème en équation, c'est choisir une lettre pour la valeur inconnue, traduire les données de l'énoncé par une
+  égalité contenant cette lettre, puis résoudre cette équation. On termine toujours par une phrase de réponse.
+programme:
+  attendus:
+    - "Introduire une lettre pour désigner une valeur inconnue."
+    - "Traduire un problème par une équation."
+    - "Interpréter la solution dans le contexte du problème."
+  horsProgramme: []
+comprendre: |
+  Dans un problème où une valeur est inconnue, on la désigne par une lettre : « Soit $x$ la largeur du rectangle, en cm ». On exprime ensuite les autres
+  grandeurs avec $x$ : si la longueur dépasse la largeur de 5 cm, elle vaut $x + 5$. Puis on traduit la condition de l'énoncé par une égalité :
+  « le périmètre est 30 cm » donne $2(x + x + 5) = 30$, soit $4x + 10 = 30$. C'est la **mise en équation**.
+  Résoudre cette équation donne $x = 5$ : la largeur est 5 cm et la longueur 10 cm (on vérifie : $2 \times (5 + 10) = 30$).
+  L'étape clé est la traduction : il faut bien préciser ce que représente la lettre (avec son unité), et relire l'énoncé pour vérifier que l'équation dit bien la même chose.
+  Un problème peut aussi comparer deux situations : l'abonnement A coûte 5 € plus 2 € par séance, l'abonnement B coûte 3 € par séance. Ils coûtent autant quand
+  $5 + 2x = 3x$.
+methode:
+  etapes:
+    - "Lire l'énoncé et repérer la valeur inconnue : la désigner par une lettre, avec son unité."
+    - "Exprimer les autres grandeurs en fonction de cette lettre."
+    - "Traduire la condition de l'énoncé par une égalité (équation)."
+    - "Résoudre l'équation, puis vérifier dans l'énoncé."
+    - "Répondre au problème par une phrase."
+  redaction: "Sur la copie : « Soit $x$ la largeur en cm. La longueur est $x + 5$. Le périmètre vaut $2(x + x + 5) = 30$, soit $4x + 10 = 30$, donc $x = 5$. La largeur est 5 cm et la longueur 10 cm. »"
+exemples:
+  - enonce: "Léa a 3 ans de plus que son frère. À eux deux, ils ont 21 ans. Mettre en équation et trouver leurs âges."
+    solution: "Soit $x$ l'âge du frère. Léa a $x + 3$ ans. $x + (x + 3) = 21$, soit $2x + 3 = 21$, donc $x = 9$. Le frère a 9 ans, Léa 12 ans."
+  - enonce: "Un rectangle a une longueur de 5 cm de plus que sa largeur et un périmètre de 30 cm. Quelles sont ses dimensions ?"
+    solution: "Soit $x$ la largeur en cm : $2(x + x + 5) = 30$, soit $4x + 10 = 30$, donc $x = 5$. Largeur 5 cm, longueur 10 cm."
+  - enonce: "Abonnement A : 5 € plus 2 € par séance. Abonnement B : 3 € par séance. Pour quel nombre de séances coûtent-ils pareil ?"
+    solution: "Soit $x$ le nombre de séances. $5 + 2x = 3x$, donc $x = 5$. Pour 5 séances, les deux coûtent 15 €."
+  - enonce: "La somme de trois entiers consécutifs est 45. Quels sont-ils ?"
+    solution: "Soit $x$ le plus petit : $x + (x + 1) + (x + 2) = 45$, soit $3x + 3 = 45$, donc $x = 14$ : 14, 15 et 16."
+contreExemples:
+  - enonce: "« Âge du frère $x$, âge de Léa $3x$ »"
+    pourquoiFaux: "« 3 ans de plus » se traduit par $x + 3$ et non par $3x$ (qui voudrait dire « 3 fois plus »). Avec $x = 9$ on trouverait 27 ans au lieu de 12."
+erreursFrequentes:
+  - erreur: "Ne pas préciser ce que représente la lettre."
+    cause: "L'élève passe directement au calcul."
+    commentAider: "Imposer une phrase d'ouverture : « Soit $x$ … en … »."
+  - erreur: "Traduire « de plus » par une multiplication."
+    cause: "Confusion entre « 3 de plus » et « 3 fois plus »."
+    commentAider: "Tester avec des nombres : si le frère a 9 ans, Léa a 12 ans, et non 27."
+expliquer:
+  - "Faire d'abord essayer avec des nombres au hasard (« Et si le frère a 10 ans ? ») : l'élève refait chaque fois le même calcul, et la lettre remplace ce nombre variable."
+  - "Faire un schéma : une barre pour la largeur, une barre plus longue de 5 pour la longueur."
+  - "Faire vérifier par l'énoncé et non par l'équation : la solution doit rendre l'énoncé vrai."
+questions:
+  - question: "Comment traduire « Léa a 3 ans de plus que son frère » si $x$ est l'âge du frère ?"
+    reponseAttendue: "Léa a $x + 3$ ans."
+  - question: "Quelle équation traduit « la somme des âges est 21 » ?"
+    reponseAttendue: "$x + (x + 3) = 21$."
+  - question: "Un rectangle de largeur $x$ cm et de longueur $x + 5$ cm a pour périmètre 30 cm : écris l'équation."
+    reponseAttendue: "$2(x + x + 5) = 30$."
+  - question: "Pour quelle valeur de $x$ a-t-on $5 + 2x = 3x$ ?"
+    reponseAttendue: "$x = 5$."
+vocabulaire:
+  - terme: "inconnue"
+    definition: "Lettre qui désigne un nombre que l'on cherche."
+  - terme: "mise en équation"
+    definition: "Traduction d'un problème par une équation."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

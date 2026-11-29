@@ -1,0 +1,92 @@
+id: francais/compte-rendu-oral-expose-3e
+titre: "Faire un compte rendu et un exposé à l'oral avec des supports"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.langage-oral.compte-rendu-oral
+  - college-c4-2020.francais.3e.langage-oral.supports-ecrits-expression-orale
+  - college-c4-2020.francais.3e.langage-oral.intervention-orale-continue
+prerequis:
+  - francais/prendre-la-parole-5e
+  - francais/oral-dire-pour-etre-compris-6e
+voirAussi:
+  - francais/raconter-lire-dire-voix-theatre-3e
+  - francais/ecrits-pour-penser-prise-de-notes-3e
+dureeLecture: 5
+enBref: >
+  À l'oral, un compte rendu ou un exposé doit être organisé (introduction, parties, conclusion), adapté
+  à l'auditoire, et s'appuyer sur un support (plan, diaporama, notes) dont on se détache. En 3e, l'élève
+  prépare une prise de parole continue de cinq à dix minutes, par exemple sur son stage ou son projet.
+programme:
+  attendus:
+    - "Maîtriser les fonctions et les formes du compte rendu à l'oral."
+    - "Utiliser efficacement des documents supports à l'exposé, en se détachant de ses notes."
+    - "Élaborer et prononcer une intervention orale continue de cinq à dix minutes (présentation d'une œuvre, exposé de résultats de recherche, défense argumentée d'un point de vue)."
+    - "Dans le cadre de l'oral évalué, par exemple présenter sa démarche de projet en respectant les codes de l'exercice."
+  horsProgramme: []
+comprendre: |
+  Rendre compte, c'est dire à d'autres ce qu'on a lu, vu, fait ou trouvé, de façon claire et fidèle : le **compte rendu**
+  sert à informer, il ne se limite pas à tout raconter dans l'ordre. L'**exposé** va plus loin : il présente
+  des résultats de recherche ou défend un point de vue. Dans les deux cas, l'auditoire doit pouvoir suivre
+  : on annonce le plan, on met les idées dans un ordre logique, on conclut. Le **support** (plan écrit, fiche de
+  mots-clés, diaporama, affiche) aide l'orateur et l'auditoire, mais il ne doit pas remplacer la parole :
+  on ne lit pas ses notes, on s'en sert comme repères. Un bon support contient peu de texte, des mots-clés,
+  des images ou des schémas utiles. Un exposé de cinq à dix minutes demande de s'entraîner à voix haute,
+  chronomètre en main, pour tenir le temps et devenir à l'aise. Pour l'adulte qui aide : l'écouter une fois
+  en entier sans l'interrompre, puis demander ce qu'il a retenu de la présentation.
+methode:
+  etapes:
+    - "Préciser le but (informer, présenter, défendre) et l'auditoire, puis rassembler les informations utiles."
+    - "Construire un plan : une introduction qui annonce le sujet et le plan, deux ou trois parties, une conclusion."
+    - "Préparer le support : mots-clés, une idée par diapositive ou par ligne, des images utiles, peu de phrases entières."
+    - "S'entraîner à voix haute avec chronomètre, en regardant ses notes le moins possible."
+    - "Le jour J : regarder l'auditoire, parler assez fort et lentement, annoncer les étapes, conclure puis répondre aux questions."
+  redaction: "Modèle d'introduction : « Bonjour. Je vais vous présenter … Mon exposé comporte trois parties : d'abord …, ensuite …, enfin … » Modèle de conclusion : « Pour résumer, … J'ai retenu surtout que … Merci de votre attention, je suis prêt à répondre à vos questions. »"
+exemples:
+  - enonce: "Rendre compte oralement de son stage d'observation en milieu professionnel, pendant environ dix minutes."
+    solution: "Plan possible : 1) l'entreprise ou le service (lieu, activité, personnes) ; 2) mes missions et ce que j'ai appris ; 3) ce que le stage m'apporte pour mon orientation. Support : un diaporama de quelques images avec un mot-clé par diapositive."
+    commentaire: "Exemple de situation donné dans les attendus de 3e : l'élève se détache des documents qu'il utilise."
+  - enonce: "Présenter un livre lu en lecture cursive en cinq minutes."
+    solution: "Annoncer l'auteur et le titre ; résumer l'histoire sans en dévoiler la fin ; lire un court passage choisi en expliquant pourquoi ; donner un avis en une ou deux raisons."
+  - enonce: "Dans le cadre de l'oral évalué (par exemple pour un projet), expliquer sa démarche."
+    solution: "Dire quel était le projet et pourquoi on l'a choisi, comment on a travaillé (étapes, difficultés, solutions), ce que l'on retient. Respecter le temps annoncé et répondre aux questions."
+    commentaire: "Les codes précis de l'épreuve sont donnés par l'établissement : à vérifier avec le professeur."
+contreExemples:
+  - enonce: "« Un bon support, c'est une diapositive pleine de phrases complètes que je lis. »"
+    pourquoiFaux: "Lire ses diapositives fait perdre le contact avec l'auditoire, qui lit plus vite que l'orateur ne parle. Le support donne des repères (mots-clés, images), la parole fait le reste."
+  - enonce: "« Rendre compte d'un livre, c'est en raconter toute l'histoire jusqu'à la fin. »"
+    pourquoiFaux: "Un compte rendu choisit l'essentiel et le met en ordre ; raconter chaque épisode fait perdre le fil et peut gâcher le plaisir de ceux qui voudraient lire le livre."
+erreursFrequentes:
+  - erreur: "Lire ses notes ou son texte rédigé du début à la fin."
+    cause: "Par peur d'oublier, l'élève rédige tout et reste collé à sa feuille."
+    commentAider: "Réduire le texte à une page de mots-clés ; s'entraîner à dire chaque partie sans regarder, puis à regarder pour vérifier."
+  - erreur: "Dépasser largement le temps ou terminer sans conclusion."
+    cause: "Le temps de parole n'a pas été testé et le plan est trop chargé."
+    commentAider: "Chronométrer une répétition complète, supprimer une idée secondaire si besoin, et prévoir la phrase de conclusion à l'avance."
+expliquer:
+  - "Comparer avec un trajet : l'introduction donne la destination et l'itinéraire, chaque partie est une étape, la conclusion dit qu'on est arrivé. L'auditoire se perd si on ne dit pas où l'on va."
+  - "Faire essayer deux fois la même présentation, une fois en lisant, une fois avec des mots-clés, et demander à l'élève ce qui était le plus agréable à écouter."
+  - "S'enregistrer avec un téléphone et réécouter : cela permet de corriger le débit et les hésitations sans jugement."
+questions:
+  - question: "Quel est le but de ta présentation et à qui t'adresses-tu ?"
+    reponseAttendue: "Un but précis (informer sur le stage, présenter un livre, défendre une idée) et un auditoire identifié (classe, jury)."
+  - question: "Quel plan as-tu choisi et comment l'annonces-tu au début ?"
+    reponseAttendue: "Deux ou trois parties clairement nommées, annoncées dans l'introduction."
+  - question: "Que contient ton support, et que dis-tu sans le lire ?"
+    reponseAttendue: "Des mots-clés ou des images ; les explications et exemples sont dits à voix haute, sans lecture."
+  - question: "Comment sais-tu que ton exposé dure le temps demandé ?"
+    reponseAttendue: "Il s'est entraîné avec un chronomètre et a ajusté son contenu."
+vocabulaire:
+  - terme: "compte rendu"
+    definition: "Présentation organisée et fidèle de ce qu'on a lu, vu, fait ou appris."
+  - terme: "exposé"
+    definition: "Présentation orale d'un sujet ou d'un résultat de recherche devant un auditoire."
+  - terme: "support"
+    definition: "Document (notes, diaporama, affiche) qui aide à présenter, sans remplacer la parole."
+  - terme: "prise de parole continue"
+    definition: "Intervention où l'on parle seul, longtemps, sans être interrompu."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

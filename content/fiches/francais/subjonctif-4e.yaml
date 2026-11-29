@@ -1,0 +1,71 @@
+id: francais/subjonctif-4e
+titre: "Le subjonctif : présent, passé, imparfait et plus-que-parfait"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-subjonctif
+prerequis: [francais/morphologie-verbale-4e, francais/modes-indicatif-imperatif-5e]
+voirAussi: [francais/emplois-des-modes-4e, francais/temps-composes-4e]
+dureeLecture: 5
+enBref: >
+  Le subjonctif présent se forme avec le radical de « ils » au présent et les terminaisons -e, -es, -e, -ions, -iez, -ent (que je chante). Le passé se forme avec l'auxiliaire au subjonctif présent et le participe passé (que j'aie chanté). L'imparfait et le plus-que-parfait sont des temps surtout littéraires.
+programme:
+  attendus:
+    - "Conjuguer le subjonctif présent."
+    - "Conjuguer le subjonctif passé, imparfait et plus-que-parfait."
+    - "Reconnaître ces formes dans un texte."
+  horsProgramme: []
+comprendre: |
+  Le subjonctif se reconnaît à la conjonction « que » qui le précède souvent : « il faut **que** tu viennes ».
+  **Présent** : « que » + radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent : que je chante, que tu chantes, qu'il chante, que nous
+  chantions, que vous chantiez, qu'ils chantent. Être et avoir sont irréguliers : que je sois, que nous soyons, qu'ils soient ; que j'aie,
+  que nous ayons, qu'ils aient.
+  **Passé** : auxiliaire au subjonctif présent + participe passé : que j'aie chanté, qu'il soit parti.
+  **Imparfait** : que je chantasse, que tu chantasses, qu'il chantât, que nous chantassions, que vous chantassiez, qu'ils chantassent.
+  **Plus-que-parfait** : que j'eusse chanté, qu'elle fût partie. L'imparfait et le plus-que-parfait se rencontrent surtout à l'écrit, dans
+  les textes littéraires ; on apprend à les reconnaître.
+methode:
+  etapes:
+    - "Repérer « que » et l'idée de souhait, de doute ou d'obligation qui annonce le subjonctif."
+    - "Pour le présent, partir du radical de « ils » au présent et ajouter les terminaisons du subjonctif."
+    - "Pour le passé, mettre l'auxiliaire au subjonctif présent puis ajouter le participe passé."
+    - "Pour l'imparfait et le plus-que-parfait, repérer les formes en -ss- et le circonflexe de la 3e personne du singulier."
+exemples:
+  - enonce: "Conjuguer au subjonctif présent : il faut que je (finir)."
+    solution: "Il faut que je finisse (radical « finiss- », de « ils finissent »)."
+  - enonce: "Conjuguer être au subjonctif présent, à « nous » et « ils »."
+    solution: "Que nous soyons, qu'ils soient."
+  - enonce: "Mettre au subjonctif passé : Je suis content qu'il (venir)."
+    solution: "Je suis content qu'il soit venu."
+  - enonce: "Identifier : qu'il chantât / qu'elle fût partie."
+    solution: "Subjonctif imparfait ; subjonctif plus-que-parfait."
+contreExemples:
+  - enonce: "Il faut que tu viens. (phrase fausse)"
+    pourquoiFaux: "Après « il faut que », on emploie le subjonctif : « Il faut que tu viennes. »"
+erreursFrequentes:
+  - erreur: "Confondre « que nous chantions » (subjonctif) et « nous chantions » (imparfait)."
+    cause: "Les deux formes sont identiques à l'écrit pour certains verbes."
+    commentAider: "Chercher le « que » devant et l'idée de souhait ou d'obligation."
+expliquer:
+  - "Apprendre la liste de verbes déclencheurs (« il faut que », « je veux que », « bien que ») sous forme de phrases à compléter."
+  - "Faire conjuguer à voix haute avec « que » devant chaque personne."
+  - "Proposer un texte ancien et faire repérer les formes de subjonctif imparfait, reconnaissables à leur terminaison en -ss-."
+questions:
+  - question: "Quel est le subjonctif présent de « avoir » à « je » ?"
+    reponseAttendue: "Que j'aie."
+  - question: "Comment forme-t-on le subjonctif passé ?"
+    reponseAttendue: "Auxiliaire au subjonctif présent + participe passé."
+  - question: "Quel temps est « qu'il fût » ?"
+    reponseAttendue: "Le subjonctif imparfait."
+vocabulaire:
+  - terme: "subjonctif"
+    definition: "Mode du souhait, du doute, de l'obligation, souvent introduit par « que »."
+  - terme: "circonflexe"
+    definition: "Accent (^) que portent certaines formes comme « qu'il chantât »."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

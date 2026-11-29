@@ -1,0 +1,71 @@
+id: francais/temps-composes-4e
+titre: "Construire les temps composés et connaître les formes du participe passé"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.temps-composes
+prerequis: [francais/temps-composes-6e, francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/accord-participe-passe, francais/passe-anterieur-futur-anterieur-5e]
+dureeLecture: 4
+enBref: >
+  Un temps composé associe l'auxiliaire être ou avoir, conjugué à un temps simple, au participe passé. À chaque temps simple correspond un temps composé (présent, passé composé ; imparfait, plus-que-parfait ; futur, futur antérieur…). Le participe passé se termine par é, i, u, ou par une consonne (pris, fait, dit…).
+programme:
+  attendus:
+    - "Construire les temps composés (auxiliaire + participe passé) pour les verbes avec avoir et être."
+    - "Connaître les formes du participe passé : é, i, u et formes avec consonne finale."
+  horsProgramme: []
+comprendre: |
+  Un temps composé comprend deux éléments : un **auxiliaire** (avoir ou être) conjugué à un temps simple, et le **participe passé**.
+  À chaque temps simple correspond un temps composé : présent → passé composé (« j'ai chanté »), imparfait → plus-que-parfait (« j'avais
+  chanté »), futur → futur antérieur (« j'aurai chanté »), passé simple → passé antérieur (« j'eus chanté »). Même principe pour
+  le conditionnel passé (« j'aurais chanté ») et le subjonctif passé (« que j'aie chanté »).
+  L'auxiliaire est **être** pour les verbes pronominaux et pour un petit nombre de verbes (aller, venir, partir, arriver, naître, mourir…), **avoir** pour les autres.
+  Le participe passé se termine en **é** (chanter → chanté), en **i** (finir → fini, partir → parti), en **u** (voir → vu, vendre → vendu),
+  ou par une **consonne finale** (prendre → pris, mettre → mis, faire → fait, dire → dit, écrire → écrit, ouvrir → ouvert, mourir → mort).
+methode:
+  etapes:
+    - "Trouver l'auxiliaire : avoir, sauf verbes pronominaux et verbes comme aller, venir, partir, arriver."
+    - "Mettre l'auxiliaire au temps simple correspondant au temps composé voulu."
+    - "Ajouter le participe passé du verbe (é, i, u, ou consonne finale)."
+    - "Accorder le participe passé si l'auxiliaire est être (voir la fiche sur l'accord du participe passé)."
+exemples:
+  - enonce: "Mettre au passé composé : je chante."
+    solution: "J'ai chanté."
+  - enonce: "Mettre au plus-que-parfait : elle arrive."
+    solution: "Elle était arrivée."
+    commentaire: "Imparfait de être + participe passé accordé."
+  - enonce: "Mettre au futur antérieur : nous finissons."
+    solution: "Nous aurons fini."
+  - enonce: "Donner le participe passé de : prendre, voir, écrire, mourir."
+    solution: "Pris, vu, écrit, mort."
+    commentaire: "Quatre terminaisons différentes : consonne, u, consonne, consonne."
+contreExemples:
+  - enonce: "Je suis mangé la pomme. / Elle a venue. (phrases fausses)"
+    pourquoiFaux: "« Manger » se conjugue avec avoir : « J'ai mangé la pomme. » « Venir » se conjugue avec être : « Elle est venue. »"
+erreursFrequentes:
+  - erreur: "Écrire « j'ai prendu » ou « j'ai metté »."
+    cause: "L'élève applique à tous les verbes la terminaison la plus fréquente."
+    commentAider: "Revoir les participes irréguliers courants (pris, mis, fait, dit, écrit) et les faire mémoriser par familles."
+expliquer:
+  - "Faire un tableau à deux lignes : en haut les temps simples, en dessous leurs temps composés ; l'élève voit la correspondance."
+  - "Faire lire le participe passé à voix haute en le complétant par « elle a… » ou « il est… »."
+  - "Faire chercher d'autres verbes avec le même type de participe pour mémoriser les familles (prendre, apprendre, comprendre → pris, appris, compris)."
+questions:
+  - question: "De quoi se compose un temps composé ?"
+    reponseAttendue: "D'un auxiliaire (avoir ou être) conjugué à un temps simple et d'un participe passé."
+  - question: "Quel temps composé correspond au futur ?"
+    reponseAttendue: "Le futur antérieur."
+  - question: "Participe passé de « faire » ?"
+    reponseAttendue: "Fait."
+vocabulaire:
+  - terme: "auxiliaire"
+    definition: "Verbe (être ou avoir) utilisé avec un participe passé pour former un temps composé."
+  - terme: "participe passé"
+    definition: "Forme du verbe (é, i, u, consonne finale) utilisée dans les temps composés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

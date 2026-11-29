@@ -1,0 +1,84 @@
+id: maths/rationnels-operations-4e
+titre: "Additionner, soustraire, multiplier et diviser des nombres rationnels"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.rationnels-operations
+prerequis: [maths/fractions-addition-soustraction, maths/nombres-relatifs-addition-5e, maths/relatifs-produit-quotient-4e]
+voirAussi: [maths/inverse-4e, maths/fractions-simplifier-4e]
+dureeLecture: 5
+enBref: >
+  Pour additionner ou soustraire des fractions, on les met au même dénominateur. Pour multiplier, on multiplie les numérateurs
+  entre eux et les dénominateurs entre eux. Pour diviser, on multiplie par l'inverse. Les règles de signes sont celles des relatifs.
+programme:
+  attendus:
+    - "Additionner, soustraire, multiplier et diviser des nombres rationnels (positifs ou négatifs) écrits en fractions ou en décimaux."
+    - "Simplifier le résultat quand c'est possible et vérifier avec la calculatrice."
+    - "Résoudre des problèmes avec des nombres rationnels."
+  horsProgramme: []
+comprendre: |
+  **Somme et différence** : on ne peut additionner que des parts de même taille, donc on réduit au même dénominateur puis on calcule
+  avec les numérateurs : $\frac{3}{4} + \frac{5}{6} = \frac{9}{12} + \frac{10}{12} = \frac{19}{12}$. Avec des négatifs, les règles des relatifs
+  s'appliquent aux numérateurs : $-\frac{2}{3} + \frac{1}{4} = -\frac{8}{12} + \frac{3}{12} = -\frac{5}{12}$.
+  **Produit** : $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$. On peut simplifier avant de multiplier :
+  $\frac{4}{5} \times \left(-\frac{15}{8}\right) = -\frac{4 \times 15}{5 \times 8} = -\frac{3}{2}$. Le signe suit la règle des signes.
+  **Quotient** : diviser par une fraction, c'est multiplier par son inverse : $\frac{7}{9} \div \left(-\frac{14}{3}\right) = \frac{7}{9} \times \left(-\frac{3}{14}\right) = -\frac{1}{6}$.
+  Ces règles peuvent se justifier : comme $\frac{a}{b} = a \times \frac{1}{b}$, on a $\frac{a}{b} + \frac{c}{b} = a \times \frac{1}{b} + c \times \frac{1}{b} = (a + c) \times \frac{1}{b} = \frac{a + c}{b}$
+  (distributivité et définition du quotient).
+  À la fin, on simplifie la fraction si on peut, et on contrôle à la calculatrice.
+methode:
+  etapes:
+    - "Déterminer l'opération et le signe du résultat."
+    - "Addition ou soustraction : réduire au même dénominateur, puis calculer avec les numérateurs."
+    - "Multiplication : multiplier numérateurs et dénominateurs (en simplifiant d'abord si possible)."
+    - "Division : multiplier par l'inverse de la deuxième fraction."
+    - "Simplifier le résultat et vérifier à la calculatrice."
+  redaction: "Sur la copie : $\\frac{7}{9} \\div \\left(-\\frac{14}{3}\\right) = \\frac{7}{9} \\times \\left(-\\frac{3}{14}\\right) = -\\frac{21}{126} = -\\frac{1}{6}$."
+exemples:
+  - enonce: "Calculer $\\frac{3}{4} + \\frac{5}{6}$ et $\\frac{5}{2} - \\frac{7}{3}$."
+    solution: "$\\frac{3}{4} + \\frac{5}{6} = \\frac{9}{12} + \\frac{10}{12} = \\frac{19}{12}$ ; $\\frac{5}{2} - \\frac{7}{3} = \\frac{15}{6} - \\frac{14}{6} = \\frac{1}{6}$."
+  - enonce: "Calculer $-\\frac{2}{3} + \\frac{1}{4}$."
+    solution: "$-\\frac{8}{12} + \\frac{3}{12} = -\\frac{5}{12}$."
+  - enonce: "Calculer $\\frac{4}{5} \\times \\left(-\\frac{15}{8}\\right)$."
+    solution: "Le résultat est négatif. $\\frac{4 \\times 15}{5 \\times 8} = \\frac{60}{40} = \\frac{3}{2}$, donc le produit vaut $-\\frac{3}{2}$."
+  - enonce: "Un réservoir est plein aux $\\frac{3}{5}$. On en retire $\\frac{1}{4}$ de sa capacité. Quelle fraction reste-t-il ? Puis calculer $\\frac{7}{9} \\div \\left(-\\frac{14}{3}\\right)$."
+    solution: "$\\frac{3}{5} - \\frac{1}{4} = \\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$ du réservoir. Et $\\frac{7}{9} \\times \\left(-\\frac{3}{14}\\right) = -\\frac{21}{126} = -\\frac{1}{6}$."
+contreExemples:
+  - enonce: "« $\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}$ »"
+    pourquoiFaux: "On ne peut pas additionner les dénominateurs. $\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$, qui est plus grand que $\\frac{2}{5}$."
+  - enonce: "« $\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{4}{5} = \\frac{8}{15}$ »"
+    pourquoiFaux: "Pour diviser, il faut multiplier par l'inverse : $\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$."
+erreursFrequentes:
+  - erreur: "Chercher un dénominateur commun pour une multiplication."
+    cause: "L'élève applique la règle de l'addition à toutes les opérations."
+    commentAider: "Rappeler que le dénominateur commun sert pour regrouper des parts de même taille, donc seulement pour + et −."
+  - erreur: "Oublier de retourner la deuxième fraction dans une division."
+    cause: "L'élève retient « on multiplie » sans retenir « par l'inverse »."
+    commentAider: "Demander : « Diviser par 2, c'est multiplier par quoi ? » Puis généraliser à $\\frac{4}{5}$."
+expliquer:
+  - "Utiliser une tablette de chocolat : $\\frac{1}{2}$ de $\\frac{1}{3}$ de tablette, c'est un sixième ; on voit que $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$ : les parts se multiplient, pas les sommes."
+  - "Pour la division : « Combien de fois $\\frac{1}{4}$ rentre-t-il dans 3 ? » Réponse $12$ fois, donc $3 \\div \\frac{1}{4} = 3 \\times 4$."
+  - "Faire vérifier chaque résultat par un ordre de grandeur ou à la calculatrice."
+questions:
+  - question: "Calcule $\\frac{3}{4} + \\frac{5}{6}$."
+    reponseAttendue: "$\\frac{19}{12}$."
+  - question: "Calcule $-\\frac{2}{3} + \\frac{1}{4}$."
+    reponseAttendue: "$-\\frac{5}{12}$."
+  - question: "Calcule $\\frac{4}{5} \\times \\left(-\\frac{15}{8}\\right)$."
+    reponseAttendue: "$-\\frac{3}{2}$."
+  - question: "Calcule $9 \\div \\frac{1}{2}$."
+    reponseAttendue: "$9 \\times 2 = 18$."
+vocabulaire:
+  - terme: "nombre rationnel"
+    definition: "Nombre qui peut s'écrire comme une fraction de deux entiers relatifs, dénominateur non nul."
+  - terme: "fraction irréductible"
+    definition: "Fraction dont le numérateur et le dénominateur n'ont pas d'autre diviseur commun que 1."
+pourAllerPlusLoin: |
+  On peut démontrer de la même façon d'autres propriétés du calcul fractionnaire, par exemple $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

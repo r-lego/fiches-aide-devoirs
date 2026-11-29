@@ -1,0 +1,77 @@
+id: maths/formule-proportionnalite-4e
+titre: "Utiliser une formule liant deux grandeurs proportionnelles"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.formule-proportionnalite
+prerequis: [maths/formule-dependance-5e, maths/proportionnalite-coefficient-procedures-5e, maths/perimetre-disque-6e]
+voirAussi: [maths/quatrieme-proportionnelle-4e]
+dureeLecture: 4
+enBref: >
+  Dans une situation de proportionnalité, une formule relie les deux grandeurs : l'une est égale à l'autre multipliée par
+  un coefficient constant (vitesse, résistance, π…). On remplace les lettres par les valeurs connues pour calculer la
+  grandeur cherchée.
+programme:
+  attendus:
+    - "Utiliser une formule liant deux grandeurs proportionnelles : loi d'Ohm, longueur d'un cercle en fonction de son diamètre, distance parcourue à vitesse constante en fonction du temps, longueur d'un arc de cercle en fonction de l'angle au centre."
+    - "Identifier le coefficient de proportionnalité dans la formule."
+  horsProgramme: []
+comprendre: |
+  Quand deux grandeurs sont proportionnelles, on peut écrire une **formule** : l'une est égale à l'autre multipliée par un
+  nombre fixe. Par exemple, à vitesse constante $v$, la distance est proportionnelle à la durée : $d = v \times t$. Le
+  coefficient est la vitesse. Autres exemples : le périmètre d'un cercle est proportionnel à son diamètre,
+  $P = \pi \times D$ ; en électricité, la tension $U$ est proportionnelle à l'intensité $I$ dans un conducteur
+  ohmique, $U = R \times I$, où la résistance $R$ est le coefficient ; la longueur d'un arc de cercle est proportionnelle à
+  l'angle au centre.
+  On utilise la formule en remplaçant les lettres par les valeurs connues, avec les **bonnes unités** (km/h avec des
+  heures, par exemple). Si la grandeur inconnue est l'autre variable, on la retrouve par une division.
+methode:
+  etapes:
+    - "Repérer la formule (donnée par l'énoncé ou à retrouver) et le coefficient de proportionnalité."
+    - "Écrire les données avec leurs unités, en vérifiant qu'elles sont compatibles."
+    - "Remplacer les lettres par les valeurs et calculer."
+    - "Si on cherche une autre grandeur, isoler : par exemple $t = d \\div v$."
+    - "Conclure avec l'unité et vérifier l'ordre de grandeur."
+  redaction: "On écrit la formule, puis le remplacement : « $d = v \\times t = 18 \\times 2{,}5 = 45$ ; le cycliste parcourt 45 km. »"
+exemples:
+  - enonce: "Un cycliste roule à vitesse constante de 18 km/h pendant 2,5 h. Quelle distance parcourt-il ?"
+    solution: "$d = v \\times t = 18 \\times 2{,}5 = 45$. Il parcourt 45 km."
+  - enonce: "Un cercle a un diamètre de 12 cm. Donner son périmètre (valeur exacte puis arrondie au dixième)."
+    solution: "$P = \\pi \\times D = \\pi \\times 12 = 12\\pi$ cm, soit environ 37,7 cm."
+  - enonce: "Un conducteur ohmique a une résistance de 40 ohms. L'intensité du courant est de 0,15 A. Quelle est la tension ?"
+    solution: "$U = R \\times I = 40 \\times 0{,}15 = 6$. La tension est de 6 V."
+  - enonce: "Un arc de cercle correspond à un angle au centre de 60 degrés, sur un cercle de rayon 6 cm. Calculer sa longueur."
+    solution: "Le périmètre du cercle est $2 \\times \\pi \\times 6 = 12\\pi$. L'arc représente $\\frac{60}{360} = \\frac{1}{6}$ du cercle : $\\frac{12\\pi}{6} = 2\\pi$ cm, soit environ 6,28 cm."
+    commentaire: "La longueur de l'arc est proportionnelle à l'angle : 360 degrés correspondent au périmètre entier."
+contreExemples:
+  - enonce: "Un train roule à 90 km/h pendant 20 minutes : $d = 90 \\times 20 = 1\\,800$ km."
+    pourquoiFaux: "Les unités ne sont pas compatibles : 20 minutes valent $\\frac{1}{3}$ h, donc $d = 90 \\times \\frac{1}{3} = 30$ km."
+  - enonce: "Dans $U = R \\times I$, si on double l'intensité, la résistance double."
+    pourquoiFaux: "La résistance est le coefficient, elle ne change pas pour un même conducteur. C'est la tension qui double."
+erreursFrequentes:
+  - erreur: "Mélanger les unités (minutes et heures, centimètres et mètres)."
+    cause: "L'élève calcule directement avec les nombres de l'énoncé."
+    commentAider: "Faire écrire les unités à côté de chaque donnée et convertir avant de calculer."
+  - erreur: "Ne pas savoir quelle grandeur est le coefficient."
+    cause: "Les lettres masquent le sens de la situation."
+    commentAider: "Demander : « Qu'est-ce qui reste fixe quand on change la durée ? » (la vitesse)."
+expliquer:
+  - "Partir d'un tableau : 1 h, 2 h, 3 h à 18 km/h donnent 18, 36, 54 km. La formule résume la colonne : on multiplie toujours par 18."
+  - "Pour le cercle, faire mesurer avec une ficelle le diamètre et le tour de plusieurs objets ronds, puis diviser : on retrouve environ 3,14."
+  - "Faire un lien avec la vie courante : le compteur d'une voiture donne la vitesse, la formule permet de prévoir le trajet."
+questions:
+  - question: "Quelle distance parcourt-on en 3 h à 80 km/h ?"
+    reponseAttendue: "$80 \\times 3 = 240$ km."
+  - question: "Quel est le coefficient de proportionnalité dans $P = \\pi \\times D$ ?"
+    reponseAttendue: "$\\pi$."
+  - question: "Pour parcourir 150 km à 50 km/h, combien de temps faut-il ?"
+    reponseAttendue: "$150 \\div 50 = 3$ h."
+  - question: "Pourquoi convertir les minutes en heures avant de calculer avec une vitesse en km/h ?"
+    reponseAttendue: "Parce que la vitesse est donnée par heure : les unités de la formule doivent correspondre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

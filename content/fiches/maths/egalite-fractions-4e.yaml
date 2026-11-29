@@ -1,0 +1,80 @@
+id: maths/egalite-fractions-4e
+titre: "Reconnaître et produire des fractions égales"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.egalite-fractions
+prerequis: [maths/fractions-comparaison-5e, maths/nombres-premiers-4e]
+voirAussi: [maths/fractions-simplifier-4e]
+dureeLecture: 4
+enBref: >
+  Deux fractions sont égales si on passe de l'une à l'autre en multipliant (ou en divisant) numérateur et dénominateur par le
+  même nombre. Pour tester : $\frac{a}{b} = \frac{c}{d}$ exactement quand $a \times d = b \times c$ (produits en croix).
+programme:
+  attendus:
+    - "Reconnaître des fractions égales, par exemple sans calculatrice à l'aide de nombres premiers et de facteurs communs."
+    - "Produire une fraction égale à une fraction donnée."
+    - "Connaître la condition d'égalité : si $ad = bc$, alors $\\frac{a}{b} = \\frac{c}{d}$ et réciproquement."
+  horsProgramme: []
+comprendre: |
+  Une fraction ne change pas de valeur quand on multiplie ou divise son numérateur et son dénominateur par un même nombre non nul :
+  $\frac{3}{4} = \frac{3 \times 5}{4 \times 5} = \frac{15}{20}$. Cela produit des fractions égales, et la division par un facteur commun permet de simplifier.
+  Pour **reconnaître** si deux fractions sont égales, on utilise la règle des produits en croix : $\frac{a}{b} = \frac{c}{d}$ si et seulement si
+  $a \times d = b \times c$. Par exemple $\frac{5}{8}$ et $\frac{15}{24}$ : $5 \times 24 = 120$ et $8 \times 15 = 120$, donc elles sont égales.
+  Cette règle se démontre avec la définition du quotient : en multipliant les deux fractions par $b \times d$, on obtient $ad$ et $cb$.
+  On peut aussi décomposer numérateurs et dénominateurs en facteurs premiers : $\frac{34}{85} = \frac{2 \times 17}{5 \times 17} = \frac{2}{5}$, $\frac{22}{55} = \frac{2 \times 11}{5 \times 11} = \frac{2}{5}$,
+  alors que $\frac{14}{49} = \frac{2 \times 7}{7 \times 7} = \frac{2}{7}$.
+methode:
+  etapes:
+    - "Pour produire une fraction égale : multiplier (ou diviser) numérateur et dénominateur par le même nombre non nul."
+    - "Pour tester : calculer les deux produits en croix $a \\times d$ et $b \\times c$."
+    - "S'ils sont égaux, les fractions sont égales ; sinon elles ne le sont pas."
+    - "Sans calculatrice, on peut aussi chercher un facteur commun (nombres premiers) pour réduire chaque fraction."
+  redaction: "Sur la copie : $5 \\times 24 = 120$ et $8 \\times 15 = 120$, donc $\\frac{5}{8} = \\frac{15}{24}$."
+exemples:
+  - enonce: "Écrire une fraction égale à $\\frac{3}{4}$ de dénominateur 20."
+    solution: "$20 = 4 \\times 5$, donc $\\frac{3}{4} = \\frac{3 \\times 5}{4 \\times 5} = \\frac{15}{20}$."
+  - enonce: "Les fractions $\\frac{5}{8}$ et $\\frac{15}{24}$ sont-elles égales ?"
+    solution: "$5 \\times 24 = 120$ et $8 \\times 15 = 120$ : oui."
+  - enonce: "Parmi $\\frac{14}{49}$ ; $\\frac{22}{55}$ ; $\\frac{34}{85}$ ; $\\frac{62}{155}$, lesquelles sont égales ?"
+    solution: "$\\frac{22}{55} = \\frac{2 \\times 11}{5 \\times 11} = \\frac{2}{5}$, $\\frac{34}{85} = \\frac{2 \\times 17}{5 \\times 17} = \\frac{2}{5}$, $\\frac{62}{155} = \\frac{2 \\times 31}{5 \\times 31} = \\frac{2}{5}$ : ces trois sont égales. $\\frac{14}{49} = \\frac{2}{7}$ est différente."
+  - enonce: "$\\frac{7}{9}$ et $\\frac{8}{10}$ sont-elles égales ?"
+    solution: "$7 \\times 10 = 70$ et $9 \\times 8 = 72$ : les produits sont différents, elles ne sont pas égales."
+contreExemples:
+  - enonce: "« $\\frac{3}{5} = \\frac{5}{7}$ car on a ajouté 2 en haut et en bas »"
+    pourquoiFaux: "Ajouter le même nombre ne conserve pas la valeur. Produits en croix : $3 \\times 7 = 21$ et $5 \\times 5 = 25$. De plus $\\frac{3}{5} = 0{,}6$ et $\\frac{5}{7} \\approx 0{,}71$."
+  - enonce: "« $\\frac{4}{6} = \\frac{6}{8}$ »"
+    pourquoiFaux: "$4 \\times 8 = 32$ et $6 \\times 6 = 36$ : produits différents, donc fractions différentes."
+erreursFrequentes:
+  - erreur: "Ajouter (ou soustraire) le même nombre au numérateur et au dénominateur."
+    cause: "L'élève retient « faire pareil en haut et en bas » sans préciser que c'est une multiplication."
+    commentAider: "Faire comparer $\\frac{1}{2}$ et $\\frac{2}{3}$ (en ajoutant 1) : l'élève voit que la valeur change."
+  - erreur: "Calculer un seul produit en croix."
+    cause: "L'élève oublie qu'il faut comparer deux produits."
+    commentAider: "Faire écrire « $a \\times d$ » d'un côté et « $b \\times c$ » de l'autre, avant de conclure."
+expliquer:
+  - "Partager une même pizza en 4 puis en 20 parts : 3 parts sur 4 correspondent à 15 parts sur 20. Les parts sont plus petites, mais plus nombreuses, la quantité est la même."
+  - "Pour justifier les produits en croix : multiplier par $b \\times d$ les deux fractions."
+  - "Pour des nombres plus grands, chercher le même facteur au numérateur et au dénominateur (voir les nombres premiers)."
+questions:
+  - question: "Écris une fraction égale à $\\frac{3}{4}$ avec 20 au dénominateur."
+    reponseAttendue: "$\\frac{15}{20}$."
+  - question: "$\\frac{5}{8}$ et $\\frac{15}{24}$ sont-elles égales ?"
+    reponseAttendue: "Oui, car $5 \\times 24 = 120 = 8 \\times 15$."
+  - question: "Les fractions $\\frac{7}{9}$ et $\\frac{8}{10}$ sont-elles égales ?"
+    reponseAttendue: "Non : $70 \\ne 72$."
+  - question: "Comment vérifier que $\\frac{34}{85} = \\frac{22}{55}$ sans calculatrice ?"
+    reponseAttendue: "On factorise : $\\frac{2 \\times 17}{5 \\times 17} = \\frac{2}{5}$ et $\\frac{2 \\times 11}{5 \\times 11} = \\frac{2}{5}$."
+vocabulaire:
+  - terme: "fractions égales"
+    definition: "Fractions qui représentent le même nombre, par exemple $\\frac{3}{4}$ et $\\frac{15}{20}$."
+  - terme: "produits en croix"
+    definition: "Pour $\\frac{a}{b}$ et $\\frac{c}{d}$, les produits $a \\times d$ et $b \\times c$ : les fractions sont égales exactement quand ils sont égaux."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

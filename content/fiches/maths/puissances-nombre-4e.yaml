@@ -16,6 +16,7 @@ programme:
     - "Calculer la valeur d'une puissance simple (par exemple $2^5 = 32$) et lire une puissance comme un nombre de facteurs."
     - "Effectuer des calculs simples avec des puissances en revenant à la définition, sans formule apprise par cœur."
   horsProgramme:
+    - "Les exposants négatifs pour un nombre quelconque : le repère annuel ne demande que des exposants strictement positifs (les exposants négatifs sont vus seulement pour les puissances de 10)."
     - "Les formules générales sur les produits et quotients de puissances de même base : le programme demande d'appliquer la définition plutôt qu'une formule."
 comprendre: |
   Écrire $5 \times 5 \times 5 \times 5$ est long. On l'abrège en $5^4$, qui se lit « cinq puissance quatre ». Le nombre 5 est
@@ -25,8 +26,7 @@ comprendre: |
   Pour calculer avec des puissances de même base, on écrit les facteurs et on compte : $3^2 \times 3^4 = (3 \times 3) \times (3 \times 3 \times 3 \times 3) = 3^6$.
   On ne demande pas de réciter une formule : la définition suffit.
   Avec un nombre négatif, les parenthèses sont indispensables : $(-3)^2 = (-3) \times (-3) = 9$, alors que $-3^2$ désigne l'opposé de $3^2$,
-  c'est-à-dire $-9$. Enfin, on peut prolonger l'idée aux exposants négatifs : $a^{-n}$ désigne l'inverse de $a^n$, par exemple
-  $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$. Pour les puissances de 10, voir la fiche dédiée.
+  c'est-à-dire $-9$. Pour les puissances de 10 (exposants positifs ou négatifs), voir la fiche dédiée.
 methode:
   etapes:
     - "Repérer le facteur qui se répète et compter combien de fois il apparaît."
@@ -79,9 +79,13 @@ vocabulaire:
     definition: "Le petit nombre écrit en haut à droite : il indique combien de facteurs égaux on multiplie."
 pourAllerPlusLoin: |
   Les formules $a^m \times a^n = a^{m+n}$ et $\frac{a^m}{a^n} = a^{m-n}$ se déduisent du comptage des facteurs. Elles ne sont
-  pas à exiger à ce niveau, où l'on revient à la définition.
+  pas à exiger à ce niveau, où l'on revient à la définition. De même, $a^{-n}$ désigne l'inverse de $a^n$ (par exemple $2^{-3} = \frac{1}{8}$) : cela dépasse le repère de 4e pour un nombre quelconque.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : exposants négatifs d'un nombre quelconque déplacés vers pourAllerPlusLoin et horsProgramme (le repère de 4e ne demande que des exposants strictement positifs hors puissances de 10)."
+      - "Calculs et exemples recalculés : justes."
+  majLe: 2026-11-29

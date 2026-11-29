@@ -1,0 +1,71 @@
+id: francais/conditionnel-imperatif-4e
+titre: "Le conditionnel (présent et passé) et l'impératif présent"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-conditionnel
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-imperatif
+prerequis: [francais/imperatif-conditionnel-6e, francais/modes-indicatif-imperatif-5e]
+voirAussi: [francais/emplois-des-modes-4e, francais/morphologie-verbale-4e]
+dureeLecture: 5
+enBref: >
+  Le conditionnel présent se forme avec le radical du futur et les terminaisons de l'imparfait (je chanterais) ; le conditionnel passé avec l'auxiliaire au conditionnel présent et le participe passé (j'aurais chanté). L'impératif présent n'a que trois personnes (tu, nous, vous).
+programme:
+  attendus:
+    - "Conjuguer le présent et le passé du conditionnel."
+    - "Conjuguer l'impératif présent."
+    - "Distinguer futur et conditionnel présent."
+  horsProgramme: []
+comprendre: |
+  Le **conditionnel** exprime surtout l'hypothèse, le souhait poli, l'éventualité. Selon la terminologie officielle, il s'analyse comme un temps de
+  l'indicatif ; en classe, on l'enseigne souvent comme un mode : on suit la façon de faire de l'enseignant.
+  **Conditionnel présent** : radical du futur + terminaisons de l'imparfait : je chanterais, tu chanterais, il chanterait, nous chanterions,
+  vous chanteriez, ils chanteraient. **Conditionnel passé** : auxiliaire au conditionnel présent + participe passé : j'aurais chanté, elle serait partie.
+  **Impératif présent** : trois personnes seulement (2e du singulier, 1re et 2e du pluriel). Pour les verbes en -er, la 2e personne du singulier n'a pas de -s
+  (« chante ») ; pour les autres, « finis », « prends ». Formes particulières : va, allons, allez ; sois, soyons, soyez ; aie, ayons, ayez.
+  Un -s réapparaît devant « y » ou « en » : « Vas-y », « Manges-en ».
+methode:
+  etapes:
+    - "Pour le conditionnel présent, partir du futur (radical en -r-) et ajouter -ais, -ais, -ait, -ions, -iez, -aient."
+    - "Pour le conditionnel passé, mettre l'auxiliaire au conditionnel présent, puis ajouter le participe passé."
+    - "Pour l'impératif, partir de la forme du présent à la personne voulue, sans pronom sujet."
+    - "Supprimer le -s de « tu » pour les verbes en -er (sauf devant y et en)."
+exemples:
+  - enonce: "Mettre au conditionnel présent : je (aller) te voir si j'avais le temps."
+    solution: "J'irais te voir si j'avais le temps."
+  - enonce: "Mettre au conditionnel passé : Si tu avais couru, tu (gagner)."
+    solution: "Si tu avais couru, tu aurais gagné."
+  - enonce: "Mettre à l'impératif présent, 2e personne du singulier : chanter, finir, aller."
+    solution: "Chante, finis, va."
+  - enonce: "Donner l'impératif de « manger » avec « en », puis de « être » à « nous »."
+    solution: "Manges-en. Soyons."
+contreExemples:
+  - enonce: "Chantes plus fort ! (phrase fausse)"
+    pourquoiFaux: "À l'impératif, les verbes en -er n'ont pas de -s à la 2e personne du singulier : « Chante plus fort ! »"
+erreursFrequentes:
+  - erreur: "Confondre futur et conditionnel (« je viendrai » / « je viendrais »)."
+    cause: "Le radical est le même, seules les terminaisons changent."
+    commentAider: "Poser le test : « Si j'avais le temps, je … » demande le conditionnel ; « Demain, je … » demande le futur."
+expliquer:
+  - "Faire dire une phrase de politesse (« Je voudrais… ») : le conditionnel adoucit la demande."
+  - "Faire jouer des ordres et des conseils pour fixer les trois personnes de l'impératif."
+  - "Faire écrire des rêves « Si j'avais… » pour utiliser le conditionnel en contexte."
+questions:
+  - question: "Quel est le conditionnel présent de « avoir » à « nous » ?"
+    reponseAttendue: "Nous aurions."
+  - question: "Quelle est la forme impérative de « tu » avec « finir » ?"
+    reponseAttendue: "Finis."
+  - question: "Comment former le conditionnel passé ?"
+    reponseAttendue: "Auxiliaire au conditionnel présent + participe passé."
+vocabulaire:
+  - terme: "conditionnel"
+    definition: "Forme verbale (radical du futur + terminaisons de l'imparfait) qui exprime l'hypothèse ou la politesse."
+  - terme: "impératif"
+    definition: "Forme du verbe pour l'ordre ou le conseil, à trois personnes sans pronom sujet."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

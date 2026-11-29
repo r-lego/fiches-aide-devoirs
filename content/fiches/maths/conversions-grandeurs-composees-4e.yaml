@@ -1,0 +1,75 @@
+id: maths/conversions-grandeurs-composees-4e
+titre: "Convertir des vitesses et des débits"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.grandeurs-mesures.conversions-grandeurs-composees
+prerequis: [maths/conversions-longueurs-aires-5e, maths/unites-volume-capacite-5e, maths/formule-proportionnalite-4e]
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  Une grandeur composée est un quotient de deux unités (km/h, m/s, L/min, m³/s). Pour la convertir, on convertit
+  séparément l'unité du haut et celle du bas. Pour une vitesse, passer de km/h à m/s revient à diviser par 3,6.
+programme:
+  attendus:
+    - "Convertir des vitesses (km/h en m/s et inversement)."
+    - "Convertir des débits (m³/s en L/min et inversement)."
+  horsProgramme: []
+comprendre: |
+  Une **vitesse** s'exprime par une longueur divisée par une durée : 72 km/h signifie 72 km parcourus en 1 heure. Un **débit**
+  s'exprime par un volume divisé par une durée : 90 L/min signifie 90 litres écoulés en 1 minute.
+  Pour convertir, on convertit chaque unité à part. 1 km = 1 000 m et 1 h = 3 600 s. Donc
+  $72\ \text{km/h} = \frac{72 \times 1\,000\ \text{m}}{3\,600\ \text{s}} = 20\ \text{m/s}$. On retient qu'il faut **diviser par 3,6** pour passer
+  de km/h à m/s, et multiplier par 3,6 dans l'autre sens.
+  Pour un débit : 1 m³ = 1 000 L et 1 min = 60 s. Un débit de 0,02 m³/s correspond à 20 L chaque seconde, soit
+  $20 \times 60 = 1\,200$ L/min.
+  L'important est de raisonner sur chaque unité et de vérifier la cohérence : un nombre plus petit en m/s qu'en km/h, par exemple.
+methode:
+  etapes:
+    - "Repérer l'unité du haut (longueur ou volume) et l'unité du bas (durée) de départ et d'arrivée."
+    - "Convertir l'unité du haut : par exemple 1 km = 1 000 m ou 1 m³ = 1 000 L."
+    - "Convertir l'unité du bas : par exemple 1 h = 3 600 s ou 1 min = 60 s."
+    - "Écrire le calcul sous forme de fraction ou de produit puis de quotient, et le calculer."
+    - "Vérifier l'ordre de grandeur et écrire la réponse avec l'unité demandée."
+  redaction: "On écrit : « 72 km/h = 72 000 m / 3 600 s = 20 m/s »."
+exemples:
+  - enonce: "Convertir 72 km/h en m/s."
+    solution: "$72\\,000 \\div 3\\,600 = 20$. Donc 72 km/h = 20 m/s."
+  - enonce: "Convertir 5 m/s en km/h."
+    solution: "En 1 heure (3 600 s), on parcourt $5 \\times 3\\,600 = 18\\,000$ m = 18 km. Donc 5 m/s = 18 km/h."
+  - enonce: "Un débit est de 0,02 m³/s. L'exprimer en L/min."
+    solution: "0,02 m³ = 20 L, donc 20 L/s. En une minute (60 s) : $20 \\times 60 = 1\\,200$ L. Donc 0,02 m³/s = 1 200 L/min."
+  - enonce: "Un robinet débite 90 L/min. L'exprimer en m³/s."
+    solution: "90 L = 0,09 m³, par minute, soit $0{,}09 \\div 60 = 0{,}001\\,5$ m³ chaque seconde : 0,0015 m³/s."
+contreExemples:
+  - enonce: "36 km/h = 36 000 m/s."
+    pourquoiFaux: "On a converti les kilomètres en mètres mais pas les heures en secondes. 36 km/h = $36\\,000 \\div 3\\,600 = 10$ m/s."
+  - enonce: "1 m³ = 100 L."
+    pourquoiFaux: "1 m³ = 1 000 dm³ et 1 dm³ = 1 L, donc 1 m³ = 1 000 L."
+erreursFrequentes:
+  - erreur: "Convertir seulement une des deux unités."
+    cause: "L'élève traite le « / » comme une simple barre sans signification."
+    commentAider: "Faire écrire « km pour 1 heure » : il faut changer les km en m et l'heure en secondes."
+  - erreur: "Multiplier par 3,6 au lieu de diviser (ou l'inverse)."
+    cause: "L'élève retient « 3,6 » sans savoir dans quel sens."
+    commentAider: "Faire vérifier avec un cas simple : un coureur à 36 km/h, c'est 10 m/s, donc un nombre plus petit en m/s."
+expliquer:
+  - "Faire visualiser : à 36 km/h, un cycliste parcourt 36 000 m en 3 600 s, soit 10 m en une seconde."
+  - "Comparer avec une baignoire : 150 L par minute, ce sont 2,5 L chaque seconde ; la fraction « volume sur durée » se lit « combien chaque seconde »."
+  - "Faire dresser un tableau de conversion des unités de volume pour retrouver 1 m³ = 1 000 L."
+questions:
+  - question: "Combien y a-t-il de secondes dans une heure ?"
+    reponseAttendue: "3 600."
+  - question: "Convertir 54 km/h en m/s."
+    reponseAttendue: "$54 \\div 3{,}6 = 15$ m/s."
+  - question: "Convertir 10 m/s en km/h."
+    reponseAttendue: "$10 \\times 3{,}6 = 36$ km/h."
+  - question: "Un débit est de 2 L/s. Quel est ce débit en L/min ?"
+    reponseAttendue: "$2 \\times 60 = 120$ L/min."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

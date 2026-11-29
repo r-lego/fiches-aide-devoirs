@@ -1,0 +1,73 @@
+id: francais/verbes-irreguliers-4e
+titre: "Les verbes irréguliers du 3e groupe : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-verbes-irreguliers
+prerequis: [francais/conjugaison-indicatif-4e, francais/radical-terminaison-verbes-5e]
+voirAussi: [francais/morphologie-verbale-4e, francais/conditionnel-imperatif-4e]
+dureeLecture: 5
+enBref: >
+  Onze verbes du 3e groupe changent de radical selon le temps et la personne : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir, falloir, valoir. On les apprend par familles de formes (présent, futur, passé simple, subjonctif) en s'appuyant sur les radicaux.
+programme:
+  attendus:
+    - "Conjuguer à toutes les personnes et aux temps étudiés les verbes faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, savoir."
+    - "Conjuguer falloir et valoir aux temps étudiés."
+  horsProgramme: []
+comprendre: |
+  Ces verbes ne suivent pas les modèles réguliers : leur radical change selon le temps ou la personne. Le plus efficace est de retenir
+  quelques formes-clés pour chacun.
+  **Présent** : je fais, nous faisons, vous faites, ils font ; je vais, nous allons, ils vont ; vous dites ; je viens, ils viennent ;
+  je peux, ils peuvent ; je vois ; je veux ; je prends, ils prennent ; je sais.
+  **Futur** : je ferai, j'irai, je dirai, je viendrai, je pourrai, je verrai, je voudrai, je saurai.
+  **Passé simple** : je fis, j'allai, je dis, je vins, je pus, je vis, je voulus, je pris, je sus.
+  **Subjonctif présent** : que je fasse, que j'aille, que je puisse, que je veuille, que je sache.
+  **Falloir** et **valoir** n'existent qu'à la 3e personne du singulier pour falloir (il faut, il fallait, il faudra, il faudrait, qu'il
+  faille) ; valoir se conjugue à toutes les personnes (je vaux, tu vaux, il vaut) mais s'emploie surtout à la 3e personne (il vaut mieux).
+methode:
+  etapes:
+    - "Identifier le verbe et le temps demandé."
+    - "Retrouver le radical du temps (futur : radical en -ir-, -fer-, -viendr-… ; passé simple : voir les formes-clés)."
+    - "Ajouter les terminaisons du temps et de la personne."
+    - "Vérifier avec une phrase à l'oral et avec le dictionnaire de conjugaison en cas de doute."
+exemples:
+  - enonce: "Conjuguer au présent : faire (ils), aller (ils), dire (vous)."
+    solution: "Ils font, ils vont, vous dites."
+    commentaire: "Trois formes qui ne se terminent pas par les terminaisons habituelles."
+  - enonce: "Mettre au futur, à la 1re personne du singulier : aller, faire, pouvoir, voir."
+    solution: "J'irai, je ferai, je pourrai, je verrai."
+  - enonce: "Mettre au passé simple, à la 1re personne du singulier : venir, vouloir, prendre, savoir."
+    solution: "Je vins, je voulus, je pris, je sus."
+  - enonce: "Conjuguer falloir et valoir : « il … mieux », « il … partir » (présent, futur)."
+    solution: "Il vaut mieux ; il faut partir. Au futur : il vaudra mieux, il faudra partir."
+contreExemples:
+  - enonce: "Vous disez la vérité. / Ils vont fait des gâteaux. (phrases fausses)"
+    pourquoiFaux: "À la 2e personne du pluriel du présent, « dire » fait « vous dites ». Par ailleurs, pour exprimer le futur proche, on emploie « aller » + infinitif : « ils vont faire des gâteaux » (et non « ils vont fait »)."
+erreursFrequentes:
+  - erreur: "Écrire « je voudrerai » ou « il faudera »."
+    cause: "L'élève ajoute simplement -rai à l'infinitif ou à la base sans connaître le radical irrégulier."
+    commentAider: "Apprendre les radicaux de futur par cœur : voudr-, faudr-, ir-, fer-…"
+expliquer:
+  - "Faire des fiches « carte d'identité » : un verbe par fiche avec ses formes-clés (présent, futur, passé simple)."
+  - "Regrouper les verbes à radical commun : venir et tenir (viens, tiens), pouvoir et vouloir (peux, veux)."
+  - "Faire écrire de courtes phrases avec chaque verbe à plusieurs temps pour fixer les formes en contexte."
+questions:
+  - question: "Quel est le futur de « voir » à la 1re personne ?"
+    reponseAttendue: "Je verrai."
+  - question: "Quelle est la forme de « dire » à « vous » au présent ?"
+    reponseAttendue: "Vous dites."
+  - question: "Quelle est la 3e personne du futur de « falloir » ?"
+    reponseAttendue: "Il faudra."
+vocabulaire:
+  - terme: "verbe irrégulier"
+    definition: "Verbe dont le radical change selon le temps ou la personne."
+  - terme: "verbe impersonnel"
+    definition: "Verbe qui ne s'emploie qu'à la 3e personne du singulier avec « il », comme falloir."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Corrigé : radical du futur de « faire » est « fer- » (et non « ferr- »), dans methode et erreursFrequentes."
+  majLe: 2026-11-29

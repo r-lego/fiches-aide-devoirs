@@ -1,0 +1,91 @@
+id: maths/scripts-boucles-conditions-3e
+titre: "Écrire un script : séquences, boucles et conditions"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.algorithmique-programmation.boucles-conditions
+  - college-c4-2020.maths.3e.algorithmique-programmation.ecrire-programme
+prerequis: [maths/boucle-inconditionnelle-5e, maths/algorithme-programme-3e, maths/sequences-instructions-6e]
+voirAussi: [maths/variable-informatique-3e, maths/blocs-personnalises-3e]
+dureeLecture: 5
+enBref: >
+  Un script se construit avec une séquence d'instructions, une boucle « répéter … fois » pour éviter les
+  répétitions, et une condition « si … alors » pour agir selon la situation. Écrire un programme demande
+  aussi de le tester et de le corriger. Les figures de géométrie en sont le terrain d'exercice classique.
+programme:
+  attendus:
+    - "Écrire une séquence d'instructions, avec une boucle « répéter … fois » et des instructions conditionnelles « si … alors »."
+    - "Écrire un script de déplacement ou de construction géométrique (carré, rectangle, triangle équilatéral…)."
+    - "Mettre au point un programme : l'exécuter, repérer l'erreur, le corriger."
+  horsProgramme: []
+comprendre: |
+  Un **script** est un programme écrit sous forme de blocs. Trois outils suffisent pour beaucoup de problèmes.
+  La **séquence** : les instructions s'exécutent dans l'ordre, du haut vers le bas.
+  La **boucle** « répéter $n$ fois » exécute plusieurs fois le même groupe d'instructions. Pour un carré, au lieu d'écrire huit lignes, on écrit
+  « répéter 4 fois : avancer de 100, tourner de 90° ». La boucle « répéter jusqu'à… » continue jusqu'à ce qu'une condition soit vraie
+  (par exemple « jusqu'à ce que le lutin touche le bord »).
+  La **condition** « si … alors … (sinon …) » exécute un groupe d'instructions seulement si une condition est vraie : « si le lutin touche le bord, alors tourner de 180° ».
+  Pour une figure fermée, la boucle répète un motif et le lutin tourne de l'angle extérieur : $\frac{360°}{\text{nombre de côtés}}$ pour un polygone régulier
+  (90° pour un carré, 120° pour un triangle équilatéral).
+  Un programme se **met au point** : on l'exécute, on observe ce qui est dessiné ou calculé, on compare avec l'attendu et on corrige. Se tromper est normal : c'est comme cela
+  qu'on avance.
+methode:
+  etapes:
+    - "Dessiner ou décrire ce qu'on veut obtenir ; repérer ce qui se répète (motif) et ce qui change."
+    - "Écrire d'abord l'algorithme en mots, avec la boucle : « répéter … fois » et ce qu'elle contient."
+    - "Traduire en blocs, dans l'ordre, en ajoutant l'événement de départ (par exemple clic sur le drapeau vert)."
+    - "Pour une condition : écrire la condition à tester et l'action à faire quand elle est vraie."
+    - "Exécuter, comparer avec l'attendu ; si c'est faux, relire instruction par instruction et corriger."
+  redaction: null
+exemples:
+  - enonce: "Écrire un script qui trace un carré de côté 100 pixels."
+    solution: "Quand le drapeau vert est cliqué ; répéter 4 fois : avancer de 100, tourner de 90 degrés."
+  - enonce: "Écrire un script qui trace un triangle équilatéral de côté 80 pixels."
+    solution: "Répéter 3 fois : avancer de 80, tourner de 120 degrés."
+    commentaire: "L'angle de rotation est l'angle extérieur : $180° - 60° = 120°$ (ou $\\frac{360°}{3}$)."
+  - enonce: "Écrire un script qui trace un rectangle de 120 pixels sur 60 pixels."
+    solution: "Répéter 2 fois : avancer de 120, tourner de 90 degrés, avancer de 60, tourner de 90 degrés."
+    commentaire: "Le motif répété est « un grand côté et un petit côté »."
+  - enonce: "Un lutin avance de 10 pixels à chaque pas, 50 fois, et doit faire demi-tour s'il touche le bord. Quel type de bloc utiliser dans la boucle ?"
+    solution: "Répéter 50 fois : avancer de 10 ; si le lutin touche le bord, alors tourner de 180 degrés."
+    commentaire: "La condition est testée à chaque tour de la boucle, grâce à sa place dans la boucle."
+contreExemples:
+  - enonce: "Script : « avancer de 100 ; tourner de 90° ; répéter 4 fois : (rien) ». Il est censé tracer un carré."
+    pourquoiFaux: "Les instructions sont hors de la boucle : le lutin n'avance qu'une fois et tourne une fois, il ne trace qu'un seul côté. Il faut mettre « avancer de 100 » et « tourner de 90° » à l'intérieur de « répéter 4 fois »."
+  - enonce: "« Pour un triangle équilatéral : répéter 3 fois (avancer de 80, tourner de 60 degrés). »"
+    pourquoiFaux: "Avec 60° le lutin ne ferme pas la figure (3 × 60° = 180° et non 360°). Il faut tourner de 120° : 3 × 120° = 360°."
+erreursFrequentes:
+  - erreur: "Mettre une instruction dans la boucle alors qu'elle devrait être avant (ou après)."
+    cause: "L'élève ne distingue pas ce qui se répète de ce qui se fait une seule fois."
+    commentAider: "Faire écrire d'abord l'algorithme en mots : « ce qui se répète » dans la boucle, « ce qui se fait une fois » en dehors."
+  - erreur: "Confondre l'angle intérieur de la figure et l'angle de rotation du lutin."
+    cause: "L'élève lit l'angle du dessin, pas l'angle dont tourne le lutin."
+    commentAider: "Faire suivre le contour avec le doigt : à chaque sommet, de combien tourne-t-on pour repartir dans la nouvelle direction ?"
+expliquer:
+  - "Faire jouer le lutin avec un vrai déplacement : l'élève marche un carré dans la pièce en disant ses instructions, puis repère ce qu'il répète."
+  - "Montrer qu'une boucle est une façon d'écrire sans copier-coller : 4 fois la même ligne = « répéter 4 fois »."
+  - "Pour la mise au point, l'adulte pose les questions : « Que voit-on à l'écran ? », « Qu'attendais-tu ? », « Quelle instruction a produit ça ? »"
+questions:
+  - question: "Quelle boucle écrit-on pour tracer un carré de côté 100 ?"
+    reponseAttendue: "Répéter 4 fois : avancer de 100, tourner de 90 degrés."
+  - question: "De quel angle tourne le lutin à chaque sommet d'un triangle équilatéral ?"
+    reponseAttendue: "120°."
+  - question: "À quoi sert un bloc « si … alors … » ?"
+    reponseAttendue: "À exécuter des instructions seulement quand une condition est vraie."
+  - question: "Ton script ne dessine pas ce qui est prévu : que fais-tu ?"
+    reponseAttendue: "Je l'exécute pas à pas, je compare avec l'attendu, je repère l'instruction fautive et je la corrige."
+vocabulaire:
+  - terme: "boucle"
+    definition: "Bloc qui répète plusieurs fois les mêmes instructions."
+  - terme: "instruction conditionnelle"
+    definition: "Bloc « si … alors … » qui n'exécute des instructions que si une condition est vraie."
+  - terme: "script"
+    definition: "Suite de blocs formant un programme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

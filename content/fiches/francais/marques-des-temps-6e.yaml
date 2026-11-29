@@ -97,8 +97,8 @@ meta:
   relecture:
     verdict: ok
     remarques:
-      - "Correction : erreursFrequentes, l'exemple « je chanteras » contenait un « r » : il ne illustrait pas l'oubli du « r ». Remplacé par « je chantai » (forme du passé simple, qui correspond à l'erreur décrite)."
+      - "Correction : erreursFrequentes, l'exemple « je chanteras » contenait un « r » : il n'illustrait pas l'oubli du « r ». Remplacé par « je chantai » (forme du passé simple, qui correspond à l'erreur décrite)."
       - "Vérifié : toutes les formes (présent, imparfait, futur, passé simple de chanter ; finir ; arrivai/arrivèrent ; mangions/mangerons/mangeons ; pris/prit/prirent, vins/vint/vinrent, fus, eus) sont exactes ; enBref 351 caractères, comprendre 204 mots."
       - "Mineur (pourAllerPlusLoin) : les passés simples irréguliers (faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, être, avoir) sont des conjugaisons à mémoriser dès le CM2 ; ils relèvent d'un autre item que celui rattaché et sont correctement présentés comme complément, non exigés par l'item « marques des temps »."
       - "horsProgramme (conditionnel, impératif) cohérent : ces marques relèvent d'un item distinct non rattaché."
-  majLe: 2026-11-28
+  majLe: 2026-11-29

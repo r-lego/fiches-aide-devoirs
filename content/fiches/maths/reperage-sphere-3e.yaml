@@ -1,0 +1,86 @@
+id: maths/reperage-sphere-3e
+titre: "Se repérer sur une sphère : latitude et longitude"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.reperage-sphere
+prerequis: [maths/reperage-droite-plan-5e, maths/cercle-disque-6e]
+voirAussi: [maths/solides-sections-patrons-3e]
+dureeLecture: 4
+enBref: >
+  Pour situer un point sur le globe, on donne sa latitude (angle nord ou sud par rapport à l'équateur,
+  de 0° à 90°) et sa longitude (angle est ou ouest par rapport au méridien de Greenwich, de 0° à 180°).
+  L'équateur et les méridiens sont des grands cercles de la sphère ; les autres parallèles ne le sont pas.
+programme:
+  attendus:
+    - "Se repérer sur une sphère avec la latitude et la longitude : lire les coordonnées d'un point, placer un point sur un globe."
+    - "Reconnaître un grand cercle sur une sphère."
+  horsProgramme: []
+comprendre: |
+  La Terre est assimilée à une sphère. Pour y placer un point, on utilise deux angles, comme les deux coordonnées dans un plan.
+  La **latitude** mesure à quelle distance angulaire le point se trouve de l'**équateur**, vers le nord (N) ou vers le sud (S). Elle va de 0°
+  (sur l'équateur) à 90° (aux pôles). Les points de même latitude forment un cercle appelé **parallèle**.
+  La **longitude** mesure l'écart angulaire avec le **méridien de Greenwich** (méridien d'origine), vers l'est (E) ou l'ouest (O). Elle va de 0° à 180°.
+  Les points de même longitude forment un demi-cercle allant d'un pôle à l'autre : un **méridien**.
+  Paris est environ à 49° N et 2° E ; Sydney à 34° S et 151° E ; New York à 41° N et 74° O.
+  Un **grand cercle** est un cercle tracé sur la sphère dont le centre est le centre de la sphère (c'est la plus grande taille possible).
+  L'équateur est un grand cercle. Les méridiens sont des demi-cercles de grands cercles. Les autres parallèles ne sont pas des grands
+  cercles : ils sont plus petits, d'autant plus qu'on se rapproche d'un pôle. Le plus court chemin entre deux points de la sphère suit un grand cercle.
+methode:
+  etapes:
+    - "Repérer l'équateur (latitude 0°) et le méridien de Greenwich (longitude 0°) sur le globe ou le schéma."
+    - "Lire ou placer la latitude : mesurer l'angle vers le nord (N) ou le sud (S) par rapport à l'équateur."
+    - "Lire ou placer la longitude : mesurer l'angle vers l'est (E) ou l'ouest (O) par rapport au méridien de Greenwich."
+    - "Écrire les coordonnées avec les lettres : latitude d'abord, longitude ensuite (ex. 49° N, 2° E)."
+    - "Pour un grand cercle : vérifier que son centre est le centre de la sphère (équateur, méridiens)."
+  redaction: null
+exemples:
+  - enonce: "Quelles sont les coordonnées approchées de Paris sur le globe ?"
+    solution: "Latitude 49° nord, longitude 2° est environ : (49° N ; 2° E)."
+    commentaire: "Les valeurs sont approchées au degré ; le nord est au-dessus de l'équateur, l'est à droite de Greenwich."
+  - enonce: "Où se trouve le point de latitude 0° et de longitude 0° ?"
+    solution: "Sur l'équateur, au méridien de Greenwich : c'est un point de l'océan Atlantique, dans le golfe de Guinée."
+  - enonce: "Sydney a pour coordonnées approchées 34° S et 151° E. Dans quel hémisphère et de quel côté de Greenwich est-elle ?"
+    solution: "Latitude sud : hémisphère sud. Longitude est : à l'est du méridien de Greenwich."
+  - enonce: "L'équateur, un méridien et le parallèle 45° N sont-ils des grands cercles ?"
+    solution: "L'équateur : oui (son centre est le centre de la Terre). Un méridien (avec son prolongement) : oui. Le parallèle 45° N : non, c'est un cercle plus petit dont le centre n'est pas le centre de la sphère."
+contreExemples:
+  - enonce: "« Tous les parallèles sont des grands cercles. »"
+    pourquoiFaux: "Seul l'équateur en est un. Les autres parallèles sont des cercles plus petits, dont le centre est sur l'axe des pôles, pas au centre de la sphère."
+  - enonce: "« La latitude d'un point peut valoir 120° N. »"
+    pourquoiFaux: "La latitude va de 0° (équateur) à 90° (pôle) vers le nord ou vers le sud ; 120° est impossible. C'est la longitude qui peut aller jusqu'à 180°."
+erreursFrequentes:
+  - erreur: "Confondre latitude et longitude, ou oublier N/S, E/O."
+    cause: "Les deux sont des angles en degrés et se présentent de façon semblable."
+    commentAider: "Mémo : la latitude va avec les parallèles (comme des « échelons » horizontaux), la longitude avec les méridiens (d'un pôle à l'autre). Faire écrire toujours la lettre."
+  - erreur: "Penser que le plus court chemin entre deux villes est une ligne droite sur la carte plane."
+    cause: "Une carte plane déforme la sphère."
+    commentAider: "Faire tendre un fil sur un globe entre deux villes : le fil suit un grand cercle."
+expliquer:
+  - "Prendre un globe ou une orange : tracer l'équateur au feutre, puis un méridien. Faire repérer l'équateur (0° de latitude) et le point de départ des longitudes."
+  - "Comparer avec un jeu de bataille navale : deux coordonnées pour viser une case ; ici, deux angles pour viser un point du globe."
+  - "Pour le grand cercle : couper l'orange en deux moitiés égales. Le contour de la coupe est un grand cercle, et seule la coupe en son milieu donne une grande surface."
+questions:
+  - question: "Quelle est la latitude de l'équateur ?"
+    reponseAttendue: "0°."
+  - question: "Quel est le méridien d'origine pour la longitude ?"
+    reponseAttendue: "Le méridien de Greenwich (longitude 0°)."
+  - question: "Un point est situé à 34° S et 151° E. Dans quel hémisphère se trouve-t-il ?"
+    reponseAttendue: "L'hémisphère sud (latitude sud)."
+  - question: "Qu'est-ce qu'un grand cercle ? Donne un exemple."
+    reponseAttendue: "Un cercle de la sphère dont le centre est le centre de la sphère ; par exemple l'équateur."
+vocabulaire:
+  - terme: "latitude"
+    definition: "Angle (de 0° à 90°, nord ou sud) qui situe un point par rapport à l'équateur."
+  - terme: "longitude"
+    definition: "Angle (de 0° à 180°, est ou ouest) qui situe un point par rapport au méridien de Greenwich."
+  - terme: "grand cercle"
+    definition: "Cercle tracé sur une sphère et ayant le même centre qu'elle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

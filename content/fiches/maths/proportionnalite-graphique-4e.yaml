@@ -14,8 +14,7 @@ programme:
   attendus:
     - "Reconnaître sur un graphique une situation de proportionnalité ou de non-proportionnalité (points alignés avec l'origine, ou non)."
     - "Savoir relier tableau de valeurs, graphique et coefficient de proportionnalité."
-  horsProgramme:
-    - "L'équation de droite $y = ax$ comme fonction linéaire, et le vocabulaire « fonction linéaire » ou « affine » : 3e."
+  horsProgramme: []
 comprendre: |
   Deux grandeurs sont **proportionnelles** quand on passe de l'une à l'autre en multipliant toujours par le même nombre :
   le coefficient de proportionnalité. Par exemple, avec des pommes à 2 € le kilo, le prix est le double de la masse.
@@ -73,3 +72,10 @@ vocabulaire:
   - terme: "coefficient de proportionnalité"
     definition: "Nombre par lequel on multiplie une grandeur pour obtenir l'autre."
 pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

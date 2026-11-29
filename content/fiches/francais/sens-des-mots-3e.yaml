@@ -1,0 +1,72 @@
+id: francais/sens-des-mots-3e
+titre: "Analyser le sens des mots : nuances, expressions figées, construction des verbes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.sens-des-mots
+prerequis: [francais/polysemie-variations-de-sens-5e, francais/relations-de-sens-synonymes-antonymes-5e, francais/synonymes-antonymes-6e]
+voirAussi: [francais/variations-registres-langue-3e, francais/lexique-dictionnaires-3e]
+dureeLecture: 5
+enBref: >
+  Le sens d'un mot dépend du contexte : un mot peut avoir plusieurs sens (polysémie), des synonymes aux nuances différentes, une valeur neutre (dénotation) ou suggérée (connotation).
+  Une expression figée a un sens global, et un verbe change de sens selon sa construction (jouer au football, jouer du violon).
+programme:
+  attendus:
+    - "Analyser le sens des mots : polysémie, synonymie, antonymie, homonymie, nuances et glissements de sens."
+    - "Comprendre les expressions figées et les locutions."
+    - "Observer la construction des verbes et les variations de sens, la dénotation et la connotation."
+  horsProgramme: []
+comprendre: |
+  Un mot n'a pas un sens unique. La **polysémie** : « bureau » désigne un meuble, une pièce, un service. Les **synonymes** ont des sens proches mais pas identiques : « mince », « maigre », « filiforme » ne disent pas la même chose, et leur **connotation** (valeur
+  positive ou négative) diffère. La **dénotation** est le sens de base, objectif. La **connotation** est ce que le mot suggère.
+  Les **expressions figées** ont un sens global qu'on ne peut pas deviner mot à mot : « avoir le cafard » signifie « être triste ». Les **homonymes** se prononcent pareil mais n'ont pas le même sens (« vers », « verre »).
+  La **construction du verbe** modifie le sens : « jouer **au** football » (un jeu), « jouer **du** violon » (un instrument) ; « penser à » quelqu'un (songer) et « penser que » (croire).
+  Les mots évoluent aussi : leur sens peut glisser avec le temps ou selon le contexte.
+methode:
+  etapes:
+    - "Lire la phrase en entier pour comprendre le contexte du mot."
+    - "Chercher les différents sens possibles (dictionnaire) et choisir celui qui convient."
+    - "Comparer avec des synonymes : quelles nuances, quelle connotation ?"
+    - "Pour un verbe, observer sa construction (préposition, complément) et le sens qu'elle donne."
+    - "Pour une expression figée, chercher son sens global."
+  redaction: "À l'oral : « Dans « jouer du violon », la construction avec « de » indique un instrument ; avec « au », on parlerait d'un jeu. »"
+exemples:
+  - enonce: "Quelle différence de sens entre « jouer au football » et « jouer du piano » ?"
+    solution: "Avec « à », « jouer » désigne un jeu ou un sport ; avec « de », un instrument de musique."
+  - enonce: "Comparer « mince » et « maigre » : quelle est la connotation ?"
+    solution: "« mince » est plutôt positif, « maigre » plutôt négatif : même idée générale, valeur différente."
+  - enonce: "Expliquer « avoir le cafard »."
+    solution: "Expression figée : être triste, déprimé. Le sens ne se déduit pas des mots pris un à un."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Deux synonymes sont toujours interchangeables. »"
+    pourquoiFaux: "Les synonymes ont des nuances et des connotations différentes ; on ne peut pas toujours remplacer l'un par l'autre (« une réponse maigre » n'équivaut pas à « une réponse mince »)."
+erreursFrequentes:
+  - erreur: "Comprendre une expression figée au sens propre."
+    cause: "L'élève lit chaque mot séparément."
+    commentAider: "Faire chercher l'expression comme un tout dans un dictionnaire d'expressions."
+  - erreur: "Remplacer un mot par un synonyme sans tenir compte de la nuance."
+    cause: "L'élève croit que les synonymes sont identiques."
+    commentAider: "Faire comparer les deux phrases et dire ce qui change."
+expliquer:
+  - "Faire dessiner un mot polysémique de plusieurs manières (par exemple « bureau ») pour montrer la variété des sens."
+  - "Faire classer des synonymes sur une échelle (du plus positif au plus négatif, ou du plus faible au plus fort)."
+questions:
+  - question: "Que signifie « polysémie » ?"
+    reponseAttendue: "Le fait qu'un mot ait plusieurs sens."
+  - question: "Quelle différence entre dénotation et connotation ?"
+    reponseAttendue: "La dénotation est le sens objectif du mot ; la connotation, ce que le mot suggère."
+  - question: "Pourquoi « penser à » et « penser que » n'ont-ils pas le même sens ?"
+    reponseAttendue: "La construction change le sens : « penser à » = songer à ; « penser que » = croire que."
+vocabulaire:
+  - terme: "connotation"
+    definition: "Valeur supplémentaire, souvent affective, que suggère un mot."
+  - terme: "expression figée"
+    definition: "Groupe de mots dont le sens global ne se déduit pas des mots pris séparément."
+  - terme: "polysémie"
+    definition: "Existence de plusieurs sens pour un même mot."
+pourAllerPlusLoin: |
+  On peut étudier comment le sens d'un mot a glissé au fil des siècles à l'aide d'un dictionnaire historique.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

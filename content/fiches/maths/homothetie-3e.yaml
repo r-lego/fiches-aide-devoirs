@@ -1,0 +1,85 @@
+id: maths/homothetie-3e
+titre: "L'homothétie : agrandir ou réduire une figure"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.homothetie
+prerequis: [maths/proportionnalite-geometrie-3e, maths/thales-3e, maths/symetrie-centrale-demi-tour-5e]
+voirAussi: [maths/rotation-3e, maths/triangles-semblables-3e, maths/grandeurs-geometriques-3e]
+dureeLecture: 5
+enBref: >
+  Une homothétie de centre O et de rapport k agrandit ou réduit une figure : chaque point M a pour image
+  M' sur la droite (OM), avec OM' = |k| × OM (de l'autre côté de O si k est négatif). Les angles sont
+  conservés, les longueurs sont multipliées par |k|, les aires par k², les volumes par |k|³.
+programme:
+  attendus:
+    - "Construire l'image d'une figure par une homothétie de centre et de rapport donnés (rapport positif ou négatif)."
+    - "Comprendre l'effet d'une homothétie : conservation des angles, de l'alignement et du parallélisme ; les longueurs sont multipliées par |k|."
+    - "Calculer des longueurs, des aires et des volumes dans une homothétie de rapport k."
+    - "Identifier des homothéties dans des figures."
+  horsProgramme:
+    - "La définition ponctuelle d'une homothétie : le programme officiel indique qu'elle ne figure pas au programme ; l'approche repose sur l'observation de l'effet (papier pointé, logiciel de géométrie)."
+comprendre: |
+  Une **homothétie** de centre $O$ et de rapport $k$ envoie chaque point $M$ sur un point $M'$ aligné avec $O$ et $M$. Le rapport $k$ commande le
+  résultat. Si $k$ est **positif**, $M'$ est du même côté de $O$ que $M$ ; s'il est **négatif**, de l'autre côté. La distance $OM'$ vaut $|k|$ fois $OM$
+  (par exemple $k = -0{,}5$ : $M'$ est deux fois plus près de $O$ que $M$, de l'autre côté).
+  Si $|k| > 1$, la figure est **agrandie** ; si $|k| < 1$, elle est **réduite** ; si $k = -1$, c'est la symétrie centrale.
+  L'image d'une figure a la **même forme** : les angles ne changent pas, les droites parallèles restent parallèles, les points alignés le restent.
+  Les longueurs sont multipliées par $|k|$. Les **aires** sont multipliées par $k^2$ et les **volumes** par $|k|^3$ : pour $k = 3$, une longueur est multipliée par 3, mais l'aire par 9.
+  Pour construire l'image d'une figure, on construit l'image de chaque sommet, en reportant sur la droite $(OM)$ la longueur $|k| \times OM$ du bon côté de $O$.
+methode:
+  etapes:
+    - "Repérer le centre $O$ et le rapport $k$ ; noter le signe (même côté ou côté opposé) et la valeur de $|k|$ (agrandissement ou réduction)."
+    - "Pour chaque sommet $M$ : tracer la droite $(OM)$, calculer $OM' = |k| \\times OM$, placer $M'$ du bon côté de $O$."
+    - "Relier les points images dans le même ordre ; vérifier que les côtés correspondants sont parallèles."
+    - "Pour les longueurs : multiplier par $|k|$. Pour les aires : multiplier par $k^2$. Pour les volumes : multiplier par $|k|^3$."
+    - "Conclure avec les unités (cm, cm², cm³)."
+  redaction: "« Dans l'homothétie de rapport $k = 0{,}5$, les longueurs sont multipliées par 0,5 et les aires par $0{,}5^2 = 0{,}25$. L'aire du rectangle image est $12 \\times 0{,}25 = 3$ cm². »"
+exemples:
+  - enonce: "Construire l'image du point $A$ par l'homothétie de centre $O$ et de rapport 3, avec $OA = 2$ cm."
+    solution: "$A'$ est sur la demi-droite $[OA)$ avec $OA' = 3 \\times 2 = 6$ cm."
+  - enonce: "Dans le repère d'origine $O$, $A$ a pour coordonnées $(2\\,;\\,1)$. Donner les coordonnées de l'image de $A$ par l'homothétie de centre $O$ et de rapport 2, puis de rapport $-0{,}5$."
+    solution: "Rapport 2 : $(4\\,;\\,2)$. Rapport $-0{,}5$ : $(-1\\,;\\,-0{,}5)$, de l'autre côté de $O$."
+    commentaire: "Quand le centre est l'origine, on multiplie chaque coordonnée par $k$."
+  - enonce: "Un rectangle $ABCD$ de dimensions 4 cm sur 3 cm est réduit par une homothétie de rapport 0,5. Quelles sont ses dimensions, son aire ?"
+    solution: "Dimensions : $4 \\times 0{,}5 = 2$ cm et $3 \\times 0{,}5 = 1{,}5$ cm. Aire : $2 \\times 1{,}5 = 3$ cm², soit $12 \\times 0{,}25 = 3$ cm² : l'aire a été multipliée par $0{,}5^2 = 0{,}25$."
+  - enonce: "Une homothétie envoie $A$ sur $A'$ avec $OA = 4$ cm, $OA' = 10$ cm, $A$ et $A'$ du même côté de $O$. Quel est le rapport ? Un volume de 20 cm³ devient quoi ?"
+    solution: "$k = \\frac{OA'}{OA} = \\frac{10}{4} = 2{,}5$ (positif : même côté). Volume : $20 \\times 2{,}5^3 = 20 \\times 15{,}625 = 312{,}5$ cm³."
+contreExemples:
+  - enonce: "« Dans une homothétie de rapport 3, l'aire est multipliée par 3. »"
+    pourquoiFaux: "Les aires sont multipliées par $k^2$ : ici par 9. Exemple : un carré de côté 2 (aire 4) devient un carré de côté 6 (aire 36 $= 4 \\times 9$)."
+  - enonce: "« Une homothétie de rapport $-2$ place l'image de $A$ du même côté de $O$, à deux fois la distance. »"
+    pourquoiFaux: "Un rapport négatif place l'image de l'autre côté du centre : $A'$ est à $2 \\times OA$ de $O$, mais du côté opposé à $A$."
+erreursFrequentes:
+  - erreur: "Multiplier les aires (ou les volumes) par $k$ au lieu de $k^2$ (ou $k^3$)."
+    cause: "L'élève étend aux surfaces la proportionnalité des longueurs."
+    commentAider: "Faire dessiner un carré de côté 1 puis son agrandissement de rapport 2 sur quadrillage : on compte 4 carreaux, pas 2."
+  - erreur: "Oublier le sens de l'image quand $k$ est négatif."
+    cause: "L'élève ne regarde que la valeur du rapport."
+    commentAider: "Prendre le centre comme point de passage : « Je traverse $O$ pour atteindre l'image, car $k$ est négatif »."
+expliquer:
+  - "Utiliser un projecteur ou une lampe : l'ombre d'un objet sur un mur est une homothétie dont le centre est la lampe. Plus le mur est loin, plus l'ombre est grande."
+  - "Utiliser un papier quadrillé : agrandir un dessin avec $k = 2$ et compter les carreaux montre bien la différence entre longueurs ($\\times 2$) et aires ($\\times 4$)."
+  - "Faire le lien avec Thalès : les droites $(AB)$ et $(A'B')$ sont parallèles, et le rapport $\\frac{OA'}{OA}$ est la valeur $|k|$."
+questions:
+  - question: "Une homothétie de rapport 2 : comment changent les longueurs ? les angles ?"
+    reponseAttendue: "Les longueurs sont multipliées par 2, les angles ne changent pas."
+  - question: "Une homothétie de rapport 3 : par combien est multipliée l'aire ?"
+    reponseAttendue: "Par $3^2 = 9$."
+  - question: "Que signifie un rapport négatif ?"
+    reponseAttendue: "L'image est de l'autre côté du centre, par rapport au point de départ."
+  - question: "Une homothétie de rapport 0,5 agrandit-elle ou réduit-elle ?"
+    reponseAttendue: "Elle réduit : $|0{,}5| < 1$."
+vocabulaire:
+  - terme: "homothétie"
+    definition: "Transformation de centre $O$ et de rapport $k$ qui agrandit ou réduit une figure en gardant sa forme."
+  - terme: "rapport de l'homothétie"
+    definition: "Nombre $k$ : $|k|$ donne le facteur sur les longueurs, son signe indique le côté de l'image par rapport à $O$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés (coordonnées, aires, 312,5 cm³) et rapport négatif conforme aux attendus (k non nul) : justes."
+  majLe: 2026-11-29

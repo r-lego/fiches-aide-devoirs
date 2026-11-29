@@ -1,0 +1,69 @@
+id: francais/emplois-des-modes-4e
+titre: "Les principaux emplois des modes : indicatif, impératif, conditionnel, subjonctif"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.emplois-des-modes
+prerequis: [francais/modes-indicatif-imperatif-5e]
+voirAussi: [francais/conditionnel-imperatif-4e, francais/subjonctif-4e]
+dureeLecture: 4
+enBref: >
+  Chaque mode a ses emplois principaux : l'indicatif présente des faits réels, l'impératif donne un ordre ou un conseil, le conditionnel exprime l'hypothèse ou la politesse, le subjonctif exprime un souhait, un désir, un commandement ou un doute.
+programme:
+  attendus:
+    - "Connaître les principaux emplois de l'indicatif, de l'impératif et du conditionnel."
+    - "Connaître les emplois du subjonctif pour exprimer un souhait, un désir, un commandement ou un doute."
+  horsProgramme: []
+comprendre: |
+  Le **mode** exprime l'attitude de celui qui parle par rapport à ce qu'il dit.
+  L'**indicatif** présente des faits réels ou considérés comme tels : « Il vient demain. » C'est le mode du récit, de l'information.
+  L'**impératif** donne un ordre, un conseil, une interdiction : « Viens ! », « Ne cours pas ! »
+  Le **conditionnel** exprime l'hypothèse, l'éventualité ou la politesse : « Si j'avais le temps, je viendrais », « Je voudrais un verre d'eau ».
+  Le **subjonctif** exprime ce qui n'est pas posé comme certain : un souhait (« Je souhaite qu'il vienne »), un désir, un commandement
+  (« Qu'il parte ! »), un doute (« Je doute qu'il puisse venir »). Il suit souvent « il faut que », « je veux que », « bien que ».
+  Un même verbe change de mode selon l'intention : on dit « Je crois qu'il vient » (certitude : indicatif), mais « Je ne crois pas qu'il vienne » (doute : subjonctif).
+methode:
+  etapes:
+    - "Chercher l'intention de celui qui parle : informer, ordonner, supposer, souhaiter ou douter."
+    - "Associer l'intention au mode : informer = indicatif, ordonner = impératif, supposer ou être poli = conditionnel, souhaiter ou douter = subjonctif."
+    - "Repérer les indices : « que », « si », absence de sujet à l'impératif."
+    - "Vérifier la terminaison du verbe en conséquence."
+exemples:
+  - enonce: "Quel mode ? Il vient demain. / Viens demain !"
+    solution: "Indicatif ; impératif."
+  - enonce: "Quel emploi ? Je voudrais un verre d'eau. Si j'avais le temps, je viendrais."
+    solution: "Conditionnel : politesse pour la première phrase, hypothèse pour la seconde."
+  - enonce: "Quel mode et quel sens ? Je doute qu'il vienne."
+    solution: "Subjonctif : doute."
+  - enonce: "Quel mode et quel sens ? Qu'il parte tout de suite !"
+    solution: "Subjonctif : commandement (ordre à la 3e personne)."
+contreExemples:
+  - enonce: "Je crois qu'il vienne. (phrase fausse)"
+    pourquoiFaux: "« Croire » à la forme affirmative exprime une certitude : indicatif. On écrit « Je crois qu'il vient. » (Le subjonctif apparaît dans « Je ne crois pas qu'il vienne ».)"
+erreursFrequentes:
+  - erreur: "Employer l'indicatif après « il faut que »."
+    cause: "L'élève ne repère pas l'idée d'obligation, qui demande le subjonctif."
+    commentAider: "Apprendre quelques expressions déclencheuses : il faut que, je veux que, je souhaite que, je doute que, bien que."
+expliquer:
+  - "Jouer avec une même phrase dite sur quatre tons : constat (indicatif), ordre (impératif), supposition (conditionnel), souhait (subjonctif)."
+  - "Faire chercher dans un court texte tous les verbes à l'impératif, au conditionnel, au subjonctif et dire pourquoi."
+  - "Demander « Que veut dire celui qui parle ? » avant de chercher le mode."
+questions:
+  - question: "Quel mode exprime un doute ?"
+    reponseAttendue: "Le subjonctif."
+  - question: "Quel mode sert à la politesse ?"
+    reponseAttendue: "Le conditionnel."
+  - question: "Quel mode pour « Ferme la porte ! » ?"
+    reponseAttendue: "L'impératif."
+vocabulaire:
+  - terme: "mode"
+    definition: "Façon dont le verbe présente l'action selon l'attitude de celui qui parle."
+  - terme: "hypothèse"
+    definition: "Supposition : ce qui pourrait arriver si une condition était remplie."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

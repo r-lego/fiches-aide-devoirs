@@ -1,0 +1,70 @@
+id: francais/enrichir-lexique-4e
+titre: "Enrichir son lexique et utiliser les dictionnaires et outils numériques"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.enrichir-lexique
+  - college-c4-2020.francais.4e.etude-de-la-langue.dictionnaires-outils-numeriques
+prerequis: [francais/memoriser-reemployer-mots-5e, francais/deduire-sens-mot-dictionnaire-5e]
+voirAussi: [francais/reseaux-de-mots-4e, francais/reflexes-orthographiques-4e]
+dureeLecture: 4
+enBref: >
+  On enrichit son vocabulaire en lisant, en écrivant et dans toutes les disciplines, et on le consigne dans un carnet de lexique. Selon la question, on choisit un dictionnaire de langue, de synonymes, analogique ou étymologique, papier ou numérique.
+programme:
+  attendus:
+    - "Enrichir son lexique par la lecture, l'écriture et les activités de toutes les disciplines."
+    - "Utiliser différents types de dictionnaires et d'outils numériques."
+  horsProgramme: []
+comprendre: |
+  Un lexique s'enrichit en **rencontrant** des mots (lectures, cours de toutes les matières) puis en les **réemployant** à l'oral et à l'écrit. Un carnet de lexique aide : on
+  y note le mot, sa définition, une phrase d'exemple, sa famille.
+  Selon le besoin, on choisit l'outil. Le **dictionnaire de langue** donne le sens, la classe, l'orthographe, des exemples. Le **dictionnaire de synonymes** propose
+  des mots de sens proche (peur : crainte, frayeur, terreur) pour éviter les répétitions. Le **dictionnaire analogique** part d'une idée ou d'un thème pour trouver
+  les mots qui s'y rattachent. Le **dictionnaire étymologique** donne l'origine des mots.
+  Les outils **numériques** (dictionnaires en ligne, correcteur orthographique) sont pratiques mais demandent de vérifier : le correcteur ne comprend pas toujours le sens de la phrase,
+  et on choisit une source fiable.
+methode:
+  etapes:
+    - "Noter dans le carnet le mot rencontré, sa définition et une phrase."
+    - "Choisir le dictionnaire adapté à la question (sens, synonyme, thème, origine)."
+    - "Lire toute l'entrée, choisir le sens qui convient au contexte."
+    - "Réemployer le mot dans une phrase à soi dans les jours qui suivent."
+exemples:
+  - enonce: "Chercher le sens de « perspicace » : quel outil, que trouve-t-on ?"
+    solution: "Un dictionnaire de langue : « qui comprend vite et finement les choses »."
+  - enonce: "Éviter de répéter « peur » : quel outil ?"
+    solution: "Un dictionnaire de synonymes : crainte, frayeur, terreur, selon la nuance voulue."
+  - enonce: "Trouver des mots sur le thème de la mer : quel outil ?"
+    solution: "Un dictionnaire analogique, qui part du thème."
+  - enonce: "Connaître l'origine de « portable » : quel outil ?"
+    solution: "Un dictionnaire étymologique."
+contreExemples:
+  - enonce: "« Le correcteur automatique garantit un texte sans erreur. » (affirmation fausse)"
+    pourquoiFaux: "Un correcteur laisse passer des erreurs de sens ou d'accord, ou corrige mal un mot juste : il aide, mais on relit toujours."
+erreursFrequentes:
+  - erreur: "Copier le premier sens trouvé dans le dictionnaire."
+    cause: "L'élève ne lit pas toute l'entrée et ne compare pas avec le contexte."
+    commentAider: "Faire lire les différents sens et choisir celui qui convient à la phrase d'origine."
+expliquer:
+  - "Instaurer le « mot de la semaine » : l'élève le cherche, le note et l'emploie dans trois phrases."
+  - "Faire un concours : trouver le plus de synonymes d'un mot, puis choisir celui qui convient le mieux."
+  - "Faire chercher le même mot dans un dictionnaire papier et un dictionnaire en ligne, et comparer ce qu'on y trouve."
+questions:
+  - question: "À quoi sert un dictionnaire de synonymes ?"
+    reponseAttendue: "À trouver des mots de sens proche pour éviter les répétitions."
+  - question: "Qu'écrit-on dans le carnet de lexique ?"
+    reponseAttendue: "Le mot, sa définition, une phrase d'exemple, sa famille."
+  - question: "Pourquoi relire après un correcteur ?"
+    reponseAttendue: "Parce qu'il ne comprend pas toujours le sens et peut laisser des erreurs."
+vocabulaire:
+  - terme: "carnet de lexique"
+    definition: "Cahier où l'on note les mots nouveaux et leur emploi."
+  - terme: "dictionnaire analogique"
+    definition: "Dictionnaire qui part d'un thème ou d'une idée pour proposer des mots liés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

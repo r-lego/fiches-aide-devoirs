@@ -1,0 +1,80 @@
+id: maths/algorithme-programme-4e
+titre: "Algorithme et programme : activités d'algorithmique débranchée"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.algorithmique-programmation.algorithme-programme
+prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/sequences-instructions-6e]
+voirAussi: [maths/boucles-conditions-4e, maths/variable-informatique-4e]
+dureeLecture: 4
+enBref: >
+  Un algorithme est une suite d'instructions précises, dans un ordre donné, qui permet de résoudre un problème. Un
+  programme est la traduction d'un algorithme dans un langage compris par un ordinateur. En algorithmique « débranchée »,
+  on réfléchit et on exécute à la main, sans ordinateur.
+programme:
+  attendus:
+    - "Réaliser des activités d'algorithmique débranchée : décrire, lire et exécuter à la main une suite d'instructions."
+    - "Distinguer l'algorithme (la méthode) du programme (sa traduction dans un langage)."
+  horsProgramme: []
+comprendre: |
+  Un **algorithme** est une méthode décrite pas à pas : chaque instruction est claire et l'ordre compte. Une recette de
+  cuisine ou un trajet expliqué à un passant en sont des exemples. Quand on traduit l'algorithme dans un langage compris par
+  un ordinateur (par exemple un langage à blocs comme Scratch), on obtient un **programme**.
+  En algorithmique **débranchée**, on n'utilise pas d'ordinateur : on joue le rôle de la machine. On peut déplacer un
+  pion sur un quadrillage, ordonner des cartes, ou suivre un programme de calcul. L'élève doit pouvoir lire un algorithme,
+  l'exécuter à la main, prévoir le résultat et le corriger si une instruction est mal placée.
+  Un algorithme est correct s'il donne le bon résultat dans toutes les situations prévues. L'ordinateur exécute chaque
+  instruction littéralement, sans deviner l'intention : il faut donc être précis.
+methode:
+  etapes:
+    - "Lire l'énoncé et préciser les données de départ et le résultat attendu."
+    - "Écrire la suite d'instructions dans l'ordre, une action par ligne."
+    - "Exécuter l'algorithme à la main sur un exemple, en notant les résultats intermédiaires."
+    - "Comparer le résultat avec ce qui était attendu ; corriger l'algorithme si besoin."
+    - "Seulement ensuite, traduire dans un langage de programmation si on le souhaite."
+  redaction: "On écrit les instructions en liste numérotée, puis un tableau d'exécution à la main avec une colonne par étape."
+exemples:
+  - enonce: "Un algorithme dit : « Choisir un nombre. Ajouter 3. Multiplier par 2. Retrancher 6. » Exécuter-le pour le nombre 4."
+    solution: "$4 + 3 = 7$ ; $7 \\times 2 = 14$ ; $14 - 6 = 8$. Le résultat est 8."
+    commentaire: "Avec 5, on trouve 10. Le résultat semble être le double du nombre de départ."
+  - enonce: "Un pion est sur la case de départ d'un quadrillage. L'algorithme est : avancer de 3 cases, tourner de 90° vers la droite, avancer de 2 cases. Décrire le trajet."
+    solution: "Le pion avance de 3 cases dans sa direction, tourne à droite, puis avance de 2 cases : il est à 3 cases devant et 2 cases à droite de son point de départ."
+  - enonce: "On veut trouver le plus grand de trois nombres A, B et C. Écrire un algorithme, puis l'exécuter avec 7, 12 et 9."
+    solution: "Algorithme : prendre A comme « plus grand » provisoire ; comparer avec B, garder le plus grand ; comparer avec C, garder le plus grand ; donner le résultat. Avec 7, 12, 9 : 7 puis 12 (12 > 7) puis 12 (9 < 12). Résultat : 12."
+contreExemples:
+  - enonce: "L'algorithme « mettre du sel dans l'eau puis faire cuire les pâtes » est un bon algorithme."
+    pourquoiFaux: "Il manque la quantité de sel et la durée, et l'ordre (porter l'eau à ébullition d'abord) : une instruction doit être précise et ordonnée."
+  - enonce: "Un algorithme et un programme sont la même chose."
+    pourquoiFaux: "L'algorithme décrit la méthode, indépendamment du langage. Le programme est son écriture dans un langage précis (par exemple Scratch)."
+erreursFrequentes:
+  - erreur: "Écrire des instructions vagues (« avancer un peu »)."
+    cause: "Dans la vie courante, on se comprend à demi-mot."
+    commentAider: "Jouer le robot : exécuter exactement ce qui est écrit, sans rien interpréter, pour que l'élève voie le manque de précision."
+  - erreur: "Mélanger l'ordre des instructions."
+    cause: "L'élève pense à la méthode globalement, sans la dérouler."
+    commentAider: "Faire exécuter l'algorithme à la main et noter les résultats intermédiaires : l'ordre se voit aux résultats."
+expliquer:
+  - "Faire jouer un élève en « robot » : l'adulte donne les instructions une à une, et l'élève les exécute à la lettre (par exemple dans la pièce)."
+  - "Comparer avec une recette : la recette est l'algorithme ; la personne qui cuisine, c'est l'ordinateur qui exécute sans réfléchir."
+  - "Utiliser un programme de calcul de la classe : le tester sur plusieurs nombres, repérer un résultat, puis le prouver avec des lettres en calcul littéral."
+questions:
+  - question: "Quelle est la différence entre un algorithme et un programme ?"
+    reponseAttendue: "L'algorithme est la méthode ; le programme est sa traduction dans un langage compris par l'ordinateur."
+  - question: "Que signifie « algorithmique débranchée » ?"
+    reponseAttendue: "On travaille sans ordinateur : on exécute et on écrit les instructions à la main."
+  - question: "Exécute « choisir 6 ; ajouter 3 ; multiplier par 2 ; retrancher 6 »."
+    reponseAttendue: "$6 + 3 = 9$ ; $9 \\times 2 = 18$ ; $18 - 6 = 12$."
+  - question: "Pourquoi l'ordre des instructions est-il important ?"
+    reponseAttendue: "Parce que changer l'ordre peut changer le résultat."
+vocabulaire:
+  - terme: "algorithme"
+    definition: "Suite d'instructions précises, dans un ordre donné, qui résout un problème."
+  - terme: "programme"
+    definition: "Algorithme écrit dans un langage de programmation."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

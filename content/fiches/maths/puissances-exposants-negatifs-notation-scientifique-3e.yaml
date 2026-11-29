@@ -16,9 +16,7 @@ programme:
     - "Utiliser les puissances d'exposants positifs ou négatifs pour simplifier l'écriture de produits (par exemple $8 \\times 8 \\times 8 \\times 8 \\times 8 = 8^5$ ou $\\frac{1}{100} = 10^{-2}$)."
     - "Effectuer des calculs numériques simples avec des puissances, en revenant à la définition plutôt qu'à une formule (produit et quotient de puissances de même base)."
     - "Écrire un nombre en notation scientifique et résoudre des problèmes avec des très grands ou très petits nombres (nombre de bactéries, masse d'un atome…)."
-  horsProgramme:
-    - "Les formules générales sur les puissances ($a^m \\times a^n = a^{m+n}$, etc.) ne sont pas à faire apprendre par cœur : le programme demande de repartir de la définition."
-    - "Les exposants non entiers (racines, puissances $\\frac{1}{2}$) relèvent du lycée."
+  horsProgramme: []
 comprendre: |
   Une **puissance** abrège un produit de facteurs égaux : $5^4 = 5 \times 5 \times 5 \times 5 = 625$. Le petit nombre
   en haut, l'**exposant**, compte les facteurs. Pour un exposant négatif, on passe à l'inverse :
@@ -87,5 +85,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

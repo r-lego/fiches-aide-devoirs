@@ -1,0 +1,89 @@
+id: maths/fonction-vocabulaire-notations-3e
+titre: "Fonction : variable, image, antécédent et notations"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.notion-fonction
+prerequis: [maths/formule-dependance-5e, maths/en-fonction-de-tableau-valeurs-5e, maths/substitution-egalite-5e]
+voirAussi: [maths/fonction-modes-representation-3e, maths/fonction-image-antecedent-3e]
+dureeLecture: 4
+enBref: >
+  Une fonction est un procédé qui, à chaque nombre x de départ, associe un seul nombre f(x). On note
+  f : x ↦ 3x − 7 ou f(x) = 3x − 7. Le nombre obtenu est l'image de x ; x est un antécédent de ce nombre.
+  Écrire g(3) = 15, c'est dire que 15 est l'image de 3 et que 3 est un antécédent de 15.
+programme:
+  attendus:
+    - "Utiliser le vocabulaire : variable, fonction, image, antécédent."
+    - "Utiliser les notations $f(x)$ et $x \\mapsto f(x)$, et comprendre que $f(x) = 3x^2 - 7$ désigne la fonction $f$ de variable $x$."
+    - "Traduire en phrase une égalité comme $g(3) = 15$ et inversement."
+  horsProgramme: []
+comprendre: |
+  Une **fonction** est une sorte de machine : on y met un nombre, elle en rend un autre, toujours le même pour le même nombre de départ.
+  La fonction $f$ définie par $f(x) = 3x^2 - 7$ fait : prendre un nombre, le mettre au carré, multiplier par 3, retirer 7.
+  Le nombre de départ s'appelle la **variable**, noté ici $x$ (la lettre est libre). On écrit aussi $f : x \mapsto 3x^2 - 7$,
+  qui se lit « $f$ est la fonction qui à $x$ associe $3x^2 - 7$ ».
+  Si on met 2 dans la machine, on obtient $f(2) = 3 \times 2^2 - 7 = 5$. On dit que 5 est l'**image** de 2 par $f$,
+  et que 2 est **un antécédent** de 5 par $f$. L'image de 2 est unique. Un antécédent peut ne pas l'être : pour cette fonction,
+  $f(-2) = 5$ aussi, donc 5 a au moins deux antécédents, 2 et $-2$.
+  Attention à la notation : $f(x)$ ne veut pas dire « $f$ multiplié par $x$ ». C'est « le résultat que donne la fonction $f$ pour le
+  nombre $x$ ». Une égalité du type $g(3) = 15$ donne deux informations : 15 est l'image de 3, et 3 est un antécédent de 15.
+methode:
+  etapes:
+    - "Repérer le nom de la fonction (f, g, h…) et la variable (souvent x)."
+    - "Pour une image : remplacer la variable par le nombre donné, dans l'expression, et calculer (en mettant des parenthèses autour d'un nombre négatif)."
+    - "Pour traduire $g(a) = b$ : « $b$ est l'image de $a$ par $g$ » et « $a$ est un antécédent de $b$ par $g$ »."
+    - "Pour écrire une égalité à partir d'une phrase, placer le nombre de départ dans la parenthèse et le résultat après le signe égal."
+  redaction: "« $f(4) = 3 \\times 4 - 2 = 10$, donc l'image de 4 par $f$ est 10 et 4 est un antécédent de 10 par $f$. »"
+exemples:
+  - enonce: "Soit $f(x) = 2x + 3$. Calculer $f(4)$ et $f(-2)$."
+    solution: "$f(4) = 2 \\times 4 + 3 = 11$. $f(-2) = 2 \\times (-2) + 3 = -4 + 3 = -1$."
+    commentaire: "Quand le nombre est négatif, on le met entre parenthèses pour ne pas oublier le signe."
+  - enonce: "Soit $g : x \\mapsto x^2 - 1$. Traduire en phrase l'égalité $g(3) = 8$."
+    solution: "$g(3) = 3^2 - 1 = 8$ : 8 est l'image de 3 par $g$, et 3 est un antécédent de 8 par $g$."
+  - enonce: "Écrire avec des notations la phrase « 15 est l'image de 3 par la fonction $g$ »."
+    solution: "$g(3) = 15$."
+    commentaire: "Le nombre de départ (3) est dans la parenthèse, l'image (15) après le égal."
+  - enonce: "Un programme de calcul : « Choisir un nombre, le multiplier par 3, puis ajouter 1 ». Écrire la fonction $f$ associée et calculer l'image de 5."
+    solution: "$f(x) = 3x + 1$. $f(5) = 3 \\times 5 + 1 = 16$."
+contreExemples:
+  - enonce: "« $g(3) = 15$ signifie que 3 est l'image de 15 par $g$. »"
+    pourquoiFaux: "C'est l'inverse : 15 est l'image de 3 (résultat de la fonction), et 3 est un antécédent de 15 (nombre de départ)."
+  - enonce: "« Si $f(x) = 2x + 3$, alors $f(4) = 2x + 3 \\times 4$. »"
+    pourquoiFaux: "Dans $f(4)$, on remplace la variable $x$ par 4 : $f(4) = 2 \\times 4 + 3 = 11$. La lettre $x$ disparaît, et $f(4)$ n'est pas « $f$ fois 4 »."
+erreursFrequentes:
+  - erreur: "Lire $f(x)$ comme une multiplication $f \\times x$."
+    cause: "Une lettre collée à une parenthèse ressemble à une multiplication (comme $2(x+1)$)."
+    commentAider: "Dire à voix haute « f de x » ou « le résultat de f pour x ». Montrer la machine avec ses entrée et sortie."
+  - erreur: "Confondre image et antécédent."
+    cause: "Les deux mots sont nouveaux et les deux sont des nombres."
+    commentAider: "Repère : l'image est le résultat, l'antécédent est le nombre de départ. Faire dessiner la flèche antécédent → image."
+expliquer:
+  - "Dessiner une machine avec une entrée et une sortie. Mettre 4 dans une machine « multiplier par 3 puis ajouter 1 » : on obtient 13. 4 est l'entrée (antécédent), 13 la sortie (image)."
+  - "Faire le parallèle avec un annuaire : à chaque nom correspond un seul numéro (image), mais un numéro peut être commun à plusieurs personnes (antécédents)."
+  - "Lire à voix haute les notations, sans abréviation : « $f$ de 2 égale 5 » signifie « la fonction $f$ transforme 2 en 5 »."
+questions:
+  - question: "Soit $f(x) = 5x - 2$. Que vaut $f(3)$ ?"
+    reponseAttendue: "$5 \\times 3 - 2 = 13$."
+  - question: "Que signifie $h(4) = 7$ avec les mots « image » et « antécédent » ?"
+    reponseAttendue: "7 est l'image de 4 par $h$, et 4 est un antécédent de 7 par $h$."
+  - question: "Dans $f(x) = 3x^2 - 7$, quelle est la variable ?"
+    reponseAttendue: "$x$ (et $f$ est le nom de la fonction)."
+  - question: "Un nombre peut-il avoir deux images par une même fonction ?"
+    reponseAttendue: "Non : à un nombre de départ correspond une seule image. En revanche, un nombre peut avoir plusieurs antécédents."
+vocabulaire:
+  - terme: "fonction"
+    definition: "Procédé qui à chaque nombre de départ associe un seul nombre."
+  - terme: "variable"
+    definition: "Nombre de départ d'une fonction, désigné par une lettre (souvent $x$)."
+  - terme: "image"
+    definition: "Nombre obtenu quand on applique la fonction à un nombre de départ."
+  - terme: "antécédent"
+    definition: "Nombre de départ qui a pour image un nombre donné."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

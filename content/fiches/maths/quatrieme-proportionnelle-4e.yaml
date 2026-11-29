@@ -1,0 +1,81 @@
+id: maths/quatrieme-proportionnelle-4e
+titre: "Calculer une quatrième proportionnelle (dont pourcentages et échelles)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.quatrieme-proportionnelle
+  - college-c4-2020.maths.4e.donnees-fonctions.pourcentages-echelles
+prerequis: [maths/proportionnalite-coefficient-procedures-5e, maths/pourcentages-proportions-5e, maths/echelles-6e]
+voirAussi: [maths/proportionnalite-graphique-4e]
+dureeLecture: 5
+enBref: >
+  Dans une situation de proportionnalité, trois valeurs étant connues, on peut trouver la quatrième par la procédure de son
+  choix : passage par l'unité, coefficient de proportionnalité, linéarité ou produit en croix. Les pourcentages et les
+  échelles sont des cas particuliers.
+programme:
+  attendus:
+    - "Calculer une quatrième proportionnelle par la procédure de son choix, y compris dans des contextes de pourcentage et d'échelle."
+    - "Choisir une procédure adaptée aux nombres et la justifier."
+  horsProgramme: []
+comprendre: |
+  Une **quatrième proportionnelle** est la valeur manquante d'un tableau de proportionnalité dont on connaît trois
+  valeurs. Il n'existe pas une seule bonne procédure : le programme laisse le choix.
+  On peut passer par l'**unité** (le prix d'un objet, puis on multiplie), utiliser le **coefficient de proportionnalité**
+  (le nombre qui permet de passer d'une ligne à l'autre du tableau), s'appuyer sur la **linéarité** (additionner ou
+  multiplier des colonnes : 8 briques et 2 briques font 10 briques) ou faire le **produit en croix** : si
+  $\frac{a}{b} = \frac{c}{d}$, alors $a \times d = b \times c$.
+  Les **pourcentages** sont des proportions : « 35 % de 240 » revient à chercher la valeur qui correspond à 35 quand 100
+  correspond à 240. Une **échelle** de 1/25 000 signifie que 1 cm sur la carte représente 25 000 cm dans la réalité.
+  Avant de calculer, il faut s'assurer qu'il y a bien proportionnalité.
+methode:
+  etapes:
+    - "S'assurer qu'il y a proportionnalité (le double de l'un donne le double de l'autre)."
+    - "Organiser les données dans un tableau à deux lignes, avec une case inconnue."
+    - "Choisir une procédure : unité, coefficient, linéarité ou produit en croix."
+    - "Calculer la valeur manquante, avec l'unité."
+    - "Vérifier l'ordre de grandeur et conclure par une phrase."
+  redaction: "On écrit un tableau, on indique l'opération (par exemple « × 1,7 »), puis le calcul $6 \\times 13{,}6 \\div 8 = 10{,}2$ et la phrase de conclusion."
+exemples:
+  - enonce: "Huit briques identiques pèsent 13,6 kg. Combien pèsent six de ces briques ?"
+    solution: "Par l'unité : une brique pèse $13{,}6 \\div 8 = 1{,}7$ kg, six briques pèsent $6 \\times 1{,}7 = 10{,}2$ kg. Par un calcul direct : $6 \\times 13{,}6 \\div 8 = 10{,}2$ kg."
+    commentaire: "Toute procédure juste est acceptée."
+  - enonce: "Calculer 35 % de 240 euros."
+    solution: "35 % signifie 35 pour 100. $240 \\times 35 \\div 100 = 84$. Cela fait 84 euros."
+    commentaire: "Le pourcentage est une proportion : 100 correspond à 240, donc 1 correspond à 2,4."
+  - enonce: "Sur une carte à l'échelle 1/25 000, deux villages sont distants de 4 cm. Quelle est la distance réelle ?"
+    solution: "$4 \\times 25\\,000 = 100\\,000$ cm, soit 1 000 m ou 1 km."
+    commentaire: "Il faut convertir à la fin : 100 000 cm = 1 km."
+  - enonce: "Trois kilogrammes de pommes coûtent 7,50 euros. Combien coûtent cinq kilogrammes ?"
+    solution: "Coefficient : $7{,}5 \\div 3 = 2{,}5$ euros par kilogramme, donc $5 \\times 2{,}5 = 12{,}5$. Réponse : 12,50 euros."
+contreExemples:
+  - enonce: "3 kg coûtent 7,50 euros, donc 5 kg coûtent 7,50 + 2 = 9,50 euros (on ajoute 2 puisque 5 = 3 + 2)."
+    pourquoiFaux: "On ajoute des kilogrammes, pas des euros. Il faut ajouter le prix de 2 kg : $7{,}5 + 5 = 12{,}5$ euros."
+  - enonce: "Deux ouvriers font un travail en 6 jours, donc quatre ouvriers le font en 12 jours."
+    pourquoiFaux: "Plus on a d'ouvriers, moins il faut de jours : ce n'est pas une situation de proportionnalité (le double de l'un ne donne pas le double de l'autre)."
+erreursFrequentes:
+  - erreur: "Appliquer un produit en croix à une situation qui n'est pas proportionnelle."
+    cause: "L'élève retient une recette sans vérifier la condition de départ."
+    commentAider: "Demander d'abord : « Si j'achète le double, je paie le double ? »"
+  - erreur: "Mal placer le calcul : diviser au lieu de multiplier."
+    cause: "L'élève ne se représente pas la situation (plus ou moins que la valeur connue ?)."
+    commentAider: "Estimer avant : la réponse doit être plus grande ou plus petite que la valeur connue ?"
+expliquer:
+  - "Choisir la procédure qui parle le plus à l'élève : pour 6 briques sur 8, passer par la brique unique est souvent le plus naturel."
+  - "Pour les pourcentages, faire le lien avec les soldes : 10 % de 240, c'est 24 (diviser par 10) ; 35 % = 3 fois 10 % plus la moitié de 10 %."
+  - "Pour l'échelle, faire lire une carte et mesurer à la règle : l'élève comprend que 1 cm représente une distance connue."
+questions:
+  - question: "Une recette pour 4 personnes demande 300 g de farine. Quelle quantité pour 6 personnes ?"
+    reponseAttendue: "$300 \\div 4 \\times 6 = 450$ g."
+  - question: "Combien font 20 % de 150 ?"
+    reponseAttendue: "$150 \\times 20 \\div 100 = 30$."
+  - question: "Une maquette est à l'échelle 1/50. Un mur mesure 3 cm sur la maquette. Quelle est sa longueur réelle ?"
+    reponseAttendue: "$3 \\times 50 = 150$ cm, soit 1,5 m."
+  - question: "Pourquoi vérifier la proportionnalité avant de calculer ?"
+    reponseAttendue: "Parce que les procédures ne sont valables que si c'est une situation de proportionnalité."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

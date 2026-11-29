@@ -15,15 +15,14 @@ programme:
     - "Développer une expression du type $(a + b)(a - b)$ (par exemple $(2x - 5)(2x + 5)$)."
     - "Utiliser cette identité pour factoriser, par exemple en vue de résoudre une équation produit."
   horsProgramme:
-    - "Les identités $(a + b)^2$ et $(a - b)^2$ ne sont pas dans les attendus de 3e."
+    - "Factoriser $x^2 - 13$ avec une racine carrée (nombre non carré parfait) : au-delà des exemples du programme."
 comprendre: |
   Quand on développe $(a + b)(a - b)$ avec la double distributivité, on obtient $a^2 - ab + ab - b^2$. Les deux termes du
   milieu se compensent : il reste $a^2 - b^2$. C'est une égalité vraie pour toutes les valeurs de $a$ et $b$ : une **identité**.
   Lue de droite à gauche, elle sert à **factoriser** une différence de deux carrés :
   $x^2 - 64 = x^2 - 8^2 = (x - 8)(x + 8)$.
   Il faut reconnaître deux carrés séparés par un signe « − ». Un coefficient peut se cacher :
-  $4x^2 = (2x)^2$ et $49 = 7^2$, donc $4x^2 - 49 = (2x - 7)(2x + 7)$. Un nombre qui n'est pas un carré parfait s'écrit avec
-  une racine carrée : $x^2 - 13 = x^2 - (\sqrt{13})^2 = (x - \sqrt{13})(x + \sqrt{13})$.
+  $4x^2 = (2x)^2$ et $49 = 7^2$, donc $4x^2 - 49 = (2x - 7)(2x + 7)$.
   Attention : une **somme** de deux carrés comme $x^2 + 9$ ne se factorise pas par cette identité.
   Le facteur commun peut aussi servir d'abord : $16x^2 - 144 = 16(x^2 - 9) = 16(x - 3)(x + 3)$.
 methode:
@@ -43,9 +42,9 @@ exemples:
   - enonce: "Factoriser $16x^2 - 144$."
     solution: "Méthode 1 : $16x^2 - 144 = (4x)^2 - 12^2 = (4x - 12)(4x + 12)$. Méthode 2 : $16x^2 - 144 = 16(x^2 - 9) = 16(x - 3)(x + 3)$."
     commentaire: "Les deux résultats sont égaux ($4x - 12 = 4(x - 3)$ et $4x + 12 = 4(x + 3)$). La seconde est entièrement factorisée."
-  - enonce: "Factoriser $x^2 - 13$."
-    solution: "$x^2 - 13 = x^2 - (\\sqrt{13})^2 = (x - \\sqrt{13})(x + \\sqrt{13})$."
-    commentaire: "13 n'est pas un carré parfait, on utilise la racine carrée."
+  - enonce: "Factoriser $25 - 9x^2$."
+    solution: "$25 - 9x^2 = 5^2 - (3x)^2 = (5 - 3x)(5 + 3x)$."
+    commentaire: "Le terme en $x^2$ n'est pas forcément le premier : on repère les deux carrés, quel que soit l'ordre."
 contreExemples:
   - enonce: "« $x^2 + 9 = (x + 3)(x - 3)$ »"
     pourquoiFaux: "$(x + 3)(x - 3) = x^2 - 9$ et non $x^2 + 9$. L'identité concerne une différence de carrés."
@@ -80,5 +79,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemple x² − 13 (racine carrée) remplacé par 25 − 9x², car hors des exemples du programme ; mention ajoutée dans horsProgramme et passage retiré de comprendre."
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

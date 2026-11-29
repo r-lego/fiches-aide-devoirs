@@ -1,0 +1,88 @@
+id: francais/lecture-oeuvre-complete-rendre-compte-4e
+titre: "Lire des œuvres complètes et rendre compte de ses lectures, à l'oral et à l'écrit"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.lire-oeuvre-complete
+  - college-c4-2020.francais.4e.lecture.lectures-minimales-par-niveau
+  - college-c4-2020.francais.4e.ecriture.formuler-reception-oeuvre
+prerequis:
+  - francais/lire-une-oeuvre-6e
+  - francais/apprehender-une-oeuvre-5e
+voirAussi:
+  - francais/lecture-autonome-adapter-choisir-4e
+  - francais/intervention-orale-avis-continue-4e
+dureeLecture: 5
+enBref: >
+  En 4e, l'élève lit au moins trois œuvres complètes du patrimoine étudiées en classe, au moins trois œuvres complètes en
+  lecture cursive (de la littérature de jeunesse notamment) et au moins trois groupements de textes. Il rend compte
+  de ses lectures, à l'oral et à l'écrit, et formule un avis argumenté.
+programme:
+  attendus:
+    - "Lire et comprendre au moins trois œuvres complètes du patrimoine étudiées en classe, trois œuvres complètes en lecture cursive (notamment de littérature de jeunesse) et trois groupements de textes."
+    - "Rendre compte oralement de sa lecture, régulièrement et de différentes manières."
+    - "Formuler par écrit sa réception d'une œuvre littéraire ou artistique : reformuler, justifier le titre, donner un avis argumenté (par exemple carnet de lecture, critique, carnet du spectateur)."
+  horsProgramme:
+    - "Imposer des titres précis : le choix des œuvres revient à l'enseignant et, pour la lecture cursive, à l'élève."
+comprendre: |
+  Le programme demande des **lectures complètes** : des œuvres du patrimoine lues en classe avec le professeur (lecture
+  « analytique »), des œuvres lues en autonomie à la maison ou au CDI (lecture **cursive**), et des **groupements de textes**
+  (plusieurs extraits qui se répondent, autour d'un thème ou d'un genre). Chaque année, il faut au moins trois de chaque.
+  Lire ne suffit pas : l'élève doit **rendre compte** de sa lecture. À l'oral : résumer sans dévoiler la fin, présenter les personnages,
+  dire ce qu'il a aimé. À l'écrit : un **carnet de lecture** (résumé, passage préféré, citation), la reformulation du contenu, une
+  **justification du titre** (pourquoi ce titre ?), un **avis argumenté**, ou une **critique** (chronique, interview, article) qui respecte les
+  règles du genre. Pour le théâtre, le **carnet du spectateur** décrit la pièce, commente la mise en scène et dit ce qu'on a apprécié ou non.
+  Pour l'adulte : encourager à lire un peu chaque jour, et demander « Raconte-moi ce que tu as lu, et qu'en penses-tu ? ».
+methode:
+  etapes:
+    - "Pendant la lecture : noter le titre, les personnages, un passage marquant et une question."
+    - "Après la lecture : résumer l'histoire en quelques phrases, sans la fin."
+    - "Expliquer le titre : que signifie-t-il, quel lien avec l'histoire ?"
+    - "Formuler un avis : ce que j'ai aimé ou moins aimé, avec une raison appuyée sur un passage."
+    - "Choisir la forme : présentation orale, fiche de lecture, critique ou carnet du spectateur."
+  redaction: "Modèle d'avis : « J'ai aimé ce roman parce que … Par exemple, dans le chapitre où …, l'auteur montre … Je le conseille à ceux qui … »"
+exemples:
+  - enonce: "Une fiche de lecture cursive : quelles rubriques proposer ?"
+    solution: "Titre et auteur ; résumé en quatre ou cinq phrases (sans la fin) ; personnages principaux ; passage préféré (une courte citation) ; explication du titre ; avis personnel justifié."
+    commentaire: "Les trois dernières rubriques développent la compréhension et l'avis argumenté."
+  - enonce: "Justifier le titre d'un roman lu, par exemple *Le Petit Prince* (Antoine de Saint-Exupéry, 1943)."
+    solution: "Le personnage central est un petit prince venu d'une autre planète ; le titre annonce un héros enfant et un ton de conte, et la lecture montre que ce regard d'enfant interroge le monde des adultes."
+    commentaire: "Œuvre souvent lue au collège, parfois en cursive. À confirmer avec le choix de l'enseignant."
+  - enonce: "Carnet du spectateur pour une pièce vue au théâtre."
+    solution: "Présenter la pièce (titre, auteur, intrigue en deux phrases), commenter la mise en scène (décor, costumes, jeu des acteurs), dire ce qu'on a aimé ou non, et ajouter un dessin ou un schéma du décor."
+    commentaire: "Le carnet peut être illustré."
+contreExemples:
+  - enonce: "« Rendre compte d'un livre, c'est en raconter toute l'histoire, y compris la fin. »"
+    pourquoiFaux: "Un compte rendu donne envie de lire : on résume sans dévoiler la fin, puis on donne un avis justifié et on explique ce qui est important."
+erreursFrequentes:
+  - erreur: "Un avis sans justification (« j'ai bien aimé, c'était nul »)."
+    cause: "L'élève exprime une réaction mais ne sait pas encore la relier au texte."
+    commentAider: "Compléter par « parce que… » et demander un passage précis."
+  - erreur: "Résumer en recopiant le texte ou la quatrième de couverture."
+    cause: "L'élève ne sait pas reformuler."
+    commentAider: "Faire raconter l'histoire à l'oral, livre fermé, puis écrire ce qu'il vient de dire."
+expliquer:
+  - "Comparer à un conseil entre amis : on raconte le début de l'histoire pour donner envie, on ne gâche pas la fin, et on dit ce qui nous a plu."
+  - "Faire résumer le livre en trois phrases, puis en une."
+  - "Tenir un petit carnet de lecture, avec une ligne par séance de lecture (page, ce qui s'est passé)."
+questions:
+  - question: "Peux-tu résumer l'histoire sans dire la fin ?"
+    reponseAttendue: "Un résumé court, dans l'ordre, qui n'en dévoile pas la fin."
+  - question: "Pourquoi, à ton avis, le livre s'appelle-t-il ainsi ?"
+    reponseAttendue: "Une justification du titre appuyée sur l'histoire (personnage, lieu, thème)."
+  - question: "Quel passage as-tu préféré, et pourquoi ?"
+    reponseAttendue: "Un passage précis, décrit ou cité brièvement, avec une raison."
+  - question: "Le conseillerais-tu ? À qui ?"
+    reponseAttendue: "Un avis argumenté et un public (âge, goûts)."
+vocabulaire:
+  - terme: "lecture intégrale"
+    definition: "Lecture d'une œuvre en entier, étudiée en classe."
+  - terme: "lecture cursive"
+    definition: "Lecture en autonomie d'une œuvre complète, dont l'élève rend compte."
+  - terme: "groupement de textes"
+    definition: "Ensemble d'extraits de plusieurs œuvres réunis autour d'un thème ou d'un genre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

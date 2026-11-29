@@ -1,0 +1,73 @@
+id: francais/accord-groupe-nominal-complexe-4e
+titre: "Accorder dans un groupe nominal complexe"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.accord-groupe-nominal
+prerequis: [francais/chaines-accord-groupe-nominal-5e]
+voirAussi: [francais/accord-sujet-verbe-cas-complexes-4e, francais/apposition-4e]
+dureeLecture: 4
+enBref: >
+  Dans un groupe nominal complexe, tous les mots qui dépendent du nom s'accordent avec lui : plusieurs adjectifs, adjectif après plusieurs noms, déterminants comme tout, chaque, leur. La relative suit son antécédent. Il faut repérer le nom et suivre la chaîne d'accord.
+programme:
+  attendus:
+    - "Accorder déterminants et adjectifs dans un groupe nominal comportant plusieurs noms ou plusieurs adjectifs."
+    - "Accorder dans un groupe nominal avec une relative."
+    - "Employer correctement tout, chaque, leur et leurs."
+  horsProgramme: []
+comprendre: |
+  Le noyau du groupe nominal est le nom : déterminant et adjectifs s'accordent avec lui en genre et en nombre (« une **grande** maison
+  **blanche** »).
+  **Plusieurs adjectifs** : chacun s'accorde avec le nom. **Plusieurs noms** : un adjectif qui qualifie deux noms coordonnés s'écrit au pluriel,
+  et au masculin si les noms sont de genres différents : « un garçon et une fille attentifs ».
+  **Tout** : déterminant, il s'accorde (« tous les élèves », « toute la classe ») ; **chaque** est toujours au singulier (« chaque élève »).
+  **Leur** : déterminant possessif, il prend un -s si le nom qu'il accompagne est pluriel (« leurs amis ») ; pronom personnel (« je leur
+  parle »), il est invariable.
+  **Relative** : le verbe de la relative s'accorde avec l'antécédent de « qui » : « Les enfants qui jouent dans le parc sont heureux. »
+  Pour contrôler, on remonte la chaîne : quel est le nom noyau, et quels mots dépendent de lui ?
+methode:
+  etapes:
+    - "Repérer le nom (ou les noms) noyau du groupe nominal."
+    - "Relier chaque déterminant et chaque adjectif à son nom par une flèche."
+    - "Accorder en genre et en nombre ; avec deux noms, mettre l'adjectif au pluriel (et au masculin si les genres diffèrent)."
+    - "Contrôler « tout », « chaque », « leur » et le verbe d'une éventuelle relative."
+exemples:
+  - enonce: "Accorder : une (grand) maison (blanc)."
+    solution: "une **grande** maison **blanche**."
+  - enonce: "Accorder : un garçon et une fille (attentif)."
+    solution: "un garçon et une fille **attentifs**."
+    commentaire: "Deux noms de genres différents : adjectif au masculin pluriel."
+  - enonce: "Accorder : (Tout) les filles ont rangé (leur) affaires. (Chaque) élève range son sac."
+    solution: "**Toutes** les filles ont rangé **leurs** affaires. **Chaque** élève range son sac."
+  - enonce: "Accorder : Les enfants qui (jouer) dans le parc sont (heureux)."
+    solution: "Les enfants qui **jouent** dans le parc sont **heureux**."
+contreExemples:
+  - enonce: "Chaques élèves ont rendu leur copie. (phrase fausse)"
+    pourquoiFaux: "« Chaque » est invariable et toujours suivi d'un nom singulier : « Chaque élève a rendu sa copie. »"
+erreursFrequentes:
+  - erreur: "Accorder l'adjectif avec le dernier nom seulement, ou ne pas l'accorder du tout."
+    cause: "L'élève s'arrête au mot le plus proche de l'adjectif."
+    commentAider: "Faire chercher le ou les noms que l'adjectif qualifie, par la question « qui est attentif ? »"
+expliquer:
+  - "Tracer des flèches de couleur partant du nom noyau : chaque mot qui reçoit une flèche reçoit sa marque de genre et de nombre."
+  - "Utiliser le jeu du remplacement : changer le nom (« garçon » par « filles ») et regarder tout ce qui change autour de lui."
+  - "Pour « leur », demander : « Peut-on mettre un nom juste après ? » Si oui, c'est un déterminant et il peut prendre un -s."
+questions:
+  - question: "Comment s'écrit « chaque » au pluriel ?"
+    reponseAttendue: "Il ne se met pas au pluriel : « chaque » est invariable et accompagne un nom singulier."
+  - question: "Accorde : « ces (beau) fleurs et ces (beau) arbres »."
+    reponseAttendue: "« ces belles fleurs et ces beaux arbres »."
+  - question: "Comment s'écrit « leur » dans « Je (leur) parle » ?"
+    reponseAttendue: "Sans -s : c'est un pronom personnel invariable."
+vocabulaire:
+  - terme: "chaîne d'accord"
+    definition: "Ensemble des mots qui s'accordent avec un même nom."
+  - terme: "antécédent"
+    definition: "Nom que reprend un pronom relatif."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

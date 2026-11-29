@@ -1,0 +1,70 @@
+id: francais/marques-organisation-texte-4e
+titre: "Les marques d'organisation du texte : mise en page, typographie, ponctuation, connecteurs"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.marques-organisation-texte
+prerequis: [francais/progression-coherence-texte-5e, francais/coherence-textuelle-6e]
+voirAussi: [francais/ponctuation-4e, francais/paroles-rapportees-4e]
+dureeLecture: 5
+enBref: >
+  Un texte clair se repère à ses marques d'organisation : mise en page (paragraphes, titres), typographie (gras, italique), ponctuation, connecteurs (d'abord, mais, donc…), reprises (pronoms, groupes nominaux) et indicateurs de temps, de lieu, de cause et de conséquence.
+programme:
+  attendus:
+    - "Identifier et utiliser les éléments de reprise."
+    - "Identifier et utiliser les indicateurs de temps, de lieu, de cause et de conséquence."
+    - "Utiliser les marques d'organisation du texte (mise en page, typographie, ponctuation, connecteurs)."
+  horsProgramme: []
+comprendre: |
+  Un texte n'est pas une suite de phrases posées au hasard : des marques montrent comment il est construit.
+  **Mise en page** : paragraphes séparés par un alinéa, titres, retours à la ligne. **Typographie** : gras, italique, majuscules pour mettre un mot en valeur.
+  **Ponctuation** : elle signale les phrases, les énumérations, les paroles.
+  **Connecteurs** : mots qui relient les idées et en précisent le lien : d'abord, ensuite, enfin (ordre) ; mais (opposition) ; car, parce que (cause) ; donc, c'est pourquoi (conséquence).
+  **Reprises** : pour éviter les répétitions, on reprend un nom par un pronom ou un autre groupe nominal : « Lina a perdu son stylo. **Elle** l'a cherché partout. »
+  **Indicateurs** de temps (hier, ensuite), de lieu (là-bas, dans la cour), de cause et de conséquence.
+  Repérer ces marques aide à comprendre ; les utiliser rend un texte cohérent.
+methode:
+  etapes:
+    - "Repérer les paragraphes et les titres : ce sont les grandes parties du texte."
+    - "Souligner les connecteurs et dire quel lien ils marquent."
+    - "Suivre les reprises : à qui ou à quoi renvoie chaque pronom ?"
+    - "Relever les indicateurs de temps, de lieu, de cause et de conséquence."
+exemples:
+  - enonce: "Reprises : Lina a perdu son stylo. Elle l'a cherché partout."
+    solution: "« Elle » reprend « Lina » ; « l' » reprend « son stylo »."
+  - enonce: "Quel lien marque « donc » ? Il pleuvait ; donc nous sommes restés."
+    solution: "La conséquence."
+  - enonce: "Quels indicateurs dans « Hier, dans la cour, Paul est tombé » ?"
+    solution: "« Hier » : temps ; « dans la cour » : lieu."
+  - enonce: "À quoi sert un alinéa dans un texte ?"
+    solution: "À séparer des paragraphes, donc des idées ou des étapes différentes."
+contreExemples:
+  - enonce: "« Mais » marque la conséquence. (affirmation fausse)"
+    pourquoiFaux: "« Mais » marque l'opposition ; c'est « donc » qui marque la conséquence."
+erreursFrequentes:
+  - erreur: "Répéter le même nom au lieu d'utiliser des reprises."
+    cause: "L'élève craint de ne pas être compris."
+    commentAider: "Faire remplacer les répétitions par un pronom ou un groupe nominal équivalent."
+expliquer:
+  - "Faire surligner les connecteurs d'un paragraphe : l'élève voit l'enchaînement des idées."
+  - "Faire retracer une histoire en ordre en s'appuyant sur les indicateurs de temps."
+  - "Faire remettre dans l'ordre un texte découpé en phrases, en s'aidant des connecteurs et des reprises."
+questions:
+  - question: "Quel connecteur marque la cause ?"
+    reponseAttendue: "Par exemple « car » ou « parce que »."
+  - question: "Que reprend le pronom « elle » ?"
+    reponseAttendue: "Le nom ou groupe nominal féminin dont on parle."
+  - question: "Comment signale-t-on un nouveau paragraphe ?"
+    reponseAttendue: "Par un alinéa ou un retour à la ligne."
+vocabulaire:
+  - terme: "connecteur"
+    definition: "Mot ou expression qui relie des phrases ou des idées en précisant leur lien."
+  - terme: "reprise"
+    definition: "Mot ou groupe qui renvoie à un élément déjà mentionné."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

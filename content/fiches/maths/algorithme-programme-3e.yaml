@@ -1,0 +1,89 @@
+id: maths/algorithme-programme-3e
+titre: "Algorithme et programme : l'algorithmique débranchée"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.algorithmique-programmation.algorithme-programme
+prerequis: [maths/sequences-instructions-6e, maths/programme-sequence-entrees-sorties-5e]
+voirAussi: [maths/scripts-boucles-conditions-3e]
+dureeLecture: 4
+enBref: >
+  Un algorithme est une suite d'instructions précises qui permet de résoudre un problème ; un programme est
+  sa traduction dans un langage compris par l'ordinateur. L'algorithmique débranchée consiste à travailler
+  l'algorithme sans ordinateur : en le décrivant avec des mots, en ordonnant des blocs, en le jouant à la main.
+programme:
+  attendus:
+    - "Réaliser des activités d'algorithmique débranchée (sans ordinateur)."
+    - "Comprendre ce que fait un assemblage simple de blocs de programmation, ordonner ou compléter des blocs."
+    - "Décrire sans langage formalisé un déplacement ou un calcul sous forme d'algorithme, puis le retrouver dans un programme."
+  horsProgramme:
+    - "Maîtrise experte d'un langage : le programme officiel précise qu'on ne vise pas une connaissance experte et exhaustive d'un langage ou d'un logiciel."
+comprendre: |
+  Un **algorithme** est une liste d'instructions claires, dans un ordre précis, qui conduit à un résultat : une recette de cuisine, un itinéraire,
+  une méthode de calcul. Chaque instruction doit être assez précise pour être exécutée sans réfléchir, par quelqu'un (ou une machine) qui ne comprend que ça.
+  Un **programme** est un algorithme écrit dans un langage de programmation. Au collège, on utilise souvent un langage par blocs
+  (par exemple Scratch) : on assemble des blocs comme « avancer de 100 », « tourner de 90 degrés », « répéter 4 fois ».
+  L'**algorithmique débranchée** désigne les activités qui se font sans ordinateur : écrire un algorithme avec des mots, jouer le rôle du robot sur un quadrillage,
+  remettre dans l'ordre des blocs donnés, retrouver parmi plusieurs programmes celui qui donne une figure. L'intérêt est de réfléchir à la logique avant de taper.
+  Une règle importante : **l'ordre des instructions compte**. « Avancer de 100 puis tourner de 90° » n'est pas la même chose que « tourner de 90° puis avancer de 100 ».
+  Pour vérifier un algorithme, on l'exécute à la main en suivant chaque instruction, comme le ferait l'ordinateur.
+methode:
+  etapes:
+    - "Lire le problème et dire ce qu'on veut obtenir (une figure, un déplacement, un résultat)."
+    - "Écrire les instructions une par une, dans l'ordre, avec des mots précis (valeurs, unités, sens de rotation)."
+    - "Exécuter l'algorithme à la main pour vérifier : dessiner pas à pas, ou calculer étape par étape."
+    - "Traduire si besoin chaque instruction en bloc (ou en ligne de programme) et rassembler dans l'ordre."
+    - "Corriger si le résultat obtenu ne correspond pas à l'attendu."
+  redaction: null
+exemples:
+  - enonce: "Écrire, sans langage informatique, un algorithme pour qu'un lutin trace un carré de côté 100 pixels."
+    solution: "Répéter 4 fois : avancer de 100 ; tourner de 90 degrés."
+    commentaire: "Quatre fois le même couple d'instructions : c'est ce qui donnera une boucle dans le programme."
+  - enonce: "Assembler les blocs suivants dans l'ordre pour que le lutin trace un carré de 100 pixels : « tourner de 90 degrés », « avancer de 100 », « répéter 4 fois », « quand le drapeau vert est cliqué »."
+    solution: "« Quand le drapeau vert est cliqué », puis « répéter 4 fois » contenant « avancer de 100 » puis « tourner de 90 degrés »."
+  - enonce: "Un algorithme de calcul : « Choisir un nombre. Le multiplier par 3. Ajouter 2. Annoncer le résultat. » Que donne-t-il avec 4 ?"
+    solution: "$4 \\times 3 = 12$, puis $12 + 2 = 14$ : il annonce 14."
+  - enonce: "Parmi deux programmes, comment retrouver celui qui trace un triangle équilatéral de côté 80 ?"
+    solution: "Chercher celui qui répète 3 fois « avancer de 80 » puis « tourner de 120 degrés ». Celui qui tourne de 60° ne ferme pas la figure."
+    commentaire: "On vérifie en exécutant l'algorithme à la main : 3 × 120° = 360°, le lutin revient à son point de départ."
+contreExemples:
+  - enonce: "« L'ordre « tourner de 90° puis avancer de 100 » donne le même résultat que « avancer de 100 puis tourner de 90° ». »"
+    pourquoiFaux: "Le lutin ne finit pas au même endroit : dans le premier cas il tourne d'abord, donc il avance dans une autre direction ; dans le second il avance dans la direction de départ et finit tourné. L'ordre des instructions change le résultat : un algorithme est une suite ordonnée."
+  - enonce: "« Pour un triangle équilatéral, il faut tourner de 60° à chaque sommet. »"
+    pourquoiFaux: "60° est l'angle intérieur du triangle, mais le lutin doit tourner de l'angle extérieur : $180° - 60° = 120°$. Avec 60°, la figure ne se ferme pas."
+erreursFrequentes:
+  - erreur: "Écrire des instructions imprécises (« avancer un peu », « tourner »)."
+    cause: "L'élève sait ce qu'il veut faire et pense que le lutin comprend."
+    commentAider: "Jouer le robot : l'adulte exécute à la lettre ce que l'élève écrit, et l'élève voit où l'instruction manque de précision."
+  - erreur: "Oublier de tester l'algorithme avant de l'écrire dans le programme."
+    cause: "On a envie d'aller vite à l'ordinateur."
+    commentAider: "Faire d'abord un essai à la main, sur papier quadrillé, avant de passer à l'écran."
+expliquer:
+  - "Utiliser une recette de cuisine : si on change l'ordre des étapes (mettre le gâteau au four avant de mélanger), le résultat est raté. Un algorithme a la même rigueur."
+  - "Faire jouer le robot : l'élève donne des instructions à l'adulte (avancer de 3 pas, tourner d'un quart de tour à droite) pour atteindre un objet dans la pièce."
+  - "Faire dessiner sur quadrillage l'effet d'un algorithme simple, puis comparer avec le dessin voulu."
+questions:
+  - question: "Qu'est-ce qu'un algorithme ?"
+    reponseAttendue: "Une suite d'instructions précises, dans un ordre précis, pour résoudre un problème."
+  - question: "Qu'est-ce qu'un programme ?"
+    reponseAttendue: "Un algorithme écrit dans un langage de programmation, que l'ordinateur peut exécuter."
+  - question: "Que veut dire « algorithmique débranchée » ?"
+    reponseAttendue: "Des activités sur les algorithmes sans ordinateur : papier, jeux de rôle, blocs à ordonner."
+  - question: "Pour un carré de côté 100, quelles instructions répète-t-on, et combien de fois ?"
+    reponseAttendue: "« Avancer de 100, tourner de 90 degrés », 4 fois."
+vocabulaire:
+  - terme: "algorithme"
+    definition: "Suite d'instructions précises, dans un ordre précis, qui permet de résoudre un problème."
+  - terme: "programme"
+    definition: "Traduction d'un algorithme dans un langage informatique."
+  - terme: "algorithmique débranchée"
+    definition: "Activités sur les algorithmes réalisées sans ordinateur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Contre-exemple « ordre des instructions » reformulé : l'énoncé parlait d'un carré (où l'ordre ne change pas la figure) ; il porte maintenant sur le résultat d'une séquence avancer/tourner."
+      - "Calculs et exemples vérifiés."
+  majLe: 2026-11-29

@@ -1,0 +1,95 @@
+id: francais/raconter-lire-dire-voix-theatre-3e
+titre: "Raconter, lire et dire à voix haute : voix, regard, gestes et jeu théâtral"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.langage-oral.raconter-une-histoire
+  - college-c4-2020.francais.3e.langage-oral.ressources-voix-gestuelle
+  - college-c4-2020.francais.3e.langage-oral.lecture-voix-haute-theatre
+prerequis:
+  - francais/lire-reciter-voix-corps-5e
+  - francais/lire-a-voix-haute-fluidite-6e
+voirAussi:
+  - francais/compte-rendu-oral-expose-3e
+dureeLecture: 4
+enBref: >
+  Raconter une histoire, lire un texte à haute voix, le réciter de mémoire ou jouer une scène de théâtre
+  demandent de se servir de sa voix, de sa respiration, de son regard et de son corps pour faire comprendre
+  et ressentir le texte. En 3e, on peut aussi s'enregistrer avec le numérique.
+programme:
+  attendus:
+    - "Savoir raconter une histoire."
+    - "Lire un texte à voix haute de manière claire et intelligible, en le mettant en voix de façon expressive (par exemple une page au moins tirée d'une lecture cursive)."
+    - "Réciter un texte mémorisé en utilisant les ressources de la voix, de la respiration, du regard et de la gestuelle."
+    - "S'engager dans un jeu théâtral, par exemple interpréter un personnage dans une scène."
+    - "Recourir aux technologies numériques pour enregistrer la voix, associer des sons, des textes et des images (par exemple une bande-annonce de livre)."
+  horsProgramme: []
+comprendre: |
+  Une voix qui lit ou qui raconte est un outil de compréhension : on ne dit pas de la même façon une phrase
+  joyeuse, une phrase inquiète, une phrase ironique. Pour **lire clairement**, il faut d'abord avoir compris
+  le texte, repérer la ponctuation (elle indique les pauses et les intonations), et prononcer distinctement.
+  Pour **mettre en voix**, on décide de choix d'interprétation : le rythme (plus vite, plus lentement), le
+  volume, la hauteur de la voix, les silences. Pour **réciter de mémoire**, on apprend par morceaux, en
+  retenant le sens et pas seulement les mots, et on s'appuie sur la respiration. Le **regard** et les **gestes**
+  complètent la voix : on regarde l'auditoire, on se tient droit, on évite les gestes parasites. Au **théâtre**, on
+  incarne un personnage : on se demande qui il est, ce qu'il veut, ce qu'il ressent dans la scène.
+  **Raconter** une histoire, enfin, c'est la dire à des auditeurs en gardant leur attention : début, péripéties,
+  fin, avec des mots simples et des variations de voix. Pour l'adulte qui aide : l'écouter lire, puis lui dire
+  ce qu'on a ressenti plutôt que juger.
+methode:
+  etapes:
+    - "Lire le texte en entier pour le comprendre : qui parle, quel sentiment, quel moment de l'histoire ?"
+    - "Marquer le texte au crayon : pauses (à la ponctuation), mots à mettre en valeur, passages où ralentir ou accélérer."
+    - "S'entraîner à voix haute : articuler, respirer à la fin des phrases, tester plusieurs intonations."
+    - "Pour réciter ou jouer : apprendre par petits blocs, en comprenant le sens ; ajouter regard et gestes simples."
+    - "S'enregistrer ou se faire écouter, puis corriger ce qui ne passe pas (débit, volume, expressivité)."
+  redaction: null
+exemples:
+  - enonce: "Lire à voix haute une page d'un roman choisi en lecture cursive devant la classe."
+    solution: "L'élève choisit un passage où il se passe quelque chose (dialogue, moment de tension), le marque, le répète, puis le lit en variant le rythme et en respectant les pauses de la ponctuation."
+    commentaire: "Cette mise en voix est donnée comme exemple de réussite dans les attendus de 3e."
+  - enonce: "Raconter oralement un conte ou une histoire à des camarades, sans texte sous les yeux."
+    solution: "Retenir l'enchaînement : situation de départ, problème, péripéties, dénouement. Garder des mots simples, varier la voix pour les personnages, regarder les auditeurs."
+  - enonce: "Interpréter un personnage dans une scène de théâtre."
+    solution: "Se demander ce que veut le personnage et ce qu'il ressent à ce moment-là ; choisir une voix, une posture et des déplacements qui le montrent ; écouter son partenaire et répondre à ce qu'il dit."
+    commentaire: "Les extraits joués varient d'une classe à l'autre : à confirmer avec le professeur."
+  - enonce: "Réaliser la bande-annonce d'un livre lu."
+    solution: "Choisir quelques phrases fortes, les enregistrer, y associer des images et une musique, sans dévoiler la fin du livre. Le texte parlé doit donner envie de lire."
+    commentaire: "Exemple de réalisation numérique évoqué dans les attendus de 3e ; le choix des outils est libre."
+contreExemples:
+  - enonce: "« Lire bien à voix haute, c'est lire le plus vite possible sans se tromper. »"
+    pourquoiFaux: "Lire vite empêche de faire entendre le sens : les pauses, les silences et les changements de ton servent à se faire comprendre. Une lecture claire est assez lente pour être suivie."
+  - enonce: "« Réciter un texte, c'est le répéter mot à mot sans y penser. »"
+    pourquoiFaux: "Un texte appris sans le comprendre se récite sans expression et s'oublie vite. On retient mieux en retenant le sens, et on dit mieux quand on sait ce que les mots expriment."
+erreursFrequentes:
+  - erreur: "Lire d'une voix monotone, sans tenir compte de la ponctuation."
+    cause: "L'élève se concentre sur le déchiffrage ou la peur de se tromper, pas sur le sens."
+    commentAider: "Lui faire entourer les points, virgules et points d'exclamation, puis lire à nouveau en marquant chaque signe par une pause ou un changement de voix."
+  - erreur: "Réciter les yeux au plafond ou par à-coups, avec des gestes parasites."
+    cause: "Le texte n'est pas assez maîtrisé, donc l'attention est prise par la mémoire."
+    commentAider: "Apprendre par blocs, s'entraîner devant un miroir ou une personne, choisir un ou deux gestes qui ont un sens."
+expliquer:
+  - "Comparer la voix à un instrument de musique : les mêmes notes (les mêmes mots) ne font pas le même effet selon la vitesse, le volume et les silences. On teste deux interprétations d'une phrase."
+  - "Faire dire « Il est parti » avec trois intentions (soulagement, tristesse, colère) et demander à l'élève ce qui change dans la voix."
+  - "Pour apprendre par cœur : lire trois fois, cacher la fin de chaque ligne, dire à voix haute, puis seulement ensuite se mettre debout pour y ajouter les gestes."
+questions:
+  - question: "Qu'est-ce que ce passage doit faire ressentir à l'auditeur ?"
+    reponseAttendue: "Un sentiment précis (peur, humour, tendresse…) justifié par le texte."
+  - question: "Où dois-tu marquer des pauses ? Quels mots mets-tu en valeur ?"
+    reponseAttendue: "Aux signes de ponctuation et avant un mot ou une idée importants ; mots justifiés par le sens."
+  - question: "Comment ta voix, ton regard et tes gestes aident-ils à comprendre le texte ?"
+    reponseAttendue: "Des choix précis : rythme, volume, regard vers l'auditoire, gestes en lien avec le sens."
+  - question: "Si tu joues ce personnage, que veut-il et que ressent-il dans cette scène ?"
+    reponseAttendue: "Une intention et un sentiment tirés du texte (répliques, didascalies)."
+vocabulaire:
+  - terme: "mise en voix"
+    definition: "Lecture à voix haute où l'on choisit rythme, volume et intonation pour faire comprendre et ressentir le texte."
+  - terme: "intonation"
+    definition: "Façon dont la voix monte ou descend pour exprimer un sens ou un sentiment."
+  - terme: "didascalie"
+    definition: "Indication de l'auteur dans une pièce de théâtre (gestes, ton, lieu), qui n'est pas dite par les acteurs."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

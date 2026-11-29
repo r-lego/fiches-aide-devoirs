@@ -1,0 +1,77 @@
+id: francais/voix-passive-4e
+titre: "Construire la voix passive et en comprendre l'effet"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.voix-passive
+prerequis: [francais/types-formes-phrase-4e]
+voirAussi: [francais/phrase-impersonnelle-4e, francais/temps-composes-4e]
+dureeLecture: 4
+enBref: >
+  À la voix passive, ce qui subit l'action devient le sujet : « La souris est mangée par le chat ». On construit le passif avec l'auxiliaire être (au même temps que le verbe actif) et le participe passé, qui s'accorde avec le sujet. Le passif met en valeur l'objet ou efface l'acteur.
+programme:
+  attendus:
+    - "Transformer une phrase active en phrase passive, et inversement, en conservant le temps."
+    - "Accorder correctement le participe passé avec le sujet du passif."
+    - "Analyser l'effet de sens : mise en valeur de ce qui subit l'action, effacement de l'agent."
+  horsProgramme: []
+comprendre: |
+  À la voix **active**, le sujet fait l'action : « Le chat mange la souris. » À la voix **passive**, le sujet subit l'action :
+  « La souris est mangée par le chat. » Le complément d'objet direct (COD) de l'actif devient le sujet du passif, et le sujet de l'actif
+  devient le **complément d'agent** (introduit par « par », parfois « de »).
+  Construction : l'auxiliaire **être**, au **même temps** que le verbe actif, suivi du **participe passé**, qui s'accorde avec le sujet
+  du passif. « Léa a préparé les gâteaux » (passé composé) devient « Les gâteaux **ont été préparés** par Léa » (passé composé du
+  passif : ont été + participe).
+  En général, seuls les verbes qui ont un COD se mettent au passif. Le complément d'agent peut être supprimé : « Un pont sera construit. » Le passif
+  permet ainsi de mettre en valeur ce qui subit l'action ou de ne pas nommer celui qui agit.
+methode:
+  etapes:
+    - "Repérer dans la phrase active le sujet, le verbe (et son temps) et le COD."
+    - "Faire du COD le sujet de la phrase passive."
+    - "Mettre l'auxiliaire être au même temps que le verbe actif, puis le participe passé, accordé avec le nouveau sujet."
+    - "Ajouter, si on veut, l'ancien sujet comme complément d'agent avec « par »."
+exemples:
+  - enonce: "Passer au passif : Le chat mange la souris."
+    solution: "La souris est mangée par le chat."
+    commentaire: "Présent actif, présent passif (« est mangée »)."
+  - enonce: "Passer au passif : Léa a préparé les gâteaux."
+    solution: "Les gâteaux ont été préparés par Léa."
+    commentaire: "Passé composé : « ont été » + participe passé accordé au masculin pluriel."
+  - enonce: "Passer au passif : Les élèves lisaient ce poème."
+    solution: "Ce poème était lu par les élèves."
+    commentaire: "Imparfait : « était » + participe."
+  - enonce: "Passer à l'actif : Un pont sera construit par cette entreprise."
+    solution: "Cette entreprise construira un pont."
+contreExemples:
+  - enonce: "La souris est mangé par le chat. (phrase fausse)"
+    pourquoiFaux: "Le participe passé doit s'accorder avec le sujet « la souris » : « mangée »."
+  - enonce: "Les gâteaux ont préparés par Léa. (phrase fausse)"
+    pourquoiFaux: "Il manque « été » : le passé composé du passif est « ont été préparés »."
+erreursFrequentes:
+  - erreur: "Changer le temps du verbe en passant au passif."
+    cause: "L'élève met toujours « est » devant le participe."
+    commentAider: "Faire repérer le temps du verbe actif, puis écrire l'auxiliaire être au même temps."
+expliquer:
+  - "Dessiner une flèche : à l'actif, elle part du sujet vers le COD ; au passif, on retourne la flèche et le COD passe devant."
+  - "Faire remarquer l'effet : « Un monument a été détruit » ne dit pas qui l'a détruit, ce qui peut être voulu."
+  - "Utiliser le test : le passif contient toujours une forme du verbe être suivie d'un participe passé."
+questions:
+  - question: "Mettre au passif : Le cuisinier prépare le repas."
+    reponseAttendue: "Le repas est préparé par le cuisinier."
+  - question: "Quel auxiliaire sert à former le passif ?"
+    reponseAttendue: "Le verbe être."
+  - question: "Quel est le temps de « seront invités » ?"
+    reponseAttendue: "Le futur (passif) : le verbe actif serait au futur."
+vocabulaire:
+  - terme: "complément d'agent"
+    definition: "Groupe qui indique qui fait l'action dans une phrase passive (introduit par « par » ou « de »)."
+  - terme: "voix"
+    definition: "Façon de présenter l'action : voix active ou voix passive."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « seuls les verbes qui ont un COD » nuancé par « en général » (quelques verbes à COI se mettent au passif)."
+  majLe: 2026-11-29

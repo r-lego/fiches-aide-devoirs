@@ -1,0 +1,86 @@
+id: maths/volumes-boule-assemblages-3e
+titre: "Volume d'une boule et volumes d'assemblages de solides"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.grandeurs-mesures.volume-boule
+  - college-c4-2020.maths.3e.grandeurs-mesures.volume-assemblages-solides
+prerequis: [maths/aire-disque-volume-cylindre-5e, maths/volume-cube-pave-prisme-5e, maths/unites-volume-capacite-5e]
+voirAussi: [maths/grandeurs-composees-conversions-3e]
+dureeLecture: 5
+enBref: >
+  Le volume d'une boule de rayon $R$ est $\frac{4}{3} \times \pi \times R^3$. Pour un assemblage de solides, on calcule le
+  volume de chaque solide (cylindre, demi-boule, boule…) puis on additionne, ou on soustrait pour un volume restant.
+  On garde si possible la valeur exacte avec $\pi$, puis on arrondit.
+programme:
+  attendus:
+    - "Calculer le volume d'une boule."
+    - "Calculer les volumes d'assemblages de solides étudiés au cours du cycle (par exemple un cylindre surmonté d'une demi-boule, ou le volume restant d'une boîte contenant des boules)."
+    - "Exprimer les résultats dans les unités adaptées (cm³, L)."
+  horsProgramme: []
+comprendre: |
+  Pour une boule de rayon $R$ (le rayon est la moitié du diamètre), le volume est $V = \frac{4}{3} \pi R^3$. Pour $R = 3$ cm :
+  $V = \frac{4}{3} \times \pi \times 27 = 36\pi \approx 113{,}1$ cm³. Le résultat en fonction de $\pi$ est la valeur
+  **exacte** ; l'arrondi est une valeur approchée.
+  Les formules des autres solides du cycle servent à composer un assemblage : volume d'un cylindre
+  $\pi R^2 h$, d'un cône $\frac{1}{3} \pi R^2 h$, d'un prisme (aire de la base × hauteur), d'une pyramide $\frac{1}{3}$ aire de la base × hauteur.
+  Pour un assemblage, on découpe mentalement la forme en solides connus, on calcule chaque volume et on additionne. Pour un
+  volume restant (une boîte avec des boules), on soustrait le volume des boules à celui de la boîte.
+  À la fin, on convertit si besoin : 1 L = 1 dm³ = 1 000 cm³.
+methode:
+  etapes:
+    - "Repérer les solides qui composent la forme et relever leurs dimensions (rayon, hauteur ; attention au diamètre)."
+    - "Écrire la formule de chaque solide, puis calculer son volume (valeur exacte avec $\\pi$)."
+    - "Additionner (assemblage) ou soustraire (volume restant)."
+    - "Donner la valeur approchée demandée avec l'unité, et convertir (cm³ en L) si besoin."
+    - "Vérifier l'ordre de grandeur."
+  redaction: "Sur la copie : $V_{\\text{boule}} = \\frac{4}{3} \\times \\pi \\times 3^3 = 36\\pi\\ \\text{cm}^3 \\approx 113{,}1\\ \\text{cm}^3$."
+exemples:
+  - enonce: "Calculer le volume d'une boule de rayon 3 cm (valeur exacte, puis arrondie au dixième)."
+    solution: "$V = \\frac{4}{3} \\times \\pi \\times 3^3 = \\frac{4}{3} \\times 27 \\times \\pi = 36\\pi$ cm³ $\\approx 113{,}1$ cm³."
+    commentaire: null
+  - enonce: "Calculer le volume d'un ballon de diamètre 10 cm. Donner le résultat en litres, arrondi au centième."
+    solution: "Le rayon est 5 cm. $V = \\frac{4}{3} \\times \\pi \\times 5^3 = \\frac{500}{3}\\pi \\approx 523{,}6$ cm³. Or 1 L = 1 000 cm³, donc $V \\approx 0{,}52$ L."
+    commentaire: "Le diamètre est 10 cm : le rayon vaut 5 cm."
+  - enonce: "Un cylindre de rayon 4 cm et de hauteur 10 cm est surmonté d'une demi-boule de même rayon. Calculer le volume total."
+    solution: "Cylindre : $\\pi \\times 4^2 \\times 10 = 160\\pi$. Demi-boule : $\\frac{1}{2} \\times \\frac{4}{3} \\times \\pi \\times 4^3 = \\frac{128}{3}\\pi$. Total : $160\\pi + \\frac{128}{3}\\pi = \\frac{608}{3}\\pi \\approx 636{,}7$ cm³."
+    commentaire: "Le cylindre et la demi-boule ont même rayon : le total est $\\frac{608}{3}\\pi$."
+  - enonce: "Une boîte cylindrique de rayon 4 cm et de hauteur 24 cm contient 3 boules identiques de rayon 4 cm (empilées). Calculer le volume restant."
+    solution: "Boîte : $\\pi \\times 4^2 \\times 24 = 384\\pi$. Une boule : $\\frac{4}{3}\\pi \\times 4^3 = \\frac{256}{3}\\pi$ ; trois boules : $256\\pi$. Volume restant : $384\\pi - 256\\pi = 128\\pi \\approx 402{,}1$ cm³."
+    commentaire: "Les 3 boules de diamètre 8 cm occupent exactement la hauteur $3 \\times 8 = 24$ cm."
+contreExemples:
+  - enonce: "« Le volume d'une boule de diamètre 10 cm est $\\frac{4}{3}\\pi \\times 10^3$. »"
+    pourquoiFaux: "La formule utilise le rayon, non le diamètre. Avec $R = 5$ cm, le volume est $\\frac{4}{3}\\pi \\times 5^3 \\approx 523{,}6$ cm³ ; avec 10 on trouverait huit fois trop."
+  - enonce: "« $V_{\\text{boule}} = \\frac{4}{3}\\pi R^2$ »"
+    pourquoiFaux: "Un volume s'exprime en cm³, il faut donc $R^3$ : pour $R = 3$ cm, $\\frac{4}{3}\\pi \\times 3^2 = 12\\pi$, ce qui ne donne pas des cm³ cohérents."
+erreursFrequentes:
+  - erreur: "Confondre rayon et diamètre."
+    cause: "Dans l'énoncé on donne souvent le diamètre (ballon de 10 cm)."
+    commentAider: "Faire écrire « $R = d \\div 2$ » avant tout calcul."
+  - erreur: "Oublier le facteur $\\frac{1}{2}$ pour une demi-boule, ou additionner au lieu de soustraire pour un volume restant."
+    cause: "L'élève ne relit pas la question."
+    commentAider: "Faire un schéma et se demander : « le résultat doit-il être plus grand ou plus petit que le volume de la boîte ? »"
+expliquer:
+  - "Faire une comparaison d'ordre de grandeur : une boule de rayon $R$ est inscrite dans un cube d'arête $2R$ ; son volume vaut environ la moitié du cube ($\\frac{4\\pi}{3 \\times 8} \\approx 0{,}52$)."
+  - "Pour un assemblage, dessiner la forme et la découper avec des traits en solides connus : on voit ce qu'il faut additionner."
+  - "Pour les conversions, rappeler la boîte d'un litre : un cube de 10 cm de côté, 1 000 cm³."
+questions:
+  - question: "Quel est le volume d'une boule de rayon 6 cm (valeur exacte) ?"
+    reponseAttendue: "$\\frac{4}{3}\\pi \\times 216 = 288\\pi$ cm³."
+  - question: "Un ballon a un diamètre de 20 cm. Quel est son rayon ?"
+    reponseAttendue: "10 cm."
+  - question: "Combien de litres représentent 2 000 cm³ ?"
+    reponseAttendue: "2 L."
+vocabulaire:
+  - terme: "boule"
+    definition: "Solide formé de tous les points situés à une distance au plus $R$ d'un point appelé centre."
+  - terme: "valeur exacte"
+    definition: "Résultat laissé avec $\\pi$, par exemple $36\\pi$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

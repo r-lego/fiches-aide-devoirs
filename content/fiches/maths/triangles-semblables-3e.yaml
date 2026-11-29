@@ -1,0 +1,85 @@
+id: maths/triangles-semblables-3e
+titre: "Triangles semblables"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.espace-geometrie.triangles-semblables
+prerequis: [maths/somme-angles-triangle-5e, maths/proportionnalite-geometrie-3e]
+voirAussi: [maths/thales-3e, maths/homothetie-3e]
+dureeLecture: 4
+enBref: >
+  Deux triangles sont semblables quand ils ont la même forme, l'un étant un agrandissement ou une
+  réduction de l'autre. Cela se traduit de deux façons équivalentes : leurs angles sont égaux deux à
+  deux, et les longueurs de leurs côtés correspondants sont proportionnelles.
+programme:
+  attendus:
+    - "Savoir que deux triangles semblables ont leurs angles égaux deux à deux, et leurs côtés correspondants proportionnels."
+    - "Reconnaître des triangles semblables à partir des angles (deux angles égaux suffisent) ou des longueurs."
+    - "Utiliser des triangles semblables pour calculer des longueurs."
+  horsProgramme: []
+comprendre: |
+  Deux triangles sont **semblables** s'ils ont la même forme sans avoir forcément la même taille. Le programme demande une définition et une
+  propriété caractéristique ; selon les manuels, on prend comme définition « les angles sont égaux deux à deux » ou « les côtés sont proportionnels »,
+  l'autre énoncé étant alors la propriété (à confirmer avec le cahier de l'élève). Les deux sont vrais pour des triangles semblables.
+  - **Angles :** les trois angles de l'un sont égaux aux trois angles de l'autre. Comme la somme des angles d'un triangle vaut 180°, **deux angles égaux suffisent** : le troisième l'est aussi.
+  - **Côtés :** les longueurs des côtés se correspondent par un même coefficient $k$ (le rapport de similitude, ici un agrandissement ou une réduction).
+  Les côtés **correspondants** sont ceux qui sont opposés aux angles égaux. Dans le nom d'un triangle semblable, on écrit les sommets
+  dans l'ordre : « $ABC$ et $DEF$ semblables » veut dire $A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$.
+  Pour tester avec les longueurs, on range les côtés de chaque triangle du plus petit au plus grand et on compare les trois rapports : ils doivent être égaux.
+  Les triangles semblables permettent de calculer des longueurs sans mesurer : on trouve $k$, puis on multiplie.
+methode:
+  etapes:
+    - "Repérer les angles égaux (codage, parallèles, somme à 180°) ou les côtés proportionnels."
+    - "Pour les angles : montrer que deux angles de l'un sont égaux à deux angles de l'autre, puis conclure que les triangles sont semblables."
+    - "Pour les côtés : ranger les côtés par taille et calculer les trois rapports ; s'ils sont égaux, les triangles sont semblables."
+    - "Identifier les côtés correspondants (opposés aux angles égaux) et écrire les rapports égaux."
+    - "Calculer la longueur cherchée avec $k$ ou un produit en croix, puis conclure avec l'unité."
+  redaction: "« Les triangles $ABC$ et $DEF$ ont deux angles égaux deux à deux, donc ils sont semblables. Leurs côtés sont proportionnels : $\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC}$. »"
+exemples:
+  - enonce: "Un triangle a pour côtés 3 cm, 4 cm et 5 cm, un autre 6 cm, 8 cm et 10 cm. Sont-ils semblables ?"
+    solution: "$\\frac{6}{3} = 2$, $\\frac{8}{4} = 2$, $\\frac{10}{5} = 2$ : les trois rapports sont égaux, donc les triangles sont semblables, avec $k = 2$."
+  - enonce: "Un triangle $ABC$ a des angles de 50° en $A$ et 60° en $B$. Un triangle $DEF$ a des angles de 50° en $D$ et 70° en $F$. Sont-ils semblables ?"
+    solution: "Dans $ABC$, $\\widehat{C} = 180° - 50° - 60° = 70°$. Dans $DEF$, $\\widehat{E} = 180° - 50° - 70° = 60°$. Les angles sont égaux deux à deux ($50°$, $60°$, $70°$) : les triangles sont semblables."
+    commentaire: "Il suffisait de remarquer deux angles égaux (50° et 70°, puis 60° par la somme)."
+  - enonce: "Les triangles $ABC$ et $DEF$ sont semblables, avec $AB = 6$, $BC = 9$, $AC = 12$ et $DE = 4$. Calculer $EF$ et $DF$."
+    solution: "$k = \\frac{DE}{AB} = \\frac{4}{6} = \\frac{2}{3}$. $EF = 9 \\times \\frac{2}{3} = 6$ et $DF = 12 \\times \\frac{2}{3} = 8$."
+  - enonce: "Un triangle de côtés 3, 4, 6 et un triangle de côtés 6, 8, 10 sont-ils semblables ?"
+    solution: "Rapports (côtés rangés) : $\\frac{6}{3} = 2$, $\\frac{8}{4} = 2$, mais $\\frac{10}{6} \\approx 1{,}67$. Les rapports ne sont pas tous égaux : les triangles ne sont pas semblables."
+contreExemples:
+  - enonce: "« Deux triangles qui ont un angle égal sont semblables. »"
+    pourquoiFaux: "Un seul angle égal ne suffit pas : un triangle 50°-60°-70° et un triangle 50°-50°-80° ont un angle de 50° en commun mais n'ont pas la même forme. Il faut deux angles égaux."
+  - enonce: "« Le triangle de côtés 3, 4, 5 et celui de côtés 5, 6, 7 sont semblables : on a ajouté 2 à chaque côté. »"
+    pourquoiFaux: "Ajouter la même longueur ne conserve pas la forme : $\\frac{5}{3} \\approx 1{,}67$, $\\frac{6}{4} = 1{,}5$ et $\\frac{7}{5} = 1{,}4$ ne sont pas égaux. Il faut multiplier tous les côtés par le même nombre."
+erreursFrequentes:
+  - erreur: "Comparer des côtés non correspondants (le plus petit avec le plus grand)."
+    cause: "L'élève prend les côtés dans l'ordre où ils sont écrits."
+    commentAider: "Ranger les côtés de chaque triangle du plus petit au plus grand avant de calculer les rapports."
+  - erreur: "Croire que deux triangles de même aire ou de même périmètre sont semblables."
+    cause: "Confusion entre « même taille » et « même forme »."
+    commentAider: "Dessiner deux triangles de même périmètre mais de formes différentes (l'un équilatéral, l'autre très allongé)."
+expliquer:
+  - "Utiliser la photocopieuse : une copie agrandie ou réduite d'un triangle donne un triangle semblable. Les angles restent inchangés, les côtés sont tous multipliés par le même nombre."
+  - "Comparer avec les ombres : un bâton et un arbre au même moment de la journée forment des triangles semblables ; on mesure l'ombre de chacun pour calculer la hauteur de l'arbre."
+  - "Pour retenir : « même forme » = « mêmes angles » = « côtés proportionnels »."
+questions:
+  - question: "Deux triangles ont des angles de 40° et 60° dans chacun. Sont-ils semblables ?"
+    reponseAttendue: "Oui : deux angles égaux suffisent, le troisième vaut 80° dans les deux."
+  - question: "Les triangles de côtés 2, 3, 4 et 6, 9, 12 sont-ils semblables ?"
+    reponseAttendue: "Oui : les rapports valent tous 3."
+  - question: "Si deux triangles sont semblables avec $k = 2$, que devient un angle de 30° ?"
+    reponseAttendue: "Il reste 30° : les angles ne changent pas."
+  - question: "Pourquoi range-t-on les côtés avant de calculer les rapports ?"
+    reponseAttendue: "Pour comparer des côtés correspondants : le plus petit avec le plus petit, etc."
+vocabulaire:
+  - terme: "triangles semblables"
+    definition: "Triangles de même forme : angles égaux deux à deux et côtés correspondants proportionnels."
+  - terme: "côtés correspondants"
+    definition: "Côtés opposés à des angles égaux dans deux triangles semblables."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

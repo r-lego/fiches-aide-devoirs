@@ -1,0 +1,73 @@
+id: francais/ponctuation-3e
+titre: "Le rôle syntaxique de tous les signes de ponctuation"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.ponctuation
+prerequis: [francais/ponctuation-constituants-phrase-5e]
+voirAussi: [francais/paroles-rapportees-3e, francais/marques-organisation-texte-3e]
+dureeLecture: 5
+enBref: >
+  La ponctuation organise la phrase : elle sépare, relie, encadre. La virgule isole ou encadre un complément détaché, une apposition, une incise ; le point-virgule relie
+  deux propositions proches ; les deux-points annoncent une explication ou des paroles ; tirets, parenthèses et guillemets encadrent.
+programme:
+  attendus:
+    - "Analyser le rôle syntaxique des signes de ponctuation (point, virgule, point-virgule, deux-points, tirets, parenthèses, guillemets, points de suspension, etc.)."
+    - "Utiliser ces signes à bon escient dans ses écrits."
+    - "Observer l'effet d'un changement de ponctuation sur le sens."
+  horsProgramme: []
+comprendre: |
+  La ponctuation n'est pas décorative : elle indique la structure de la phrase.
+  - La **virgule** sépare des éléments d'une énumération, isole un complément détaché ou une apposition (« Léa, fatiguée, s'est endormie »), encadre une incise. Elle ne sépare jamais le sujet de son verbe.
+  - Le **point-virgule** relie deux propositions indépendantes proches par le sens : « Il pleuvait ; nous sommes restés à la maison. »
+  - Les **deux-points** annoncent une explication, une énumération ou des paroles rapportées.
+  - Les **tirets** marquent le changement de locuteur dans un dialogue ou encadrent une incise ; les **parenthèses** isolent une précision ; les **guillemets** encadrent des paroles ou une citation.
+  - Les **points de suspension** marquent une phrase inachevée ou une hésitation.
+  La virgule peut changer le sens : « Les élèves, qui sont partis, ont réussi » (tous sont partis) et « Les élèves qui sont partis ont réussi » (seulement certains).
+methode:
+  etapes:
+    - "Repérer le sujet, le verbe et les compléments pour ne pas mettre de virgule au mauvais endroit."
+    - "Repérer les éléments déplaçables ou supprimables (compléments détachés, apposition, incise) : ils sont séparés ou encadrés par des virgules."
+    - "Repérer les propositions : point-virgule entre deux indépendantes proches, deux-points pour expliquer ou annoncer."
+    - "Relire à voix haute pour vérifier que les pauses correspondent à la structure."
+  redaction: "À l'oral : « Les virgules encadrent « fatiguée » : c'est une apposition détachée, qu'on pourrait supprimer. »"
+exemples:
+  - enonce: "Ponctuer : « Hier soir nous avons mangé des pâtes du riz et des légumes »."
+    solution: "« Hier soir, nous avons mangé des pâtes, du riz et des légumes. »"
+    commentaire: "Une virgule après le complément détaché « hier soir » et pour séparer les éléments de l'énumération."
+  - enonce: "Ponctuer : « Il pleuvait nous sommes restés à la maison »."
+    solution: "« Il pleuvait ; nous sommes restés à la maison. » (ou : « Il pleuvait : nous sommes restés à la maison. »)"
+    commentaire: "Point-virgule entre deux propositions proches, ou deux-points si la seconde est la conséquence."
+  - enonce: "Comparer : « Les élèves, qui sont partis, ont réussi » et « Les élèves qui sont partis ont réussi »."
+    solution: "Avec virgules : tous les élèves sont partis (la relative ajoute une précision). Sans virgule : seuls les élèves partis ont réussi (la relative identifie lesquels)."
+contreExemples:
+  - enonce: "(Phrase fausse) « Mon frère, est arrivé. »"
+    pourquoiFaux: "Une virgule ne sépare pas le sujet de son verbe : « Mon frère est arrivé. »"
+erreursFrequentes:
+  - erreur: "Mettre une virgule à chaque pause de la voix."
+    cause: "L'élève ponctue à l'oreille et non selon la structure."
+    commentAider: "Faire repérer sujet, verbe, compléments et demander si le groupe est déplaçable ; la virgule sert à marquer ces éléments détachés."
+  - erreur: "Employer les deux-points sans annonce."
+    cause: "L'élève ne distingue pas les deux-points du point-virgule."
+    commentAider: "Les deux-points annoncent (explication, énumération, paroles) ; le point-virgule relie deux idées proches."
+expliquer:
+  - "Comparer la ponctuation aux panneaux de signalisation : le point est un stop, la virgule un ralentissement, le point-virgule un feu orange, les deux-points une flèche « ce qui suit explique »."
+  - "Faire lire une même phrase sans ponctuation puis avec : l'élève constate que la ponctuation évite les ambiguïtés."
+questions:
+  - question: "Pourquoi n'écrit-on pas de virgule entre le sujet et le verbe ?"
+    reponseAttendue: "Parce que sujet et verbe forment le noyau de la phrase : on ne les sépare pas."
+  - question: "Quel signe relie deux propositions indépendantes proches par le sens ?"
+    reponseAttendue: "Le point-virgule."
+  - question: "Quels signes encadrent des paroles rapportées ?"
+    reponseAttendue: "Les guillemets (ou le tiret dans un dialogue), après des deux-points."
+vocabulaire:
+  - terme: "incise"
+    definition: "Courte proposition insérée dans une phrase, entre virgules ou tirets (« dit-il »)."
+  - terme: "apposition"
+    definition: "Mot ou groupe détaché, séparé par des virgules, qui précise un nom."
+pourAllerPlusLoin: |
+  Le choix de la ponctuation dépend aussi de la visée de l'écrit (suspense, humour, précision). On peut réécrire un texte en changeant la ponctuation pour en voir l'effet.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

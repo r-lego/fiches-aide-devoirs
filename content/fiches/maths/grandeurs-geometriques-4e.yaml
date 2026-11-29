@@ -1,0 +1,80 @@
+id: maths/grandeurs-geometriques-4e
+titre: "Déterminer des longueurs, des angles et des aires avec les configurations du cours"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.espace-geometrie.grandeurs-geometriques
+prerequis: [maths/pythagore, maths/thales-4e, maths/somme-angles-triangle-5e, maths/aire-triangle-5e]
+voirAussi: [maths/cosinus-4e, maths/translation-4e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Pour trouver une longueur, un angle ou une aire dans une figure, on repère une configuration connue (triangle rectangle,
+  triangles emboîtés, triangle isocèle, translation…), puis on applique la propriété correspondante. Souvent, il faut enchaîner
+  deux étapes.
+programme:
+  attendus:
+    - "Mobiliser les connaissances sur les figures, les configurations (Pythagore, Thalès, cosinus) et la translation pour déterminer des longueurs, des angles, des aires."
+    - "Enchaîner plusieurs propriétés dans un raisonnement rédigé."
+  horsProgramme: []
+comprendre: |
+  Dans un problème de géométrie, on cherche une grandeur (longueur, angle, aire) dans une figure où certaines mesures sont
+  données. L'essentiel est de **reconnaître une configuration** : un triangle rectangle (Pythagore, cosinus), deux triangles
+  emboîtés avec des droites parallèles (Thalès), un triangle isocèle (deux angles égaux), la somme des angles d'un triangle
+  (180 degrés), une figure obtenue par translation (les longueurs, angles et aires sont conservés), un triangle et sa
+  hauteur (aire = base × hauteur ÷ 2).
+  Un problème demande souvent plusieurs étapes : on calcule d'abord une longueur intermédiaire, puis on s'en sert pour
+  l'aire ou pour un angle. Il faut justifier chaque étape en citant la propriété et en vérifiant ses conditions.
+  Un schéma à main levée codé (longueurs, angles, angles droits, parallèles) aide à repérer les configurations.
+methode:
+  etapes:
+    - "Faire un schéma à main levée et le coder avec toutes les données de l'énoncé."
+    - "Repérer les configurations connues et choisir celle qui permet de calculer une grandeur."
+    - "Calculer une première grandeur en citant la propriété et en vérifiant ses conditions."
+    - "S'en servir pour l'étape suivante, jusqu'à la grandeur demandée."
+    - "Conclure par une phrase avec l'unité et vérifier la cohérence (une longueur positive, un angle plausible)."
+  redaction: "Chaque étape s'écrit : « Dans le triangle …, d'après (propriété), on a … donc … »."
+exemples:
+  - enonce: "ABC est un triangle isocèle en A et $\\widehat{BAC} = 40°$. Calculer $\\widehat{ABC}$."
+    solution: "La somme des angles d'un triangle vaut 180°, donc $\\widehat{ABC} + \\widehat{ACB} = 180 - 40 = 140°$. Le triangle est isocèle en A, donc $\\widehat{ABC} = \\widehat{ACB}$ : chacun vaut $140 \\div 2 = 70°$."
+  - enonce: "ABC est rectangle en A avec AB = 6 cm et AC = 8 cm. Calculer BC, puis la longueur de la hauteur issue de A."
+    solution: "D'après le théorème de Pythagore, $BC^2 = 6^2 + 8^2 = 100$, donc $BC = 10$ cm. L'aire du triangle vaut $\\frac{6 \\times 8}{2} = 24$ cm². Avec la base [BC] et la hauteur AH : $\\frac{10 \\times AH}{2} = 24$, donc $AH = 4{,}8$ cm."
+    commentaire: "On calcule l'aire de deux façons pour trouver la hauteur."
+  - enonce: "Dans ABC, M est sur [AB], N est sur [AC], (MN) // (BC), AM = 3, AB = 9, AC = 6 et BC = 12 (en cm). Calculer MN, AN et le périmètre de AMN."
+    solution: "D'après le théorème de Thalès, $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC} = \\frac{3}{9} = \\frac{1}{3}$. Donc $AN = 6 \\div 3 = 2$ cm et $MN = 12 \\div 3 = 4$ cm. Périmètre de AMN : $3 + 2 + 4 = 9$ cm."
+    commentaire: "Le triangle AMN est une réduction de rapport $\\frac{1}{3}$ de ABC : son aire est $\\frac{1}{9}$ de celle de ABC."
+contreExemples:
+  - enonce: "Dans un triangle ABC rectangle en A, $BC^2 = AB^2 - AC^2$."
+    pourquoiFaux: "On ajoute les carrés des côtés de l'angle droit : $BC^2 = AB^2 + AC^2$ (BC est l'hypoténuse)."
+  - enonce: "Dans un triangle isocèle en A avec $\\widehat{A} = 40°$, les angles à la base valent 40° chacun."
+    pourquoiFaux: "Avec l'angle au sommet, la somme ferait $40 + 40 + 40 = 120°$ et non 180°. Les angles à la base valent $(180 - 40) \\div 2 = 70°$."
+erreursFrequentes:
+  - erreur: "Appliquer une propriété sans vérifier ses conditions (Thalès sans parallèles, Pythagore sans angle droit)."
+    cause: "L'élève cherche la formule qui contient les bons nombres."
+    commentAider: "Faire écrire la condition avant le calcul, et la repérer sur le schéma codé."
+  - erreur: "S'arrêter à une grandeur intermédiaire."
+    cause: "L'élève oublie la question posée."
+    commentAider: "Souligner la grandeur demandée dans l'énoncé, puis la relire avant de conclure."
+expliquer:
+  - "Faire colorier sur le schéma chaque configuration reconnue, avec une couleur par propriété."
+  - "Demander d'abord « De quoi dispose-t-on ? » puis « Que peut-on calculer avec ça ? » avant de chercher la réponse finale."
+  - "Faire rédiger à voix haute chaque étape, en citant la propriété, avant d'écrire sur la copie."
+questions:
+  - question: "Quelle est la somme des angles d'un triangle ?"
+    reponseAttendue: "180°."
+  - question: "Quelle propriété choisir dans un triangle rectangle dont on connaît deux côtés et dont on cherche le troisième ?"
+    reponseAttendue: "Le théorème de Pythagore."
+  - question: "Que conserve une translation ?"
+    reponseAttendue: "Longueurs, angles, aires et parallélisme."
+  - question: "ABC est rectangle en A avec AB = 3 cm et BC = 5 cm. Comment calculer l'angle $\\widehat{ABC}$ ?"
+    reponseAttendue: "$\\cos(\\widehat{ABC}) = \\frac{AB}{BC} = \\frac{3}{5} = 0{,}6$, donc $\\widehat{ABC} \\approx 53{,}1°$."
+  - question: "Pourquoi faut-il vérifier les conditions d'une propriété ?"
+    reponseAttendue: "Parce que la conclusion n'est valable que si les hypothèses du théorème sont réunies."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Contre-exemple isocèle : justification illogique reformulée (40 + 40 + 40 = 120 et non 180)."
+      - "Ajout d'une question utilisant le cosinus, cité dans l'attendu mais absent du cœur."
+  majLe: 2026-11-29

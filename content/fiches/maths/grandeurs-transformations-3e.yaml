@@ -1,0 +1,82 @@
+id: maths/grandeurs-transformations-3e
+titre: "Calculer des grandeurs géométriques avec les transformations"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.grandeurs-mesures.grandeurs-geometriques-transformations
+prerequis: [maths/symetrie-axiale-automatismes-5e, maths/symetrie-centrale-demi-tour-5e, maths/agrandissement-reduction-4e]
+voirAussi: [maths/proportionnalite-configurations-3e]
+dureeLecture: 5
+enBref: >
+  Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires et les volumes. Une
+  homothétie de rapport $k$ multiplie les longueurs par $|k|$, les aires par $k^2$ et les volumes par $k^3$, et conserve les angles.
+programme:
+  attendus:
+    - "Déterminer des longueurs, des aires, des mesures d'angles et des volumes en utilisant les propriétés de conservation des symétries (axiale et centrale), de la translation et de la rotation."
+    - "Dans une homothétie de rapport $k$ ($k$ non nul), calculer des longueurs, des aires et des volumes."
+  horsProgramme: []
+comprendre: |
+  Une symétrie (axiale ou centrale), une translation et une rotation déplacent une figure sans la déformer : l'image est
+  « superposable » à la figure de départ. On dit qu'elles **conservent** les longueurs, les angles, les aires et les volumes.
+  Si le triangle ABC a une aire de 12 cm² et si $A'B'C'$ est son image par une rotation, alors $A'B'C'$ a aussi une aire de 12 cm².
+  Une **homothétie** de centre O et de rapport $k$ agrandit ou réduit la figure. Les angles sont conservés, les longueurs sont
+  multipliées par $|k|$ (la valeur sans le signe), les aires par $k^2$ et les volumes par $k^3$. Si $k$ est négatif, l'image est de
+  l'autre côté du centre, mais les longueurs sont multipliées par $|k|$ (une longueur n'est jamais négative). Si $k = 3$ et que
+  la figure a pour aire 8 cm², l'image a pour aire $3^2 \times 8 = 72$ cm².
+methode:
+  etapes:
+    - "Identifier la transformation (symétrie, translation, rotation, homothétie) et, pour l'homothétie, son rapport $k$."
+    - "Pour symétries, translation, rotation : recopier directement la longueur, l'angle, l'aire ou le volume."
+    - "Pour une homothétie : longueur $\\times |k|$, aire $\\times k^2$, volume $\\times k^3$."
+    - "Calculer et conclure avec l'unité."
+    - "Vérifier : $|k| > 1$ agrandit, $|k| < 1$ réduit."
+  redaction: "Sur la copie : « L'homothétie de rapport 3 multiplie les aires par $3^2 = 9$ : $\\mathcal{A}' = 9 \\times 8 = 72$ cm². »"
+exemples:
+  - enonce: "Le triangle ABC a pour aire 12 cm², $AB = 5$ cm et $\\widehat{BAC} = 40°$. Son image $A'B'C'$ par une rotation de centre O a quelles caractéristiques ?"
+    solution: "Une rotation conserve longueurs, angles et aires : $A'B' = 5$ cm, $\\widehat{B'A'C'} = 40°$ et l'aire de $A'B'C'$ est 12 cm²."
+    commentaire: "Même chose pour une symétrie ou une translation."
+  - enonce: "Une figure d'aire 8 cm² est transformée par une homothétie de rapport 3. Quelle est l'aire de l'image ? Et si un segment de la figure mesure 2 cm ?"
+    solution: "Aire : $3^2 \\times 8 = 72$ cm². Le segment image mesure $3 \\times 2 = 6$ cm."
+    commentaire: null
+  - enonce: "Une figure d'aire 40 cm² est transformée par une homothétie de rapport $-0{,}5$. Quelle est l'aire de l'image ?"
+    solution: "Les aires sont multipliées par $(-0{,}5)^2 = 0{,}25$ : $0{,}25 \\times 40 = 10$ cm²."
+    commentaire: "Les longueurs sont multipliées par $|-0{,}5| = 0{,}5$."
+  - enonce: "Un solide de volume 15 cm³ est transformé par une homothétie de rapport 2. Quel est le volume de l'image ?"
+    solution: "Les volumes sont multipliés par $2^3 = 8$ : $8 \\times 15 = 120$ cm³."
+    commentaire: null
+contreExemples:
+  - enonce: "« Une homothétie de rapport 3 multiplie les aires par 3 : $8 \\times 3 = 24$ cm². »"
+    pourquoiFaux: "Les deux dimensions sont multipliées par 3, donc l'aire par $3 \\times 3 = 9$ : $72$ cm². Sur un rectangle 2 × 4 (aire 8), l'image mesure 6 × 12, d'aire 72."
+  - enonce: "« Avec $k = -0{,}5$, les longueurs sont multipliées par $-0{,}5$ donc deviennent négatives. »"
+    pourquoiFaux: "Une longueur est toujours positive : elle est multipliée par $|k| = 0{,}5$. Le signe de $k$ indique seulement de quel côté du centre se trouve l'image."
+erreursFrequentes:
+  - erreur: "Multiplier l'aire par $k$ (ou le volume par $k$ ou $k^2$)."
+    cause: "L'élève applique le rapport des longueurs à toutes les grandeurs."
+    commentAider: "Faire un exemple avec un carré de côté 1 cm agrandi de rapport 2 : côté 2 cm, aire 4 cm² ; avec un cube : volume 8 cm³."
+  - erreur: "Penser que les angles changent dans un agrandissement."
+    cause: "La figure paraît plus grande donc « plus ouverte »."
+    commentAider: "Faire mesurer un angle sur une figure et son agrandissement, ou superposer les deux angles."
+expliquer:
+  - "Photocopier une figure à 200 % : les longueurs sont doublées mais la feuille (l'aire) devient quatre fois plus grande."
+  - "Avec des petits cubes, construire un cube de côté 2 à partir de cubes de côté 1 : il en faut 8 ($2^3$) ; l'aire d'une face est de 4 carreaux ($2^2$)."
+  - "Pour les déplacements, découper une figure dans du papier, la déplacer, la retourner ou la faire tourner : elle recouvre toujours la même surface."
+questions:
+  - question: "Une homothétie de rapport 4 : par combien les longueurs, les aires, les volumes sont-ils multipliés ?"
+    reponseAttendue: "Longueurs × 4, aires × 16, volumes × 64."
+  - question: "Une figure a pour aire 50 cm². Son image par une symétrie centrale a quelle aire ?"
+    reponseAttendue: "50 cm² : la symétrie conserve les aires."
+  - question: "Rapport $\\frac{1}{3}$ : par combien les aires sont-elles multipliées ?"
+    reponseAttendue: "Par $\\frac{1}{9}$."
+vocabulaire:
+  - terme: "homothétie"
+    definition: "Transformation de centre O et de rapport $k$ qui agrandit ou réduit une figure."
+  - terme: "conservation"
+    definition: "Une transformation conserve une grandeur quand l'image a la même valeur que la figure de départ."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

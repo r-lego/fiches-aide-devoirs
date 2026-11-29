@@ -1,0 +1,75 @@
+id: francais/pronoms-4e
+titre: "Les pronoms : personnels, possessifs, démonstratifs, indéfinis, interrogatifs, relatifs, adverbiaux"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.pronoms
+prerequis: [francais/determinants-pronoms-5e, francais/pronoms-personnels-6e]
+voirAussi: [francais/propositions-subordonnees-4e, francais/conjonctions-prepositions-4e]
+dureeLecture: 4
+enBref: >
+  Un pronom remplace ou représente un nom ou un groupe nominal. En 4e, on identifie en particulier les pronoms possessifs (le mien) et démonstratifs (celui-ci), et on distingue les pronoms personnels sujets des pronoms personnels objets. On connaît aussi les pronoms indéfinis, interrogatifs, relatifs et adverbiaux.
+programme:
+  attendus:
+    - "Identifier les pronoms personnels (sujets et objets), possessifs et démonstratifs."
+    - "Reconnaître les pronoms indéfinis, interrogatifs, relatifs et adverbiaux."
+    - "Distinguer un pronom d'un déterminant."
+  horsProgramme: []
+comprendre: |
+  Un **pronom** remplace un nom (ou un groupe nominal) ou l'évoque, sans qu'on le répète. On le distingue du déterminant, qui accompagne
+  un nom : « **mon** vélo » (déterminant possessif) mais « le **mien** » (pronom possessif).
+  Les principales sortes de pronoms, avec des exemples :
+  - **personnel** : sujet (je, tu, il, elle, on, nous, vous, ils, elles) ou objet (par exemple me, te, le, la, les, lui, leur) ;
+  - **possessif** : le mien, le tien, le sien, le nôtre, le vôtre, le leur (et leurs formes au féminin et au pluriel) ;
+  - **démonstratif** : par exemple celui, celle, ceux, celles, celui-ci, ceci, cela ;
+  - **indéfini** : par exemple on, chacun, quelqu'un, personne, rien, certains ;
+  - **interrogatif** : par exemple qui, que, quoi, lequel ;
+  - **relatif** : par exemple qui, que, dont, où, lequel ;
+  - **adverbial** : en, y.
+  Pour reconnaître un pronom, on cherche ce qu'il remplace ou représente (« Ce vélo est **le mien** » : le mien = mon vélo).
+methode:
+  etapes:
+    - "Repérer le mot à étudier et vérifier qu'il n'accompagne pas un nom (sinon, c'est un déterminant)."
+    - "Chercher ce qu'il remplace ou représente."
+    - "Le classer : personnel, possessif, démonstratif, indéfini, interrogatif, relatif ou adverbial."
+    - "Pour le personnel, dire s'il est sujet ou objet."
+exemples:
+  - enonce: "Quelle sorte de pronom ? Ce vélo est **le mien**."
+    solution: "Pronom possessif (il représente « mon vélo »)."
+  - enonce: "Quelle sorte de pronom ? Je préfère **celle-ci**."
+    solution: "Pronom démonstratif."
+  - enonce: "Quelle sorte de pronom ? **Qui** a appelé ? **Chacun** a son avis."
+    solution: "« Qui » : pronom interrogatif ; « chacun » : pronom indéfini."
+  - enonce: "Quelle sorte de pronom ? Le livre **que** je lis est passionnant. J'**en** veux deux."
+    solution: "« Que » : pronom relatif (il représente « le livre ») ; « en » : pronom adverbial."
+contreExemples:
+  - enonce: "Dans « mon vélo », « mon » est un pronom possessif. (affirmation fausse)"
+    pourquoiFaux: "« Mon » accompagne le nom « vélo » : c'est un déterminant possessif. Le pronom, lui, remplace le nom : « le mien »."
+erreursFrequentes:
+  - erreur: "Confondre pronom et déterminant."
+    cause: "Les mêmes formes se ressemblent (« leur » peut être déterminant ou pronom)."
+    commentAider: "Demander : « Y a-t-il un nom juste après ? » Si oui, c'est un déterminant ; sinon, c'est un pronom."
+expliquer:
+  - "Faire de la chasse au « mot remplaçant » : on barre un nom, on écrit à la place le pronom, et on voit ce qu'il fait gagner (éviter une répétition)."
+  - "Dresser un tableau des sept sortes de pronoms avec une phrase d'exemple par case, en couleurs."
+  - "Comparer avec un acteur qui remplace un autre : le pronom prend la place du nom mais joue le même rôle dans la phrase."
+questions:
+  - question: "Quel est le pronom possessif qui reprend « notre maison » ?"
+    reponseAttendue: "« La nôtre »."
+  - question: "Quel pronom est démonstratif : « celui-ci » ou « chacun » ?"
+    reponseAttendue: "« Celui-ci »."
+  - question: "Dans « Il lui donne le livre », quel pronom est objet ?"
+    reponseAttendue: "« Lui »."
+vocabulaire:
+  - terme: "pronom"
+    definition: "Mot qui remplace un nom ou un groupe nominal ou qui l'évoque."
+  - terme: "antécédent"
+    definition: "Nom ou groupe nominal que reprend un pronom (notamment un pronom relatif)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, accords et analyses vérifiés ; aucune anomalie."
+  majLe: 2026-11-29

@@ -1,0 +1,84 @@
+id: maths/modeliser-phenomene-continu-3e
+titre: "Modéliser un phénomène continu par une fonction"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.modeliser-phenomene-continu
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/fonction-modes-representation-3e, maths/fonction-image-antecedent-3e]
+voirAussi: [maths/fonction-lineaire-3e, maths/fonction-affine-representation-3e]
+dureeLecture: 5
+enBref: >
+  Modéliser, c'est traduire une situation en fonction : on choisit la variable x (une longueur, une durée…),
+  on exprime la grandeur étudiée en fonction de x, puis on utilise tableau, graphique ou équation pour répondre.
+  « Continu » veut dire que x peut prendre toutes les valeurs d'un intervalle.
+programme:
+  attendus:
+    - "Modéliser un phénomène continu (géométrie, déplacement, tarif…) par une fonction."
+    - "Résoudre un problème modélisé par une fonction en utilisant un ou plusieurs modes de représentation (expression, tableau, graphique, équation)."
+    - "Préciser les valeurs possibles de la variable dans le contexte."
+  horsProgramme: []
+comprendre: |
+  Un phénomène est **continu** quand la grandeur qui varie peut prendre toutes les valeurs d'un intervalle : une longueur, une durée,
+  une distance. On peut alors le représenter par une fonction.
+  Modéliser consiste à traduire la situation en mathématiques. Exemple : un rectangle a un périmètre de 30 cm et un côté de
+  longueur $x$. L'autre côté vaut $15 - x$ (le demi-périmètre est 15). L'aire est donc donnée par la fonction $A(x) = x(15 - x)$.
+  Trois questions guident la démarche : quelle est la variable $x$ (et ses valeurs possibles) ? Quelle grandeur cherche-t-on à exprimer
+  en fonction de $x$ ? Quelle est l'expression ? Ici, $x$ est une longueur, donc $0 < x < 15$.
+  Une fois la fonction écrite, on peut calculer des images (valeur de l'aire pour $x = 5$), dresser un tableau, tracer une courbe et
+  résoudre une équation pour répondre à une question comme « pour quelle valeur de $x$ obtient-on telle aire ? ».
+  Le modèle a des limites : il ne vaut que dans le domaine où la situation a un sens.
+methode:
+  etapes:
+    - "Lire l'énoncé, repérer la grandeur qui varie : elle devient la variable $x$ ; préciser son unité et ses valeurs possibles."
+    - "Exprimer la grandeur à étudier en fonction de $x$ (schéma ou formule géométrique), et écrire $f(x) = \\dots$."
+    - "Utiliser un mode de représentation adapté : calculer des images, faire un tableau, tracer la courbe."
+    - "Pour une question « quelle valeur de $x$ donne… ? » : écrire et résoudre l'équation $f(x) = \\dots$, en vérifiant que la solution est compatible avec le contexte."
+    - "Conclure par une phrase avec l'unité."
+  redaction: null
+exemples:
+  - enonce: "Un rectangle a un périmètre de 30 cm et un côté de longueur $x$ (en cm). Exprimer son aire $A(x)$ puis calculer $A(5)$."
+    solution: "L'autre côté mesure $15 - x$, donc $A(x) = x(15 - x)$. $A(5) = 5 \\times 10 = 50$ cm²."
+    commentaire: "La variable $x$ est comprise entre 0 et 15."
+  - enonce: "Un taxi facture 3 € de prise en charge puis 1,50 € par kilomètre. Écrire le prix $f(x)$ pour $x$ km. Quelle distance correspond à 24 € ?"
+    solution: "$f(x) = 1{,}5x + 3$. On résout $1{,}5x + 3 = 24$ : $1{,}5x = 21$, donc $x = 14$ : la course fait 14 km."
+  - enonce: "On enlève quatre carrés identiques de côté $x$ aux coins d'un rectangle de 20 cm sur 13 cm. Exprimer l'aire restante $A(x)$ puis déterminer $x$ pour que cette aire soit 208,16 cm²."
+    solution: "$A(x) = 20 \\times 13 - 4x^2 = 260 - 4x^2$, avec $0 < x < 6{,}5$. On résout $260 - 4x^2 = 208{,}16$ : $4x^2 = 51{,}84$, $x^2 = 12{,}96$, donc $x = 3{,}6$ cm (car $3{,}6^2 = 12{,}96$ et $x > 0$)."
+    commentaire: "Le côté ne peut pas dépasser 6,5 cm (moitié de la largeur 13 cm). On peut aussi chercher la valeur avec un tableau de valeurs, ou la lire sur la courbe de $A$ : la consigne autorise la méthode de son choix."
+contreExemples:
+  - enonce: "Rectangle de périmètre 30 cm, côté $x$ : « $A(x) = 30x$. »"
+    pourquoiFaux: "30 est le périmètre, pas l'autre côté. L'autre côté vaut $15 - x$ et l'aire est $x(15 - x)$. Contrôle avec $x = 5$ : $5 \\times 10 = 50$, alors que $30 \\times 5 = 150$ cm² est impossible pour ce rectangle."
+  - enonce: "Dans l'exemple des carrés découpés : « La valeur $x = 10$ cm est possible. »"
+    pourquoiFaux: "La largeur du rectangle n'est que de 13 cm : on ne peut pas découper deux carrés de 10 cm côte à côte sur cette largeur. Il faut $x < 6{,}5$."
+erreursFrequentes:
+  - erreur: "Écrire une expression qui ne correspond pas au schéma (oublier une dimension, une partie à retrancher)."
+    cause: "L'élève n'a pas dessiné la situation ni nommé les longueurs en fonction de $x$."
+    commentAider: "Demander un schéma coté. Tester l'expression avec une valeur simple de $x$ et comparer avec un calcul direct."
+  - erreur: "Donner une solution qui ne convient pas à la situation (longueur négative, trop grande)."
+    cause: "L'élève s'arrête au résultat de l'équation sans revenir au contexte."
+    commentAider: "Faire écrire d'abord l'intervalle possible pour $x$, puis vérifier à la fin que la solution y appartient."
+expliquer:
+  - "Faire d'abord dessiner la situation sur papier quadrillé avec un exemple numérique (côté 5 cm), puis remplacer 5 par $x$."
+  - "Utiliser un tableur ou la calculatrice pour dresser un tableau de valeurs : l'élève voit comment l'aire varie quand $x$ varie."
+  - "Dire que modéliser, c'est « mettre le problème en machine » : on construit la machine (fonction), puis on s'en sert pour répondre aux questions."
+questions:
+  - question: "Un mobile roule à 5 m/s. Quelle fonction donne la distance en mètres parcourue en $x$ secondes ?"
+    reponseAttendue: "$f(x) = 5x$."
+  - question: "Un rectangle a un périmètre de 30 cm et un côté $x$. Quelle est la longueur de l'autre côté ?"
+    reponseAttendue: "$15 - x$."
+  - question: "Pourquoi a-t-on $0 < x < 15$ dans ce rectangle ?"
+    reponseAttendue: "Une longueur est positive, et si $x$ valait 15 ou plus, l'autre côté serait nul ou négatif."
+  - question: "Après avoir résolu une équation, que faut-il vérifier avant de conclure ?"
+    reponseAttendue: "Que la solution a un sens dans la situation (par exemple une longueur positive et possible)."
+vocabulaire:
+  - terme: "modéliser"
+    definition: "Traduire une situation par un objet mathématique, ici une fonction."
+  - terme: "phénomène continu"
+    definition: "Phénomène dont la grandeur peut prendre toutes les valeurs d'un intervalle (longueur, durée, distance…)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
+  majLe: 2026-11-29

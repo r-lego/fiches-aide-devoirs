@@ -1,0 +1,82 @@
+id: francais/lecture-autonome-adapter-choisir-4e
+titre: "Devenir un lecteur autonome : adapter sa lecture et choisir un livre"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.adapter-lecture-objectif
+  - college-c4-2020.francais.4e.lecture.choisir-un-livre
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/lecture-oeuvre-complete-rendre-compte-4e
+dureeLecture: 4
+enBref: >
+  On ne lit pas de la même façon pour chercher une information, pour étudier un texte ou pour se détendre. L'élève apprend
+  à adapter sa lecture à son objectif, et à choisir seul, en plus des lectures demandées, des livres qui
+  correspondent à son niveau, à ses goûts et à ses besoins.
+programme:
+  attendus:
+    - "Pratiquer différents types de lecture et adapter sa lecture à l'objectif affiché (chercher une information, comprendre en détail, se divertir)."
+    - "Commencer à choisir seul, en plus des lectures demandées, des livres adaptés à son niveau de lecture, à ses goûts et à ses besoins (par exemple au CDI)."
+  horsProgramme:
+    - "Imposer des titres ou des genres de lecture personnelle : le choix de l'élève est volontairement libre."
+comprendre: |
+  Un bon lecteur change de manière de lire selon ce qu'il cherche. Pour **trouver une information** (une date dans un
+  article), il **survole** : titres, mots-clés, début des paragraphes. Pour **comprendre en détail** (une consigne, un
+  texte étudié), il lit lentement, s'arrête, relit un passage difficile. Pour **se détendre**, il lit pour le plaisir,
+  sans chercher à tout retenir. Avant de lire, il se pose donc la question : « Pourquoi je lis ce texte ? ».
+  Choisir un livre est aussi un apprentissage. En plus des lectures demandées en classe, l'élève apprend à choisir : un livre ni trop
+  difficile (il abandonne), ni trop facile (il ne progresse pas), qui lui plaît (sujet, genre, collection) et qui répond à un besoin (un
+  sujet pour un exposé, une série à lire pendant les vacances). Pour essayer : lire la quatrième de couverture, la première page
+  et feuilleter l'ouvrage. Pour l'adulte : accompagner sans imposer, et accepter un livre « léger ».
+methode:
+  etapes:
+    - "Se demander : pourquoi je lis ? (chercher, comprendre, me détendre)."
+    - "Adapter la lecture : survol (titres, mots-clés), lecture attentive (relecture, notes) ou lecture plaisir."
+    - "Pour choisir un livre : lire le titre, la quatrième de couverture et la première page."
+    - "Tester : après quelques pages, a-t-on envie de continuer ? Est-ce trop dur ?"
+    - "Garder une trace : noter le titre et une phrase d'avis."
+  redaction: null
+exemples:
+  - enonce: "Trouver en quelle année a eu lieu un événement dans un article de presse. Comment lire ?"
+    solution: "Survoler : lire le titre et chercher les chiffres ou les dates ; s'arrêter au paragraphe concerné et le lire attentivement."
+    commentaire: "Lire tout l'article n'est pas nécessaire pour cet objectif."
+  - enonce: "Lire un poème en classe pour en comprendre le sens. Comment lire ?"
+    solution: "Lire lentement, à voix haute si possible, relire plusieurs fois, souligner les mots difficiles et relier les mots éloignés (par exemple les mots à la rime)."
+    commentaire: "Lecture attentive : l'objectif est de comprendre en détail."
+  - enonce: "Au CDI, un élève cherche un livre à lire pendant les vacances. Comment choisit-il ?"
+    solution: "Il choisit un genre ou un thème qui lui plaît, lit la quatrième de couverture et la première page, vérifie qu'il comprend sans effort excessif, puis emprunte. Il peut demander conseil à la documentaliste."
+    commentaire: "Le CDI est un lieu pour apprendre à choisir."
+contreExemples:
+  - enonce: "« Pour bien lire, il faut toujours tout lire mot à mot, du début à la fin. »"
+    pourquoiFaux: "Selon l'objectif, on survole, on relit, ou on lit pour le plaisir. Tout lire mot à mot n'est pas utile pour chercher une information précise."
+erreursFrequentes:
+  - erreur: "Abandonner dès qu'un livre est un peu difficile, ou choisir toujours le même type de livre."
+    cause: "L'élève hésite à sortir de ses habitudes ou n'a pas appris à tester un livre."
+    commentAider: "Proposer de lire dix pages avant de décider, et de varier de temps en temps (policier, BD, roman historique, documentaire)."
+  - erreur: "Lire un texte de consigne en survolant, puis se tromper."
+    cause: "La lecture n'est pas adaptée à l'objectif : une consigne demande une lecture attentive."
+    commentAider: "Faire souligner les verbes de la consigne et relire."
+expliquer:
+  - "Comparer les types de lecture avec la marche : on n'avance pas de la même façon pour une balade, pour attraper un bus, ou pour chercher un sentier."
+  - "Faire tester trois livres avec la règle des dix pages, et noter pourquoi on garde l'un d'eux."
+  - "Faire « feuilleter » un livre comme en librairie : couverture, résumé, première phrase."
+questions:
+  - question: "Pourquoi lis-tu ce texte : pour chercher, comprendre ou te détendre ?"
+    reponseAttendue: "Un objectif précis, qui détermine la façon de lire."
+  - question: "Comment vas-tu lire pour trouver cette information rapidement ?"
+    reponseAttendue: "En survolant les titres et mots-clés, puis en lisant attentivement le passage trouvé."
+  - question: "Comment as-tu choisi ce livre ?"
+    reponseAttendue: "Par le titre, la quatrième de couverture, un conseil ou un essai de quelques pages, en lien avec ses goûts."
+  - question: "Ce livre est-il trop facile, trop difficile ou adapté ?"
+    reponseAttendue: "Une réponse justifiée : il comprend sans effort excessif mais apprend quelque chose, ou au contraire il abandonne."
+vocabulaire:
+  - terme: "lecture cursive"
+    definition: "Lecture d'un livre en entier, en autonomie, sans analyse détaillée en classe."
+  - terme: "quatrième de couverture"
+    definition: "Dos du livre, qui présente en général un résumé et des informations sur l'auteur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

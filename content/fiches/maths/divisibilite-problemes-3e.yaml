@@ -15,8 +15,7 @@ programme:
     - "Modéliser une situation (engrenages, conjonction de phénomènes…) par une question sur des multiples ou des diviseurs."
     - "Résoudre le problème à la main ou avec un tableur : lister les multiples, ou utiliser la décomposition en facteurs premiers."
     - "Rédiger une réponse avec une phrase, en revenant au contexte (unités de temps, nombre de tours, de dents…)."
-  horsProgramme:
-    - "Le vocabulaire PPCM et PGCD et les algorithmes associés ne sont pas exigés ; on parle de « plus petit multiple commun » ou de « plus grand diviseur commun » en clair."
+  horsProgramme: []
 comprendre: |
   Dans un problème de divisibilité, il faut d'abord décider **quelle idée** il utilise.
   - Deux événements se répètent à intervalles réguliers (un bus toutes les 12 min, un autre toutes les 18 min) : ils
@@ -58,7 +57,7 @@ erreursFrequentes:
   - erreur: "Confondre multiple commun et diviseur commun."
     cause: "Les deux mots se ressemblent ; l'élève applique un outil sans analyser la situation."
     commentAider: "Demander : « Est-ce que le résultat doit être plus grand ou plus petit que les nombres de l'énoncé ? » Un événement qui revient mène à un nombre plus grand (multiple) ; un partage mène à un nombre plus petit (diviseur)."
-  - erreur: "S'arrêter à un nombre sans le convertir dans l'unité de la question (1 683 secondes au lieu d'une heure)."
+  - erreur: "S'arrêter à un nombre sans le convertir dans l'unité de la question (1 683 secondes au lieu de 28 min 3 s)."
     cause: "L'élève oublie de revenir au contexte."
     commentAider: "Faire écrire une phrase de réponse avec la bonne unité, et se demander si le résultat est plausible."
 expliquer:
@@ -81,5 +80,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "erreursFrequentes : « au lieu d'une heure » était faux (1 683 s = 28 min 3 s) ; corrigé."
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

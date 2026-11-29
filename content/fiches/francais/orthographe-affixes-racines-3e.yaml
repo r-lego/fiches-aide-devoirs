@@ -1,0 +1,73 @@
+id: francais/orthographe-affixes-racines-3e
+titre: "Orthographe des préfixes, des suffixes moins fréquents et des racines productives"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.orthographe-affixes
+  - college-c4-2020.francais.3e.etude-de-la-langue.etymologie-orthographe
+prerequis: [francais/derivation-orthographe-5e, francais/composition-prefixes-suffixes-5e, francais/etymologie-5e]
+voirAussi: [francais/formation-mots-sens-affixes-3e, francais/orthographe-lexique-appris-3e]
+dureeLecture: 5
+enBref: >
+  Un préfixe ou un suffixe peut modifier l'orthographe du radical ou se transformer au contact du radical (im- devant p, b, m ; ad- devenant ap-, ac-…). Connaître les racines latines et grecques les plus productives
+  (graph-, dict-, scrib-/script-…) aide à écrire tous les mots d'une même famille.
+programme:
+  attendus:
+    - "Mémoriser l'orthographe de préfixes et de suffixes moins fréquents et leur effet éventuel sur le radical."
+    - "Mémoriser l'orthographe des racines les plus productives (étymons latins et grecs)."
+    - "S'appuyer sur ces connaissances pour orthographier des mots d'une même famille."
+  horsProgramme: []
+comprendre: |
+  Un **préfixe** se place avant le radical, un **suffixe** après. Leur orthographe est parfois influencée par le radical. Le préfixe **in-** devient **im-** devant b, m, p (impossible, immobile),
+  **il-** devant l (illisible), **ir-** devant r (irréel). Le préfixe **ad-** se transforme souvent au contact de la consonne suivante : « apporter » (ad- + porter), « accourir » (ad- + courir).
+  Des suffixes moins fréquents s'écrivent de façon régulière : **-erie** (boulangerie), **-eur / -euse** (chanteur), **-ation** (organisation). Parfois le radical change : « changer » devient « changement » (le g garde le e devant -ment).
+  Les **racines** latines et grecques les plus productives se retrouvent dans de nombreux mots : **graph-** (écrire : graphie, photographie), **dict-** (dire : dictée, prédire), **scrib- / script-** (écrire : écrire, description, manuscrit), **chrono-** (temps), **bio-** (vie), **phone** (voix).
+  Retrouver la racine aide à écrire le mot : « télégraphe » et « télégramme » partagent « télé » (loin) et une racine d'écriture.
+methode:
+  etapes:
+    - "Découper le mot : préfixe, radical, suffixe."
+    - "Repérer si le préfixe s'est transformé ou doublé au contact du radical (in- → im-, ad- → ap-, ac-)."
+    - "Retrouver la racine ou la famille du mot : chercher d'autres mots qui la contiennent."
+    - "Écrire en s'appuyant sur ces repères, puis vérifier dans un dictionnaire."
+  redaction: "À l'oral : « « impossible » : préfixe in- devenu im- devant p, radical « possible ». »"
+exemples:
+  - enonce: "Écrire le contraire de « possible » et de « lisible »."
+    solution: "« impossible » (in- → im- devant p), « illisible » (in- → il- devant l)."
+  - enonce: "Décomposer « apporter »."
+    solution: "Préfixe « ad- » transformé en « ap- » devant p + radical « porter »."
+    commentaire: "Comparer avec « accourir » : ad- devient ac- devant c."
+  - enonce: "Quelle racine retrouve-t-on dans « description », « manuscrit », « écrire » ?"
+    solution: "La racine latine « scrib- / script- », qui signifie « écrire »."
+contreExemples:
+  - enonce: "(Orthographe fausse) « inpossible »"
+    pourquoiFaux: "Le préfixe in- devient im- devant p : on écrit « impossible »."
+erreursFrequentes:
+  - erreur: "Écrire « inmobile » ou « irrégulier » avec un seul r (« irégulier »)."
+    cause: "L'élève ne voit pas que le préfixe s'est adapté au radical."
+    commentAider: "Décomposer le mot : ir- + régulier ; on garde les deux consonnes."
+  - erreur: "Oublier la racine commune de mots d'une même famille."
+    cause: "Ils ne se ressemblent pas toujours à l'oreille."
+    commentAider: "Faire construire une famille (écrire, écriture, description, manuscrit) et repérer la racine."
+expliquer:
+  - "Comparer un mot à un jeu de briques : le radical est la brique centrale, les affixes se collent avant ou après et parfois s'ajustent à la forme voisine."
+  - "Faire un affichage de familles de mots autour de quelques racines (graph-, dict-, scrib-) à garder dans le carnet de lexique."
+questions:
+  - question: "Pourquoi écrit-on « immobile » avec deux m ?"
+    reponseAttendue: "Le préfixe in- devient im- devant m, et le radical commence par m."
+  - question: "Que signifie la racine « graph- » ?"
+    reponseAttendue: "Écrire (photographie, graphie)."
+  - question: "Trouve deux mots de la famille de « dicter »."
+    reponseAttendue: "Par exemple : dictée, dictateur, prédire."
+vocabulaire:
+  - terme: "préfixe"
+    definition: "Élément placé avant le radical, qui modifie le sens du mot."
+  - terme: "suffixe"
+    definition: "Élément placé après le radical, qui forme un mot nouveau."
+  - terme: "racine"
+    definition: "Élément de base d'origine latine ou grecque que l'on retrouve dans plusieurs mots d'une même famille."
+pourAllerPlusLoin: |
+  On peut chercher l'étymologie d'un mot dans un dictionnaire pour comprendre l'origine d'une lettre « inutile » (comme le p de « temps »).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -1,0 +1,85 @@
+id: francais/situer-oeuvre-epoque-contexte-4e
+titre: "Situer une œuvre dans son époque et relier littérature et histoire"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.lire-textes-epoques
+  - college-c4-2020.francais.4e.lecture.situer-oeuvre-epoque-contexte
+  - college-c4-2020.francais.4e.lecture.reperes-histoire-litteraire
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/genres-litteraires-caracteristiques-4e
+dureeLecture: 4
+enBref: >
+  Un texte est écrit à une époque, dans un contexte. L'élève apprend à situer les œuvres lues (siècle, mouvement
+  littéraire) et à acquérir des repères d'histoire littéraire et culturelle, en lien avec le programme d'histoire :
+  que se passait-il quand l'auteur écrivait ?
+programme:
+  attendus:
+    - "Lire des textes appartenant à différentes époques, en lien avec le programme d'histoire."
+    - "Situer une œuvre dans une époque et dans un mouvement littéraire (lien entre une œuvre et son époque)."
+    - "Avoir des repères d'histoire littéraire et culturelle, en lien avec le programme d'histoire."
+  horsProgramme:
+    - "Connaître par cœur des listes d'auteurs et de dates : on attend des repères (siècle, grands mouvements), pas un catalogue."
+comprendre: |
+  Une œuvre est liée à son époque : les mœurs, les idées, les événements du moment influencent ce que l'auteur raconte. Situer
+  une œuvre, c'est répondre à deux questions : **quand** a-t-elle été écrite (quel siècle) et **dans quel courant** ? Quelques repères
+  utiles au niveau de la 4e : au **XVIIe siècle**, le théâtre classique (tragédie, comédie) ; au **XVIIIe siècle**, le siècle des
+  **Lumières** (esprit critique, comédies, contes philosophiques) ; au **XIXe siècle**, le **romantisme** (sentiments,
+  poésie), puis le **réalisme** et le **naturalisme** (représenter la société, en lien avec le programme d'histoire sur l'Europe et
+  le monde au XIXe siècle et sur la société et la culture en France au XIXe siècle). Ces courants ne sont pas des cases étanches : un auteur
+  peut en mêler plusieurs.
+  Pour l'adulte : lors de chaque lecture, chercher la date de publication et lier le texte à un événement connu en histoire (« à ce moment, que
+  vivaient les gens ? »). Une frise chronologique avec les œuvres lues aide beaucoup.
+methode:
+  etapes:
+    - "Relever la date de l'œuvre (publication ou représentation) et l'auteur."
+    - "En déduire le siècle et le courant probable (classicisme, Lumières, romantisme, réalisme…)."
+    - "Relier au programme d'histoire : quels événements ou quelle société ?"
+    - "Chercher dans le texte un indice d'époque (décor, vêtements, métiers, valeurs, langue)."
+    - "Placer l'œuvre sur une frise."
+  redaction: "Modèle : « Cette nouvelle a été écrite au XIXe siècle. Elle décrit … (indice : « … »). Cela correspond à la société de l'époque, par exemple … »"
+exemples:
+  - enonce: "Situer une comédie de Molière, par exemple *L'Avare* (1668)."
+    solution: "Œuvre du XVIIe siècle, dans le théâtre classique, à l'époque de Louis XIV. La comédie montre des défauts humains (ici l'avarice) pour faire rire et faire réfléchir."
+    commentaire: "Œuvre souvent étudiée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Situer un conte philosophique, par exemple Voltaire, *Candide* (1759)."
+    solution: "Œuvre du XVIIIe siècle, siècle des Lumières : l'auteur critique l'intolérance et la guerre avec ironie."
+    commentaire: "Souvent proposée par extraits. À confirmer avec le choix de l'enseignant."
+  - enonce: "Situer un roman réaliste du XIXe siècle, par exemple Honoré de Balzac, *Le Père Goriot* (1835)."
+    solution: "Roman réaliste de la première moitié du XIXe siècle : il peint la société parisienne, l'argent et l'ambition, à l'époque de la monarchie de Juillet."
+    commentaire: "Œuvre souvent citée. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un texte du XIXe siècle parle forcément de la vie d'aujourd'hui avec les mêmes mots et les mêmes idées. »"
+    pourquoiFaux: "Les usages, les valeurs, le vocabulaire ont changé. Il faut replacer le texte dans son époque pour le comprendre (par exemple pourquoi un personnage dépend de sa famille ou de son rang)."
+erreursFrequentes:
+  - erreur: "Confondre l'époque de l'histoire racontée et l'époque où le texte a été écrit."
+    cause: "L'élève retient le décor (un roman sur le Moyen Âge) sans voir que l'auteur écrit à une autre date."
+    commentAider: "Faire noter deux dates : celle du récit et celle de l'écriture, et demander ce que l'auteur voulait dire à ses contemporains."
+  - erreur: "Retenir des dates isolées sans les relier à rien."
+    cause: "Pas de lien avec le cours d'histoire."
+    commentAider: "Placer les œuvres sur une frise avec les événements du cours d'histoire."
+expliquer:
+  - "Comparer avec un vieux film : on le comprend mieux si on sait qu'il a été tourné il y a longtemps (vêtements, téléphone, façon de parler)."
+  - "Faire fabriquer une frise avec les œuvres lues et deux ou trois événements d'histoire."
+  - "Demander ce qui, dans le texte, ne pourrait pas se passer aujourd'hui."
+questions:
+  - question: "En quelle année ou à quel siècle ce texte a-t-il été écrit ?"
+    reponseAttendue: "La date ou le siècle, trouvés dans le livre ou sur la couverture."
+  - question: "Quel mouvement ou quel courant est lié à cette époque ?"
+    reponseAttendue: "Par exemple classicisme (XVIIe), Lumières (XVIIIe), romantisme ou réalisme (XIXe), avec une justification simple."
+  - question: "Quel événement du cours d'histoire peut-on rapprocher de ce texte ?"
+    reponseAttendue: "Un événement ou une réalité sociale de l'époque en lien avec le texte."
+  - question: "Quel indice du texte montre l'époque ?"
+    reponseAttendue: "Un détail cité (décor, métier, vêtement, mœurs)."
+vocabulaire:
+  - terme: "mouvement littéraire"
+    definition: "Groupe d'écrivains qui partagent à une époque des idées ou une manière d'écrire."
+  - terme: "contexte de création"
+    definition: "Situation historique et culturelle dans laquelle une œuvre est écrite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

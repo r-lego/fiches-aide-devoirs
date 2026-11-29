@@ -1,0 +1,70 @@
+id: francais/formation-mots-sens-affixes-3e
+titre: "La formation des mots et le sens des préfixes, suffixes et racines"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.formation-des-mots
+  - college-c4-2020.francais.3e.etude-de-la-langue.sens-prefixes-suffixes-racines
+prerequis: [francais/formation-des-mots-6e, francais/composition-prefixes-suffixes-5e, francais/neologisme-5e]
+voirAussi: [francais/orthographe-affixes-racines-3e, francais/variations-registres-langue-3e]
+dureeLecture: 5
+enBref: >
+  Les mots se forment par dérivation (préfixe, suffixe), par composition (deux mots ou racines), par néologie et par emprunt. Connaître le sens des préfixes et suffixes fréquents
+  et de racines latines et grecques permet de comprendre des mots nouveaux.
+programme:
+  attendus:
+    - "Observer la formation des mots : dérivation et composition, étymologie et néologie, emprunts aux langues étrangères."
+    - "Connaître le sens des préfixes et suffixes les plus fréquents et de certaines racines latines et grecques."
+    - "Utiliser ces connaissances pour comprendre le sens d'un mot inconnu."
+  horsProgramme: []
+comprendre: |
+  Un mot peut être **dérivé** (radical + préfixe ou suffixe : « re-faire », « chant-eur ») ou **composé** (deux mots ou éléments : « porte-monnaie », « bibliothèque »).
+  Chaque élément a un sens. Quelques préfixes : **re-** (répétition : refaire), **in-/dé-/mal-** (contraire : inutile, défaire, malheureux), **pré-** (avant : prévoir), **anti-** (contre : antibiotique).
+  Quelques suffixes : **-able** (qui peut être : lisible, mangeable), **-eur** (celui qui fait : chanteur), **-ation** (l'action : organisation).
+  Des **racines grecques et latines** donnent de nombreux mots : **télé** (loin), **phone** (voix), **graph** (écrire), **bio** (vie), **chrono** (temps), **aqua** (eau), **terr** (terre) : « téléphone » signifie « voix lointaine ».
+  La **néologie** crée des mots nouveaux (« courriel » : courrier + électronique) ; les **emprunts** viennent d'autres langues (« week-end », « pizza », « algèbre »). Les **locutions** sont des groupes figés (« pomme de terre »).
+  Connaître ces éléments permet de deviner le sens d'un mot nouveau.
+methode:
+  etapes:
+    - "Découper le mot inconnu en éléments (préfixe, radical, suffixe, racine)."
+    - "Donner le sens de chaque élément connu."
+    - "Reconstituer le sens du mot en combinant ces éléments."
+    - "Vérifier avec le contexte, puis avec le dictionnaire."
+  redaction: "À l'oral : « « malheureux » : préfixe mal- (contraire) + « heureux » : qui n'est pas heureux. »"
+exemples:
+  - enonce: "Donner le sens de « téléphone » à partir de ses racines."
+    solution: "« télé » (loin) + « phone » (voix) : une voix qui porte au loin."
+  - enonce: "Décomposer « imperméable » et donner son sens."
+    solution: "Préfixe « im- » (contraire de « in- ») + « perméable » : qui ne laisse pas passer l'eau."
+  - enonce: "Quel procédé de formation illustre « courriel » ?"
+    solution: "La néologie : mot nouveau formé à partir de « courrier » et « électronique »."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Tous les mots commençant par « re- » signifient une répétition. »"
+    pourquoiFaux: "Dans « refuser », « re- » ne signifie pas répétition. Il faut vérifier le sens du mot, pas seulement les lettres."
+erreursFrequentes:
+  - erreur: "Voir un préfixe là où il n'y en a pas."
+    cause: "L'élève découpe selon les lettres sans vérifier le sens."
+    commentAider: "Vérifier que le radical restant existe et a un sens (« in- » est bien un préfixe dans « inutile », mais pas dans « insecte »)."
+expliquer:
+  - "Faire construire des « arbres de familles » : un radical au centre, les mots dérivés autour."
+  - "Faire inventer des mots à partir de racines (bio- + -graphie) et vérifier dans un dictionnaire s'ils existent."
+questions:
+  - question: "Que signifie le préfixe « anti- » ?"
+    reponseAttendue: "Contre (antibiotique, antivol)."
+  - question: "Que veut dire « chronologie » à partir de ses racines ?"
+    reponseAttendue: "« chrono » (temps) + « logie » (étude, discours) : étude du temps, ordre des événements."
+  - question: "Quelle différence entre dérivation et composition ?"
+    reponseAttendue: "La dérivation ajoute un préfixe ou un suffixe à un radical ; la composition réunit deux mots ou éléments."
+vocabulaire:
+  - terme: "dérivation"
+    definition: "Formation d'un mot par ajout d'un préfixe ou d'un suffixe à un radical."
+  - terme: "composition"
+    definition: "Formation d'un mot en réunissant deux mots ou deux éléments."
+  - terme: "emprunt"
+    definition: "Mot venu d'une autre langue."
+pourAllerPlusLoin: |
+  Certains mots changent de catégorie par dérivation (adjectif → nom : lent → lenteur), ce qui a parfois une incidence sur l'orthographe.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

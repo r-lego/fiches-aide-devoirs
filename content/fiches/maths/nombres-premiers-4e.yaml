@@ -1,0 +1,81 @@
+id: maths/nombres-premiers-4e
+titre: "Les nombres premiers et la liste de ceux inférieurs à 100"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.nombres-premiers
+prerequis: [maths/multiples-diviseurs-5e, maths/division-euclidienne-6e]
+voirAussi: [maths/decomposition-facteurs-premiers-4e]
+dureeLecture: 4
+enBref: >
+  Un nombre premier est un entier supérieur ou égal à 2 qui n'a que deux diviseurs : 1 et lui-même. Il faut connaître ceux
+  inférieurs à 30 et savoir établir la liste de ceux inférieurs à 100 (crible d'Ératosthène, critères de divisibilité).
+programme:
+  attendus:
+    - "Connaître la définition d'un nombre premier et la liste des nombres premiers inférieurs ou égaux à 30."
+    - "Déterminer la liste des nombres premiers inférieurs à 100 (par exemple les nombres premiers compris entre 50 et 70)."
+    - "Utiliser les critères de divisibilité par 2, 3, 5, 9 et 10."
+  horsProgramme: []
+comprendre: |
+  Un nombre est **premier** s'il a exactement deux diviseurs entiers positifs : 1 et lui-même. Ainsi 7 est premier (7 = 1 × 7), alors que 9 ne l'est pas
+  (1, 3 et 9 le divisent). Le nombre 1 n'est pas premier (un seul diviseur) et 2 est le seul nombre premier pair.
+  Les nombres premiers inférieurs ou égaux à 30 sont : 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29.
+  Pour obtenir ceux inférieurs à 100, on peut utiliser le **crible d'Ératosthène** : on écrit les nombres de 2 à 100, on garde 2 et on barre ses multiples,
+  puis on garde 3 et on barre ses multiples, puis 5, puis 7 ; ceux qui restent sont premiers. On peut aussi tester un nombre avec les critères de divisibilité
+  (par 2, 3, 5, 9, 10) et avec les diviseurs premiers 7, 11, 13… Par exemple 51 n'est pas premier (5 + 1 = 6, divisible par 3, donc 51 = 3 × 17) ;
+  91 non plus (91 = 7 × 13).
+  Les 25 nombres premiers inférieurs à 100 sont : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 et 97.
+methode:
+  etapes:
+    - "Vérifier d'abord que le nombre est supérieur ou égal à 2."
+    - "Tester les critères de divisibilité par 2, 3, 5 (et 9, 10) : si l'un convient, le nombre n'est pas premier (sauf 2, 3, 5 eux-mêmes)."
+    - "Tester ensuite les petits nombres premiers 7, 11, 13… jusqu'à ce que le carré du diviseur dépasse le nombre."
+    - "Si aucun ne divise le nombre, il est premier."
+  redaction: "Sur la copie : « 91 = 7 × 13, donc 91 admet d'autres diviseurs que 1 et lui-même : il n'est pas premier. »"
+exemples:
+  - enonce: "Citer les nombres premiers inférieurs ou égaux à 30."
+    solution: "2, 3, 5, 7, 11, 13, 17, 19, 23, 29."
+  - enonce: "Énumérer tous les nombres premiers compris entre 50 et 70."
+    solution: "53, 59, 61 et 67. (51 = 3 × 17, 55 = 5 × 11, 57 = 3 × 19, 63, 65 et 69 ne sont pas premiers ; les pairs non plus.)"
+  - enonce: "51 est-il premier ? 91 est-il premier ?"
+    solution: "51 : $5 + 1 = 6$ est divisible par 3, donc 51 l'est aussi : $51 = 3 \\times 17$, non premier. 91 : $91 = 7 \\times 13$, non premier."
+  - enonce: "97 est-il premier ?"
+    solution: "97 n'est divisible ni par 2, 3, 5, ni par 7 ($7 \\times 13 = 91$, $7 \\times 14 = 98$). Comme $11^2 = 121 > 97$, il est premier."
+contreExemples:
+  - enonce: "« Tous les nombres impairs sont premiers »"
+    pourquoiFaux: "$9 = 3 \\times 3$ et $15 = 3 \\times 5$ sont impairs mais ne sont pas premiers."
+  - enonce: "« 1 est un nombre premier »"
+    pourquoiFaux: "Un nombre premier a exactement deux diviseurs. Le nombre 1 n'en a qu'un seul."
+erreursFrequentes:
+  - erreur: "Penser que 91 (ou 57, 87) est premier."
+    cause: "Ces nombres échappent aux critères usuels (2, 3, 5) et ressemblent à des nombres premiers."
+    commentAider: "Faire tester les diviseurs 7 et 11, 13 ; apprendre que $91 = 7 \\times 13$ et $57 = 3 \\times 19$."
+  - erreur: "Oublier 2 comme nombre premier, ou compter 1."
+    cause: "L'élève croit que « premier » veut dire « impair » ou « petit »."
+    commentAider: "Revenir à la définition : exactement deux diviseurs."
+expliquer:
+  - "Faire le crible sur un tableau de 1 à 100 : l'élève barre les multiples, et les nombres premiers « restent debout »."
+  - "Représenter un nombre par des rectangles de jetons : 12 jetons forment des rectangles $2 \\times 6$ ou $3 \\times 4$ ; 13 jetons ne forment qu'une ligne. Un nombre premier ne se range qu'en une ligne."
+  - "Apprendre la liste jusqu'à 30 par cœur et savoir reconstruire la suite avec le crible."
+questions:
+  - question: "Quelle est la définition d'un nombre premier ?"
+    reponseAttendue: "Entier qui a exactement deux diviseurs : 1 et lui-même."
+  - question: "Cite les nombres premiers inférieurs à 20."
+    reponseAttendue: "2, 3, 5, 7, 11, 13, 17, 19."
+  - question: "Quels sont les nombres premiers compris entre 50 et 70 ?"
+    reponseAttendue: "53, 59, 61 et 67."
+  - question: "91 est-il premier ?"
+    reponseAttendue: "Non : $91 = 7 \\times 13$."
+vocabulaire:
+  - terme: "nombre premier"
+    definition: "Entier supérieur ou égal à 2 dont les seuls diviseurs positifs sont 1 et lui-même."
+  - terme: "crible d'Ératosthène"
+    definition: "Méthode qui consiste à barrer les multiples des petits nombres premiers pour ne garder que les nombres premiers."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et exemples recalculés : justes ; rattachements couverts dans le cœur ; aucune correction nécessaire."
+  majLe: 2026-11-29

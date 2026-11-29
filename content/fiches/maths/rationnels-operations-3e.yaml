@@ -15,8 +15,7 @@ programme:
     - "Calculer une somme, une différence, un produit, un quotient de nombres décimaux et de nombres rationnels (positifs ou négatifs)."
     - "Utiliser ces calculs pour résoudre des problèmes (par exemple une grandeur qui est multipliée par une fraction à chaque étape)."
     - "Donner un résultat sous forme de fraction simplifiée (voir la fiche sur les fractions irréductibles) ou, si l'énoncé le demande, sous forme décimale ou approchée."
-  horsProgramme:
-    - "Les démonstrations générales sur les fractions relèvent du travail de l'enseignant ; l'élève doit surtout savoir calculer et justifier une étape."
+  horsProgramme: []
 comprendre: |
   Un **nombre rationnel** est un nombre qui peut s'écrire $\frac{a}{b}$ avec $a$ entier relatif et $b$ entier non nul :
   $0{,}25 = \frac{1}{4}$ et $-\frac{3}{4}$ en sont des exemples. Les règles à maîtriser sont :
@@ -83,5 +82,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
+  majLe: 2026-11-29

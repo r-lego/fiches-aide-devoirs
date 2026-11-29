@@ -1,0 +1,70 @@
+id: francais/reflexes-orthographiques-4e
+titre: "Construire des réflexes orthographiques et mémoriser le lexique appris"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.reflexes-orthographiques
+  - college-c4-2020.francais.4e.etude-de-la-langue.orthographe-lexique-appris
+prerequis: [francais/orthographe-lexicale-mots-frequents-6e, francais/familles-de-mots-5e]
+voirAussi: [francais/etymologie-orthographe-4e, francais/enrichir-lexique-4e]
+dureeLecture: 5
+enBref: >
+  Pour bien orthographier, on s'appuie sur des analogies, des régularités et la famille de mots, et on mémorise le lexique appris (carnet de lexique). Les réflexes s'acquièrent par l'observation, l'entraînement régulier et la vérification dans les outils.
+programme:
+  attendus:
+    - "Observer la formation des mots, les analogies et les régularités, et construire des réflexes orthographiques."
+    - "Mémoriser l'orthographe du lexique appris et le réemployer."
+  horsProgramme: []
+comprendre: |
+  Écrire sans erreur ne repose pas que sur la mémoire : on construit des **réflexes**. Trois appuis aident.
+  La **famille de mots** : pour savoir si « grand » s'écrit avec un d, on pense à « grande » ; « petit » avec un t, à « petite ».
+  Les **analogies et régularités** : les mots terminés en -tion, les verbes terminés en -er à l'infinitif (test : remplacer par « vendre » ou « prendre » pour choisir
+  entre -er et -é). Les **homophones** se contrôlent par un test : « a » (on peut mettre « avait ») / « à » ; « et » (on peut mettre « et puis ») / « est » (on peut mettre « était »).
+  Pour le **lexique appris**, on tient un carnet de lexique : on y note le mot, sa phrase d'emploi, sa famille et la difficulté orthographique (« rythme »,
+  « aujourd'hui »), puis on le revoit régulièrement et on le réemploie à l'écrit.
+methode:
+  etapes:
+    - "Repérer la difficulté (lettre finale, homophone, mot du lexique)."
+    - "Utiliser le test adapté : famille de mots, remplacement, analogie."
+    - "Écrire, puis relire en contrôlant ce point précis."
+    - "Noter les mots difficiles dans le carnet de lexique et les revoir."
+exemples:
+  - enonce: "Test : « Il a / à Paris. » Quelle orthographe ?"
+    solution: "« Il est à Paris. » : on essaie « avait » (« il avait Paris » est impossible), donc c'est « à » ; dans « Il a faim », on peut dire « il avait faim »."
+    commentaire: "Le test de remplacement lève le doute entre « a » et « à »."
+  - enonce: "Quelle lettre finale pour « grand(e) » ?"
+    solution: "Un d, car « grande » le fait entendre."
+  - enonce: "Choisir entre -er et -é : Il va (mang…) / Il a (mang…)."
+    solution: "Il va manger ; il a mangé. Test : « vendre » (il va vendre) ou « vendu » (il a vendu)."
+  - enonce: "Comment noter un mot dans un carnet de lexique ?"
+    solution: "Le mot, une phrase d'emploi, des mots de la famille et la difficulté (par exemple « rythme »)."
+contreExemples:
+  - enonce: "Dire « on écrit comme on prononce ». (affirmation fausse)"
+    pourquoiFaux: "L'orthographe du français ne suit pas toujours la prononciation (lettres muettes, homophones). On s'appuie sur la famille de mots, les tests de remplacement et la mémorisation."
+erreursFrequentes:
+  - erreur: "Faire confiance à l'oreille pour les homophones."
+    cause: "Les deux mots se prononcent de la même façon."
+    commentAider: "Faire appliquer le test de remplacement avant d'écrire."
+expliquer:
+  - "Faire un jeu de mémoire : choisir trois mots du carnet à écrire de mémoire chaque jour, puis vérifier."
+  - "Faire une auto-dictée : lire un texte, le cacher, l'écrire, comparer."
+  - "Faire chercher les mots d'une même famille pour justifier une lettre finale."
+questions:
+  - question: "Comment savoir si « petit » s'écrit avec un t ?"
+    reponseAttendue: "On pense à « petite »."
+  - question: "Quel test pour distinguer « a » et « à » ?"
+    reponseAttendue: "Remplacer par « avait » : si c'est possible, on écrit « a »."
+  - question: "À quoi sert le carnet de lexique ?"
+    reponseAttendue: "À noter, revoir et réemployer des mots appris et leurs difficultés d'orthographe."
+vocabulaire:
+  - terme: "analogie"
+    definition: "Ressemblance de forme qui permet de s'appuyer sur un mot connu pour écrire un autre mot."
+  - terme: "homophones"
+    definition: "Mots qui se prononcent de la même façon mais s'écrivent différemment."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

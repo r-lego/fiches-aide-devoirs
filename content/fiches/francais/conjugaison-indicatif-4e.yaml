@@ -1,0 +1,73 @@
+id: francais/conjugaison-indicatif-4e
+titre: "Conjuguer l'indicatif : être, avoir et les verbes des trois groupes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-indicatif
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-etre-avoir
+  - college-c4-2020.francais.4e.etude-de-la-langue.conjugaison-verbes-trois-groupes
+prerequis: [francais/modes-indicatif-imperatif-5e, francais/passe-anterieur-futur-anterieur-5e]
+voirAussi: [francais/temps-composes-4e, francais/morphologie-verbale-4e]
+dureeLecture: 5
+enBref: >
+  Huit temps de l'indicatif sont à mémoriser à toutes les personnes : présent, imparfait, futur, passé simple et leurs temps composés (passé composé, plus-que-parfait, futur antérieur, passé antérieur). Il faut les connaître pour être et avoir et pour les verbes des trois groupes.
+programme:
+  attendus:
+    - "Mémoriser le présent, l'imparfait, le futur, le passé simple, le passé composé, le plus-que-parfait, le futur antérieur et le passé antérieur de l'indicatif."
+    - "Conjuguer à toutes les personnes être et avoir."
+    - "Conjuguer les verbes des 1er, 2e et 3e groupes."
+  horsProgramme: []
+comprendre: |
+  L'indicatif compte quatre temps simples (présent, imparfait, futur, passé simple) et leurs quatre temps composés (passé composé,
+  plus-que-parfait, futur antérieur, passé antérieur). Les composés se forment avec l'auxiliaire au temps simple correspondant.
+  Les **auxiliaires** être et avoir sont irréguliers et doivent se savoir par cœur : imparfait « j'étais », « j'avais » ; futur « je
+  serai », « j'aurai » ; passé simple « je fus », « j'eus ».
+  Les verbes se rangent en **trois groupes** : 1er groupe (infinitif en -er, sauf aller : chanter), 2e groupe (infinitif en -ir, avec
+  -issons au présent de « nous » : finir), 3e groupe (tous les autres : partir, rendre, voir…).
+  Le passé simple du 1er groupe : « je chantai, tu chantas, il chanta, nous chantâmes, vous chantâtes, ils chantèrent » ; celui des
+  verbes en -ir et en -re réguliers : « je finis », « je rendis ». Il est surtout utilisé à l'écrit, dans les récits.
+methode:
+  etapes:
+    - "Identifier le verbe, son groupe, et le temps demandé."
+    - "Pour un temps simple, prendre le radical qui convient et ajouter les terminaisons du temps."
+    - "Pour un temps composé, mettre l'auxiliaire au temps simple correspondant, puis ajouter le participe passé."
+    - "Vérifier à l'oral et par la correspondance des temps (futur, futur antérieur)."
+exemples:
+  - enonce: "Conjuguer « être » à l'imparfait."
+    solution: "J'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+  - enonce: "Conjuguer « avoir » au passé simple."
+    solution: "J'eus, tu eus, il eut, nous eûmes, vous eûtes, ils eurent."
+  - enonce: "Conjuguer « finir » au futur, puis à la 1re personne du plus-que-parfait."
+    solution: "Je finirai, tu finiras, il finira, nous finirons, vous finirez, ils finiront. J'avais fini."
+  - enonce: "Conjuguer « rendre » au passé simple, puis à la 1re personne du passé antérieur."
+    solution: "Je rendis, tu rendis, il rendit, nous rendîmes, vous rendîtes, ils rendirent. J'eus rendu."
+contreExemples:
+  - enonce: "J'ai finit mon travail. / Il eu un chat. (phrases fausses)"
+    pourquoiFaux: "Le participe passé de « finir » est « fini » (« J'ai fini »). Le passé simple de « avoir » à la 3e personne est « eut » (« Il eut un chat »)."
+erreursFrequentes:
+  - erreur: "Confondre « il fut » (être) et « il eut » (avoir) au passé simple."
+    cause: "Les deux formes sont proches et peu employées à l'oral."
+    commentAider: "Les faire lire dans de courts récits et les comparer en changeant le verbe."
+expliquer:
+  - "Faire une « carte d'identité » du temps : formation, un exemple, un emploi, qui reste dans le carnet de l'élève."
+  - "Conjuguer à voix haute en tapant dans les mains à chaque personne : le rythme aide à mémoriser."
+  - "Faire écrire quelques lignes de récit où tous les temps de l'indicatif apparaissent pour un même personnage."
+questions:
+  - question: "Quels sont les quatre temps simples de l'indicatif ?"
+    reponseAttendue: "Le présent, l'imparfait, le futur et le passé simple."
+  - question: "À quel groupe appartient « partir » ?"
+    reponseAttendue: "Au 3e groupe."
+  - question: "Comment former le futur antérieur ?"
+    reponseAttendue: "Avec l'auxiliaire au futur + le participe passé."
+vocabulaire:
+  - terme: "temps simple"
+    definition: "Temps formé d'un seul mot (je chante)."
+  - terme: "temps composé"
+    definition: "Temps formé avec un auxiliaire et un participe passé (j'ai chanté)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29
