@@ -549,3 +549,17 @@
   font-size: var(--fs-m);
   line-height: 1.7;
 }
+
+/* Page fiche : texte à largeur de lecture, blocs d'exercices un peu plus larges (desktop) */
+.fiche > * {
+  max-width: var(--largeur-lecture);
+  margin-inline: auto;
+}
+@media (min-width: 64rem) {
+  .fiche > .t-exemple,
+  .fiche > .t-contre,
+  .fiche > .t-erreur,
+  .fiche > .t-question {
+    max-width: var(--largeur-bloc);
+  }
+}

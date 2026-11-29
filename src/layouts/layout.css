@@ -245,6 +245,12 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 }
+/* 4 niveaux (6e → 3e) : 4 colonnes dès qu'il y a la place, pour ne pas laisser la 3e seule. */
+@media (min-width: 64rem) {
+  .niveaux-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
 .niveau-bloc {
   display: grid;
   gap: var(--sp-3);
@@ -365,9 +371,14 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-@media (min-width: 64rem) {
+@media (min-width: 62.5rem) {
   .grille-fiches {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 80rem) {
+  .grille-fiches {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 .grille-fiches li {
@@ -541,4 +552,10 @@ body {
   box-shadow: none;
   background: transparent;
   color: var(--ink-soft);
+}
+
+.lede,
+.prose,
+.programme-banner > p {
+  max-width: var(--largeur-lecture);
 }
