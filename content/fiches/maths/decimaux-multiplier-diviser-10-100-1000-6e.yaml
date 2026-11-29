@@ -74,5 +74,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés : justes ; les deux items rattachés (× 0,1 / 0,01 / 0,001 et lien avec la division) sont couverts dans le cœur."
   majLe: 2026-11-28

@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement couvert (mots fréquents en situation autonome, stratégies de mémorisation, famille de mots)."
+      - "Exemples vérifiés (chant/chanter, grand/grande/grandir, apprendre/apporter, souvent, beaucoup) ; l'explication de « ap- » dans « apprendre » est un repère mnémotechnique scolaire, acceptable à ce niveau."
   majLe: 2026-11-28

@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Point d'attention verifie dans le PDF cycle 3 (partie Sixieme) : seules sont attendues linearite multiplicative/additive et retour a l'unite, tableau et fleches ; le coefficient de proportionnalite et le produit en croix ne sont pas au programme de 6e (coefficient = item de 5e). Le horsProgramme est donc coherent et la fiche n'exige pas le coefficient."
+      - "Les deux rattachements (resoudre, representer) sont couverts dans le coeur. Tous les calculs recalcules (18 ; 12,50 ; 15 ; 450 ; 13,50 ; 4 ; 180). Aucune correction."
+      - "Mineur : le programme demande que le tableau porte le nom de chaque grandeur et son unite ; la methode pourrait le preciser."
   majLe: 2026-11-28

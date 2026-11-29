@@ -1,0 +1,101 @@
+id: francais/radical-terminaison-verbes-5e
+titre: "La forme verbale : radical, terminaison et variation du radical"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.forme-verbale-radical-terminaison
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.conjugaison-verbes-reguliers-et-irreguliers
+prerequis: [francais/phrase-simple-complexe-non-verbale-5e]
+voirAussi: [francais/morphologie-temps-simples-composes-5e, francais/accord-sujet-verbe-cas-complexes-5e]
+dureeLecture: 5
+enBref: >
+  Une forme verbale se découpe en un radical (la partie qui porte le sens) et une terminaison (qui porte les marques de
+  temps et de personne) : chant-ions. Chez les verbes réguliers, le radical reste stable ; chez les principaux verbes
+  irréguliers (aller, prendre, venir, faire…), il change selon la personne et le temps.
+programme:
+  attendus:
+    - "Découper une forme verbale en radical et terminaison et nommer les marques de temps et de personne."
+    - "Mémoriser les terminaisons des temps étudiés, pour les verbes réguliers."
+    - "Savoir que le radical des verbes irréguliers varie (je vais, nous allons, j'irai) et consolider la conjugaison des principaux d'entre eux."
+    - "S'appuyer sur le radical et la terminaison pour écrire correctement une forme verbale."
+  horsProgramme:
+    - "La liste exhaustive des verbes irréguliers et des verbes défectifs : on se limite aux principaux."
+    - "Les temps non étudiés à ce niveau et le subjonctif."
+comprendre: |
+  Pour écrire un verbe, il faut le « démonter ». Une forme verbale a deux parties.
+  Le **radical** porte le sens : dans « chantions », c'est « chant- ». La **terminaison** porte les informations grammaticales : « -ions » indique la
+  personne (nous) et le temps (l'imparfait, grâce à « -i- »). Pour un même verbe, on change de terminaison selon la personne et le temps :
+  « je chante », « nous chantons », « vous chanterez ».
+  Chez les **verbes réguliers**, comme chanter ou finir, le radical est stable ou varie de façon prévisible. Par exemple « finir » devient « finiss- » au
+  pluriel (« nous finissons »).
+  Chez les **principaux verbes irréguliers**, le radical change davantage : « aller » donne « je vais », « nous allons », « j'irai » ; « prendre » donne
+  « je prends », « nous prenons », « ils prennent ». Il ne suffit donc pas de connaitre l'infinitif : il faut connaitre les différents radicaux et les mémoriser
+  par la pratique.
+  Pour trouver la terminaison correcte, on identifie le temps et la personne, puis on choisit la terminaison correspondante.
+methode:
+  etapes:
+    - "Identifier le verbe à l'infinitif, son groupe et son sujet (personne et nombre)."
+    - "Repérer le temps de la phrase (présent, futur, imparfait…)."
+    - "Choisir le radical : stable pour les verbes réguliers, variable pour les irréguliers (se référer aux formes déjà mémorisées)."
+    - "Ajouter la terminaison qui correspond au temps et à la personne."
+    - "Relire en séparant à voix haute radical et terminaison : « chant / ions »."
+  redaction: "À l'oral : « Dans « chantions », le radical est « chant- » et la terminaison « -ions » : temps imparfait, personne nous. »"
+exemples:
+  - enonce: "Découper : « nous chantions »."
+    solution: "Radical « chant- » ; terminaison « -ions » : imparfait, première personne du pluriel."
+    commentaire: "Le « i » est la marque de l'imparfait et « -ons » la marque de la personne."
+  - enonce: "Découper : « ils finissaient »."
+    solution: "Radical « finiss- » ; terminaison « -aient » : imparfait, troisième personne du pluriel."
+  - enonce: "Écrire « prendre » au présent avec « je », « nous » et « ils »."
+    solution: "Je **prends** ; nous **prenons** ; ils **prennent**."
+    commentaire: "Trois radicaux différents : « prend- », « pren- », « prenn- ». C'est un verbe irrégulier."
+  - enonce: "Écrire « aller » au futur simple avec « je » et au présent avec « nous »."
+    solution: "J'**irai** ; nous **allons**."
+    commentaire: "Le radical est « ir- » au futur et « all- » au présent de la première personne du pluriel."
+contreExemples:
+  - enonce: "(Affirmation fausse) Le radical d'un verbe est le même à tous les temps et à toutes les personnes."
+    pourquoiFaux: "Ce n'est vrai que pour les verbes les plus réguliers. « Aller » devient « vais », « allons », « irai » : plusieurs radicaux."
+  - enonce: "(Phrase fausse) « Je prend du pain. »"
+    pourquoiFaux: "Au présent avec « je », le radical du verbe « prendre » est « prend- » et la terminaison est « -s » : « je prends »."
+erreursFrequentes:
+  - erreur: "Employer le radical de l'infinitif pour toutes les formes (« il alle », « nous prendons »)."
+    cause: "L'élève applique la règle du verbe régulier à un verbe irrégulier."
+    commentAider: "Faire écrire la conjugaison du verbe à voix haute et noter les différents radicaux sur une fiche."
+  - erreur: "Oublier la terminaison du temps (« nous chantons » pour « nous chantions »)."
+    cause: "Le « i » de l'imparfait ne s'entend presque pas."
+    commentAider: "Demander : « Quel temps ? » puis rappeler : au présent « -ons », à l'imparfait « -ions »."
+  - erreur: "Confondre marque de personne et marque de temps."
+    cause: "L'élève regarde la terminaison en un seul bloc."
+    commentAider: "Faire séparer dans « chantions » : « -i- » (temps) et « -ons » (personne)."
+expliquer:
+  - "Comparer le verbe à un train : le radical est la locomotive qui porte le sens (« chant »), la terminaison est le wagon d'étiquettes qui indique qui conduit (personne) et quand (temps). Pour certains trains, la locomotive change selon la voie (verbes irréguliers)."
+  - "Faire une fiche mémo pour chaque verbe irrégulier fréquent avec les radicaux colorés. L'élève voit que « je vais », « nous allons » et « j'irai » viennent du même verbe."
+  - "Faire dire les terminaisons à voix haute en rythme, par temps, avant de les écrire. La répétition aide à mémoriser."
+questions:
+  - question: "Quel est le radical et la terminaison de « vous chantiez » ?"
+    reponseAttendue: "Radical « chant- », terminaison « -iez » : imparfait, deuxième personne du pluriel."
+  - question: "Écris « faire » au présent avec « nous » et « ils »."
+    reponseAttendue: "Nous faisons ; ils font."
+  - question: "Pourquoi « aller » est-il un verbe irrégulier ?"
+    reponseAttendue: "Son radical change beaucoup : « vais », « allons », « irai »."
+  - question: "Quelle est la terminaison de « tu chantes » et que marque-t-elle ?"
+    reponseAttendue: "« -es » : présent, deuxième personne du singulier."
+vocabulaire:
+  - terme: "radical"
+    definition: "Partie du verbe qui porte le sens et qui précède la terminaison."
+  - terme: "terminaison"
+    definition: "Partie finale du verbe qui indique le temps et la personne."
+  - terme: "verbe irrégulier"
+    definition: "Verbe dont le radical varie beaucoup selon les formes, comme aller, prendre, faire, venir."
+pourAllerPlusLoin: |
+  Certains verbes ont des alternances de radical qui s'expliquent par l'histoire de la langue (je vois / nous voyons / je verrai). Le programme n'exige pas
+  de l'expliquer en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Découpages radical/terminaison et conjugaisons (finissaient, prends/prenons/prennent, irai/allons, faisons/font) vérifiés : exacts."
+      - "enBref dit que le radical des verbes réguliers « reste stable » alors que comprendre précise qu'il peut varier de façon prévisible (finiss-) ; nuance mineure."
+      - "Les deux items rattachés sont couverts ; verbes irréguliers limités aux principaux (aller, prendre, faire, venir)."
+  majLe: 2026-11-28

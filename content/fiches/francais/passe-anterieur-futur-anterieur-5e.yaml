@@ -1,0 +1,98 @@
+id: francais/passe-anterieur-futur-anterieur-5e
+titre: "Le passé antérieur et le futur antérieur de l'indicatif"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.conjuguer-passe-anterieur-futur-anterieur
+prerequis: [francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/valeurs-temporelles-aspectuelles-5e, francais/accord-participe-passe-5e]
+dureeLecture: 4
+enBref: >
+  Ce sont deux temps composés. Le passé antérieur = auxiliaire au passé simple + participe passé (« il eut fini »). Le futur
+  antérieur = auxiliaire au futur simple + participe passé (« il aura fini »). Dans les deux cas, l'action est terminée avant
+  une autre action. À ce niveau, on les conjugue par imitation d'un modèle.
+programme:
+  attendus:
+    - "Conjuguer un verbe au passé antérieur et au futur antérieur de l'indicatif, en imitant un modèle donné."
+    - "Reconnaitre leur formation : auxiliaire (être ou avoir) à un temps simple + participe passé."
+    - "Comprendre leur emploi : une action achevée avant une autre, dans le passé (passé antérieur) ou dans le futur (futur antérieur)."
+    - "Accorder le participe passé quand l'auxiliaire est être, ou avec un COD placé avant le verbe."
+  horsProgramme:
+    - "L'apprentissage par cœur de toutes les formes du passé antérieur : ce temps est surtout lu dans les récits."
+    - "Les emplois rares et nuances du futur antérieur (valeur de supposition) : à ne pas exiger."
+comprendre: |
+  Ces deux temps sont des **temps composés** : ils ont un auxiliaire et un participe passé. Ce qui change, c'est le temps de l'auxiliaire.
+  Le **passé antérieur** se forme avec l'auxiliaire au **passé simple** : « j'**eus** chanté », « il **fut** parti ». On le rencontre surtout dans les récits
+  écrits, après « quand », « lorsque », « dès que », « aussitôt que », avec un verbe au passé simple : « Quand il **eut fini**, il partit. »
+  Il dit qu'une action s'est terminée juste avant une autre dans le passé.
+  Le **futur antérieur** se forme avec l'auxiliaire au **futur simple** : « j'**aurai** chanté », « nous **serons** partis ». Il dit qu'une action sera terminée avant une
+  autre dans le futur : « Quand tu **auras fini**, tu sortiras. »
+  Au programme de 5e, on s'entraine à les conjuguer **par imitation** : on part d'un modèle (« elle aura chanté ») et on remplace le verbe. Il faut bien choisir
+  l'auxiliaire et penser à accorder le participe passé quand c'est nécessaire (« ils seront arrivés »).
+methode:
+  etapes:
+    - "Repérer le temps de l'autre action : passé simple (donc passé antérieur) ou futur simple (donc futur antérieur)."
+    - "Choisir l'auxiliaire être ou avoir pour le verbe à conjuguer."
+    - "Conjuguer l'auxiliaire au passé simple (passé antérieur) ou au futur simple (futur antérieur), selon la personne."
+    - "Ajouter le participe passé, en l'accordant si l'auxiliaire est être."
+    - "Relire pour vérifier l'ordre : l'action composée est terminée avant l'autre."
+  redaction: "À l'oral : « « Dès qu'il eut fini… » : l'auxiliaire « eut » est au passé simple, donc c'est un passé antérieur. »"
+exemples:
+  - enonce: "Identifier le temps : « Quand il **eut fini** ses devoirs, il sortit. »"
+    solution: "Passé antérieur : « eut » (avoir au passé simple) + « fini » (participe passé)."
+    commentaire: "L'action « finir » est terminée juste avant « sortit »."
+  - enonce: "Écrire « arriver » au passé antérieur avec « nous » : « Dès que nous… , il plut. »"
+    solution: "Dès que nous **fûmes arrivés**, il plut."
+    commentaire: "Auxiliaire être au passé simple, participe passé accordé avec « nous » (masculin pluriel ici)."
+  - enonce: "Conjuguer « finir » au futur antérieur avec « j' » : « …à midi. »"
+    solution: "J'**aurai fini** à midi."
+    commentaire: "Auxiliaire avoir au futur simple + participe passé : « fini »."
+  - enonce: "Conjuguer par imitation du modèle « elle aura chanté » le verbe « partir » avec « ils »."
+    solution: "Ils **seront partis**."
+    commentaire: "« Partir » se conjugue avec être : l'auxiliaire est au futur simple et le participe s'accorde avec « ils »."
+contreExemples:
+  - enonce: "(Affirmation fausse) Le futur antérieur se forme avec l'auxiliaire à l'imparfait."
+    pourquoiFaux: "C'est le plus-que-parfait qui se forme ainsi. Le futur antérieur se forme avec l'auxiliaire au futur simple : « j'aurai chanté »."
+  - enonce: "(Affirmation fausse) « J'aurai chanté » est un passé composé."
+    pourquoiFaux: "L'auxiliaire « aurai » est au futur simple, ce qui donne un futur antérieur. Le passé composé serait « j'ai chanté »."
+erreursFrequentes:
+  - erreur: "Confondre passé antérieur et plus-que-parfait."
+    cause: "Les deux disent une action antérieure dans le passé et ont une forme proche."
+    commentAider: "Regarder l'auxiliaire : « eut » (passé simple) donne le passé antérieur, « avait » (imparfait) donne le plus-que-parfait."
+  - erreur: "Oublier l'accord du participe avec être (« ils seront parti »)."
+    cause: "L'élève n'accorde pas le participe comme un adjectif."
+    commentAider: "Faire poser : « Qui est parti ? » et accorder avec le sujet."
+  - erreur: "Mettre l'auxiliaire au présent (« quand tu as fini, tu sortiras »)."
+    cause: "L'élève ne perçoit pas la valeur d'antériorité dans le futur."
+    commentAider: "Faire placer les deux actions sur une ligne du temps : « finir » est avant « sortir »."
+expliquer:
+  - "Faire dessiner une ligne du temps : on place « sortit » (ou « sortira ») sur la ligne, puis « fini » juste avant. Le passé antérieur et le futur antérieur se lisent comme « d'abord… ensuite… »."
+  - "Faire conjuguer par imitation sur un tableau avec trois colonnes : modèle, verbe à conjuguer, résultat. L'élève remplace seulement le verbe et l'auxiliaire."
+  - "Faire souligner dans un texte de récit les verbes au passé antérieur pour entendre leur effet de narration."
+questions:
+  - question: "Conjugue « finir » au futur antérieur avec « nous »."
+    reponseAttendue: "Nous aurons fini."
+  - question: "Conjugue « partir » au passé antérieur avec « elle »."
+    reponseAttendue: "Elle fut partie."
+  - question: "Quelle est la différence entre « il avait fini » et « il eut fini » ?"
+    reponseAttendue: "Le premier est un plus-que-parfait (auxiliaire à l'imparfait), le second un passé antérieur (auxiliaire au passé simple)."
+  - question: "Pourquoi emploie-t-on le futur antérieur dans « Quand tu auras fini, tu sortiras » ?"
+    reponseAttendue: "Pour dire que finir est terminé avant de sortir, dans le futur."
+vocabulaire:
+  - terme: "passé antérieur"
+    definition: "Temps composé formé de l'auxiliaire au passé simple et du participe passé."
+  - terme: "futur antérieur"
+    definition: "Temps composé formé de l'auxiliaire au futur simple et du participe passé."
+  - terme: "antériorité"
+    definition: "Fait d'être arrivé avant une autre action."
+pourAllerPlusLoin: |
+  Le futur antérieur peut aussi exprimer une supposition (« Il aura oublié son sac »). Cette valeur n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Formes vérifiées : eut fini, fûmes arrivés, fut partie, aurai fini, seront partis, aurons fini ; contre-exemples réellement faux."
+      - "erreursFrequentes (3e) : « quand tu as fini, tu sortiras » est présenté comme erreur ; c'est un usage oral courant (passé composé à valeur d'antériorité dans le futur), à nuancer (incorrect seulement dans un écrit soigné)."
+      - "attendus mentionne l'accord avec un COD antéposé sans exemple correspondant ; non exigé par l'item, non bloquant."
+  majLe: 2026-11-28

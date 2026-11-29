@@ -23,8 +23,8 @@ comprendre: |
   Un **pronom** est un mot qui remplace un autre mot ou un groupe de mots. Le pronom **personnel** désigne les
   personnes de la communication : « je » (celui qui parle), « tu » (celui à qui on parle), et la troisième personne
   (« il », « elle », « ils », « elles », « le », « la », « les », « lui », « leur »…).
-  Le pronom a une **fonction** dans la phrase. Il peut être **sujet** (« **Elle** chante »), **COD** (« Je **le** vois »,
-  avec « le », « la », « les », « l' » devant une voyelle) ou **COI** (« Je **lui** parle », « Je **leur** écris »).
+  Le pronom a une **fonction** dans la phrase. Il peut être **sujet** (« **Elle** chante »), **COD** (« Je **le** vois » ;
+  aussi « me », « te », « la », « nous », « vous », « les », et « l' » devant une voyelle) ou **COI** (« Je **lui** parle », « Je **leur** écris »).
   Quand il remplace un groupe qui a déjà été dit, ce groupe est son **antécédent** : « Léa a un chat. Elle le caresse. »
   — « elle » reprend « Léa », « le » reprend « un chat ». L'antécédent permet de savoir de qui ou de quoi on parle ; il
   donne aussi le genre et le nombre du pronom.
@@ -84,5 +84,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (pronoms personnels et fonction ; antécédent) sont couverts dans le cœur de la fiche."
+      - "Correction : comprendre, la liste des pronoms COD était présentée comme complète avec seulement le/la/les/l' ; complétée par me, te, nous, vous."
+      - "Exemples vérifiés (leur pronom COI / déterminant possessif ; le article / pronom). Terminologie conforme."
+      - "Mineur : les pronoms de 1re et 2e personne n'ont pas d'antécédent dans le texte, point non précisé ; en et y correctement renvoyés en horsProgramme."
   majLe: 2026-11-28

@@ -86,5 +86,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés : corrects ; les automatismes 5e (divisibilité 2/5/10, division euclidienne, 0,6 × 7 ; 40 × 0,03, ×/÷ 10-100-1 000, 2,7 + 1,4 ; 3,4 − 0,8, addition à trou, produit de décimaux) sont repris."
+      - "Les deux rattachements « Automatismes » sont couverts (y compris la multiplication de décimaux à une ou deux décimales)."
+      - "Prérequis maths/operations-sens-6e : fiche inexistante pour l'instant."
   majLe: 2026-11-28

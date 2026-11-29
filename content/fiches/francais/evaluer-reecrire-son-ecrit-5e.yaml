@@ -1,0 +1,91 @@
+id: francais/evaluer-reecrire-son-ecrit-5e
+titre: "Évaluer son écrit et le faire évoluer : brouillon, relecture, réécriture"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.ecriture.evaluer-son-ecrit
+prerequis: []
+voirAussi: [francais/ecrire-texte-narratif-descriptif-5e, francais/ecrire-texte-argumentatif-5e]
+dureeLecture: 4
+enBref: >
+  Un premier jet est rarement le texte final. Le brouillon sert à essayer, barrer, déplacer ; la
+  relecture suit des consignes (sens, cohérence, orthographe) et la réécriture répond à de nouvelles
+  demandes. Réviser est une étape normale de l'écriture, pas le signe d'une erreur.
+programme:
+  attendus:
+    - "Utiliser le brouillon comme un écrit pour retravailler son texte."
+    - "Réviser un écrit en suivant les consignes des professeurs."
+    - "Faire évoluer un écrit en fonction de nouvelles consignes."
+  horsProgramme:
+    - "Une révision autonome complète : à ce niveau, l'élève suit les consignes données."
+    - "Réécrire entièrement un texte à chaque fois : on retravaille des points précis."
+comprendre: |
+  Écrire se fait en plusieurs temps : on planifie, on rédige un premier jet, on relit, on corrige, on recopie. Le
+  **brouillon** n'est pas un texte raté : c'est un espace pour essayer. On peut y barrer, ajouter des flèches, déplacer
+  des phrases, tester un mot. Un brouillon propre n'est pas l'objectif.
+  La **relecture** se fait plus facilement en plusieurs passages, chacun avec une question : le sens est-il clair ? l'ordre
+  des idées est-il logique ? les temps des verbes sont-ils cohérents ? l'orthographe (accords, mots difficiles) est-elle
+  correcte ? la ponctuation aide-t-elle la lecture ? Lire à voix haute aide à repérer les maladresses.
+  Les consignes du professeur orientent la révision : « ajoutez une description », « remplacez les répétitions », « vérifiez
+  les accords ». Parfois la consigne change : « racontez la scène du point de vue d'un autre personnage », « raccourcissez
+  le texte ». Il faut alors retravailler le texte, pas seulement corriger l'orthographe.
+methode:
+  etapes:
+    - "Relire à voix haute et noter ce qui gêne (répétitions, phrases confuses)."
+    - "Relire plusieurs fois, avec une question à chaque fois (sens, ordre, temps, orthographe, ponctuation)."
+    - "Appliquer les consignes données : corriger, ajouter, remplacer, déplacer, supprimer."
+    - "Utiliser le brouillon pour tester les modifications avant de recopier."
+    - "Relire la version finale en vérifiant que les consignes ont été suivies."
+  redaction: null
+exemples:
+  - enonce: "Premier jet : « Il y avait un chat. Le chat était noir. Le chat dormait. » Consigne : éviter les répétitions."
+    solution: "« Il y avait un chat noir qui dormait. » (ou « Un chat noir dormait. »)"
+    commentaire: "On regroupe les informations en une phrase ; on supprime les répétitions de « le chat »."
+  - enonce: "Consigne : « Ajoutez une description du lieu. » Phrase de départ : « Léa entra dans la cabane. »"
+    solution: "« Léa entra dans la cabane. Il y faisait sombre et frais. Une odeur de bois humide flottait dans l'air. »"
+    commentaire: "La révision enrichit le texte, elle ne se limite pas à l'orthographe."
+  - enonce: "Nouvelle consigne : raconter la même scène du point de vue de la cabane (ou d'un autre personnage). Que change-t-on ?"
+    solution: "On change la personne et les informations disponibles (« je » à la place de « Léa »), et on adapte les verbes et les pronoms."
+    commentaire: "Une nouvelle consigne demande de réécrire, pas seulement de corriger."
+contreExemples:
+  - enonce: "« Si mon premier jet est bon, je n'ai pas besoin de le relire. »"
+    pourquoiFaux: "Même un bon premier jet contient souvent des oublis, des répétitions ou des erreurs d'accord qu'on ne voit qu'à la relecture."
+  - enonce: "« Corriger l'orthographe suffit pour réviser un texte. »"
+    pourquoiFaux: "L'orthographe n'est qu'un des points : il faut aussi regarder le sens, l'ordre des idées, la cohérence des temps et les consignes données."
+erreursFrequentes:
+  - erreur: "Recopier le texte sans le modifier."
+    cause: "L'élève pense que le premier jet est définitif ou qu'il va perdre du temps."
+    commentAider: "Proposer une seule question de relecture à la fois, et demander de changer au moins une chose à chaque passage."
+  - erreur: "Corriger seulement ce qui est souligné par l'adulte."
+    cause: "L'élève ne cherche pas lui-même les erreurs."
+    commentAider: "Demander d'abord à l'élève ce qu'il changerait, puis compléter en ciblant un point à la fois."
+expliquer:
+  - "Comparer l'écriture à la cuisine : on goute, on rectifie l'assaisonnement, on rajoute un ingrédient. Le premier jet est la première recette, pas le plat final."
+  - "Proposer une grille de relecture en cases à cocher : sens, ordre, temps, accords, ponctuation. L'élève coche en relisant."
+  - "Faire lire le texte à voix haute à un proche et noter où il hésite : ces endroits sont ceux à retravailler."
+questions:
+  - question: "À quoi sert un brouillon ?"
+    reponseAttendue: "À essayer des idées, barrer, déplacer, préparer la version finale."
+  - question: "Quelles questions peux-tu te poser en relisant ton texte ?"
+    reponseAttendue: "Est-ce clair ? Est-ce dans le bon ordre ? Les temps sont-ils cohérents ? L'orthographe et la ponctuation sont-elles correctes ?"
+  - question: "Ton professeur te demande d'ajouter une description : où et comment le fais-tu ?"
+    reponseAttendue: "On choisit l'endroit, on ajoute des phrases avec des détails précis (vue, ouïe, odorat), puis on relit."
+  - question: "Pourquoi lire à voix haute aide-t-il à réviser ?"
+    reponseAttendue: "On entend les répétitions et les phrases maladroites qu'on ne voit pas en lisant des yeux."
+vocabulaire:
+  - terme: "brouillon"
+    definition: "Écrit provisoire où l'on essaie, barre et corrige avant la version finale."
+  - terme: "premier jet"
+    definition: "Première version d'un texte, écrite d'une traite."
+  - terme: "réécriture"
+    definition: "Fait de reprendre un texte pour le modifier selon des consignes."
+pourAllerPlusLoin: |
+  On peut comparer deux versions d'un même texte et dire ce qui a été amélioré. Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les 3 sous-items (brouillon, réviser selon consignes, faire évoluer selon de nouvelles consignes) sont couverts dans le coeur."
+      - "Correction (enBref) : « n'est jamais le texte final » adouci en « est rarement le texte final »."
+  majLe: 2026-11-28

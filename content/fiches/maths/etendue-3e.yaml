@@ -1,0 +1,82 @@
+id: maths/etendue-3e
+titre: "L'étendue d'une série statistique"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.etendue
+prerequis: [maths/effectifs-frequences-5e, maths/moyenne-simple-5e]
+voirAussi: [maths/histogrammes-3e, maths/effectifs-frequences-3e]
+dureeLecture: 3
+enBref: >
+  L'étendue d'une série mesure à quel point les valeurs sont étalées : c'est la plus grande valeur moins
+  la plus petite. Deux séries peuvent avoir la même moyenne et des étendues très différentes. On sait la
+  calculer à partir de données brutes, d'un tableau ou d'un diagramme.
+programme:
+  attendus:
+    - "Calculer l'étendue d'une série donnée en données brutes, en tableau, en diagramme en bâtons, en diagramme circulaire ou en histogramme."
+    - "Interpréter l'étendue : une étendue faible veut dire des valeurs regroupées, une étendue forte des valeurs dispersées."
+  horsProgramme: []
+comprendre: |
+  L'**étendue** d'une série de nombres est l'écart entre la plus grande et la plus petite valeur :
+  $\text{étendue} = \text{valeur maximale} - \text{valeur minimale}$. Elle s'exprime avec l'unité de la série (points, cm, euros…).
+  Elle dit si la série est « resserrée » ou « étalée ». Prenons deux élèves qui ont tous deux 10 de moyenne : l'un a
+  eu 8, 10, 12 (étendue 4), l'autre 5, 10, 15 (étendue 10). La moyenne est la même, mais le second est bien plus
+  irrégulier : l'étendue donne une information que la moyenne ne donne pas.
+  Selon la présentation des données, on cherche d'abord la plus petite et la plus grande valeur :
+  - données brutes : on les parcourt ;
+  - tableau ou diagramme en bâtons : on lit la première et la dernière valeur (les effectifs ne servent pas à l'étendue) ;
+  - diagramme circulaire : chaque secteur correspond à une valeur, on repère la plus petite et la plus grande valeur ;
+  - histogramme : on ne connaît pas les valeurs exactes, on lit la borne de gauche de la première classe et la borne de droite de la dernière ; leur écart donne l'étendue des classes.
+  L'étendue n'utilise que les deux valeurs extrêmes : une seule valeur très éloignée suffit à la changer beaucoup.
+methode:
+  etapes:
+    - "Repérer la plus petite valeur de la série (et non le plus petit effectif)."
+    - "Repérer la plus grande valeur de la série."
+    - "Soustraire : plus grande valeur moins plus petite valeur."
+    - "Conclure avec l'unité, et interpréter si on le demande (série resserrée ou étalée)."
+  redaction: "« La plus grande valeur est 15 et la plus petite est 7, donc l'étendue de la série est $15 - 7 = 8$ points. »"
+exemples:
+  - enonce: "Notes d'un élève : 12 ; 7 ; 15 ; 9 ; 15 ; 11. Calculer l'étendue."
+    solution: "Plus grande note : 15 ; plus petite : 7. Étendue : $15 - 7 = 8$ points."
+    commentaire: "Le fait que 15 apparaisse deux fois n'a aucune importance pour l'étendue."
+  - enonce: "Nombre de frères et sœurs dans un groupe : 0 : 5 élèves ; 1 : 9 élèves ; 2 : 4 élèves ; 3 : 2 élèves. Calculer l'étendue."
+    solution: "Plus petite valeur : 0 ; plus grande : 3. Étendue : $3 - 0 = 3$ frères et sœurs."
+    commentaire: "Les effectifs (5, 9, 4, 2) ne servent pas ici : on regarde les valeurs 0 et 3."
+  - enonce: "Les temps de trajet de 40 élèves sont regroupés en classes : $[0\\,;\\,10[$, $[10\\,;\\,20[$, $[20\\,;\\,30[$ et $[30\\,;\\,40[$ (en minutes). Quelle est l'étendue lue sur l'histogramme ?"
+    solution: "Première borne : 0 ; dernière borne : 40. L'étendue lue est $40 - 0 = 40$ min : tous les trajets durent moins de 40 min, et le temps réel maximum est inférieur à 40 min."
+    commentaire: "Avec des classes, on ne connaît pas les valeurs exactes : on donne l'écart entre les bornes extrêmes, qui est une valeur approchée par excès de l'étendue."
+  - enonce: "Deux élèves ont tous deux 10 de moyenne : notes 8 ; 10 ; 12 pour le premier, 5 ; 10 ; 15 pour le second. Que dit l'étendue ?"
+    solution: "Étendue du premier : $12 - 8 = 4$ ; du second : $15 - 5 = 10$. Les résultats du second sont plus dispersés : il est plus irrégulier."
+contreExemples:
+  - enonce: "Nombre de frères et sœurs : 0 : 5 élèves ; 1 : 9 élèves ; 2 : 4 élèves ; 3 : 2 élèves. « L'étendue est $9 - 2 = 7$. »"
+    pourquoiFaux: "On a utilisé les effectifs. L'étendue se calcule avec les valeurs de la série (0 à 3) : $3 - 0 = 3$."
+  - enonce: "« Deux séries qui ont la même moyenne ont la même étendue. »"
+    pourquoiFaux: "Contre-exemple : 8 ; 10 ; 12 et 5 ; 10 ; 15 ont tous deux pour moyenne 10, mais leurs étendues valent 4 et 10."
+erreursFrequentes:
+  - erreur: "Confondre étendue et moyenne, ou donner la plus grande valeur au lieu de l'écart."
+    cause: "L'élève retient « un indicateur de la série » sans distinguer position (moyenne) et dispersion (étendue)."
+    commentAider: "Demander : « Est-ce que ton résultat dit où se trouve le milieu, ou si les valeurs sont étalées ? » Refaire avec 8, 10, 12 puis 5, 10, 15."
+  - erreur: "Utiliser les effectifs ou les fréquences à la place des valeurs dans un tableau."
+    cause: "Les deux lignes du tableau sont des nombres et l'élève ne se demande pas lequel représente quoi."
+    commentAider: "Faire entourer d'abord la ligne des valeurs, puis souligner la plus petite et la plus grande."
+expliquer:
+  - "Faire l'image d'une règle posée sur une droite graduée : l'étendue est la longueur de règle qu'il faut pour couvrir toutes les valeurs, du plus petit au plus grand."
+  - "Comparer deux joueurs de basket qui marquent en moyenne 10 points par match : l'un marque toujours entre 8 et 12, l'autre alterne entre 5 et 15. Le premier est régulier, le second imprévisible : c'est ce que dit l'étendue."
+  - "Faire constater que l'étendue ne change pas si on duplique des valeurs, mais qu'elle change si on ajoute une valeur extrême."
+questions:
+  - question: "Quelle est l'étendue de la série 4 ; 9 ; 2 ; 7 ?"
+    reponseAttendue: "$9 - 2 = 7$."
+  - question: "Dans un tableau (valeurs et effectifs), utilise-t-on les effectifs pour calculer l'étendue ?"
+    reponseAttendue: "Non : on lit seulement la plus petite et la plus grande valeur."
+  - question: "Deux séries ont la même moyenne. L'une a une étendue de 3, l'autre de 20. Que peut-on dire ?"
+    reponseAttendue: "La première est resserrée autour de la moyenne ; la seconde est beaucoup plus dispersée."
+vocabulaire:
+  - terme: "étendue"
+    definition: "Différence entre la plus grande et la plus petite valeur d'une série."
+  - terme: "dispersion"
+    definition: "Manière dont les valeurs sont étalées : serrées ou éloignées les unes des autres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

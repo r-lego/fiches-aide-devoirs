@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement groupé lecture (comprendre-justifier) + écriture (ecrire-ecrits-reflexifs) : acceptable. Le volet écrit réflexif est traité dans le cœur (attendus, comprendre, 3e exemple, 4e question), pas seulement en pourAllerPlusLoin ; la compétence est la même (justifier un choix par des raisons). Aucun autre fiche ne couvre cet item d'écriture. Volet un peu léger (un seul exemple) mais suffisant."
+      - "Cohérence horsProgramme/rattachements OK. Méthode « j'affirme, je cite, j'explique » présentée comme méthode de classe sans source officielle : usage courant, non présenté comme officiel. Aucune correction factuelle."
   majLe: 2026-11-28

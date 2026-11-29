@@ -1,0 +1,87 @@
+id: maths/racine-carree-problemes-4e
+titre: "Racine carrée : valeur approchée à la calculatrice et problèmes de géométrie"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.racine-carree-valeur-approchee
+  - college-c4-2020.maths.4e.nombres-calculs.racine-carree-geometrie
+prerequis: [maths/racine-carree-4e, maths/pythagore, maths/aire-triangle-5e]
+voirAussi: [maths/ordres-de-grandeur-4e]
+dureeLecture: 5
+enBref: >
+  Quand un nombre n'est pas un carré parfait, sa racine carrée n'est pas un nombre « rond » : on la garde en valeur exacte
+  ($\sqrt{15}$) ou on en donne une valeur approchée avec la calculatrice. On l'utilise pour trouver le côté d'un carré
+  connaissant son aire, un côté d'un triangle rectangle, ou un coefficient d'agrandissement.
+programme:
+  attendus:
+    - "Utiliser la calculatrice pour déterminer une valeur approchée de la racine carrée d'un nombre positif (par exemple 2,65 est une valeur approchée au centième près de $\\sqrt{7}$)."
+    - "Encadrer la racine carrée d'un nombre positif entre deux entiers consécutifs sans en chercher de valeur approchée."
+    - "Utiliser la racine carrée dans des situations géométriques : théorème de Pythagore, agrandissement, réduction et aires."
+    - "Distinguer la valeur exacte (par exemple $\\sqrt{15}$) d'une valeur approchée, et donner les deux quand on le demande."
+  horsProgramme: []
+comprendre: |
+  La racine carrée de 7 n'est pas un nombre entier ni un nombre à virgule qui « s'arrête » : elle s'écrit $\sqrt{7}$ (valeur
+  **exacte**) et la calculatrice donne une valeur **approchée**, par exemple 2,6457513… On l'arrondit selon la précision demandée :
+  $\sqrt{7} \approx 2{,}65$ au centième près. Pour la situer sans calculatrice, on l'encadre entre deux carrés parfaits :
+  $4 < 7 < 9$ donc $2 < \sqrt{7} < 3$.
+  En géométrie, la racine carrée sert à « remonter » d'une aire à une longueur. Un carré d'aire $15\ \text{cm}^2$ a pour côté
+  $\sqrt{15}\ \text{cm}$, donc pour périmètre exact $4 \times \sqrt{15}\ \text{cm}$ (environ $15{,}49\ \text{cm}$). Avec le théorème de
+  Pythagore, on obtient une longueur au carré, donc on prend la racine : si l'hypoténuse mesure $c$ et les côtés de l'angle droit
+  $a$ et $b$, alors $c = \sqrt{a^2 + b^2}$.
+  Pour un agrandissement ou une réduction de rapport $k$, les longueurs sont multipliées par $k$ et les aires par $k^2$ ; la racine carrée
+  permet de retrouver $k$ à partir du rapport des aires.
+methode:
+  etapes:
+    - "Écrire la relation qui lie la longueur cherchée à son carré (aire d'un carré, égalité de Pythagore, rapport des aires)."
+    - "Isoler le carré de la longueur, puis prendre la racine carrée : la longueur est un nombre positif."
+    - "Donner la valeur exacte (avec le symbole $\\sqrt{\\ }$), puis une valeur approchée à la calculatrice, avec la précision demandée et l'unité."
+    - "Contrôler que le résultat est plausible : comparer avec l'encadrement entre deux entiers."
+  redaction: "Sur la copie : « Le carré a pour aire $15\\ \\text{cm}^2$, donc son côté mesure $\\sqrt{15}\\ \\text{cm}$ et son périmètre $4 \\times \\sqrt{15}\\ \\text{cm}$, soit environ $15{,}49\\ \\text{cm}$ au centième près. »"
+exemples:
+  - enonce: "À l'aide de la calculatrice, montrer que 2,65 est une valeur approchée au centième près de $\\sqrt{7}$. Encadrer $\\sqrt{7}$ entre deux entiers consécutifs."
+    solution: "La calculatrice donne $\\sqrt{7} = 2{,}6457\\ldots$, que l'on arrondit à $2{,}65$. Par ailleurs $2^2 = 4 < 7 < 9 = 3^2$, donc $2 < \\sqrt{7} < 3$."
+  - enonce: "Un carré a pour aire $15\\ \\text{cm}^2$. Donner la valeur exacte et une valeur approchée au centième de son périmètre."
+    solution: "Le côté est $\\sqrt{15}\\ \\text{cm}$, donc le périmètre exact est $4 \\times \\sqrt{15}\\ \\text{cm}$, soit environ $15{,}49\\ \\text{cm}$."
+  - enonce: "Dans le triangle ABC rectangle en A, $AB = 4\\ \\text{cm}$ et $AC = 6\\ \\text{cm}$. Calculer BC."
+    solution: "D'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 16 + 36 = 52$, donc $BC = \\sqrt{52}\\ \\text{cm}$, soit environ $7{,}21\\ \\text{cm}$."
+  - enonce: "Un carré d'aire $16\\ \\text{cm}^2$ est agrandi en un carré d'aire $36\\ \\text{cm}^2$. Quel est le coefficient d'agrandissement ?"
+    solution: "Le rapport des aires est $\\frac{36}{16}$, donc $k^2 = \\frac{36}{16}$ et $k = \\sqrt{\\frac{36}{16}} = \\frac{6}{4} = 1{,}5$ (les côtés passent de $4$ à $6\\ \\text{cm}$)."
+contreExemples:
+  - enonce: "« Le carré d'aire $15\\ \\text{cm}^2$ a pour côté $15 \\div 4 = 3{,}75\\ \\text{cm}$ »"
+    pourquoiFaux: "$15 \\div 4$ serait le côté d'un carré de périmètre 15. Ici, le côté $c$ vérifie $c^2 = 15$, donc $c = \\sqrt{15} \\approx 3{,}87\\ \\text{cm}$ (et $3{,}75^2 = 14{,}0625 \\ne 15$)."
+  - enonce: "« Si on double les côtés d'un carré, son aire est doublée »"
+    pourquoiFaux: "L'aire est multipliée par $k^2 = 4$ quand les longueurs sont multipliées par 2. Un carré de côté 3 a pour aire 9, un carré de côté 6 a pour aire 36."
+erreursFrequentes:
+  - erreur: "Donner l'arrondi à la calculatrice comme une valeur exacte, ou oublier de rédiger la valeur exacte demandée."
+    cause: "L'élève confond « résultat affiché par la calculatrice » et « valeur exacte »."
+    commentAider: "Demander : « Si je calcule $2{,}65^2$, est-ce que je trouve exactement 7 ? » Faire écrire d'abord $\\sqrt{7}$, puis « $\\approx$ »."
+  - erreur: "Oublier la racine carrée à la fin dans un calcul de Pythagore (laisser $BC = 52$)."
+    cause: "L'élève s'arrête au carré de la longueur."
+    commentAider: "Faire écrire $BC^2 = 52$, puis demander : « Mais BC, c'est le carré de la longueur ou la longueur ? »"
+expliquer:
+  - "Utiliser un quadrillage : on construit un carré de $15$ carreaux d'aire. Son côté n'est pas un nombre entier de carreaux, mais il est compris entre 3 et 4 (car $9 < 15 < 16$), donc proche de 3,9. La calculatrice affine cette position."
+  - "Relier à la figure de Pythagore : sur chaque côté d'un triangle rectangle on dessine un carré ; l'aire du grand carré est la somme des deux autres. La longueur de l'hypoténuse est le côté de ce grand carré, donc la racine carrée de son aire."
+  - "Pour agrandir, comparer un carré de côté 1 et un carré de côté 3 : l'aire est de 9 fois celle du petit. On voit ainsi que pour les aires on multiplie par $k \\times k$."
+questions:
+  - question: "Entre quels entiers consécutifs se trouve $\\sqrt{7}$ ?"
+    reponseAttendue: "Entre 2 et 3, car $4 < 7 < 9$."
+  - question: "La calculatrice affiche $2{,}6457\\ldots$ pour $\\sqrt{7}$. Quelle est la valeur approchée au centième ?"
+    reponseAttendue: "$2{,}65$."
+  - question: "Quel est le côté d'un carré d'aire $15\\ \\text{cm}^2$ ? Donner la valeur exacte."
+    reponseAttendue: "$\\sqrt{15}\\ \\text{cm}$, environ $3{,}87\\ \\text{cm}$."
+  - question: "Triangle rectangle de côtés de l'angle droit 3 cm et 4 cm : combien mesure l'hypoténuse ?"
+    reponseAttendue: "$\\sqrt{9 + 16} = \\sqrt{25} = 5\\ \\text{cm}$."
+  - question: "Si les longueurs sont multipliées par 3, par combien l'aire est-elle multipliée ?"
+    reponseAttendue: "Par $3^2 = 9$."
+vocabulaire:
+  - terme: "valeur exacte"
+    definition: "Écriture qui représente exactement le nombre, par exemple $\\sqrt{15}$ ou $4\\sqrt{15}$."
+  - terme: "valeur approchée"
+    definition: "Nombre décimal proche de la valeur exacte, donné avec une précision (au dixième, au centième près…)."
+pourAllerPlusLoin: |
+  Les nombres comme $\sqrt{2}$ ou $\sqrt{15}$ n'ont pas d'écriture décimale qui se termine ni qui se répète : ce sont des nombres irrationnels.
+  Cela explique pourquoi on ne peut pas les écrire exactement avec une fraction.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

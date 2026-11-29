@@ -1,0 +1,86 @@
+id: maths/evolution-coefficient-multiplicateur-3e
+titre: "Taux d'évolution et coefficient multiplicateur"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.pourcentage-evolution
+prerequis: [maths/pourcentages-proportions-5e, maths/proportionnalite-reconnaitre-situations-5e]
+voirAussi: [maths/proportionnalite-geometrie-3e, maths/fonction-lineaire-3e]
+dureeLecture: 4
+enBref: >
+  Une augmentation de 5 % revient à multiplier par 1,05 ; une baisse de 20 % revient à multiplier par
+  0,8. Le nombre par lequel on multiplie s'appelle le coefficient multiplicateur : c'est 1 plus le taux
+  pour une hausse, 1 moins le taux pour une baisse. On passe d'un taux à un coefficient, et inversement.
+programme:
+  attendus:
+    - "Utiliser le lien entre pourcentage d'évolution et coefficient multiplicateur : augmentation de $t\\ \\%$ ↔ multiplication par $1 + \\frac{t}{100}$, baisse de $t\\ \\%$ ↔ multiplication par $1 - \\frac{t}{100}$."
+    - "Calculer une valeur finale à partir d'une valeur initiale et d'un taux d'évolution."
+    - "Retrouver le taux d'évolution à partir d'un coefficient multiplicateur ou de deux valeurs."
+  horsProgramme: []
+comprendre: |
+  Augmenter un prix de 5 %, c'est lui ajouter 5 % de lui-même. Le prix final vaut donc 100 % + 5 % = 105 % du prix de départ,
+  soit $1{,}05$ fois le prix initial. On calcule en une seule opération : prix final $=$ prix initial $\times 1{,}05$.
+  Le nombre $1{,}05$ est le **coefficient multiplicateur**. Dans une baisse de 20 %, on garde 100 % − 20 % = 80 % du
+  prix : le coefficient est $0{,}8$.
+  Règle : pour une évolution de taux $t\ \%$, le coefficient multiplicateur vaut $1 + \frac{t}{100}$ pour une hausse,
+  $1 - \frac{t}{100}$ pour une baisse. Un coefficient supérieur à 1 correspond à une hausse, un coefficient inférieur à 1 à une baisse.
+  Dans l'autre sens : $1{,}12$ correspond à une hausse de 12 % ; $0{,}92$ à une baisse de 8 % (car $1 - 0{,}92 = 0{,}08$).
+  On retrouve le coefficient à partir de deux valeurs : $\frac{\text{valeur finale}}{\text{valeur initiale}}$.
+  Enfin, pour retrouver la valeur de départ, on **divise** la valeur finale par le coefficient. Ce n'est pas la même chose
+  qu'enlever ou ajouter le pourcentage à la valeur finale, car le pourcentage s'applique à la valeur de départ.
+methode:
+  etapes:
+    - "Dire s'il s'agit d'une hausse ou d'une baisse et lire le taux (en pourcentage)."
+    - "Calculer le coefficient multiplicateur : $1 + \\frac{t}{100}$ pour une hausse, $1 - \\frac{t}{100}$ pour une baisse."
+    - "Valeur finale = valeur initiale $\\times$ coefficient."
+    - "Pour retrouver le taux : calculer valeur finale ÷ valeur initiale, puis lire la hausse (au-dessus de 1) ou la baisse (en dessous de 1)."
+    - "Pour retrouver la valeur initiale : valeur finale ÷ coefficient. Conclure avec l'unité."
+  redaction: "« Une baisse de 20 % correspond à un coefficient multiplicateur de $1 - \\frac{20}{100} = 0{,}8$. Le nouveau prix est $45 \\times 0{,}8 = 36$ €. »"
+exemples:
+  - enonce: "Un article coûte 80 €. Son prix augmente de 5 %. Quel est le nouveau prix ?"
+    solution: "Coefficient multiplicateur : $1 + \\frac{5}{100} = 1{,}05$. Nouveau prix : $80 \\times 1{,}05 = 84$ €."
+  - enonce: "Un article coûte 45 €. Il est soldé avec une réduction de 20 %. Quel est le prix soldé ?"
+    solution: "Coefficient multiplicateur : $1 - \\frac{20}{100} = 0{,}8$. Prix soldé : $45 \\times 0{,}8 = 36$ €."
+  - enonce: "Le prix d'un abonnement passe de 250 € à 280 €. Quel est le taux d'évolution ?"
+    solution: "Coefficient multiplicateur : $\\frac{280}{250} = 1{,}12$. Or $1{,}12 = 1 + \\frac{12}{100}$ : c'est une hausse de 12 %."
+    commentaire: "Vérification : $250 \\times 1{,}12 = 280$."
+  - enonce: "Après une baisse de 20 %, un manteau coûte 60 €. Quel était son prix avant la baisse ?"
+    solution: "Le coefficient est 0,8, donc prix initial $\\times 0{,}8 = 60$. Prix initial : $60 \\div 0{,}8 = 75$ €."
+    commentaire: "Vérification : $75 \\times 0{,}8 = 60$. Ajouter 20 % à 60 € (donner 72 €) serait faux : 20 % s'applique à 75 €, pas à 60 €."
+contreExemples:
+  - enonce: "« Pour augmenter un prix de 5 %, on le multiplie par 0,05. »"
+    pourquoiFaux: "Multiplier par 0,05 revient à calculer 5 % du prix, pas à l'augmenter. Pour ajouter 5 %, on multiplie par $1 + 0{,}05 = 1{,}05$. Contrôle : 80 € augmentés de 5 % valent 84 € (non 4 €)."
+  - enonce: "« Après une baisse de 20 %, un article coûte 60 €. Son prix initial est $60 + 20\\ \\% \\text{ de } 60 = 72$ €. »"
+    pourquoiFaux: "Le pourcentage s'applique au prix initial, pas au prix final. Le prix initial vérifie $\\text{prix initial} \\times 0{,}8 = 60$, donc il vaut 75 €. Avec 72 € on aurait $72 \\times 0{,}8 = 57{,}6$ €, pas 60 €."
+erreursFrequentes:
+  - erreur: "Écrire le coefficient d'une baisse de 20 % comme 0,2 (ou 1,2)."
+    cause: "L'élève retient « 20 % donne 0,2 » sans se demander ce qui reste après la baisse."
+    commentAider: "Demander : « Après une baisse de 20 %, quelle part du prix reste-t-il ? » 80 %, donc 0,8. Faire vérifier avec 100 € : 100 − 20 = 80."
+  - erreur: "Calculer d'abord le pourcentage puis oublier de l'ajouter (ou de le retrancher)."
+    cause: "L'élève fait deux étapes (5 % de 80 = 4) et s'arrête à la première."
+    commentAider: "Montrer que le coefficient donne le résultat en une seule opération, et faire comparer avec le calcul en deux étapes."
+expliquer:
+  - "Prendre 100 € comme prix de départ : une hausse de 5 % donne 105 €, une baisse de 20 % donne 80 €. Le prix final est le coefficient, multiplié par 100."
+  - "Utiliser un tableau de proportionnalité : 100 → 105 ; 80 → ? Le coefficient 1,05 est le coefficient de proportionnalité de ce tableau."
+  - "Faire le lien avec la lecture d'un coefficient : 1,12 → « 12 % de plus », 0,92 → « 8 % de moins »."
+questions:
+  - question: "Par quel nombre multiplie-t-on pour augmenter de 5 % ?"
+    reponseAttendue: "Par 1,05."
+  - question: "Par quel nombre multiplie-t-on pour diminuer de 20 % ?"
+    reponseAttendue: "Par 0,8."
+  - question: "Quelle évolution correspond à la multiplication par 1,35 ?"
+    reponseAttendue: "Une augmentation de 35 %."
+  - question: "Un prix de 200 € baisse de 15 %. Quel est le nouveau prix ?"
+    reponseAttendue: "Coefficient $1 - 0{,}15 = 0{,}85$ ; $200 \\times 0{,}85 = 170$ €."
+  - question: "Un vélo passe de 400 € à 340 €. Quel est le taux d'évolution ?"
+    reponseAttendue: "$\\frac{340}{400} = 0{,}85$ : une baisse de 15 %."
+vocabulaire:
+  - terme: "taux d'évolution"
+    definition: "Pourcentage dont une quantité augmente (hausse) ou diminue (baisse)."
+  - terme: "coefficient multiplicateur"
+    definition: "Nombre par lequel on multiplie la valeur initiale pour obtenir la valeur finale."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

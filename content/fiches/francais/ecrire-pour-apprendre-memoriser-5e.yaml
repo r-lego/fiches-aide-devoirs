@@ -28,7 +28,7 @@ comprendre: |
   détails (exemples, chiffres, anecdotes) servent à illustrer cette idée.
   Selon l'usage, on choisit un **support** : le cahier pour garder une trace, des fiches pour réviser, une carte mentale
   pour relier les idées, un tableau pour comparer, une liste pour ne rien oublier, un document numérique pour
-  retravailler facilement. Le support n'est jamais obligatoire : on choisit le plus adapté pour soi.
+  retravailler facilement. Le support est souvent laissé au choix de l'élève : on prend le plus adapté pour soi (sauf consigne du professeur).
 methode:
   etapes:
     - "Lire ou écouter le message en entier, sans noter."
@@ -84,5 +84,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (comprendre) : « Le support n'est jamais obligatoire » remplacé par une formulation prudente (le professeur peut imposer un support)."
+      - "Les 3 sous-items de l'item sont couverts dans le coeur."
   majLe: 2026-11-28

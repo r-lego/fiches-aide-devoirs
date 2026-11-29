@@ -59,7 +59,7 @@ erreursFrequentes:
     cause: "L'élève ne comble pas les colonnes vides avec des zéros."
     commentAider: "Faire écrire un chiffre par colonne et rayer les colonnes vides en zéros avant de lire."
 expliquer:
-  - "Montrer un récipient d'un litre (brique de lait) et un cube de 10 cm d'arête (en carton) : le cube pleine d'eau contient exactement 1 litre. L'élève voit que 1 L = 1 dm³."
+  - "Montrer un récipient d'un litre (brique de lait) et un cube de 10 cm d'arête (en carton) : le cube plein d'eau contient exactement 1 litre. L'élève voit que 1 L = 1 dm³."
   - "Pour 1 dm³ = 1 000 cm³ : empiler des couches de 10 × 10 cubes d'un centimètre, sur 10 étages."
   - "Pour retenir que les volumes vont de 1 000 en 1 000 : dans le tableau, chaque unité occupe trois colonnes (centaines, dizaines, unités), alors qu'une unité de capacité n'en occupe qu'une."
 questions:
@@ -80,5 +80,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction orthographique (expliquer) : « le cube pleine d'eau » devient « le cube plein d'eau »."
+      - "Conversions recalculées et justes (3 200 cm³ ; 2,5 L ; 750 L ; 60 L ; 3,5 L ; 1 L) ; contre-exemples réellement faux."
+      - "Mineur : la dernière piste d'expliquer (trois colonnes par unité) répète en partie comprendre."
   majLe: 2026-11-28

@@ -86,5 +86,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement a l'item parent couvert dans le coeur : les cinq sous-items (posture d'auditeur, message oral interview/reportage, reformulation explicite/implicite, genres de discours, ressenti) apparaissent dans attendus, comprendre, methode, exemples et questions."
+      - "Cohérence horsProgramme (prise de notes avec abreviations) compatible avec la methode (quelques mots-cles)."
+      - "Aucune erreur factuelle ; analogie de la peche developpee ; cardinalites conformes."
   majLe: 2026-11-28

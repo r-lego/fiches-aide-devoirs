@@ -90,5 +90,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Trois rattachements (consolider les acquis, constituants syntaxiques, manipulations et construction du verbe) couverts dans attendus, comprendre, méthode, exemples et questions."
+      - "Analyses des exemples vérifiées ; terminologie conforme (groupe sujet, groupe verbal, verbe attributif, complément circonstanciel) ; phrases complexes en horsProgramme, non exigées par les items rattachés."
+      - "Mineur : pas d'exemple avec COI analysé en entier (mentionné dans comprendre et méthode)."
   majLe: 2026-11-28

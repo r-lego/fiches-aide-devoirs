@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (tables, carrés de 0 à 144, 3 m² = 300 dm², 2 500 cm² = 25 dm², 2,5 dm³ = 2 500 cm³, 4 000 dm³ = 4 m³, 3 dm² = 300 cm², 5 000 cm³ = 5 dm³) : exacts. Aucune correction nécessaire."
+      - "Les deux rattachements (puissances-automatismes : tables et unités d'aire et de volume ; carres-0-12) sont couverts dans le cœur. Les relations entre unités sont traitées comme attendu ; le référentiel ne demande littéralement que de « connaître les unités », la conversion détaillée relève aussi de l'item 5e unites-volume-capacite, signalé en horsProgramme pour la capacité."
+      - "Mineur : prérequis maths/operations-sens-6e inexistant (avertissement toléré)."
   majLe: 2026-11-28

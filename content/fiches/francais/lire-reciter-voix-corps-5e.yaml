@@ -88,5 +88,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement groupé justifié : item « Lire à voix haute, seul ou à plusieurs » (lecture aisée devant auditoire, expressivité, récitation, amélioration de la lecture oralisée) et item oral « Dire, lire, jouer un texte » (lire et réciter avec fluidité, voix et corps, pratique théâtrale) sont tous deux traités dans attendus, comprendre, methode, exemples et questions ; la pratique théâtrale reste légère (un paragraphe de comprendre, une piste expliquer) mais présente."
+      - "Aucune erreur relevée, aucune correction faite."
   majLe: 2026-11-28

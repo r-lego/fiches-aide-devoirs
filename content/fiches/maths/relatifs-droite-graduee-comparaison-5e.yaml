@@ -91,5 +91,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les exemples recalculés : corrects ; les trois rattachements (abscisse, opposé et valeur absolue, comparaison) sont couverts dans le cœur."
+      - "Notation |x| : présentée comme facultative (« si la classe a vu cette notation »), ce qui est cohérent avec l'extrait qui ne l'exige pas ; elle n'est pas exigée ailleurs dans la fiche."
+      - "Remarque mineure : l'expliquer « droite graduée » reprend en partie l'idée déjà dans comprendre ; les autres pistes sont distinctes."
   majLe: 2026-11-28

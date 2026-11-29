@@ -29,13 +29,13 @@ comprendre: |
   Enfin, une proposition peut être **subordonnée** à une autre : elle dépend d'elle et lui est reliée par un mot subordonnant
   (que, quand, parce que, si, qui…). « Nous restons à la maison **parce qu'**il pleut. » La proposition subordonnée n'a pas de
   sens complet seule, et on peut souvent la déplacer en tête de phrase.
-  Dans les trois cas, le **sens** de la relation (cause, conséquence, opposition, but…) peut être présent sans mot de liaison.
+  Quelle que soit la relation, un lien de **sens** (cause, conséquence, opposition, but…) existe entre les propositions, même quand aucun mot de liaison ne le dit (juxtaposition).
 methode:
   etapes:
     - "Repérer les verbes conjugués et délimiter chaque proposition."
     - "Regarder entre les propositions : un signe de ponctuation seul (juxtaposition) ou un mot de liaison ?"
-    - "S'il y a un mot de liaison, voir s'il fait partie de la liste « mais, ou, et, donc, or, ni, car » (coordination) ; sinon, c'est un mot subordonnant (subordination)."
-    - "Vérifier par la manipulation : déplacer la proposition en début de phrase. Avec un mot subordonnant, c'est possible ; avec un mot coordonnant, ce ne l'est pas."
+    - "S'il y a un mot de liaison, voir s'il fait partie de la liste « mais, ou, et, donc, or, ni, car » (coordination) ; sinon, voir si c'est un mot subordonnant comme « que », « quand », « parce que », « si » (subordination)."
+    - "Vérifier par la manipulation : déplacer la proposition en début de phrase. Avec un mot subordonnant comme « parce que » ou « quand », c'est le plus souvent possible ; avec un mot coordonnant, ce ne l'est pas."
     - "Dire le sens de la relation : cause, conséquence, opposition, addition…"
   redaction: "Sur la copie : « Les deux propositions sont reliées par « donc », un mot coordonnant : elles sont coordonnées. Le sens est une conséquence. »"
 exemples:
@@ -93,5 +93,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (methode, étape 3) : « sinon, c'est un mot subordonnant » était faux pour les adverbes de liaison (puis, pourtant…) ; reformulé en « voir si c'est un mot subordonnant »."
+      - "Correction factuelle (methode, étape 4) : le test du déplacement « possible avec un subordonnant » ne marche pas pour une complétive (« Je pense qu'il viendra ») ; ajout de « le plus souvent » et d'exemples de subordonnants."
+      - "Correction (comprendre) : « Dans les trois cas, le sens peut être présent sans mot de liaison » était contradictoire pour la subordination ; reformulé."
+      - "Mineur : « donc » est classé coordonnant (conforme aux mots-clés du référentiel) bien que mobile ; sans incidence au niveau."
   majLe: 2026-11-28

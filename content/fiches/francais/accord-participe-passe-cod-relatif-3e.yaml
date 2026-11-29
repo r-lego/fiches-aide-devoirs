@@ -1,0 +1,96 @@
+id: francais/accord-participe-passe-cod-relatif-3e
+titre: "L'accord du participe passé avec avoir : le COD pronom relatif « que »"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.accord-participe-passe
+prerequis: [francais/accord-participe-passe, francais/accord-participe-passe-5e]
+voirAussi: [francais/proposition-relative-pronom-relatif-3e, francais/accord-sujet-verbe-cas-complexes-3e]
+dureeLecture: 5
+enBref: >
+  Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD s'il est placé avant le verbe.
+  En 3e, ce COD peut être le pronom relatif « que » : le participe s'accorde alors avec le nom
+  que « que » remplace, son antécédent. Exemple : « Les photos que j'ai prises ».
+programme:
+  attendus:
+    - "Consolider l'accord du participe passé employé avec avoir : pas d'accord avec le sujet, accord avec le COD seulement s'il est placé avant le verbe."
+    - "Accorder correctement le participe passé quand le COD est un pronom personnel placé avant le verbe (me, m', te, t', le, la, l', nous, vous, les)."
+    - "Accorder correctement le participe passé quand le COD est un pronom relatif (« que » ou « qu' »), en retrouvant son antécédent."
+  horsProgramme: []
+comprendre: |
+  Rappel : avec **avoir**, le participe passé ne s'accorde pas avec le sujet. Il s'accorde avec le COD, mais
+  seulement si ce COD est **placé avant le verbe**. Cela vaut pour un pronom personnel (« Ces clés, je les ai trouvées »)
+  et, en 3e, pour le pronom relatif « que ».
+  Dans « Les photos que j'ai prises sont réussies », « que » est un pronom relatif : il remplace « les photos » (son
+  **antécédent**) et reprend ce nom dans la proposition relative « que j'ai prises ». Dans cette proposition, « que » est le COD du verbe
+  « ai pris » : on a pris quoi ? les photos. Ce COD est avant le verbe, donc le participe s'accorde avec lui, en genre et
+  en nombre : féminin pluriel, « prises ».
+  Pour accorder, il faut donc remonter de « que » à son antécédent. Attention aux mots qui se trouvent entre les deux :
+  dans « Voici les photos que mes parents ont prises », le sujet « mes parents » (masculin pluriel) ne commande pas
+  le participe. Et ne pas confondre « que » avec « qui » : « qui » est le plus souvent sujet, jamais un COD antéposé qui
+  déclenche l'accord du participe avec avoir.
+methode:
+  etapes:
+    - "Repérer le participe passé et vérifier que l'auxiliaire est avoir."
+    - "Chercher le COD du verbe : poser la question « quoi ? » ou « qui ? » après le verbe conjugué."
+    - "Si le COD est « que » (ou « qu' »), repérer son antécédent : le nom que ce pronom remplace, juste avant lui."
+    - "Vérifier que ce COD est placé avant le verbe : si oui, accorder le participe avec lui (genre et nombre) ; si le COD est après le verbe ou absent, ne rien changer."
+    - "Relire en remplaçant « que » par l'antécédent placé après le verbe (« j'ai pris les photos ») : on voit que c'est bien lui qui commande l'accord."
+  redaction: "À l'oral : « Auxiliaire avoir, COD « que » qui remplace « les photos », placé avant le verbe, féminin pluriel : j'écris « prises ». »"
+exemples:
+  - enonce: "Écrire correctement le participe passé : « Les fleurs que Léa a **cueilli…** sont dans le vase. »"
+    solution: "Les fleurs que Léa a **cueillies** sont dans le vase."
+    commentaire: "Léa a cueilli quoi ? « que » = les fleurs, féminin pluriel, placé avant le verbe : accord."
+  - enonce: "Écrire correctement le participe passé : « Le livre que j'ai **lu…** hier était passionnant. »"
+    solution: "Le livre que j'ai **lu** hier était passionnant."
+    commentaire: "« que » = le livre, masculin singulier : le participe ne change pas."
+  - enonce: "Écrire correctement le participe passé : « Voici les photos que mes parents ont **pris…** pendant l'été. »"
+    solution: "Voici les photos que mes parents ont **prises** pendant l'été."
+    commentaire: "Le sujet « mes parents » est masculin pluriel, mais il ne compte pas avec avoir. Le COD « que » = les photos, féminin pluriel."
+  - enonce: "Écrire correctement le participe passé : « Les histoires que ma grand-mère m'a **raconté…** m'ont fait rêver. »"
+    solution: "Les histoires que ma grand-mère m'a **racontées** m'ont fait rêver."
+    commentaire: "Le pronom « m' » est ici un complément d'objet indirect (raconter à moi) : le COD est « que » = les histoires."
+contreExemples:
+  - enonce: "(Phrase fausse) « Les photos que j'ai pris sont réussies. »"
+    pourquoiFaux: "Le COD « que » remplace « les photos » (féminin pluriel) et il est placé avant le verbe : le participe doit s'accorder, « prises »."
+  - enonce: "(Phrase fausse) « Les voisins qui ont prévenus la police sont partis. »"
+    pourquoiFaux: "Ici « qui » est le sujet de « ont prévenu » ; le COD est « la police », placé après le verbe. Le participe reste invariable : « ont prévenu »."
+  - enonce: "(Phrase fausse) « Les fleurs que Léa a cueillie sont belles. »"
+    pourquoiFaux: "Le participe est resté au singulier, alors que « que » remplace « les fleurs » (féminin pluriel) : il faut « cueillies »."
+erreursFrequentes:
+  - erreur: "Accorder le participe avec le sujet de la relative (« Les photos que mes parents ont pris… » devient « prisent » ou « pris » masculin pluriel)."
+    cause: "L'élève cherche le nom le plus proche du participe, qui est ici le sujet « mes parents »."
+    commentAider: "Faire d'abord entourer l'auxiliaire avoir, puis demander : « Qu'est-ce que mes parents ont pris ? » La réponse « les photos » est l'antécédent de « que »."
+  - erreur: "Ne pas voir que « que » est un COD et laisser le participe invariable."
+    cause: "« que » est un petit mot qui ne ressemble pas à un nom ; l'élève pense qu'il n'apporte ni genre ni nombre."
+    commentAider: "Faire remplacer « que » par son antécédent placé après le verbe : « mes parents ont pris les photos ». Faire dire de quoi il s'agit, puis accorder."
+  - erreur: "Confondre « que » et « qui » et accorder avec l'antécédent de « qui »."
+    cause: "Les deux pronoms relatifs introduisent une relative et se ressemblent."
+    commentAider: "Demander la fonction : « qui » est le sujet du verbe (« qui a prévenu » : qui prévient ?), « que » est le COD. Seul le COD placé avant fait accorder le participe."
+expliquer:
+  - "Faire un test de « retour à l'ordre habituel » : on remet le COD après le verbe (« mes parents ont pris les photos »). Dans cet ordre, on n'accorde pas ; quand le COD passe devant, le participe doit « se souvenir » de lui. Cette image aide à comprendre pourquoi seul un COD placé avant compte."
+  - "Faire entendre le féminin en changeant de verbe : « les photos que j'ai prises » devient « les lettres que j'ai écrites » ; le [t] ou le [z] prononcé trahit le féminin. Pour les verbes dont le féminin ne s'entend pas (« cueillies »), remplacer mentalement par « prendre » ou « mettre » pour décider."
+  - "Faire écrire sur deux lignes : la proposition relative (« que mes parents ont pris ») et, en dessous, la phrase avec l'antécédent (« mes parents ont pris les photos »). Le lien entre les deux se voit à l'œil."
+questions:
+  - question: "Dans « Les gâteaux que Maya a fait… », comment écrit-on le participe, et pourquoi ?"
+    reponseAttendue: "« faits » : le COD « que » remplace « les gâteaux » (masculin pluriel), placé avant le verbe avec avoir."
+  - question: "Complète : « La chanson que nous avons chanté… hier. » Quel est l'antécédent de « que » ?"
+    reponseAttendue: "« chantée » : l'antécédent est « la chanson », féminin singulier, COD placé avant le verbe."
+  - question: "Pourquoi écrit-on « Les élèves qui ont écouté la consigne » sans accord de « écouté » ?"
+    reponseAttendue: "« qui » est le sujet ; le COD « la consigne » est après le verbe, donc le participe est invariable."
+  - question: "Dans « Les lettres que ses amis lui ont écrit… », le pronom « lui » est-il le COD ?"
+    reponseAttendue: "Non, « lui » est un complément d'objet indirect (écrit à lui). Le COD est « que » = les lettres : « écrites »."
+vocabulaire:
+  - terme: "pronom relatif"
+    definition: "Mot qui remplace un nom déjà cité (l'antécédent) et introduit une proposition relative : « que », « qui », « dont », « où »…"
+  - terme: "antécédent"
+    definition: "Le nom (ou groupe nominal) que remplace le pronom relatif, placé juste avant lui."
+  - terme: "COD antéposé"
+    definition: "COD placé avant le verbe. Avec avoir, c'est lui qui peut faire accorder le participe passé."
+pourAllerPlusLoin: |
+  Dans la même logique, le COD antéposé peut aussi être un groupe introduit par « quel » ou « combien de » :
+  « Quelle histoire as-tu lue ? », « Combien de livres as-tu lus ? ». Ce n'est pas la difficulté centrale de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

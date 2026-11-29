@@ -1,0 +1,89 @@
+id: francais/propositions-subordonnees-3e
+titre: "Les propositions subordonnées et leur fonction dans la phrase"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.propositions-subordonnees
+  - college-c4-2020.francais.3e.etude-de-la-langue.fonction-propositions-subordonnees
+prerequis: [francais/propositions-subordonnees-4e, francais/juxtaposition-coordination-subordination-6e, francais/relations-entre-propositions-5e]
+voirAussi: [francais/proposition-relative-pronom-relatif-3e]
+dureeLecture: 5
+enBref: >
+  Une proposition subordonnée dépend d'une proposition principale et ne peut pas rester seule. Il en existe plusieurs
+  sortes : conjonctive, interrogative indirecte, relative, infinitive, participiale. Chacune a une fonction dans la phrase
+  complexe (COD, complément circonstanciel, complément de l'antécédent…).
+programme:
+  attendus:
+    - "Reconnaître les cinq sortes de propositions subordonnées : conjonctive, interrogative indirecte, relative, infinitive, participiale."
+    - "Repérer leur position et leur relation avec la proposition principale."
+    - "Comprendre la fonction grammaticale d'une proposition subordonnée dans la phrase (COD, complément circonstanciel, complément de l'antécédent…)."
+  horsProgramme: []
+comprendre: |
+  Une **phrase complexe** a plusieurs propositions (un verbe conjugué ou un verbe avec son sujet par proposition). La **subordonnée** dépend d'une
+  **principale** : seule, elle n'a pas de sens complet. On repère la sorte à son mot introducteur.
+  - **Conjonctive** : introduite par une conjonction de subordination (que, quand, parce que, si, pour que…). « Je sais **que tu viendras** » (COD) ; « Nous sommes rentrés **parce qu'il pleuvait** » (complément circonstanciel de cause).
+  - **Interrogative indirecte** : une question rapportée, sans point d'interrogation, introduite par « si », « qui », « ce que »… « Je me demande **si elle viendra** » (COD).
+  - **Relative** : introduite par un pronom relatif ; elle complète son antécédent.
+  - **Infinitive** : verbe à l'infinitif avec son propre sujet, sans mot introducteur : « J'entends **les oiseaux chanter** » (COD).
+  - **Participiale** : participe avec son propre sujet : « **Le soleil étant couché**, nous avons allumé un feu » (complément circonstanciel).
+  Pour trouver la **fonction**, on remplace la subordonnée par un mot simple : « Je sais **cela** » (COD) ; « Nous sommes rentrés **hier** » (complément circonstanciel).
+methode:
+  etapes:
+    - "Repérer les verbes conjugués (ou à l'infinitif ou au participe avec leur sujet) pour compter les propositions."
+    - "Trouver la proposition principale : celle qui garde du sens quand on supprime l'autre."
+    - "Identifier le mot qui introduit la subordonnée (conjonction, pronom relatif, mot interrogatif) ou son absence (infinitive, participiale)."
+    - "Nommer la sorte de subordonnée."
+    - "Trouver la fonction : remplacer la subordonnée par « cela » (COD), par « là » ou « alors » (complément circonstanciel), ou voir qu'elle complète un nom (relative)."
+  redaction: "À l'oral : « « que tu viendras » est une subordonnée conjonctive, COD de « sais » : je sais cela. »"
+exemples:
+  - enonce: "Analyser : « Je pense **que tu as raison**. »"
+    solution: "Subordonnée conjonctive introduite par « que » ; fonction : COD du verbe « pense »."
+    commentaire: "Test : « Je pense cela »."
+  - enonce: "Analyser : « Je me demande **si elle viendra**. »"
+    solution: "Subordonnée interrogative indirecte, introduite par « si » ; fonction : COD de « demande »."
+    commentaire: "Le point d'interrogation disparaît : c'est une question rapportée."
+  - enonce: "Analyser : « J'entends **les oiseaux chanter**. »"
+    solution: "Subordonnée infinitive : le verbe « chanter » est à l'infinitif et a son sujet « les oiseaux » ; fonction : COD de « entends »."
+    commentaire: "Aucun mot introducteur : c'est la marque de l'infinitive."
+  - enonce: "Analyser : « **Le soleil étant couché**, nous avons allumé un feu. »"
+    solution: "Subordonnée participiale : le participe « étant » a son sujet « le soleil » ; fonction : complément circonstanciel (de temps ou de cause)."
+    commentaire: "On peut la remplacer par « Quand le soleil s'est couché » (conjonctive) pour comprendre le sens."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Dans « Je sais que tu viens », « que » est un pronom relatif. »"
+    pourquoiFaux: "« que » ne remplace aucun nom : c'est une conjonction de subordination, qui introduit une subordonnée conjonctive."
+  - enonce: "(Affirmation fausse) « Une proposition subordonnée peut former une phrase à elle seule. »"
+    pourquoiFaux: "Une subordonnée dépend d'une proposition principale : seule, elle est incomplète (« parce qu'il pleuvait »)."
+erreursFrequentes:
+  - erreur: "Confondre subordonnée conjonctive et relative parce que les deux commencent par « que »."
+    cause: "Le mot « que » peut être conjonction ou pronom relatif."
+    commentAider: "Chercher un antécédent : si « que » remplace un nom, c'est une relative ; sinon c'est une conjonction."
+  - erreur: "Ne pas voir la subordonnée infinitive ou participiale parce qu'il n'y a pas de mot introducteur."
+    cause: "L'élève cherche toujours un mot de liaison (« que », « qui »…)."
+    commentAider: "Chercher un verbe à l'infinitif ou un participe qui a son propre sujet exprimé (« les oiseaux chanter », « le soleil étant couché »)."
+expliquer:
+  - "Faire un schéma de la phrase sous forme de poupées russes : la principale contient une place pour la subordonnée (COD, complément circonstanciel…), un peu comme on glisse une pièce dans un puzzle."
+  - "Utiliser le test du remplacement par « cela » : si l'on peut remplacer la subordonnée par « cela », elle est COD. Si on peut la déplacer ou la supprimer, elle est plutôt complément circonstanciel."
+  - "Faire transformer une infinitive ou une participiale en conjonctive (« J'entends que les oiseaux chantent », « Quand le soleil s'est couché ») : on voit que c'est la même fonction, avec une forme plus ramassée."
+questions:
+  - question: "Dans « Il dit qu'il est malade », quelle est la subordonnée et sa fonction ?"
+    reponseAttendue: "« qu'il est malade », subordonnée conjonctive, COD de « dit »."
+  - question: "Dans « Je ne sais pas qui a gagné », de quelle sorte de subordonnée s'agit-il ?"
+    reponseAttendue: "Interrogative indirecte : question rapportée, introduite par « qui »."
+  - question: "Dans « Elle regarde les enfants jouer », quelle est la subordonnée ?"
+    reponseAttendue: "« les enfants jouer » : subordonnée infinitive, COD de « regarde »."
+  - question: "Dans « La pluie ayant cessé, nous sommes sortis », quelle est la fonction de la subordonnée ?"
+    reponseAttendue: "Participiale, complément circonstanciel (de temps ou de cause)."
+vocabulaire:
+  - terme: "proposition principale"
+    definition: "Proposition dont dépend une subordonnée ; elle a un sens complet sans elle."
+  - terme: "proposition subordonnée"
+    definition: "Proposition qui dépend d'une autre et complète un mot ou un groupe de la principale."
+  - terme: "conjonction de subordination"
+    definition: "Mot qui relie une subordonnée à sa principale (que, quand, parce que, si…)."
+pourAllerPlusLoin: |
+  La relative est étudiée à part (voir la fiche sur la proposition relative). Les nuances du sens des conjonctions
+  (cause, conséquence, but, condition…) relèvent aussi des compléments circonstanciels.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

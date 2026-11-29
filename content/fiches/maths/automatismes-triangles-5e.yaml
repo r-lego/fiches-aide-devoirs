@@ -78,5 +78,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois automatismes « Triangles » (schéma codé, 3e angle, médiatrice et cercle circonscrit) sont couverts ; calculs recalculés, corrects."
+      - "Mineur : prerequis maths/triangles-particuliers-6e est signalé par content:check comme fiche inexistante (avertissement, fiche pas encore écrite)."
   majLe: 2026-11-28

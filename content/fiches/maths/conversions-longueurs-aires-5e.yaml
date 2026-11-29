@@ -77,5 +77,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Toutes les conversions et les problèmes recalculés (30 000 cm², 0,25 m², 13,5 m², 135 000 cm², 150 carreaux, 1 m², 35 cm, 700 cm²) sont justes ; contre-exemples réellement faux."
+      - "Mineur : les km² ne sont pas cités ; l'extrait ne les exige pas explicitement."
   majLe: 2026-11-28

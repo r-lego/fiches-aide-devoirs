@@ -40,7 +40,7 @@ exemples:
   - enonce: "« Tom était en retard. Pourtant, il avait couru. L'écolier arriva essoufflé devant la porte fermée. » Une information explicite ?"
     solution: "Tom était en retard ; il avait couru ; la porte était fermée. Ces informations sont écrites dans le texte."
   - enonce: "Dans le même texte, une information implicite ?"
-    solution: "Tom est très fatigué, il a couru vite et longtemps : le texte dit seulement qu'il « arriva essoufflé », et on le déduit."
+    solution: "Tom est fatigué par sa course et la classe a sans doute déjà commencé : le texte dit seulement qu'il « arriva essoufflé » devant « la porte fermée », et on le déduit."
     commentaire: "On peut aussi déduire qu'il craint d'être puni : cette inférence est plus fragile, car aucun indice ne l'affirme."
   - enonce: "Dans le même texte, que marque le mot « Pourtant » ?"
     solution: "Une opposition : on s'attendrait à ce que Tom ne soit pas en retard puisqu'il a couru, mais il l'est quand même."
@@ -84,5 +84,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (exemples, 2e exemple) : la solution disait que Tom « a couru vite et longtemps » comme information implicite, alors que le texte donné écrit explicitement « il avait couru » (et le 1er exemple le range parmi les explicites). Remplacée par une déduction réellement implicite : Tom est fatigué par sa course et la classe a sans doute déjà commencé (porte fermée)."
+      - "Item couvert dans le cœur (explicite/implicite, liens logiques, reprises nominales) ; horsProgramme cohérent avec l'extrait."
   majLe: 2026-11-28

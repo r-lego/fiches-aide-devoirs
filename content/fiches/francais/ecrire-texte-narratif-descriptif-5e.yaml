@@ -45,7 +45,7 @@ exemples:
   - enonce: "Décrire en trois phrases un lieu de ton choix en utilisant deux sens."
     solution: "« La cuisine sentait la cannelle et le pain chaud. Le four ronronnait doucement. Sur la table, une nappe à carreaux rouges brillait sous la lampe. » (odorat, ouïe, vue)"
     commentaire: "Chaque phrase apporte un détail. Ordre : l'odeur, le bruit, ce que l'on voit."
-  - enonce: "Compléter avec les bons temps : « Le soir tomber. Léa (pousser) la porte et (entrer). »"
+  - enonce: "Compléter avec les bons temps : « Le soir (tomber). Léa (pousser) la porte et (entrer). »"
     solution: "« Le soir tombait. Léa poussa la porte et entra. »"
     commentaire: "Imparfait pour le décor (le soir tombait), passé simple pour les actions qui se succèdent."
 contreExemples:
@@ -88,5 +88,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item partagé avec ecrire-texte-argumentatif-5e : cette fiche couvre dans son coeur planifier, pratique créative et textes narratifs et descriptifs ; l'argumentatif est renvoyé à l'autre fiche (horsProgramme). Passé simple et imparfait : le passé simple figure dans la morphologie attendue en 5e ; son emploi en récit est cohérent."
+      - "Correction (exemples, 3e) : « Le soir tomber » corrigé en « Le soir (tomber) » pour que l'infinitif entre parenthèses soit cohérent avec « (pousser) » et « (entrer) »."
   majLe: 2026-11-28

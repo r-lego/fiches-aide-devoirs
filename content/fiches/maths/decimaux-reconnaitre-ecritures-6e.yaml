@@ -79,5 +79,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (contreExemples, 2e) : la fiche écrivait que 0,3 = 3/10 est plus grand que 1/3 ; c'est faux (3/10 < 1/3). Remplacé par « un peu plus petit que 1/3 » avec 9/30 < 10/30."
+      - "Mineur : voirAussi cite maths/pourcentages-6e, fiche éventuellement non encore écrite (simple avertissement)."
   majLe: 2026-11-28

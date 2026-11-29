@@ -1,0 +1,84 @@
+id: maths/equation-produit-x2-3e
+titre: "Équations produits (produit nul) et équations x² = a"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.equation-produit
+  - college-c4-2020.maths.3e.nombres-calculs.equation-x2-egal-a
+prerequis: [maths/equation-premier-degre-3e, maths/identite-a2-b2-3e, maths/racines-carrees-problemes-3e]
+voirAussi: [maths/mise-en-equation-3e]
+dureeLecture: 5
+enBref: >
+  Un produit de facteurs est nul si et seulement si l'un des facteurs est nul : $(x - 2)(x + 5) = 0$ donne $x = 2$ ou
+  $x = -5$. L'équation $x^2 = a$ a deux solutions $\sqrt{a}$ et $-\sqrt{a}$ si $a > 0$, une seule (0) si $a = 0$, aucune si $a < 0$.
+programme:
+  attendus:
+    - "Résoudre une équation produit (facteurs du premier degré) en utilisant la propriété du produit nul."
+    - "Résoudre des équations du type $x^2 = a$ sur des exemples simples, en donnant les solutions exactes avec une racine carrée."
+    - "Se ramener à une équation produit par factorisation (par exemple $x^2 - 9 = 0$ avec $a^2 - b^2$)."
+  horsProgramme:
+    - "Les équations du second degré générales (avec un terme en $x$ et un terme en $x^2$) et le discriminant sont du lycée."
+comprendre: |
+  Si on multiplie deux nombres et que le résultat est $0$, alors l'un des deux nombres est $0$. C'est la propriété du
+  **produit nul**. Pour résoudre $(2{,}5x - 7)(8x - 9{,}6) = 0$, on écrit : « un produit est nul si l'un de ses facteurs est
+  nul », donc $2{,}5x - 7 = 0$ ou $8x - 9{,}6 = 0$. On résout chaque équation du premier degré : $x = 2{,}8$ ou $x = 1{,}2$. L'équation a
+  **deux solutions**. Cette méthode ne marche que si le second membre est $0$ : $(x - 1)(x + 4) = 5$ ne se résout pas ainsi.
+  L'équation $x^2 = a$ cherche les nombres dont le carré vaut $a$. Si $a > 0$, il y en a deux, opposés : $x^2 = 20$ donne
+  $x = \sqrt{20}$ ou $x = -\sqrt{20}$ (environ $4{,}47$ et $-4{,}47$). Si $a = 0$, la seule solution est $0$. Si $a < 0$,
+  il n'y a **aucune** solution, car un carré n'est jamais négatif.
+methode:
+  etapes:
+    - "Mettre l'équation sous la forme « produit de facteurs $= 0$ » (on factorise si besoin, par exemple $x^2 - 9 = (x - 3)(x + 3)$)."
+    - "Écrire : « un produit est nul si et seulement si l'un de ses facteurs est nul »."
+    - "Résoudre séparément chaque équation du premier degré obtenue."
+    - "Pour $x^2 = a$ : regarder le signe de $a$, puis donner $\\sqrt{a}$ et $-\\sqrt{a}$ (si $a > 0$)."
+    - "Conclure en donnant toutes les solutions, avec une phrase."
+  redaction: "Sur la copie : $(x + 3)(2x - 5) = 0$. Un produit est nul si l'un de ses facteurs est nul : $x + 3 = 0$ ou $2x - 5 = 0$, donc $x = -3$ ou $x = 2{,}5$. Les solutions sont $-3$ et $2{,}5$."
+exemples:
+  - enonce: "Résoudre $(x + 3)(2x - 5) = 0$."
+    solution: "Un produit est nul si l'un de ses facteurs est nul : $x + 3 = 0$ donne $x = -3$ ; $2x - 5 = 0$ donne $x = 2{,}5$. Les solutions sont $-3$ et $2{,}5$."
+    commentaire: null
+  - enonce: "Résoudre $(2{,}5x - 7)(8x - 9{,}6) = 0$."
+    solution: "$2{,}5x - 7 = 0$ donne $x = \\frac{7}{2{,}5} = 2{,}8$ ; $8x - 9{,}6 = 0$ donne $x = \\frac{9{,}6}{8} = 1{,}2$. Les solutions sont $2{,}8$ et $1{,}2$."
+    commentaire: "Vérification : pour $x = 2{,}8$, $2{,}5 \\times 2{,}8 = 7$ et le premier facteur est nul."
+  - enonce: "Résoudre $x^2 = 20$."
+    solution: "$20 > 0$, donc l'équation a deux solutions : $x = \\sqrt{20}$ et $x = -\\sqrt{20}$ (environ $4{,}47$ et $-4{,}47$)."
+    commentaire: "Les solutions sont opposées. On donne la valeur exacte."
+  - enonce: "Résoudre $x^2 = 49$, puis $x^2 = -4$, puis $x^2 - 9 = 0$."
+    solution: "$x^2 = 49$ : $x = 7$ ou $x = -7$. $x^2 = -4$ : aucune solution, un carré ne peut pas être négatif. $x^2 - 9 = (x - 3)(x + 3) = 0$ donc $x = 3$ ou $x = -3$."
+    commentaire: "On peut aussi écrire $x^2 - 9 = 0$ sous la forme $x^2 = 9$."
+contreExemples:
+  - enonce: "« $x^2 = 9$ donc $x = 3$ »"
+    pourquoiFaux: "On a oublié $-3$ : $(-3)^2 = 9$ aussi. L'équation a deux solutions, 3 et $-3$."
+  - enonce: "« $(x - 1)(x + 4) = 5$ donc $x - 1 = 5$ ou $x + 4 = 5$ »"
+    pourquoiFaux: "La propriété du produit nul ne marche que si le produit vaut 0. Avec $x = 6$ par exemple, $(6 - 1)(6 + 4) = 50$, pas 5. Il faut d'abord se ramener à une équation avec $0$ à droite."
+erreursFrequentes:
+  - erreur: "Ne donner qu'une seule solution pour $x^2 = a$ ou pour une équation produit."
+    cause: "L'élève s'arrête à la première solution trouvée."
+    commentAider: "Demander : « Y a-t-il un autre nombre qui élevé au carré donne le même résultat ? » ou « Chaque facteur donne-t-il une solution ? »"
+  - erreur: "Écrire $x^2 = -4$ donc $x = -2$."
+    cause: "L'élève confond le signe du nombre et celui de son carré."
+    commentAider: "Faire tester avec $(-2)^2 = 4$ : le carré est toujours positif ou nul, donc $x^2 = -4$ n'a pas de solution."
+expliquer:
+  - "Faire un test avec des nombres : $0 \\times 17 = 0$, $5 \\times 0 = 0$, mais $3 \\times 4 = 12$ n'est jamais nul. Un produit ne peut être nul que si un facteur l'est."
+  - "Visualiser $x^2 = 20$ avec un carré d'aire 20 : le côté est $\\sqrt{20}$. Mais pour l'équation, l'inconnue peut aussi être négative, d'où la seconde solution."
+  - "Pour résoudre en équipe, faire écrire « 1er facteur nul, 2e facteur nul » en colonnes : on évite d'oublier une solution."
+questions:
+  - question: "Résoudre $(x - 2)(x + 7) = 0$."
+    reponseAttendue: "$x = 2$ ou $x = -7$."
+  - question: "Résoudre $x^2 = 36$."
+    reponseAttendue: "$x = 6$ ou $x = -6$."
+  - question: "Que dire de $x^2 = -9$ ?"
+    reponseAttendue: "Pas de solution : un carré n'est jamais négatif."
+  - question: "Pourquoi ne peut-on pas résoudre $(x + 1)(x - 3) = 8$ en annulant chaque facteur ?"
+    reponseAttendue: "La propriété du produit nul exige un produit égal à 0 ; ici le produit vaut 8."
+vocabulaire:
+  - terme: "équation produit"
+    definition: "Équation de la forme « produit de facteurs $= 0$ »."
+  - terme: "produit nul"
+    definition: "Un produit est nul si et seulement si l'un au moins de ses facteurs est nul."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

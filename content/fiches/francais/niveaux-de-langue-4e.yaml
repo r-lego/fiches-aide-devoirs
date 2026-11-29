@@ -1,0 +1,76 @@
+id: francais/niveaux-de-langue-4e
+titre: "Reconnaître et choisir un niveau de langue"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.niveaux-de-langue
+prerequis: [francais/registres-de-langue-5e]
+voirAussi: [francais/transposer-oral-ecrit-4e, francais/variations-de-la-langue-4e]
+dureeLecture: 4
+enBref: >
+  On ne dit pas la même chose de la même façon à un ami, à un professeur ou dans une lettre officielle. Le niveau de langue
+  (familier, courant, soutenu) dépend de la situation de communication et se reconnaît au lexique, à la syntaxe
+  et à l'organisation du propos.
+programme:
+  attendus:
+    - "Repérer ce qui détermine un niveau de langue : la situation de communication, l'enjeu, le destinataire."
+    - "Repérer ce qui le caractérise : le lexique, la syntaxe, l'organisation du propos."
+    - "Comparer quelques exemples contrastés d'une même idée dite à des niveaux différents."
+  horsProgramme: []
+comprendre: |
+  Un niveau de langue n'est ni « bien » ni « mal » : c'est un choix adapté à une situation. On en distingue trois :
+  le **familier** (entre proches), le **courant** (la plupart des situations), le **soutenu** (cérémonie, texte
+  littéraire, courrier très formel). On dit aussi « registre de langue » ; les deux termes se rencontrent.
+  Ce qui détermine le niveau : à qui je parle (un ami, un adulte inconnu), où (cour de récréation, entretien), pourquoi
+  (convaincre, demander un service) et par quel moyen (message, discours, copie).
+  Ce qui le caractérise se voit à trois endroits. Le lexique : « bouquin », « livre », « ouvrage ». La syntaxe : « Tu
+  viens ? », « Est-ce que tu viens ? », « Viendras-tu ? » ; la négation sans « ne » à l'oral familier. L'organisation
+  du propos : phrases courtes, hachées, répétitions dans le familier ; phrases construites, enchaînées par des
+  connecteurs dans le soutenu.
+  Savoir repérer ces indices permet ensuite de choisir le bon niveau pour s'exprimer.
+methode:
+  etapes:
+    - "Se demander : qui parle, à qui, dans quelle situation, avec quel but ?"
+    - "Relever les mots qui appartiennent à un niveau précis (familier, courant, soutenu)."
+    - "Observer la syntaxe : phrase complète ou non, négation avec « ne », inversion du sujet, longueur de la phrase."
+    - "Conclure sur le niveau dominant, puis dire s'il est adapté à la situation."
+exemples:
+  - enonce: "Classer ces trois façons de demander de l'aide : « Faut que tu m'files un coup de main, j'y arrive pas. » / « Peux-tu m'aider ? Je n'y arrive pas. » / « Auriez-vous l'obligeance de m'aider ? Je ne parviens pas à résoudre ce problème. »"
+    solution: "Dans l'ordre : familier, courant, soutenu."
+    commentaire: "Le lexique (« filer un coup de main », « avoir l'obligeance »), la négation sans « ne » dans la première phrase et l'inversion du sujet dans la troisième sont les indices."
+  - enonce: "Quel niveau de langue convient pour un message à un ami, et pour une lettre au directeur du collège ?"
+    solution: "Message à un ami : familier ou courant. Lettre au directeur : courant soutenu, voire soutenu, avec phrases complètes et formule de politesse."
+    commentaire: "C'est la situation de communication (destinataire, enjeu) qui détermine le choix."
+  - enonce: "Reformuler au niveau courant : « Le gamin a pété le truc en jouant. »"
+    solution: "« L'enfant a cassé l'objet en jouant. »"
+    commentaire: "« Gamin », « péter » et « truc » sont familiers ; la construction de la phrase reste la même."
+contreExemples:
+  - enonce: "« Le niveau familier est une faute de langue. » (affirmation fausse)"
+    pourquoiFaux: "Le familier est correct entre proches ; il est inadapté dans une situation formelle (copie, entretien, exposé). On parle d'inadaptation à la situation, pas de faute."
+  - enonce: "« Un adulte parle toujours au niveau soutenu. » (affirmation fausse)"
+    pourquoiFaux: "Le niveau dépend de la situation, pas de la personne : la même personne passe du familier au soutenu selon le moment."
+erreursFrequentes:
+  - erreur: "Croire que le niveau soutenu est le seul « bon » niveau."
+    cause: "À l'école, on valorise la langue « correcte », et l'élève en déduit qu'il faut toujours une langue très recherchée."
+    commentAider: "Montrer qu'un récit au niveau soutenu peut être lourd dans un message à un ami, et inversement. Demander : « À qui parles-tu ? »"
+expliquer:
+  - "Comparer avec les vêtements : on ne porte pas la même tenue pour un match, une sortie au restaurant et une cérémonie. Chaque niveau de langue est une tenue, adaptée à l'occasion."
+  - "Faire dire une même idée (« Je suis fatigué ») de trois façons, puis demander dans quelles situations chacune serait naturelle."
+  - "Demander à l'élève d'écouter une scène de film ou de lire un dialogue et de noter les mots qui trahissent l'origine ou le milieu du personnage."
+questions:
+  - question: "Quels trois niveaux de langue distingue-t-on ?"
+    reponseAttendue: "Familier, courant, soutenu."
+  - question: "« Il n'a pas voulu » et « Il a pas voulu » : qu'est-ce qui change ?"
+    reponseAttendue: "La négation : « ne » est omis dans la seconde, ce qui est typique de l'oral familier."
+  - question: "Qu'est-ce qui détermine le niveau de langue qu'on choisit ?"
+    reponseAttendue: "La situation de communication : qui parle, à qui, où, dans quel but."
+vocabulaire:
+  - terme: "registre de langue"
+    definition: "Autre nom du niveau de langue : façon de s'exprimer adaptée à une situation (familier, courant, soutenu)."
+  - terme: "lexique"
+    definition: "L'ensemble des mots employés, par exemple « livre » ou « bouquin »."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

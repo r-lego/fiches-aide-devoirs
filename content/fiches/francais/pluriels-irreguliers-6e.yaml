@@ -23,11 +23,11 @@ comprendre: |
   Pour mettre un nom au pluriel, on ajoute en général un **-s** : « un livre, des livres ». Quelques noms sont
   **irréguliers**.
   - Les noms en **-eau**, **-au** et **-eu** prennent un **-x** : « un bateau, des bateaux », « un tuyau, des tuyaux »,
-  « un jeu, des jeux ». Exceptions : « un pneu, des pneus », « un bleu, des bleus », « un landau, des landaus ».
+  « un jeu, des jeux ». Exceptions, par exemple : « un pneu, des pneus », « un bleu, des bleus », « un landau, des landaus ».
   - Les noms en **-ou** prennent un **-s** (« un clou, des clous », « un trou, des trous »), sauf sept d'entre eux, qui
   prennent un **-x** : bijou, caillou, chou, genou, hibou, joujou, pou.
   - Les noms en **-al** font leur pluriel en **-aux** : « un cheval, des chevaux », « un journal, des journaux ».
-  Exceptions : « un bal, des bals », « un carnaval, des carnavals », « un festival, des festivals », « un récital, des
+  Exceptions, par exemple : « un bal, des bals », « un carnaval, des carnavals », « un festival, des festivals », « un récital, des
   récitals ».
   Pour l'adulte : ces exceptions se mémorisent. Une phrase mnémotechnique ou un carnet peut aider.
   Les noms qui se terminent déjà par -s, -x ou -z ne changent pas au pluriel : « un nez, des nez ».
@@ -86,5 +86,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : comprendre, les listes d'exceptions (pneu, bleu, landau ; bal, carnaval, festival, récital) passées en « Exceptions, par exemple » car elles ne sont pas exhaustives (autres cas : chacal, régal, sarrau…)."
+      - "Liste fermée des sept noms en -ou (bijou, caillou, chou, genou, hibou, joujou, pou) exacte et complète ; règles -eau/-au/-eu, -al/-aux et exemples vérifiés ; -ail correctement mis en horsProgramme."
+      - "L'argument « l'écriture suit le son » ne vaut que pour -aux (bateau/bateaux ne s'entendent pas) ; acceptable."
   majLe: 2026-11-28

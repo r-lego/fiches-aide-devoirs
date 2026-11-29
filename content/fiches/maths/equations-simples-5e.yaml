@@ -1,0 +1,102 @@
+id: maths/equations-simples-5e
+titre: "Équations simples : l'inconnue, ax = c et x + b = c"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.lettre-inconnue
+  - college-c4-2026.maths.5e.nombres-calcul.modeliser-equation
+  - college-c4-2026.maths.5e.nombres-calcul.resoudre-equation-simple
+prerequis: [maths/substitution-egalite-5e, maths/operations-sens-problemes-5e]
+voirAussi: [maths/automatismes-fractions-5e]
+dureeLecture: 5
+enBref: >
+  Dans une équation, la lettre est un nombre inconnu qu'on cherche. Un problème « à trou » se traduit par
+  x + b = c ou a × x = c, qu'on résout avec l'opération inverse : x = c − b ou x = c ÷ a. On vérifie
+  toujours en remplaçant x par la valeur trouvée.
+programme:
+  attendus:
+    - "Donner à la lettre le statut d'inconnue : un nombre qu'on cherche pour que l'égalité soit vraie."
+    - "Modéliser un problème d'opération à trou par une équation du type $ax = c$ ou $x + b = c$."
+    - "Résoudre ces équations par une méthode arithmétique s'appuyant sur les opérations inverses, puis vérifier."
+  horsProgramme:
+    - "Les équations à deux opérations comme $ax + b = c$ ou avec $x$ des deux côtés : elles viennent dans les classes suivantes."
+    - "Les solutions négatives : elles demandent les règles de calcul sur les relatifs."
+comprendre: |
+  Jusqu'ici, on testait des égalités pour une valeur donnée de la lettre. Une **équation** pose la question inverse :
+  quelle valeur de $x$ rend l'égalité vraie ? La lettre est alors une **inconnue**. C'est la même idée que les opérations
+  à trous du primaire : $\dots + 7 = 12$.
+  On modélise un problème en le traduisant : « je pense à un nombre, je lui ajoute 8, j'obtiens 21 » devient
+  $x + 8 = 21$ ; « 3 fois un nombre vaut 7,5 » devient $3x = 7{,}5$.
+  Pour résoudre, on utilise l'**opération inverse** : si $x + 7 = 12$, alors $x = 12 - 7 = 5$ ; si $4x = 20$, alors
+  $x = 20 \div 4 = 5$. La solution n'est pas toujours décimale : $3x = 7$ donne $x = \frac{7}{3}$, le nombre qui multiplié par 3
+  donne 7.
+  Enfin on **vérifie** : on remplace $x$ par la valeur trouvée dans l'équation de départ, et on contrôle que les deux côtés
+  sont égaux. Puis on répond à la question de l'énoncé par une phrase.
+methode:
+  etapes:
+    - "Choisir l'inconnue : dire en une phrase ce que représente $x$."
+    - "Traduire l'énoncé par une équation de la forme $x + b = c$ ou $a \\times x = c$."
+    - "Résoudre avec l'opération inverse : $x = c - b$ pour une addition, $x = c \\div a$ pour une multiplication."
+    - "Vérifier en remplaçant $x$ par la valeur trouvée dans l'équation de départ."
+    - "Répondre à la question posée par une phrase avec l'unité."
+  redaction: "Sur la copie : « Soit $x$ le nombre cherché. $x + 8 = 21$, donc $x = 21 - 8 = 13$. Vérification : $13 + 8 = 21$. Le nombre cherché est 13. »"
+exemples:
+  - enonce: "Résoudre $x + 7 = 12$ puis $x + 2{,}5 = 9$."
+    solution: "$x = 12 - 7 = 5$ (vérification : $5 + 7 = 12$). $x = 9 - 2{,}5 = 6{,}5$ (vérification : $6{,}5 + 2{,}5 = 9$)."
+    commentaire: null
+  - enonce: "Résoudre $4x = 20$ puis $3x = 7{,}5$."
+    solution: "$x = 20 \\div 4 = 5$ (vérification : $4 \\times 5 = 20$). $x = 7{,}5 \\div 3 = 2{,}5$ (vérification : $3 \\times 2{,}5 = 7{,}5$)."
+    commentaire: null
+  - enonce: "Léa a 12 € de plus que Hugo. Léa a 35 €. Combien a Hugo ?"
+    solution: "Soit $x$ la somme de Hugo en euros. $x + 12 = 35$, donc $x = 35 - 12 = 23$. Vérification : $23 + 12 = 35$. Hugo a 23 €."
+    commentaire: "Pas besoin de savoir à l'avance qu'il faut soustraire : l'équation décrit la situation, la résolution vient ensuite."
+  - enonce: "Résoudre $3x = 7$."
+    solution: "$x = 7 \\div 3 = \\frac{7}{3}$. Vérification : $3 \\times \\frac{7}{3} = 7$."
+    commentaire: "Le nombre $\\frac{7}{3}$ est le nombre quotient de 7 par 3."
+contreExemples:
+  - enonce: "« $x + 7 = 12$ donc $x = 12 + 7 = 19$ »"
+    pourquoiFaux: "Vérification : $19 + 7 = 26$, pas 12. Pour trouver ce qu'il faut ajouter à 7 pour obtenir 12, on soustrait : $x = 12 - 7 = 5$."
+  - enonce: "« $4x = 20$ donc $x = 20 - 4 = 16$ »"
+    pourquoiFaux: "Vérification : $4 \\times 16 = 64$, pas 20. Le nombre multiplié par 4 pour donner 20 est $20 \\div 4 = 5$."
+erreursFrequentes:
+  - erreur: "Choisir la mauvaise opération inverse (additionner au lieu de soustraire)."
+    cause: "L'élève voit un signe + dans l'équation et le reprend dans le calcul."
+    commentAider: "Demander : « Qu'est-ce qu'il manque pour aller de 7 à 12 ? » Puis faire la vérification systématique."
+  - erreur: "Lire $4x$ comme « 4 plus $x$ » ou comme un nombre à deux chiffres."
+    cause: "Le signe $\\times$ est sous-entendu entre le nombre et la lettre."
+    commentAider: "Faire écrire $4 \\times x$, puis traduire en mots : « quatre fois le nombre »."
+  - erreur: "S'arrêter à $x = 5$ sans vérifier ni répondre."
+    cause: "L'élève considère que la résolution est finie quand il a trouvé un nombre."
+    commentAider: "Imposer deux gestes : remplacer $x$ dans l'équation, puis écrire une phrase de réponse."
+expliquer:
+  - "Utiliser les boîtes : $x + 7 = 12$, c'est une boîte contenant des billes (le nombre inconnu), à laquelle on ajoute 7 billes. Il y en a 12 en tout : combien dans la boîte ?"
+  - "Faire écrire l'opération à trou sous forme de phrase (« 4 fois quelque chose font 20 ») avant de la traduire avec la lettre, pour que $x$ prenne le sens de « quelque chose »."
+  - "Toujours faire vérifier : remplacer $x$ par la valeur trouvée est un geste simple, qui permet à l'élève de savoir seul s'il a raison."
+questions:
+  - question: "Résoudre $x + 9 = 15$."
+    reponseAttendue: "$x = 15 - 9 = 6$."
+  - question: "Résoudre $5x = 45$."
+    reponseAttendue: "$x = 45 \\div 5 = 9$."
+  - question: "Résoudre $x + 1{,}5 = 4$."
+    reponseAttendue: "$x = 4 - 1{,}5 = 2{,}5$."
+  - question: "Je pense à un nombre, je le multiplie par 6 et j'obtiens 30. Quelle équation ? Quel nombre ?"
+    reponseAttendue: "$6x = 30$, donc $x = 30 \\div 6 = 5$."
+  - question: "Vérifier que 4 est solution de $x + 6 = 10$."
+    reponseAttendue: "$4 + 6 = 10$ : les deux côtés sont égaux, donc 4 est solution."
+vocabulaire:
+  - terme: "inconnue"
+    definition: "Lettre qui représente un nombre qu'on cherche."
+  - terme: "équation"
+    definition: "Égalité qui contient une inconnue et qui est vraie seulement pour certaines valeurs de celle-ci."
+  - terme: "solution"
+    definition: "Valeur de l'inconnue pour laquelle l'égalité est vraie."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (x + 7 = 12, x + 2,5 = 9, 4x = 20, 3x = 7,5, 35 − 12 = 23, 3x = 7, questions, contre-exemples 19 + 7 = 26 et 4 × 16 = 64) : exacts. Aucune correction nécessaire."
+      - "Les trois rattachements (lettre-inconnue, modeliser-equation, resoudre-equation-simple) sont couverts dans le cœur ; méthode arithmétique par opérations inverses conforme à l'extrait ; ax + b = c bien relégué en horsProgramme (4e, referentiel equation-premier-degre)."
+      - "Mineur : expliquer[2] (« toujours faire vérifier ») est un conseil de méthode plus qu'une piste d'explication ; acceptable."
+  majLe: 2026-11-28

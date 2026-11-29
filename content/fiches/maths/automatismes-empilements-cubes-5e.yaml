@@ -25,7 +25,8 @@ comprendre: |
   **Vues d'un empilement.** Un empilement de cubes se décrit par un tableau qui donne, pour chaque emplacement posé au
   sol, le nombre de cubes empilés. La **vue de dessus** montre le contour au sol (un carré par colonne non vide). Les
   vues de face ou de côté montrent, pour chaque colonne, la hauteur du plus haut cube visible : un cube plus bas caché
-  derrière un plus haut ne se voit pas.
+  derrière un plus haut ne se voit pas. La **vue de dessous** a le même contour que la vue de dessus (un carré par colonne
+  non vide), mais vue de l'autre côté : droite et gauche sont échangées.
   **Dénombrer.** On ne compte pas un par un : on additionne les hauteurs des colonnes. Attention aux cubes cachés, qui
   existent bien même si on ne les voit pas.
   **Cube et pavé en perspective cavalière.** Le dessin garde les faces de face en vraie grandeur (un carré pour le
@@ -33,7 +34,14 @@ comprendre: |
   pointillés.
   **Patron du cube.** C'est un ensemble de 6 carrés collés par les côtés qui, une fois plié, fait un cube sans
   recouvrement. Il existe 11 patrons différents ; une bande de 4 carrés avec un carré collé de chaque côté en est un.
-methode: null
+methode:
+  etapes:
+    - "Poser la question : de quoi s'agit-il (vue, dénombrement, perspective cavalière ou patron) ?"
+    - "Pour une vue : se placer à l'endroit d'où l'on regarde (dessus, dessous, face, côté) et ne garder que ce qu'on y voit."
+    - "Pour dénombrer : additionner les hauteurs des colonnes, sans oublier les cubes cachés."
+    - "Pour un cube ou un pavé en perspective cavalière : vérifier que les faces de face sont des vrais carrés ou rectangles, que les arêtes parallèles sont dessinées parallèles et de même longueur, et que les arêtes cachées sont en pointillés."
+    - "Pour un patron : imaginer le pliage, vérifier qu'il y a 6 carrés et qu'aucune face n'est recouverte."
+  redaction: "« Les colonnes ont pour hauteurs 3, 1, 2 et 2 : il y a $3 + 1 + 2 + 2 = 8$ cubes. »"
 exemples:
   - enonce: "Un empilement est posé sur une grille de 2 lignes et 2 colonnes. Nombre de cubes dans chaque colonne : avant gauche 3, avant droit 1, arrière gauche 2, arrière droit 2. Combien de cubes au total ? Quelle est la vue de dessus ?"
     solution: "Total : $3 + 1 + 2 + 2 = 8$ cubes. Vue de dessus : les quatre colonnes ont au moins un cube, donc on voit 4 carrés formant un grand carré 2 sur 2."
@@ -44,6 +52,9 @@ exemples:
   - enonce: "Un schéma est formé de 6 carrés : 4 alignés horizontalement, un collé au-dessus du 2e carré, un collé en dessous du 3e. Est-ce un patron de cube ?"
     solution: "Oui. En pliant : la bande de 4 carrés fait 4 faces autour du cube (avant, droite, arrière, gauche) ; le carré du dessus se replie en couvercle et celui du dessous en fond, sans se recouvrir."
     commentaire: "On vérifie qu'aucune face n'est recouverte par deux carrés."
+  - enonce: "Parmi deux dessins, l'un montre un cube : une face avant carrée, une face arrière carrée décalée en biais, quatre arêtes obliques parallèles et de même longueur. Sur l'autre, la face avant est un carré mais les arêtes obliques ont des longueurs et des directions différentes. Lequel représente un cube ou un pavé ?"
+    solution: "Le premier : dans une perspective cavalière, les arêtes parallèles du solide restent parallèles sur le dessin et ont la même longueur ; les arêtes cachées sont en pointillés. Le second ne peut pas représenter un cube ni un pavé."
+    commentaire: "Pour un pavé, la face avant est un rectangle (et non un carré en général) ; les autres règles sont les mêmes."
 contreExemples:
   - enonce: "Un schéma est formé de 6 carrés rangés en un rectangle de 2 lignes et 3 colonnes. « C'est un patron de cube. »"
     pourquoiFaux: "En pliant, les carrés se recouvrent : certaines faces seraient doublées et d'autres manqueraient. Une bande de 6 carrés alignés ne convient pas non plus."
@@ -65,10 +76,10 @@ questions:
     reponseAttendue: "$1 + 2 + 2 + 3 = 8$ cubes."
   - question: "Dans une vue de dessus d'empilement, que voit-on pour chaque colonne ?"
     reponseAttendue: "Un seul carré, quelle que soit la hauteur de la colonne."
+  - question: "Pour l'empilement de l'exemple 1 (colonnes 3, 1, 2, 2), que voit-on sur la vue de dessous ?"
+    reponseAttendue: "Quatre carrés formant un carré 2 sur 2, comme la vue de dessus, mais vus de l'autre côté (droite et gauche échangées)."
   - question: "Pour un cube dessiné en perspective cavalière, quelles arêtes sont en pointillés ?"
     reponseAttendue: "Les arêtes cachées, c'est-à-dire celles que l'on ne verrait pas si le solide était plein."
-  - question: "Un schéma de 6 carrés alignés en une bande est-il un patron de cube ?"
-    reponseAttendue: "Non : en pliant, les carrés se recouvrent et le cube ne se ferme pas."
 vocabulaire:
   - terme: "patron"
     definition: "Figure plane qui, découpée et pliée, donne un solide."

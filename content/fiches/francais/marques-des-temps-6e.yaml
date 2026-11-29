@@ -7,34 +7,35 @@ prerequis: []
 voirAussi: [francais/imperatif-conditionnel-6e, francais/valeur-des-temps-6e, francais/accord-sujet-verbe-6e]
 dureeLecture: 5
 enBref: >
-  Chaque temps a ses marques : des terminaisons qui permettent de le reconnaître et de l'écrire. Pour les verbes en -er :
-  présent -e, -es, -e, -ons, -ez, -ent ; imparfait -ais, -ais, -ait, -ions, -iez, -aient ; futur -rai, -ras, -ra, -rons,
-  -rez, -ront ; passé simple (3e personne) -a, -èrent.
+  La terminaison d'un verbe contient une marque de temps (imparfait -ai- ou -i- ; futur -r-) et une marque de personne
+  (-s, -t, -ons, -ez, -nt…). Pour les verbes en -er : présent -e, -es, -e, -ons, -ez, -ent ; imparfait -ais, -ais, -ait,
+  -ions, -iez, -aient ; futur -rai, -ras, -ra, -rons, -rez, -ront ; passé simple -ai, -as, -a, -âmes, -âtes, -èrent.
 programme:
   attendus:
-    - "Connaître les marques (terminaisons) des temps étudiés au CM1 et au CM2 : par exemple le présent, l'imparfait, le futur et le passé simple (3e personne)."
+    - "Connaître les marques (terminaisons) des temps étudiés au CM1 et au CM2 : par exemple le présent, l'imparfait, le futur et le passé simple (à toutes les personnes)."
+    - "Distinguer, dans la terminaison, la marque de temps (imparfait -ai-, -i- ; futur -r-) et la marque de personne."
     - "Distinguer ces temps à l'aide de leurs marques (« il chantait », « il chantera », « il chanta »)."
     - "Écrire correctement la terminaison d'un verbe en s'appuyant sur le temps et la personne."
   horsProgramme:
-    - "Passé simple aux personnes autres que la 3e : non exigé à ce niveau (surtout rencontré à l'écrit, à la 3e personne)."
     - "Conditionnel présent et impératif présent : voir la fiche dédiée."
 comprendre: |
-  Une **marque de temps**, c'est la partie du verbe qui indique le temps (et la personne) : sa **terminaison**. On les
-  retient en les comparant. Pour les verbes du 1er groupe, comme « chanter » :
+  La terminaison d'un verbe conjugué se décompose en une **marque de temps** et une **marque de personne**. Exemple à
+  l'imparfait : « chant-**ai**-**t** » (-ai- : imparfait ; -t : il) et « chant-**i**-**ons** » (-i- : imparfait ; -ons : nous).
+  Au futur, la marque de temps est **-r-** : « chante-**r**-**ons** ». Pour « chanter » :
   - **Présent** : je chant**e**, tu chant**es**, il chant**e**, nous chant**ons**, vous chant**ez**, ils chant**ent**.
   - **Imparfait** : je chant**ais**, tu chant**ais**, il chant**ait**, nous chant**ions**, vous chant**iez**, ils chant**aient**.
-  - **Futur** : je chante**rai**, tu chante**ras**, il chante**ra**, nous chante**rons**, vous chante**rez**, ils chante**ront**
-    (le radical garde le « r » de l'infinitif).
-  - **Passé simple** (3e personne) : il chant**a**, ils chant**èrent**.
-  Pour les verbes en -ir comme « finir » : au présent « je finis », à l'imparfait « je finissais », au futur « je finirai ».
-  Pour l'adulte : l'élève distingue les temps en regardant la **terminaison** et en repérant le sens (un fait passé,
-  habituel, à venir). La difficulté vient souvent de formes proches à l'oral : « je chanterai » (futur) et « je chantais »
-  (imparfait) ne s'écrivent pas pareil.
+  - **Futur** : je chante**rai**, tu chante**ras**, il chante**ra**, nous chante**rons**, vous chante**rez**, ils chante**ront**.
+  - **Passé simple** : je chant**ai**, tu chant**as**, il chant**a**, nous chant**âmes**, vous chant**âtes**, ils chant**èrent**.
+  Pour les verbes en -ir comme « finir » : présent « je finis », imparfait « je finissais », futur « je finirai », passé
+  simple « je finis, tu finis, il finit, nous finîmes, vous finîtes, ils finirent ».
+  Pour l'adulte : on distingue les temps par la terminaison et par le sens (fait passé, habituel, à venir). « Je chantai »
+  (passé simple), « je chantais » (imparfait) et « je chanterai » (futur) se ressemblent à l'oral mais s'écrivent
+  différemment.
 methode:
   etapes:
     - "Repérer le verbe et son sujet (personne)."
     - "Se demander le temps voulu par le sens : passé habituel ou description (imparfait), événement passé (passé simple ou passé composé), à venir (futur), maintenant (présent)."
-    - "Choisir les terminaisons du temps et de la personne."
+    - "Choisir la marque de temps, puis la marque de personne (terminaison complète)."
     - "Vérifier avec le pronom : « il chantait » ou « il chanta » ? Les deux terminaisons sont différentes."
   redaction: null
 exemples:
@@ -44,8 +45,9 @@ exemples:
   - enonce: "Conjuguer « parler » au futur à la 1re personne du singulier."
     solution: "« Je parlerai. »"
     commentaire: "On garde l'infinitif complet et on ajoute -ai."
-  - enonce: "Conjuguer « chanter » au passé simple à la 3e personne du singulier."
-    solution: "« Il chanta. »"
+  - enonce: "Conjuguer « arriver » au passé simple à la 1re personne du singulier, puis à la 3e personne du pluriel."
+    solution: "« J'arrivai » ; « ils arrivèrent »."
+    commentaire: "Passé simple des verbes en -er : -ai (je), -èrent (ils)."
   - enonce: "Dans « Hier, nous mangions au parc », « Demain, nous mangerons au parc », « Aujourd'hui, nous mangeons au parc », quels temps ?"
     solution: "Imparfait (« mangions »), futur (« mangerons »), présent (« mangeons »)."
     commentaire: "Les marques -ions, -erons et -eons (avec le « e » pour garder le son) distinguent les temps."
@@ -58,7 +60,7 @@ erreursFrequentes:
   - erreur: "Confondre « -ai » (futur ou passé simple) et « -ais » (imparfait)."
     cause: "Les terminaisons se prononcent presque de la même façon."
     commentAider: "Faire remplacer le verbe par « prendre » : « je prends / je prenais » (imparfait) ; « je prendrai » (futur) : on entend la différence."
-  - erreur: "Oublier le « r » du futur (« je chanteras » pour « je chanterai »)."
+  - erreur: "Oublier le « r » du futur (« je chantai » à la place de « je chanterai »)."
     cause: "L'élève retient la terminaison sans penser à l'infinitif."
     commentAider: "Demander : « Quel est l'infinitif ? On le garde et on ajoute la terminaison. »"
 expliquer:
@@ -72,6 +74,8 @@ questions:
     reponseAttendue: "« Nous finirons »."
   - question: "Quelle est la différence entre « il chantait » et « il chanta » ?"
     reponseAttendue: "Le premier est à l'imparfait, le second au passé simple ; les terminaisons sont différentes."
+  - question: "Écris « nous (finir) » au passé simple, puis « vous (chanter) »."
+    reponseAttendue: "« Nous finîmes » ; « vous chantâtes »."
   - question: "Comment savoir si « je jouerai » est au futur ou à l'imparfait ?"
     reponseAttendue: "La terminaison « -rai » est celle du futur ; l'imparfait serait « je jouais »."
 vocabulaire:
@@ -79,13 +83,22 @@ vocabulaire:
     definition: "Terminaison (ou élément) qui permet de reconnaître le temps d'un verbe."
   - terme: "terminaison"
     definition: "Fin du verbe qui change selon le temps et la personne."
+  - terme: "marque de personne"
+    definition: "Partie de la terminaison qui indique la personne (-s, -t, -ons, -ez, -nt…)."
   - terme: "imparfait"
     definition: "Temps du passé qui sert à décrire, ou à dire une habitude ou une action qui dure."
 pourAllerPlusLoin: |
-  Pour les verbes du 3e groupe, certaines terminaisons du passé simple changent (« il prit », « il vint »). On les
-  rencontre en lisant, sans exigence de conjugaison complète.
+  Pour les verbes du 3e groupe, les terminaisons du passé simple varient : « je pris, il prit, ils prirent » ; « je vins,
+  il vint, ils vinrent » (venir) ; « je fus » (être), « j'eus » (avoir). Ils sont à mémoriser verbe par verbe (faire,
+  aller, dire, venir, pouvoir, voir, vouloir, prendre).
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : erreursFrequentes, l'exemple « je chanteras » contenait un « r » : il ne illustrait pas l'oubli du « r ». Remplacé par « je chantai » (forme du passé simple, qui correspond à l'erreur décrite)."
+      - "Vérifié : toutes les formes (présent, imparfait, futur, passé simple de chanter ; finir ; arrivai/arrivèrent ; mangions/mangerons/mangeons ; pris/prit/prirent, vins/vint/vinrent, fus, eus) sont exactes ; enBref 351 caractères, comprendre 204 mots."
+      - "Mineur (pourAllerPlusLoin) : les passés simples irréguliers (faire, aller, dire, venir, pouvoir, voir, vouloir, prendre, être, avoir) sont des conjugaisons à mémoriser dès le CM2 ; ils relèvent d'un autre item que celui rattaché et sont correctement présentés comme complément, non exigés par l'item « marques des temps »."
+      - "horsProgramme (conditionnel, impératif) cohérent : ces marques relèvent d'un item distinct non rattaché."
   majLe: 2026-11-28

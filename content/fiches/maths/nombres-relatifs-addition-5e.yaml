@@ -85,5 +85,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés : corrects ; les deux rattachements (addition de deux relatifs, de plusieurs relatifs) sont couverts."
+      - "horsProgramme : multiplication et division de relatifs en 4e, conforme au référentiel."
+      - "voirAussi maths/relatifs-parentheses-ecriture-5e : fiche à créer le cas échéant (simple avertissement)."
   majLe: 2026-11-28

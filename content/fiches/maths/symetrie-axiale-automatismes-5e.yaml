@@ -77,5 +77,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Construction sur quadrillage (axes vertical, horizontal, diagonal) et sur feuille blanche couverte ; exemple de l'axe diagonal vérifié (4 ; 1) devient (1 ; 4)."
+      - "Mineur : « reconnaître » le symétrique d'une figure n'a pas d'exemple ou de question dédié (seulement la vérification au calque) ; un ajout serait bienvenu."
   majLe: 2026-11-28

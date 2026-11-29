@@ -84,5 +84,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : exemples (Nina, chat, abeilles) recontrôlés ; le contre-exemple de résumé est bien un résumé recopié et incomplet, et l'autre un avis personnel."
+      - "Les trois rattachements (résumer/synthétiser, situations d'écriture, hiérarchiser des idées) sont couverts dans le cœur de la fiche (attendus, comprendre, méthode, exemples, questions) ; fiche de méthode générale."
+      - "Mineur : l'étape 4 de la méthode (« dans l'ordre du texte ») vaut pour le résumé ; pour une synthèse de plusieurs documents, l'ordre est plutôt celui des idées regroupées (déjà suggéré dans expliquer)."
   majLe: 2026-11-28

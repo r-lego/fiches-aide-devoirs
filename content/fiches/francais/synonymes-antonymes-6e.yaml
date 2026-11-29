@@ -85,5 +85,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement couvert : classe grammaticale respectée dans attendus, comprendre, exemples, contre-exemples et questions."
+      - "Exemples vérifiés (joyeux/gai/triste, commencer/débuter/finir, court/file, vite/lentement) ; aucune erreur."
+      - "Mineur : le commentaire « un grand ami / un ami grand » illustre le sens selon la place de l'adjectif plus que la synonymie ; acceptable."
   majLe: 2026-11-28

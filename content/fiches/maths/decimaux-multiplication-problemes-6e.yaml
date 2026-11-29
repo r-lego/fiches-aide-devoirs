@@ -50,7 +50,7 @@ erreursFrequentes:
     commentAider: "Prendre l'habitude de demander avant le calcul : « Environ combien ? » et de comparer à la fin."
   - erreur: "Arrondir tous les nombres vers le haut ou vers le bas sans réfléchir, et trouver un ordre de grandeur trop éloigné."
     cause: "Pour 2,35 × 3,2, remplacer 2,35 par 3 et 3,2 par 4 donne 12, alors que le résultat exact est 7,52 : l'estimation est trop grossière."
-    commentAider: "Arrondir à l'unité ou à la dizaine la plus proche. Chercher des nombres « faciles » mais proches."
+    commentAider: "Arrondir à l'unité la plus proche (2,35 devient 2 ; 3,2 devient 3). Chercher des nombres « faciles » mais proches."
 expliquer:
   - "Faire un « calcul de coin de table » avant tout calcul posé : « Un peu plus de 3 kg à un peu plus de 2 € : à peu près 6 €. » L'adulte joue au commerçant qui veut vérifier la note."
   - "Associer les erreurs possibles à des ordres de grandeur très différents : si le résultat est dix fois trop grand ou trop petit, le défaut vient presque toujours de la virgule."
@@ -71,5 +71,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (erreursFrequentes, 2e, commentAider) : « arrondir à l'unité ou à la dizaine la plus proche » était inadapté (2,35 arrondi à la dizaine donne 0) ; remplacé par arrondi à l'unité avec exemple."
+      - "Tous les calculs et ordres de grandeur recalculés : justes ; item ordres-de-grandeur couvert dans le cœur."
   majLe: 2026-11-28

@@ -87,5 +87,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et contre-exemples vérifiés : justes."
+      - "Les deux rattachements (vocabulaire-calcul, somme-ou-produit avec expressions littérales) sont couverts dans le cœur de la fiche."
   majLe: 2026-11-28

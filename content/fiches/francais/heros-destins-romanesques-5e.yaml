@@ -23,8 +23,7 @@ comprendre: |
   Un héros (ou une héroïne) est un personnage qui se distingue des autres hommes et femmes par ses qualités
   exceptionnelles : la **bravoure**, la force, l'intelligence ou la ruse, la capacité à affronter des dangers que
   personne d'autre n'ose braver. Il accomplit des **exploits** (vaincre un monstre, sauver un peuple, traverser le
-  monde) et son destin sert d'exemple : on dit qu'il est **édifiant**, c'est-à-dire qu'il donne une leçon, un modèle à admirer ou
-  à ne pas suivre.
+  monde) et son destin sert d'exemple : on dit qu'il est **édifiant**, c'est-à-dire qu'il donne une leçon, un modèle à admirer.
   Les héros apparaissent dans des récits très variés : les mythes antiques (Ulysse, Hercule), des récits de la Bible
   (David face à Goliath), des romans de chevalerie du Moyen Âge, des romans d'aventures, et aujourd'hui les bandes
   dessinées, les films et les romans avec des superhéros. Un héros n'est pas parfait : il a des doutes, des peurs, il
@@ -96,5 +95,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (comprendre) : « édifiant » défini comme « un modèle à admirer ou à ne pas suivre » ; « ou à ne pas suivre » retiré (édifiant = qui donne un bon exemple)."
+      - "Dates et œuvres vérifiées : Odyssée (VIIIe s. av. J.-C., attribution traditionnelle), Yvain de Chrétien de Troyes (fin XIIe s.), Hunger Games 2008, Superman 1938."
+      - "Mineur : l'attendu « Écrire pour raconter un exploit » n'est pas dans le texte officiel de l'entrée ; les stéréotypes héroïques, le passage de l'épopée au roman moderne et la transmission des valeurs héroïques aujourd'hui ne sont pas traités. L'extrait du référentiel est cependant couvert."
   majLe: 2026-11-28

@@ -3,9 +3,8 @@ titre: "Médiatrices d'un triangle et cercle circonscrit, dans les triangles par
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.mediatrices-cercle-circonscrit
-  - college-c4-2026.maths.5e.espace-geometrie.proprietes-triangles-particuliers
 prerequis: [maths/automatismes-triangles-5e, maths/symetrie-axiale-6e]
-voirAussi: [maths/hauteurs-triangle-5e, maths/medianes-triangle-5e]
+voirAussi: [maths/hauteurs-triangle-5e, maths/medianes-triangle-5e, maths/triangles-particuliers-proprietes-5e]
 dureeLecture: 5
 enBref: >
   La médiatrice d'un segment est la droite perpendiculaire en son milieu ; ses points sont à égale distance des deux
@@ -15,7 +14,7 @@ programme:
   attendus:
     - "Connaître les propriétés de la médiatrice : ses points sont à égale distance des extrémités du segment ; tout point équidistant des extrémités est sur la médiatrice."
     - "Savoir que les médiatrices des côtés d'un triangle se coupent en un point, centre du cercle circonscrit, et tracer ce cercle."
-    - "Utiliser ces propriétés dans le cas de triangles particuliers : isocèle (la médiatrice de la base passe par le sommet principal, c'est un axe de symétrie), équilatéral (les trois médiatrices sont des axes de symétrie)."
+    - "Connaître les propriétés des médiatrices et du cercle circonscrit dans le cas de triangles particuliers : isocèle (la médiatrice de la base passe par le sommet principal, c'est un axe de symétrie), équilatéral (les trois médiatrices sont des axes de symétrie)."
   horsProgramme:
     - "Démonstrations complètes de la concourance des médiatrices : elles ne sont pas demandées à ce niveau."
 comprendre: |
@@ -51,8 +50,8 @@ exemples:
     solution: "La médiatrice de [BC] (la base) : elle passe par A et par le milieu de [BC]."
     commentaire: "On vérifie qu'en pliant le triangle le long de cette droite, les deux moitiés se superposent."
 contreExemples:
-  - enonce: "« Les médiatrices d'un triangle sont toujours à l'intérieur du triangle. »"
-    pourquoiFaux: "Le point de rencontre O des médiatrices peut être à l'extérieur du triangle, par exemple pour un triangle avec un angle obtus."
+  - enonce: "« Le point de rencontre des trois médiatrices (le centre du cercle circonscrit) est toujours à l'intérieur du triangle. »"
+    pourquoiFaux: "Ce point O peut être à l'extérieur du triangle, par exemple pour un triangle avec un angle obtus."
   - enonce: "« Si $MA = 4$ et $MB = 6$, alors M est sur la médiatrice de [AB]. »"
     pourquoiFaux: "Un point de la médiatrice est à la même distance de A et de B. Ici les distances sont différentes, donc M n'est pas sur la médiatrice."
 erreursFrequentes:

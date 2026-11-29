@@ -63,9 +63,9 @@ erreursFrequentes:
   - erreur: "Oublier la marque du pluriel sur le nom alors que le déterminant la porte (« les grands arbre »)."
     cause: "Le pluriel du déterminant s'entend à l'oral (« les »), pas celui du nom."
     commentAider: "Demander : « Le déterminant est au pluriel, que se passe-t-il pour le nom ? » La marque du pluriel du nom est silencieuse à l'oral."
-  - erreur: "Ajouter un -s à un nom qui se termine déjà par -s, -x ou -z au singulier (« des gris »)."
+  - erreur: "Ajouter un -s à un nom qui se termine déjà par -s, -x ou -z au singulier (« des payss » au lieu de « des pays »)."
     cause: "L'élève applique machinalement la règle du -s."
-    commentAider: "Rappeler que ces mots ne changent pas au pluriel : « un gris », « des gris »."
+    commentAider: "Rappeler que ces mots ne changent pas au pluriel : « un pays », « des pays »."
 expliquer:
   - "Comparer la chaine d'accord à un chef d'orchestre et ses musiciens : le nom noyau est le chef, les déterminants et les adjectifs suivent son tempo (son genre et son nombre). Un musicien qui regarde son voisin au lieu du chef joue faux."
   - "Faire jouer au jeu du changement de noyau : remplacer « chaussures » par « sac » dans « des chaussures de sport neuves » et voir tout ce qui doit changer (« un sac de sport neuf »). L'élève constate la chaine."
@@ -91,5 +91,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (erreursFrequentes, 3e entrée) : l'exemple « des gris » était la forme correcte, pas une erreur ; remplacé par « des payss » au lieu de « des pays » (et commentAider adapté). Erreur peu fréquente à ce niveau mais plausible."
+      - "Exemples d'accord vérifiés (grands arbres, ancienne, neuves, noirs, chauds, grandes fenêtres ouvertes) ; chaine/chaîne : les deux graphies signalées."
   majLe: 2026-11-28

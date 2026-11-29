@@ -13,7 +13,7 @@ enBref: >
   On peut poursuivre jusqu'à un reste nul, ou s'arrêter à une valeur approchée.
 programme:
   attendus:
-    - "Poser et effectuer la division d'un décimal par un entier non nul inférieur à 10, jusqu'à obtenir un quotient décimal ou une valeur approchée demandée."
+    - "Poser et effectuer la division d'un décimal par un entier non nul inférieur à 10, jusqu'à obtenir un quotient décimal exact (reste nul). Quand la division ne s'arrête pas (10 ÷ 3), donner une valeur arrondie renvoie à l'item voisin sur les arrondis (« valeur arrondie de certains nombres non décimaux ») : le texte officiel de la division ne l'exige pas explicitement."
     - "Résoudre des problèmes de partage équitable ou de prix unitaire qui se résolvent par une division décimale."
     - "Vérifier un quotient par la multiplication (quotient × diviseur = dividende) ou par un ordre de grandeur."
   horsProgramme:
@@ -64,8 +64,8 @@ questions:
     reponseAttendue: "1,6."
   - question: "Calculer 7 ÷ 2 en continuant la division."
     reponseAttendue: "3,5."
-  - question: "Calculer 15,3 ÷ 6. S'arrêter au dixième."
-    reponseAttendue: "2,55 exactement ; arrondi au dixième : 2,6."
+  - question: "Calculer 15,3 ÷ 6, puis donner la valeur arrondie au dixième du résultat."
+    reponseAttendue: "2,55 exactement ; valeur arrondie au dixième : 2,6."
   - question: "Trois amis partagent 11,40 € équitablement. Combien chacun donne-t-il ?"
     reponseAttendue: "$11{,}40 \\div 3 = 3{,}80$ € chacun."
   - question: "Comment vérifier qu'un quotient est correct ?"
@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "attendus : le texte officiel (6e, « Diviser un nombre décimal par un nombre entier non nul inférieur à 10 ») ne mentionne pas de quotient arrondi ni de valeur approchée pour la division ; la fiche l'avait ajouté aux attendus. Reformulé : quotient décimal exact attendu, l'arrondi relevant de l'item voisin sur les arrondis (nombres non décimaux). Correction faite."
+      - "questions : la question 3 demandait de « s'arrêter au dixième » pour un quotient exact (2,55) ; reformulée en « valeur arrondie au dixième ». Correction faite."
+      - "Tous les calculs recalculés : corrects. Automatismes (division par 10, 100, 1 000) non repris ici car couverts par une autre fiche."
   majLe: 2026-11-28

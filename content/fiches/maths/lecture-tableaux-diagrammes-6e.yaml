@@ -77,5 +77,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Extrait de l'automatisme couvert (tableau, barres, circulaire, courbe, lecture immédiate) ; exemples recalculés (12+8+5+5=30 ; 24/2=12 ; 18-12=6). Contre-exemples réellement faux (axe ne partant pas de 0 : A=25, B=30 ; secteurs = parts, pas effectifs). Aucune correction."
   majLe: 2026-11-28

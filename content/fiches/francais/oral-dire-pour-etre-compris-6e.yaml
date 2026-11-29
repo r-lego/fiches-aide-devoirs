@@ -79,5 +79,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement a l'item parent couvert dans le coeur : production orale organisee, lecture devant un public (comprendre, attendus, etape 4) et oral reflexif (exemple 3, question 4)."
+      - "La lecture devant un public est surtout renvoyee a la fiche lire-a-voix-haute-fluidite-6e (voirAussi, peut ne pas exister encore) ; couverture suffisante ici pour le rattachement, a surveiller."
+      - "Aucune erreur factuelle ; contre-exemples reellement faux ; cardinalites conformes."
   majLe: 2026-11-28

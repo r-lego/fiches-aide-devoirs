@@ -26,7 +26,7 @@ comprendre: |
   **Propriétés caractéristiques** (elles marchent dans les deux sens) : un quadrilatère est un parallélogramme **si** :
   - il a ses côtés opposés de même longueur deux à deux (et n'est pas croisé) ;
   - ou ses diagonales ont le même milieu ;
-  - ou il a deux côtés opposés parallèles et de même longueur.
+  - ou il a deux côtés opposés parallèles et de même longueur (et n'est pas croisé).
   Elles servent à **construire** un parallélogramme (par exemple à partir de ses diagonales : on trace deux segments de même
   milieu) et à **justifier la nature** d'un quadrilatère : on cite la propriété vérifiée, puis on conclut « donc c'est un
   parallélogramme ».
@@ -62,7 +62,7 @@ erreursFrequentes:
     commentAider: "Sur un dessin, faire marquer le milieu de chaque diagonale ; on constate que dans un parallélogramme quelconque, les diagonales n'ont pas la même longueur."
 expliquer:
   - "Construire un parallélogramme articulé avec quatre baguettes : en le déformant, les côtés opposés restent égaux, et les deux diagonales se coupent toujours en leur milieu."
-  - "Pour la propriété du milieu, faire plier un parallélogramme découpé en deux pour faire coïncider A avec C : le centre O est le point de pliage commun aux deux diagonales."
+  - "Pour la propriété du milieu : piquer un parallélogramme découpé dans du papier en son centre O (point d'intersection des diagonales) avec une pointe de compas et le faire tourner d'un demi-tour : A prend la place de C et B celle de D, donc O est au milieu de chaque diagonale."
   - "Utiliser le demi-tour : un parallélogramme est envoyé sur lui-même par un demi-tour autour de O."
 questions:
   - question: "ABCD est un parallélogramme. $AB = 7$ cm. Que vaut DC ?"
@@ -82,5 +82,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (comprendre) : la propriété caractéristique « deux côtés opposés parallèles et de même longueur » nécessite aussi un quadrilatère non croisé ; ajout de la précision."
+      - "Correction factuelle (expliquer) : « plier un parallélogramme pour faire coïncider A avec C » est faux (un parallélogramme quelconque n'a pas d'axe de symétrie) ; remplacé par une manipulation de demi-tour autour de O (piquer avec une pointe de compas). Cette piste voisine désormais avec la 3e (demi-tour) sans la contredire."
+      - "Exemples recalculés (périmètre 16 cm, OA = OC = 4, OB = OD = 3) et contre-exemples (trapèze isocèle) justes ; les deux rattachements sont couverts."
   majLe: 2026-11-28

@@ -1,0 +1,87 @@
+id: maths/rationnels-operations-3e
+titre: "Calculer avec des nombres rationnels (fractions et décimaux)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.rationnels-operations
+prerequis: [maths/fractions-addition-soustraction, maths/nombres-relatifs-addition-5e, maths/fractions-operations-4e]
+voirAussi: [maths/fractions-irreductibles-3e, maths/priorites-operatoires-5e]
+dureeLecture: 5
+enBref: >
+  Un nombre rationnel s'écrit comme une fraction de deux entiers (décimaux et fractions négatives inclus). On additionne
+  et soustrait après avoir mis au même dénominateur, on multiplie numérateur par numérateur et dénominateur
+  par dénominateur, et on divise en multipliant par l'inverse. Le signe se gère comme pour les nombres relatifs.
+programme:
+  attendus:
+    - "Calculer une somme, une différence, un produit, un quotient de nombres décimaux et de nombres rationnels (positifs ou négatifs)."
+    - "Utiliser ces calculs pour résoudre des problèmes (par exemple une grandeur qui est multipliée par une fraction à chaque étape)."
+    - "Donner un résultat sous forme de fraction simplifiée (voir la fiche sur les fractions irréductibles) ou, si l'énoncé le demande, sous forme décimale ou approchée."
+  horsProgramme:
+    - "Les démonstrations générales sur les fractions relèvent du travail de l'enseignant ; l'élève doit surtout savoir calculer et justifier une étape."
+comprendre: |
+  Un **nombre rationnel** est un nombre qui peut s'écrire $\frac{a}{b}$ avec $a$ entier relatif et $b$ entier non nul :
+  $0{,}25 = \frac{1}{4}$ et $-\frac{3}{4}$ en sont des exemples. Les règles à maîtriser sont :
+  - **addition et soustraction** : on met les fractions au même dénominateur, puis on calcule avec les numérateurs :
+    $\frac{2}{3} + \frac{5}{6} = \frac{4}{6} + \frac{5}{6} = \frac{9}{6} = \frac{3}{2}$ ;
+  - **multiplication** : $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$ ; on peut simplifier avant de multiplier ;
+  - **division** : diviser par une fraction, c'est multiplier par son **inverse** : $\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$.
+  Le signe suit les règles des nombres relatifs : un produit ou un quotient de deux nombres de même signe est positif, de
+  signes différents est négatif. L'inverse de $\frac{3}{7}$ est $\frac{7}{3}$ ; $0$ n'a pas d'inverse.
+  Dans un problème, par exemple « la balle rebondit aux trois quarts de la hauteur précédente », chaque étape est une
+  multiplication par $\frac{3}{4}$.
+methode:
+  etapes:
+    - "Écrire chaque nombre sous forme de fraction (un décimal se transforme : $0{,}5 = \\frac{1}{2}$)."
+    - "Déterminer le signe du résultat pour un produit ou un quotient, ou ranger les termes pour une somme."
+    - "Somme ou différence : réduire au même dénominateur. Produit : multiplier les numérateurs et les dénominateurs. Quotient : multiplier par l'inverse du diviseur."
+    - "Simplifier la fraction obtenue pour la rendre irréductible."
+    - "Vérifier avec un ordre de grandeur (le produit de deux nombres plus petits que 1 est plus petit que chacun d'eux)."
+  redaction: "Sur la copie : $\\frac{-2}{3} \\div \\frac{4}{9} = -\\frac{2}{3} \\times \\frac{9}{4} = -\\frac{18}{12} = -\\frac{3}{2}$."
+exemples:
+  - enonce: "Calculer $\\frac{2}{3} + \\frac{5}{6}$."
+    solution: "$\\frac{2}{3} + \\frac{5}{6} = \\frac{4}{6} + \\frac{5}{6} = \\frac{9}{6} = \\frac{3}{2}$."
+    commentaire: null
+  - enonce: "Calculer $-\\frac{3}{4} + \\frac{1}{6}$."
+    solution: "$-\\frac{3}{4} + \\frac{1}{6} = -\\frac{9}{12} + \\frac{2}{12} = -\\frac{7}{12}$."
+    commentaire: "Le résultat est négatif : $\\frac{3}{4}$ est plus grand que $\\frac{1}{6}$."
+  - enonce: "Calculer $\\frac{5}{6} \\times \\frac{9}{10}$ puis $\\left(-\\frac{2}{3}\\right) \\div \\frac{4}{9}$."
+    solution: "$\\frac{5}{6} \\times \\frac{9}{10} = \\frac{45}{60} = \\frac{3}{4}$. $\\left(-\\frac{2}{3}\\right) \\div \\frac{4}{9} = -\\frac{2}{3} \\times \\frac{9}{4} = -\\frac{18}{12} = -\\frac{3}{2}$."
+    commentaire: "On divise par $\\frac{4}{9}$ en multipliant par son inverse $\\frac{9}{4}$."
+  - enonce: "Une balle tombe de 1 m. À chaque rebond, elle remonte aux trois quarts de la hauteur d'où elle est tombée. Quelle est la hauteur au troisième rebond ?"
+    solution: "Après 3 rebonds, la hauteur est $1 \\times \\frac{3}{4} \\times \\frac{3}{4} \\times \\frac{3}{4} = \\frac{27}{64}$ m, soit environ 0,42 m."
+    commentaire: "Ordre de grandeur : un peu moins de la moitié de 1 m, c'est cohérent ($\\frac{3}{4} \\times \\frac{3}{4} \\times \\frac{3}{4}$ est proche de 0,4)."
+contreExemples:
+  - enonce: "« $\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}$ »"
+    pourquoiFaux: "On a additionné les numérateurs et les dénominateurs. Le résultat $\\frac{2}{5} = 0{,}4$ est plus petit que $\\frac{1}{2}$ alors qu'on a ajouté un nombre positif. La bonne réponse est $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$."
+  - enonce: "« $\\frac{2}{3} \\div \\frac{4}{9} = \\frac{8}{27}$ »"
+    pourquoiFaux: "On a multiplié au lieu de diviser. Il faut multiplier par l'inverse : $\\frac{2}{3} \\times \\frac{9}{4} = \\frac{18}{12} = \\frac{3}{2}$."
+erreursFrequentes:
+  - erreur: "Diviser par une fraction sans prendre l'inverse, ou prendre l'inverse de la mauvaise fraction."
+    cause: "La règle « on retourne » est retenue sans le sens : l'élève ne sait plus quelle fraction retourner."
+    commentAider: "Donner du sens : « combien de quarts dans 2 ? » ($2 \\div \\frac{1}{4} = 8$). Diviser par $\\frac{1}{4}$ revient à multiplier par 4. Seule la fraction du diviseur est retournée."
+  - erreur: "Erreur de signe dans un produit ou un quotient de relatifs."
+    cause: "Les règles de signes sont retenues par cœur et mélangées avec celles de l'addition."
+    commentAider: "Faire énoncer le signe d'abord, à voix haute, avant tout calcul : « un seul nombre négatif, donc résultat négatif »."
+expliquer:
+  - "Pour la division par une fraction, poser la question concrète : « combien de bouteilles de $\\frac{3}{4}$ de litre peut-on remplir avec 6 litres ? » L'élève trouve 8 en faisant $6 \\div \\frac{3}{4} = 6 \\times \\frac{4}{3}$, et comprend le rôle de l'inverse."
+  - "Pour le produit, représenter un rectangle de côtés 1 : en prenant $\\frac{3}{4}$ de la largeur et $\\frac{9}{10}$ de la hauteur, on obtient un petit rectangle d'aire $\\frac{27}{40}$, qui est plus petit que chacun des deux nombres."
+  - "Avec un problème de rebonds ou de remises successives, faire écrire les étapes une à une avant de regrouper en un produit."
+questions:
+  - question: "Calculer $\\frac{1}{4} + \\frac{1}{6}$."
+    reponseAttendue: "$\\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$."
+  - question: "Quel est l'inverse de $\\frac{3}{7}$ ?"
+    reponseAttendue: "$\\frac{7}{3}$ : le produit $\\frac{3}{7} \\times \\frac{7}{3}$ vaut 1."
+  - question: "Calculer $\\frac{2}{5} \\times \\frac{10}{3}$."
+    reponseAttendue: "$\\frac{20}{15} = \\frac{4}{3}$."
+  - question: "Calculer $-\\frac{1}{2} - \\frac{1}{3}$."
+    reponseAttendue: "$-\\frac{3}{6} - \\frac{2}{6} = -\\frac{5}{6}$."
+vocabulaire:
+  - terme: "nombre rationnel"
+    definition: "Nombre qui peut s'écrire sous la forme d'une fraction $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier non nul."
+  - terme: "inverse"
+    definition: "L'inverse d'un nombre non nul est le nombre par lequel on le multiplie pour obtenir 1 : l'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

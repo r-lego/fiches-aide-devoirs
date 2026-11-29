@@ -85,5 +85,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement cercles-disques couvert (définitions, ensembles de points, distances à un point). Calculs recalculés : exacts (triangle 3-4-5 : deux points d'intersection)."
+      - "Mineur : comprendre dit « périmètre pour le cercle, aire pour le disque » ; le programme parle de périmètre du disque (abus toléré) : nuance à ne pas opposer à l'élève."
   majLe: 2026-11-28

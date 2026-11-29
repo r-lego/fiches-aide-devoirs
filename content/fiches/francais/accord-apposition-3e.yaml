@@ -1,0 +1,87 @@
+id: francais/accord-apposition-3e
+titre: "L'accord de l'adjectif et du participe passé en apposition"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.accord-apposition
+prerequis: [francais/apposition-4e, francais/chaines-accord-groupe-nominal-5e]
+voirAussi: [francais/accord-groupe-nominal-complexe-3e, francais/accord-participe-passe-cod-relatif-3e]
+dureeLecture: 4
+enBref: >
+  Un adjectif ou un participe passé en apposition est détaché du nom, souvent par une virgule. Il s'accorde
+  en genre et en nombre avec le nom ou le pronom auquel il se rapporte, même s'il en est éloigné.
+  Exemple : « Fatiguée, Léa s'est endormie. »
+programme:
+  attendus:
+    - "Reconnaître un adjectif ou un participe passé employé en apposition (mot détaché, généralement séparé par une virgule)."
+    - "Trouver le nom ou le pronom auquel l'apposition se rapporte."
+    - "Accorder l'adjectif ou le participe passé apposé en genre et en nombre avec ce mot."
+  horsProgramme: []
+comprendre: |
+  Une **apposition** est une expansion détachée : elle apporte une précision sur un nom ou un pronom, mais elle n'est pas collée
+  à lui comme l'épithète. Elle est généralement séparée du reste de la phrase par une ou deux virgules.
+  Dans « Léa, **fatiguée**, s'est endormie », « fatiguée » est un adjectif en apposition. Dans « **Surpris** par la pluie,
+  les promeneurs ont couru », « surpris » est un participe passé en apposition. Ce participe n'a pas d'auxiliaire :
+  il se comporte comme un adjectif.
+  La règle est celle de l'adjectif : il s'accorde en genre et en nombre avec le mot auquel il se rapporte. On le
+  trouve en posant la question « Qui est fatigué ? Qui est surpris ? » : la réponse donne le « donneur d'accord ».
+  La difficulté vient de la place. L'apposition peut être en début de phrase, loin du nom (« **Épuisées** par la
+  longue montée, les randonneuses se sont arrêtées »), ou après un autre nom qui peut tromper : « La voisine de mes
+  cousins, **inquiète**, a appelé ».
+methode:
+  etapes:
+    - "Repérer l'adjectif ou le participe passé détaché par une virgule, sans auxiliaire."
+    - "Se demander : « Qui (ou quoi) est fatigué, surpris… ? » pour trouver le nom ou le pronom auquel il se rapporte."
+    - "Relever le genre et le nombre de ce nom ou de ce pronom."
+    - "Accorder l'adjectif ou le participe avec lui, comme on accorderait « être » + adjectif."
+  redaction: "À l'oral : « « Épuisées » est en apposition, il se rapporte à « les randonneuses » : féminin pluriel, donc -ées. »"
+exemples:
+  - enonce: "Accorder : « **Fatigué…**, Léa s'est endormie. »"
+    solution: "**Fatiguée**, Léa s'est endormie."
+    commentaire: "Qui est fatiguée ? Léa, féminin singulier."
+  - enonce: "Accorder : « Les promeneurs, **surpris…** par la pluie, ont couru. »"
+    solution: "Les promeneurs, **surpris** par la pluie, ont couru."
+    commentaire: "Participe passé sans auxiliaire, qui se rapporte à « les promeneurs » : masculin pluriel, donc -s. Il se comporte comme un adjectif."
+  - enonce: "Accorder : « **Épuisé…** par la longue montée, les randonneuses se sont arrêtées. »"
+    solution: "**Épuisées** par la longue montée, les randonneuses se sont arrêtées."
+    commentaire: "L'apposition est en tête de phrase, loin du nom. Il faut aller chercher « les randonneuses » : féminin pluriel."
+  - enonce: "Accorder : « La voisine de mes cousins, **inquiet…**, a appelé les secours. »"
+    solution: "La voisine de mes cousins, **inquiète**, a appelé les secours."
+    commentaire: "« mes cousins » est plus près, mais c'est la voisine qui est inquiète : féminin singulier."
+contreExemples:
+  - enonce: "(Phrase fausse) « Fatigué, Léa s'est endormie. »"
+    pourquoiFaux: "L'adjectif en apposition se rapporte à « Léa », féminin singulier : il faut « Fatiguée »."
+  - enonce: "(Phrase fausse) « Épuisé par la longue montée, les randonneuses se sont arrêtées. »"
+    pourquoiFaux: "L'apposition « épuisé » se rapporte à « les randonneuses » : elle doit être au féminin pluriel, « Épuisées »."
+erreursFrequentes:
+  - erreur: "Accorder l'apposition avec le nom le plus proche, qui n'est pas celui auquel elle se rapporte."
+    cause: "L'élève applique la règle de proximité, alors que l'adjectif détaché dépend d'un autre nom."
+    commentAider: "Faire poser la question « Qui est inquiète ? » et faire relire la phrase sans le groupe intermédiaire (« La voisine, inquiète, a appelé »)."
+  - erreur: "Laisser le participe passé invariable parce qu'il n'y a pas d'auxiliaire."
+    cause: "L'élève a retenu des règles d'accord liées à être et à avoir, et oublie qu'ici le participe se comporte comme un adjectif."
+    commentAider: "Faire remplacer le participe par un adjectif (« surpris » par « mouillés ») : l'accord devient évident."
+expliquer:
+  - "Faire un test de remplacement : si on peut remplacer « surpris » par « mouillés » ou « contents », qui s'accordent sans hésitation, on accorde « surpris » de la même manière."
+  - "Faire effacer l'apposition et ses virgules : la phrase tient encore (« Léa s'est endormie »). Cela montre que l'apposition est un ajout, et qu'il faut ensuite retrouver à quel mot il se raccroche."
+  - "Faire dessiner une flèche de l'apposition vers le nom concerné : la flèche aide à voir qu'elle peut enjamber d'autres mots."
+questions:
+  - question: "Dans « Heureuses de leur victoire, les joueuses ont chanté », quel mot est en apposition et avec quoi s'accorde-t-il ?"
+    reponseAttendue: "« heureuses » est en apposition ; il s'accorde avec « les joueuses », féminin pluriel."
+  - question: "Complète : « Le chien, **fatigu…** de sa course, s'est couché. »"
+    reponseAttendue: "« fatigué » : il se rapporte à « le chien », masculin singulier."
+  - question: "Complète : « Les nuages, **chargé…** de pluie, couvraient le ciel. »"
+    reponseAttendue: "« chargés » : participe passé en apposition qui se rapporte à « les nuages », masculin pluriel."
+  - question: "Pourquoi écrit-on « La voisine de mes cousins, inquiète, a appelé » sans -s à « inquiète » ?"
+    reponseAttendue: "Parce que l'adjectif se rapporte à « la voisine » (féminin singulier), pas à « mes cousins »."
+vocabulaire:
+  - terme: "apposition"
+    definition: "Fonction d'un mot ou d'un groupe de mots détaché (souvent par une virgule) qui apporte une précision sur un nom ou un pronom."
+  - terme: "donneur d'accord"
+    definition: "Le mot dont l'adjectif ou le participe reprend le genre et le nombre."
+pourAllerPlusLoin: |
+  Un participe passé en apposition peut aussi être précédé d'un adverbe ou d'un complément (« Fatiguées par la route, mais heureuses… »).
+  La règle reste la même : on accorde avec le mot auquel il se rapporte.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -75,7 +75,7 @@ questions:
     reponseAttendue: "Radical du futur « viendr- » + -ais : « je viendrais »."
 vocabulaire:
   - terme: "impératif présent"
-    definition: "Temps de l'ordre, du conseil ou de la demande, à trois personnes (tu, nous, vous), sans pronom sujet."
+    definition: "Présent du mode impératif, qui sert à l'ordre, au conseil ou à la demande ; il a trois personnes (tu, nous, vous), sans pronom sujet."
   - terme: "conditionnel présent"
     definition: "Temps qui exprime par exemple une demande polie ou une possibilité ; il se forme sur le radical du futur avec les terminaisons de l'imparfait."
   - terme: "radical du futur"
@@ -86,5 +86,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items sont couverts ; toutes les formes d'impératif et de conditionnel (être, avoir, 1er/2e groupes, faire, aller, dire, venir, voir, prendre, pouvoir, vouloir) vérifiées. Le conditionnel est bien traité comme un temps (conforme au programme : mode indicatif, temps simples dont le conditionnel)."
+      - "Correction : vocabulaire « impératif présent » défini comme « Temps de l'ordre… » ; l'impératif est un mode (programme : mode impératif, présent). Reformulé en « Présent du mode impératif… »."
+      - "Pour vouloir et pouvoir à l'impératif, la fiche signale honnêtement l'usage restreint (« veuillez », pas d'impératif usuel) : le programme les cite pourtant dans l'item ; point à confirmer avec l'enseignant, non bloquant."
+      - "Les « marques de temps » du conditionnel sont données comme terminaisons entières (-rais…), alors que le programme distingue marque de temps (-r-, -ai-) et marque de personne ; non bloquant."
   majLe: 2026-11-28

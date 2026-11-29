@@ -1,0 +1,73 @@
+id: francais/variations-de-la-langue-4e
+titre: "Les variations de la langue : sens qui évolue, mots nouveaux, emprunts"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.variations-de-la-langue
+prerequis: [francais/neologisme-5e, francais/polysemie-variations-de-sens-5e]
+voirAussi: [francais/niveaux-de-langue-4e, francais/formation-des-mots-4e]
+dureeLecture: 4
+enBref: >
+  La langue change : le sens des mots évolue avec les époques, on invente des mots (néologie), on en emprunte à d'autres langues.
+  Elle varie aussi selon le lieu, la situation et le moyen de communication. Observer ces variations aide à comprendre un texte ancien
+  et à choisir ses mots.
+programme:
+  attendus:
+    - "Repérer différentes manières d'exprimer une même idée ou une idée nouvelle."
+    - "Observer l'évolution du sens des mots selon les époques, la néologie et les emprunts."
+    - "Observer aussi la variation selon le lieu, le contexte et le moyen de communication."
+  horsProgramme: []
+comprendre: |
+  Une langue vivante change tout le temps. Trois phénomènes sont à connaître.
+  **L'évolution du sens** : un mot garde sa forme mais son sens se déplace. « Gentil » signifiait autrefois « noble » ; il
+  veut dire aujourd'hui « aimable ». C'est important en lisant un texte ancien : un mot familier peut avoir un sens différent.
+  **La néologie** : on crée un mot nouveau pour une idée nouvelle, souvent à partir de mots existants (« covoiturage »).
+  **L'emprunt** : on prend un mot à une autre langue (« pizza » à l'italien, « week-end » à l'anglais, « algèbre » à l'arabe).
+  La langue varie aussi selon le lieu (on dit « septante » en Belgique et en Suisse romande, « soixante-dix » en France),
+  le contexte et le moyen de communication : on n'écrit pas un message court comme une lettre. Une même idée peut donc se
+  dire de plusieurs manières ; l'enjeu est de choisir celle qui convient.
+methode:
+  etapes:
+    - "Repérer le mot ou l'expression qui pose question (mot ancien, mot nouveau, mot venu d'ailleurs)."
+    - "Chercher son sens dans un dictionnaire, en regardant l'étymologie et les sens anciens."
+    - "Se demander s'il s'agit d'un sens qui a évolué, d'un mot créé ou d'un emprunt."
+    - "Chercher une autre façon de dire la même idée et comparer."
+exemples:
+  - enonce: "Le mot « gentil » a-t-il toujours le sens d'aujourd'hui ?"
+    solution: "Non. Il vient du latin « gentilis » (« de bonne famille ») et a longtemps signifié « noble » avant de prendre le sens d'« aimable »."
+    commentaire: "Exemple d'évolution du sens : la forme est la même, le sens a changé."
+  - enonce: "Classer : « covoiturage », « pizza », « algèbre »."
+    solution: "« Covoiturage » est une création à partir de mots français (néologie) ; « pizza » est un emprunt à l'italien ; « algèbre » est un emprunt à l'arabe."
+  - enonce: "Dire autrement « soixante-dix » selon le lieu."
+    solution: "« Septante », en Belgique et en Suisse romande."
+    commentaire: "Variation selon le lieu : les deux formes sont correctes dans leur région."
+contreExemples:
+  - enonce: "« Les emprunts à d'autres langues sont des fautes qui abîment le français. » (affirmation fausse)"
+    pourquoiFaux: "Le français a toujours emprunté des mots (à l'italien, à l'arabe, à l'anglais…). Beaucoup nous semblent aujourd'hui très français."
+  - enonce: "« Un mot a le même sens dans un texte du XVIIe siècle et aujourd'hui. » (affirmation fausse)"
+    pourquoiFaux: "Le sens des mots évolue : en lisant un texte ancien, il faut vérifier le sens d'époque dans un dictionnaire."
+erreursFrequentes:
+  - erreur: "Comprendre un mot ancien avec son sens actuel et se tromper sur le texte."
+    cause: "L'élève ne soupçonne pas que le sens a évolué."
+    commentAider: "Prendre l'habitude de vérifier dans le dictionnaire les mots qui semblent bizarres dans un texte ancien."
+expliquer:
+  - "Comparer la langue à une rivière : elle ne cesse de couler et de charrier des mots nouveaux ; certains s'installent, d'autres disparaissent."
+  - "Demander aux parents, aux grands-parents ou aux frères et sœurs des mots qu'ils employaient plus jeunes : l'élève constate la variation selon les époques."
+  - "Prendre un mot de la vie courante (« mail », « selfie », « covoiturage ») et chercher ensemble s'il est emprunté ou créé."
+questions:
+  - question: "Comment appelle-t-on un mot pris à une autre langue ?"
+    reponseAttendue: "Un emprunt."
+  - question: "Comment appelle-t-on la création d'un mot nouveau ?"
+    reponseAttendue: "La néologie (un mot nouveau s'appelle un néologisme)."
+  - question: "Pourquoi vérifier dans un dictionnaire le sens d'un mot dans un texte ancien ?"
+    reponseAttendue: "Parce que le sens des mots évolue : le sens d'époque peut différer du sens actuel."
+vocabulaire:
+  - terme: "néologisme"
+    definition: "Mot nouveau, créé pour nommer une réalité ou une idée nouvelle."
+  - terme: "emprunt"
+    definition: "Mot pris à une autre langue et intégré dans la sienne."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

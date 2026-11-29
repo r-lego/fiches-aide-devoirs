@@ -1,0 +1,89 @@
+id: maths/proportionnalite-geometrie-3e
+titre: "Proportionnalité en géométrie : échelles, agrandissements et réductions"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.proportionnalite-geometrie
+prerequis: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e, maths/proportionnalite-tableau-graphique-5e]
+voirAussi: [maths/thales-3e, maths/homothetie-3e, maths/evolution-coefficient-multiplicateur-3e]
+dureeLecture: 4
+enBref: >
+  Quand on agrandit ou réduit une figure, toutes les longueurs sont multipliées par un même nombre k
+  (le coefficient d'agrandissement ou de réduction) et les angles ne changent pas. Une échelle de carte
+  ou de maquette est un cas particulier. On utilise un tableau de proportionnalité ou le coefficient k.
+programme:
+  attendus:
+    - "Résoudre des problèmes de proportionnalité en géométrie : échelle d'une carte ou d'un plan, agrandissement et réduction d'une figure (calcul de longueurs)."
+    - "Utiliser un coefficient (ou un tableau de proportionnalité) pour passer d'une longueur de la figure initiale à la longueur correspondante."
+    - "Résoudre des problèmes de pourcentages dans un contexte géométrique (part d'une surface ou d'une longueur)."
+  horsProgramme: []
+comprendre: |
+  Agrandir une photo, réduire un plan, faire une maquette d'un bâtiment : dans tous ces cas la forme reste la même et les
+  longueurs sont **proportionnelles**. Il existe un nombre $k$ tel que chaque longueur de la figure obtenue vaut $k$ fois
+  la longueur correspondante de la figure de départ. Si $k > 1$, c'est un **agrandissement** ; si $k < 1$, une **réduction**.
+  Les angles, eux, ne changent pas : un angle droit reste un angle droit.
+  Une **échelle** est un coefficient de réduction (ou d'agrandissement) écrit en fraction : l'échelle $\frac{1}{25\,000}$
+  signifie que 1 cm sur la carte représente 25 000 cm dans la réalité (soit 250 m). Pour passer de la carte à la réalité,
+  on multiplie ; dans l'autre sens, on divise.
+  Un **tableau de proportionnalité** organise ce travail : on écrit les longueurs de la figure initiale dans une ligne et
+  les longueurs correspondantes dans l'autre, puis on complète avec le coefficient $k$ ou par produit en croix.
+  Pour trouver $k$ : on divise une longueur de la figure obtenue par la longueur correspondante de la figure de départ.
+  Les **pourcentages** s'utilisent aussi en géométrie : si un jardin occupe 35 % d'un terrain, son aire est 35 % de celle du terrain.
+  Attention : cette proportionnalité vaut pour les longueurs. Les aires et les volumes ne sont pas multipliés par $k$ : la fiche sur l'homothétie
+  traite ce point.
+methode:
+  etapes:
+    - "Repérer la figure initiale et la figure obtenue (agrandie, réduite, ou carte et réalité), et les longueurs correspondantes."
+    - "Trouver le coefficient $k$ : longueur obtenue ÷ longueur initiale (ou lire l'échelle)."
+    - "Calculer la longueur cherchée : longueur initiale $\\times k$ (ou tableau de proportionnalité avec produit en croix)."
+    - "Pour une échelle, convertir les unités à la fin (cm en m ou km)."
+    - "Vérifier la vraisemblance : un agrandissement donne une longueur plus grande, une réduction plus petite. Conclure avec l'unité."
+  redaction: "« La figure est agrandie : $k = \\frac{10}{4} = 2{,}5$. Donc $B'C' = 6 \\times 2{,}5 = 15$ cm. »"
+exemples:
+  - enonce: "Sur une carte à l'échelle $\\frac{1}{25\\,000}$, deux villages sont distants de 4 cm. Quelle est la distance réelle ?"
+    solution: "$4 \\times 25\\,000 = 100\\,000$ cm $= 1\\,000$ m $= 1$ km."
+    commentaire: "On convertit à la fin : 100 000 cm = 1 000 m = 1 km."
+  - enonce: "Un rectangle de 6 cm sur 4 cm est agrandi avec un coefficient $k = 1{,}5$. Quelles sont les dimensions du rectangle obtenu ?"
+    solution: "$6 \\times 1{,}5 = 9$ cm et $4 \\times 1{,}5 = 6$ cm : le rectangle obtenu mesure 9 cm sur 6 cm."
+  - enonce: "Un triangle ABC a pour côtés $AB = 4$ cm et $BC = 6$ cm. On l'agrandit en un triangle A'B'C' tel que $A'B' = 10$ cm. Calculer $B'C'$."
+    solution: "Coefficient : $k = \\frac{10}{4} = 2{,}5$. Donc $B'C' = 6 \\times 2{,}5 = 15$ cm."
+  - enonce: "Une maquette est à l'échelle $\\frac{1}{50}$. Un immeuble mesure 12 m de haut. Quelle est la hauteur de la maquette ? Un jardin de 600 m² occupe 35 % d'un terrain : quelle est l'aire du terrain ?"
+    solution: "Hauteur de la maquette : $12\\ \\text{m} = 1\\,200$ cm, donc $1\\,200 \\div 50 = 24$ cm. Aire du terrain : 600 m² représente 35 % de l'aire cherchée, soit $\\text{aire} \\times 0{,}35 = 600$, d'où $600 \\div 0{,}35 \\approx 1\\,714$ m²."
+    commentaire: "Le second calcul est volontairement un cas difficile : le pourcentage s'applique au terrain complet, qu'on cherche."
+contreExemples:
+  - enonce: "Une figure est agrandie, avec un coefficient $k = 2$. « Chaque longueur augmente de 2 cm. »"
+    pourquoiFaux: "Un agrandissement multiplie les longueurs par 2 (une longueur de 3 cm devient 6 cm, une de 10 cm devient 20 cm). Ajouter 2 cm à chaque côté déformerait la figure."
+  - enonce: "Sur une carte à l'échelle $\\frac{1}{25\\,000}$, 4 cm représentent 100 km."
+    pourquoiFaux: "$4 \\times 25\\,000 = 100\\,000$ cm. En kilomètres : 100 000 cm $= 1\\,000$ m $= 1$ km. Une erreur de conversion donne un résultat 100 fois trop grand."
+erreursFrequentes:
+  - erreur: "Ajouter une même longueur à tous les côtés au lieu de les multiplier."
+    cause: "L'élève confond « agrandir » avec « allonger ». Pour lui, on augmente de la même quantité."
+    commentAider: "Faire constater, sur un dessin, qu'un carré de 2 cm « agrandi » en ajoutant 3 cm à chaque côté devient 5 cm de côté : il est bien plus gros relativement, et un rectangle serait déformé."
+  - erreur: "Se tromper de sens : multiplier par l'échelle pour passer de la réalité à la carte."
+    cause: "L'échelle $\\frac{1}{25\\,000}$ se lit mal et l'élève oublie qu'elle est une réduction."
+    commentAider: "Demander : « La carte est-elle plus grande ou plus petite que la réalité ? » La longueur sur la carte doit être plus petite."
+expliquer:
+  - "Utiliser la photocopieuse : un agrandissement à 150 % multiplie toutes les longueurs par 1,5, la forme reste la même. Faire vérifier avec la règle sur une feuille copiée."
+  - "Pour une échelle, partir d'un exemple concret : sur un plan à $\\frac{1}{100}$, une pièce de 4 m est dessinée avec 4 cm."
+  - "Remplir un tableau : colonne « figure initiale » (4 ; 6) et colonne « figure obtenue » (10 ; ?). La flèche « multiplier par 2,5 » est le même coefficient dans chaque colonne."
+questions:
+  - question: "Une figure est réduite avec $k = 0{,}5$. Un côté mesurait 12 cm. Combien mesure-t-il maintenant ?"
+    reponseAttendue: "$12 \\times 0{,}5 = 6$ cm."
+  - question: "Sur un plan à l'échelle $\\frac{1}{100}$, une pièce mesure 5 cm. Quelle est sa longueur réelle ?"
+    reponseAttendue: "$5 \\times 100 = 500$ cm, soit 5 m."
+  - question: "Un côté de 4 cm devient 10 cm après agrandissement. Quel est le coefficient ?"
+    reponseAttendue: "$\\frac{10}{4} = 2{,}5$."
+  - question: "Un angle de 40° est agrandi avec $k = 3$. Que mesure l'angle obtenu ?"
+    reponseAttendue: "40° : les angles ne changent pas."
+vocabulaire:
+  - terme: "agrandissement, réduction"
+    definition: "Transformation d'une figure qui multiplie toutes les longueurs par un même nombre $k$ (plus grand que 1 : agrandissement ; entre 0 et 1 : réduction) en gardant la forme."
+  - terme: "échelle"
+    definition: "Rapport entre une longueur sur le dessin (carte, plan, maquette) et la longueur réelle correspondante, par exemple $\\frac{1}{25\\,000}$."
+pourAllerPlusLoin: |
+  Quand on multiplie les longueurs par $k$, les aires sont multipliées par $k^2$ et les volumes par $k^3$.
+  Ce point est détaillé dans la fiche sur l'homothétie.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

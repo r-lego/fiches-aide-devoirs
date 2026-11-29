@@ -19,7 +19,7 @@ programme:
     - "Des textes longs et complexes (nouvelle élaborée, dissertation) : on attend des textes courts, avec un but précis."
     - "Un plan détaillé en parties et sous-parties : le brouillon de 6e est une liste d'idées dans un ordre simple."
 comprendre: |
-  Un **texte personnel** est un texte que l'élève écrit pour dire quelque chose de lui : ce qu'il pense, ce qu'il a vécu, ce qu'il a imaginé, ce qu'il a fait. Le programme en cite trois types.
+  Un **texte personnel** est un texte que l'élève écrit pour dire quelque chose de lui : ce qu'il pense, ce qu'il a vécu, ce qu'il a imaginé, ce qu'il a fait. Le programme en cite par exemple trois types.
   **Donner un avis en le justifiant** : « J'aime ce livre parce que… ». **Produire un écrit narratif** : raconter un souvenir ou une histoire inventée, avec un début, un moment fort, une fin.
   **Expliquer une démarche** : dire comment on a fait quelque chose (résoudre un problème, préparer un gâteau), étape par étape.
   Pour réussir, mieux vaut ne pas se jeter sur la copie. Le **brouillon** sert à préparer : on note en vrac les idées, on les trie, on les classe, on cherche de bons mots.
@@ -78,5 +78,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (textes personnels, brouillon) sont couverts dans le coeur : attendus, comprendre, methode, exemples et questions traitent avis justifie, recit, demarche et brouillon."
+      - "Correction factuelle : comprendre disait que le programme cite trois types de textes ; l'extrait se termine par etc. -> remplace par cite par exemple trois types."
+      - "Exemples et contre-exemples coherents ; horsProgramme (plan detaille, textes longs) non exige par les items rattaches."
   majLe: 2026-11-28

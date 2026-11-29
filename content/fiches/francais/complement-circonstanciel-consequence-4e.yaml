@@ -1,0 +1,67 @@
+id: francais/complement-circonstanciel-consequence-4e
+titre: "Le complément circonstanciel de conséquence"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.complements-circonstanciels
+prerequis: [francais/complement-circonstanciel-6e, francais/groupes-sujet-verbal-circonstanciel-5e]
+voirAussi: [francais/propositions-subordonnees-4e]
+dureeLecture: 4
+enBref: >
+  Le complément circonstanciel de conséquence indique le résultat de ce qui est dit dans la phrase : « Elle a ri aux larmes. »
+  Il s'ajoute aux compléments circonstanciels déjà vus (temps, lieu, cause…). On le distingue de la cause par la question « avec quel résultat ? ».
+programme:
+  attendus:
+    - "Identifier le complément circonstanciel de conséquence, en plus de ceux étudiés précédemment (temps, lieu, cause)."
+    - "Le distinguer du complément circonstanciel de cause."
+  horsProgramme: []
+comprendre: |
+  Un complément circonstanciel donne une précision sur les circonstances de l'action ; il peut généralement être supprimé
+  sans rendre la phrase incorrecte. On a déjà vu le temps, le lieu et la cause. En 4e, on identifie aussi la **conséquence**.
+  La conséquence est le **résultat** de l'action : « Elle a ri **aux larmes** » (résultat : elle en a pleuré), « Il a crié
+  **à s'en casser la voix** ». Il se place le plus souvent après le verbe. Ce peut être un groupe de mots ou une proposition
+  subordonnée (« Le vent soufflait si fort **que les volets claquaient** »).
+  Attention à la confusion avec la cause. La cause répond à « pourquoi ? » et précède l'effet : « Il a manqué le bus **parce
+  qu'il s'est levé tard** » (cause). La conséquence répond à « avec quel résultat ? » : « Il s'est levé tard **si bien qu'il
+  a manqué le bus** » (conséquence). Dans les textes argumentatifs, on les repère avec des mots comme « donc », « si bien
+  que », « au point de ».
+methode:
+  etapes:
+    - "Repérer le verbe et ses compléments essentiels."
+    - "Chercher le groupe qu'on peut supprimer, qui précise une circonstance."
+    - "Poser « pourquoi ? » (cause) puis « avec quel résultat ? » (conséquence) : l'une des questions doit marcher."
+    - "Contrôler : si le groupe exprime ce qui découle de l'action, c'est une conséquence."
+exemples:
+  - enonce: "Quelle circonstance exprime le groupe en gras ? Elle a ri **aux larmes**."
+    solution: "La conséquence : le rire est si fort qu'il provoque des larmes."
+  - enonce: "Quelle circonstance exprime le groupe en gras ? Il a couru **à perdre haleine**."
+    solution: "La conséquence : la course l'a laissé sans souffle."
+  - enonce: "Cause ou conséquence ? Le vent soufflait si fort **que les volets claquaient**."
+    solution: "La conséquence : les volets claquent à cause du vent, et non l'inverse."
+    commentaire: "Ici, le complément est une proposition subordonnée, introduite par « que » après « si fort »."
+contreExemples:
+  - enonce: "Dans « Il a manqué le bus parce qu'il s'est levé tard », le groupe en gras est un complément de conséquence. (affirmation fausse)"
+    pourquoiFaux: "« Parce qu'il s'est levé tard » donne la raison de l'action : c'est une cause. La conséquence serait « Il s'est levé tard, si bien qu'il a manqué le bus »."
+erreursFrequentes:
+  - erreur: "Confondre cause et conséquence."
+    cause: "Les deux mots relient deux faits ; l'élève ne sait plus lequel entraîne l'autre."
+    commentAider: "Faire placer les événements dans l'ordre du temps, puis demander lequel a provoqué l'autre."
+expliquer:
+  - "Utiliser un jeu de dominos : le premier qui tombe est la cause, celui qui tombe ensuite est la conséquence."
+  - "Faire fabriquer des phrases à partir d'une cause (« Il a beaucoup plu ») et demander toutes les conséquences possibles (« les rues étaient inondées »)."
+  - "Reformuler avec « donc » : « Il s'est levé tard, donc il a manqué le bus. » Ce qui suit « donc » est la conséquence."
+questions:
+  - question: "Quelle question permet de repérer une conséquence ?"
+    reponseAttendue: "« Avec quel résultat ? » (ou « Qu'est-ce qui en découle ? »)."
+  - question: "Dans « Il a mangé à en être malade », que dit le groupe « à en être malade » ?"
+    reponseAttendue: "Le résultat de l'action : c'est un complément circonstanciel de conséquence."
+  - question: "Quel mot peut remplacer « si bien que » dans « Il pleut, si bien que le match est annulé » ?"
+    reponseAttendue: "« Donc » : « Il pleut, donc le match est annulé »."
+vocabulaire:
+  - terme: "conséquence"
+    definition: "Résultat de ce que dit le verbe de la phrase."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

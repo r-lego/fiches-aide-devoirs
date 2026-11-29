@@ -84,5 +84,11 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (exemples, contre-exemples, questions) : exacts. Aucune correction nécessaire."
+      - "Les trois rattachements (parenthèses indispensables, simplifier l'écriture, enchaîner) sont couverts dans attendus, comprendre, methode, exemples et questions ; horsProgramme (multiplication et division de relatifs en 4e) cohérent avec le référentiel 4e."
+      - "Mineur : expliquer[0] reprend l'image gains/pertes déjà développée dans comprendre ; acceptable car elle ajoute une formulation à dire à l'élève."
+      - "Mineur : prérequis maths/nombres-relatifs-addition-5e et nombres-relatifs-soustraction-5e existent."
   majLe: 2026-11-28

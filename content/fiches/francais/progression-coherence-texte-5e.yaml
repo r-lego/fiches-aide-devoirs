@@ -94,5 +94,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples vérifiés (reprises, ordre chronologique, corrections de temps)."
+      - "Mineur : exemple 2 « Tom a un chien. Il est noir… » : « il » pourrait en théorie renvoyer à Tom, ce que la fiche dénonce ailleurs ; le sens lève l'ambiguïté mais on pourrait choisir un exemple plus net."
+      - "Mineur : l'exemple 4 emploie le discours direct, notion d'un autre item de 5e ; sans incidence."
   majLe: 2026-11-28

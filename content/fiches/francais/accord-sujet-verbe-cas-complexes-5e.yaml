@@ -1,0 +1,97 @@
+id: francais/accord-sujet-verbe-cas-complexes-5e
+titre: "L'accord du verbe avec le sujet : sujet éloigné, plusieurs noms"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.accord-sujet-verbe-cas-complexes
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e, francais/radical-terminaison-verbes-5e]
+voirAussi: [francais/chaines-accord-groupe-nominal-5e, francais/attribut-du-sujet-5e]
+dureeLecture: 5
+enBref: >
+  Le verbe s'accorde avec le noyau du groupe sujet, pas avec le mot qui le précède. Quand un complément ou un groupe
+  circonstanciel sépare le sujet du verbe, on retrouve le sujet avec « c'est… qui ». Quand le sujet comprend plusieurs
+  noms reliés par « et » ou par une virgule, le verbe se met au pluriel.
+programme:
+  attendus:
+    - "Retrouver le sujet quand il est séparé du verbe par un complément (du nom) ou par un groupe circonstanciel."
+    - "Accorder le verbe avec le noyau du groupe sujet, en justifiant son raisonnement."
+    - "Accorder le verbe quand le sujet comporte plusieurs noms (reliés par « et » ou juxtaposés)."
+    - "Utiliser des manipulations : encadrement par « c'est… qui », remplacement du sujet par un pronom."
+  horsProgramme:
+    - "Les sujets collectifs (« la foule », « la plupart des élèves »), les sujets reliés par « ou » ou « ni… ni », et les cas où le sujet est « qui » : à ne pas exiger ici."
+    - "Les accords avec des sujets de personnes différentes (« mon frère et moi ») : à ne pas exiger sur cette fiche."
+comprendre: |
+  Le verbe s'accorde en personne et en nombre avec son **sujet**. Le plus souvent, le sujet est collé au verbe et l'accord est facile. Deux cas sont plus délicats.
+  **Premier cas : le sujet est séparé du verbe.** Des mots s'intercalent : un complément du nom (« Les enfants **de ma voisine** jouent ») ou un groupe circonstanciel
+  (« Le chien, **malgré les cris des enfants**, dort »). Le verbe ne s'accorde pas avec le mot juste avant lui, qui peut être au pluriel alors que le sujet est au
+  singulier. Pour trouver le sujet, on utilise « c'est… qui » : « C'est le chien qui dort. » Le sujet est le **noyau** du groupe sujet.
+  **Second cas : le sujet comporte plusieurs noms.** Des noms reliés par « et » ou juxtaposés par une virgule forment un sujet au **pluriel** : « Léa et Tom chantent. »
+  On peut les remplacer par « ils » ou « elles ». Si les noms sont reliés par « et », le verbe est à la troisième personne du pluriel.
+  Une phrase peut combiner les deux difficultés : « Le vent, la pluie et le froid de cette nuit ont retardé la marche ».
+methode:
+  etapes:
+    - "Repérer le verbe conjugué et l'infinitif correspondant."
+    - "Trouver le sujet avec « c'est… qui » ; barrer les groupes qu'on peut déplacer ou supprimer (groupes circonstanciels, compléments du nom)."
+    - "Repérer le noyau du groupe sujet et déterminer sa personne et son nombre."
+    - "S'il y a plusieurs noms reliés par « et » ou séparés par une virgule, conclure au pluriel."
+    - "Remplacer le sujet par un pronom (il, elle, ils, elles) et écrire la terminaison du verbe correspondante."
+  redaction: "À l'oral : « Le sujet est « les enfants » (« ce sont les enfants qui jouent »), pluriel : « jouent » prend « -ent ». »"
+exemples:
+  - enonce: "Accorder : « Les enfants de ma voisine **jou…** dans la cour. »"
+    solution: "Les enfants de ma voisine **jouent** dans la cour."
+    commentaire: "Le sujet est « les enfants » : « ce sont les enfants qui jouent ». « Voisine » est dans un complément du nom, il ne commande pas le verbe."
+  - enonce: "Accorder : « Le chien, malgré les cris des enfants, **dor…**. »"
+    solution: "Le chien, malgré les cris des enfants, **dort**."
+    commentaire: "Le groupe « malgré les cris des enfants » est supprimable : le sujet est « le chien », singulier."
+  - enonce: "Accorder : « Léa et Tom **chant…** une chanson. »"
+    solution: "Léa et Tom **chantent** une chanson."
+    commentaire: "Deux noms reliés par « et » : sujet pluriel, remplaçable par « ils »."
+  - enonce: "Accorder : « Le vent, la pluie et le froid de cette nuit **a…** retardé la marche. »"
+    solution: "Le vent, la pluie et le froid de cette nuit **ont** retardé la marche."
+    commentaire: "Trois noms juxtaposés ou reliés : sujet pluriel. « De cette nuit » est un complément qui ne change rien."
+contreExemples:
+  - enonce: "(Phrase fausse) « Les enfants de ma voisine joue dans la cour. »"
+    pourquoiFaux: "Le verbe a été accordé avec « voisine », mot voisin du verbe. Le sujet est « les enfants » (pluriel) : « jouent »."
+  - enonce: "(Phrase fausse) « Léa et Tom chante une chanson. »"
+    pourquoiFaux: "Le sujet réunit deux noms : il est au pluriel, donc « chantent »."
+erreursFrequentes:
+  - erreur: "Accorder le verbe avec le mot le plus proche (« Le chien, malgré les cris des enfants, dorment »)."
+    cause: "L'élève accorde avec ce qu'il vient d'écrire, sans revenir au sujet."
+    commentAider: "Faire barrer les groupes supprimables et lire la phrase : « Le chien dort »."
+  - erreur: "Accorder avec un seul nom du sujet (« Léa et Tom chante »)."
+    cause: "L'élève ne voit que le dernier nom, ou un seul des deux."
+    commentAider: "Faire remplacer le sujet par « ils » : « ils chantent »."
+  - erreur: "Ne pas trouver le sujet parce qu'il est après le verbe (« Dans le parc jouent des enfants »)."
+    cause: "L'élève croit que le sujet est toujours avant le verbe."
+    commentAider: "Utiliser « c'est… qui » : « Ce sont des enfants qui jouent »."
+expliquer:
+  - "Utiliser l'image d'un fil tendu : le verbe est relié à son sujet par un fil. Les mots qui s'interposent sont des obstacles sur le chemin, mais ils ne coupent pas le fil. Il faut le suivre jusqu'au bout."
+  - "Faire barrer à la main les groupes qu'on peut supprimer et relire la phrase raccourcie : on entend et on voit le vrai sujet."
+  - "Faire remplacer le sujet par « il », « elle », « ils » ou « elles » : l'élève entend le nombre."
+questions:
+  - question: "Accorde : « Les fleurs du jardin de ma grand-mère (sentir) bon. »"
+    reponseAttendue: "« Sentent » : le sujet est « les fleurs » (pluriel), pas « jardin » ni « grand-mère »."
+  - question: "Accorde : « Mon cousin, avec ses amis, (arriver) demain. »"
+    reponseAttendue: "« Arrive » : le sujet est « mon cousin » (singulier) ; « avec ses amis » est un groupe qu'on peut supprimer."
+  - question: "Accorde : « Le chat et le chien (dormir) sur le canapé. »"
+    reponseAttendue: "« Dorment » : deux noms reliés par « et », donc pluriel."
+  - question: "Comment retrouver le sujet de « Dans la cour jouent des enfants » ?"
+    reponseAttendue: "On pose « c'est… qui » : « Ce sont des enfants qui jouent » ; le sujet est « des enfants », placé après le verbe."
+vocabulaire:
+  - terme: "noyau du groupe sujet"
+    definition: "Nom ou pronom autour duquel s'organise le groupe sujet, et qui commande l'accord du verbe."
+  - terme: "complément du nom"
+    definition: "Groupe de mots, souvent introduit par une préposition, qui précise un nom (« les enfants de ma voisine »)."
+  - terme: "juxtaposition de noms"
+    definition: "Suite de noms séparés par des virgules, sans mot de liaison."
+pourAllerPlusLoin: |
+  Avec des noms de personnes différentes (« mon frère et moi »), le verbe prend la première personne du pluriel (« nous »). Ce n'est pas à exiger ici.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : ponctuation finale manquante dans comprendre, « …ont retardé la marche » complété par un point (« …la marche ».)."
+      - "Les deux sous-items (sujet séparé du verbe ; sujet à plusieurs noms) sont couverts ; accords des exemples et questions vérifiés ; sujets collectifs, « ou/ni », personnes différentes écartés (4e)."
+      - "La manipulation « c'est… qui » est donnée avec le noyau seul (« ce sont les enfants qui jouent ») ; pour être rigoureux elle encadre tout le groupe sujet (« les enfants de ma voisine ») : nuance mineure."
+  majLe: 2026-11-28

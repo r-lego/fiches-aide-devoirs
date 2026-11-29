@@ -96,5 +96,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conforme à l'extrait : définir les relatifs, positif/strictement positif/négatif/strictement négatif, grandeurs (température, altitude, temps, solde) ; les trois rattachements sont couverts dans le cœur."
+      - "horsProgramme : multiplication et division de relatifs en 4e, conforme au référentiel (relatifs-multiplication, relatifs-division en 4e)."
+      - "Prérequis maths/nombres-decimaux-6e : fiche inexistante pour l'instant."
   majLe: 2026-11-28

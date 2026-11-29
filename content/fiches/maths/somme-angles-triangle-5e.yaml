@@ -79,5 +79,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item « Connaitre la somme des angles d'un triangle et savoir la démontrer » couvert : démonstration par la parallèle dans comprendre et questions ; exemples recalculés (70°, 70°, 55°, 70°), corrects."
+      - "Mineur : la démonstration n'apparaît pas dans methode (méthode centrée sur le calcul), acceptable car elle est dans comprendre et dans la dernière question."
   majLe: 2026-11-28

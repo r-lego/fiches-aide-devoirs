@@ -87,5 +87,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement à l'item parent « Comprendre, interpréter, apprécier » : ses six objectifs (écrit de réception, lecture silencieuse, lecteur autonome, jugement, justification, outils d'analyse) sont couverts dans attendus, methode (dont redaction), exemples et questions."
+      - "Aucune erreur relevée, aucune correction faite. voirAussi vers des fiches existantes."
   majLe: 2026-11-28

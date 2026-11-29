@@ -87,5 +87,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items (juxtaposition/coordination/subordination ; rôle des conjonctions) sont couverts ; liste des 7 conjonctions de coordination exacte ; « car » correctement classé en coordination, « parce que » en subordination."
+      - "erreursFrequentes[0].commentAider : « tout autre mot de liaison de ce type est le plus souvent une conjonction de subordination » est prudent mais flou (adverbes comme « alors », « puis » : juxtaposition avec adverbe). Non bloquant."
+      - "Pas de correction factuelle."
   majLe: 2026-11-28

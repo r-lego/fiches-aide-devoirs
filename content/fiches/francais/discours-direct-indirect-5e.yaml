@@ -47,7 +47,7 @@ exemples:
     solution: "Tom rentre et lance à sa mère : « J'ai gagné ! »"
     commentaire: "Deux-points après le verbe introducteur, guillemets, majuscule, ponctuation de la parole (ici un point d'exclamation) à l'intérieur."
   - enonce: "Mettre en dialogue : Inès demande à Tom où il va ; Tom répond qu'il va au parc."
-    solution: "« Où vas-tu ? demande Inès.\n« Au parc, répond Tom. »"
+    solution: "« Où vas-tu ? demande Inès. »\n« Je vais au parc, répond Tom. »"
     commentaire: "Chaque réplique est à la ligne. On peut utiliser des guillemets pour chaque réplique, ou un tiret au début de chaque réplique sans guillemets."
 contreExemples:
   - enonce: "(Phrase fausse) « Léa dit : j'ai faim. »"
@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : exemples (4e), solution « « Où vas-tu ? demande Inès.\\n« Au parc, répond Tom. » » : guillemet fermant manquant après la première réplique, et réplique reformulée en « Je vais au parc, répond Tom. » (parole directe de Tom, et non un fragment). Les deux répliques sont désormais correctement encadrées."
+      - "erreursFrequentes (3e) porte sur le passage au discours indirect (changement de pronom) alors que horsProgramme écarte la transformation systématique ; acceptable car les changements de pronoms sont à repérer (attendus), mais à garder en tête pour ne pas exiger la transformation."
+      - "Les deux items rattachés (identifier ; insérer au discours direct) sont couverts dans le cœur."
   majLe: 2026-11-28

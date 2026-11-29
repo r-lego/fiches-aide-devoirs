@@ -67,7 +67,7 @@ questions:
   - question: "Quel est le registre de « J'ai la trouille » ? Comment le dire en registre courant ?"
     reponseAttendue: "Familier. « J'ai peur. »"
   - question: "Comment dire « Il est très fatigué » dans un registre soutenu ?"
-    reponseAttendue: "Par exemple : « Il est harassé » ou « Il est épuisé »."
+    reponseAttendue: "Par exemple : « Il est harassé » ou « Il est exténué »."
   - question: "Dans quel cas utilise-t-on le registre soutenu ?"
     reponseAttendue: "Dans une situation solennelle ou un écrit soigné, par exemple une lettre officielle ou un discours."
   - question: "Pourquoi un même mot n'est-il pas toujours adapté ?"
@@ -85,5 +85,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Terminologie conforme au texte officiel : l'item parle de « registres de langue » ; la fiche emploie « registre » et signale « niveau de langue » comme usage scolaire (pourAllerPlusLoin)."
+      - "Correction : question 2, « épuisé » n'est pas du registre soutenu (courant) ; remplacé par « exténué »."
+      - "Remarque mineure : « automobile » comme exemple de soutenu est discutable (courant/administratif) ; l'exemple 1 nuance déjà (« ou plus soutenu »)."
   majLe: 2026-11-28

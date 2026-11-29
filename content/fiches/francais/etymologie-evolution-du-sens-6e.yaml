@@ -83,5 +83,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Étymologies vérifiées : aqua (eau) pour aquarium, aquatique, aqueduc ; grec thermos/metron ; école du grec skholê « loisir » ; sucre (arabe), balcon (italien), football (anglais) ; mer/mère issus de deux mots latins différents. Aucune erreur."
+      - "Niveau « sensibilisation » respecté (horsProgramme : pas de mémorisation) ; la question 3 (« aqua ») reprend seulement l'exemple de la fiche, à ne pas exiger comme savoir à restituer."
   majLe: 2026-11-28

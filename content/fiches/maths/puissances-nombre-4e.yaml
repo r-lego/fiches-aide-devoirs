@@ -1,0 +1,87 @@
+id: maths/puissances-nombre-4e
+titre: "Les puissances d'un nombre : écrire un produit de facteurs égaux"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.puissances-simplifier-ecriture
+prerequis: [maths/puissances-carre-cube-5e, maths/puissances-valeur-numerique-5e]
+voirAussi: [maths/puissances-de-10-4e]
+dureeLecture: 4
+enBref: >
+  Une puissance est une écriture abrégée d'un produit de facteurs tous égaux : $7 \times 7 \times 7 = 7^3$.
+  L'exposant dit combien il y a de facteurs. Pour calculer avec des puissances, on revient à cette définition
+  plutôt que d'apprendre des formules par cœur.
+programme:
+  attendus:
+    - "Utiliser les puissances d'exposants entiers strictement positifs pour simplifier l'écriture d'un produit de facteurs égaux (par exemple $7 \\times 7 \\times 7 \\times 7 \\times 7 = 7^5$)."
+    - "Calculer la valeur d'une puissance simple (par exemple $2^5 = 32$) et lire une puissance comme un nombre de facteurs."
+    - "Effectuer des calculs simples avec des puissances en revenant à la définition, sans formule apprise par cœur."
+  horsProgramme:
+    - "Les formules générales sur les produits et quotients de puissances de même base : le programme demande d'appliquer la définition plutôt qu'une formule."
+comprendre: |
+  Écrire $5 \times 5 \times 5 \times 5$ est long. On l'abrège en $5^4$, qui se lit « cinq puissance quatre ». Le nombre 5 est
+  le **facteur** répété, le petit nombre 4 est l'**exposant** : il compte les facteurs. Donc $5^4 = 5 \times 5 \times 5 \times 5 = 625$.
+  Attention : $5^4$ ne veut pas dire $5 \times 4$. Les cas particuliers déjà connus en 5e sont le carré ($a^2$) et le cube ($a^3$).
+  On convient que $a^1 = a$.
+  Pour calculer avec des puissances de même base, on écrit les facteurs et on compte : $3^2 \times 3^4 = (3 \times 3) \times (3 \times 3 \times 3 \times 3) = 3^6$.
+  On ne demande pas de réciter une formule : la définition suffit.
+  Avec un nombre négatif, les parenthèses sont indispensables : $(-3)^2 = (-3) \times (-3) = 9$, alors que $-3^2$ désigne l'opposé de $3^2$,
+  c'est-à-dire $-9$. Enfin, on peut prolonger l'idée aux exposants négatifs : $a^{-n}$ désigne l'inverse de $a^n$, par exemple
+  $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$. Pour les puissances de 10, voir la fiche dédiée.
+methode:
+  etapes:
+    - "Repérer le facteur qui se répète et compter combien de fois il apparaît."
+    - "Écrire la puissance : le facteur, puis le nombre de facteurs en exposant."
+    - "Pour calculer sa valeur, réécrire le produit puis le calculer étape par étape."
+    - "Si le facteur est négatif ou une fraction, le mettre entre parenthèses avant d'ajouter l'exposant."
+  redaction: "Sur la copie : $2^3 \\times 2^2 = (2 \\times 2 \\times 2) \\times (2 \\times 2) = 2^5 = 32$."
+exemples:
+  - enonce: "Écrire $7 \\times 7 \\times 7 \\times 7 \\times 7$ sous la forme d'une puissance."
+    solution: "Il y a 5 facteurs égaux à 7 : $7 \\times 7 \\times 7 \\times 7 \\times 7 = 7^5$."
+  - enonce: "Calculer $2^5$ et $10^3$."
+    solution: "$2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$ et $10^3 = 10 \\times 10 \\times 10 = 1\\,000$."
+  - enonce: "Écrire $3^2 \\times 3^4$ sous la forme d'une seule puissance de 3."
+    solution: "$3^2 \\times 3^4 = (3 \\times 3) \\times (3 \\times 3 \\times 3 \\times 3) = 3^6$, soit $729$."
+    commentaire: "On compte les facteurs : $2 + 4 = 6$. C'est la définition qui l'explique."
+  - enonce: "Calculer $(-3)^2$, $(-2)^3$ et $-3^2$."
+    solution: "$(-3)^2 = (-3) \\times (-3) = 9$ ; $(-2)^3 = (-2) \\times (-2) \\times (-2) = -8$ ; $-3^2 = -(3 \\times 3) = -9$."
+    commentaire: "Un produit d'un nombre pair de facteurs négatifs est positif, d'un nombre impair il est négatif."
+contreExemples:
+  - enonce: "« $4^3 = 4 \\times 3 = 12$ »"
+    pourquoiFaux: "L'exposant n'est pas un multiplicateur : $4^3 = 4 \\times 4 \\times 4 = 64$."
+  - enonce: "« $(-3)^2 = -9$ »"
+    pourquoiFaux: "Le carré de $-3$ est $(-3) \\times (-3)$, produit de deux nombres négatifs, donc positif : $(-3)^2 = 9$. Le résultat $-9$ correspond à $-3^2$, sans parenthèses."
+erreursFrequentes:
+  - erreur: "Calculer $a^n$ comme $a \\times n$ (par exemple $2^5 = 10$)."
+    cause: "L'élève lit l'exposant comme un nombre à multiplier, par analogie avec l'écriture $5a$ ou avec la table de multiplication."
+    commentAider: "Faire écrire le produit étendu : « Combien de fois le nombre 2 apparaît-il ? » Comparer $2 \\times 5$ (cinq fois deux, additionnés) et $2^5$ (cinq deux, multipliés)."
+  - erreur: "Oublier les parenthèses avec un nombre négatif (confondre $(-2)^4$ et $-2^4$)."
+    cause: "L'élève ne voit pas que l'exposant ne porte que sur ce qui le précède immédiatement."
+    commentAider: "Demander : « Qu'est-ce qui est répété : $2$ ou $-2$ ? » Les parenthèses indiquent le facteur répété."
+expliquer:
+  - "Développer l'idée de la photocopie en cascade : pour 2 puissance 5, on double 5 fois de suite en partant de 1 (1, 2, 4, 8, 16, 32). L'exposant compte les doublements, ce qui montre pourquoi les puissances grandissent très vite."
+  - "Faire écrire en toutes lettres : « trois puissance quatre, c'est trois multiplié par lui-même, quatre fois en tout, donc quatre facteurs 3 ». Le vocabulaire (facteur, exposant) évite la confusion avec le produit $3 \\times 4$."
+  - "Faire une liste de cas à reconnaître : $a^2$ (carré, aire d'un carré de côté $a$) et $a^3$ (cube, volume d'un cube d'arête $a$), vus en 5e, sont des puissances comme les autres."
+questions:
+  - question: "Comment écrire $6 \\times 6 \\times 6 \\times 6$ avec un exposant ?"
+    reponseAttendue: "$6^4$ : quatre facteurs égaux à 6."
+  - question: "Combien vaut $2^4$ ?"
+    reponseAttendue: "$2 \\times 2 \\times 2 \\times 2 = 16$."
+  - question: "Complète : $7 \\times 7 \\times 7 \\times 7 \\times 7 = 7^{\\dots}$."
+    reponseAttendue: "$7^5$ : il y a cinq facteurs."
+  - question: "Pourquoi $5^3$ n'est-il pas égal à 15 ?"
+    reponseAttendue: "Parce que $5^3 = 5 \\times 5 \\times 5 = 125$ ; l'exposant compte les facteurs, il ne multiplie pas."
+  - question: "Que vaut $(-2)^3$ ?"
+    reponseAttendue: "$(-2) \\times (-2) \\times (-2) = -8$."
+vocabulaire:
+  - terme: "puissance"
+    definition: "Écriture abrégée d'un produit de facteurs égaux : $a^n$ est le produit de $n$ facteurs égaux à $a$."
+  - terme: "exposant"
+    definition: "Le petit nombre écrit en haut à droite : il indique combien de facteurs égaux on multiplie."
+pourAllerPlusLoin: |
+  Les formules $a^m \times a^n = a^{m+n}$ et $\frac{a^m}{a^n} = a^{m-n}$ se déduisent du comptage des facteurs. Elles ne sont
+  pas à exiger à ce niveau, où l'on revient à la définition.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

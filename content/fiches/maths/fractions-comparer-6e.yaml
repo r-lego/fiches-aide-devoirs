@@ -13,10 +13,10 @@ enBref: >
 programme:
   attendus:
     - "Établir des égalités de fractions en multipliant ou en divisant numérateur et dénominateur par un même nombre (simplifier)."
-    - "Comparer et encadrer des fractions (même dénominateur, dénominateurs multiples l'un de l'autre, comparaison à 1)."
+    - "Comparer et encadrer des fractions (même dénominateur, dénominateurs multiples l'un de l'autre, comparaison à 1 ; le programme ne fixe pas d'autre restriction sur les dénominateurs)."
     - "Ordonner une liste de nombres écrits sous forme de fractions ou de nombres mixtes."
   horsProgramme:
-    - "Comparer des fractions de dénominateurs quelconques en cherchant systématiquement le plus petit dénominateur commun : on se limite aux cas où l'un des dénominateurs est un multiple de l'autre."
+    - "Exiger la recherche systématique du plus petit dénominateur commun : n'importe quel dénominateur commun convient."
 comprendre: |
   Une fraction représente un partage de l'unité en parts égales. Si on découpe chaque part en deux, on a deux fois plus de parts, deux fois plus petites : on en prend alors deux fois plus. C'est pourquoi $\frac{1}{2} = \frac{2}{4}$ : multiplier numérateur et dénominateur par le même nombre ne change pas la fraction. Dans l'autre sens, on **simplifie** : $\frac{6}{8} = \frac{3}{4}$ en divisant par 2.
   Pour comparer deux fractions, la méthode la plus sûre est de les écrire avec le même dénominateur : on compare alors les numérateurs. Pour $\frac{3}{4}$ et $\frac{5}{8}$, on écrit $\frac{3}{4} = \frac{6}{8}$ et on voit que $\frac{6}{8} > \frac{5}{8}$.
@@ -77,5 +77,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés : corrects. Vérification dans le texte officiel (6e, « Comparer des fractions ») : aucune restriction sur les dénominateurs. Le rédacteur avait déclaré hors programme la comparaison de dénominateurs quelconques, par inférence. Corrigé : attendus précisés (le programme ne fixe pas de restriction) et horsProgramme remplacé par « ne pas exiger le plus petit dénominateur commun »."
   majLe: 2026-11-28

@@ -77,5 +77,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés (28, 32, 33 cm², hauteur 4 cm, base 8 cm, 76 cm²) justes ; contre-exemples réellement faux ; rattachement couvert dans le coeur."
+      - "Mineur : la découpe-recollage décrite suppose que le pied de la hauteur tombe sur la base, cas standard à ce niveau."
   majLe: 2026-11-28

@@ -1,0 +1,74 @@
+id: maths/evenements-contraires-4e
+titre: "Événements certains, impossibles et contraires"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.evenements-contraires
+prerequis: [maths/probabilites-vocabulaire-4e, maths/probabilites-calcul-4e]
+voirAussi: []
+dureeLecture: 3
+enBref: >
+  Un événement certain a une probabilité de 1, un événement impossible une probabilité de 0. Deux événements contraires
+  se partagent tous les cas possibles : la somme de leurs probabilités vaut 1. On calcule donc la probabilité de l'un
+  en retranchant celle de l'autre à 1.
+programme:
+  attendus:
+    - "Reconnaître un événement certain, impossible, ou l'événement contraire d'un événement donné."
+    - "Utiliser la relation entre la probabilité d'un événement et celle de son contraire pour calculer une probabilité."
+  horsProgramme:
+    - "Les événements « A ou B » et « A et B » (réunion, intersection) : non demandés en 4e."
+comprendre: |
+  Un événement est **certain** quand il se réalise toujours : sa probabilité est 1. Il est **impossible** quand il ne
+  se réalise jamais : sa probabilité est 0.
+  Deux événements sont **contraires** quand l'un se réalise exactement quand l'autre ne se réalise pas. À chaque
+  lancer d'un dé, soit « obtenir 6 » se réalise, soit « ne pas obtenir 6 » : un des deux, et un seul. Ils partagent donc
+  toutes les issues possibles.
+  Il en découle une relation très utile : $P(\text{non A}) = 1 - P(\text{A})$. Quand il est long de compter les cas
+  favorables, il est souvent plus simple de calculer la probabilité de l'événement contraire, puis de la retrancher
+  à 1.
+  Attention à bien écrire le contraire : le contraire de « obtenir au moins 3 » (issues 3, 4, 5, 6) est « obtenir
+  moins de 3 », c'est-à-dire 1 ou 2.
+methode:
+  etapes:
+    - "Écrire l'événement A, puis son contraire : toutes les issues qui ne réalisent pas A."
+    - "Calculer (ou lire dans l'énoncé) la probabilité de A, ou celle du contraire si elle est plus simple."
+    - "Utiliser $P(\\text{non A}) = 1 - P(\\text{A})$ (ou $P(\\text{A}) = 1 - P(\\text{non A})$)."
+    - "Conclure par une phrase et vérifier que la probabilité est entre 0 et 1."
+  redaction: "On écrit : « L'événement contraire de A est « … ». Donc $P(\\text{non A}) = 1 - P(\\text{A}) = 1 - 0{,}4 = 0{,}6$. »"
+exemples:
+  - enonce: "La probabilité de gagner à un jeu est 0,4. Quelle est la probabilité de perdre ?"
+    solution: "Perdre est le contraire de gagner. $1 - 0{,}4 = 0{,}6$."
+  - enonce: "On lance un dé équilibré à 6 faces. Quelle est la probabilité de ne pas obtenir 6 ?"
+    solution: "$P(6) = \\frac{1}{6}$, donc $P(\\text{ne pas obtenir 6}) = 1 - \\frac{1}{6} = \\frac{5}{6}$."
+    commentaire: "On retrouve le résultat en comptant directement : 5 issues sur 6."
+  - enonce: "Dans une urne, la probabilité de tirer une boule rouge est $\\frac{3}{8}$ et celle d'une boule jaune est $\\frac{1}{8}$. Les autres boules sont bleues. Quelle est la probabilité de tirer une boule bleue ?"
+    solution: "Le contraire de « bleue » est « rouge ou jaune ». $P(\\text{rouge ou jaune}) = \\frac{3}{8} + \\frac{1}{8} = \\frac{4}{8} = \\frac{1}{2}$. $P(\\text{bleue}) = 1 - \\frac{1}{2} = \\frac{1}{2}$."
+    commentaire: "On additionne ici les probabilités de deux issues qui ne peuvent pas se produire en même temps."
+contreExemples:
+  - enonce: "Sur un dé à 6 faces, le contraire de « obtenir un nombre supérieur à 4 » est « obtenir un nombre inférieur à 4 »."
+    pourquoiFaux: "L'issue 4 est oubliée : elle n'est dans aucun des deux événements. Le contraire de « supérieur à 4 » (5 et 6) est « inférieur ou égal à 4 » (1, 2, 3, 4)."
+  - enonce: "La probabilité de gagner est 0,3 donc la probabilité de perdre est 0,3 aussi."
+    pourquoiFaux: "Gagner et perdre sont contraires : la somme de leurs probabilités vaut 1. La probabilité de perdre est $1 - 0{,}3 = 0{,}7$."
+erreursFrequentes:
+  - erreur: "Écrire $P(\\text{non A}) = P(\\text{A}) - 1$."
+    cause: "L'élève retient « un moins quelque chose » mais inverse l'ordre."
+    commentAider: "Faire constater que le résultat serait négatif. Une probabilité ne l'est jamais : on part du total (1) et on retire."
+  - erreur: "Confondre événement contraire et événement « opposé » au sens du langage courant."
+    cause: "Le mot « contraire » suggère « l'inverse du mot »."
+    commentAider: "Redire la définition : le contraire de A est l'événement formé de toutes les issues qui ne réalisent pas A, pas seulement une issue qui lui ressemble."
+expliquer:
+  - "Dessiner un disque entier comme un gâteau de probabilité valant 1. La part « A » est découpée ; ce qui reste, c'est l'événement contraire."
+  - "Partir de situations du quotidien : si la météo annonce 30 % de pluie, il y a 70 % de chances qu'il ne pleuve pas."
+  - "Faire écrire l'événement contraire avec les issues : « A = {5 ; 6}, donc non A = {1 ; 2 ; 3 ; 4} »."
+questions:
+  - question: "Quelle est la probabilité d'un événement certain ? d'un événement impossible ?"
+    reponseAttendue: "1 pour un événement certain, 0 pour un événement impossible."
+  - question: "La probabilité de tirer une boule rouge est 0,15. Quelle est la probabilité de ne pas tirer de boule rouge ?"
+    reponseAttendue: "$1 - 0{,}15 = 0{,}85$."
+  - question: "Quel est l'événement contraire de « obtenir un nombre impair » avec un dé ?"
+    reponseAttendue: "« Obtenir un nombre pair »."
+  - question: "Pourquoi calculer la probabilité du contraire peut-il être plus simple ?"
+    reponseAttendue: "Parce qu'il y a parfois beaucoup moins d'issues à compter pour le contraire."
+vocabulaire:
+  - terme: "événement contraire"
+    definition: "Événement qui se réalise exactement quand l'événement de départ ne se réalise pas."
+pourAllerPlusLoin: null

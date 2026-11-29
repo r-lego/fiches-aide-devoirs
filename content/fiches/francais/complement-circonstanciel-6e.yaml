@@ -53,7 +53,7 @@ exemples:
     commentaire: "Cet exemple montre qu'il existe d'autres circonstances que le lieu, le temps et la cause."
 contreExemples:
   - enonce: "(Analyse fausse) « Dans « Il pense à son voyage », « à son voyage » est un complément circonstanciel de lieu. »"
-    pourquoiFaux: "« À son voyage » ne répond pas à « où ? » et ne peut pas être supprimé : « Il pense » est incomplet. C'est un COI du verbe « penser »."
+    pourquoiFaux: "« À son voyage » ne répond pas à « où ? » et ne peut pas être supprimé sans changer le sens : « Il pense » ne dit plus à quoi. C'est un COI du verbe « penser »."
   - enonce: "(Analyse fausse) « Dans « Il mange une pomme », « une pomme » est un complément circonstanciel. »"
     pourquoiFaux: "« Il mange quoi ? une pomme » : la réponse suit le verbe directement, sans préposition. C'est un COD, un complément du verbe, qu'on peut remplacer par « la » (« il la mange »)."
 erreursFrequentes:
@@ -75,7 +75,7 @@ questions:
   - question: "Dans « Elle est restée à la maison à cause de la fièvre », quel est le complément circonstanciel de cause ?"
     reponseAttendue: "« À cause de la fièvre » (pourquoi ? à cause de la fièvre)."
   - question: "« Il parle à son frère » : « à son frère » est-il un circonstanciel ?"
-    reponseAttendue: "Non, c'est un COI : on ne peut pas le supprimer sans rendre la phrase incomplète."
+    reponseAttendue: "Non, c'est un COI : on ne peut pas le supprimer sans changer le sens (« Il parle » ne dit plus à qui)."
 vocabulaire:
   - terme: "complément circonstanciel"
     definition: "Groupe de mots qui indique les circonstances de l'action (lieu, temps, cause…) et qu'on peut le plus souvent supprimer ou déplacer."
@@ -87,5 +87,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Corrections : contreExemples (« Il pense à son voyage ») et question 4 (« Il parle à son frère ») disaient que la suppression rend la phrase « incomplète » ; « Il pense » / « Il parle » sont grammaticaux. Reformulé en « sans changer le sens »."
+      - "Mineur : le test de suppression ne suffit pas toujours à séparer COI et circonstanciel (verbes comme parler) ; la fiche reste prudente (« probablement ») et l'item exige lieu, temps, cause seulement."
+      - "Exemple 4 signale clairement le complément de manière comme non étudié en 6e, cohérent avec horsProgramme."
   majLe: 2026-11-28

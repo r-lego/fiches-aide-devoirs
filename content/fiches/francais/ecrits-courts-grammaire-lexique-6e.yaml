@@ -77,5 +77,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement unique couvert dans le coeur (attendus, comprendre, methode, exemples, contre-exemples)."
+      - "Exemples verifies : accords corrects (les enfants courent, mes voisins arrosent), imparfait correct, contre-exemples reellement non conformes a la consigne."
+      - "Aucune erreur factuelle ; longueurs et cardinalites conformes."
   majLe: 2026-11-28

@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, rangements et encadrements recalculés : justes."
+      - "Mineur : dans contreExemples (2e), « 2,599… » peut se lire comme un développement infini ; préférer « 2,599 » lors d'une relecture de style."
   majLe: 2026-11-28

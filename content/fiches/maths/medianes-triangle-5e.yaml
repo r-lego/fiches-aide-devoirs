@@ -78,5 +78,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune anomalie bloquante : les deux rattachements sont couverts dans le coeur (définition, tracé, démonstration) ; calculs recalculés (5 cm, 30/15/15 cm², 12 cm²) justes ; centre de gravité signalé hors niveau."
+      - "Mineur : le tracé du milieu à la règle graduée est la seule méthode décrite ; la médiatrice n'est pas exigée ici."
   majLe: 2026-11-28

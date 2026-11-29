@@ -75,5 +75,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Définition, constructions (rapporteur, compas), exemples recalculés (70/2=35, 2x28=56, 110/2=55). Contre-exemples réellement faux. Aucune correction."
+      - "expliquer, 3e piste (ouverture d'un compas ou d'une porte) peu développée (mineur)."
   majLe: 2026-11-28

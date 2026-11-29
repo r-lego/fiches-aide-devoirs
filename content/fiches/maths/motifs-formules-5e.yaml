@@ -1,0 +1,96 @@
+id: maths/motifs-formules-5e
+titre: "Suites de motifs et formules : passer du dessin à la lettre"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.calcul-litteral-automatismes
+  - college-c4-2026.maths.5e.nombres-calcul.formules
+prerequis: [maths/operations-sens-6e]
+voirAussi: [maths/substitution-egalite-5e, maths/reduire-expression-5e]
+dureeLecture: 5
+enBref: >
+  Une suite de motifs évolue selon une régularité qu'on peut décrire par une phrase, puis par une
+  formule avec une lettre (n pour le numéro de l'étape). Une formule peut aussi traduire une situation :
+  le double de n s'écrit 2 × n, son successeur n + 1, le périmètre d'un carré 4 × c.
+programme:
+  attendus:
+    - "Identifier une régularité, poursuivre une suite de motifs évolutive et trouver le nombre d'éléments à une étape donnée."
+    - "Identifier la structure d'un motif (ce qui est ajouté à chaque étape, ce qui ne change pas)."
+    - "Produire des formules : double, triple, carré, successeur, prédécesseur, périmètre, aire, etc."
+    - "Faire vivre la notion de nombre quotient (3 × … = 7, le trou est 7/3)."
+  horsProgramme:
+    - "Démontrer qu'une formule est vraie pour tous les nombres : cela relève du calcul littéral des fiches suivantes."
+    - "Les suites définies par des formules compliquées (avec puissances, par exemple) : on reste sur des régularités simples."
+comprendre: |
+  Dans une suite de motifs, chaque étape s'obtient en ajoutant un morceau identique à la précédente. Prenons des carrés
+  d'allumettes alignés : un carré demande 4 allumettes, deux carrés en demandent 7, trois carrés en demandent 10. À chaque
+  étape, on ajoute 3 allumettes. La structure est : « 1 allumette au départ, plus 3 allumettes par carré ». Pour $n$
+  carrés, on obtient donc $3 \times n + 1$ allumettes. La lettre $n$ désigne le numéro de l'étape et peut prendre n'importe
+  quelle valeur entière.
+  Une **formule** est une phrase mathématique écrite avec une lettre : le **double** de $n$ est $2 \times n$ (écrit $2n$),
+  le **triple** $3n$, le **carré** $n \times n$, le **successeur** $n + 1$, le **prédécesseur** $n - 1$. Le périmètre d'un
+  carré de côté $c$ est $4 \times c$ ; l'aire d'un rectangle de longueur $L$ et de largeur $l$ est $L \times l$.
+  Enfin, le **nombre quotient** : le trou de $3 \times \dots = 7$ s'écrit $\frac{7}{3}$, et $3 \times \frac{7}{3} = 7$.
+methode:
+  etapes:
+    - "Observer les premières étapes et compter les éléments à chaque étape."
+    - "Chercher ce qui est ajouté d'une étape à la suivante, et ce qui ne change pas."
+    - "Écrire une formule avec la lettre $n$ (numéro de l'étape), en s'aidant de la structure du motif."
+    - "Tester la formule sur les étapes déjà dessinées, puis l'utiliser pour une étape plus lointaine."
+  redaction: "Sur la copie : « À l'étape $n$, il y a $3 \\times n + 1$ allumettes. Pour $n = 20$ : $3 \\times 20 + 1 = 61$. »"
+exemples:
+  - enonce: "On aligne des carrés avec des allumettes : 1 carré demande 4 allumettes, 2 carrés en demandent 7, 3 carrés en demandent 10. Combien en faut-il pour 4 carrés, puis pour $n$ carrés ?"
+    solution: "À chaque étape, on ajoute 3 allumettes : pour 4 carrés, $10 + 3 = 13$. Pour $n$ carrés : $3 \\times n + 1$."
+    commentaire: "Test : $n = 1$ donne 4, $n = 2$ donne 7, $n = 3$ donne 10."
+  - enonce: "Écrire avec la lettre $n$ : le double de $n$, le triple de $n$, le carré de $n$, le successeur de $n$, le prédécesseur de $n$."
+    solution: "$2 \\times n$ (ou $2n$) ; $3n$ ; $n \\times n$ (ou $n^2$) ; $n + 1$ ; $n - 1$."
+    commentaire: "Le successeur et le prédécesseur d'un entier sont les entiers qui viennent juste après et juste avant."
+  - enonce: "Écrire une formule pour le périmètre et l'aire d'un carré de côté $c$ et pour le périmètre d'un rectangle de longueur $L$ et de largeur $l$."
+    solution: "Carré : périmètre $4 \\times c$, aire $c \\times c$. Rectangle : périmètre $2 \\times (L + l)$."
+    commentaire: "Pour $c = 5$ cm : périmètre $4 \\times 5 = 20$ cm et aire $5 \\times 5 = 25$ cm²."
+  - enonce: "Avec la formule $3 \\times n + 1$, combien d'allumettes pour 20 carrés ? Quel nombre complète $3 \\times \\dots = 7$ ?"
+    solution: "$3 \\times 20 + 1 = 61$ allumettes. Le trou est $\\frac{7}{3}$, car $3 \\times \\frac{7}{3} = 7$."
+    commentaire: "Une formule permet d'aller directement à une étape lointaine, sans dessiner les précédentes."
+contreExemples:
+  - enonce: "« Le double de $n$ s'écrit $n + 2$. »"
+    pourquoiFaux: "Pour $n = 5$, le double est 10, alors que $5 + 2 = 7$. Le double s'écrit $2 \\times n$."
+  - enonce: "« Le carré d'un nombre $c$ s'écrit $2 \\times c$. »"
+    pourquoiFaux: "Pour $c = 4$, le carré est $4 \\times 4 = 16$, alors que $2 \\times 4 = 8$. Le carré s'écrit $c \\times c$."
+erreursFrequentes:
+  - erreur: "Oublier la partie fixe du motif (écrire $3 \\times n$ au lieu de $3 \\times n + 1$)."
+    cause: "L'élève ne regarde que ce qui s'ajoute à chaque étape, pas ce qui est présent dès le départ."
+    commentAider: "Tester la formule sur l'étape 1 : $3 \\times 1 = 3$ alors qu'il y a 4 allumettes. Il manque 1."
+  - erreur: "Confondre le double de $n$ avec $n + 2$ ou avec $n^2$."
+    cause: "Les expressions se ressemblent, et pour $n = 2$ elles donnent toutes 4."
+    commentAider: "Tester avec un autre nombre, par exemple 5 : le double est 10, $5 + 2$ est 7 et $5^2$ est 25."
+expliquer:
+  - "Faire dessiner les trois premières étapes avec des allumettes ou des jetons, puis colorier d'une autre couleur ce qui s'ajoute à chaque étape : la structure devient visible."
+  - "Pour une formule, demander d'abord de la dire en mots (« je prends le nombre, je le multiplie par 3, j'ajoute 1 »), puis de l'écrire avec la lettre."
+  - "Pour le nombre quotient, partager 7 galettes entre 3 personnes : la part de chacun est $\\frac{7}{3}$ de galette, et 3 parts refont bien les 7 galettes."
+questions:
+  - question: "Poursuivre la suite 3, 7, 11, … Quel est le nombre suivant, puis le suivant encore ?"
+    reponseAttendue: "On ajoute 4 à chaque fois : 15, puis 19."
+  - question: "Des triangles alignés demandent 3, 5, 7 allumettes. Combien en faut-il pour 5 triangles, et pour $n$ triangles ?"
+    reponseAttendue: "On ajoute 2 à chaque étape : 11 pour 5 triangles. Pour $n$ triangles : $2 \\times n + 1$."
+  - question: "Écrire le prédécesseur et le triple d'un nombre $n$."
+    reponseAttendue: "$n - 1$ et $3 \\times n$ (ou $3n$)."
+  - question: "Quel est le périmètre d'un carré de côté 6 cm ? Écrire la formule."
+    reponseAttendue: "$4 \\times c$ avec $c = 6$ : 24 cm."
+vocabulaire:
+  - terme: "formule"
+    definition: "Égalité ou expression écrite avec des lettres, qui permet de calculer une grandeur."
+  - terme: "successeur"
+    definition: "Dans les entiers, le nombre qui vient juste après : le successeur de $n$ est $n + 1$."
+  - terme: "expression littérale"
+    definition: "Expression qui contient une ou plusieurs lettres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (3n + 1 : 4, 7, 10, 13, 61 ; périmètre 20 cm, aire 25 cm² ; suites 3, 7, 11 puis 15, 19 ; 2n + 1, 11 ; périmètre 24 cm) : exacts. Aucune correction nécessaire."
+      - "Rattachement calcul-litteral-automatismes : les quatre automatismes sont couverts dans le cœur. La ligne « Nombre quotient » l'est par programme.attendus, le dernier paragraphe de comprendre, l'exemple 4 (3 × … = 7, trou 7/3) et expliquer. Rattachement formules couvert (double, triple, carré, successeur, prédécesseur, périmètre, aire)."
+      - "horsProgramme : « démontrer qu'une formule est vraie pour tous les nombres » est renvoyé aux fiches suivantes ; l'item 5e demontrer-calcul-litteral n'est pas rattaché ici, donc cohérent."
+      - "Mineur : prérequis maths/operations-sens-6e inexistant (avertissement toléré)."
+  majLe: 2026-11-28

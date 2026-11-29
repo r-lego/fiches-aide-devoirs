@@ -72,5 +72,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et questions recalculés : tous justes."
+      - "Mineur : l'égalité 1/10 = 100/1 000 et 1 = 100 × 1/100 de l'extrait ne figurent pas explicitement dans les exemples ; 'par exemple' dans les attendus rend cela acceptable."
   majLe: 2026-11-28

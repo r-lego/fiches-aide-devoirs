@@ -91,5 +91,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et phrases vérifiés ; terminologie conforme : « impératif » est le terme employé, « injonctif » n'apparaît qu'en parenthèse dans les attendus (le référentiel utilise « injonctive » en mot-clé)."
+      - "Mineur : expliquer, 3e piste, « Tu ranges la chambre » change la forme du verbe, donc la tournure n'est pas strictement la même ; piste utilisable mais à formuler avec prudence."
+      - "Mineur : dans le contre-exemple « Quelle belle journée ! », la phrase est aussi non verbale ; l'analyse « déclarative exclamative » est admissible."
   majLe: 2026-11-28

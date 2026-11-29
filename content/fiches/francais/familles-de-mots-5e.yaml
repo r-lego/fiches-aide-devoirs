@@ -39,8 +39,8 @@ exemples:
   - enonce: "Trouver trois mots de la famille de « **dent** »."
     solution: "Dentiste, dentaire, denture, édenté."
     commentaire: "Le radical « dent » se retrouve dans tous ces mots, qui parlent des dents."
-  - enonce: "Parmi « fleur », « fleuriste », « fleuve », « effleurer », lesquels sont de la famille de « **fleur** » ?"
-    solution: "Fleuriste, et « effleurer » (qui vient de toucher à peine, comme on frôle une fleur). « Fleuve » n'en fait pas partie."
+  - enonce: "Parmi « fleur », « fleuriste », « fleuve », « fleurir », lesquels sont de la famille de « **fleur** » ?"
+    solution: "Fleuriste et « fleurir ». « Fleuve » n'en fait pas partie."
     commentaire: "« Fleuve » ressemble au radical par la forme, mais il n'a aucun lien de sens avec les fleurs."
   - enonce: "Classer dans une collection du voyage : « valise », « escale », « douane », « bagage », « trottoir »."
     solution: "Valise, escale, douane, bagage. « Trottoir » est hors collection."
@@ -83,5 +83,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (relations de forme ; organisation des savoirs lexicaux : familles, collections, portfolio) sont couverts dans comprendre, methode, exemples et questions."
+      - "Correction factuelle : exemple 2, « effleurer » retiré de la famille de « fleur » (lien étymologique réel mais explication « comme on frôle une fleur » fantaisiste) ; remplacé par « fleurir » (énoncé, solution)."
   majLe: 2026-11-28

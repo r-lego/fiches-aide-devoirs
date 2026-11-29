@@ -59,7 +59,7 @@ erreursFrequentes:
     cause: "L'élève cherche à placer l'équerre sur le segment et non sur la droite prolongée."
     commentAider: "Faire prolonger le côté au crayon, puis poser l'équerre sur cette droite."
 expliquer:
-  - "Tenir un triangle découpé et le suspendre : la hauteur est la « verticale » quand un côté est posé au sol. C'est pourquoi on parle de hauteur."
+  - "Imaginer un triangle découpé dressé sur un de ses côtés posé au sol : la hauteur est la « verticale » entre le sommet opposé et le sol. C'est pourquoi on parle de hauteur."
   - "Mesurer la hauteur de la même figure en posant le triangle sur chacun de ses côtés : trois positions, trois hauteurs."
   - "Dessiner les trois hauteurs dans trois triangles différents (acutangle, rectangle, obtusangle) et observer où se coupe le point de concours."
 questions:
@@ -84,5 +84,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Items « hauteurs » et « hauteurs concourantes » couverts dans le cœur (définition, tracé dans les trois types de triangles, concours) ; énoncés exacts (triangle rectangle : concours au sommet de l'angle droit ; obtusangle : orthocentre extérieur)."
+      - "Correction effectuée : expliquer, première piste, « suspendre le triangle » contredisait « côté posé au sol » ; reformulée en triangle dressé sur un côté."
+      - "Mineur : prerequis maths/droites-perpendiculaires-6e n'existe pas encore (avertissement content:check)."
   majLe: 2026-11-28

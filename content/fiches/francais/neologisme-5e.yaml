@@ -21,7 +21,7 @@ comprendre: |
   Une langue vit : chaque année, de nouveaux mots y entrent parce que le monde change (techniques, usages, modes). Ces
   mots nouveaux sont des **néologismes**. Il en existe deux grandes familles.
   Les **néologismes de forme** sont de vrais mots nouveaux, fabriqués à partir de mots ou d'éléments déjà connus :
-  par dérivation (« textoter » : texto + -er), par composition (« covoiturage », « télétravail »), par
+  par dérivation (« textoter » : texto + -er ; « covoiturage » : co- + voiturage), par composition (« télétravail »), par
   emprunt à une autre langue (« podcast » vient de l'anglais), ou par fusion de deux mots (« courriel » :
   courrier + électronique).
   Les **néologismes de sens** sont des mots anciens qui prennent un sens nouveau : « souris » (l'animal puis l'objet
@@ -66,7 +66,7 @@ questions:
   - question: "Qu'est-ce qu'un néologisme ?"
     reponseAttendue: "Un mot nouveau, ou un mot ancien qui prend un sens nouveau."
   - question: "« Covoiturage » : comment est-il formé ?"
-    reponseAttendue: "co- (ensemble) + voiturage : se déplacer à plusieurs dans une même voiture. Néologisme de forme (composition)."
+    reponseAttendue: "co- (ensemble) + voiturage : se déplacer à plusieurs dans une même voiture. Néologisme de forme (dérivation avec le préfixe co-)."
   - question: "« Nuage » en informatique est-il un néologisme de forme ou de sens ?"
     reponseAttendue: "De sens : le mot existait déjà avec le sens météorologique."
   - question: "Comment deviner le sens d'un mot nouveau ?"
@@ -84,5 +84,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement unique couvert (néologismes de forme et de sens)."
+      - "Correction : « covoiturage » relevé en composition alors que co- est un préfixe : déplacé dans la dérivation (comprendre) et réponse de la question 2 corrigée (dérivation avec le préfixe co-)."
+      - "Remarque mineure : « télétravail » est donné en composition (télé- étant aussi un élément grec préfixé) ; classement admissible, laissé tel quel. « Podcast » (emprunt) et « courriel » (mot-valise) exacts."
   majLe: 2026-11-28

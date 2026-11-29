@@ -90,5 +90,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conforme à l'extrait (registre de langue, syntaxe, norme, contexte d'énonciation) ; exemples de transposition corrects ; les analyses savantes de l'oral sont écartées en horsProgramme."
+      - "Aucune correction nécessaire."
   majLe: 2026-11-28

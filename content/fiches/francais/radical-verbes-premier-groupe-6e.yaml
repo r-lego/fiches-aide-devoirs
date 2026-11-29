@@ -9,53 +9,57 @@ dureeLecture: 4
 enBref: >
   Certains verbes du 1er groupe changent un peu de radical selon la terminaison : « placer » devient « nous plaçons »
   (ç), « manger » devient « nous mangeons » (e), « nettoyer » devient « je nettoie » (y → i), « appeler » devient
-  « j'appelle » (double l). Ces changements servent à garder le même son.
+  « j'appelle » (double l), « lever » devient « je lève » (è). Ces changements servent à garder le même son.
 programme:
   attendus:
     - "Maîtriser les variations du radical des verbes en -cer et -ger (« plaçons », « mangeons »)."
     - "Maîtriser les verbes en -yer (« nettoyer » : je nettoie, nous nettoyons ; « payer », « employer »)."
-    - "Maîtriser les verbes en -eler et -eter (« appeler », « jeter » : j'appelle, je jette ; nous appelons, nous jetons)."
+    - "Maîtriser les verbes en -eler et -eter (« appeler », « jeter » : j'appelle, je jette ; nous appelons, nous jetons), en sachant que certains prennent un accent grave (« acheter » : j'achète)."
+    - "Maîtriser les verbes dont l'avant-dernière syllabe contient un e muet ou un é (« lever », « acheter », « espérer » : je lève, j'achète, j'espère ; nous levons, nous achetons, nous espérons)."
     - "Repérer le radical et décider de sa forme selon la terminaison."
   horsProgramme:
-    - "Verbes du 1er groupe à alternance é/è ou e/è (« espérer », « lever », « acheter ») : seuls les cas cités par l'item sont attendus ; on peut les signaler à titre d'ouverture."
     - "Verbes du 3e groupe à variations de radical : voir la conjugaison de chaque verbe."
 comprendre: |
-  Au 1er groupe, la plupart des verbes gardent leur **radical** à toutes les personnes (« chant- »). Quelques verbes le
-  modifient pour garder le même son ou à cause de la terminaison.
-  - **-cer** : devant « a » ou « o », le « c » devient **ç** pour rester doux : « nous plaçons », « il plaçait ».
-  - **-ger** : devant « a » ou « o », on garde un **e** après le « g » pour qu'il reste doux : « nous mangeons », « il
-    mangeait ».
+  Au 1er groupe, la plupart des verbes gardent leur **radical** (« chant- »). Quelques-uns le modifient pour garder le même son.
+  - **-cer** : devant « a » ou « o », le « c » devient **ç** pour rester doux : « nous plaçons ».
+  - **-ger** : devant « a » ou « o », on garde un **e** après le « g » pour qu'il reste doux : « nous mangeons ».
   - **-yer** : le « y » devient **i** devant une terminaison muette (-e, -es, -ent) : « je nettoie », « ils nettoient », mais
-    « nous nettoyons ». Pour « payer », on peut écrire « je paie » ou « je paye ».
+    « nous nettoyons ».
   - **-eler / -eter** : la consonne est le plus souvent **doublée** devant une terminaison muette : « j'appelle », « il jette »,
-    mais « nous appelons », « nous jetons ».
-  Ces variations s'entendent : à l'oral, « j'appelle » se dit avec un [ɛ] ouvert, « nous appelons » avec un [ə]. Elles
-  servent à repérer le radical selon la personne et le temps (présent, imparfait, futur : « j'appellerai »).
+    mais « nous appelons », « nous jetons ». Quelques verbes (« acheter », « geler », « peler ») prennent plutôt un accent
+    grave : « j'achète ».
+  - **e muet ou é à l'avant-dernière syllabe** (« lever », « acheter », « espérer ») : devant une terminaison muette, le
+    « e » ou le « é » devient **è** : « je lève », « j'achète », « il espère », mais « nous levons », « nous achetons »,
+    « nous espérons ».
+  Ces variations s'entendent : « j'appelle » se dit avec un [ɛ] ouvert, « nous appelons » avec un [ə]. On les retrouve au futur :
+  « j'appellerai », « je lèverai ».
 methode:
   etapes:
-    - "Repérer l'infinitif du verbe et sa terminaison : -cer, -ger, -yer, -eler, -eter."
+    - "Repérer l'infinitif du verbe et sa terminaison : -cer, -ger, -yer, -eler, -eter, ou un e muet / é à l'avant-dernière syllabe (lever, espérer)."
     - "Écrire la terminaison du temps et de la personne voulus."
     - "Vérifier si la terminaison commence par « a » ou « o » (-cer, -ger) : alors « ç » ou « ge »."
-    - "Vérifier si la terminaison est muette (-e, -es, -ent) : alors « y » devient « i » (-yer) et la consonne se double (-eler, -eter)."
+    - "Vérifier si la terminaison est muette (-e, -es, -ent) : alors « y » devient « i » (-yer), la consonne se double (-eler, -eter) ou « e » / « é » devient « è » (lever, acheter, espérer)."
   redaction: null
 exemples:
-  - enonce: "Conjuguer « placer » à la 1re personne du pluriel du présent et à la 3e personne du singulier de l'imparfait."
-    solution: "« Nous plaçons » ; « il plaçait »."
-    commentaire: "Le « ç » garde le son [s] devant « o » et « a »."
-  - enonce: "Conjuguer « manger » à la 1re personne du pluriel du présent."
-    solution: "« Nous mangeons. »"
-    commentaire: "Le « e » après le « g » garde le son [ʒ] devant « o »."
+  - enonce: "Conjuguer « placer » et « manger » à la 1re personne du pluriel du présent."
+    solution: "« Nous plaçons » ; « nous mangeons »."
+    commentaire: "Le « ç » garde le son [s] et le « e » après le « g » garde le son [ʒ] devant « o »."
   - enonce: "Conjuguer « nettoyer » à la 3e personne du pluriel du présent, puis à la 1re du pluriel."
     solution: "« Ils nettoient » ; « nous nettoyons »."
     commentaire: "Devant -ent (muet), « y » devient « i » ; devant -ons, on garde « y »."
   - enonce: "Conjuguer « appeler » et « jeter » à la 1re personne du singulier du présent."
     solution: "« J'appelle » ; « je jette »."
     commentaire: "Consonne doublée devant la terminaison muette -e."
+  - enonce: "Conjuguer « lever », « acheter » et « espérer » à la 1re personne du singulier, puis du pluriel, du présent."
+    solution: "« Je lève », « j'achète », « j'espère » ; « nous levons », « nous achetons », « nous espérons »."
+    commentaire: "Devant la terminaison muette -e, le « e » ou le « é » devient « è » ; devant -ons, le radical reste inchangé."
 contreExemples:
   - enonce: "(Forme fausse) « Nous placons » ; « nous mangons »."
     pourquoiFaux: "Sans cédille, « c » se prononcerait [k] devant « o » ; sans « e », « g » se prononcerait [g]. Il faut « plaçons » et « mangeons »."
-  - enonce: "(Forme fausse) « Ils nettoyent » ; « j'apelle »."
+  - enonce: "(Forme fausse) « Ils nettoyent » ; « j'appele »."
     pourquoiFaux: "Devant -ent, « y » devient « i » : « ils nettoient » ; « appeler » double le « l » devant -e : « j'appelle »."
+  - enonce: "(Forme fausse) « J'achette » ; « je levve »."
+    pourquoiFaux: "« Acheter » et « lever » ne doublent pas la consonne : l'accent grave note le son ouvert, « j'achète », « je lève »."
 erreursFrequentes:
   - erreur: "Oublier la cédille ou le « e » devant « a » ou « o » (« nous commencons », « nous mangons »)."
     cause: "L'élève écrit comme à l'infinitif, sans penser au son."
@@ -66,16 +70,16 @@ erreursFrequentes:
 expliquer:
   - "Faire entendre la prononciation : « j'appelle » et « nous appelons » ne se disent pas pareil, et l'orthographe suit le son."
   - "Utiliser une règle simple pour -cer et -ger : « devant a ou o, on garde le son doux avec ç ou ge »."
-  - "Faire un petit tableau avec quatre colonnes (-cer, -ger, -yer, -eler/-eter), un verbe exemple et la forme « je » et « nous » à compléter."
+  - "Faire un petit tableau avec cinq colonnes (-cer, -ger, -yer, -eler/-eter, lever/espérer), un verbe exemple et la forme « je » et « nous » à compléter."
 questions:
   - question: "Écris « nous (lancer) » au présent."
     reponseAttendue: "« Nous lançons »."
   - question: "Écris « il (ranger) » à l'imparfait."
     reponseAttendue: "« Il rangeait »."
-  - question: "Écris « elle (envoyer) » au présent."
-    reponseAttendue: "« Elle envoie »."
   - question: "Écris « je (jeter) » au présent, puis « nous (jeter) »."
     reponseAttendue: "« Je jette » ; « nous jetons »."
+  - question: "Écris « il (lever) » puis « nous (espérer) » au présent."
+    reponseAttendue: "« Il lève » ; « nous espérons »."
 vocabulaire:
   - terme: "radical"
     definition: "Partie du verbe qui porte le sens et qui précède la terminaison."
@@ -84,10 +88,18 @@ vocabulaire:
   - terme: "cédille"
     definition: "Signe sous le « c » (ç) qui garde le son [s] devant a, o ou u."
 pourAllerPlusLoin: |
-  D'autres verbes du 1er groupe changent d'accent (« lever » : je lève ; « espérer » : j'espère ; « acheter » : j'achète).
-  Ils ne sont pas cités dans l'item : on peut les présenter à un élève à l'aise.
+  Certains verbes du 3e groupe changent aussi de radical selon la personne (« prendre » : je prends, nous prenons, ils
+  prennent). On les apprend verbe par verbe, au fil des conjugaisons.
+  Autre point de détail : « espérer » garde son « é » au futur (« j'espérerai ») ; l'orthographe rectifiée admet aussi
+  « j'espèrerai ».
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : contreExemples, « j'apelle » remplacé par « j'appele » (la forme précédente était fausse à cause du « p » manquant, pas du « l » : l'explication ne correspondait pas)."
+      - "Correction : comprendre, « Elles valent à tous les temps » remplacé par une formulation exacte (futur : j'appellerai, je lèverai ; pas de changement à l'imparfait : nous appelions, nous levions). Exception d'espérer (j'espérerai, rectifié j'espèrerai) ajoutée dans pourAllerPlusLoin."
+      - "Vérifié : formes conjuguées (plaçons, mangeons, nettoient, nettoyons, appelle, jette, lève, achète, espère, gèle, pèle) exactes ; rattachement unique couvert dans attendus, comprendre, methode, exemples, questions ; horsProgramme (3e groupe) cohérent avec l'item 6e (1er groupe)."
+      - "Mineur : pour « payer » (-ayer), « je paye » est aussi admis (non mentionné, non bloquant)."
   majLe: 2026-11-28

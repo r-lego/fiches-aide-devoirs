@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (définition, construction) sont couverts dans le coeur ; contre-exemples (trapèze, diagonales confondues avec côtés) réellement faux."
+      - "Mineur : la construction au compas (AD = BC, DC = AB) s'appuie sur une propriété traitée dans la fiche suivante ; acceptable car signalée comme contrôle."
+      - "Mineur : expliquer, 2e piste, la phrase sur le parallélogramme articulé est un peu elliptique (côtés opposés égaux, donc parallélogramme) ; non modifiée."
   majLe: 2026-11-28

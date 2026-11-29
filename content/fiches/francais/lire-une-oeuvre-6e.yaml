@@ -88,5 +88,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées : Contes de Perrault 1697, premier recueil des Fables de La Fontaine 1668, Les Fourberies de Scapin 1671 ; œuvres présentées comme « souvent proposées, à confirmer avec l'enseignant » et horsProgramme rappelle le choix de l'enseignant."
+      - "Nuance à noter, non bloquante : le programme dit « lire et étudier en classe trois œuvres du patrimoine en lecture intégrale et trois œuvres complètes en lecture cursive » ; la distinction intégrale = étudiée en classe / cursive = en autonomie (comprendre, vocabulaire, enBref) est une interprétation usuelle, pas une définition du programme. Les lectures cursives sont par ailleurs dites « choisies par les professeurs » dans la notice."
+      - "Aucune correction factuelle."
   majLe: 2026-11-28

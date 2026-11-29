@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : L'Île au trésor (1883, Jim Hawkins, Long John Silver), Le Tour du monde en quatre-vingts jours (1872-1873, Fogg, Passepartout), Odyssée, Robinson Crusoé (1719) vérifiés."
+      - "Rattachement couvert dans le cœur : élan de l'aventure (pourquoi partir), effets de l'écriture (suspense, rythme), écriture de récits personnels (question 5, comprendre)."
+      - "Œuvres signalées comme exemples à confirmer avec l'enseignant ; horsProgramme cohérent ; contre-exemples réellement faux."
   majLe: 2026-11-28

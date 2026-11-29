@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement automatismes-configurations-planes (codage, reconnaître carré/rectangle/triangle, axes de symétrie, coder) couvert dans les attendus, comprendre, exemples, questions."
+      - "Nombres d'axes (rectangle 2, carré 4, équilatéral 3, isocèle 1, quelconque 0) et contre-exemples exacts ; terminologie correcte."
+      - "Mineur : l'analogie du code de la route est peu développée."
   majLe: 2026-11-28

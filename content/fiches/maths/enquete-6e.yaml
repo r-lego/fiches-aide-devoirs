@@ -74,5 +74,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et comptages recalcules (3+2+1=6 ; 7+6+5=18), contre-exemples reellement faux. Aucune correction."
+      - "Mineur : le rattachement ne porte que sur la planification ; le recueil est bien traite (comptage, grille)."
   majLe: 2026-11-28

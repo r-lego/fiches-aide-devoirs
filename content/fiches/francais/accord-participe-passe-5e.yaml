@@ -1,0 +1,103 @@
+id: francais/accord-participe-passe-5e
+titre: "L'accord du participe passé avec être et avec avoir"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.accord-participe-passe-etre-avoir
+prerequis: [francais/morphologie-temps-simples-composes-5e, francais/fonctions-grammaticales-de-base-5e]
+voirAussi: [francais/attribut-du-sujet-5e, francais/determinants-pronoms-5e]
+dureeLecture: 5
+enBref: >
+  Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. Avec l'auxiliaire avoir, il ne s'accorde pas avec le
+  sujet : il s'accorde avec le COD seulement si celui-ci est placé avant le verbe (« je les ai vus »), mais pas avec un COI
+  (« je leur ai parlé »). Certains verbes (rester, devenir, tomber, naitre…) se conjuguent avec être et sont suivis d'un
+  attribut du sujet : « elle est tombée malade ».
+programme:
+  attendus:
+    - "Justifier l'accord du participe passé employé avec l'auxiliaire être : accord avec le sujet."
+    - "Justifier l'accord du participe passé employé avec l'auxiliaire avoir : accord avec le COD placé avant le verbe, notamment un pronom personnel COD (me, te, le, la, l', nous, vous, les)."
+    - "Distinguer le COD du COI (introduit par « à » ou « de ») : un pronom COI ne provoque pas d'accord."
+    - "Identifier les verbes attributifs (être, devenir, rester…) et leur emploi occasionnellement attributif (« elle est tombée malade »), et accorder le participe avec le sujet."
+  horsProgramme:
+    - "Les verbes pronominaux (« elles se sont lavées », « elles se sont parlé »), les participes suivis d'un infinitif et les participes invariables (coûté, pesé) : le programme parle de « cas simples », cette fiche ne les traite pas."
+comprendre: |
+  Le participe passé forme les temps composés, après l'auxiliaire **être** ou **avoir**. Tout se joue sur cet auxiliaire.
+  **Avec être**, il s'accorde avec le **sujet**, comme un adjectif : « Elles sont parties. »
+  Ne pas confondre l'**auxiliaire** être et le **verbe attributif** être : dans « Elles sont tristes », « sont » est un verbe attributif
+  (« tristes » est attribut du sujet) ; au passé composé, ce verbe prend l'auxiliaire avoir et « été » ne change jamais : « Elles ont été tristes. »
+  Les **verbes attributifs** (être, devenir, rester, sembler, paraitre…) relient le sujet à un attribut. Certains verbes sont attributifs
+  **occasionnellement** : tomber, naitre, arriver… En général ils expriment un mouvement ou un événement, mais ici ils attribuent une qualité au sujet :
+  « Elle est tombée malade » (= elle est devenue malade). Avec l'auxiliaire être, le participe s'accorde avec le sujet : « Mes sœurs sont restées calmes. »
+  Avec sembler et paraitre, l'auxiliaire est avoir : « Elles ont semblé calmes » (pas d'accord).
+  **Avec avoir**, il ne s'accorde pas avec le sujet. Il s'accorde avec le **COD** si ce COD est placé **avant** le verbe. Ce COD est souvent un
+  pronom personnel : me (m'), te (t'), le, la (l'), nous, vous, les. « Les clés, je **les** ai trouvées. » Si le COD est après le verbe, ou s'il n'y en a pas, le participe ne change pas :
+  « J'ai trouvé les clés. »
+  Attention au **COI** : introduit par « à » ou « de », il ne provoque pas d'accord, même placé avant. « Ces voisines, je **leur** ai parlé. » (« parler à quelqu'un » : COI.)
+  Pour trouver le COD, on pose « quoi ? » ou « qui ? » après le verbe, et on essaie de le remplacer par « le, la, les ».
+methode:
+  etapes:
+    - "Repérer le participe passé et son auxiliaire : être ou avoir. Attention : « elles ont été » a l'auxiliaire avoir, « été » est invariable."
+    - "Avec être : accorder le participe avec le sujet (genre et nombre). Si un adjectif suit (« elle est tombée malade »), c'est l'attribut du sujet : le verbe est alors employé comme verbe attributif."
+    - "Avec avoir : chercher le COD en posant « quoi ? » ou « qui ? » après le verbe, et vérifier qu'il n'y a pas de préposition."
+    - "Regarder où est ce COD : après le verbe ou absent, pas d'accord. Avant le verbe (souvent un pronom), accorder avec lui."
+    - "Si le complément est introduit par « à » ou « de » (COI), ne pas accorder."
+  redaction: "À l'oral : « Auxiliaire avoir, COD « les » (= les clés) placé avant le verbe, féminin pluriel : j'écris « trouvées ». »"
+exemples:
+  - enonce: "Accorder : « Mes sœurs sont **resté…** calmes. »"
+    solution: "Mes sœurs sont **restées** calmes."
+    commentaire: "Auxiliaire être : accord avec le sujet « mes sœurs ». « Rester » est ici un verbe attributif, « calmes » est l'attribut du sujet."
+  - enonce: "Identifier : dans « Elle est tombée malade », quel est l'attribut du sujet, et comment s'accorde « tombé… » ?"
+    solution: "« Malade » est l'attribut du sujet « elle » : « tomber » est ici employé comme verbe attributif (= devenir malade). Auxiliaire être, accord avec le sujet : « tombée »."
+    commentaire: "Avec le sens de « chuter » (« elle est tombée dans l'escalier »), « tomber » n'est pas attributif, mais l'accord est le même avec être."
+  - enonce: "Accorder : « Lola a **chanté…** une chanson. »"
+    solution: "Lola a **chanté** une chanson."
+    commentaire: "Auxiliaire avoir : le COD « une chanson » est placé après le verbe, donc pas d'accord."
+  - enonce: "Accorder : « Tes clés, je les ai **trouvé…** hier. »"
+    solution: "Tes clés, je les ai **trouvées** hier."
+    commentaire: "« Les » est un pronom personnel COD, il remplace « tes clés » (féminin pluriel) et il est placé avant le verbe."
+  - enonce: "Accorder : « Ces voisines, je leur ai **parlé…** hier. »"
+    solution: "Ces voisines, je leur ai **parlé** hier."
+    commentaire: "« Leur » est un COI (« parler à »), il ne provoque pas d'accord."
+contreExemples:
+  - enonce: "(Phrase fausse) « Elle a mangée une pomme. »"
+    pourquoiFaux: "Avec avoir, on n'accorde pas avec le sujet. Le COD « une pomme » est après le verbe : « mangé »."
+  - enonce: "(Phrase fausse) « Ces voisines, je leur ai parlées. »"
+    pourquoiFaux: "« Leur » est un COI (« parler à »). Il ne provoque pas d'accord : « parlé »."
+erreursFrequentes:
+  - erreur: "Accorder avec le sujet quand l'auxiliaire est avoir (« Elles ont chantées »)."
+    cause: "L'élève applique partout l'accord avec le sujet."
+    commentAider: "Faire entourer l'auxiliaire en premier : avec avoir, le sujet ne commande pas l'accord."
+  - erreur: "Ne pas accorder quand le COD est un petit pronom devant le verbe (« Je les ai vu »)."
+    cause: "Le pronom est court et passe inaperçu."
+    commentAider: "Demander « Qui as-tu vu ? » et faire remplacer « les » par le groupe nominal pour voir le genre et le nombre."
+  - erreur: "Accorder avec un pronom COI (« Je leur ai parlées »)."
+    cause: "L'élève traite « leur » comme « les »."
+    commentAider: "Chercher la préposition : « parler à ». Un COI ne fait pas accorder."
+expliquer:
+  - "Faire remplacer le verbe par « devenir » ou « être » : si la phrase garde son sens (« elle est tombée malade » → « elle est devenue malade »), le mot qui suit est un attribut. Si on ne peut pas, le verbe n'est pas attributif ici."
+  - "Faire poser la question au moment d'écrire le participe avec avoir : « Est-ce que je connais déjà ce qui est vu, pris, trouvé ? » Si le COD est placé avant, oui : on accorde."
+  - "Faire remplacer le verbe par un verbe dont le féminin s'entend (« prendre ») : « je les ai prises » fait entendre le [z]. Cela aide à vérifier, sans remplacer la règle."
+questions:
+  - question: "Dans « Mes cousines sont venu… », comment écrit-on le participe ?"
+    reponseAttendue: "« Venues » : auxiliaire être, accord avec le sujet féminin pluriel."
+  - question: "Dans « Elles sont nées jumelles » et « Elles ont été contentes », quel mot est l'attribut, et que se passe-t-il pour le participe ?"
+    reponseAttendue: "« Jumelles » et « contentes » sont attributs du sujet. Dans le premier cas, « naitre » est occasionnellement attributif, auxiliaire être : « nées » s'accorde. Dans le second, l'auxiliaire est avoir : « été » est invariable."
+  - question: "Pourquoi écrit-on « Mon frère a acheté des livres » sans accord ?"
+    reponseAttendue: "Avec avoir, le COD « des livres » est après le verbe : pas d'accord."
+  - question: "Complète : « Ces photos, je les ai pris… »."
+    reponseAttendue: "« Prises » : COD « les » (= ces photos) placé avant le verbe, féminin pluriel."
+  - question: "Complète : « Mes amies, je leur ai téléphoné… »."
+    reponseAttendue: "« Téléphoné » : « leur » est un COI (« téléphoner à »), pas d'accord."
+vocabulaire:
+  - terme: "participe passé"
+    definition: "Forme du verbe utilisée dans les temps composés, par exemple mangé, parti, fini."
+  - terme: "COD antéposé"
+    definition: "COD placé avant le verbe, souvent un pronom, par exemple « les » dans « je les ai vus »."
+  - terme: "COI"
+    definition: "Complément du verbe introduit par une préposition (« à », « de »), qui ne provoque pas d'accord du participe."
+pourAllerPlusLoin: |
+  Le COD antéposé peut aussi être un pronom relatif : dans « Les photos que j'ai prises », « que » remplace « les photos », et le participe s'accorde avec ce nom. Le programme parle de « cas simples » : à aborder selon ce que l'enseignant a étudié.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

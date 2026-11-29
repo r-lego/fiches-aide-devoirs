@@ -84,5 +84,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés : corrects (13 sans parenthèses, 31 avec ; 27 pour n = 5 ; 7 pour l'algorithme à affectations)."
+      - "Rattachement algorithme-calcul-numerique : accepté. L'attendu (suivre et tester un algorithme de calcul, entrée/sortie, instructions séquentielles) figure dans attendus, comprendre, méthode, exemple 4 et question 4, pas seulement en pourAllerPlusLoin. Il reste limité aux suites linéaires d'instructions (boucles signalées en horsProgramme) : à surveiller si l'on veut un jour couvrir davantage cet item."
+      - "voirAussi maths/substitution-egalite-5e existe."
   majLe: 2026-11-28

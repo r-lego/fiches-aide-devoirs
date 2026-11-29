@@ -79,5 +79,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item « Calculer l'aire d'un triangle » couvert (base/hauteur, triangle rectangle, hauteur extérieure, hauteur manquante) ; tous les calculs recalculés (20, 6, 12, 30 puis h = 5, 15, 24, h = 4), corrects."
+      - "Mineur : comprendre justifie la formule en « découpant en deux triangles rectangles », ce qui ne marche pas tel quel quand la hauteur est extérieure ; le cas reste couvert par l'exemple 3."
+      - "Mineur : prerequis maths/aire-rectangle-6e n'existe pas (la fiche existante est maths/aires-6e) : à corriger côté prérequis."
   majLe: 2026-11-28

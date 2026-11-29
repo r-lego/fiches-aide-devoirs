@@ -1,0 +1,76 @@
+id: francais/transposer-oral-ecrit-4e
+titre: "Passer de l'oral à l'écrit, et inversement"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.transposer-oral-ecrit
+  - college-c4-2020.francais.4e.etude-de-la-langue.niveaux-de-langue-oral-ecrit
+prerequis: [francais/grammaire-ecrit-oral-5e, francais/registres-de-langue-5e]
+voirAussi: [francais/niveaux-de-langue-4e]
+dureeLecture: 4
+enBref: >
+  On ne parle pas comme on écrit : à l'oral on supprime des mots, on élide, on emploie des expressions familières.
+  Transposer, c'est réécrire un énoncé oral en langue écrite correcte, ou l'inverse. À l'oral scolaire, on vise le niveau courant, pas le familier.
+programme:
+  attendus:
+    - "Transposer un énoncé oral à l'écrit (restituer la négation, les mots omis, les phrases complètes) et un écrit à l'oral."
+    - "Mesurer les écarts de niveau de langue entre l'oral et l'écrit."
+    - "Dans un oral scolaire, exclure le niveau familier et privilégier le niveau courant ; réinvestir à l'occasion le lexique appris, y compris des mots de niveau soutenu."
+  horsProgramme: []
+comprendre: |
+  À l'oral, on parle vite, avec la voix, les gestes et la situation pour aider à comprendre. On supprime donc des éléments :
+  le « ne » de la négation (« j'sais pas »), des élisions (« chuis »), des mots de remplissage (« ben », « euh »,
+  « du coup »), des phrases inachevées. À l'écrit, le lecteur n'a que les mots : la phrase doit être complète, la
+  ponctuation et l'orthographe doivent aider à lire.
+  Transposer, c'est donc réécrire en conservant le sens : on rétablit la négation complète, on remplace les mots
+  familiers par des mots du niveau courant, on construit des phrases entières. L'inverse existe aussi : un texte écrit
+  se dit plus simplement, avec des phrases plus courtes.
+  Le niveau de langue dépend de la situation. Dans un exposé ou une réponse en classe (« oral scolaire »), on emploie
+  le niveau courant : ni familier (« c'est nul, ça le fait pas ») ni trop recherché. L'écart entre l'oral spontané et
+  l'écrit n'est pas une faute : c'est une différence à connaître pour savoir quand adapter.
+methode:
+  etapes:
+    - "Lire l'énoncé à voix haute et repérer ce qui relève de l'oral : négation sans « ne », élisions, mots de remplissage, expressions familières."
+    - "Rétablir une phrase complète : négation en deux mots, sujet et verbe présents."
+    - "Remplacer les mots familiers par des mots du niveau courant, sans changer le sens."
+    - "Relire à voix haute, puis vérifier la ponctuation et l'orthographe."
+exemples:
+  - enonce: "Transposer à l'écrit : « Chuis pas venu, j'étais malade. »"
+    solution: "« Je ne suis pas venu, car j'étais malade. »"
+    commentaire: "On rétablit « je », le « ne » de la négation et un mot de liaison (« car » ou « parce que »)."
+  - enonce: "Transposer à l'écrit : « Ben, du coup, y a rien eu, parce qu'il pleuvait trop. »"
+    solution: "« Il n'y a rien eu, car il pleuvait trop. »"
+    commentaire: "« Ben » et « du coup » disparaissent ; « y a » devient « il y a », puis « il n'y a » à la forme négative."
+  - enonce: "Transposer à l'oral scolaire : « Nous nous sommes rendus à la bibliothèque afin d'y emprunter des romans. »"
+    solution: "« On est allés à la bibliothèque pour emprunter des romans. »"
+    commentaire: "On reste dans le niveau courant : phrase simple, vocabulaire ordinaire, sans mot familier."
+contreExemples:
+  - enonce: "« À l'écrit, on peut noter tel quel ce qu'on dit : « Chuis pas venu, j'sais pas pourquoi. » » (affirmation fausse)"
+    pourquoiFaux: "Une copie ou une rédaction demande une phrase complète : « Je ne suis pas venu, je ne sais pas pourquoi. » L'écrit ne reprend pas les raccourcis de l'oral, sauf pour faire parler un personnage dans un dialogue."
+  - enonce: "« Pour un exposé en classe, il faut parler comme dans un livre, avec le niveau le plus soutenu. » (affirmation fausse)"
+    pourquoiFaux: "Pour l'oral scolaire, le programme demande d'exclure le familier et de privilégier le niveau courant, naturel et clair. On peut y glisser quelques mots du lexique appris (même soutenus), mais il ne s'agit pas de parler « comme un livre » en permanence."
+erreursFrequentes:
+  - erreur: "Écrire « j'sais pas », « y a » ou « ça le fait pas » dans une rédaction."
+    cause: "L'élève écrit comme il parle, sans penser au lecteur."
+    commentAider: "Demander de relire à voix haute comme si on lisait à quelqu'un qui ne connaît pas la situation, puis de rétablir la négation et les mots complets."
+expliquer:
+  - "Comparer avec un message vocal et un courrier : au téléphone, l'autre peut demander « comment ça ? » ; sur papier, personne ne peut interrompre, donc tout doit être dit."
+  - "Faire enregistrer une phrase de l'élève, la faire écrire telle quelle, puis la corriger ensemble : l'élève voit lui-même les écarts."
+  - "Rappeler que la tenue change selon l'occasion : on ne s'habille pas pareil pour jouer au parc et pour un entretien. Le niveau de langue suit la même logique."
+questions:
+  - question: "Comment écrit-on correctement « chuis pas content » ?"
+    reponseAttendue: "« Je ne suis pas content. » : on rétablit « je » et le « ne » de la négation."
+  - question: "Quel mot familier peut-on remplacer par un mot courant dans « C'est un super film » ?"
+    reponseAttendue: "Par exemple « C'est un très bon film » : « super » est ici d'un registre familier."
+  - question: "Pourquoi évite-t-on le niveau familier dans un exposé en classe ?"
+    reponseAttendue: "Parce que la situation est scolaire : on vise le niveau courant, compris de tous et adapté à l'échange avec l'enseignant et la classe."
+vocabulaire:
+  - terme: "transposer"
+    definition: "Réécrire ou redire un énoncé dans un autre mode d'expression (de l'oral à l'écrit ou inversement) en gardant le sens."
+  - terme: "niveau courant"
+    definition: "Façon de parler ou d'écrire ordinaire, correcte et naturelle, sans mots familiers ni recherche particulière."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -94,5 +94,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items rattachés sont couverts (attendus, comprendre, exemples, questions) ; pronoms possessifs, interrogatifs et relatifs correctement écartés."
+      - "Le pronom « on » est cité à la fois comme personnel et comme indéfini (attendus, comprendre, vocabulaire) alors que l'erreur fréquente le range chez les personnels : acceptable avec « par exemple », mais à harmoniser si la fiche est reprise."
+      - "questions (2e) : demande « le pronom » au singulier alors que la réponse en donne deux (« les » et « je ») ; mineur."
   majLe: 2026-11-28

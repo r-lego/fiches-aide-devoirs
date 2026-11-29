@@ -1,0 +1,82 @@
+id: maths/puissances-de-10-4e
+titre: "Les puissances de 10, avec exposants positifs ou négatifs"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.puissances-de-10
+prerequis: [maths/puissances-nombre-4e, maths/decimaux-multiplier-diviser-10-100-1000-6e, maths/puissances-carre-cube-5e]
+voirAussi: [maths/notation-scientifique-4e]
+dureeLecture: 4
+enBref: >
+  $10^n$ s'écrit avec un 1 suivi de $n$ zéros quand $n$ est positif ($10^4 = 10\,000$). Pour un exposant négatif,
+  c'est l'inverse : $10^{-3} = \frac{1}{10^3} = 0{,}001$, un 1 au rang des millièmes. Multiplier par $10^n$
+  revient à déplacer la virgule.
+programme:
+  attendus:
+    - "Utiliser les puissances de 10 d'exposants positifs ou négatifs (par exemple $10^4 = 10\\,000$ et $10^{-3} = 0{,}001$)."
+    - "Passer de l'écriture en puissance de 10 à l'écriture décimale ou fractionnaire, et inversement."
+    - "Effectuer des calculs numériques simples avec des puissances de 10, en revenant à la définition."
+    - "Comparer des nombres à l'aide de puissances de 10."
+  horsProgramme: []
+comprendre: |
+  Les puissances de 10 sont celles qui ont 10 pour facteur : $10^3 = 10 \times 10 \times 10 = 1\,000$. Il y a autant de zéros
+  que l'exposant. Elles nomment les rangs de notre numération : $10^2$ est le rang des centaines, $10^3$ celui des milliers.
+  Pour les petits nombres, on prolonge vers la droite de la virgule : $10^{-1} = \frac{1}{10} = 0{,}1$ (dixièmes),
+  $10^{-2} = \frac{1}{100} = 0{,}01$ (centièmes), $10^{-3} = \frac{1}{1000} = 0{,}001$ (millièmes). L'exposant négatif ne rend pas le
+  nombre négatif : il donne un nombre positif très petit, l'inverse de $10^3$.
+  Multiplier un nombre par $10^n$ décale la virgule de $n$ rangs vers la droite ; par $10^{-n}$, de $n$ rangs vers la gauche,
+  ce qui revient à diviser par $10^n$. Ainsi $4{,}7 \times 10^3 = 4\,700$ et $4{,}7 \times 10^{-2} = 0{,}047$.
+  Pour multiplier deux puissances de 10, on revient à la définition : $10^5 \times 10^{-2} = 100\,000 \times 0{,}01 = 1\,000 = 10^3$.
+methode:
+  etapes:
+    - "Repérer le signe de l'exposant : positif (grand nombre) ou négatif (petit nombre positif)."
+    - "Exposant positif $n$ : écrire un 1 suivi de $n$ zéros. Exposant négatif $-n$ : écrire 0,0…01 avec le 1 au $n$-ième rang après la virgule."
+    - "Pour multiplier un nombre par $10^n$, déplacer la virgule de $n$ rangs (droite si $n > 0$, gauche si $n < 0$), en ajoutant des zéros si besoin."
+    - "Pour un calcul avec plusieurs puissances de 10, écrire chacune en écriture décimale puis calculer, et contrôler l'ordre de grandeur."
+  redaction: "Sur la copie : $10^{-3} = \\frac{1}{10^3} = \\frac{1}{1\\,000} = 0{,}001$."
+exemples:
+  - enonce: "Écrire $10^4$ en écriture décimale. Écrire $10^{-3}$ en écriture décimale puis sous forme de fraction."
+    solution: "$10^4 = 10\\,000$. $10^{-3} = 0{,}001 = \\frac{1}{1\\,000} = \\frac{1}{10^3}$."
+  - enonce: "Écrire $0{,}00001$ sous la forme d'une puissance de 10."
+    solution: "Le 1 est au cinquième rang après la virgule : $0{,}00001 = \\frac{1}{100\\,000} = 10^{-5}$."
+  - enonce: "Calculer $4{,}7 \\times 10^3$ et $4{,}7 \\times 10^{-2}$."
+    solution: "$4{,}7 \\times 10^3 = 4\\,700$ et $4{,}7 \\times 10^{-2} = 4{,}7 \\div 100 = 0{,}047$."
+  - enonce: "Calculer $10^5 \\times 10^{-2}$ et comparer $10^{-3}$ et $10^{-2}$."
+    solution: "$10^5 \\times 10^{-2} = 100\\,000 \\times 0{,}01 = 1\\,000 = 10^3$. Et $10^{-3} = 0{,}001 < 0{,}01 = 10^{-2}$."
+    commentaire: "Plus l'exposant négatif est grand en valeur absolue, plus le nombre est petit."
+contreExemples:
+  - enonce: "« $10^{-2} = -100$ »"
+    pourquoiFaux: "Un exposant négatif ne donne pas un nombre négatif : $10^{-2} = \\frac{1}{10^2} = \\frac{1}{100} = 0{,}01$."
+  - enonce: "« $10^3 = 30$ »"
+    pourquoiFaux: "$10^3 = 10 \\times 10 \\times 10 = 1\\,000$ : l'exposant est le nombre de facteurs (et de zéros), pas un multiplicateur."
+erreursFrequentes:
+  - erreur: "Écrire $10^{-3} = 0{,}0001$ (un zéro de trop) ou $0{,}01$ (un zéro de moins)."
+    cause: "L'élève compte les zéros au lieu de compter le rang du chiffre 1 après la virgule."
+    commentAider: "Utiliser le tableau de numération : $10^{-1}$ dixièmes, $10^{-2}$ centièmes, $10^{-3}$ millièmes. Le 1 est au troisième rang après la virgule."
+  - erreur: "Déplacer la virgule dans le mauvais sens avec un exposant négatif."
+    cause: "L'élève retient « le signe moins fait aller à gauche » sans lien avec le résultat."
+    commentAider: "Faire contrôler : multiplier par $10^{-2}$ rend le nombre plus petit, donc $4{,}7 \\times 10^{-2}$ est plus petit que 4,7."
+expliquer:
+  - "S'appuyer sur le tableau de numération prolongé : à gauche de la virgule les rangs $10^0$, $10^1$, $10^2$, à droite $10^{-1}$, $10^{-2}$, $10^{-3}$. On lit directement quelle puissance correspond à quel rang."
+  - "Utiliser des préfixes que l'élève connaît : un millimètre est un millième de mètre, donc $1\\ \\text{mm} = 10^{-3}\\ \\text{m}$ ; un kilomètre est mille mètres, donc $1\\ \\text{km} = 10^3\\ \\text{m}$."
+  - "Faire prolonger un motif : $10^3 = 1\\,000$, $10^2 = 100$, $10^1 = 10$ ; chaque fois qu'on baisse l'exposant de 1, on divise par 10. On continue : $10^0 = 1$, $10^{-1} = 0{,}1$, $10^{-2} = 0{,}01$."
+questions:
+  - question: "Quelle est l'écriture décimale de $10^4$ ?"
+    reponseAttendue: "$10\\,000$ : un 1 suivi de quatre zéros."
+  - question: "Quelle puissance de 10 est égale à $0{,}001$ ?"
+    reponseAttendue: "$10^{-3}$, car $0{,}001 = \\frac{1}{1\\,000} = \\frac{1}{10^3}$."
+  - question: "Combien vaut $3{,}9 \\times 10^{-2}$ ?"
+    reponseAttendue: "$3{,}9 \\div 100 = 0{,}039$."
+  - question: "Quel nombre est le plus grand : $10^{-5}$ ou $10^{-4}$ ?"
+    reponseAttendue: "$10^{-4} = 0{,}0001 > 0{,}00001 = 10^{-5}$."
+vocabulaire:
+  - terme: "puissance de 10"
+    definition: "Nombre de la forme $10^n$, où $n$ est un entier (positif ou négatif)."
+  - terme: "exposant négatif"
+    definition: "$10^{-n}$ désigne l'inverse de $10^n$, c'est-à-dire $\\frac{1}{10^n}$."
+pourAllerPlusLoin: |
+  Les puissances de 10 permettent d'écrire très simplement des nombres très grands ou très petits : voir la fiche sur la notation scientifique.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

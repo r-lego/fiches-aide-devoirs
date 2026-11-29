@@ -27,7 +27,14 @@ comprendre: |
   Quand on affirme une nature, il faut la **justifier** : on cite ce qui, dans le codage, le prouve (« les quatre côtés sont
   codés égaux, donc c'est un losange »). Une figure peut avoir plusieurs natures à la fois (un carré est aussi un
   rectangle, un losange, un parallélogramme).
-methode: null
+methode:
+  etapes:
+    - "Repérer les polygones de la figure et compter leurs côtés (4 : quadrilatère ; 5 : pentagone ; 6 : hexagone)."
+    - "Pour chaque quadrilatère, lire le codage : côtés égaux, angles droits, côtés parallèles."
+    - "Comparer avec les définitions et les propriétés caractéristiques (trapèze, parallélogramme, rectangle, losange, carré)."
+    - "Choisir la nature la plus précise que le codage permet de prouver."
+    - "Rédiger en citant l'information du codage : « ... donc c'est un ... »."
+  redaction: "« Les quatre côtés de ABCD sont codés égaux, donc ABCD est un losange. »"
 exemples:
   - enonce: "Dans une figure, le quadrilatère ABCD a les quatre côtés codés par le même trait. Que peut-on dire ?"
     solution: "Il a quatre côtés de même longueur : c'est un losange."

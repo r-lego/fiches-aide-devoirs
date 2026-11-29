@@ -1,0 +1,80 @@
+id: maths/diagrammes-circulaires-4e
+titre: "Lire, interpréter et construire un diagramme circulaire"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.diagrammes-circulaires
+prerequis: [maths/effectifs-frequences-5e, maths/statistiques-recueillir-representer-5e, maths/pourcentages-proportions-5e]
+voirAussi: [maths/mediane-4e]
+dureeLecture: 4
+enBref: >
+  Dans un diagramme circulaire (le « camembert »), chaque part est un secteur dont l'angle est proportionnel à l'effectif.
+  Le disque entier (360 degrés) représente l'effectif total. Pour construire un tel diagramme, on calcule l'angle de chaque
+  secteur par proportionnalité.
+programme:
+  attendus:
+    - "Lire et interpréter des données présentées dans un diagramme circulaire (part de chaque catégorie, comparaison, pourcentage)."
+    - "Construire un diagramme circulaire à partir d'un tableau d'effectifs, sur papier ou avec un tableur-grapheur."
+  horsProgramme:
+    - "Les histogrammes (classes de valeurs) : ils relèvent des niveaux suivants."
+    - "Les calculs d'indicateurs (moyenne, médiane) à partir du diagramme circulaire : ce n'est pas l'objet de cette fiche."
+comprendre: |
+  Un diagramme circulaire montre comment un total se répartit entre plusieurs catégories. Tout le disque représente
+  l'effectif total ; chaque catégorie occupe un **secteur** (une « part de camembert »). Plus l'effectif est grand,
+  plus le secteur est grand : l'angle du secteur est **proportionnel** à l'effectif.
+  Le disque entier correspond à un tour complet, soit 360 degrés. Un demi-disque (180 degrés) représente la moitié du
+  total (50 %), un quart de disque (90 degrés) en représente le quart (25 %).
+  Pour lire : on repère la part de la catégorie (souvent écrite en pourcentage), puis on calcule l'effectif réel si on
+  connaît le total. Attention : un grand secteur ne veut pas dire « beaucoup d'élèves » sans connaître le total.
+  Pour construire : on complète un tableau de proportionnalité. Total des effectifs ↔ 360 degrés ; effectif de la
+  catégorie ↔ angle cherché. On trace ensuite les secteurs avec un rapporteur, l'un à la suite de l'autre.
+methode:
+  etapes:
+    - "Calculer l'effectif total en additionnant tous les effectifs."
+    - "Pour chaque catégorie, calculer l'angle : effectif de la catégorie, divisé par l'effectif total, multiplié par 360."
+    - "Vérifier que la somme des angles fait 360 degrés (à un arrondi près)."
+    - "Tracer un cercle, puis les secteurs les uns à la suite des autres avec un rapporteur."
+    - "Colorier chaque secteur, ajouter une légende et un titre."
+  redaction: "On présente le calcul des angles dans un tableau : catégorie, effectif, angle en degrés, avec une ligne « Total » (effectif total, 360)."
+exemples:
+  - enonce: "Dans un diagramme circulaire, le secteur « vélo » est un quart de disque. 80 élèves ont répondu à l'enquête. Combien viennent à vélo ?"
+    solution: "Un quart de disque représente 25 % de l'effectif : $80 \\div 4 = 20$ élèves."
+    commentaire: "On reconnaît les parts simples : demi-disque, quart de disque."
+  - enonce: "Un secteur de 54 degrés représente combien de pour cent d'un diagramme circulaire ?"
+    solution: "$\\frac{54}{360} = 0{,}15$, soit 15 %."
+    commentaire: "La part en pourcentage est l'angle divisé par 360."
+  - enonce: "Âge des adhérents d'un club : 11 ans (5 adhérents), 13 ans (20), 14 ans (9), 15 ans (2). Calculer les angles du diagramme circulaire."
+    solution: "L'effectif total est $5 + 20 + 9 + 2 = 36$. Angles : $5 \\times \\frac{360}{36} = 50$ degrés ; $20 \\times 10 = 200$ degrés ; $9 \\times 10 = 90$ degrés ; $2 \\times 10 = 20$ degrés. Vérification : $50 + 200 + 90 + 20 = 360$."
+    commentaire: "Ici 360 divisé par 36 donne 10 : chaque adhérent correspond à 10 degrés."
+contreExemples:
+  - enonce: "« Le secteur « cantine » est plus grand dans le diagramme de la classe A que dans celui de la classe B, donc il y a plus d'élèves à la cantine dans la classe A. »"
+    pourquoiFaux: "Le secteur donne une part du total, pas un nombre. Une part de 40 % d'une classe de 20 élèves (8 élèves) est plus petite que 25 % d'une classe de 60 (15 élèves). On ne compare des secteurs que pour un même total."
+  - enonce: "Le diagramme circulaire d'une série dont les angles sont 120, 100 et 90 degrés est correct."
+    pourquoiFaux: "La somme des angles est $120 + 100 + 90 = 310$ degrés, pas 360 : il manque un secteur ou un angle est faux."
+erreursFrequentes:
+  - erreur: "Tracer des angles proportionnels aux effectifs en oubliant de diviser par le total (par exemple 20 degrés pour 20 adhérents)."
+    cause: "L'élève confond « un effectif » et « un angle » : les deux sont des nombres, mais l'un se mesure en personnes, l'autre en degrés."
+    commentAider: "Demander : « Combien de degrés pour le total ? » (360) puis « Et pour un seul adhérent ? » avant de calculer."
+  - erreur: "Lire un pourcentage sur un secteur sans vérifier que le total des pourcentages fait 100 %."
+    cause: "L'élève lit chaque part isolément, sans penser au disque entier."
+    commentAider: "Faire additionner toutes les parts : la somme doit faire 100 % (ou 360 degrés)."
+expliquer:
+  - "Partager un gâteau rond : si 36 personnes se partagent un gâteau, chacune a une part de 10 degrés. Une personne qui reçoit 5 parts a 50 degrés. Le calcul des angles se lit comme « combien de parts de gâteau pour chaque groupe »."
+  - "Utiliser le cadran d'une horloge : un quart d'heure est un quart de disque (90 degrés), une demi-heure un demi-disque. Les parts simples se reconnaissent sans calculer."
+  - "Faire construire le même diagramme avec un tableur-grapheur, puis comparer avec le tracé au rapporteur : l'élève voit que l'outil fait le calcul de proportionnalité à sa place."
+questions:
+  - question: "Combien de degrés représente le disque entier ?"
+    reponseAttendue: "360 degrés."
+  - question: "Un secteur fait 90 degrés. Quelle part du total représente-t-il ?"
+    reponseAttendue: "Un quart, soit 25 %."
+  - question: "Sur 50 élèves, 10 % choisissent le judo. Quel est l'angle du secteur correspondant ?"
+    reponseAttendue: "10 % de 360 degrés : 36 degrés (et 5 élèves)."
+  - question: "Comment vérifier un diagramme circulaire que l'on vient de construire ?"
+    reponseAttendue: "La somme des angles doit faire 360 degrés, et la somme des pourcentages 100 %."
+vocabulaire:
+  - terme: "secteur"
+    definition: "Part du disque limitée par deux rayons et un arc de cercle : c'est une « part de camembert »."
+  - terme: "effectif total"
+    definition: "Nombre total d'individus de la série : il correspond au disque entier."
+pourAllerPlusLoin: |
+  Un diagramme circulaire convient quand il y a peu de catégories et qu'on veut comparer des parts d'un tout. Pour suivre
+  une évolution dans le temps, on préfère un autre type de graphique. Ce choix n'est pas exigé à ce niveau.

@@ -1,0 +1,75 @@
+id: maths/proportionnalite-graphique-4e
+titre: "Reconnaître la proportionnalité sur un graphique"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.proportionnalite-reconnaitre
+prerequis: [maths/proportionnalite-tableau-graphique-5e, maths/graphique-cartesien-points-5e, maths/proportionnalite-reconnaitre-situations-5e]
+voirAussi: [maths/quatrieme-proportionnelle-4e, maths/formule-proportionnalite-4e]
+dureeLecture: 4
+enBref: >
+  Sur un graphique, une situation de proportionnalité est représentée par des points alignés avec l'origine du repère
+  (une droite qui passe par l'origine). Si les points ne sont pas alignés, ou si la droite ne passe pas par l'origine,
+  la situation n'est pas proportionnelle.
+programme:
+  attendus:
+    - "Reconnaître sur un graphique une situation de proportionnalité ou de non-proportionnalité (points alignés avec l'origine, ou non)."
+    - "Savoir relier tableau de valeurs, graphique et coefficient de proportionnalité."
+  horsProgramme:
+    - "L'équation de droite $y = ax$ comme fonction linéaire, et le vocabulaire « fonction linéaire » ou « affine » : 3e."
+comprendre: |
+  Deux grandeurs sont **proportionnelles** quand on passe de l'une à l'autre en multipliant toujours par le même nombre :
+  le coefficient de proportionnalité. Par exemple, avec des pommes à 2 € le kilo, le prix est le double de la masse.
+  Sur un graphique, on place la première grandeur sur l'axe horizontal, la seconde sur l'axe vertical. Pour une situation de
+  proportionnalité, tous les points sont **alignés** et la droite passe par l'**origine** du repère : zéro kilo coûte zéro
+  euro.
+  Les deux conditions sont nécessaires. Si les points sont alignés mais que la droite coupe l'axe vertical ailleurs qu'en
+  zéro (par exemple un tarif avec un abonnement), il n'y a pas proportionnalité. Si la courbe est courbée ou
+  « en escalier », il n'y a pas non plus proportionnalité.
+  On peut compléter la lecture avec un tableau : en lisant deux ou trois points sur la droite, on vérifie que le rapport
+  « ordonnée divisée par abscisse » est le même.
+methode:
+  etapes:
+    - "Observer si les points (ou la ligne tracée) sont alignés."
+    - "Vérifier que la droite passe par l'origine du repère."
+    - "Si oui, lire quelques points exacts et calculer ordonnée divisée par abscisse : on doit trouver le même nombre, qui est le coefficient."
+    - "Conclure par une phrase : « La situation est (ou n'est pas) une situation de proportionnalité, car… »."
+  redaction: "On écrit : « Les points sont alignés avec l'origine, donc le prix est proportionnel à la masse. Le coefficient est $\\frac{6}{3} = 2$ (euros par kilo). »"
+exemples:
+  - enonce: "Un graphique montre le prix en fonction de la masse de pommes : les points (0 ; 0), (1 ; 2), (3 ; 6), (5 ; 10) sont alignés. Le prix est-il proportionnel à la masse ?"
+    solution: "Les points sont alignés et la droite passe par l'origine (0 ; 0). Le prix est proportionnel à la masse. Le coefficient est 2 : $\\frac{6}{3} = \\frac{10}{5} = 2$ euros par kilo."
+  - enonce: "Une salle de sport demande 5 € d'inscription puis 2 € par séance. On trace le coût total en fonction du nombre de séances : (0 ; 5), (1 ; 7), (2 ; 9), (3 ; 11). Y a-t-il proportionnalité ?"
+    solution: "Les points sont alignés, mais la droite ne passe pas par l'origine : 0 séance coûte 5 €. Le coût n'est pas proportionnel au nombre de séances."
+    commentaire: "Les rapports ne sont pas égaux : $\\frac{7}{1} = 7$ mais $\\frac{9}{2} = 4{,}5$."
+  - enonce: "La température d'un four, en fonction du temps, est représentée par une courbe qui monte de plus en plus lentement. Y a-t-il proportionnalité entre le temps et la température ?"
+    solution: "Non : la courbe n'est pas une droite. De plus, à 0 minute, le four n'est pas à 0 degré."
+contreExemples:
+  - enonce: "Des points alignés sur une droite (qui ne passe pas par l'origine) représentent toujours une situation de proportionnalité."
+    pourquoiFaux: "Il faut aussi que la droite passe par l'origine. Les points (0 ; 5), (1 ; 7), (2 ; 9) sont alignés mais les rapports 7, 4,5… ne sont pas égaux."
+  - enonce: "Les points (1 ; 3), (2 ; 6), (4 ; 11) représentent une situation de proportionnalité."
+    pourquoiFaux: "Les deux premiers points vérifient le coefficient 3, mais $\\frac{11}{4} = 2{,}75$ : le troisième point n'est pas sur la droite passant par l'origine et les deux premiers points."
+erreursFrequentes:
+  - erreur: "Conclure à la proportionnalité parce que la courbe monte."
+    cause: "L'élève retient « quand l'un augmente, l'autre augmente aussi »."
+    commentAider: "Demander : « Si on double l'abscisse, l'ordonnée est-elle doublée ? » Faire vérifier sur deux points."
+  - erreur: "Ne vérifier que l'alignement sans regarder l'origine."
+    cause: "Le mot « droite » suffit pour l'élève."
+    commentAider: "Faire lire la valeur à 0 : si l'ordonnée n'est pas 0, la situation n'est pas proportionnelle."
+expliquer:
+  - "Relier à une situation vécue : au marché, 0 kg de pommes coûte 0 €. Si l'on paie quelque chose même pour rien acheter (un sac, un abonnement), la droite ne passe pas par l'origine."
+  - "Tendre une règle ou un fil entre l'origine et un point : si tous les autres points sont sur le fil, on a proportionnalité. Un seul point à côté suffit à la contredire."
+  - "Faire tracer deux graphiques côte à côte (prix des pommes, tarif avec abonnement) et demander ce qui change visuellement."
+questions:
+  - question: "Quelles sont les deux conditions pour que des points représentent une situation de proportionnalité ?"
+    reponseAttendue: "Les points doivent être alignés, et la droite doit passer par l'origine du repère."
+  - question: "Les points (2 ; 5) et (4 ; 10) sont sur le graphique d'une situation. Y a-t-il proportionnalité si la droite passe aussi par (0 ; 0) ?"
+    reponseAttendue: "Oui : les points sont alignés avec l'origine, et le coefficient est $\\frac{5}{2} = \\frac{10}{4} = 2{,}5$."
+  - question: "Quelle est la valeur de l'ordonnée à l'origine dans une situation de proportionnalité ?"
+    reponseAttendue: "Elle vaut 0 : la droite passe par l'origine."
+  - question: "Une courbe qui monte est-elle toujours une situation de proportionnalité ?"
+    reponseAttendue: "Non, il faut une droite passant par l'origine."
+vocabulaire:
+  - terme: "origine du repère"
+    definition: "Le point de coordonnées (0 ; 0), à l'intersection des deux axes."
+  - terme: "coefficient de proportionnalité"
+    definition: "Nombre par lequel on multiplie une grandeur pour obtenir l'autre."
+pourAllerPlusLoin: null

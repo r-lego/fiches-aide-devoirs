@@ -40,7 +40,7 @@ exemples:
     solution: "$125 \\times 8 = 1\\,000$. Deux chiffres après la virgule : $12{,}5 \\times 0{,}8 = 10{,}00 = 10$."
   - enonce: "Calculer $0{,}25 \\times 0{,}06$."
     solution: "$25 \\times 6 = 150$. Quatre chiffres après la virgule : $0{,}25 \\times 0{,}06 = 0{,}0150 = 0{,}015$."
-    commentaire: "Il faut ajouter un zéro dans le résultat pour que le chiffre 1 arrive au rang des millièmes."
+    commentaire: "Il faut ajouter un zéro dans le résultat pour que le chiffre 1 arrive au rang des centièmes."
 contreExemples:
   - enonce: "$0{,}3 \\times 0{,}4 = 1{,}2$"
     pourquoiFaux: "On a calculé 3 × 4 = 12 en plaçant la virgule après le 1, comme dans l'addition. Il y a deux chiffres après la virgule dans les facteurs, donc dans le produit : $0{,}3 \\times 0{,}4 = 0{,}12$."
@@ -75,5 +75,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (exemples, 4e, commentaire) : 0,0150 = 0,015, le chiffre 1 est au rang des centièmes et non des millièmes ; corrigé."
+      - "Tous les produits recalculés : justes."
   majLe: 2026-11-28

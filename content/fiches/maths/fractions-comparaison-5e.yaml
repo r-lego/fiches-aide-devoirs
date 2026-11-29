@@ -83,5 +83,11 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (dont 9/10 < 11/12 via 54/60 et 55/60, 4/5 + 1/10 = 9/10) : exacts. Aucune correction nécessaire."
+      - "Les quatre comparaisons de l'automatisme 5e (2/7 et 5/7 ; 8/12 et 8/21 ; 3/4 et 7/18 ; 8/3 et 6/7) sont reprises dans les exemples ; contre-exemples réellement faux et bien expliqués."
+      - "Mineur : horsProgramme sur les produits en croix est formulé comme « pas la méthode de cette fiche » plutôt que « à ne pas exiger » ; acceptable."
+      - "Mineur : le prérequis maths/fractions-egalite-6e n'existe pas encore comme fiche (avertissement toléré)."
   majLe: 2026-11-28

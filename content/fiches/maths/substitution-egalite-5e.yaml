@@ -1,0 +1,91 @@
+id: maths/substitution-egalite-5e
+titre: "Calculer la valeur d'une expression littérale et tester une égalité"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.valeur-expression-substitution
+  - college-c4-2026.maths.5e.nombres-calcul.tester-egalite
+prerequis: [maths/motifs-formules-5e, maths/priorites-operatoires-5e]
+voirAussi: [maths/equations-simples-5e, maths/puissances-valeur-numerique-5e]
+dureeLecture: 4
+enBref: >
+  Pour calculer la valeur d'une expression littérale, on remplace la lettre par un nombre et on calcule en
+  respectant les priorités. Pour tester une égalité, on calcule chaque côté pour la même valeur de la
+  lettre : si les résultats sont égaux, l'égalité est vraie pour cette valeur, sinon elle est fausse.
+programme:
+  attendus:
+    - "Calculer la valeur d'une expression littérale en remplaçant la lettre par un nombre (substitution)."
+    - "Tester si une égalité entre deux expressions comportant une variable est vraie ou fausse pour une valeur donnée de la variable."
+    - "Savoir qu'un seul exemple qui échoue suffit à montrer qu'une égalité n'est pas vraie pour toutes les valeurs."
+  horsProgramme:
+    - "Résoudre une équation en cherchant systématiquement toutes les valeurs : voir la fiche sur les équations simples."
+    - "Les valeurs négatives de la lettre : elles demandent les règles de calcul sur les relatifs."
+comprendre: |
+  Une expression littérale, comme $3x + 2$, est un « programme de calcul » où la lettre $x$ attend une valeur. **Substituer**,
+  c'est remplacer la lettre par un nombre, en rétablissant les signes $\times$ sous-entendus : pour $x = 4$,
+  $3x + 2$ devient $3 \times 4 + 2 = 14$. On calcule ensuite avec les priorités habituelles.
+  Une **égalité** comme $3x + 2 = 5x - 4$ compare deux expressions. Elle peut être vraie pour certaines valeurs de $x$ et
+  fausse pour d'autres. Pour $x = 3$, le côté gauche vaut $3 \times 3 + 2 = 11$ et le côté droit $5 \times 3 - 4 = 11$ : l'égalité
+  est vraie pour $x = 3$. Pour $x = 2$, on trouve 8 et 6 : elle est fausse pour $x = 2$.
+  Deux idées à bien distinguer. Une égalité vraie pour **une** valeur n'est pas forcément vraie pour **toutes**. En revanche,
+  **une seule** valeur qui échoue montre qu'une égalité n'est pas vraie pour toutes les valeurs.
+methode:
+  etapes:
+    - "Réécrire l'expression en remplaçant la lettre par la valeur donnée, avec des parenthèses autour de la valeur si besoin, et en écrivant les signes $\\times$ oubliés."
+    - "Calculer en respectant les priorités opératoires, une ligne par étape."
+    - "Pour tester une égalité, faire le calcul séparément pour le côté gauche et pour le côté droit, avec la même valeur."
+    - "Comparer : mêmes résultats, égalité vraie pour cette valeur ; résultats différents, égalité fausse."
+  redaction: "Sur la copie : « Pour $x = 2$ : $3x + 2 = 3 \\times 2 + 2 = 8$ et $5x - 4 = 5 \\times 2 - 4 = 6$. Or $8 \\neq 6$, donc l'égalité est fausse pour $x = 2$. »"
+exemples:
+  - enonce: "Calculer $3x + 2$ pour $x = 4$."
+    solution: "$3x + 2 = 3 \\times 4 + 2 = 12 + 2 = 14$."
+    commentaire: null
+  - enonce: "Calculer $x(x + 2)$ pour $x = 3$ et $2x + 3$ pour $x = 1{,}5$."
+    solution: "$x(x + 2) = 3 \\times (3 + 2) = 3 \\times 5 = 15$. $2x + 3 = 2 \\times 1{,}5 + 3 = 3 + 3 = 6$."
+    commentaire: "Le signe $\\times$ est caché devant la parenthèse."
+  - enonce: "L'égalité $3x + 2 = 5x - 4$ est-elle vraie pour $x = 3$ ? pour $x = 2$ ?"
+    solution: "Pour $x = 3$ : $3 \\times 3 + 2 = 11$ et $5 \\times 3 - 4 = 11$ : vraie. Pour $x = 2$ : $3 \\times 2 + 2 = 8$ et $5 \\times 2 - 4 = 6$ : fausse."
+    commentaire: "La même égalité est vraie pour une valeur et fausse pour une autre."
+  - enonce: "Montrer que l'égalité $2(x + 3) = 2x + 3$ n'est pas vraie pour toutes les valeurs de $x$."
+    solution: "Pour $x = 1$ : $2 \\times (1 + 3) = 8$ et $2 \\times 1 + 3 = 5$. Comme $8 \\neq 5$, l'égalité est fausse pour $x = 1$ : elle n'est pas vraie pour toutes les valeurs."
+    commentaire: "Une seule valeur qui échoue suffit."
+contreExemples:
+  - enonce: "« Pour $x = 4$, $2x + 3 = 23$. »"
+    pourquoiFaux: "On a écrit 2 et 4 côte à côte comme « 24 ». En réalité, $2x$ signifie $2 \\times x$ : $2 \\times 4 + 3 = 11$."
+  - enonce: "« $3x + 2 = 5x - 4$ est vraie pour $x = 3$, donc elle est vraie pour toutes les valeurs de $x$. »"
+    pourquoiFaux: "Un seul test réussi ne prouve rien pour les autres valeurs : pour $x = 2$, l'égalité est fausse ($8 \\neq 6$)."
+erreursFrequentes:
+  - erreur: "Remplacer la lettre en l'« accolant » au nombre voisin ($2x$ avec $x = 4$ devient 24)."
+    cause: "Écriture sans signe, que l'élève lit comme un nombre à deux chiffres."
+    commentAider: "Faire écrire le signe $\\times$ avant de remplacer : $2 \\times x$, puis $2 \\times 4$."
+  - erreur: "Conclure qu'une égalité est toujours vraie après un test réussi."
+    cause: "L'élève confond « vérifié pour une valeur » et « démontré »."
+    commentAider: "Proposer un deuxième test avec une autre valeur : si l'égalité échoue, elle n'est pas vraie pour toutes les valeurs."
+expliquer:
+  - "Comparer l'expression à une machine : la lettre est l'entrée, le résultat la sortie. Changer l'entrée change la sortie, mais la machine reste la même."
+  - "Pour tester une égalité, demander à l'élève de dessiner deux colonnes, « côté gauche » et « côté droit », et de calculer chacune avec la même valeur, puis de comparer."
+  - "Proposer un jeu : l'adulte choisit une égalité, l'élève cherche une valeur qui la rend vraie et une valeur qui la rend fausse."
+questions:
+  - question: "Quelle est la valeur de $2x - 1$ pour $x = 5$ ?"
+    reponseAttendue: "$2 \\times 5 - 1 = 9$."
+  - question: "Quelle est la valeur de $4x + 1$ pour $x = 0{,}5$ ?"
+    reponseAttendue: "$4 \\times 0{,}5 + 1 = 2 + 1 = 3$."
+  - question: "L'égalité $2x + 1 = x + 4$ est-elle vraie pour $x = 3$ ?"
+    reponseAttendue: "Oui : $2 \\times 3 + 1 = 7$ et $3 + 4 = 7$."
+  - question: "Et pour $x = 2$ ?"
+    reponseAttendue: "Non : $2 \\times 2 + 1 = 5$ et $2 + 4 = 6$."
+vocabulaire:
+  - terme: "substituer"
+    definition: "Remplacer une lettre par un nombre dans une expression."
+  - terme: "égalité vraie ou fausse"
+    definition: "Pour une valeur donnée de la lettre, une égalité est vraie si les deux côtés ont le même résultat."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (3x + 2 pour x = 4, x(x + 2), 2x + 3 pour 1,5, égalité 3x + 2 = 5x − 4 pour x = 3 puis 2, 2(x + 3) et 2x + 3 pour x = 1, questions) : exacts. Aucune correction nécessaire."
+      - "Les deux rattachements (valeur-expression-substitution, tester-egalite) sont couverts dans le cœur ; contre-exemples réellement faux."
+      - "Mineur : horsProgramme sur les valeurs négatives de la lettre est une borne éditoriale prudente (multiplication de relatifs en 4e), non un énoncé du référentiel ; acceptable."
+  majLe: 2026-11-28

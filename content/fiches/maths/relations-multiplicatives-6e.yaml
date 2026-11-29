@@ -73,5 +73,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Couvre les deux automatismes du programme 6e (relations multiplicatives simples ; fois plus / fois moins). Tous les calculs recalcules (35x2=70, 12x3=36, 25x4=100, 24x5=120, 12/8=1,5...). Aucune correction."
   majLe: 2026-11-28

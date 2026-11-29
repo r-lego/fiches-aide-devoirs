@@ -26,7 +26,7 @@ comprendre: |
   La relecture se fait en plusieurs passes, une difficulté à la fois : d'abord le **sens** et la cohérence, ensuite les **codes de l'écrit** (majuscule en début de phrase, point final, ponctuation, alinéas, titre, présentation),
   enfin les **normes** de l'orthographe : accord du verbe avec son sujet, accord dans le groupe nominal, mots difficiles vérifiés dans le dictionnaire, accents.
   Pour l'adulte : plutôt que de corriger à la place de l'élève, on lui dit « il y a une erreur d'accord dans cette ligne », ou « relis à voix haute, tu verras qu'il manque quelque chose », et c'est lui qui cherche.
-  Un texte retravaillé progresse toujours : on peut comparer la première et la deuxième version pour le constater.
+  Un texte retravaillé progresse presque toujours : on peut comparer la première et la deuxième version pour le constater.
 methode:
   etapes:
     - "Laisser reposer le texte quelques minutes, puis le relire à voix haute pour vérifier qu'on comprend bien."
@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Regle des rattachements verifiee pour les trois items : ameliorer-son-texte (exemple 3, etape 5, questions 1 et 4), normes-reviser (etape 3, exemple 2, question 3), codes-de-l-ecrit (etape 2, exemple 1, question 2) sont tous traites dans le coeur, pas seulement hors coeur ; rattachements groupes justifies."
+      - "Correction : comprendre disait qu'un texte retravaille progresse toujours -> presque toujours (formulation absolue)."
+      - "Exemples verifies (ponctuation, accords). horsProgramme non exige par les items. Longueurs conformes."
   majLe: 2026-11-28

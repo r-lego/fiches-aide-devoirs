@@ -1,0 +1,93 @@
+id: francais/accord-groupe-nominal-complexe-3e
+titre: "L'accord dans le groupe nominal complexe (plusieurs noms, plusieurs adjectifs, relative, tout, chaque, leur)"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.accord-groupe-nominal
+prerequis: [francais/chaines-accord-groupe-nominal-5e, francais/accord-groupe-nominal-4e]
+voirAussi: [francais/accord-apposition-3e, francais/accord-sujet-verbe-cas-complexes-3e]
+dureeLecture: 5
+enBref: >
+  Dans un groupe nominal, déterminant et adjectifs s'accordent avec le nom qu'ils complètent. Quand il y a
+  plusieurs noms, plusieurs adjectifs ou une proposition relative, il faut d'abord trouver quel nom commande
+  chaque accord. Des mots comme « tout », « chaque » ou « leur » ont leurs règles propres.
+programme:
+  attendus:
+    - "Maîtriser l'accord dans le groupe nominal complexe : plusieurs noms, plusieurs adjectifs, une proposition subordonnée relative."
+    - "Accorder correctement les déterminants comme tout, chaque, leur."
+    - "Justifier un accord en indiquant le mot qui donne le genre et le nombre."
+  horsProgramme: []
+comprendre: |
+  Dans un groupe nominal, le **nom** est le « donneur d'accord » : le déterminant et les adjectifs reprennent son genre et son nombre
+  (« ces **petites** maisons **blanches** »). Le groupe devient complexe quand plusieurs mots peuvent tromper.
+  **Plusieurs noms** : un adjectif placé après « un garçon et une fille » se rapporte aux deux et se met au masculin pluriel
+  (« attentifs ») ; avec deux noms féminins, il est au féminin pluriel (« des pommes et des poires mûres »). Quand un nom est
+  complété par « de + nom » (« une boîte de chocolats »), l'accord dépend du sens : on dit « une boîte de chocolats fondants » si ce sont les
+  chocolats qui fondent.
+  **Plusieurs adjectifs** : chacun s'accorde séparément avec le nom (« une jupe longue et rouge »).
+  **Proposition relative** : dans « Les élèves qui travaillent… », le verbe de la relative s'accorde avec l'antécédent de « qui »
+  (« les élèves »), et un adjectif ou un participe qui suit s'accorde de même.
+  **Tout, chaque, leur** : « tout » prend le genre et le nombre du nom qu'il détermine (« toute la classe », « tous les élèves ») ; « chaque » est toujours au singulier ; « leur » déterminant prend un -s si le nom est pluriel (« leurs jouets »), mais
+  le pronom « leur » devant un verbe est invariable (« je leur parle »).
+methode:
+  etapes:
+    - "Repérer le nom noyau du groupe nominal et son genre, son nombre."
+    - "Entourer chaque déterminant et chaque adjectif, et pour chacun se demander : « À quel nom se rapporte-t-il ? »"
+    - "S'il y a plusieurs noms, regarder si l'adjectif se rapporte à tous ou à un seul (le sens décide)."
+    - "Pour une proposition relative, retrouver l'antécédent de « qui » avant d'accorder le verbe ou l'adjectif."
+    - "Pour « tout », « chaque », « leur » : appliquer leur règle propre (tout accordé, chaque singulier, leur/leurs selon le nom)."
+  redaction: "À l'oral : « « mûres » se rapporte à « pommes » et à « poires », deux noms féminins : féminin pluriel. »"
+exemples:
+  - enonce: "Accorder : « Des pommes et des poires **mûr…** étaient sur la table. »"
+    solution: "Des pommes et des poires **mûres** étaient sur la table."
+    commentaire: "Les deux noms sont féminins : l'adjectif est au féminin pluriel."
+  - enonce: "Accorder : « Un garçon et une fille **attentif…** écoutent la consigne. »"
+    solution: "Un garçon et une fille **attentifs** écoutent la consigne."
+    commentaire: "Noms de genres différents : l'adjectif se met au masculin pluriel."
+  - enonce: "Accorder : « Les élèves qui jouent dans la cour sont **fatigué…**. »"
+    solution: "Les élèves qui jouent dans la cour sont **fatigués**."
+    commentaire: "« la cour » est plus près de l'adjectif, mais le donneur d'accord est « les élèves »."
+  - enonce: "Compléter : « **Tout…** les élèves ont rangé **leur…** cartable dans **chaque…** casier. »"
+    solution: "**Tous** les élèves ont rangé **leurs** cartables dans **chaque** casier."
+    commentaire: "« tous » s'accorde avec « les élèves » ; « leurs » car plusieurs cartables ; « chaque » est invariable et singulier."
+contreExemples:
+  - enonce: "(Phrase fausse) « Des pommes et des poires mûr. »"
+    pourquoiFaux: "L'adjectif se rapporte à deux noms féminins pluriels : il faut « mûres »."
+  - enonce: "(Phrase fausse) « Chaque élèves a rendu son devoir. »"
+    pourquoiFaux: "« chaque » s'emploie avec un nom au singulier : « chaque élève »."
+  - enonce: "(Phrase fausse) « Je leurs ai donné un livre. »"
+    pourquoiFaux: "Devant un verbe, « leur » est un pronom : il reste invariable. Le -s ne se met que lorsque « leur » est déterminant devant un nom pluriel (« leurs livres »)."
+erreursFrequentes:
+  - erreur: "Accorder l'adjectif avec le nom le plus proche (« les élèves qui jouent dans la cour sont fatiguée »)."
+    cause: "L'élève lit de gauche à droite et accorde avec le dernier nom entendu."
+    commentAider: "Faire chercher « qui est fatigué ? » et barrer provisoirement le groupe intermédiaire."
+  - erreur: "Mettre un -s à « leur » pronom ou oublier celui de « leurs » déterminant."
+    cause: "Les deux mots s'écrivent presque de la même façon."
+    commentAider: "Faire un test : « leur » devant un verbe peut se remplacer par « lui » (« je lui parle ») : il est invariable. Devant un nom, on se demande s'il y a un ou plusieurs objets."
+expliquer:
+  - "Dessiner des flèches entre le nom et chaque mot qui lui est lié (déterminant, adjectifs) : l'enfant voit la chaîne d'accord et comprend qu'un mot proche n'est pas toujours le bon donneur d'accord."
+  - "Pour deux noms de genres différents, rappeler la convention : le masculin l'emporte sur le féminin quand il y a mélange. On peut le faire constater avec des phrases de la vie courante (« un chat et une souris sont gris »)."
+  - "Pour « leur » : faire remplacer par « lui » (« je lui parle ») ou par « notre » devant un nom (« notre jouet / nos jouets ») : on voit quand le mot est déterminant (variable) ou pronom (invariable)."
+questions:
+  - question: "Comment accorde-t-on l'adjectif dans « une jupe et une veste neuv… » ?"
+    reponseAttendue: "« neuves » : deux noms féminins, donc féminin pluriel."
+  - question: "Complète : « Les chiens que mes voisins ont adopté… sont gentil… »."
+    reponseAttendue: "« adoptés » (COD « que » = les chiens, avec avoir) et « gentils » (se rapporte à « les chiens »)."
+  - question: "Pourquoi écrit-on « chaque jour » et non « chaque jours » ?"
+    reponseAttendue: "« chaque » est un déterminant invariable : il s'emploie avec un nom au singulier."
+  - question: "Complète : « Les enfants ont montré **leur…** dessins à **tout…** la classe »."
+    reponseAttendue: "« leurs dessins » (plusieurs dessins) et « toute la classe » (« classe » est féminin singulier)."
+vocabulaire:
+  - terme: "groupe nominal"
+    definition: "Groupe de mots organisé autour d'un nom, souvent avec un déterminant et des expansions (adjectifs, compléments, relative)."
+  - terme: "chaîne d'accord"
+    definition: "Ensemble des mots qui reprennent le genre et le nombre d'un même nom."
+  - terme: "antécédent"
+    definition: "Nom ou groupe nominal que remplace un pronom relatif."
+pourAllerPlusLoin: |
+  Le mot « tout » peut aussi être un adverbe devant un adjectif (« elle est tout étonnée », « elle est toute surprise »).
+  Les règles sont plus fines et ne sont pas l'objet principal de cette fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

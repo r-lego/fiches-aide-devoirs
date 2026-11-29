@@ -84,5 +84,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Définition, construction et propriétés (longueurs, angles, alignement, aires, image d'une droite parallèle) justes ; exemples recalculés (AA' = 6 cm, 50°, symétrique de A = C dans le parallélogramme) ; contre-exemples réellement faux."
+      - "Les deux items rattachés sont couverts dans le cœur. Le symétrique d'un cercle, mentionné en comprendre, dépasse légèrement l'item mais est exact."
   majLe: 2026-11-28

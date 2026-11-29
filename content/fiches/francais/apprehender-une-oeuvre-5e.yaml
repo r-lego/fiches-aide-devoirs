@@ -87,5 +87,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les 4 sous-items de l'item rattaché sont couverts dans le coeur (attendus, comprendre, methode, exemples, questions). Dates vérifiées : Le Petit Prince 1943, Cendrillon de Perrault 1697, film Disney 1950, Les Misérables 1862."
+      - "Œuvres présentées comme souvent étudiées, choix de l'enseignant rappelé dans horsProgramme. Aucune correction factuelle."
   majLe: 2026-11-28

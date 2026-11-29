@@ -1,0 +1,83 @@
+id: francais/attribut-du-cod-3e
+titre: "L'attribut du COD"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.attribut-du-cod
+prerequis: [francais/attribut-du-sujet-5e, francais/complements-du-verbe-6e]
+voirAussi: [francais/complements-circonstanciels-3e]
+dureeLecture: 4
+enBref: >
+  L'attribut du COD est un mot ou un groupe qui exprime une qualité, un titre ou un état attribué au COD par certains verbes
+  (trouver, juger, nommer, élire, rendre…). Exemple : « Je trouve ce film magnifique » : « magnifique » est l'attribut du COD « ce film ».
+programme:
+  attendus:
+    - "Identifier l'attribut du COD dans une phrase simple."
+    - "Connaître les verbes qui introduisent un attribut du COD (jugement, appréciation, choix, titre)."
+    - "Distinguer l'attribut du COD de l'épithète et de l'attribut du sujet."
+  horsProgramme: []
+comprendre: |
+  Dans « Je trouve ce film **magnifique** », « ce film » est le COD du verbe « trouve ». Le mot « magnifique » dit **comment je juge le film** : c'est
+  l'**attribut du COD**. Il se rapporte au COD, pas au sujet : c'est le film qui est magnifique, pas moi.
+  Comme un adjectif, l'attribut du COD s'accorde avec le COD : « Je trouve ces films magnifiques ».
+  Les verbes qui introduisent un attribut du COD expriment souvent un **jugement ou une appréciation** (trouver, juger, croire, considérer), un **choix** (choisir),
+  ou donnent un **titre** (nommer, élire, appeler, déclarer, rendre) : « Les élèves ont élu Maya **déléguée de classe** ». L'attribut peut être un adjectif, un nom
+  ou un groupe nominal.
+  On peut vérifier avec une glose : « Je trouve que ce film est magnifique ». Comme avec l'attribut du sujet (« Ce film **est** magnifique »), le lien se fait avec un verbe d'attribution implicite.
+  À distinguer de l'**épithète**, qu'on peut supprimer sans changer le sens du verbe : « J'ai vu un film magnifique ».
+methode:
+  etapes:
+    - "Repérer le verbe et son COD (« quoi ? » ou « qui ? » après le verbe)."
+    - "Repérer un mot ou un groupe qui qualifie ce COD sans être collé à lui comme un adjectif épithète."
+    - "Vérifier avec la glose : « que (COD) soit/est… » (« je trouve que ce film est magnifique »)."
+    - "Vérifier l'accord avec le COD (« ces films magnifiques »)."
+  redaction: "À l'oral : « « magnifique » qualifie le COD « ce film » ; il est introduit par « trouve » (verbe de jugement) : attribut du COD. »"
+exemples:
+  - enonce: "Identifier l'attribut du COD : « Je trouve ce film **magnifique**. »"
+    solution: "COD : « ce film ». Attribut du COD : « magnifique »."
+    commentaire: "Glose : « Je trouve que ce film est magnifique »."
+  - enonce: "Identifier l'attribut du COD : « Les élèves ont élu Maya **déléguée de classe**. »"
+    solution: "COD : « Maya ». Attribut du COD : « déléguée de classe »."
+    commentaire: "Verbe qui donne un titre : élire."
+  - enonce: "Identifier l'attribut du COD : « Ce bruit rend mon chat **nerveux**. »"
+    solution: "COD : « mon chat ». Attribut du COD : « nerveux »."
+    commentaire: "Le verbe « rendre » attribue un état au COD."
+  - enonce: "Analyser la phrase ambiguë : « Je crois cet homme aveugle. »"
+    solution: "Première lecture : « aveugle » est attribut du COD (« Je crois que cet homme est aveugle »). Seconde lecture : « aveugle » est épithète de « homme » (« Je crois cet homme, qui est aveugle »), c'est-à-dire que je fais confiance à cet homme."
+    commentaire: "La glose permet de lever l'ambiguïté."
+contreExemples:
+  - enonce: "(Analyse fausse) « Dans « Je trouve ce film magnifique », « magnifique » est attribut du sujet. »"
+    pourquoiFaux: "« magnifique » qualifie « ce film », qui est le COD, et non « je ». C'est un attribut du COD."
+  - enonce: "(Analyse fausse) « Dans « J'ai vu un film magnifique », « magnifique » est attribut du COD. »"
+    pourquoiFaux: "« magnifique » est ici épithète de « film » : il est collé au nom et supprimable. Il n'y a pas de verbe d'attribution comme « trouver » ou « rendre »."
+erreursFrequentes:
+  - erreur: "Confondre attribut du COD et épithète."
+    cause: "Dans les deux cas, un adjectif qualifie le nom."
+    commentAider: "Faire déplacer ou supprimer l'adjectif : l'épithète se supprime sans casser la phrase ; l'attribut du COD fait partie de la construction du verbe."
+  - erreur: "Rapporter l'attribut du COD au sujet."
+    cause: "L'élève connaît l'attribut du sujet et applique la même règle."
+    commentAider: "Faire poser « Qui est magnifique ? Moi ou le film ? » et faire accorder l'adjectif au pluriel avec le COD."
+expliquer:
+  - "Comparer avec l'attribut du sujet : « Ce film **est** magnifique » (verbe être, attribut du sujet) ; « Je **trouve** ce film magnifique » (verbe de jugement, attribut du COD). Dans les deux cas, « magnifique » dit comment est le film."
+  - "Faire réaliser la glose en « que… est » pour vérifier : si elle fonctionne, il y a attribut du COD."
+  - "Faire accorder en changeant le COD au pluriel et au féminin : « Je trouve ces robes magnifiques » : l'adjectif suit le COD, preuve du lien."
+questions:
+  - question: "Dans « On a nommé Paul directeur », quel est le COD et quel est l'attribut du COD ?"
+    reponseAttendue: "COD : « Paul ». Attribut du COD : « directeur »."
+  - question: "Dans « Elle juge cette idée excellente », quelle est la fonction de « excellente » ?"
+    reponseAttendue: "Attribut du COD « cette idée » ; il s'accorde au féminin."
+  - question: "Pourquoi écrit-on « Je trouve ces gâteaux délicieux » avec un -x ?"
+    reponseAttendue: "L'attribut du COD s'accorde avec le COD « ces gâteaux » (masculin pluriel)."
+  - question: "Cite trois verbes qui peuvent introduire un attribut du COD."
+    reponseAttendue: "Par exemple : trouver, juger, nommer, élire, rendre, croire, déclarer."
+vocabulaire:
+  - terme: "attribut du COD"
+    definition: "Mot ou groupe qui exprime une qualité, un titre ou un état attribué au COD par certains verbes."
+  - terme: "épithète"
+    definition: "Adjectif qui complète un nom sans verbe d'attribution, souvent supprimable."
+pourAllerPlusLoin: |
+  L'attribut du COD peut aussi être introduit par « comme » ou par une préposition (« Je le considère comme un ami »). Le raisonnement reste le même.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

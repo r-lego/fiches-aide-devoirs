@@ -1,0 +1,88 @@
+id: maths/triangles-particuliers-proprietes-5e
+titre: "Médiatrices, hauteurs et médianes dans les triangles isocèle, équilatéral et rectangle"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.espace-geometrie.proprietes-triangles-particuliers
+prerequis: [maths/mediatrices-cercle-circonscrit-5e, maths/hauteurs-triangle-5e, maths/medianes-triangle-5e]
+voirAussi: [maths/aire-triangle-5e, maths/automatismes-triangles-5e]
+dureeLecture: 6
+enBref: >
+  Dans un triangle quelconque, médiatrice, hauteur et médiane sont trois droites différentes. Dans un triangle isocèle,
+  celles qui concernent la base et le sommet principal sont confondues et forment un axe de symétrie ; dans un équilatéral,
+  cela vaut pour les trois côtés ; dans un triangle rectangle, deux hauteurs sont les côtés de l'angle droit.
+programme:
+  attendus:
+    - "Utiliser les propriétés des médiatrices, des hauteurs et des médianes (et le cercle circonscrit à 5e) dans le cas de triangles particuliers : isocèle, équilatéral, rectangle."
+    - "Dans un triangle isocèle, reconnaître que la médiatrice de la base, la hauteur et la médiane issues du sommet principal sont une même droite, axe de symétrie du triangle."
+    - "Dans un triangle équilatéral, reconnaître les trois axes de symétrie, qui sont à la fois médiatrices, hauteurs et médianes."
+    - "Dans un triangle rectangle, savoir que deux hauteurs sont les côtés de l'angle droit et se coupent au sommet de l'angle droit."
+  horsProgramme:
+    - "Le centre du cercle circonscrit à un triangle rectangle (milieu de l'hypoténuse) est un objectif de 4e."
+    - "La démonstration de ces propriétés n'est pas l'objet de la fiche : on les constate et on les utilise."
+comprendre: |
+  Dans un triangle quelconque, trois droites partent d'un sommet : la **médiatrice** d'un côté (perpendiculaire en son
+  milieu), la **hauteur** (perpendiculaire au côté opposé, issue du sommet) et la **médiane** (sommet et milieu du côté
+  opposé). Elles sont en général différentes.
+  **Triangle isocèle en A** (AB = AC) : il a un axe de symétrie, qui passe par A et par le milieu I de la base [BC]. Cette
+  droite (AI) est à la fois la **médiatrice** de [BC], la **hauteur** issue de A et la **médiane** issue de A. Donc (AI) est
+  perpendiculaire à (BC) et BI = IC.
+  **Triangle équilatéral** : il est isocèle de trois façons, donc il a **trois axes de symétrie**. Chaque hauteur est aussi
+  médiane et médiatrice. Les trois se coupent en un même point, qui est le centre du cercle circonscrit.
+  **Triangle rectangle en A** : les côtés [AB] et [AC] sont perpendiculaires. La hauteur issue de B est (AB) et celle issue
+  de C est (AC) : deux hauteurs sont des côtés, et les trois hauteurs se coupent en A. En général ce triangle n'a pas d'axe de
+  symétrie (sauf s'il est aussi isocèle).
+methode:
+  etapes:
+    - "Identifier la nature du triangle à partir du codage (côtés égaux, angle droit) et nommer le sommet principal d'un isocèle."
+    - "Repérer la droite demandée (médiatrice, hauteur ou médiane) et le côté concerné."
+    - "Isocèle ou équilatéral : chercher l'axe de symétrie qui passe par le sommet principal ; sur cet axe, médiatrice, hauteur et médiane de la base sont confondues."
+    - "Rectangle : utiliser que les deux côtés de l'angle droit sont des hauteurs."
+    - "Conclure en citant la propriété (« dans un triangle isocèle en A, la médiane issue de A est aussi la hauteur »), puis utiliser la conséquence (angle droit, milieu, axe)."
+  redaction: "« ABC est isocèle en A et I est le milieu de [BC]. La médiane (AI) est aussi la hauteur issue de A, donc (AI) est perpendiculaire à (BC). »"
+exemples:
+  - enonce: "ABC est isocèle en A et I est le milieu de [BC], avec BC = 8 cm. Que peut-on dire de (AI) ? Que valent BI et l'angle $\\widehat{AIB}$ ?"
+    solution: "(AI) est la médiane issue de A, donc aussi la hauteur et la médiatrice de [BC], et un axe de symétrie du triangle. $BI = 8 \\div 2 = 4$ cm et $\\widehat{AIB} = 90°$."
+  - enonce: "ABC est équilatéral de côté 6 cm. Combien a-t-il d'axes de symétrie ? On mesure la hauteur issue de A : environ 5,2 cm. Quelle est son aire ?"
+    solution: "Trois axes de symétrie, un par sommet. Aire : $\\frac{6 \\times 5{,}2}{2} = 15{,}6$ cm² environ."
+    commentaire: "La hauteur mesurée est une valeur approchée, donc l'aire aussi."
+  - enonce: "ABC est rectangle en A, avec AB = 3 cm et AC = 4 cm. Quelles sont les hauteurs issues de B et de C ? Où se coupent les trois hauteurs ? Que dire des aires des deux triangles formés par la médiane issue de A ?"
+    solution: "La hauteur issue de B est (AB) et celle issue de C est (AC) ; les trois hauteurs se coupent en A. Aire de ABC : $\\frac{3 \\times 4}{2} = 6$ cm². La médiane issue de A le partage en deux triangles d'aire $3$ cm² chacun."
+contreExemples:
+  - enonce: "« Dans tout triangle, la hauteur issue de A est aussi la médiane et la médiatrice de [BC]. » (faux)"
+    pourquoiFaux: "C'est vrai pour un triangle isocèle en A, mais pas en général. Dans un triangle quelconque, ces trois droites sont différentes."
+  - enonce: "« Un triangle isocèle a trois axes de symétrie. » (faux)"
+    pourquoiFaux: "Un triangle isocèle (non équilatéral) n'a qu'un seul axe de symétrie, celui qui passe par le sommet principal. Seul le triangle équilatéral en a trois."
+erreursFrequentes:
+  - erreur: "Dans un triangle isocèle en A, croire que la hauteur issue de B est aussi une médiane et un axe de symétrie."
+    cause: "L'élève étend la propriété du sommet principal aux deux autres sommets."
+    commentAider: "Faire plier le triangle : seul le pli passant par A superpose les deux moitiés. Vérifier au compas si la hauteur issue de B passe par le milieu de [AC]."
+  - erreur: "Dans un triangle rectangle, chercher la hauteur issue du sommet de l'angle droit à l'intérieur du triangle et oublier que les côtés de l'angle droit sont déjà des hauteurs."
+    cause: "L'élève pense qu'une hauteur est toujours un segment à l'intérieur du triangle, jamais un côté."
+    commentAider: "Demander : « Quelle droite passe par B et est perpendiculaire à (AC) ? » Faire constater que c'est (AB)."
+expliquer:
+  - "Découper un triangle isocèle dans du papier et le plier en deux pour superposer les moitiés : le pli passe par le sommet principal et le milieu de la base. On y vérifie, avec une équerre, qu'il est perpendiculaire à la base."
+  - "Découper un triangle équilatéral : on peut le plier de trois façons différentes, chaque pli donnant un axe de symétrie. Comparer avec un triangle quelconque, qu'on ne peut plier de façon à superposer les deux moitiés."
+  - "Poser une équerre dans le coin d'un cadre de photo rectangulaire : les deux côtés de l'angle droit sont perpendiculaires, donc chacun est la hauteur correspondant à l'autre."
+questions:
+  - question: "ABC est isocèle en A et I est le milieu de [BC]. Quelles droites sont confondues avec (AI) ?"
+    reponseAttendue: "La médiatrice de [BC], la hauteur issue de A et la médiane issue de A."
+  - question: "Combien un triangle équilatéral a-t-il d'axes de symétrie ?"
+    reponseAttendue: "Trois : chacun passe par un sommet et le milieu du côté opposé."
+  - question: "ABC est rectangle en B. Quelles sont les hauteurs issues de A et de C ? Où se coupent les hauteurs ?"
+    reponseAttendue: "La hauteur issue de A est (AB), celle issue de C est (BC) ; les hauteurs se coupent en B, le sommet de l'angle droit."
+  - question: "Un triangle est isocèle en A et non équilatéral : combien a-t-il d'axes de symétrie ?"
+    reponseAttendue: "Un seul, celui qui passe par A et par le milieu de [BC]."
+vocabulaire:
+  - terme: "axe de symétrie"
+    definition: "Droite le long de laquelle on peut plier la figure pour que les deux moitiés se superposent."
+  - terme: "droites confondues"
+    definition: "Droites qui sont exactement la même."
+  - terme: "sommet principal"
+    definition: "Dans un triangle isocèle, sommet commun aux deux côtés égaux."
+pourAllerPlusLoin: |
+  Dans un triangle rectangle, le centre du cercle circonscrit semble être le milieu du côté opposé à l'angle droit (l'hypoténuse). On peut le constater en construisant le cercle ; la démonstration est un objectif de 4e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

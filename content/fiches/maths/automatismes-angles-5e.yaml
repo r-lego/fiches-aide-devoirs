@@ -76,5 +76,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les attendus des 4 automatismes « Angles » (extrait 5e) sont couverts dans attendus, comprendre, exemples et questions ; exemples et calculs recalculés, corrects."
+      - "Mineur : l'item des angles de l'équerre n'apparaît en question que pour l'équerre isocèle ; on peut ajouter plus tard une question sur l'équerre 30°-60°-90°."
   majLe: 2026-11-28

@@ -1,0 +1,76 @@
+id: francais/paroles-rapportees-4e
+titre: "Rapporter des paroles : discours direct, indirect et indirect libre"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.paroles-rapportees
+prerequis: [francais/discours-direct-indirect-5e]
+voirAussi: [francais/ponctuation-4e]
+dureeLecture: 5
+enBref: >
+  Pour rapporter des paroles, on peut les citer telles quelles (discours direct, avec guillemets), les intégrer à sa phrase
+  (discours indirect, avec « que », « si »… et des changements) ou les fondre dans le récit sans les annoncer (discours indirect libre).
+programme:
+  attendus:
+    - "Insérer dans un texte des paroles rapportées au discours direct et au discours indirect."
+    - "Passer du discours direct au discours indirect, et inversement, en respectant les changements de personne, de temps et d'indicateurs."
+    - "Reconnaître le discours indirect libre et savoir en tirer un effet dans un récit."
+  horsProgramme: []
+comprendre: |
+  **Discours direct** : on cite les paroles exactement. Elles sont encadrées de guillemets (ou précédées d'un tiret dans un
+  dialogue) et annoncées par un verbe introducteur et deux-points : Léa a dit : « Je viendrai demain. »
+  **Discours indirect** : les paroles sont intégrées dans la phrase du narrateur par une proposition subordonnée (introduite
+  par « que », « si », un mot interrogatif). Plus de guillemets ni de point d'interrogation, et il faut adapter : la personne
+  (« je » devient « elle »), le temps du verbe (concordance) et les indicateurs de temps (« demain » devient « le lendemain ») :
+  Léa a dit qu'elle viendrait le lendemain.
+  **Discours indirect libre** : les paroles ou pensées sont insérées dans le récit sans verbe introducteur ni guillemets ; on
+  garde parfois l'exclamation ou l'interrogation : Elle regarda la pluie tomber. Pourquoi sortir par un temps pareil ? Elle
+  resterait chez elle. Seul le contexte (et le temps du récit) signale qu'il s'agit de pensées.
+methode:
+  etapes:
+    - "Repérer le verbe introducteur (dire, demander, répondre…) et les paroles."
+    - "Direct vers indirect : supprimer guillemets et deux-points, ajouter « que » (ou « si », un mot interrogatif)."
+    - "Adapter les personnes, le temps des verbes et les indicateurs de temps et de lieu."
+    - "Indirect vers direct : faire l'opération inverse et ajouter ponctuation, guillemets ou tirets."
+exemples:
+  - enonce: "Passer au discours indirect : Léa a dit : « Je viendrai demain. »"
+    solution: "Léa a dit qu'elle viendrait le lendemain."
+    commentaire: "« Je » devient « elle », le futur devient conditionnel (concordance), « demain » devient « le lendemain »."
+  - enonce: "Passer au discours indirect : Il me demanda : « As-tu faim ? »"
+    solution: "Il me demanda si j'avais faim."
+    commentaire: "Une question devient une subordonnée introduite par « si » : plus d'inversion du sujet ni de point d'interrogation."
+  - enonce: "Passer au discours direct : Paul demanda où était sa veste."
+    solution: "Paul demanda : « Où est ma veste ? »"
+    commentaire: "On rétablit le deux-points, les guillemets et le point d'interrogation, et on adapte le temps et le possessif."
+  - enonce: "Repérer le discours indirect libre : Elle regarda la pluie tomber. Pourquoi sortir par un temps pareil ? Elle resterait chez elle."
+    solution: "« Pourquoi sortir par un temps pareil ? Elle resterait chez elle. » rapporte les pensées du personnage sans verbe introducteur ni guillemets."
+contreExemples:
+  - enonce: "Il a demandé où vas-tu. (phrase fausse)"
+    pourquoiFaux: "Au discours indirect, la question devient une subordonnée : « Il a demandé où j'allais. » Le sujet n'est plus inversé et le verbe s'accorde avec la nouvelle personne."
+  - enonce: "Elle a dit qu'« elle viendrait demain ». (phrase maladroite : mélange des deux discours)"
+    pourquoiFaux: "Les guillemets sont réservés aux paroles citées exactement. Soit : Elle a dit : « Je viendrai demain. » ; soit : Elle a dit qu'elle viendrait le lendemain."
+erreursFrequentes:
+  - erreur: "Passer au discours indirect en changeant seulement « que » mais en gardant « je », « demain » et le futur."
+    cause: "L'élève ne voit pas que le point de vue change : celui qui rapporte n'est plus celui qui parle."
+    commentAider: "Faire jouer la scène : « Qui parle maintenant ? De qui parle-t-on ? À quel moment ? » puis adapter chaque mot."
+expliquer:
+  - "Faire un jeu de téléphone : un enfant dit une phrase ; un autre la rapporte à un troisième. On entend naturellement les changements de « je » en « il » et de « demain » en « le lendemain »."
+  - "Montrer le discours direct comme un enregistrement fidèle et l'indirect comme un résumé : le narrateur reformule avec ses mots."
+  - "Pour le discours indirect libre, demander : « Qui pense cela ? » Le lecteur entend la voix du personnage dans la phrase du narrateur."
+questions:
+  - question: "Quels signes repèrent le discours direct ?"
+    reponseAttendue: "Les guillemets (ou un tiret dans un dialogue), le deux-points après le verbe introducteur et la ponctuation expressive."
+  - question: "Que devient « demain » dans les paroles rapportées au passé ?"
+    reponseAttendue: "« Le lendemain » (de même, « hier » devient « la veille »)."
+  - question: "À quoi reconnaît-on le discours indirect libre ?"
+    reponseAttendue: "Il n'y a ni verbe introducteur ni guillemets : les pensées ou paroles sont fondues dans le récit."
+vocabulaire:
+  - terme: "verbe introducteur"
+    definition: "Verbe qui annonce les paroles rapportées (dire, demander, répondre, s'écrier…)."
+  - terme: "concordance des temps"
+    definition: "Adaptation du temps du verbe rapporté au temps du verbe introducteur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

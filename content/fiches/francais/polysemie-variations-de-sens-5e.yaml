@@ -84,5 +84,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement « variations de sens » couvert (polysémie, sens propre / figuré, emploi des mots) ; homonymie correctement renvoyée en horsProgramme et pourAllerPlusLoin."
+      - "Exemples et contre-exemples vérifiés ; aucune correction faite."
   majLe: 2026-11-28

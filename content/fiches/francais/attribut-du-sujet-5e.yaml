@@ -92,5 +92,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (attribut-du-sujet-caracteristiques, chaines-d-accord-attribut-du-sujet) sont couverts : verbes attributifs, emploi occasionnel, caractéristiques, accord."
+      - "Mineur : programme.attendus mentionne l'attribut pronom ; comprendre et exemples ne l'illustrent pas (adjectif et nom seulement)."
+      - "Exemples accordés vérifiés (devenue, tombées, contents, fatigués) ; orthographe rectifiée (paraitre) signalée dans le vocabulaire."
   majLe: 2026-11-28

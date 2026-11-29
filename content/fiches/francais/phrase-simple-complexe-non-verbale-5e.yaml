@@ -14,7 +14,7 @@ programme:
   attendus:
     - "Repérer les verbes conjugués d'une phrase et en déduire s'il s'agit d'une phrase simple, complexe ou non verbale."
     - "Expliquer la différence : une proposition = un verbe conjugué ; une phrase simple en contient une, une phrase complexe plusieurs."
-    - "Savoir qu'un infinitif ou un participe ne compte pas comme verbe conjugué."
+    - "Savoir qu'un infinitif ou un participe employé seul (hors temps composé) ne compte pas comme verbe conjugué."
     - "Reconnaitre les emplois courants de la phrase non verbale (titres, panneaux, exclamations, réponses brèves)."
   horsProgramme:
     - "Le classement détaillé des propositions subordonnées (relative, conjonctive, etc.) : à ne pas exiger sur cette fiche."
@@ -34,7 +34,7 @@ comprendre: |
 methode:
   etapes:
     - "Chercher les verbes : mots qui changent quand on change le temps (« hier ») ou la personne (« nous »)."
-    - "Écarter les infinitifs et les participes : ce ne sont pas des verbes conjugués."
+    - "Écarter les infinitifs et les participes employés seuls : ce ne sont pas des verbes conjugués (dans un temps composé comme « a mangé », le participe fait partie du verbe conjugué)."
     - "Compter les verbes conjugués : aucun = phrase non verbale ; un = phrase simple ; deux ou plus = phrase complexe."
     - "Pour une phrase complexe, entourer chaque verbe conjugué : chacun est le centre d'une proposition."
   redaction: "Sur la copie : « Cette phrase comporte deux verbes conjugués, « dort » et « joue » : c'est une phrase complexe. »"
@@ -90,5 +90,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (attendus et methode.etapes) : « un participe ne compte pas comme verbe conjugué » précisé en « employé seul (hors temps composé) », car dans « a mangé » le participe fait partie de la forme verbale conjuguée (cohérent avec la question sur « avons mangé… sommes sortis »)."
+      - "Exemples, contre-exemples et questions vérifiés ; items voisins respectés (subordonnées renvoyées à la fiche suivante)."
   majLe: 2026-11-28

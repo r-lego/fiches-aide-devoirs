@@ -72,5 +72,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés : corrects. Mineur : la piste « balance » (retirer des deux côtés) est cohérente avec le programme (balances citées) mais proche de l'horsProgramme « opérer sur les deux membres » ; à garder au niveau intuitif. Aucune correction."
   majLe: 2026-11-28

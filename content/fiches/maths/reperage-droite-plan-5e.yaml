@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois items rattachés (automatismes décimaux, droite graduée, repère orthogonal) sont couverts dans attendus, exemples et questions ; exemples recalculés (0,2 ; 0,6 ; 0,25 ; 0,75) justes."
+      - "horsProgramme sur les coordonnées négatives : formulation prudente (l'item ne les précise pas) ; à confirmer avec la progression de la classe, car les relatifs sont étudiés en 5e."
+      - "Prérequis et voirAussi : fiches pas encore écrites (avertissements seulement)."
   majLe: 2026-11-28

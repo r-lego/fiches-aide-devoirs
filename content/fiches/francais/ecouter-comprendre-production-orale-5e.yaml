@@ -1,0 +1,92 @@
+id: francais/ecouter-comprendre-production-orale-5e
+titre: "Écouter, comprendre et interpréter une production orale"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.oral.ecouter-comprendre-interpreter
+prerequis: []
+voirAussi: [francais/prendre-la-parole-5e, francais/ecrire-pour-apprendre-memoriser-5e]
+dureeLecture: 4
+enBref: >
+  Écouter est une compétence qui s'entraine : on se concentre, on retient les principaux éléments
+  (qui parle, de quoi, les idées essentielles) et on comprend ce que cherche celui qui parle (informer,
+  convaincre, divertir). Quelques notes brèves aident à mémoriser.
+programme:
+  attendus:
+    - "Écouter une production orale (exposé, lecture, émission, discours) et en mémoriser les principaux éléments."
+    - "Comprendre les visées d'une production orale spécifique : informer, convaincre, divertir, émouvoir."
+  horsProgramme:
+    - "Une analyse fine du discours ou des procédés de rhétorique : on repère l'intention générale."
+    - "Retenir tous les détails : on cherche l'essentiel."
+comprendre: |
+  Écouter n'est pas simplement entendre. À l'oral, on ne peut pas « revenir en arrière » comme dans un livre : il faut
+  rester attentif, trier et retenir. Pour y arriver, on se prépare : savoir de quoi va parler le message (titre, sujet
+  annoncé), se donner une question à laquelle répondre (par exemple : qui ? quoi ? pourquoi ?).
+  Pendant l'écoute, on note quelques **mots-clés**, sans chercher à tout écrire. Après, on reformule : « il a dit que… »,
+  puis on compare avec un camarade ou une réécoute.
+  Une production orale a toujours une **visée** : **informer** (un exposé, un reportage), **convaincre** (une publicité, un
+  discours), **divertir** (une histoire, un sketch), **émouvoir** (un récit personnel). Pour repérer la visée, on écoute le
+  ton, les mots employés (des faits, des chiffres, ou des adjectifs forts), la manière de s'adresser aux auditeurs
+  (« vous », questions). Une même production a parfois plusieurs visées, par exemple une publicité qui informe et
+  convainc. L'adulte peut faire écouter un court extrait de radio ou de podcast, puis demander d'en dire l'essentiel et le but.
+methode:
+  etapes:
+    - "Avant : lire le titre ou le sujet, se donner une question (qui ? de quoi ? pourquoi ?)."
+    - "Pendant : écouter sans interrompre, noter des mots-clés (nombres, noms, mots importants)."
+    - "Après : reformuler l'essentiel en deux ou trois phrases à voix haute ou par écrit."
+    - "Se demander quelle est la visée du message et quels éléments le montrent (ton, mots, adresse)."
+    - "Réécouter si possible pour vérifier ses notes."
+  redaction: "Fiche d'écoute : sujet ; trois idées principales ; deux mots-clés ; la visée (informer, convaincre, divertir) et un indice."
+exemples:
+  - enonce: "Un extrait d'émission dit : « Le tri des déchets permet de recycler le verre, le papier et le plastique. Chaque Français produit en moyenne plus de cinq cents kilos de déchets par an. » Que retenir ?"
+    solution: "Idée principale : le tri permet de recycler (verre, papier, plastique). Chiffre repère : plus de cinq cents kilos de déchets par personne et par an."
+    commentaire: "Quelques mots-clés suffisent : tri, recycler, trois matières, chiffre."
+  - enonce: "Repérer la visée d'une publicité : « Offrez-vous le meilleur : ce sac est solide, léger et le moins cher du marché ! »"
+    solution: "Visée : convaincre (acheter). Indices : « Offrez-vous », mots valorisants (« le meilleur », « le moins cher »), le « vous » qui s'adresse au public."
+    commentaire: "La publicité informe un peu, mais cherche surtout à convaincre."
+  - enonce: "Quelle est la visée principale d'un conteur qui raconte une histoire de dragon à des enfants ?"
+    solution: "Divertir (et parfois émouvoir). Indices : le ton, les effets de voix, les mots imaginaires."
+    commentaire: "Un conte peut aussi instruire, mais ce qui domine est le plaisir d'écouter."
+contreExemples:
+  - enonce: "« Pour bien écouter, il faut tout noter. »"
+    pourquoiFaux: "On ne peut ni tout écrire ni écouter en même temps. On note des mots-clés et on reformule ensuite l'essentiel."
+  - enonce: "« Un message qui donne des chiffres cherche toujours à informer. »"
+    pourquoiFaux: "Des chiffres peuvent aussi servir à convaincre (une publicité qui annonce « 90 % de satisfaits »). Il faut regarder l'ensemble du message, pas un seul indice."
+erreursFrequentes:
+  - erreur: "Retenir un détail amusant et oublier l'idée principale."
+    cause: "L'élève se laisse attirer par l'anecdote."
+    commentAider: "Demander : « Si tu devais expliquer le message à quelqu'un en une phrase, que dirais-tu ? »"
+  - erreur: "Confondre ce que dit le message et ce qu'on en pense."
+    cause: "L'élève mélange compréhension et avis."
+    commentAider: "Faire deux temps : d'abord « Qu'est-ce qui a été dit ? », puis « Qu'en penses-tu ? »"
+expliquer:
+  - "Comparer l'écoute à la pêche : on lance sa question comme un filet, on garde les poissons utiles (les informations) et on laisse les autres."
+  - "Faire écouter deux fois le même extrait : la première pour comprendre le sens général, la seconde pour noter les informations précises."
+  - "Faire écouter une publicité et une présentation scientifique : l'élève dit lequel veut informer et lequel veut convaincre, et à quel indice il le voit."
+questions:
+  - question: "De quoi parle ce message ? Quelle est l'idée principale ?"
+    reponseAttendue: "Le sujet et l'essentiel en une ou deux phrases."
+  - question: "Quels mots-clés as-tu notés ?"
+    reponseAttendue: "Deux ou trois mots importants (noms, nombres, mots répétés)."
+  - question: "Quelle est la visée de ce message : informer, convaincre, divertir ?"
+    reponseAttendue: "Une réponse justifiée par un indice (ton, mots employés, adresse au public)."
+  - question: "Que fais-tu pour retenir ce que tu entends ?"
+    reponseAttendue: "Se poser une question avant, noter des mots-clés, reformuler après, réécouter."
+vocabulaire:
+  - terme: "visée"
+    definition: "But d'une production orale : informer, convaincre, divertir, émouvoir."
+  - terme: "mot-clé"
+    definition: "Mot important qui permet de retrouver une idée."
+  - terme: "reformuler"
+    definition: "Redire avec ses propres mots ce qu'on a compris."
+pourAllerPlusLoin: |
+  Pour s'entrainer, on peut écouter des podcasts jeunesse ou des reportages courts. Ce n'est pas demandé en 5e, mais
+  cela habitue l'oreille.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les 2 sous-items (mémoriser les principaux éléments, comprendre les visées) sont couverts dans le coeur. Exemples et contre-exemples relus ; aucune correction factuelle."
+      - "Mineur : la liste des visées (informer, convaincre, divertir, émouvoir) est donnée comme exemples ; elle n'est pas dans le programme officiel."
+  majLe: 2026-11-28

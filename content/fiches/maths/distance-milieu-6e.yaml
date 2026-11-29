@@ -80,5 +80,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement distances couvert (définition de la distance, du milieu) avec exemples, questions et erreurs plausibles. Calculs recalculés : exacts."
+      - "Contre-exemples réellement faux (équidistant hors segment ; AM = 3, MB = 5)."
   majLe: 2026-11-28

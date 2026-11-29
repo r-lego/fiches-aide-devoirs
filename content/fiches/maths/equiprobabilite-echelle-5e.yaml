@@ -30,7 +30,9 @@ comprendre: |
   Dans une urne, ce sont les **boules** qui sont équiprobables, pas les couleurs : avec 1 boule rouge et 3 boules
   bleues, « rouge » a pour probabilité $\frac{1}{4}$, « bleue » $\frac{3}{4}$.
   Sur l'échelle de 0 à 1, on place les évènements du plus improbable au plus probable. Gagner au loto est très proche de
-  0 mais n'est pas impossible ; obtenir dix fois de suite un 1 avec un dé l'est encore plus. « Une chance sur quatre »
+  0 mais n'est pas impossible ; à l'inverse, **ne pas** obtenir la bonne combinaison au loto est très proche de 1 sans
+  être certain (il reste une toute petite chance de gagner). Obtenir dix fois de suite un 1 avec un dé est encore plus
+  proche de 0. « Une chance sur quatre »
   se traduit par $\frac{1}{4} = 0{,}25 = 25\,\%$.
 methode:
   etapes:
@@ -42,13 +44,13 @@ methode:
 exemples:
   - enonce: "On lance un dé équilibré à six faces. Donner la probabilité d'obtenir un 5, puis celle d'obtenir un nombre pair."
     solution: "Obtenir un 5 : $\\frac{1}{6}$ (environ 0,17, soit 17 %). Obtenir un nombre pair : $\\frac{3}{6} = \\frac{1}{2} = 0{,}5 = 50\\,\\%$."
-    commentaire: "Les cinq premiers évènements des automatismes : certain (probabilité 1), impossible (0), pile (une chance sur deux), valeur donnée d'un dé, couleur dans une urne. Donner la forme fractionnaire reste la plus précise pour $\\frac{1}{6}$."
+    commentaire: "La fraction $\\frac{1}{6}$ est plus précise que la valeur approchée 0,17."
   - enonce: "Une urne contient 5 boules rouges, 3 bleues et 2 vertes, indiscernables au toucher. On tire une boule au hasard. Donner la probabilité de tirer une boule bleue sous trois formes."
     solution: "Il y a 10 boules, dont 3 bleues : $\\frac{3}{10} = 0{,}3 = 30\\,\\%$."
     commentaire: "On compte les boules, pas les couleurs."
-  - enonce: "Placer sur une échelle de 0 à 1 les évènements : A « obtenir pile avec une pièce équilibrée » ; B « obtenir un nombre inférieur à 7 avec un dé » ; C « obtenir 7 avec un dé » ; D « gagner au loto »."
-    solution: "C est à 0 (impossible). D est très proche de 0, sans être égal à 0. A est au milieu, à 0,5. B est à 1 (certain)."
-    commentaire: "« Très improbable » ne veut pas dire « impossible » : D reste à placer juste après 0."
+  - enonce: "Placer sur une échelle de 0 à 1 les évènements : A « obtenir pile avec une pièce équilibrée » ; B « obtenir un nombre inférieur à 7 avec un dé » ; C « obtenir 7 avec un dé » ; D « gagner au loto » ; E « ne pas obtenir la bonne combinaison au loto »."
+    solution: "C est à 0 (impossible). D est très proche de 0, sans être égal à 0. A est au milieu, à 0,5. B est à 1 (certain). E est très proche de 1, sans être égal à 1."
+    commentaire: "« Très improbable » ne veut pas dire « impossible » : D reste à placer juste après 0, et E juste avant 1 (E est le contraire de D : si l'un est proche de 0, l'autre est proche de 1)."
   - enonce: "Traduire « une chance sur quatre » en probabilité, puis donner une expérience qui correspond."
     solution: "$\\frac{1}{4} = 0{,}25 = 25\\,\\%$. Par exemple, tirer un cœur dans un jeu de 4 cartes de couleurs différentes (un cœur, un trèfle, un carreau, un pique)."
     commentaire: "Une urne avec 1 boule rouge et 3 boules bleues convient aussi, pour tirer la rouge."
@@ -77,8 +79,8 @@ questions:
     reponseAttendue: "0 pour l'impossible, 1 (100 %) pour le certain."
   - question: "Obtenir dix fois de suite un 1 avec un dé est-il impossible ?"
     reponseAttendue: "Non : c'est possible, mais sa probabilité est très proche de 0."
-  - question: "Que signifie « une chance sur dix » en probabilité et en pourcentage ?"
-    reponseAttendue: "$\\frac{1}{10} = 0{,}1 = 10\\,\\%$."
+  - question: "Ne pas obtenir la bonne combinaison au loto : où placer cet évènement sur l'échelle de 0 à 1 ?"
+    reponseAttendue: "Très proche de 1, mais pas égal à 1, car on peut gagner."
 vocabulaire:
   - terme: "probabilité"
     definition: "Un nombre entre 0 et 1 qui mesure la chance qu'un évènement se réalise."
@@ -88,13 +90,7 @@ vocabulaire:
     definition: "Une issue qui réalise l'évènement qui nous intéresse."
 pourAllerPlusLoin: null
 meta:
-  statut: a-revoir
+  statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture:
-    verdict: a-revoir
-    remarques:
-      - "Rattachement probabilites-automatismes, champ exemples (exemple 3) et comprendre : l'evenement officiel est « ne pas obtenir la bonne combinaison au loto » (probabilite tres proche de 1, sans etre egale a 1). La fiche ne traite que « gagner au loto » (tres proche de 0) dans comprendre, l'exemple 3 et le coeur ; l'evenement officiel n'apparait que dans attendus. Traiter l'evenement tel qu'enonce dans l'extrait (placer pres de 1) ou retirer le rattachement."
-      - "Correction factuelle faite (erreursFrequentes, erreur 2, cause) : « la partie est toujours plus petite que le tout » remplace par « la partie n'est jamais plus grande que le tout » (une probabilite peut valoir 1)."
-      - "Le reste est juste : 1/6 ; 3/6 ; 3/10 ; 2/10 ; 1/4 ; 1/10 ; echelle 0/0,5/1 ; equiprobabilite des boules et non des couleurs. 10 lancers de 1 : situer pres de 0 couvert dans comprendre et questions, mais pas en exemple."
-      - "Mineur : le commentaire de l'exemple 1 (« Les cinq premiers evenements des automatismes... ») est peu clair pour un adulte non specialiste."
+  relecture: null
   majLe: 2026-11-28

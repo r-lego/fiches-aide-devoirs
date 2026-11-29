@@ -1,0 +1,96 @@
+id: maths/conjecturer-prouver-refuter-5e
+titre: "Conjecturer, prouver par le calcul littéral ou réfuter par un contre-exemple"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.conjectures-algorithme-tableur
+  - college-c4-2026.maths.5e.nombres-calcul.demontrer-calcul-litteral
+  - college-c4-2026.maths.5e.nombres-calcul.contre-exemple
+prerequis: [maths/reduire-expression-5e, maths/distributivite-5e]
+voirAussi: [maths/substitution-egalite-5e, maths/rediger-une-demonstration]
+dureeLecture: 5
+enBref: >
+  Quelques essais permettent de faire une conjecture (une idée qui semble vraie), à l'aide d'un tableur ou
+  d'un algorithme. Elle n'est pas prouvée pour autant. Pour la réfuter, un seul contre-exemple suffit.
+  Pour la prouver pour tous les nombres, on utilise le calcul littéral.
+programme:
+  attendus:
+    - "Formuler une conjecture en s'appuyant sur des essais, avec un tableur ou un algorithme."
+    - "Démontrer une propriété générale en calculant avec une lettre (par exemple sur un programme de calcul)."
+    - "Utiliser un contre-exemple pour montrer qu'une affirmation est fausse."
+  horsProgramme:
+    - "Les démonstrations qui demandent des identités remarquables ou des fractions littérales : elles viennent plus tard."
+    - "Le vocabulaire logique du lycée (implication, réciproque formelle) : on rédige en phrases."
+comprendre: |
+  Face à une affirmation, trois attitudes. **Conjecturer** : on essaie plusieurs nombres, à la main, avec un tableur
+  (une colonne par étape du calcul) ou avec un algorithme, et on remarque une régularité. Cette régularité est une
+  conjecture : elle semble vraie, mais des essais ne la prouvent pas, car on ne peut pas tester tous les nombres.
+  **Réfuter** : si l'affirmation est fausse, **un seul** exemple qui ne marche pas suffit. On l'appelle un contre-exemple.
+  Exemple : « tout multiple de 3 est un multiple de 9 » est fausse, car 12 est un multiple de 3 sans être un multiple de 9.
+  **Prouver** : si on veut montrer qu'une propriété est vraie pour tous les nombres, on désigne le nombre de départ par une
+  lettre et on calcule. Programme de calcul : choisir $n$, ajouter 3, multiplier par 2, soustraire 6. On obtient
+  $2(n + 3) - 6 = 2n + 6 - 6 = 2n$ : le résultat est toujours le double du nombre choisi.
+  Le calcul littéral remplace une infinité d'essais.
+methode:
+  etapes:
+    - "Essayer plusieurs nombres (en les rangeant dans un tableau ou un tableur) et noter ce qui semble toujours se produire : c'est la conjecture."
+    - "Se demander si l'affirmation est vraie ou fausse : chercher un contre-exemple, en essayant des nombres « particuliers » (0, 1, un décimal inférieur à 1)."
+    - "S'il y a un contre-exemple, l'écrire (valeurs, calcul, conclusion) : l'affirmation est fausse."
+    - "Sinon, désigner le nombre de départ par une lettre, écrire l'expression de chaque étape, la développer ou la réduire, et conclure que la propriété est vraie pour tout nombre."
+  redaction: "Sur la copie : « Soit $n$ le nombre choisi. $2(n + 3) - 6 = 2n + 6 - 6 = 2n$. Le résultat est donc toujours le double du nombre choisi. »"
+exemples:
+  - enonce: "Programme : choisir un nombre, ajouter 3, multiplier par 2, soustraire 6. Avec 5 on trouve 10, avec 7 on trouve 14. Quelle conjecture ? Comment la prouver ?"
+    solution: "Conjecture : le résultat est le double du nombre choisi. Preuve : avec $n$ le nombre choisi, $2(n + 3) - 6 = 2n + 6 - 6 = 2n$."
+    commentaire: "Le tableur peut calculer chaque étape pour de nombreux nombres, mais seule la preuve garantit le résultat pour tous."
+  - enonce: "Montrer que la somme de trois entiers consécutifs est un multiple de 3."
+    solution: "Soit $n$ le plus petit. La somme est $n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)$. C'est un multiple de 3."
+    commentaire: "Exemple : $4 + 5 + 6 = 15 = 3 \\times 5$."
+  - enonce: "Montrer que l'affirmation « tout multiple de 3 est un multiple de 9 » est fausse."
+    solution: "Contre-exemple : $12 = 3 \\times 4$ est un multiple de 3, mais $12 \\div 9$ ne donne pas un entier. L'affirmation est fausse."
+    commentaire: "Un seul contre-exemple suffit."
+  - enonce: "L'affirmation « le carré d'un nombre est toujours plus grand que ce nombre » est-elle vraie ?"
+    solution: "Non : pour 0,5, le carré est $0{,}5 \\times 0{,}5 = 0{,}25$, qui est plus petit que 0,5. C'est un contre-exemple."
+    commentaire: "Les nombres décimaux inférieurs à 1 sont souvent des contre-exemples."
+contreExemples:
+  - enonce: "« Le produit de deux nombres est plus grand que chacun d'eux : c'est vrai pour $2 \\times 3$, $4 \\times 5$ et $6 \\times 7$, donc c'est démontré. »"
+    pourquoiFaux: "Trois essais ne prouvent rien. L'affirmation est fausse : $3 \\times 0{,}5 = 1{,}5$ est plus petit que 3."
+  - enonce: "« J'ai trouvé un exemple qui marche, donc l'affirmation est démontrée. »"
+    pourquoiFaux: "Un exemple qui marche ne prouve pas que l'affirmation est toujours vraie. Seuls un contre-exemple (pour réfuter) ou un calcul avec une lettre (pour prouver) valent démonstration."
+erreursFrequentes:
+  - erreur: "Prendre quelques essais pour une démonstration."
+    cause: "Plusieurs exemples semblent convaincants, et l'élève ne voit pas qu'il en reste une infinité à tester."
+    commentAider: "Chercher ensemble un cas qui casse l'affirmation (0, 1, un nombre décimal) : on voit l'intérêt de la preuve."
+  - erreur: "Chercher plusieurs contre-exemples, ou en chercher un pour prouver qu'une affirmation est vraie."
+    cause: "L'élève confond les rôles : un contre-exemple sert à montrer qu'une affirmation est fausse, jamais qu'elle est vraie."
+    commentAider: "Résumer : « fausse : un contre-exemple suffit ; vraie : il faut un calcul général »."
+expliquer:
+  - "Utiliser une comparaison : pour montrer que « tous les cygnes sont blancs » est faux, il suffit de montrer un cygne noir ; pour montrer que c'est vrai, il faudrait les voir tous. Le calcul avec une lettre « voit tous les cygnes à la fois »."
+  - "Faire remplir un tableau (à la main ou avec un tableur) : colonne 1, le nombre choisi ; colonne 2, après +3 ; colonne 3, après ×2 ; colonne 4, après −6. L'élève voit la régularité avant de la prouver."
+  - "Pour la preuve, faire écrire d'abord en mots, étape par étape, puis traduire chaque étape avec la lettre."
+questions:
+  - question: "Trouver un contre-exemple à « tout nombre pair est un multiple de 4 »."
+    reponseAttendue: "6 est pair mais n'est pas un multiple de 4 (ou 10, 14…)."
+  - question: "Combien de contre-exemples faut-il pour montrer qu'une affirmation est fausse ?"
+    reponseAttendue: "Un seul."
+  - question: "Montrer que $3(n + 2) - 3n$ vaut toujours 6."
+    reponseAttendue: "$3(n + 2) - 3n = 3n + 6 - 3n = 6$."
+  - question: "Après quelques essais au tableur, on remarque une régularité. Est-elle prouvée ?"
+    reponseAttendue: "Non : c'est une conjecture. Il faut un contre-exemple (si elle est fausse) ou une preuve avec une lettre (si elle est vraie)."
+vocabulaire:
+  - terme: "conjecture"
+    definition: "Affirmation qui semble vraie après quelques essais, mais qui n'est pas encore démontrée."
+  - terme: "contre-exemple"
+    definition: "Exemple qui montre qu'une affirmation est fausse."
+  - terme: "démontrer"
+    definition: "Montrer par un raisonnement qu'une propriété est vraie dans tous les cas."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (2(n + 3) − 6 = 2n avec 5 et 7, somme de trois entiers consécutifs 3(n + 1), 12 multiple de 3 non de 9, 0,5² = 0,25, 3 × 0,5 = 1,5, 3(n + 2) − 3n = 6) : exacts ; contre-exemples réellement faux. Aucune correction nécessaire."
+      - "Les trois rattachements sont couverts dans attendus, comprendre, methode, exemples et questions ; horsProgramme (identités remarquables en 3e, fractions littérales) cohérent avec le référentiel."
+      - "Mineur : l'aspect tableur ou algorithme (item conjectures-algorithme-tableur) reste décrit sans exemple outillé détaillé (colonnes de tableur, boucle) ; couvert a minima par attendus, comprendre, expliquer[1] et le commentaire de l'exemple 1. À étoffer éventuellement."
+      - "Mineur : horsProgramme « réciproque formelle » : la réciproque (Pythagore) est utilisée en collège ; formulation à nuancer, non bloquant."
+  majLe: 2026-11-28

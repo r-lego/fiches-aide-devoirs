@@ -71,7 +71,7 @@ questions:
   - question: "Comment savoir si une expansion est une épithète ou un complément du nom ?"
     reponseAttendue: "L'épithète est un adjectif qui s'accorde ; le complément du nom est un groupe nominal introduit par une préposition."
   - question: "Écris correctement : « des gâteaux (au chocolat / aux chocolats) »."
-    reponseAttendue: "« Des gâteaux au chocolat » : le complément du nom reste au singulier."
+    reponseAttendue: "« Des gâteaux au chocolat » : le complément du nom ne s'accorde pas avec le nom noyau ; son nombre dépend du sens (ici le chocolat est une matière, d'où le singulier ; on écrit pourtant « des tartes aux pommes », car il y a plusieurs pommes)."
 vocabulaire:
   - terme: "expansion du nom"
     definition: "Élément qui précise un nom dans un groupe nominal (épithète, complément du nom)."
@@ -85,5 +85,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item gn-epithete-complement-du-nom couvert dans le cœur ; exemples et contre-exemples vérifiés."
+      - "Correction : questions[3].reponseAttendue affirmait que le complément du nom « reste au singulier » (faux en général : « un panier à fruits », « tarte aux pommes », exemple de la fiche elle-même). Reformulé : il ne s'accorde pas avec le nom noyau, son nombre dépend du sens."
+      - "L'exemple « un jardin fleuri » (comprendre) emploie un participe passé devenu adjectif ; sans conséquence, mais horsProgramme exclut les participes comme expansion."
   majLe: 2026-11-28

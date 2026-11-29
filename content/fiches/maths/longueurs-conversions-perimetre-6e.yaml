@@ -86,5 +86,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement automatismes-longueurs couvert dans le coeur (préfixes, relations, conversion vers/depuis le mètre, compas, périmètre carré/rectangle). Calculs recalculés : exacts."
+      - "horsProgramme : « le périmètre du disque … fait l'objet d'une autre fiche » n'est pas un hors-programme 6e (il est au programme, item longueurs) mais un renvoi ; formulation à clarifier, non bloquant."
+      - "Le tableau de conversion est proposé comme aide : admis en 6e (l'interdiction ne vise que le cours moyen)."
   majLe: 2026-11-28

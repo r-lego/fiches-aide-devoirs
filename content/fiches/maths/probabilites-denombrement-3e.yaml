@@ -1,0 +1,90 @@
+id: maths/probabilites-denombrement-3e
+titre: "Calculer des probabilités par dénombrement (une ou deux épreuves)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.probabilites-denombrement
+prerequis: [maths/probabilite-vocabulaire-5e, maths/equiprobabilite-echelle-5e, maths/probabilite-calcul-6e]
+voirAussi: [maths/frequence-probabilite-3e]
+dureeLecture: 5
+enBref: >
+  Quand toutes les issues d'une expérience ont autant de chances de se produire, la probabilité d'un
+  événement est le nombre d'issues qui le réalisent divisé par le nombre total d'issues. Pour deux
+  épreuves qui se suivent, on commence par lister toutes les issues avec un tableau à double entrée ou un arbre.
+programme:
+  attendus:
+    - "Dénombrer les issues d'une expérience aléatoire à une ou deux épreuves (liste, tableau à double entrée, arbre)."
+    - "Calculer la probabilité d'un événement à partir de ce dénombrement."
+    - "Utiliser l'événement contraire pour calculer une probabilité (par exemple « au moins une fille »)."
+    - "Exprimer une probabilité sous forme de fraction, de nombre décimal ou de pourcentage ; savoir qu'elle est comprise entre 0 et 1."
+  horsProgramme: []
+comprendre: |
+  Une expérience aléatoire est une expérience dont on ne peut pas prévoir le résultat (lancer un dé, tirer une boule).
+  Ses résultats possibles s'appellent les **issues**. Un **événement** est un ensemble d'issues (« obtenir un nombre pair »).
+  Si toutes les issues ont autant de chances de se produire (on dit qu'elles sont équiprobables), alors :
+  $$P(A) = \frac{\text{nombre d'issues qui réalisent } A}{\text{nombre total d'issues}}$$
+  Une probabilité est toujours comprise entre 0 (événement impossible) et 1 (événement certain).
+  L'**événement contraire** de $A$ se réalise exactement quand $A$ ne se réalise pas, et $P(\text{contraire}) = 1 - P(A)$.
+  C'est très utile pour « au moins un » : plutôt que de compter plusieurs cas, on calcule la probabilité de « aucun » et on soustrait de 1.
+  Pour **deux épreuves** (deux lancers, deux tirages avec remise), l'erreur est de compter trop peu d'issues. Il faut lister
+  les **couples** de résultats, en distinguant l'ordre : (fille, garçon) et (garçon, fille) sont deux issues différentes.
+  Un **tableau à double entrée** (résultat de la première épreuve en lignes, de la seconde en colonnes) ou un **arbre** les liste
+  toutes sans oubli. On vérifie en comptant : 3 résultats possibles puis 3 résultats possibles font $3 \times 3 = 9$ issues.
+methode:
+  etapes:
+    - "Décrire l'expérience et dire si les issues ont autant de chances de se produire (équiprobabilité)."
+    - "Lister toutes les issues : pour une épreuve, une liste ; pour deux épreuves, un tableau à double entrée ou un arbre, en distinguant l'ordre."
+    - "Compter le nombre total d'issues, puis le nombre d'issues qui réalisent l'événement."
+    - "Calculer le quotient (cas favorables sur cas possibles) et le simplifier ; ou utiliser l'événement contraire : $1 - P$."
+    - "Conclure par une phrase, en vérifiant que la probabilité est comprise entre 0 et 1."
+  redaction: "« Les issues possibles sont GG, GF, FG, FF (4 issues équiprobables). Une seule issue réalise « deux garçons », donc $P = \\frac{1}{4}$. »"
+exemples:
+  - enonce: "On lance un dé équilibré à six faces. Quelle est la probabilité d'obtenir un nombre pair ?"
+    solution: "6 issues équiprobables : 1, 2, 3, 4, 5, 6. Les issues favorables sont 2, 4 et 6 : 3 issues. $P = \\frac{3}{6} = \\frac{1}{2}$."
+  - enonce: "On suppose qu'à la naissance la probabilité d'avoir une fille est la même que celle d'avoir un garçon. Un couple a deux enfants. Calculer la probabilité d'avoir deux garçons, puis celle d'avoir au moins une fille."
+    solution: "Issues (ordre de naissance) : GG, GF, FG, FF, équiprobables. Deux garçons : une seule issue, $P = \\frac{1}{4}$. « Au moins une fille » est l'événement contraire de « deux garçons » : $P = 1 - \\frac{1}{4} = \\frac{3}{4}$."
+    commentaire: "On retrouve $\\frac{3}{4}$ en comptant GF, FG, FF : 3 issues sur 4."
+  - enonce: "Une urne contient une boule bleue et deux boules violettes. On tire une boule, on la remet, puis on en tire une seconde. Quelle est la probabilité de tirer deux boules violettes ?"
+    solution: "On numérote les boules : B, V1, V2. Un tableau à double entrée (1er tirage en lignes, 2e en colonnes) donne $3 \\times 3 = 9$ issues équiprobables. Deux violettes : V1V1, V1V2, V2V1, V2V2, soit 4 issues. $P = \\frac{4}{9}$."
+    commentaire: "Distinguer les deux boules violettes est ce qui rend les 9 issues équiprobables."
+  - enonce: "On lance deux dés équilibrés à six faces et on additionne les résultats. Quelle est la probabilité d'obtenir une somme égale à 7 ?"
+    solution: "$6 \\times 6 = 36$ issues équiprobables (couples). Les couples de somme 7 sont (1 ; 6), (2 ; 5), (3 ; 4), (4 ; 3), (5 ; 2), (6 ; 1) : 6 issues. $P = \\frac{6}{36} = \\frac{1}{6}$."
+contreExemples:
+  - enonce: "Deux enfants : « Les issues sont deux garçons, un garçon et une fille, deux filles. Donc la probabilité d'avoir deux garçons est $\\frac{1}{3}$. »"
+    pourquoiFaux: "Ces trois issues n'ont pas la même probabilité : « un garçon et une fille » regroupe deux cas (GF et FG). Avec les quatre issues équiprobables GG, GF, FG, FF, on trouve $\\frac{1}{4}$."
+  - enonce: "Deux dés : « La somme peut valoir 2, 3, …, 12 : 11 valeurs, donc la probabilité d'obtenir 7 est $\\frac{1}{11}$. »"
+    pourquoiFaux: "Les 11 sommes ne sont pas équiprobables : 2 n'a qu'une façon d'apparaître (1 + 1), 7 en a six. Il faut compter les 36 couples : $P(7) = \\frac{6}{36} = \\frac{1}{6}$."
+erreursFrequentes:
+  - erreur: "Oublier de distinguer l'ordre (compter une seule fois « une fille et un garçon »)."
+    cause: "Dans le langage courant, « une fille et un garçon » se dit sans ordre, et l'élève pense que c'est un seul cas."
+    commentAider: "Faire écrire les épreuves à la suite (premier enfant, second enfant) et dessiner un arbre ou un tableau."
+  - erreur: "Écrire une probabilité supérieure à 1 (par exemple $\\frac{5}{3}$) ou diviser les cas possibles par les cas favorables."
+    cause: "L'élève ne se rappelle pas quel nombre va en haut de la fraction."
+    commentAider: "Rappeler : favorables en haut, possibles en bas ; et qu'une probabilité est toujours entre 0 et 1."
+expliquer:
+  - "Faire jouer l'expérience avec des vraies boules de couleur ou des pièces, puis écrire ensemble toutes les issues sur la feuille avant de calculer."
+  - "Pour deux épreuves, dessiner un tableau double entrée : l'élève voit physiquement les 36 cases de deux dés, et compte celles de somme 7 (une diagonale)."
+  - "Pour « au moins un » : faire dire « le contraire, c'est aucun » et calculer la probabilité de ce contraire, plus rapide à compter."
+questions:
+  - question: "On tire une carte au hasard dans un jeu de 32 cartes. Quelle est la probabilité de tirer un as ?"
+    reponseAttendue: "Il y a 4 as sur 32 cartes : $\\frac{4}{32} = \\frac{1}{8}$."
+  - question: "On lance une pièce équilibrée deux fois. Combien y a-t-il d'issues, et lesquelles ?"
+    reponseAttendue: "4 issues : PP, PF, FP, FF."
+  - question: "Avec cette même expérience, quelle est la probabilité d'obtenir au moins un pile ?"
+    reponseAttendue: "Le contraire est « aucun pile » (FF), de probabilité $\\frac{1}{4}$ ; donc $1 - \\frac{1}{4} = \\frac{3}{4}$."
+  - question: "Peut-on avoir une probabilité égale à 1,3 ? Pourquoi ?"
+    reponseAttendue: "Non : une probabilité est comprise entre 0 et 1."
+vocabulaire:
+  - terme: "issue"
+    definition: "Résultat possible d'une expérience aléatoire (par exemple « 5 » en lançant un dé)."
+  - terme: "événement"
+    definition: "Ensemble d'issues, par exemple « obtenir un nombre pair »."
+  - terme: "événement contraire"
+    definition: "Événement qui se réalise exactement quand l'autre ne se réalise pas ; sa probabilité vaut 1 moins celle de l'événement."
+  - terme: "équiprobabilité"
+    definition: "Situation où toutes les issues ont la même probabilité."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

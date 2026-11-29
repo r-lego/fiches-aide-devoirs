@@ -1,0 +1,82 @@
+id: maths/probabilites-vocabulaire-4e
+titre: "Probabilités : vocabulaire et valeur entre 0 et 1"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.donnees-fonctions.vocabulaire-probabilites
+  - college-c4-2020.maths.4e.donnees-fonctions.probabilite-notion
+prerequis: [maths/probabilite-vocabulaire-5e, maths/experience-aleatoire-repetee-5e]
+voirAussi: [maths/probabilites-calcul-4e, maths/evenements-contraires-4e]
+dureeLecture: 4
+enBref: >
+  Une expérience aléatoire a plusieurs résultats possibles (les issues) dont on ne peut pas prévoir lequel se produira.
+  Un événement est un ensemble d'issues. Sa probabilité est un nombre compris entre 0 (événement impossible) et 1
+  (événement certain).
+programme:
+  attendus:
+    - "Employer à bon escient : expérience aléatoire, issue, événement, probabilité, événement certain, événement impossible, événement contraire."
+    - "Lister les issues d'une expérience aléatoire, en fonction de ce que l'on observe (couleur, numéro…)."
+    - "Savoir que la probabilité d'un événement est un nombre compris entre 0 et 1."
+  horsProgramme:
+    - "Les expériences à deux épreuves (arbres, tableaux à double entrée) : non demandées en 4e."
+    - "Les calculs de probabilité sont dans la fiche « Calculer des probabilités »."
+comprendre: |
+  Lancer un dé, tirer une boule dans une urne, faire tourner une roue : ce sont des **expériences aléatoires**. On
+  connaît les résultats possibles, mais pas celui qui se produira. Chaque résultat possible est une **issue**.
+  Les issues dépendent de ce qu'on regarde : pour une urne contenant des boules blanches ou grises, numérotées, les
+  issues sont « blanche » et « grise » si l'on s'intéresse à la couleur, et les numéros si l'on s'intéresse au numéro.
+  Un **événement** est un ensemble d'issues : « obtenir un nombre pair » avec un dé regroupe les issues 2, 4 et 6. Un
+  événement est **certain** s'il se réalise à tous les coups (« obtenir un nombre inférieur à 7 »), **impossible** s'il
+  ne se réalise jamais (« obtenir 7 »). L'événement **contraire** d'un événement A, noté « non A », se réalise
+  exactement quand A ne se réalise pas.
+  La **probabilité** d'un événement mesure ses chances de se réaliser. C'est un nombre compris entre 0 et 1 : 0 pour
+  un événement impossible, 1 pour un événement certain.
+methode:
+  etapes:
+    - "Décrire l'expérience, puis préciser ce qui est observé (couleur, numéro, somme…)."
+    - "Lister toutes les issues possibles, sans en oublier ni en répéter."
+    - "Écrire l'événement demandé sous la forme de la liste des issues qui le réalisent."
+    - "Reconnaître un événement certain ou impossible, et donner l'événement contraire en reprenant la liste des issues restantes."
+    - "Vérifier que toute probabilité annoncée est entre 0 et 1."
+  redaction: "On écrit par exemple : « Les issues sont 1, 2, 3, 4, 5, 6. L'événement A « obtenir un nombre pair » est réalisé par les issues 2, 4 et 6. »"
+exemples:
+  - enonce: "On lance un dé cubique équilibré dont les faces sont numérotées de 1 à 6. Donner les issues, puis les issues qui réalisent l'événement « obtenir un nombre pair »."
+    solution: "Issues : 1, 2, 3, 4, 5, 6. L'événement est réalisé par les issues 2, 4 et 6."
+  - enonce: "Une urne contient deux boules blanches numérotées 1 et 2 et trois boules grises numérotées 1, 2 et 3. Quelles sont les issues si l'on s'intéresse à la couleur ? au numéro ?"
+    solution: "Couleur : « blanche » et « grise ». Numéro : 1, 2 et 3."
+    commentaire: "Les issues dépendent de ce que l'on observe."
+  - enonce: "Avec le dé de l'exemple 1, donner un événement certain, un événement impossible, et le contraire de « obtenir un nombre pair »."
+    solution: "Certain : « obtenir un nombre inférieur ou égal à 6 ». Impossible : « obtenir 8 ». Contraire de « obtenir un nombre pair » : « obtenir un nombre impair » (issues 1, 3, 5)."
+    commentaire: "Pour un dé à 6 faces, plusieurs réponses sont possibles."
+contreExemples:
+  - enonce: "La probabilité d'obtenir un nombre pair avec un dé est 1,5."
+    pourquoiFaux: "Une probabilité est un nombre compris entre 0 et 1. 1,5 est supérieur à 1 : c'est impossible. La bonne valeur est $\\frac{1}{2}$."
+  - enonce: "Le contraire de « obtenir un nombre supérieur à 4 » est « obtenir un nombre inférieur à 4 ». (sur un dé à 6 faces)"
+    pourquoiFaux: "L'issue 4 n'est dans aucun des deux événements. Le contraire de « supérieur à 4 » (issues 5 et 6) est « inférieur ou égal à 4 » (issues 1, 2, 3, 4)."
+erreursFrequentes:
+  - erreur: "Confondre issue et événement."
+    cause: "Dans les cas simples (un seul résultat), les deux ressemblent à la même chose."
+    commentAider: "Demander : « Quels résultats réalisent cet événement ? ». Un événement peut en contenir plusieurs, une issue est un résultat unique."
+  - erreur: "Croire qu'une probabilité de $\\frac{1}{2}$ signifie qu'on obtiendra exactement une fois sur deux."
+    cause: "L'élève prend le mot « chance » pour une garantie."
+    commentAider: "Faire lancer une pièce 10 fois : on n'obtient pas forcément 5 « face ». La probabilité décrit la tendance sur beaucoup d'essais, pas un résultat sûr."
+expliquer:
+  - "Utiliser une échelle de la chance, comme un thermomètre gradué de 0 à 1 : tout en bas, « jamais » (0) ; tout en haut, « à coup sûr » (1) ; au milieu, « autant de chance que de ne pas avoir ». L'élève y place des événements du quotidien (« il fait nuit à minuit », « je lance un dé et j'obtiens 7 »)."
+  - "Faire dresser, avant de lancer, la liste de toutes les issues sur une feuille : l'élève voit qu'il faut décider ce que l'on observe avant de compter."
+  - "Prendre un exemple du quotidien : « il pleuvra demain » n'est ni certain ni impossible, sa probabilité est entre 0 et 1."
+questions:
+  - question: "On tire une carte dans un jeu de 32 cartes. Donne un événement impossible."
+    reponseAttendue: "Par exemple « tirer un 12 » (il n'y en a pas) ou « tirer une carte noire et rouge »."
+  - question: "Quelles sont les issues quand on lance une pièce de monnaie ?"
+    reponseAttendue: "Pile et face."
+  - question: "Une probabilité peut-elle valoir 2 ? -0,2 ? Pourquoi ?"
+    reponseAttendue: "Non : elle est toujours comprise entre 0 et 1."
+  - question: "Quel est le contraire de « obtenir un nombre pair » avec un dé ?"
+    reponseAttendue: "« Obtenir un nombre impair »."
+vocabulaire:
+  - terme: "issue"
+    definition: "Résultat possible d'une expérience aléatoire."
+  - terme: "événement"
+    definition: "Ensemble d'issues, par exemple « obtenir un nombre pair »."
+  - terme: "événement contraire"
+    definition: "Événement qui se réalise exactement quand l'événement de départ ne se réalise pas."
+pourAllerPlusLoin: null

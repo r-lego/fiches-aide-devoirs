@@ -91,5 +91,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et questions vérifiés ; terminologie officielle (expansion du nom, épithète, complément du nom)."
+      - "Mineur : le GN minimal est défini « déterminant + nom » mais le nom propre sans déterminant est signalé dans comprendre et les questions ; cohérent."
   majLe: 2026-11-28

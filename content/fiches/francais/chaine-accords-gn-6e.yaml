@@ -90,5 +90,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items rattachés (classes de mots variables ; chaîne d'accords) sont couverts dans attendus, comprendre, exemples, questions ; classes variables conformes au programme (nom, déterminant, adjectif, pronom, verbe)."
+      - "Tous les exemples d'accords vérifiés (vieux/vieille, beau/beaux avec « de » devant adjectif pluriel, etc.)."
+      - "voirAussi cite marques-du-feminin-6e et pluriels-irreguliers-6e : fiches à vérifier (avertissement possible, non bloquant)."
+      - "Pas de correction factuelle."
   majLe: 2026-11-28

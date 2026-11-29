@@ -1,0 +1,87 @@
+id: francais/prendre-la-parole-5e
+titre: "Prendre la parole, communiquer et interagir : exposé, dialogue, débat"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.oral.prendre-la-parole
+prerequis: []
+voirAussi: [francais/lire-reciter-voix-corps-5e, francais/ecrire-texte-argumentatif-5e]
+dureeLecture: 5
+enBref: >
+  Bien parler à l'oral s'apprend : adapter sa façon de dire à la situation, parler seul de façon
+  fluide, entrer dans un dialogue en écoutant l'autre, intervenir dans un débat en respectant les
+  règles de l'échange argumentatif. On se prépare avec un brouillon d'oral et des mots-clés.
+programme:
+  attendus:
+    - "Pratiquer un oral adapté à la situation de communication (destinataire, lieu, but)."
+    - "Prendre la parole seul et s'exprimer de façon fluide."
+    - "Entrer dans un dialogue."
+    - "Intervenir dans un débat en respectant les règles d'un échange argumentatif."
+  horsProgramme: []
+comprendre: |
+  Parler n'est pas écrire à voix haute : on parle à des personnes précises, dans un cadre précis. Selon qu'on s'adresse
+  à un ami, à la classe ou à un adulte, on adapte son **registre** (familier, courant, soutenu), son vocabulaire et ses
+  phrases. Une bonne prise de parole repose sur trois choses : savoir ce qu'on veut dire, parler assez fort et assez
+  lentement, regarder son auditoire.
+  Pour **parler seul** (un exposé par exemple), on prépare un **brouillon d'oral** : quelques mots-clés dans l'ordre,
+  non un texte rédigé. On s'entraine à voix haute. La fluidité vient de la préparation et de la répétition ; les petites
+  hésitations sont normales.
+  Pour **dialoguer**, on écoute l'autre, on attend son tour, on reprend ce qu'il dit (« tu dis que… ») avant de
+  répondre. Dans un **débat**, on donne son avis et on le justifie par un argument et un exemple, on écoute les arguments
+  des autres et on répond sans s'en prendre à la personne. Les règles sont simples : lever la main, ne pas couper la
+  parole, rester poli, rester dans le sujet.
+methode:
+  etapes:
+    - "Se demander : à qui je parle, où, pourquoi ?"
+    - "Préparer un brouillon d'oral avec quelques mots-clés dans l'ordre (introduction, deux ou trois points, conclusion)."
+    - "S'entrainer à voix haute, avec un chronomètre ou devant un proche."
+    - "Le jour même : respirer, regarder l'auditoire, parler assez fort et lentement."
+    - "Dans un débat : écouter, reformuler, donner son avis avec un argument, répondre avec respect."
+  redaction: "Plan d'un exposé de deux minutes : 1. annoncer le sujet ; 2. deux points avec un exemple chacun ; 3. conclure en une phrase ; 4. remercier et demander s'il y a des questions."
+exemples:
+  - enonce: "Adapter un message à deux situations : demander à son voisin son stylo, puis demander à la principale l'autorisation d'organiser une exposition."
+    solution: "Voisin : « Tu me prêtes ton stylo ? » À la principale : « Madame la Principale, serait-il possible d'organiser une exposition au collège ? »"
+    commentaire: "Le registre, la politesse et la construction changent selon le destinataire."
+  - enonce: "Faire un brouillon d'oral sur « mon animal préféré »."
+    solution: "Mots-clés : le chat Noisette ; 1. son caractère ; 2. ses habitudes (dort sur le canapé) ; conclusion : un compagnon affectueux."
+    commentaire: "Quelques mots-clés suffisent : on parle avec ses mots, on ne lit pas un texte."
+  - enonce: "Réagir dans un débat : un camarade dit « les devoirs sont inutiles ». Comment répondre ?"
+    solution: "« Je comprends ton idée, mais je pense que les devoirs aident à retenir, par exemple pour apprendre une poésie. »"
+    commentaire: "On reprend l'idée de l'autre (c'est prendre en compte son point de vue), on donne son avis avec un argument et un exemple, sans attaquer la personne."
+contreExemples:
+  - enonce: "« Pour bien parler, il faut apprendre son texte par cœur et le réciter. »"
+    pourquoiFaux: "Un texte récité manque souvent de naturel et fait peur à l'oubli. Quelques mots-clés suffisent pour garder le fil en parlant avec ses propres mots."
+  - enonce: "« Dans un débat, on gagne en parlant plus fort que les autres. »"
+    pourquoiFaux: "Un débat n'est pas un concours de volume : il repose sur l'écoute et des arguments. Couper la parole ou crier ne convainc pas."
+erreursFrequentes:
+  - erreur: "Lire ses notes sans lever les yeux."
+    cause: "L'élève a peur d'oublier et se rassure en lisant."
+    commentAider: "Réduire le texte à quelques mots-clés et s'entrainer à lever les yeux à chaque phrase."
+  - erreur: "Parler trop vite ou trop bas."
+    cause: "Le stress incite à finir vite."
+    commentAider: "Faire respirer, ralentir volontairement, s'enregistrer et s'écouter."
+expliquer:
+  - "Comparer un exposé à un trajet : le brouillon d'oral est la carte avec les étapes, et on peut parler librement entre deux étapes. On n'a pas besoin de tout écrire."
+  - "S'entrainer devant un proche en lui demandant de lever la main quand il ne comprend plus : l'élève sent où il doit être plus clair."
+  - "Jouer à un mini-débat avec un sujet léger (chats ou chiens ?) : chacun donne un argument, un seul parle à la fois, et on reformule avant de répondre."
+questions:
+  - question: "À qui parles-tu et dans quel cadre ? Qu'est-ce que cela change ?"
+    reponseAttendue: "Le destinataire et la situation guident le registre de langue et la façon de s'exprimer."
+  - question: "Qu'écris-tu sur un brouillon d'oral ?"
+    reponseAttendue: "Des mots-clés dans l'ordre, pas un texte entier."
+  - question: "Comment entre-t-on dans un dialogue ?"
+    reponseAttendue: "En écoutant l'autre, en attendant son tour, en reprenant ce qu'il dit avant de répondre."
+  - question: "Quelles sont les règles d'un débat ?"
+    reponseAttendue: "Demander la parole, ne pas couper, écouter, justifier son avis, rester poli et dans le sujet."
+vocabulaire:
+  - terme: "brouillon d'oral"
+    definition: "Notes brèves (mots-clés) pour préparer une prise de parole sans écrire un texte entier."
+  - terme: "registre de langue"
+    definition: "Façon de parler adaptée à la situation (familier, courant, soutenu)."
+  - terme: "débat"
+    definition: "Échange où chacun donne son avis et le justifie, en respectant la parole des autres."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

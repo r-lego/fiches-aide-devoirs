@@ -85,5 +85,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Lexique, mesure et construction conformes à l'extrait ; exemples recalculés (180-65=115, 40+140+40+140=360). Aucune correction."
   majLe: 2026-11-28

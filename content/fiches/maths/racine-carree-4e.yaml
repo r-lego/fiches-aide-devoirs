@@ -1,0 +1,84 @@
+id: maths/racine-carree-4e
+titre: "Carrés parfaits et racine carrée d'un nombre positif"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.carres-parfaits
+  - college-c4-2020.maths.4e.nombres-calculs.racine-carree-definition
+prerequis: [maths/puissances-carre-cube-5e, maths/automatismes-tables-carres-unites-5e]
+voirAussi: [maths/racine-carree-problemes-4e, maths/pythagore]
+dureeLecture: 4
+enBref: >
+  La racine carrée d'un nombre positif $a$, notée $\sqrt{a}$, est le nombre positif dont le carré est $a$.
+  Par exemple $\sqrt{81} = 9$ car $9^2 = 81$. Il faut connaître les carrés parfaits de 1 à 144 pour reconnaître
+  ces racines tout de suite.
+programme:
+  attendus:
+    - "Connaître et utiliser les carrés parfaits de 1 à 144 (par exemple $11^2 = 121$)."
+    - "Connaître la définition de la racine carrée d'un nombre positif (par exemple $\\sqrt{81} = 9$)."
+    - "Passer d'une égalité $x^2 = a$ avec $x$ positif à $x = \\sqrt{a}$, et inversement, sur des nombres simples."
+  horsProgramme: []
+comprendre: |
+  Un **carré parfait** est le carré d'un nombre entier : $1^2 = 1$, $2^2 = 4$, $3^2 = 9$, $4^2 = 16$, $5^2 = 25$, $6^2 = 36$, $7^2 = 49$,
+  $8^2 = 64$, $9^2 = 81$, $10^2 = 100$, $11^2 = 121$, $12^2 = 144$. Ce sont les nombres d'aire de carrés dont le côté est un entier.
+  La **racine carrée** fait le chemin inverse. Pour un nombre positif $a$, $\sqrt{a}$ est **le nombre positif dont le carré est $a$**.
+  Dire que $\sqrt{49} = 7$ revient à dire que $7$ est positif et que $7^2 = 49$. Par définition, $\left(\sqrt{a}\right)^2 = a$ et,
+  pour $x$ positif, $\sqrt{x^2} = x$.
+  Seuls les nombres positifs (ou nuls) ont une racine carrée : un carré n'est jamais négatif, donc rien ne peut avoir pour carré $-4$.
+  Quand $a$ n'est pas un carré parfait, par exemple $\sqrt{7}$, la racine existe quand même : on la situe entre deux entiers
+  ($2 < \sqrt{7} < 3$ car $2^2 = 4 < 7 < 9 = 3^2$) ou on en donne une valeur approchée à la calculatrice.
+methode:
+  etapes:
+    - "Pour calculer $\\sqrt{a}$, chercher un nombre positif dont le carré vaut $a$ (aide : la liste des carrés parfaits)."
+    - "Vérifier en élevant au carré le nombre trouvé."
+    - "Si $a$ n'est pas dans la liste, l'encadrer entre deux carrés parfaits consécutifs pour situer $\\sqrt{a}$ entre deux entiers."
+    - "Écrire la conclusion avec la définition : « $9^2 = 81$ et $9$ est positif, donc $\\sqrt{81} = 9$ »."
+  redaction: "Sur la copie : « $11^2 = 121$ et $11 > 0$, donc $\\sqrt{121} = 11$. »"
+exemples:
+  - enonce: "Compléter : $11^2 = \\dots$ et $\\sqrt{81} = \\dots$."
+    solution: "$11^2 = 121$ et $\\sqrt{81} = 9$ car $9^2 = 81$ et $9 > 0$."
+  - enonce: "Calculer $\\sqrt{144}$, $\\sqrt{49}$ et $\\sqrt{100}$."
+    solution: "$\\sqrt{144} = 12$ car $12^2 = 144$ ; $\\sqrt{49} = 7$ car $7^2 = 49$ ; $\\sqrt{100} = 10$ car $10^2 = 100$."
+  - enonce: "Calculer $\\sqrt{16} + \\sqrt{9}$ et $\\sqrt{16 + 9}$. Que remarque-t-on ?"
+    solution: "$\\sqrt{16} + \\sqrt{9} = 4 + 3 = 7$ alors que $\\sqrt{16 + 9} = \\sqrt{25} = 5$. La racine carrée d'une somme n'est pas la somme des racines."
+  - enonce: "Situer $\\sqrt{50}$ entre deux entiers consécutifs."
+    solution: "$7^2 = 49 < 50 < 64 = 8^2$, donc $7 < \\sqrt{50} < 8$."
+contreExemples:
+  - enonce: "« $\\sqrt{16} = 8$ »"
+    pourquoiFaux: "$8^2 = 64$, pas 16. La racine carrée n'est pas la moitié : $\\sqrt{16} = 4$ car $4^2 = 16$."
+  - enonce: "« $\\sqrt{-4} = -2$ »"
+    pourquoiFaux: "La racine carrée d'un nombre n'est définie que pour un nombre positif, et son résultat est positif. De plus $(-2)^2 = 4$, pas $-4$."
+erreursFrequentes:
+  - erreur: "Confondre racine carrée et division par 2 (écrire $\\sqrt{36} = 18$)."
+    cause: "Le mot « carré » est associé à « deux » et l'élève pense à la moitié."
+    commentAider: "Demander de vérifier : « Combien font 18 au carré ? » Insister sur « le nombre dont le carré est… »."
+  - erreur: "Écrire $\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}$."
+    cause: "L'élève étend la distributivité, qui ne s'applique pas à la racine."
+    commentAider: "Faire tester sur des nombres simples : $\\sqrt{9 + 16} = 5$ et $\\sqrt{9} + \\sqrt{16} = 7$."
+expliquer:
+  - "Partir de l'aire : un carré d'aire 49 cm² a pour côté 7 cm. La racine carrée répond à la question « quel est le côté d'un carré d'aire donnée ? »."
+  - "Utiliser l'idée d'opération réciproque : élever au carré, puis prendre la racine, ramène au départ ($\\sqrt{9^2} = 9$), comme additionner puis soustraire. Mais il faut rester sur les nombres positifs."
+  - "Faire réciter la liste des carrés parfaits sous forme de jeu (cartes à associer : $9^2 = 81$, $\\sqrt{81} = 9$) pour les reconnaître rapidement."
+questions:
+  - question: "Combien vaut $11^2$ ?"
+    reponseAttendue: "$121$."
+  - question: "Combien vaut $\\sqrt{81}$ ?"
+    reponseAttendue: "$9$, car $9^2 = 81$."
+  - question: "Quels sont les carrés parfaits de 1 à 144 ?"
+    reponseAttendue: "1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144."
+  - question: "Entre quels entiers consécutifs se trouve $\\sqrt{20}$ ?"
+    reponseAttendue: "Entre 4 et 5, car $16 < 20 < 25$."
+  - question: "Pourquoi n'existe-t-il pas de nombre dont le carré est $-9$ ?"
+    reponseAttendue: "Parce qu'un carré est toujours positif ou nul : positif $\\times$ positif et négatif $\\times$ négatif donnent un nombre positif."
+vocabulaire:
+  - terme: "carré parfait"
+    definition: "Carré d'un nombre entier : 1, 4, 9, 16, 25, 36…"
+  - terme: "racine carrée"
+    definition: "Pour un nombre positif $a$, le nombre positif noté $\\sqrt{a}$ dont le carré est $a$."
+pourAllerPlusLoin: |
+  Le nombre $\sqrt{2}$ ne peut pas s'écrire comme une fraction : c'est un nombre irrationnel. Les élèves peuvent le rencontrer à l'occasion
+  d'activités de recherche, par exemple la diagonale d'un carré de côté 1. Ce n'est pas un attendu de la fiche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

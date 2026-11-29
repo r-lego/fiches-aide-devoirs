@@ -48,7 +48,7 @@ exemples:
     solution: "« Il est fatigué ce soir. » (ou « épuisé »)."
     commentaire: "Passage du registre familier au registre courant."
 contreExemples:
-  - enonce: "(Affirmation fausse) « Un mot n'a qu'un seul sens, celui du premier mot du dictionnaire. »"
+  - enonce: "(Affirmation fausse) « Un mot n'a qu'un seul sens, celui qui est donné en premier dans le dictionnaire. »"
     pourquoiFaux: "De nombreux mots ont plusieurs sens ; il faut choisir celui qui convient à la phrase (« pied », « feuille », « rayon »…)."
 erreursFrequentes:
   - erreur: "Comprendre un mot dans un cours, mais ne jamais le réemployer dans ses propres phrases."
@@ -83,5 +83,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : contreExemples, « celui du premier mot du dictionnaire » remplacé par « celui qui est donné en premier dans le dictionnaire » (formulation incorrecte)."
+      - "Item parent « reemployer-le-vocabulaire » (polysémie et registre de langue) couvert dans le cœur de la fiche."
+      - "Terminologie (registre de langue, polysémie) conforme ; exemples feuille, rayon, pied, crevé justes."
   majLe: 2026-11-28

@@ -83,5 +83,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Contrôle de l'item nature-groupe-nominal : couvert dans le cœur (attendus, comprendre, exemples, questions) ; exemples et analyses vérifiés."
+      - "comprendre, methode et questions : le test « remplacer par un pronom (il, elle, le…) » ne fonctionne pas pour tous les GN (attribut « mon voisin », GN après préposition « le jardin »). À nuancer à l'occasion (« pour un sujet : il/elle ; pour un COD : le/la/les »), non bloquant."
+      - "Pas de correction factuelle."
   majLe: 2026-11-28

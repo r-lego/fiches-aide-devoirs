@@ -1,0 +1,90 @@
+id: francais/proposition-relative-pronom-relatif-3e
+titre: "La proposition relative et la fonction du pronom relatif"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.proposition-relative-pronom-relatif
+prerequis: [francais/propositions-subordonnees-4e, francais/juxtaposition-coordination-subordination-6e]
+voirAussi: [francais/accord-participe-passe-cod-relatif-3e, francais/propositions-subordonnees-3e, francais/pronoms-3e]
+dureeLecture: 5
+enBref: >
+  Une proposition relative commence par un pronom relatif (qui, que, dont, où par exemple) qui remplace un nom
+  déjà cité, l'antécédent. Elle complète cet antécédent. Le pronom relatif a lui-même une fonction dans la
+  relative : sujet pour « qui », COD pour « que ».
+programme:
+  attendus:
+    - "Repérer une proposition subordonnée relative et l'antécédent du pronom relatif."
+    - "Comprendre que la relative complète son antécédent, comme une expansion du nom."
+    - "Identifier la fonction du pronom relatif dans la proposition relative (sujet, COD, complément introduit par « de », complément circonstanciel de lieu…)."
+  horsProgramme: []
+comprendre: |
+  Dans « Le chat **qui dort sur le canapé** est à moi », le groupe en gras est une **proposition subordonnée relative** : elle contient
+  un verbe conjugué (« dort ») et dépend de « le chat ». Le mot qui l'introduit, **qui**, est un **pronom relatif** : il remplace un
+  nom déjà cité, appelé **antécédent** (ici « le chat »). La relative **complète l'antécédent** : elle le précise,
+  comme le ferait un adjectif ou un complément du nom.
+  Le pronom relatif a aussi une **fonction dans sa propre proposition**, que l'on trouve en le remplaçant par l'antécédent :
+  - **qui** est le plus souvent sujet : « le chat dort » ;
+  - **que** (qu') est COD : « j'ai emprunté le livre » → « le livre que j'ai emprunté » ;
+  - **dont** remplace « de qui », « de quoi », « duquel… » : « je t'ai parlé de ce garçon » → « le garçon dont je t'ai parlé » ;
+  - **où** est complément circonstanciel de lieu (ou de temps) : « nous sommes nés dans cette ville » → « la ville où nous sommes nés ».
+  Le verbe de la relative s'accorde avec l'antécédent quand le pronom est « qui » sujet : « les chats qui dorment ».
+methode:
+  etapes:
+    - "Repérer le verbe conjugué et le pronom relatif qui introduit la proposition (qui, que, dont, où par exemple)."
+    - "Retrouver l'antécédent : le nom que le pronom remplace, souvent juste avant lui."
+    - "Dire que la relative complète cet antécédent, et la délimiter (du pronom relatif jusqu'à la fin de la proposition)."
+    - "Pour trouver la fonction du pronom : le remplacer par l'antécédent et reconstruire une phrase simple (« le chat dort », « j'ai emprunté le livre »)."
+    - "Nommer la fonction (sujet, COD, complément introduit par « de », complément circonstanciel de lieu…)."
+  redaction: "À l'oral : « « que » a pour antécédent « le livre » ; dans la relative, c'est le COD de « ai emprunté ». »"
+exemples:
+  - enonce: "Analyser : « Le chat **qui dort sur le canapé** est à moi. »"
+    solution: "« qui » est un pronom relatif ; antécédent : « le chat » ; fonction dans la relative : sujet de « dort ». La relative complète « le chat »."
+    commentaire: "Remplacer « qui » par l'antécédent : « le chat dort sur le canapé »."
+  - enonce: "Analyser : « Le livre **que j'ai emprunté** est épais. »"
+    solution: "« que » : pronom relatif ; antécédent « le livre » ; fonction : COD de « ai emprunté »."
+    commentaire: "« j'ai emprunté le livre » : « le livre » est COD, donc « que » est COD."
+  - enonce: "Analyser : « Le garçon **dont je t'ai parlé** est mon cousin. »"
+    solution: "« dont » : pronom relatif ; antécédent « le garçon » ; il remplace « de ce garçon », complément introduit par « de » du verbe « parler »."
+    commentaire: "On dit « parler de quelqu'un » : « dont » = « de qui »."
+  - enonce: "Analyser : « La ville **où nous sommes nés** est petite. »"
+    solution: "« où » : pronom relatif ; antécédent « la ville » ; fonction : complément circonstanciel de lieu de « sommes nés »."
+    commentaire: "« nous sommes nés dans cette ville » : « dans cette ville » est un complément circonstanciel de lieu."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Dans « Le livre que j'ai lu », « que » est une conjonction de subordination. »"
+    pourquoiFaux: "Ici « que » remplace « le livre » et est COD de « ai lu » : c'est un pronom relatif. Une conjonction (comme dans « Je sais que tu viens ») ne remplace aucun nom et n'a pas de fonction."
+  - enonce: "(Affirmation fausse) « « qui » est toujours sujet. »"
+    pourquoiFaux: "Dans « Le garçon à qui je parle », « qui » est précédé de « à » : le groupe « à qui » est un complément d'objet indirect, pas un sujet."
+erreursFrequentes:
+  - erreur: "Prendre le mot qui suit le pronom relatif pour son antécédent."
+    cause: "L'élève lit « que j'ai emprunté » et pense à « j' » alors que l'antécédent est avant le pronom."
+    commentAider: "Faire dire : « Quel nom remplace ce petit mot ? » L'antécédent est dans la partie de la phrase qui précède le pronom."
+  - erreur: "Oublier la fonction du pronom relatif dans la relative et ne donner que la fonction de la relative."
+    cause: "Il y a deux niveaux d'analyse (la relative dans la phrase, le pronom dans la relative) et l'élève n'en voit qu'un."
+    commentAider: "Faire écrire deux fois : « la relative complète… » puis « le pronom relatif est… dans la relative ». Faire remplacer le pronom par l'antécédent pour le second niveau."
+expliquer:
+  - "Faire fabriquer une relative en deux temps : deux phrases simples (« Le chat dort. Le chat est à moi. ») fusionnées autour du nom commun. Le pronom relatif sert de « colle » : il évite la répétition de « le chat »."
+  - "Utiliser le test de remplacement par l'antécédent pour chaque pronom (qui → sujet, que → COD, dont → « de qui », où → lieu) : l'élève lit la fonction sans mémoriser une liste."
+  - "Faire souligner la relative et la supprimer (« Le chat est à moi ») : la phrase tient encore, ce qui montre que la relative est une expansion de l'antécédent."
+questions:
+  - question: "Dans « La fille qui chante est ma sœur », quel est l'antécédent de « qui », et quelle est sa fonction ?"
+    reponseAttendue: "L'antécédent est « la fille » ; « qui » est sujet de « chante »."
+  - question: "Dans « Le film que nous avons vu hier était drôle », quelle est la fonction de « que » ?"
+    reponseAttendue: "COD de « avons vu » (nous avons vu le film) ; l'antécédent est « le film »."
+  - question: "Dans « La maison dont je rêve est au bord de la mer », que remplace « dont » ?"
+    reponseAttendue: "« de cette maison » : on dit « rêver de quelque chose », « dont » est complément introduit par « de »."
+  - question: "Dans « Le village où j'ai grandi », quel est le rôle de « où » ?"
+    reponseAttendue: "Complément circonstanciel de lieu de « ai grandi » : j'ai grandi dans ce village."
+vocabulaire:
+  - terme: "proposition subordonnée relative"
+    definition: "Proposition qui contient un verbe conjugué, commence par un pronom relatif et complète un nom ou un pronom : son antécédent."
+  - terme: "pronom relatif"
+    definition: "Pronom qui remplace un nom déjà cité et introduit une relative (qui, que, dont, où par exemple)."
+  - terme: "antécédent"
+    definition: "Nom (ou groupe nominal) que le pronom relatif remplace, placé avant lui."
+pourAllerPlusLoin: |
+  D'autres pronoms relatifs existent (« lequel », « auquel », « duquel » et leurs formes féminines et plurielles) : ils se
+  construisent souvent avec une préposition (« la table sur laquelle j'écris »). Le raisonnement reste le même.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

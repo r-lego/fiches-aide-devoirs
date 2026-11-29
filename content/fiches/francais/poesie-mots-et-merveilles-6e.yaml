@@ -94,5 +94,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : Ronsard (Mignonne, allons voir si la rose), Apollinaire Calligrammes (1918), Desnos Chantefables (1944), Prévert Paroles (1946) vérifiés ; exemples de comparaison/métaphore justes."
+      - "Mineur : l'expression « comparaison filée » (exemple Ronsard, solution) n'est pas définie et dépasse un peu le niveau ; la lecture reste claire sans elle."
+      - "Mineur : l'extrait mentionne aussi les traditions poétiques variées, y compris francophones ; la fiche ne cite que des poètes français (l'attendu central, images et pouvoir d'évocation, est bien couvert)."
   majLe: 2026-11-28

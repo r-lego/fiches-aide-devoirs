@@ -8,7 +8,7 @@ voirAussi: [francais/chaine-accords-gn-6e]
 dureeLecture: 4
 enBref: >
   Le plus souvent, on forme le féminin d'un nom ou d'un adjectif en ajoutant un -e (« un ami, une amie »). Parfois, la
-  terminaison change : doublement de la consonne (« un lion, une lionne »), -eur → -euse, -teur → -trice, -f → -ve,
+  terminaison change : doublement de la consonne (« un lion, une lionne »), -eur → -euse ou -trice, -f → -ve,
   -eux → -euse. Quelques mots ont un féminin particulier.
 programme:
   attendus:
@@ -25,7 +25,7 @@ comprendre: |
   - **doublement de la consonne** avant le -e : « un lion, une lionne », « bon, bonne », « cruel, cruelle », « un chat,
     une chatte » ;
   - **-er → -ère** : « un boulanger, une boulangère », « léger, légère » ;
-  - **-eur → -euse** : « un chanteur, une chanteuse » ; **-teur → -trice** : « un acteur, une actrice » ;
+  - **-eur → -euse** (le plus souvent quand le nom vient d'un verbe : chanter → « un chanteur, une chanteuse ») ; **-teur → -trice** (sinon : « un acteur, une actrice », « un lecteur, une lectrice ») ;
   - **-f → -ve** : « actif, active », « neuf, neuve » ;
   - **-eux → -euse** : « heureux, heureuse ».
   Quelques mots ont un féminin particulier : « beau, belle », « blanc, blanche », « doux, douce », « roi, reine ».
@@ -54,7 +54,7 @@ contreExemples:
   - enonce: "(Orthographe fausse) « une chanteure », « une fille heureuze »."
     pourquoiFaux: "Le féminin de « chanteur » est « chanteuse », et celui de « heureux » est « heureuse » (avec un -s)."
   - enonce: "(Orthographe fausse) « une lione », « une cruele »."
-    pourquoiFaux: "Après -n et -l, le féminin double la consonne : « lionne », « cruelle »."
+    pourquoiFaux: "Après -on (« lion ») et -el (« cruel »), le féminin double la consonne : « lionne », « cruelle »."
 erreursFrequentes:
   - erreur: "Se contenter d'ajouter -e dans tous les cas."
     cause: "C'est la règle la plus fréquente et la plus simple."
@@ -86,5 +86,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : contreExemples, « Après -n et -l, le féminin double la consonne » (faux en général : voisin/voisine, idéal/idéale) remplacé par « Après -on (« lion ») et -el (« cruel »)… »."
+      - "Correction : comprendre et enBref, « -eur → -euse » et « -teur → -trice » se contredisaient (chanteur se termine en -teur) ; précisé : -euse le plus souvent quand le nom vient d'un verbe (chanter), -trice sinon (acteur, lecteur) ; enBref : « -eur → -euse ou -trice »."
+      - "Féminins vérifiés (lionne, chienne, bonne, cruelle, boulangère, légère, active, neuve, heureuse, belle, blanche, douce, reine). Le doublement de consonne reste présenté par exemples (pas de règle générale abusive)."
   majLe: 2026-11-28

@@ -1,0 +1,87 @@
+id: maths/distributivite-double-3e
+titre: "Développer, factoriser et réduire (simple et double distributivité)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.distributivite-double
+prerequis: [maths/distributivite-5e, maths/reduire-expression-5e, maths/vocabulaire-calcul-5e]
+voirAussi: [maths/identite-a2-b2-3e, maths/equation-premier-degre-3e]
+dureeLecture: 5
+enBref: >
+  Développer, c'est transformer un produit en somme : $k(a + b) = ka + kb$ (distributivité simple) et
+  $(a + b)(c + d) = ac + ad + bc + bd$ (double distributivité). Factoriser fait le chemin inverse, en repérant un facteur
+  commun. Réduire, c'est regrouper les termes de même nature. Un signe « − » devant une parenthèse change tous les signes.
+programme:
+  attendus:
+    - "Développer par simple et double distributivité, factoriser et réduire des expressions algébriques simples."
+    - "Déterminer l'opposé d'une expression : $-(3x - 7) = -3x + 7$."
+    - "Utiliser le calcul littéral pour traduire une propriété générale (la distributivité) ou pour valider ou réfuter une conjecture."
+  horsProgramme:
+    - "Les identités remarquables $(a + b)^2$ et $(a - b)^2$ ne figurent pas dans les attendus de 3e ; seule la différence de deux carrés (fiche voisine) est au programme."
+    - "Les expressions longues ou avec plusieurs variables : le programme parle de « cas très simples »."
+comprendre: |
+  La **distributivité** exprime qu'une multiplication « se distribue » sur une somme : $3(2x + 1) = 3 \times 2x + 3 \times 1 =
+  6x + 3$. Pour un produit de deux sommes, on multiplie **chaque terme de la première parenthèse par chaque terme de la
+  seconde** : $(2x - 3)(5x + 7) = 2x \times 5x + 2x \times 7 + (-3) \times 5x + (-3) \times 7 = 10x^2 + 14x - 15x - 21$. Il y a
+  quatre produits à calculer. On **réduit** ensuite : $14x - 15x = -x$, d'où $10x^2 - x - 21$.
+  Quand il y a un signe « − » devant une parenthèse, on multiplie par $-1$ : tous les signes changent. $-(3x - 7) = -3x + 7$.
+  **Factoriser**, c'est le travail inverse : repérer un facteur commun et le mettre devant. $12x^2 - 15x = 3x \times 4x - 3x
+  \times 5 = 3x(4x - 5)$. Pour vérifier une factorisation, on redéveloppe : on doit retrouver l'expression de départ.
+  On ne confond pas $x^2$ (x au carré) et $2x$ (le double de $x$) : on ne peut réduire que des termes de même nature.
+methode:
+  etapes:
+    - "Développer : multiplier chaque terme du premier facteur par chaque terme du second (en tenant compte des signes)."
+    - "Réduire : regrouper les termes de même nature ($x^2$ avec $x^2$, $x$ avec $x$, nombres entre eux)."
+    - "Factoriser : repérer le facteur commun (nombre, lettre, ou les deux), l'écrire devant, et mettre entre parenthèses ce qui reste."
+    - "Vérifier en redéveloppant la forme factorisée, ou en testant avec une valeur simple (par exemple $x = 1$ ou $x = 2$)."
+  redaction: "Sur la copie : $(2x - 3)(5x + 7) = 10x^2 + 14x - 15x - 21 = 10x^2 - x - 21$."
+exemples:
+  - enonce: "Développer et réduire $3(2x + 1) - (6 - x)$."
+    solution: "$3(2x + 1) - (6 - x) = 6x + 3 - 6 + x = 7x - 3$."
+    commentaire: "Le « − » devant $(6 - x)$ change les signes : $-6$ et $+x$."
+  - enonce: "Développer $-4x(6 - 3x)$."
+    solution: "$-4x(6 - 3x) = -4x \\times 6 + (-4x) \\times (-3x) = -24x + 12x^2 = 12x^2 - 24x$."
+    commentaire: "On range en général par puissances décroissantes."
+  - enonce: "Développer et réduire $(2x - 3)(5x + 7)$."
+    solution: "$(2x - 3)(5x + 7) = 10x^2 + 14x - 15x - 21 = 10x^2 - x - 21$."
+    commentaire: "Quatre produits, puis réduction de $14x - 15x$."
+  - enonce: "Factoriser $5a + 15b$ puis $12x^2 - 15x$."
+    solution: "$5a + 15b = 5(a + 3b)$. $12x^2 - 15x = 3x(4x - 5)$."
+    commentaire: "Pour la seconde, le facteur commun est $3x$ : on le cherche dans les nombres (3) et dans les lettres ($x$)."
+contreExemples:
+  - enonce: "« $(x + 3)(x + 2) = x^2 + 6$ »"
+    pourquoiFaux: "On a multiplié seulement les premiers et les derniers termes. Il faut quatre produits : $(x + 3)(x + 2) = x^2 + 2x + 3x + 6 = x^2 + 5x + 6$."
+  - enonce: "« $-(3x - 7) = -3x - 7$ »"
+    pourquoiFaux: "Le signe « − » devant la parenthèse s'applique à chaque terme : $-(3x - 7) = -3x + 7$. Pour $x = 1$, le membre de gauche vaut $4$ et celui de droite $-10$ : ils ne sont pas égaux."
+erreursFrequentes:
+  - erreur: "Oublier de distribuer le signe « − » ou ne multiplier que le premier terme de la parenthèse."
+    cause: "L'élève traite la parenthèse comme un bloc et ne pense pas à chaque terme."
+    commentAider: "Faire remplacer le « − » devant la parenthèse par « $\\times (-1)$ » : $3(2x + 1) - (6 - x) = 3(2x + 1) + (-1)(6 - x)$."
+  - erreur: "Additionner des termes qui ne sont pas de même nature ($3x + 4x^2 = 7x^3$)."
+    cause: "L'élève calcule sur les coefficients sans regarder les lettres et les exposants."
+    commentAider: "Remplacer $x$ par une valeur : pour $x = 2$, $3x + 4x^2 = 6 + 16 = 22$, alors que $7x^3 = 56$."
+expliquer:
+  - "Visualiser la double distributivité avec un rectangle de côtés $(x + 3)$ et $(x + 2)$ découpé en quatre rectangles : un carré de côté $x$ (aire $x^2$), deux rectangles ($2x$ et $3x$) et un rectangle $3 \\times 2$ : on additionne les quatre aires."
+  - "Utiliser les nombres pour contrôler : $7 \\times 12 = 7 \\times 10 + 7 \\times 2$. On retrouve la distributivité simple, qui marche aussi avec des lettres."
+  - "Pour factoriser, penser à « rassembler » : $5a + 15b$, c'est 5 fois $a$ plus 5 fois $3b$ ; on sort le 5."
+questions:
+  - question: "Développer $2(x - 5)$."
+    reponseAttendue: "$2x - 10$."
+  - question: "Développer et réduire $(x + 1)(x + 4)$."
+    reponseAttendue: "$x^2 + 4x + x + 4 = x^2 + 5x + 4$."
+  - question: "Factoriser $6x + 9$."
+    reponseAttendue: "$3(2x + 3)$."
+  - question: "Que vaut $-(x - 4)$ ?"
+    reponseAttendue: "$-x + 4$."
+vocabulaire:
+  - terme: "développer"
+    definition: "Transformer un produit en somme (ou en différence) en distribuant la multiplication."
+  - terme: "factoriser"
+    definition: "Transformer une somme en produit en repérant un facteur commun."
+  - terme: "réduire"
+    definition: "Regrouper les termes de même nature pour écrire l'expression le plus simplement possible."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

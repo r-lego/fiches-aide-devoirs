@@ -1,0 +1,84 @@
+id: maths/identite-a2-b2-3e
+titre: "Factoriser a² − b² et développer (a + b)(a − b)"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.identite-a2-b2
+prerequis: [maths/distributivite-double-3e, maths/puissances-carre-cube-5e, maths/racine-carree-4e]
+voirAussi: [maths/equation-produit-x2-3e]
+dureeLecture: 4
+enBref: >
+  Une différence de deux carrés se factorise : $a^2 - b^2 = (a + b)(a - b)$. Et inversement, $(a + b)(a - b) = a^2 - b^2$ :
+  les termes en $ab$ s'annulent. On reconnaît $a^2$ et $b^2$ comme des carrés (dont $4x^2 = (2x)^2$), puis on écrit le produit.
+programme:
+  attendus:
+    - "Factoriser une expression du type $a^2 - b^2$ (par exemple $x^2 - 64$ ou $4x^2 - 49$)."
+    - "Développer une expression du type $(a + b)(a - b)$ (par exemple $(2x - 5)(2x + 5)$)."
+    - "Utiliser cette identité pour factoriser, par exemple en vue de résoudre une équation produit."
+  horsProgramme:
+    - "Les identités $(a + b)^2$ et $(a - b)^2$ ne sont pas dans les attendus de 3e."
+comprendre: |
+  Quand on développe $(a + b)(a - b)$ avec la double distributivité, on obtient $a^2 - ab + ab - b^2$. Les deux termes du
+  milieu se compensent : il reste $a^2 - b^2$. C'est une égalité vraie pour toutes les valeurs de $a$ et $b$ : une **identité**.
+  Lue de droite à gauche, elle sert à **factoriser** une différence de deux carrés :
+  $x^2 - 64 = x^2 - 8^2 = (x - 8)(x + 8)$.
+  Il faut reconnaître deux carrés séparés par un signe « − ». Un coefficient peut se cacher :
+  $4x^2 = (2x)^2$ et $49 = 7^2$, donc $4x^2 - 49 = (2x - 7)(2x + 7)$. Un nombre qui n'est pas un carré parfait s'écrit avec
+  une racine carrée : $x^2 - 13 = x^2 - (\sqrt{13})^2 = (x - \sqrt{13})(x + \sqrt{13})$.
+  Attention : une **somme** de deux carrés comme $x^2 + 9$ ne se factorise pas par cette identité.
+  Le facteur commun peut aussi servir d'abord : $16x^2 - 144 = 16(x^2 - 9) = 16(x - 3)(x + 3)$.
+methode:
+  etapes:
+    - "Vérifier qu'il y a bien une différence (un « − ») entre deux termes qui sont des carrés."
+    - "Écrire chaque terme sous forme d'un carré : $a^2$ et $b^2$ (par exemple $4x^2 = (2x)^2$, $64 = 8^2$)."
+    - "Repérer $a$ et $b$, puis écrire $(a + b)(a - b)$."
+    - "Vérifier en redéveloppant : les termes du milieu doivent s'annuler."
+  redaction: "Sur la copie : $4x^2 - 49 = (2x)^2 - 7^2 = (2x - 7)(2x + 7)$."
+exemples:
+  - enonce: "Factoriser $x^2 - 64$ et développer $(x + 6)(x - 6)$."
+    solution: "$x^2 - 64 = x^2 - 8^2 = (x - 8)(x + 8)$. $(x + 6)(x - 6) = x^2 - 6^2 = x^2 - 36$."
+    commentaire: null
+  - enonce: "Factoriser $4x^2 - 49$ et développer $(2x - 5)(2x + 5)$."
+    solution: "$4x^2 - 49 = (2x)^2 - 7^2 = (2x - 7)(2x + 7)$. $(2x - 5)(2x + 5) = (2x)^2 - 5^2 = 4x^2 - 25$."
+    commentaire: "Le carré de $2x$ est $4x^2$, pas $2x^2$."
+  - enonce: "Factoriser $16x^2 - 144$."
+    solution: "Méthode 1 : $16x^2 - 144 = (4x)^2 - 12^2 = (4x - 12)(4x + 12)$. Méthode 2 : $16x^2 - 144 = 16(x^2 - 9) = 16(x - 3)(x + 3)$."
+    commentaire: "Les deux résultats sont égaux ($4x - 12 = 4(x - 3)$ et $4x + 12 = 4(x + 3)$). La seconde est entièrement factorisée."
+  - enonce: "Factoriser $x^2 - 13$."
+    solution: "$x^2 - 13 = x^2 - (\\sqrt{13})^2 = (x - \\sqrt{13})(x + \\sqrt{13})$."
+    commentaire: "13 n'est pas un carré parfait, on utilise la racine carrée."
+contreExemples:
+  - enonce: "« $x^2 + 9 = (x + 3)(x - 3)$ »"
+    pourquoiFaux: "$(x + 3)(x - 3) = x^2 - 9$ et non $x^2 + 9$. L'identité concerne une différence de carrés."
+  - enonce: "« $4x^2 - 49 = (4x - 7)(4x + 7)$ »"
+    pourquoiFaux: "La racine de $4x^2$ est $2x$, pas $4x$. En redéveloppant, $(4x - 7)(4x + 7) = 16x^2 - 49$. La bonne factorisation est $(2x - 7)(2x + 7)$."
+erreursFrequentes:
+  - erreur: "Écrire $(a - b)(a - b)$ ou $(a + b)(a + b)$ au lieu de $(a + b)(a - b)$."
+    cause: "L'élève oublie qu'il faut un facteur avec « + » et un avec « − »."
+    commentAider: "Faire redévelopper : $(x - 8)(x - 8) = x^2 - 16x + 64$, qui ne ressemble pas à $x^2 - 64$."
+  - erreur: "Mal identifier $a$ quand il y a un coefficient ($4x^2$ donne $4x$)."
+    cause: "L'élève regarde le nombre devant la lettre sans chercher la racine carrée du terme entier."
+    commentAider: "Demander : « Quel nombre au carré donne $4x^2$ ? » en écrivant $4x^2 = 2x \\times 2x$."
+expliquer:
+  - "Faire tester avec des nombres : $(10 + 3)(10 - 3) = 13 \\times 7 = 91$ et $10^2 - 3^2 = 100 - 9 = 91$. L'identité devient concrète."
+  - "Calcul mental : $99 \\times 101 = (100 - 1)(100 + 1) = 100^2 - 1 = 9\\,999$. L'identité sert aussi à calculer vite."
+  - "Représenter $a^2 - b^2$ par un grand carré de côté $a$ dont on retire un petit carré de côté $b$ : le reste se découpe en un rectangle de dimensions $(a + b)$ et $(a - b)$."
+questions:
+  - question: "Factoriser $x^2 - 25$."
+    reponseAttendue: "$(x - 5)(x + 5)$."
+  - question: "Développer $(x + 1)(x - 1)$."
+    reponseAttendue: "$x^2 - 1$."
+  - question: "Factoriser $9x^2 - 1$."
+    reponseAttendue: "$(3x - 1)(3x + 1)$."
+  - question: "Calculer mentalement $99 \\times 101$ avec cette identité."
+    reponseAttendue: "$(100 - 1)(100 + 1) = 100^2 - 1^2 = 9\\,999$."
+vocabulaire:
+  - terme: "identité"
+    definition: "Égalité vraie quelle que soit la valeur donnée aux lettres."
+  - terme: "différence de deux carrés"
+    definition: "Expression de la forme $a^2 - b^2$."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

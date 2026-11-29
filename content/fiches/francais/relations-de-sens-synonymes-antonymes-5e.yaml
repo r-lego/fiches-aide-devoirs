@@ -78,5 +78,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement unique couvert (synonymie, antonymie, mot plus général / plus précis, nommage des relations)."
+      - "Point d'attention mineur : le classement par degré de généralité et d'intensité est un objectif officiel de 4e (« Maitriser le classement par degré d'intensité et de généralité »). Ici il reste léger (pas d'hyperonyme exigé, échelle tiède/chaud/brulant en simple piste) ; à surveiller si l'on veut être strict."
+      - "Exemple « il aperçoit le paysage » (regard rapide) un peu maladroit mais acceptable. Aucune correction faite."
   majLe: 2026-11-28

@@ -82,5 +82,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item « Caractériser le parallélisme par les angles » couvert dans le cœur (propriété et réciproque, exemples chiffrés recalculés, contre-exemples réellement faux)."
+      - "Mineur : exemple 4, l'énoncé « angle adjacent à ce correspondant... de l'autre côté de (d₂) » est lourd ; résultat 128° correct."
+      - "Mineur : l'analogie des rails dans expliquer est seulement évoquée, non développée."
   majLe: 2026-11-28

@@ -17,11 +17,11 @@ programme:
     - "Vérifier une hypothèse et rechercher un sens dans un dictionnaire de langue."
     - "Utiliser le dictionnaire en version papier comme en version numérique : trouver l'entrée, lire les abréviations, choisir la bonne définition."
   horsProgramme:
-    - "Connaître l'étymologie détaillée de chaque mot : le dictionnaire peut la donner, mais elle n'est pas exigée ici."
+    - "Connaitre l'étymologie détaillée de chaque mot : le dictionnaire peut la donner, mais elle n'est pas exigée ici."
     - "Maitriser toutes les abréviations des dictionnaires : les plus courantes (nom, verbe, adjectif) suffisent."
 comprendre: |
   Chercher un mot dans le dictionnaire dès qu'il est inconnu n'est pas le bon premier réflexe : on perd le fil du texte
-  et on ne s'entraîne pas à comprendre. La démarche attendue en 5e a trois temps.
+  et on ne s'entraine pas à comprendre. La démarche attendue en 5e a trois temps.
   D'abord **déduire** : on relit la phrase, on cherche des indices (des mots proches de sens voisin ou opposé, la
   situation décrite), on regarde si le mot ressemble à un mot connu (même famille) ou s'il se décompose (préfixe, radical, suffixe).
   Ensuite **formuler une hypothèse** : « je pense que ce mot veut dire… », et la tester en remplaçant le mot par ma
@@ -87,5 +87,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (déduire/vérifier/rechercher ; dictionnaire papier et numérique) sont couverts dans attendus, comprendre, methode, exemples et questions."
+      - "Exemples, contre-exemples et orthographe (rectifiée) vérifiés : aucune erreur relevée. Aucune correction faite."
   majLe: 2026-11-28

@@ -1,0 +1,86 @@
+id: maths/effectifs-frequences-3e
+titre: "Effectifs et fréquences d'une série statistique"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.effectifs-frequences
+prerequis: [maths/effectifs-frequences-5e, maths/pourcentages-proportions-5e]
+voirAussi: [maths/histogrammes-3e, maths/etendue-3e]
+dureeLecture: 4
+enBref: >
+  L'effectif d'une valeur est le nombre de fois où elle apparaît. Sa fréquence est la part qu'elle
+  représente dans l'ensemble : effectif divisé par effectif total. On l'écrit en fraction, en nombre
+  décimal ou en pourcentage, et la somme des fréquences vaut 1 (soit 100 %).
+programme:
+  attendus:
+    - "Calculer des effectifs, y compris des effectifs cumulés comme « au moins », « au plus », « entre » à partir d'un tableau ou d'un diagramme."
+    - "Calculer des fréquences et les exprimer sous forme de fraction, de nombre décimal ou de pourcentage."
+    - "Lire ces informations dans un tableau, un diagramme en bâtons, un diagramme circulaire ou un histogramme."
+  horsProgramme: []
+comprendre: |
+  Une série statistique, c'est une liste de données : pointures, notes, nombre de frères et sœurs… L'**effectif**
+  d'une valeur est le nombre de fois où elle apparaît. L'**effectif total** est le nombre de données, c'est-à-dire
+  la somme de tous les effectifs.
+  La **fréquence** d'une valeur dit quelle part elle représente. Pour la calculer, on divise son effectif par l'effectif
+  total : $\text{fréquence} = \frac{\text{effectif}}{\text{effectif total}}$. Une fréquence est un nombre entre 0 et 1 ;
+  on l'écrit en fraction, en nombre décimal ou en pourcentage (0,25 $= \frac{1}{4} = 25\ \%$). La somme de toutes les
+  fréquences d'une série est égale à 1, soit 100 %.
+  On compare plus facilement des fréquences que des effectifs quand les groupes n'ont pas la même taille : 12 filles
+  dans une classe de 24 et 15 filles dans une classe de 30 donnent la même fréquence, 0,5.
+  Les questions de type « au moins 40 » (40 et plus), « au plus 42 » (42 et moins), « entre 38 et 41 » demandent d'**additionner
+  les effectifs** des valeurs concernées, puis éventuellement de diviser par l'effectif total. Attention au vocabulaire :
+  « au moins » et « au plus » incluent la valeur citée.
+methode:
+  etapes:
+    - "Repérer les valeurs de la série et leurs effectifs (dans le tableau ou le diagramme)."
+    - "Calculer l'effectif total en additionnant tous les effectifs."
+    - "Traduire la question : quelles valeurs sont concernées ? (attention à « au moins », « au plus », « entre », « strictement »)."
+    - "Additionner les effectifs des valeurs concernées."
+    - "Si on demande une fréquence : diviser par l'effectif total, puis l'écrire sous la forme demandée (fraction, décimal, pourcentage)."
+  redaction: "« L'effectif total est $4 + 6 + 10 + 8 + 5 + 4 + 3 = 40$. Il y a $8 + 5 + 4 + 3 = 20$ personnes qui chaussent au moins du 40, donc la fréquence est $\\frac{20}{40} = 0{,}5$, soit 50 %. »"
+exemples:
+  - enonce: "Un tableau donne les pointures de 40 personnes : 37 : 4 ; 38 : 6 ; 39 : 10 ; 40 : 8 ; 41 : 5 ; 42 : 4 ; 43 : 3. Quel est l'effectif total ? Quelle est la fréquence de la pointure 39 ?"
+    solution: "Effectif total : $4 + 6 + 10 + 8 + 5 + 4 + 3 = 40$. Fréquence de la pointure 39 : $\\frac{10}{40} = 0{,}25$, soit 25 %."
+  - enonce: "Avec le même tableau : combien de personnes chaussent au moins du 40 ? Combien chaussent entre 38 et 41 (inclus) ?"
+    solution: "Au moins du 40 : $8 + 5 + 4 + 3 = 20$ personnes. Entre 38 et 41 : $6 + 10 + 8 + 5 = 29$ personnes."
+    commentaire: "On additionne les effectifs des pointures concernées, bornes comprises. Le mot « inclus » est précisé ici pour lever l'ambiguïté de « entre »."
+  - enonce: "Avec le même tableau : quelle est la fréquence des personnes qui chaussent au plus du 42 ?"
+    solution: "Au plus du 42 : toutes les pointures sauf 43, soit $40 - 3 = 37$ personnes. Fréquence : $\\frac{37}{40} = 0{,}925$, soit 92,5 %."
+    commentaire: "On peut aussi additionner les effectifs de 37 à 42. Passer par « tout sauf la pointure 43 » évite des additions."
+contreExemples:
+  - enonce: "Sur l'exemple des pointures : « La fréquence de la pointure 39 est 10. »"
+    pourquoiFaux: "10 est l'effectif. La fréquence est $\\frac{10}{40} = 0{,}25$ : une fréquence est une part du total (comprise entre 0 et 1, ou entre 0 % et 100 %), jamais un nombre de personnes."
+  - enonce: "« Pour trois valeurs, les fréquences sont 0,4 ; 0,5 et 0,3. »"
+    pourquoiFaux: "La somme des fréquences d'une série doit être égale à 1 : ici $0{,}4 + 0{,}5 + 0{,}3 = 1{,}2$. Il y a une erreur dans les calculs."
+erreursFrequentes:
+  - erreur: "Diviser l'effectif par un autre effectif que l'effectif total (par exemple par l'effectif de la valeur la plus grande)."
+    cause: "L'élève ne repère pas qu'il faut comparer à l'ensemble de la série."
+    commentAider: "Demander : « Sur combien de personnes au total a-t-on posé la question ? » et le faire écrire d'abord."
+  - erreur: "Exclure la valeur citée dans « au moins » ou « au plus »."
+    cause: "Confusion avec « plus que » ou « moins que » du langage courant."
+    commentAider: "Faire écrire en chiffres : « au moins 40 » signifie 40, 41, 42… On peut illustrer avec « avoir au moins 10 ans »."
+expliquer:
+  - "Partager une tablette de chocolat en 40 carrés égaux (un par personne). La fréquence d'une pointure est la part de la tablette qu'occupent les carrés de cette pointure : 10 carrés sur 40, soit un quart."
+  - "Comparer deux classes de tailles différentes : le même nombre de filles ne veut pas dire la même part de filles. La fréquence permet de comparer des groupes de tailles différentes."
+  - "Pour vérifier un calcul, additionner toutes les fréquences : on doit retrouver 1 (ou 100 %)."
+questions:
+  - question: "Dans une série de 50 données, la valeur 7 apparaît 10 fois. Quelle est sa fréquence ?"
+    reponseAttendue: "$\\frac{10}{50} = 0{,}2$, soit 20 %."
+  - question: "Que vaut la somme de toutes les fréquences d'une série ?"
+    reponseAttendue: "1 (ou 100 %)."
+  - question: "« Au moins 40 » : quelles pointures compte-t-on ?"
+    reponseAttendue: "Les pointures 40, 41, 42, 43… : la valeur 40 est comprise."
+  - question: "Dans une classe de 24 élèves, 12 filles ; dans une classe de 30, 15 filles. Les deux classes ont-elles la même proportion de filles ?"
+    reponseAttendue: "Oui : $\\frac{12}{24} = \\frac{15}{30} = 0{,}5$."
+vocabulaire:
+  - terme: "effectif"
+    definition: "Nombre de fois où une valeur (ou une classe) apparaît dans la série."
+  - terme: "effectif total"
+    definition: "Nombre total de données de la série."
+  - terme: "fréquence"
+    definition: "Effectif d'une valeur divisé par l'effectif total ; on l'écrit en fraction, en nombre décimal ou en pourcentage."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

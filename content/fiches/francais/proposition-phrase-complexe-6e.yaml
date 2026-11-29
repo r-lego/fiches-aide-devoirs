@@ -86,5 +86,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items rattachés (proposition ; phrase simple ou complexe) sont couverts dans le cœur ; exemples et contre-exemples vérifiés (temps composé = un verbe, infinitif non conjugué)."
+      - "Pas de correction factuelle."
   majLe: 2026-11-28

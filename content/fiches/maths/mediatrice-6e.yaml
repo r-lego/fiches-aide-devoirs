@@ -84,5 +84,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Contenu vérifié (définition, propriété caractéristique, construction au compas, exemples recalculés : 4 cm > 3 cm, N à 5 cm de A et B avec AB = 6 cm : deux points possibles). Aucune correction."
+      - "expliquer, 3e piste : situation du point de rencontre équitable seulement nommée, peu développée (mineur)."
   majLe: 2026-11-28

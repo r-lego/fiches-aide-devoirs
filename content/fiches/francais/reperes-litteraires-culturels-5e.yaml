@@ -86,5 +86,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les 4 attendus de l'item (mots de l'univers de l'oeuvre, mémorisation d'un passage, repères, mise en relation) sont couverts dans le coeur. Dates vérifiées : Le Bourgeois gentilhomme 1670, Les Misérables 1862, Le Petit Prince 1943."
+      - "Mineur : le nombre « dix mots » (methode, questions) n'est pas dans le programme officiel ; à présenter comme une suggestion. Aucune correction factuelle."
   majLe: 2026-11-28

@@ -84,5 +84,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés : corrects ; contre-exemples réellement faux."
+      - "horsProgramme : division par un relatif et par une fraction placées en 4e, conforme au référentiel (relatifs-division, fractions-division)."
   majLe: 2026-11-28

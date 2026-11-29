@@ -17,7 +17,7 @@ programme:
     - "Développer une expression littérale de la forme k(a + b) ou k(a − b) (par exemple 3(x + 4))."
     - "Factoriser une somme ou une différence qui a un facteur commun simple (par exemple 5x + 15)."
   horsProgramme:
-    - "La double distributivité $(a + b)(c + d)$ : elle est étudiée en 4e."
+    - "La double distributivité $(a + b)(c + d)$ : elle est étudiée en 3e."
     - "Les identités remarquables : elles viennent en 3e."
 comprendre: |
   Une multiplication par une somme se « distribue » sur chaque terme. Pour $4 \times 13$, on peut penser
@@ -90,5 +90,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle : horsProgramme annonçait la double distributivité « en 4e » ; le référentiel la place en 3e (double-distributivite, 3e) ; la 4e ne traite que la distributivité simple. Remplacé par « 3e »."
+      - "Tous les calculs et vérifications numériques recalculés : corrects ; les deux rattachements (distributivité simple numérique, k(a ± b) avec lettres) sont couverts."
   majLe: 2026-11-28

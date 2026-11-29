@@ -1,0 +1,84 @@
+id: maths/equation-premier-degre-3e
+titre: "Résoudre une équation du premier degré"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.equation-premier-degre
+prerequis: [maths/equations-simples-5e, maths/equation-premier-degre-4e, maths/distributivite-double-3e]
+voirAussi: [maths/mise-en-equation-3e, maths/equation-produit-x2-3e]
+dureeLecture: 5
+enBref: >
+  Résoudre une équation, c'est trouver la ou les valeurs de l'inconnue qui rendent l'égalité vraie. Pour une équation du
+  premier degré, on isole l'inconnue en faisant la même opération des deux côtés : on regroupe les termes en $x$ d'un côté,
+  les nombres de l'autre, puis on divise. On vérifie en remplaçant.
+programme:
+  attendus:
+    - "Résoudre algébriquement des équations du premier degré, avec des nombres relatifs, décimaux ou fractionnaires (par exemple $7x = 5$, $4x - 8 = 7x + 4$)."
+    - "Résoudre des équations avec des parenthèses à développer d'abord (par exemple $5(7 - 2{,}2x) = 9 - 6x$)."
+    - "Vérifier une solution en remplaçant l'inconnue, et conclure par une phrase."
+  horsProgramme:
+    - "Les équations avec l'inconnue au dénominateur ou les équations du second degré en général ne sont pas au programme (seules $x^2 = a$ et les équations produits le sont, voir la fiche voisine)."
+comprendre: |
+  Une **équation** est une égalité qui contient une **inconnue** ($x$). La **solution** est la valeur de $x$ qui rend l'égalité
+  vraie. Imaginez une balance en équilibre : on peut ajouter ou retirer la même chose des deux côtés, ou multiplier ou diviser
+  les deux côtés par le même nombre non nul, sans casser l'équilibre.
+  Pour résoudre $4x - 8 = 7x + 4$ : on regroupe les $x$ d'un côté ($4x - 7x = 4 + 8$), ce qui donne $-3x = 12$, puis on divise par
+  $-3$ : $x = -4$. S'il y a des parenthèses, on commence par les développer et réduire chaque membre.
+  Certaines équations sont assez simples pour être résolues directement : $x + 9 = 5$ donne $x = -4$ ; $7x = 5$ donne
+  $x = \frac{5}{7}$ (une fraction : la solution n'est pas toujours un nombre entier ni décimal).
+  Enfin, on **vérifie** en remplaçant $x$ par la solution dans les deux membres : on doit trouver le même nombre.
+methode:
+  etapes:
+    - "Développer et réduire chaque membre s'il y a des parenthèses."
+    - "Regrouper les termes en $x$ d'un côté et les nombres de l'autre, en changeant le signe d'un terme qui change de côté."
+    - "Réduire pour obtenir une équation de la forme $ax = b$."
+    - "Diviser les deux membres par $a$ (non nul) pour obtenir $x = \\frac{b}{a}$."
+    - "Vérifier avec la solution, puis conclure par une phrase : « La solution de l'équation est … »."
+  redaction: "Sur la copie : $4x - 8 = 7x + 4$ ; $4x - 7x = 4 + 8$ ; $-3x = 12$ ; $x = \\frac{12}{-3} = -4$. Vérification : $4 \\times (-4) - 8 = -24$ et $7 \\times (-4) + 4 = -24$. La solution est $-4$."
+exemples:
+  - enonce: "Résoudre rapidement $-3x = 12$, puis $x + 9 = 5$, puis $7x = 5$."
+    solution: "$-3x = 12$ donne $x = -4$. $x + 9 = 5$ donne $x = 5 - 9 = -4$. $7x = 5$ donne $x = \\frac{5}{7}$."
+    commentaire: "Dans le troisième cas, la solution est une fraction, et on la laisse comme telle."
+  - enonce: "Résoudre $4x - 8 = 7x + 4$."
+    solution: "$4x - 7x = 4 + 8$ ; $-3x = 12$ ; $x = -4$. Vérification : $4 \\times (-4) - 8 = -24$ et $7 \\times (-4) + 4 = -24$."
+    commentaire: null
+  - enonce: "Résoudre $5(7 - 2{,}2x) = 9 - 6x$."
+    solution: "On développe : $35 - 11x = 9 - 6x$. Puis $35 - 9 = 11x - 6x$ ; $26 = 5x$ ; $x = \\frac{26}{5} = 5{,}2$. Vérification : $5(7 - 2{,}2 \\times 5{,}2) = 5 \\times (-4{,}44) = -22{,}2$ et $9 - 6 \\times 5{,}2 = -22{,}2$."
+    commentaire: "Quand on veut garder les $x$ du côté positif, on regroupe à droite : ici on a mis les $x$ à droite pour avoir $5x$ et non $-5x$."
+contreExemples:
+  - enonce: "« $x + 9 = 5$ donc $x = 14$ »"
+    pourquoiFaux: "On a ajouté 9 au lieu de le retrancher. En remplaçant : $14 + 9 = 23 \\neq 5$. La solution est $x = 5 - 9 = -4$."
+  - enonce: "« $4x - 8 = 7x + 4$ donc $3x = 12$ »"
+    pourquoiFaux: "$4x - 7x = -3x$ et non $3x$ : l'erreur de signe donne $x = 4$, or $4 \\times 4 - 8 = 8$ et $7 \\times 4 + 4 = 32$ ne sont pas égaux. La bonne équation est $-3x = 12$."
+erreursFrequentes:
+  - erreur: "Changer de côté sans changer de signe, ou oublier de développer une parenthèse correctement."
+    cause: "L'élève retient « on passe de l'autre côté » sans comprendre qu'on ajoute ou retire la même quantité des deux côtés."
+    commentAider: "Faire écrire l'opération des deux côtés : « je retire $7x$ à gauche et à droite »."
+  - erreur: "Ne pas vérifier la solution, ou conclure sans phrase."
+    cause: "L'élève considère que le calcul est terminé quand il trouve une valeur."
+    commentAider: "Prendre l'habitude de remplacer $x$ dans les deux membres : si les résultats diffèrent, il y a une erreur de signe ou de calcul."
+expliquer:
+  - "Utiliser une balance à deux plateaux : $4x - 8 = 7x + 4$ ; on retire la même masse des deux côtés pour garder l'équilibre. Les « $x$ » sont des sacs inconnus de même masse."
+  - "Raconter la résolution à l'envers : pour $x + 9 = 5$, « quel nombre ajouté à 9 donne 5 ? ». L'élève trouve $-4$ en réfléchissant avant de calculer."
+  - "Insister sur la vérification : c'est le seul moyen sûr de savoir si la solution est juste sans la corrigé."
+questions:
+  - question: "Résoudre $3x + 5 = 20$."
+    reponseAttendue: "$3x = 15$ donc $x = 5$."
+  - question: "Résoudre $2x - 7 = 5x + 2$."
+    reponseAttendue: "$2x - 5x = 2 + 7$ ; $-3x = 9$ ; $x = -3$."
+  - question: "Résoudre $4(x - 1) = 12$."
+    reponseAttendue: "$4x - 4 = 12$ ; $4x = 16$ ; $x = 4$ (ou $x - 1 = 3$ directement)."
+  - question: "Comment vérifier que $-3$ est solution de $2x - 7 = 5x + 2$ ?"
+    reponseAttendue: "$2 \\times (-3) - 7 = -13$ et $5 \\times (-3) + 2 = -13$ : les deux membres sont égaux."
+vocabulaire:
+  - terme: "équation"
+    definition: "Égalité contenant une inconnue, que l'on cherche à rendre vraie."
+  - terme: "solution"
+    definition: "Valeur de l'inconnue pour laquelle l'égalité est vraie."
+  - terme: "membre"
+    definition: "Chaque côté du signe égal : le membre de gauche et le membre de droite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

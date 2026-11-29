@@ -1,0 +1,91 @@
+id: maths/puissances-exposants-negatifs-notation-scientifique-3e
+titre: "Puissances à exposants positifs ou négatifs et notation scientifique"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.puissances-simplifier-ecriture
+  - college-c4-2020.maths.3e.nombres-calculs.puissances-notation-scientifique
+prerequis: [maths/puissances-valeur-numerique-5e, maths/notation-scientifique-4e, maths/puissances-nombre-4e]
+voirAussi: [maths/grandeurs-composees-conversions-3e]
+dureeLecture: 5
+enBref: >
+  Une puissance est une écriture courte pour une multiplication répétée : $a^n$ compte $n$ facteurs égaux à $a$.
+  Avec un exposant négatif, on obtient un inverse : $10^{-2} = \frac{1}{100} = 0{,}01$. La notation scientifique
+  écrit un nombre sous la forme $a \times 10^n$, avec $a$ compris entre 1 et 10 (10 exclu), ce qui aide pour les très grands ou très petits nombres.
+programme:
+  attendus:
+    - "Utiliser les puissances d'exposants positifs ou négatifs pour simplifier l'écriture de produits (par exemple $8 \\times 8 \\times 8 \\times 8 \\times 8 = 8^5$ ou $\\frac{1}{100} = 10^{-2}$)."
+    - "Effectuer des calculs numériques simples avec des puissances, en revenant à la définition plutôt qu'à une formule (produit et quotient de puissances de même base)."
+    - "Écrire un nombre en notation scientifique et résoudre des problèmes avec des très grands ou très petits nombres (nombre de bactéries, masse d'un atome…)."
+  horsProgramme:
+    - "Les formules générales sur les puissances ($a^m \\times a^n = a^{m+n}$, etc.) ne sont pas à faire apprendre par cœur : le programme demande de repartir de la définition."
+    - "Les exposants non entiers (racines, puissances $\\frac{1}{2}$) relèvent du lycée."
+comprendre: |
+  Une **puissance** abrège un produit de facteurs égaux : $5^4 = 5 \times 5 \times 5 \times 5 = 625$. Le petit nombre
+  en haut, l'**exposant**, compte les facteurs. Pour un exposant négatif, on passe à l'inverse :
+  $5^{-2} = \frac{1}{5^2} = \frac{1}{25}$. Ainsi $10^{-3} = \frac{1}{1\,000} = 0{,}001$ : l'exposant négatif ne rend pas le
+  nombre négatif, il le rend « petit ».
+  On calcule un produit ou un quotient de puissances de même base en écrivant les facteurs, comme dans le programme :
+  $10^5 \times 10^2 = (10 \times 10 \times 10 \times 10 \times 10) \times (10 \times 10) = 10^7$, et
+  $\frac{10^5}{10^2} = 10^3$ car on simplifie deux facteurs en haut avec deux en bas.
+  La **notation scientifique** écrit un nombre positif sous la forme $a \times 10^n$, avec $1 \leqslant a < 10$ et $n$ entier
+  relatif. Exemple : $45\,000\,000 = 4{,}5 \times 10^7$ et $0{,}00032 = 3{,}2 \times 10^{-4}$. Elle sert à comparer des ordres
+  de grandeur et à calculer avec de très grands ou très petits nombres.
+methode:
+  etapes:
+    - "Pour simplifier un produit, compter les facteurs identiques : la base est le facteur, l'exposant est leur nombre."
+    - "Pour un exposant négatif, écrire l'inverse de la puissance de même exposant positif : $a^{-n} = \\frac{1}{a^n}$."
+    - "Pour multiplier ou diviser des puissances de même base, écrire les facteurs ou penser à la définition, puis simplifier."
+    - "Pour la notation scientifique, placer la virgule après le premier chiffre non nul, puis compter de combien de rangs elle s'est déplacée : cela donne l'exposant de 10 (positif si le nombre est grand, négatif s'il est inférieur à 1)."
+    - "Dans un problème, écrire les données en notation scientifique, calculer, puis vérifier l'ordre de grandeur."
+  redaction: "Sur la copie : $10^5 \\times 10^{-2} = \\frac{10^5}{10^2} = \\frac{10 \\times 10 \\times 10 \\times 10 \\times 10}{10 \\times 10} = 10^3$."
+exemples:
+  - enonce: "Simplifier l'écriture de $8 \\times 8 \\times 8 \\times 8 \\times 8$, de $0{,}3 \\times 0{,}3 \\times 0{,}3 \\times 0{,}3$ et de $\\frac{1}{5 \\times 5 \\times 5}$."
+    solution: "$8 \\times 8 \\times 8 \\times 8 \\times 8 = 8^5$. $0{,}3 \\times 0{,}3 \\times 0{,}3 \\times 0{,}3 = 0{,}3^4$. $\\frac{1}{5 \\times 5 \\times 5} = \\frac{1}{5^3} = 5^{-3}$."
+    commentaire: "On compte les facteurs : 5, 4, puis 3 facteurs. Le dernier est un inverse, donc l'exposant est négatif."
+  - enonce: "Écrire sans exposant $10^{-3}$ et $2^{-3}$."
+    solution: "$10^{-3} = \\frac{1}{10^3} = \\frac{1}{1\\,000} = 0{,}001$. $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8} = 0{,}125$."
+    commentaire: null
+  - enonce: "Calculer $(4 \\times 10^5) \\times (3 \\times 10^{-2})$ et donner le résultat en notation scientifique."
+    solution: "$(4 \\times 10^5) \\times (3 \\times 10^{-2}) = 12 \\times 10^5 \\times 10^{-2} = 12 \\times 10^3 = 1{,}2 \\times 10^4$."
+    commentaire: "12 n'est pas compris entre 1 et 10 : on le réécrit $1{,}2 \\times 10^1$, d'où $1{,}2 \\times 10^4$."
+  - enonce: "Une bactérie se divise en deux toutes les 30 minutes. Combien y en a-t-il au bout de 18 h, en partant d'une seule ?"
+    solution: "En 18 h, il y a $18 \\times 2 = 36$ périodes de 30 minutes, donc $2^{36} = 68\\,719\\,476\\,736$ bactéries, soit environ $6{,}87 \\times 10^{10}$, c'est-à-dire près de 69 milliards."
+    commentaire: "On vérifie : $2^{10} = 1\\,024$, donc $2^{30}$ est un peu plus d'un milliard et $2^{36} = 2^{30} \\times 64$ dépasse 64 milliards. L'ordre de grandeur est cohérent."
+contreExemples:
+  - enonce: "« $2^{-3} = -8$ »"
+    pourquoiFaux: "Un exposant négatif ne change pas le signe : $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8} = 0{,}125$, qui est positif et petit."
+  - enonce: "« $12 \\times 10^3$ est l'écriture scientifique de 12 000 »"
+    pourquoiFaux: "Le nombre qui multiplie la puissance de 10 doit être compris entre 1 et 10 (10 exclu). L'écriture scientifique est $1{,}2 \\times 10^4$."
+erreursFrequentes:
+  - erreur: "Multiplier la base par l'exposant ($4^3 = 12$) ou multiplier les bases ($10^2 \\times 10^3 = 100^5$)."
+    cause: "L'élève ne voit pas la puissance comme une multiplication répétée et applique une règle mal retenue."
+    commentAider: "Faire écrire tous les facteurs : $10^2 \\times 10^3 = (10 \\times 10) \\times (10 \\times 10 \\times 10)$, soit cinq facteurs 10, donc $10^5$."
+  - erreur: "Croire qu'un exposant négatif donne un nombre négatif."
+    cause: "Le signe « − » devant l'exposant est confondu avec le signe du nombre."
+    commentAider: "Passer par une suite : $10^2 = 100$, $10^1 = 10$, $10^0 = 1$, puis $10^{-1} = 0{,}1$ : on divise par 10 à chaque pas, le nombre reste positif."
+expliquer:
+  - "Faire écrire une suite de puissances de 10 qui descend : 1 000, 100, 10, 1, puis 0,1, 0,01, 0,001. À chaque pas, l'exposant baisse de 1 et le nombre est divisé par 10. L'élève constate que les exposants négatifs prolongent naturellement la suite."
+  - "Pour la notation scientifique, comparer à un zoom sur une carte : on garde les chiffres significatifs devant la virgule, et la puissance de 10 dit à quelle échelle on regarde (millions, millièmes…)."
+  - "Pour un produit comme $10^5 \\times 10^{-2}$, demander à l'élève de l'écrire en fraction et de barrer les facteurs communs : cela évite d'apprendre une formule."
+questions:
+  - question: "Écrire $10^{-2}$ sous forme décimale."
+    reponseAttendue: "$10^{-2} = \\frac{1}{100} = 0{,}01$."
+  - question: "Écrire $0{,}0007$ en notation scientifique."
+    reponseAttendue: "$7 \\times 10^{-4}$ : la virgule a été déplacée de 4 rangs vers la droite."
+  - question: "Simplifier $2^3 \\times 2^4$ et vérifier."
+    reponseAttendue: "$2^3 \\times 2^4 = 2^7 = 128$ ; en effet $8 \\times 16 = 128$."
+  - question: "Écrire $5^{-1}$ sous forme de fraction."
+    reponseAttendue: "$5^{-1} = \\frac{1}{5}$."
+vocabulaire:
+  - terme: "exposant"
+    definition: "Le petit nombre en haut à droite : il compte les facteurs égaux (exposant positif) ou donne l'inverse (exposant négatif)."
+  - terme: "notation scientifique"
+    definition: "Écriture $a \\times 10^n$ avec $1 \\leqslant a < 10$ et $n$ entier relatif."
+  - terme: "ordre de grandeur"
+    definition: "Valeur approchée, souvent une puissance de 10, qui donne la taille d'un nombre."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

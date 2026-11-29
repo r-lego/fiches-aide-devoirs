@@ -1,0 +1,85 @@
+id: maths/fractions-irreductibles-3e
+titre: "Simplifier une fraction pour la rendre irréductible"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.fractions-irreductibles
+prerequis: [maths/facteurs-premiers-3e, maths/egalite-fractions-4e, maths/fractions-comparaison-5e]
+voirAussi: [maths/rationnels-operations-3e, maths/divisibilite-problemes-3e]
+dureeLecture: 4
+enBref: >
+  Une fraction est irréductible quand on ne peut plus la simplifier : le numérateur et le dénominateur n'ont plus d'autre
+  diviseur commun que 1. Pour y arriver, on divise le haut et le bas par un diviseur commun, autant de fois que nécessaire,
+  ou on décompose les deux nombres en facteurs premiers.
+programme:
+  attendus:
+    - "Simplifier une fraction pour la rendre irréductible, avec des petits nombres (en question flash) comme avec des nombres plus grands (par exemple $\\frac{340}{140}$ ou $\\frac{3102}{1407}$)."
+    - "Utiliser les critères de divisibilité (2, 3, 5, 9, 10) et la décomposition en facteurs premiers pour trouver les diviseurs communs."
+    - "Donner le résultat d'un calcul sur les fractions sous forme irréductible."
+  horsProgramme:
+    - "L'algorithme d'Euclide pour calculer un plus grand diviseur commun n'est pas exigé : diviser par des diviseurs communs successifs ou utiliser les facteurs premiers suffit."
+comprendre: |
+  Simplifier une fraction, c'est l'écrire avec un numérateur et un dénominateur plus petits **sans changer sa valeur** :
+  on divise le haut et le bas par le même nombre. Ainsi $\frac{30}{66} = \frac{30 \div 6}{66 \div 6} = \frac{5}{11}$ : c'est la
+  même part du gâteau, découpée en parts plus grosses.
+  Une fraction est **irréductible** quand elle ne peut plus être simplifiée, c'est-à-dire quand son numérateur et son
+  dénominateur n'ont pas d'autre diviseur commun que 1. Ici, 5 et 11 n'ont que 1 en commun : $\frac{5}{11}$ est irréductible.
+  Pour y arriver, on peut procéder par étapes avec les critères de divisibilité (diviser par 2, par 3, par 5…) ou, plus
+  sûrement avec de grands nombres, décomposer le numérateur et le dénominateur en facteurs premiers, puis simplifier les
+  facteurs communs. Exemple : $\frac{340}{140} = \frac{2^2 \times 5 \times 17}{2^2 \times 5 \times 7} = \frac{17}{7}$.
+  Il n'est pas nécessaire de trouver tout de suite le plus gros diviseur commun : plusieurs étapes donnent le même résultat final.
+methode:
+  etapes:
+    - "Chercher un diviseur commun au numérateur et au dénominateur (critères de divisibilité par 2, 3, 5, 9, 10)."
+    - "Diviser le numérateur et le dénominateur par ce diviseur ; recommencer tant qu'un diviseur commun (autre que 1) existe."
+    - "Avec de grands nombres, décomposer le numérateur et le dénominateur en facteurs premiers et simplifier les facteurs communs."
+    - "Vérifier que la fraction obtenue est irréductible : aucun facteur premier commun."
+  redaction: "Sur la copie : $\\frac{340}{140} = \\frac{2 \\times 2 \\times 5 \\times 17}{2 \\times 2 \\times 5 \\times 7} = \\frac{17}{7}$."
+exemples:
+  - enonce: "Rendre irréductible $\\frac{30}{66}$."
+    solution: "$\\frac{30}{66} = \\frac{15}{33} = \\frac{5}{11}$ (divisions successives par 2 puis par 3)."
+    commentaire: "On pouvait aussi diviser directement par 6 : $\\frac{30 \\div 6}{66 \\div 6} = \\frac{5}{11}$."
+  - enonce: "Rendre irréductible $\\frac{12}{51}$."
+    solution: "12 et 51 sont divisibles par 3 : $\\frac{12}{51} = \\frac{4}{17}$. Or 4 et 17 n'ont que 1 comme diviseur commun : la fraction est irréductible."
+    commentaire: null
+  - enonce: "Rendre irréductible $\\frac{340}{140}$."
+    solution: "$340 = 2^2 \\times 5 \\times 17$ et $140 = 2^2 \\times 5 \\times 7$. Donc $\\frac{340}{140} = \\frac{17}{7}$."
+    commentaire: "On peut aussi diviser par 10 puis par 2 : $\\frac{340}{140} = \\frac{34}{14} = \\frac{17}{7}$."
+  - enonce: "Rendre irréductible $\\frac{3102}{1407}$."
+    solution: "$3\\,102 = 2 \\times 3 \\times 11 \\times 47$ et $1\\,407 = 3 \\times 7 \\times 67$. Le seul facteur commun est 3, donc $\\frac{3102}{1407} = \\frac{1034}{469}$."
+    commentaire: "Après simplification par 3, il ne reste aucun facteur premier commun : $\\frac{1034}{469}$ est irréductible."
+contreExemples:
+  - enonce: "« $\\frac{12}{18} = \\frac{6}{9}$ est la forme irréductible de $\\frac{12}{18}$. »"
+    pourquoiFaux: "6 et 9 sont encore divisibles par 3 : $\\frac{6}{9} = \\frac{2}{3}$. La forme irréductible est $\\frac{2}{3}$ ; on s'est arrêté trop tôt."
+  - enonce: "« $\\frac{8}{12} = \\frac{3}{7}$ en enlevant 5 en haut et en bas. »"
+    pourquoiFaux: "On ne retranche pas le même nombre : on divise. $\\frac{8}{12} = \\frac{2}{3}$, alors que $\\frac{3}{7} \\neq \\frac{2}{3}$."
+erreursFrequentes:
+  - erreur: "Soustraire (ou ajouter) le même nombre en haut et en bas au lieu de diviser."
+    cause: "L'élève confond avec la règle d'égalité des fractions par multiplication ou division."
+    commentAider: "Montrer avec un dessin que $\\frac{8}{12}$ et $\\frac{2}{3}$ représentent la même part, mais pas $\\frac{3}{7}$. Rappeler que « simplifier » veut dire diviser."
+  - erreur: "S'arrêter à une fraction simplifiée mais pas irréductible."
+    cause: "L'élève vérifie rarement s'il reste un diviseur commun."
+    commentAider: "Demander : « Les deux nombres sont-ils encore divisibles par 2 ? par 3 ? par 5 ? » avant de conclure."
+expliquer:
+  - "Dessiner une barre découpée en 12 parts dont 8 sont coloriées, puis regrouper les parts par 4 : on voit que la même longueur colorée correspond à 2 parts sur 3. Simplifier, c'est regrouper les parts."
+  - "Faire comparer deux fractions écrites par deux élèves (ou deux écritures) : si, en multipliant en croix, on trouve la même valeur, ce sont les mêmes nombres. La forme irréductible sert de « photo d'identité » d'une fraction."
+  - "Pour de grands nombres, prendre le temps de faire la décomposition en facteurs premiers sur le côté : c'est long mais fiable, et ça évite de chercher à l'oeil."
+questions:
+  - question: "Rendre irréductible $\\frac{18}{24}$."
+    reponseAttendue: "On divise par 6 : $\\frac{18}{24} = \\frac{3}{4}$."
+  - question: "$\\frac{15}{28}$ est-elle irréductible ?"
+    reponseAttendue: "Oui : $15 = 3 \\times 5$ et $28 = 2^2 \\times 7$ n'ont aucun facteur premier commun."
+  - question: "Rendre irréductible $\\frac{45}{60}$."
+    reponseAttendue: "On divise par 15 (ou par 5 puis par 3) : $\\frac{45}{60} = \\frac{3}{4}$."
+  - question: "Pourquoi la forme irréductible est-elle utile ?"
+    reponseAttendue: "Elle donne une écriture unique et simple d'un nombre, ce qui permet de comparer facilement deux résultats."
+vocabulaire:
+  - terme: "fraction irréductible"
+    definition: "Fraction dont le numérateur et le dénominateur n'ont pas d'autre diviseur commun que 1."
+  - terme: "diviseur commun"
+    definition: "Nombre qui divise à la fois le numérateur et le dénominateur."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

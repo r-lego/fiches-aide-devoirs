@@ -77,5 +77,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs et conversions recalculés : corrects ; les automatismes officiels (égalités à trous, écritures décimales, 2/3 de 12, 3/4 de 10 m) sont repris. Mineur : les égalités 1 − 1/2 et 1/2 − 1/4 de la liste officielle ne figurent pas explicitement dans les exemples. Aucune correction."
   majLe: 2026-11-28

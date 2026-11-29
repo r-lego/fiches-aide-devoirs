@@ -1,0 +1,98 @@
+id: francais/modes-indicatif-imperatif-5e
+titre: "Les modes indicatif et impératif"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.modes-indicatif-et-imperatif
+prerequis: [francais/morphologie-temps-simples-composes-5e, francais/types-de-phrases-5e]
+voirAussi: [francais/valeurs-temporelles-aspectuelles-5e]
+dureeLecture: 4
+enBref: >
+  Le mode dit comment on présente l'action. L'indicatif présente des faits réels, certains, dans tous les temps vus
+  jusqu'ici. L'impératif exprime un ordre, un conseil ou une consigne : il n'a que trois personnes (tu, nous, vous), pas de
+  sujet exprimé, et le verbe en -er perd le -s à la deuxième personne du singulier (« chante »).
+programme:
+  attendus:
+    - "Comprendre que le mode exprime la façon dont on présente l'action : réelle ou certaine (indicatif), demandée ou conseillée (impératif)."
+    - "Employer correctement l'indicatif dans ses différents temps."
+    - "Former l'impératif présent : trois personnes (tu, nous, vous), sans sujet exprimé."
+    - "Écrire correctement l'impératif : absence de -s pour « tu » avec les verbes en -er, formes d'être et d'avoir (sois, aie)."
+  horsProgramme:
+    - "Le subjonctif et les modes non personnels (infinitif, participe), traités à part."
+    - "L'impératif passé : à ne pas exiger."
+comprendre: |
+  Un **mode** indique la façon dont on présente le fait : comme réel, comme souhaité, comme ordonné.
+  **L'indicatif** est le mode des faits qu'on présente comme réels ou certains. Il contient les temps déjà vus : présent, futur simple, imparfait,
+  passé simple, passé composé, plus-que-parfait, futur antérieur… La terminologie officielle range aussi le conditionnel parmi les temps de l'indicatif ;
+  certains enseignants le classent comme un mode à part, il faut alors suivre la classe.
+  **L'impératif** sert à donner un ordre, un conseil, une consigne ou une demande. Il n'a que **trois formes** : « tu » (**chante**), « nous » (**chantons**),
+  « vous » (**chantez**). Le sujet n'est pas exprimé.
+  Attention à l'orthographe : les verbes en -er n'ont pas de -s à la deuxième personne du singulier (« chante », « va »). On met un trait d'union avec un pronom
+  qui suit (« dis-le », « donne-moi »). Les verbes « être » et « avoir » ont des formes particulières : « sois », « soyons », « soyez » ; « aie », « ayons », « ayez ».
+  À la forme négative, le pronom se place avant le verbe : « Ne le dis pas. »
+methode:
+  etapes:
+    - "Se demander ce que fait la phrase : elle présente un fait, ou elle donne un ordre ou un conseil ?"
+    - "Pour un ordre ou un conseil : repérer le verbe sans sujet exprimé. C'est l'impératif."
+    - "Choisir la personne : tu, nous (« faisons-le ensemble ») ou vous."
+    - "Conjuguer en partant du présent, en supprimant le sujet et le -s de « tu » pour les verbes en -er."
+    - "Si un pronom suit le verbe, ajouter un trait d'union ; à la forme négative, placer le pronom devant."
+  redaction: "À l'oral : « « Mange » est à l'impératif, il n'a pas de sujet et ne prend pas de -s car le verbe est en -er. »"
+exemples:
+  - enonce: "Quel mode : « Tu manges ta soupe. » et « Mange ta soupe ! » ?"
+    solution: "Indicatif présent dans le premier cas (un fait) ; impératif présent dans le second (un ordre)."
+    commentaire: "À l'impératif, le sujet « tu » disparait et le -s final tombe."
+  - enonce: "Écrire « chanter » à l'impératif présent avec « tu » : « … plus fort ! »"
+    solution: "**Chante** plus fort !"
+  - enonce: "Écrire « être » à l'impératif présent avec « tu » et « vous » : « … sage ! »"
+    solution: "**Sois** sage ! ; **Soyez** sages !"
+    commentaire: "« Être » a des formes à part, différentes de celles de l'indicatif présent."
+  - enonce: "Écrire à la forme négative : « Dis-le ! »"
+    solution: "Ne le dis pas !"
+    commentaire: "Le pronom passe devant le verbe et le trait d'union disparait."
+contreExemples:
+  - enonce: "(Phrase fausse) « Chantes plus fort ! »"
+    pourquoiFaux: "Avec un verbe en -er, l'impératif n'a pas de -s à la deuxième personne du singulier : « Chante plus fort ! »"
+  - enonce: "(Affirmation fausse) L'impératif se conjugue à toutes les personnes."
+    pourquoiFaux: "Il n'a que trois formes : « tu », « nous » et « vous », sans sujet exprimé."
+erreursFrequentes:
+  - erreur: "Mettre un -s à « chante », « ouvre » ou « va » à l'impératif."
+    cause: "L'élève copie la forme de l'indicatif (« tu chantes »)."
+    commentAider: "Faire comparer « tu chantes » et « chante ! » : à l'impératif, il n'y a plus de sujet ni de -s."
+  - erreur: "Écrire « soit » à la place de « sois »."
+    cause: "Confusion avec d'autres formes qui se prononcent de la même façon."
+    commentAider: "Faire relier « sois » à « tu » (« tu es » devient « sois »), puis apprendre les formes par cœur."
+  - erreur: "Oublier le trait d'union avec le pronom (« donne moi »)."
+    cause: "À l'oral, le trait d'union ne s'entend pas."
+    commentAider: "Rappeler : un pronom placé après l'impératif s'attache par un trait d'union."
+expliquer:
+  - "Comparer l'indicatif à un reportage (« voici ce qui se passe ») et l'impératif à une consigne dans un mode d'emploi (« faites ceci »). L'élève choisit le mode selon ce que le texte veut faire faire ou faire savoir."
+  - "Faire conjuguer les verbes d'une recette à l'impératif, puis à l'indicatif présent : l'élève constate la disparition du sujet et du -s."
+  - "Faire réaliser des affiches de consignes pour la classe, avec les trois personnes de l'impératif. L'élève s'exerce à les écrire."
+questions:
+  - question: "Écris « parler » à l'impératif présent avec « tu » et avec « nous »."
+    reponseAttendue: "Parle ; parlons."
+  - question: "Pourquoi n'écrit-on pas « Tu sois sage » pour donner un ordre ?"
+    reponseAttendue: "L'impératif n'a pas de sujet exprimé : « Sois sage ! »"
+  - question: "Écris « avoir » à l'impératif présent avec « vous »."
+    reponseAttendue: "Ayez."
+  - question: "Quel mode emploie-t-on dans une recette de cuisine ?"
+    reponseAttendue: "L'impératif, pour donner des consignes."
+vocabulaire:
+  - terme: "mode"
+    definition: "Façon dont le verbe présente l'action : réelle, demandée, souhaitée…"
+  - terme: "indicatif"
+    definition: "Mode des faits présentés comme réels ou certains."
+  - terme: "impératif"
+    definition: "Mode de l'ordre, du conseil, de la consigne, à trois personnes, sans sujet exprimé."
+pourAllerPlusLoin: |
+  Le subjonctif, étudié plus tard, sert à exprimer le souhait, le doute ou l'obligation (« il faut que tu viennes »). Ce n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conditionnel : terminologie conforme (temps de l'indicatif selon la terminologie officielle, avec renvoi à la pratique de la classe) ; modes non personnels correctement nommés."
+      - "Impératif vérifié (chante, va, ouvre, sois, aie, ayez, ne le dis pas) ; la règle « pas de -s à tu avec les verbes en -er » ignore l'exception devant y/en (« vas-y », « manges-en »), non mentionnée : à signaler en pourAllerPlusLoin si la fiche est reprise."
+      - "Subjonctif correctement renvoyé aux années suivantes (4e)."
+  majLe: 2026-11-28

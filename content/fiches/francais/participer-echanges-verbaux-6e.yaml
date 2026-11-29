@@ -85,5 +85,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement a l'item parent couvert dans le coeur : les cinq sous-items (codes de la communication, propos clair et ordonne, adaptation, regard critique, tenir compte d'autrui) figurent dans attendus, comprendre, exemples et questions."
+      - "registre de langue : terme officiel employe correctement ; pas de terme a eviter."
+      - "Aucune erreur factuelle ; analogie de la balle developpee ; cardinalites conformes."
   majLe: 2026-11-28

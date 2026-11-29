@@ -1,0 +1,87 @@
+id: francais/pronoms-3e
+titre: "Les pronoms : indéfinis, interrogatifs, adverbiaux et relatifs"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.pronoms
+prerequis: [francais/pronoms-4e, francais/determinants-pronoms-5e, francais/pronoms-personnels-6e]
+voirAussi: [francais/proposition-relative-pronom-relatif-3e]
+dureeLecture: 5
+enBref: >
+  Un pronom remplace un nom ou un groupe nominal, ou le représente. Les pronoms personnels, possessifs et démonstratifs sont
+  déjà connus ; en 3e, on identifie aussi les pronoms indéfinis, interrogatifs, adverbiaux (en, y) et relatifs.
+  Ne pas les confondre avec les déterminants.
+programme:
+  attendus:
+    - "Identifier un pronom dans une phrase et le distinguer d'un déterminant."
+    - "Identifier les pronoms personnels, possessifs, démonstratifs, indéfinis, interrogatifs, adverbiaux et relatifs."
+    - "Reconnaître les pronoms adverbiaux « en » et « y »."
+  horsProgramme: []
+comprendre: |
+  Un **pronom** est un mot qui remplace ou représente un nom, un groupe nominal, ou une idée. Il ne s'emploie pas avec un nom : c'est
+  la différence avec le **déterminant** (« certains élèves » : déterminant ; « certains sont partis » : pronom).
+  Sept sortes de pronoms sont au programme.
+  - **Personnels** : je, tu, il, nous, me, le, lui, leur… (« je le vois »).
+  - **Possessifs** : le mien, la tienne, les leurs… (« mon vélo est vieux, **le tien** est neuf »).
+  - **Démonstratifs** : celui-ci, celle-là, ceci, cela… (« **celui-ci** marche »).
+  - **Indéfinis** : on, chacun, quelqu'un, personne, rien, certains, tout, plusieurs… (« **personne** n'est venu »).
+  - **Interrogatifs** : qui, que, quoi, lequel… (« **lequel** préfères-tu ? »).
+  - **Adverbiaux** : il n'y en a que deux, **en** et **y**. Ils remplacent un complément introduit par « de » (« j'**en** ai mangé ») ou par « à » ou un lieu (« j'**y** pense »).
+  - **Relatifs** : qui, que, dont, où par exemple ; ils remplacent un nom déjà cité et introduisent une relative.
+  Pour décider, on fait le test : peut-on remplacer le mot par un nom ou un groupe nominal ? Si oui, c'est un pronom.
+methode:
+  etapes:
+    - "Observer si le mot est suivi d'un nom : si oui, c'est un déterminant ; sinon, c'est peut-être un pronom."
+    - "Chercher ce que le mot remplace ou représente (un nom, un groupe, une idée)."
+    - "Pour un pronom : donner sa sorte (personnel, possessif, démonstratif, indéfini, interrogatif, adverbial, relatif)."
+    - "Pour « en » et « y » : vérifier qu'ils remplacent un complément (de… ; à… ou un lieu)."
+  redaction: "À l'oral : « « certains » n'est pas suivi d'un nom, il représente des élèves : c'est un pronom indéfini. »"
+exemples:
+  - enonce: "Identifier le pronom : « Des pommes ? J'**en** ai mangé deux. »"
+    solution: "« en » est un pronom adverbial : il remplace « de pommes »."
+    commentaire: "On pourrait dire « j'ai mangé deux pommes » : « en » remplace le complément introduit par « de »."
+  - enonce: "Identifier le pronom : « **Certains** sont partis tôt. »"
+    solution: "« certains » est un pronom indéfini : il représente des personnes sans les nommer."
+    commentaire: "Il n'est suivi d'aucun nom. Comparer avec « certains élèves » : là c'est un déterminant."
+  - enonce: "Identifier le pronom : « **Lequel** de ces livres préfères-tu ? »"
+    solution: "« lequel » est un pronom interrogatif : il sert à poser une question sur un des livres."
+  - enonce: "Identifier le pronom : « La fille **qui** chante est ma sœur. »"
+    solution: "« qui » est un pronom relatif : il remplace « la fille » (antécédent) et introduit une relative."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Dans « Certains élèves sont partis », « certains » est un pronom indéfini. »"
+    pourquoiFaux: "« certains » est suivi du nom « élèves » : c'est un déterminant indéfini. Il est pronom quand il se suffit à lui-même (« certains sont partis »)."
+  - enonce: "(Affirmation fausse) « Dans « Je lui parle », « lui » est un pronom adverbial. »"
+    pourquoiFaux: "« lui » est un pronom personnel. Seuls « en » et « y » sont des pronoms adverbiaux."
+erreursFrequentes:
+  - erreur: "Confondre déterminant indéfini et pronom indéfini (« chaque », « plusieurs », « certains »)."
+    cause: "Les mêmes mots peuvent être l'un ou l'autre, et l'élève retient la forme sans regarder la place."
+    commentAider: "Faire poser la question : « Y a-t-il un nom juste après ? » Si oui, déterminant ; sinon, pronom."
+  - erreur: "Prendre « en » dans « en voiture » ou « en été » pour un pronom adverbial."
+    cause: "L'élève reconnaît le mot « en » sans regarder son rôle."
+    commentAider: "Dans « en voiture », « en » est une préposition suivie d'un nom. Le pronom adverbial « en » est devant un verbe et remplace un complément."
+expliquer:
+  - "Faire jouer au jeu des « remplaçants » : un pronom est un remplaçant d'acteur. Pour savoir s'il remplace un nom, on essaie de remettre le nom à sa place dans la phrase (« j'ai mangé deux pommes » pour « j'en ai mangé deux »)."
+  - "Faire un tableau à sept colonnes (les sept sortes) et demander à l'élève de classer des mots trouvés dans un texte : le classement l'oblige à vérifier chaque fois s'il y a un nom après."
+  - "Pour « en » et « y » : demander « de quoi ? / à quoi ? / où ? » : « J'y pense » (à cela), « Il y va » (là-bas), « J'en parle » (de cela)."
+questions:
+  - question: "Dans « Chacun a son avis », quelle est la nature de « chacun » ?"
+    reponseAttendue: "Pronom indéfini : il représente une personne sans la nommer et n'est suivi d'aucun nom."
+  - question: "Quels sont les deux pronoms adverbiaux ?"
+    reponseAttendue: "« en » et « y »."
+  - question: "Dans « Qui a gagné ? », quelle est la nature de « qui » ?"
+    reponseAttendue: "Pronom interrogatif : il sert à poser une question sur la personne."
+  - question: "Dans « Elle va à Paris ; elle y retourne souvent. », que remplace « y » ?"
+    reponseAttendue: "« à Paris » : « y » est un pronom adverbial de lieu."
+vocabulaire:
+  - terme: "pronom"
+    definition: "Mot qui remplace ou représente un nom, un groupe nominal ou une idée, et s'emploie sans nom."
+  - terme: "pronom indéfini"
+    definition: "Pronom qui désigne une personne ou une chose sans précision (on, chacun, personne, rien, certains…)."
+  - terme: "pronom adverbial"
+    definition: "Pronom « en » ou « y », qui remplace un complément."
+pourAllerPlusLoin: |
+  Les pronoms relatifs et leur fonction sont détaillés dans la fiche sur la proposition relative.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

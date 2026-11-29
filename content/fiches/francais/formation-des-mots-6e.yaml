@@ -92,5 +92,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (composer/décomposer, simples/dérivés/composés) sont couverts dans attendus, comprendre, méthode, exemples et questions."
+      - "Décompositions et familles de mots vérifiées (malheureux, défaire, jardinier, terre, lait, tire-bouchon, pommier, porte-monnaie) ; aucune erreur."
   majLe: 2026-11-28

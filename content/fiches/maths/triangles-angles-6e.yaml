@@ -57,7 +57,7 @@ erreursFrequentes:
     commentAider: "Refaire l'expérience du triangle de papier dont on met les trois coins bout à bout : ils forment un angle plat, 180°."
   - erreur: "Dans un triangle isocèle, dire que l'angle au sommet est égal aux angles à la base."
     cause: "L'élève retient « angles égaux » sans identifier lesquels."
-    commentAider: "Faire repérer les côtés égaux : les angles égaux sont ceux situés à leurs extrémités, à la base."
+    commentAider: "Faire repérer les côtés égaux : les angles égaux sont ceux situés aux extrémités de la base, en face des côtés égaux."
 expliquer:
   - "Faire découper les trois coins d'un triangle en papier et les assembler : ils forment toujours un angle plat. Recommencer avec un triangle différent."
   - "Utiliser le pliage d'un triangle isocèle : l'axe de symétrie superpose les deux angles à la base."
@@ -82,5 +82,11 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement à l'item triangles : la fiche couvre dans son cœur les sous-items construire, propriétés angulaires (rectangle, isocèle, équilatéral), somme des angles et son utilisation ; les sous-items médiatrices concourantes et cercle circonscrit sont traités par maths/triangles-cercle-circonscrit-6e (partage acceptable, chaque fiche couvrant une partie distincte)."
+      - "horsProgramme : « le cercle circonscrit et les médiatrices du triangle ont leur propre fiche » renvoie à un attendu du même item : formulation de renvoi, non d'exclusion, acceptée."
+      - "Correction : erreursFrequentes (isocèle), commentAider : « les angles égaux sont ceux situés à leurs extrémités, à la base » était ambigu (l'angle au sommet est aussi à l'extrémité des côtés égaux) ; reformulé en « situés aux extrémités de la base, en face des côtés égaux »."
+      - "comprendre : la remarque « un côté doit toujours être plus petit que la somme des deux autres » est présentée comme constat de construction ; l'inégalité triangulaire n'est pas un attendu formel (mineur)."
   majLe: 2026-11-28

@@ -83,5 +83,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (mobiliser le vocabulaire nouveau ; mémoriser l'orthographe) sont couverts dans comprendre, methode, exemples et questions."
+      - "Mineur : contreExemple 1, « l'élève recopie sans regarder » est maladroit (il faudrait « sans réfléchir ») ; non corrigé (style). Exemple « exceptionnel » exact. Aucune correction faite."
   majLe: 2026-11-28

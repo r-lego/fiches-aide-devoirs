@@ -84,5 +84,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachement unique couvert dans le coeur (reprises, connecteurs, temps verbaux) ; extrait tres court, attendus paraphrases sans ajout officiel invente."
+      - "Exemples recalcules : temps et reprises corrects (imparfait/passe compose, Max l'a casse, donc/alors). Contre-exemples reellement fautifs ou ambigus avec explication juste."
+      - "Remarque mineure : le contre-exemple sur les reprises (il/il/il) est une ambiguite de sens, pas une faute de grammaire, et la fiche le dit explicitement. Aucune correction."
   majLe: 2026-11-28

@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (exemples, contre-exemples, questions) : exacts. Aucune correction nécessaire."
+      - "Rattachement unique relatifs-problemes couvert dans le cœur (traduction par un relatif, valeur finale, variation, conclusion avec unité) ; horsProgramme (multiplication et division de relatifs en 4e) cohérent avec le référentiel."
+      - "Mineur : les automatismes « addition à trou » du domaine relatifs ne sont pas repris ; ils ne concernent pas directement la notion, pas bloquant."
   majLe: 2026-11-28

@@ -9,14 +9,14 @@ dureeLecture: 4
 enBref: >
   Le verbe s'accorde en personne et en nombre avec son sujet. Il faut donc d'abord repérer le groupe sujet (avec « c'est…
   qui » ou en le remplaçant par un pronom), puis écrire la terminaison correspondante, même si le sujet est éloigné du
-  verbe.
+  verbe ou placé après lui (« Dans la cour jouent les élèves »).
 programme:
   attendus:
     - "Identifier le groupe sujet, y compris lorsqu'il est éloigné du verbe ou formé de plusieurs groupes (« Léa et Tom »)."
     - "Raisonner sur l'accord : le verbe prend la personne et le nombre de son sujet."
     - "Justifier l'accord avec des manipulations (encadrement, remplacement par un pronom)."
+    - "Repérer le groupe sujet inversé (placé après le verbe), d'abord dans des phrases simples, puis dans des cas plus complexes."
   horsProgramme:
-    - "Cas complexes d'accord (sujets collectifs, « la plupart de », sujet inversé dans des constructions rares) : à ne pas exiger."
     - "Accord du participe passé : voir la fiche dédiée."
 comprendre: |
   Le verbe s'accorde avec son **sujet** en **personne** et en **nombre**. Pour bien écrire la terminaison, il faut donc
@@ -27,6 +27,8 @@ comprendre: |
   Le sujet n'est pas toujours collé au verbe. Entre eux, on peut trouver un complément (« Les enfants **de mon voisin**
   jouent » : le sujet est « les enfants », pas « voisin »), un pronom (« Les enfants **les** regardent »), ou un
   circonstanciel. L'accord se fait avec le **noyau** du groupe sujet.
+  Le sujet peut aussi être **placé après le verbe** (sujet inversé) : « Dans le jardin **jouent** les **enfants** ». Même
+  méthode : « Ce sont les enfants qui jouent », donc le verbe est au pluriel.
   Pour l'adulte : l'erreur la plus courante est de s'accorder avec le mot qui précède le verbe. Elle se corrige en
   retrouvant le sujet avec « c'est… qui ».
 methode:
@@ -35,8 +37,8 @@ methode:
     - "Chercher le sujet avec « c'est… qui » ou par remplacement par un pronom (« il », « elle », « ils », « elles »)."
     - "Déterminer la personne et le nombre du sujet (« les enfants » = ils : 3e personne du pluriel)."
     - "Écrire la terminaison du verbe qui correspond à cette personne et à ce temps."
-    - "Relire : le mot juste avant le verbe est-il vraiment le sujet ?"
-  redaction: "« Le sujet de « jouent » est « les enfants » (c'est les enfants qui jouent) : 3e personne du pluriel, donc « -ent ». »"
+    - "Relire : le mot juste avant le verbe est-il vraiment le sujet ? Le sujet n'est-il pas placé après le verbe ?"
+  redaction: "« Le sujet de « jouent » est « les enfants » (ce sont les enfants qui jouent) : 3e personne du pluriel, donc « -ent ». »"
 exemples:
   - enonce: "Écrire le verbe : « Les élèves (chanter) en chœur » au présent."
     solution: "« Les élèves chantent en chœur. »"
@@ -47,12 +49,12 @@ exemples:
   - enonce: "Écrire le verbe : « Les voisins de ma tante (arriver) demain » au présent."
     solution: "« Les voisins de ma tante arrivent demain. »"
     commentaire: "Le sujet est « les voisins » ; « de ma tante » complète le nom et ne commande pas l'accord."
-  - enonce: "Écrire le verbe : « Tu (finir) tes devoirs » au présent."
-    solution: "« Tu finis tes devoirs. »"
-    commentaire: "Sujet « tu » : 2e personne du singulier, terminaison -s."
+  - enonce: "Écrire le verbe : « Dans la cour (jouer) les élèves » au présent."
+    solution: "« Dans la cour jouent les élèves. »"
+    commentaire: "Le sujet est placé après le verbe : « ce sont les élèves qui jouent » (ils jouent), donc -ent."
 contreExemples:
   - enonce: "(Phrase fausse) « Les enfants de mon voisin joue dans la cour. »"
-    pourquoiFaux: "Le sujet est « les enfants » (c'est les enfants qui jouent), pas « voisin » : il faut « jouent »."
+    pourquoiFaux: "Le sujet est « les enfants » (ce sont les enfants qui jouent), pas « voisin » : il faut « jouent »."
   - enonce: "(Phrase fausse) « Léa et Tom chante. »"
     pourquoiFaux: "Le sujet est formé de deux éléments (« ils ») : le verbe doit être au pluriel, « chantent »."
 erreursFrequentes:
@@ -64,17 +66,19 @@ erreursFrequentes:
     commentAider: "Faire remplacer par un verbe dont la terminaison s'entend (« ils prennent » / « il prend »)."
 expliquer:
   - "Faire un test de la phrase tronquée : barrer tous les groupes qui peuvent être supprimés (circonstanciels, expansions) jusqu'à ce qu'il reste le sujet et le verbe."
-  - "Comparer à un lien invisible : le sujet « tire » le verbe vers sa personne et son nombre, même s'il est loin."
+  - "Imaginer un chef d'orchestre : le sujet donne le « signal » (je, tu, il, nous, vous, ils) et le verbe, comme le musicien, doit jouer exactement la note demandée, même si le chef est loin ou placé derrière lui. Demander : « Qui donne le signal ici ? »"
   - "Faire dire la phrase à l'oral avec un verbe qui change à l'oral (« prendre », « faire », « aller ») pour entendre la différence singulier / pluriel."
 questions:
   - question: "Comment trouver le sujet de « Les chiens de la voisine aboient » ?"
-    reponseAttendue: "« C'est les chiens qui aboient » ; le sujet est « les chiens »."
+    reponseAttendue: "« Ce sont les chiens qui aboient » ; le sujet est « les chiens »."
   - question: "Écris au présent : « Mes cousins (venir) demain »."
     reponseAttendue: "« Mes cousins viennent demain » (ils viennent)."
   - question: "Pourquoi écrit-on « Léa et Tom jouent » ?"
     reponseAttendue: "Parce que le sujet est composé de deux éléments reliés par « et » : on peut le remplacer par « ils » (3e personne du pluriel)."
   - question: "Écris au présent : « Tu (prendre) ton manteau »."
     reponseAttendue: "« Tu prends ton manteau » (2e personne du singulier)."
+  - question: "Quel est le sujet dans « Sur la table se trouvent mes clés » et comment s'accorde le verbe ?"
+    reponseAttendue: "Le sujet est « mes clés », placé après le verbe (ce sont mes clés qui se trouvent) : « se trouvent », 3e personne du pluriel."
 vocabulaire:
   - terme: "sujet"
     definition: "Groupe de mots qui commande l'accord du verbe ; on le trouve avec « c'est… qui »."
@@ -83,10 +87,15 @@ vocabulaire:
   - terme: "terminaison"
     definition: "Fin du verbe qui varie selon la personne et le temps."
 pourAllerPlusLoin: |
-  Dans certaines phrases, le sujet est placé après le verbe (« Dans le jardin jouent les enfants »). Même méthode :
-  chercher « c'est… qui », mais l'accord se complique ; ce n'est pas un attendu à ce niveau.
+  Les cas d'inversion plus complexes (sujet très éloigné du verbe, phrases longues avec plusieurs groupes avant le verbe)
+  demandent la même méthode appliquée avec plus de soin : s'entraîner sur des phrases de lecture.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Vérifié : exemples, contre-exemples et questions justes (chantent, jouent, arrivent, viennent, prends, se trouvent) ; enBref 300 caractères, comprendre 203 mots ; terminologie officielle."
+      - "Le sujet inversé figure dans attendus, comprendre, exemples et questions : le programme le situe en CM2 (« dans des cas simples », puis cas plus complexes), la fiche le traite en consolidation en 6e, conformément à la consigne ; aucune contradiction avec horsProgramme (participe passé, item distinct non rattaché)."
+      - "Mineur : « ou un circonstanciel » dans comprendre serait plus précis en « complément circonstanciel » (non modifié)."
   majLe: 2026-11-28

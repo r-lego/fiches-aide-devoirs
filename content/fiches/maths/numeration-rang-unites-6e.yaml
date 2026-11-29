@@ -81,5 +81,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune anomalie : les trois items rattachés (valeur des chiffres, liens entre unités, grands nombres jusqu'au milliard) sont couverts dans attendus, exemples et questions ; exemples et lectures de grands nombres recalculés et justes."
   majLe: 2026-11-28

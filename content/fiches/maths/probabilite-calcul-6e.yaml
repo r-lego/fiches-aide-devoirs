@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Probabilites recalculees (1/6, 3/6, 2/5, 4/32=1/8, 2/6=1/3). Contre-exemples reellement faux et bien expliques."
+      - "Les deux rattachements (0 a 1, equiprobabilite) sont couverts dans le coeur. Aucune correction."
   majLe: 2026-11-28

@@ -84,5 +84,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements sont couverts (définitions et propriétés caractéristiques) ; contre-exemples (cerf-volant, trapèze isocèle) réellement faux ; horsProgramme cohérent."
+      - "Mineur : la 2e piste expliquer (plier un carré selon une diagonale) reste vague sur le lien avec les diagonales perpendiculaires et de même longueur ; la formule « si, et seulement si » est à expliquer à l'adulte oralement."
   majLe: 2026-11-28

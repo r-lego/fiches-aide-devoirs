@@ -24,7 +24,7 @@ comprendre: |
   Le **sujet** s'encadre par « c'est… qui » : « **C'est Tom qui** lit un roman. »
   Le **COD** (complément d'objet direct) suit le verbe sans préposition. On le trouve en posant « quoi ? » ou « qui ? » après le verbe, et on peut le remplacer par
   « le », « la », « les » : « Tom lit un roman » → « Tom **le** lit ».
-  Le **COI** (complément d'objet indirect) est relié au verbe par une préposition (« à », « de »). On le remplace par « lui », « leur », « y », « en » ou
+  Le **COI** (complément d'objet indirect) est relié au verbe par une préposition (le plus souvent « à » ou « de »). On le remplace par « lui », « leur », « y », « en » ou
   « à elle » : « Elle parle à sa voisine » → « Elle **lui** parle ».
   L'**attribut du sujet** suit un verbe attributif (être, devenir, paraitre, rester…) et dit comment est le sujet ou ce qu'il est : « Mon frère est
   devenu **cuisinier**. »
@@ -75,7 +75,7 @@ questions:
     reponseAttendue: "« Des baguettes » : « le boulanger prépare quoi ? » et on peut dire « il les prépare »."
   - question: "« Il téléphone à son oncle » : quelle est la fonction de « à son oncle » ?"
     reponseAttendue: "COI : introduit par « à », remplaçable par « lui » (« Il lui téléphone »)."
-  - question: "Dans « Ce soir, les élèves chantent joyeusement dans la cour », quels sont les compléments circonstanciels ? Quels sont leur sens ?"
+  - question: "Dans « Ce soir, les élèves chantent joyeusement dans la cour », quels sont les compléments circonstanciels ? Quel est le sens de chacun ?"
     reponseAttendue: "« Ce soir » (temps), « joyeusement » (manière), « dans la cour » (lieu)."
   - question: "Pourquoi « malade » est-il un attribut du sujet dans « Elle semble malade » ?"
     reponseAttendue: "Le verbe « sembler » est attributif (on peut dire « elle est malade ») et « malade » dit comment est le sujet."
@@ -94,5 +94,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction mineure (questions) : « quels sont leur sens ? » remplacé par « Quel est le sens de chacun ? »."
+      - "Correction (comprendre) : COI « relié par une préposition (« à », « de ») » présenté comme liste fermée ; reformulé en « le plus souvent « à » ou « de » » (cohérent avec vocabulaire)."
+      - "Les quatre fonctions de l'item et les quatre sortes de compléments circonstanciels sont couvertes dans le cœur ; exemples vérifiés."
   majLe: 2026-11-28

@@ -88,5 +88,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Texte officiel cycle 3 (6e, Longueurs) vérifié : proportionnalité au diamètre, formule, calcul, figures composées, problèmes : tout est traité dans le coeur. Aire du disque bien hors programme 6e."
+      - "Calculs recalculés (10π, 8π≈25,1, 60π≈188 cm, figure composée 22,28 cm, 6π≈18,8) : exacts. Contre-exemples réellement faux."
+      - "Mineur : expliquer[0] (ficelle autour d'objets ronds) recoupe l'ouverture de comprendre."
   majLe: 2026-11-28

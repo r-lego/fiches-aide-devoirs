@@ -86,5 +86,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (3 + 2², (3 + 2)², 5 × 3², 20 − 2³, 4² + 3 × 2², x² + 1, 2x², (2x)², questions) : exacts. Aucune correction nécessaire."
+      - "Les deux rattachements (valeur numérique, expression littérale avec puissance simple) sont couverts ; horsProgramme (identités remarquables en 3e) vérifié dans le référentiel (3e, identites-remarquables)."
+      - "Mineur : la formule « la puissance colle son nombre et son exposant » dans comprendre est un peu elliptique ; le reste de la fiche est clair."
   majLe: 2026-11-28

@@ -78,5 +78,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés (60 %, 15, 35, 24 €, 13,50 €, etc.) : corrects. La remise est traitée par soustraction, sans coefficient multiplicateur (signalé hors programme). Aucune correction."
   majLe: 2026-11-28

@@ -96,5 +96,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : Théogonie (vers 700 av. J.-C.), Métamorphoses d'Ovide (début du Ier siècle), Histoires comme ça (1902, chameau), Popol Vuh (k'iche', XVIe siècle), Genèse vérifiés."
+      - "Rattachement unique couvert dans le cœur : texte fondateur (Genèse), mythes et contes étiologiques de plusieurs continents, comparaison. Les symboles et métaphores sont évoqués (récit symbolique, images) ; les « valeurs » portées ne sont qu'effleurées, sans gravité."
+      - "Œuvres bien présentées comme exemples, à confirmer avec le choix de l'enseignant ; horsProgramme cohérent avec l'extrait."
   majLe: 2026-11-28

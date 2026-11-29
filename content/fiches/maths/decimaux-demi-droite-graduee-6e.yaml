@@ -74,5 +74,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et questions recalculés : justes."
+      - "Mineur : un seul contre-exemple (suffisant au regard du guide)."
   majLe: 2026-11-28

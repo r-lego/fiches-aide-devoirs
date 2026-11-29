@@ -79,5 +79,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Texte officiel cycle 3 (6e) vérifié : seuls cm³, comparaison et détermination de volumes (dénombrement d'assemblages de cubes) sont attendus ; aucune formule du volume du pavé n'est exigée. Le classement horsProgramme est donc correct ; la formulation « pas dans les attendus transcrits » est à remplacer par « non exigée en 6e » (non bloquant)."
+      - "Rattachement volumes couvert (unité, comparer, déterminer). Calculs recalculés : exacts ; contre-exemples réellement faux."
+      - "pourAllerPlusLoin signale bien la multiplication L × l × h comme non exigible."
   majLe: 2026-11-28

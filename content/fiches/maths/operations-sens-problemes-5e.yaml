@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et ordres de grandeur ont été recalculés : corrects."
+      - "Les deux rattachements (sens-operations, operations-problemes) sont couverts dans le cœur de la fiche."
+      - "Prérequis maths/operations-sens-6e : fiche inexistante pour l'instant (simple avertissement)."
   majLe: 2026-11-28

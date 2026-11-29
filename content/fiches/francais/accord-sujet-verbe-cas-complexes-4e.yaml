@@ -1,0 +1,79 @@
+id: francais/accord-sujet-verbe-cas-complexes-4e
+titre: "Accorder le verbe avec son sujet dans les cas complexes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.accord-sujet-verbe
+prerequis: [francais/accord-sujet-verbe-cas-complexes-5e, francais/sujet-eloigne-4e]
+voirAussi: [francais/accord-groupe-nominal-complexe-4e]
+dureeLecture: 5
+enBref: >
+  Le verbe s'accorde avec son sujet, même quand celui-ci est éloigné, formé de plusieurs noms ou de plusieurs personnes, ou quand
+  le sujet est un collectif, une quantité ou un pronom relatif. On trouve toujours d'abord le sujet, puis on accorde.
+programme:
+  attendus:
+    - "Accorder le verbe avec un sujet éloigné ou séparé du verbe par un pronom ou un autre groupe."
+    - "Accorder avec plusieurs sujets (noms ou personnes différentes)."
+    - "Accorder avec un pronom relatif, un collectif, un sujet distributif ou indiquant une quantité."
+  horsProgramme: []
+comprendre: |
+  La règle de base ne change pas : le verbe s'accorde en personne et en nombre avec son sujet. Les cas complexes viennent de
+  la difficulté à repérer le bon « donneur d'accord ».
+  **Sujet éloigné** : des groupes s'intercalent ; on cherche le sujet avec « c'est… qui ».
+  **Plusieurs noms** reliés par « et » : le verbe est au pluriel (« Mon frère et ma sœur jouent »).
+  **Plusieurs personnes** : la 1re personne l'emporte sur la 2e et la 3e (« Toi et moi partons »), la 2e sur la 3e
+  (« Toi et lui partez »).
+  **Pronom relatif** : le verbe s'accorde avec l'antécédent du relatif, c'est-à-dire le mot que « qui » remplace (« C'est moi qui
+  suis arrivé » ; « Les enfants qui jouent »).
+  **Collectif** (foule, groupe…) : accord avec le collectif (« La foule applaudit »), parfois avec le complément pluriel
+  (« Un groupe d'élèves attend » ou « attendent »). **Quantité** (beaucoup de, la plupart de…) : accord avec le complément
+  (« Beaucoup d'élèves sont absents »). **Distributif** (chacun, chaque…) : singulier.
+methode:
+  etapes:
+    - "Repérer le verbe conjugué, puis chercher son sujet (« Qui est-ce qui ? », « c'est… qui »)."
+    - "Se demander quel type de sujet on a : éloigné, plusieurs noms, plusieurs personnes, relatif, collectif ou quantité."
+    - "Appliquer la règle correspondante pour fixer la personne et le nombre."
+    - "Relire en remplaçant le sujet par « il(s) », « elle(s) », « nous », « vous » pour contrôler."
+exemples:
+  - enonce: "Accorder : Les élèves de la classe voisine, malgré le bruit, (travailler) en silence."
+    solution: "Les élèves de la classe voisine, malgré le bruit, **travaillent** en silence."
+    commentaire: "Le sujet est « Les élèves » (pluriel), pas « bruit »."
+  - enonce: "Accorder : Toi et moi (partir) demain."
+    solution: "Toi et moi **partons** demain."
+    commentaire: "« Toi et moi » équivaut à « nous » : 1re personne du pluriel."
+  - enonce: "Accorder : C'est moi qui (être) arrivé le premier."
+    solution: "C'est moi qui **suis** arrivé le premier."
+    commentaire: "L'antécédent de « qui » est « moi » : 1re personne du singulier."
+  - enonce: "Accorder : Beaucoup d'élèves (être) absents. Chacun de nous (avoir) son avis."
+    solution: "Beaucoup d'élèves **sont** absents. Chacun de nous **a** son avis."
+    commentaire: "Avec une expression de quantité, on accorde avec le complément pluriel ; « chacun » est singulier."
+contreExemples:
+  - enonce: "Toi et moi partez demain. (phrase fausse)"
+    pourquoiFaux: "« Toi et moi » est équivalent à « nous » : « Toi et moi partons demain. »"
+  - enonce: "C'est moi qui est arrivé le premier. (phrase fausse)"
+    pourquoiFaux: "Le verbe s'accorde avec l'antécédent « moi », donc : « C'est moi qui suis arrivé le premier. »"
+erreursFrequentes:
+  - erreur: "Accorder le verbe avec le mot placé juste avant lui."
+    cause: "Ce mot est le plus proche, l'élève suppose qu'il commande le verbe."
+    commentAider: "Faire repérer le sujet par « c'est… qui » ou par suppression des groupes intercalés, puis relire en remplaçant le sujet par un pronom."
+expliquer:
+  - "Utiliser l'idée du fil : le verbe est relié à son sujet par un fil invisible ; on suit ce fil sans s'arrêter aux mots posés entre les deux."
+  - "Faire remplacer le sujet par un pronom (« ils », « nous ») : on entend tout de suite si la terminaison est la bonne."
+  - "Pour le relatif, demander : « Qui est-ce que « qui » remplace ? » Le verbe s'accorde avec ce mot."
+questions:
+  - question: "Quelle terminaison pour « Mon père et ma mère (rentrer) tôt » ?"
+    reponseAttendue: "« rentrent » : deux sujets coordonnés par « et » donnent un pluriel."
+  - question: "Comment accorder « Toi et lui (venir) avec nous » ?"
+    reponseAttendue: "« venez » : « toi et lui » équivaut à « vous » (2e personne du pluriel)."
+  - question: "Avec quel mot s'accorde le verbe dans « Les enfants qui jouent dehors » ?"
+    reponseAttendue: "Avec l'antécédent de « qui », « les enfants » : « jouent » au pluriel."
+vocabulaire:
+  - terme: "antécédent"
+    definition: "Mot que le pronom relatif reprend ; c'est avec lui que le verbe s'accorde."
+  - terme: "collectif"
+    definition: "Nom singulier qui désigne un ensemble (foule, groupe, équipe)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

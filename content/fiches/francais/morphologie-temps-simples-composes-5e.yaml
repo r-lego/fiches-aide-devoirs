@@ -1,0 +1,102 @@
+id: francais/morphologie-temps-simples-composes-5e
+titre: "La formation des temps simples et des temps composés"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.morphologie-temps-simples-et-composes
+prerequis: [francais/radical-terminaison-verbes-5e]
+voirAussi: [francais/passe-anterieur-futur-anterieur-5e, francais/accord-participe-passe-5e]
+dureeLecture: 5
+enBref: >
+  Un temps simple s'écrit en un seul mot : radical et terminaison (présent, futur simple, imparfait, passé simple,
+  conditionnel, présent de l'impératif). Un temps composé s'écrit en deux mots : l'auxiliaire être ou avoir conjugué
+  à un temps simple, suivi du participe passé (passé composé, plus-que-parfait).
+programme:
+  attendus:
+    - "Comprendre comment se forment les temps simples : présent, futur simple, imparfait, passé simple de l'indicatif, conditionnel et présent de l'impératif."
+    - "Connaitre les terminaisons caractéristiques de chaque temps et leur lien avec le radical."
+    - "Comprendre la formation des temps composés : passé composé et plus-que-parfait de l'indicatif."
+    - "Choisir l'auxiliaire (être ou avoir) et former le participe passé."
+  horsProgramme:
+    - "Le passé antérieur et le futur antérieur : ils font l'objet d'une autre fiche."
+    - "Le subjonctif et les temps non cités dans le programme du niveau."
+comprendre: |
+  Les temps se répartissent en deux grandes familles.
+  Les **temps simples** n'ont qu'un mot : un radical suivi d'une terminaison. Au **présent**, les verbes en -er ont -e, -es, -e, -ons, -ez, -ent. À l'**imparfait**,
+  la terminaison est -ais, -ais, -ait, -ions, -iez, -aient, ajoutée au radical de « nous » au présent (« nous finissons » donne « je finissais »). Au **futur
+  simple**, on ajoute -ai, -as, -a, -ons, -ez, -ont à l'infinitif ou à un radical en -r (« je chanterai », « j'irai »). Au **passé simple**, on trouve surtout les formes de la
+  troisième personne (« il chanta », « ils chantèrent », « il finit »). Le **conditionnel présent** associe le radical du futur et les terminaisons de l'imparfait (« je chanterais »).
+  Le **présent de l'impératif** n'a que trois formes (tu, nous, vous), sans sujet exprimé (« chante », « chantons », « chantez »). Le conditionnel est présenté ici comme un
+  temps simple : la terminologie officielle l'analyse comme un temps de l'indicatif, mais certains enseignants le classent parmi les modes.
+  Les **temps composés** ont deux mots : l'**auxiliaire** (être ou avoir) conjugué à un temps simple, puis le **participe passé**. Au **passé composé**, l'auxiliaire est au présent
+  (« j'ai chanté »). Au **plus-que-parfait**, l'auxiliaire est à l'imparfait (« j'avais chanté »).
+methode:
+  etapes:
+    - "Repérer si la forme a un seul mot (temps simple) ou deux (temps composé)."
+    - "Pour un temps simple : identifier le radical, puis la terminaison qui indique le temps et la personne."
+    - "Pour un temps composé : identifier l'auxiliaire et le temps auquel il est conjugué, pour nommer le temps composé."
+    - "Choisir être ou avoir, puis former le participe passé."
+    - "Relire à voix haute en vérifiant la terminaison attendue pour la personne."
+  redaction: "À l'oral : « « J'avais chanté » : l'auxiliaire « avais » est à l'imparfait et le participe est « chanté » : c'est le plus-que-parfait. »"
+exemples:
+  - enonce: "Écrire « chanter » au futur simple avec « je »."
+    solution: "Je **chanterai**."
+    commentaire: "Infinitif + terminaison -ai."
+  - enonce: "Écrire « finir » à l'imparfait avec « nous »."
+    solution: "Nous **finissions**."
+    commentaire: "Le radical « finiss- » (celui de « nous finissons ») reçoit la terminaison -ions."
+  - enonce: "Écrire « chanter » au conditionnel présent avec « tu »."
+    solution: "Tu **chanterais**."
+    commentaire: "Radical du futur « chanter- » + terminaison -ais."
+  - enonce: "Écrire « chanter » avec « je » au passé composé et au plus-que-parfait."
+    solution: "J'**ai chanté** (passé composé) ; j'**avais chanté** (plus-que-parfait)."
+    commentaire: "L'auxiliaire est au présent dans le premier cas et à l'imparfait dans le second."
+contreExemples:
+  - enonce: "(Phrase fausse) « Je chantrai demain. »"
+    pourquoiFaux: "Le futur simple se forme sur l'infinitif « chanter » : « je chanterai ». Il manque le « e » du radical."
+  - enonce: "(Affirmation fausse) « Nous avons chanté » est un temps simple."
+    pourquoiFaux: "Il a deux mots : l'auxiliaire « avons » et le participe passé « chanté ». C'est un temps composé, le passé composé."
+erreursFrequentes:
+  - erreur: "Confondre futur et conditionnel (« je chanterai » / « je chanterais »)."
+    cause: "Les deux ont le même radical et se prononcent presque de la même façon."
+    commentAider: "Faire remplacer par « demain » (futur) ou « si… » (conditionnel) pour décider."
+  - erreur: "Oublier l'auxiliaire dans un temps composé (« Hier, je chanté »)."
+    cause: "L'élève oublie qu'un temps composé a deux mots."
+    commentAider: "Faire dire : « Auxiliaire + participe passé » avant d'écrire."
+  - erreur: "Choisir le mauvais auxiliaire (« j'ai parti »)."
+    cause: "L'élève applique « avoir » partout."
+    commentAider: "Rappeler les verbes qui se conjuguent avec « être » (par exemple partir, arriver, aller) et les verbes pronominaux."
+expliquer:
+  - "Comparer les temps simples à un objet d'une seule pièce et les temps composés à un objet en deux pièces : l'auxiliaire porte la personne et le temps, le participe porte le sens du verbe."
+  - "Faire jouer au jeu du tableau : pour un même verbe, remplir une grille avec le présent, le futur, l'imparfait, le conditionnel. L'élève voit les terminaisons se répéter d'un verbe à l'autre."
+  - "Pour distinguer futur et conditionnel, faire remarquer que le conditionnel prend les terminaisons de l'imparfait sur le radical du futur : on peut écrire les deux côte à côte."
+questions:
+  - question: "Écris « finir » au futur simple avec « tu »."
+    reponseAttendue: "Tu finiras."
+  - question: "Écris « aller » avec « nous » au passé composé."
+    reponseAttendue: "Nous sommes allés (ou allées) : l'auxiliaire « être » au présent et le participe passé « allé » accordé avec le sujet."
+  - question: "À quel temps est « elles avaient mangé » ?"
+    reponseAttendue: "Au plus-que-parfait : l'auxiliaire « avaient » est à l'imparfait."
+  - question: "Écris « chanter » à l'impératif présent avec « vous »."
+    reponseAttendue: "Chantez."
+vocabulaire:
+  - terme: "temps simple"
+    definition: "Forme verbale en un seul mot, avec un radical et une terminaison."
+  - terme: "temps composé"
+    definition: "Forme verbale formée d'un auxiliaire conjugué et d'un participe passé."
+  - terme: "auxiliaire"
+    definition: "Verbe (être ou avoir) qui sert à former les temps composés."
+  - terme: "participe passé"
+    definition: "Forme du verbe utilisée dans les temps composés, par exemple chanté, fini, parti."
+pourAllerPlusLoin: |
+  On peut remarquer que les formes du passé simple sont de moins en moins employées à l'oral : on les trouve surtout dans les récits écrits. Ce constat
+  n'est pas à exiger en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conditionnel : traité comme temps simple, avec la précision que la terminologie officielle l'analyse comme un temps de l'indicatif (conforme à docs/terminologie-grammaticale.md) ; aucun terme à éviter."
+      - "Le passé simple n'est traité que par quelques formes de 3e personne dans comprendre, sans exemple ni question dédiés (terminaisons non données) : couverture minimale mais présente dans le cœur ; à étoffer si possible."
+      - "Toutes les formes citées (chanterai, finissions, chanterais, ai chanté, avais chanté, sommes allés, chantez) sont exactes."
+  majLe: 2026-11-28

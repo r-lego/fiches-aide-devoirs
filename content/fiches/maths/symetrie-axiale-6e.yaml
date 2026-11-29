@@ -79,5 +79,11 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Définition par la médiatrice, propriétés (longueurs, angles, alignement), constructions conformes à l'extrait ; exemples recalculés (3 cm -> AA' = 6 cm ; 2,5 cm -> 5 cm). Aucune correction."
+      - "Automatisme « reconnaître si une figure possède des axes de symétrie » : traité par maths/lexique-codage-figures-6e, non repris ici ; vocabulaire « axe de symétrie » défini comme axe de la symétrie (acceptable, à préciser éventuellement)."
+      - "contreExemples, 1er : formulation un peu confuse (« à la même hauteur ») mais réellement faux (mineur)."
+      - "attendus : « droites, cercles et figures » va légèrement au-delà de l'extrait sans le déborder (constructions)."
   majLe: 2026-11-28

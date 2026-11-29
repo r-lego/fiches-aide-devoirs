@@ -74,5 +74,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalcules (6x50 000=300 000 cm=3 km ; 500 cm ; 400/20=20 cm ; 200 000 cm=2 km ; 2 000/500=4 cm). Contre-exemples reellement faux. Item « s'initier » respecte (cas entiers simples, aires hors programme). Aucune correction."
   majLe: 2026-11-28

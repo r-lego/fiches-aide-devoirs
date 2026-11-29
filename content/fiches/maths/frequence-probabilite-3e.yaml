@@ -1,0 +1,87 @@
+id: maths/frequence-probabilite-3e
+titre: "Fréquence et probabilité : la stabilisation des fréquences"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.donnees-fonctions.frequence-probabilite
+prerequis: [maths/probabilite-frequences-6e, maths/experience-aleatoire-repetee-5e, maths/probabilites-denombrement-3e]
+voirAussi: [maths/effectifs-frequences-3e]
+dureeLecture: 4
+enBref: >
+  Quand on répète une expérience aléatoire un grand nombre de fois, la fréquence d'un résultat se
+  stabilise autour de sa probabilité. Sur peu d'essais, la fréquence peut s'en éloigner beaucoup. On
+  utilise donc de grandes séries, souvent obtenues par simulation, pour estimer une probabilité inconnue.
+programme:
+  attendus:
+    - "Faire le lien entre la stabilisation des fréquences et la probabilité d'un événement."
+    - "Comparer les fréquences obtenues sur un grand nombre d'essais avec une probabilité théorique."
+    - "Interpréter des simulations faites avec un tableur ou un logiciel de programmation en fonction du nombre de répétitions."
+  horsProgramme: []
+comprendre: |
+  Lancez une pièce équilibrée 10 fois : vous pouvez obtenir 7 piles. La **fréquence** de pile est alors 0,7, loin de
+  la probabilité théorique 0,5. Lancez-la 1 000 fois : vous obtiendrez par exemple 507 piles, fréquence 0,507. Avec
+  10 000 lancers, la fréquence sera encore plus proche de 0,5. C'est ce qu'on appelle la **stabilisation des fréquences** :
+  quand le nombre d'essais augmente, la fréquence d'un résultat se rapproche de sa probabilité.
+  Ce phénomène permet deux choses. D'abord, **vérifier** un modèle : si la probabilité d'obtenir 6 avec un dé est $\frac{1}{6}\approx 0{,}167$,
+  une fréquence de 0,17 sur 10 000 lancers est cohérente. Ensuite, **estimer** une probabilité qu'on ne peut pas calculer :
+  la probabilité qu'une punaise retombe pointe en l'air se détermine en la lançant un grand nombre de fois.
+  Attention : la fréquence ne donne qu'une valeur proche, jamais la valeur exacte, et seulement sur beaucoup d'essais.
+  Le hasard n'a pas de mémoire : après plusieurs « pile » de suite, la probabilité du prochain lancer reste $\frac{1}{2}$.
+  Un tableur ou un logiciel de programmation (Scratch…) permet de simuler des milliers de lancers en quelques secondes
+  et d'observer la fréquence se stabiliser.
+methode:
+  etapes:
+    - "Identifier l'événement étudié et le nombre total d'essais."
+    - "Calculer la fréquence : nombre de fois où l'événement s'est produit divisé par le nombre d'essais."
+    - "Comparer avec la probabilité théorique si on la connaît, en tenant compte du nombre d'essais (peu d'essais : écart possible ; beaucoup : écart petit)."
+    - "Si la probabilité est inconnue, l'estimer par la fréquence obtenue sur un grand nombre d'essais, en disant que c'est une valeur approchée."
+    - "Conclure par une phrase prudente (« environ », « proche de »)."
+  redaction: "« Sur 10 000 lancers, la face 6 est sortie 1 702 fois : la fréquence est $\\frac{1\\,702}{10\\,000} = 0{,}1702$. Elle est proche de $\\frac{1}{6} \\approx 0{,}167$, ce qui est cohérent avec un dé équilibré. »"
+exemples:
+  - enonce: "On lance une pièce 10 fois : 7 piles. Puis 1 000 fois : 507 piles. Calculer les deux fréquences de pile et les comparer à la probabilité théorique 0,5."
+    solution: "Sur 10 lancers : $\\frac{7}{10} = 0{,}7$. Sur 1 000 lancers : $\\frac{507}{1\\,000} = 0{,}507$. La seconde fréquence est bien plus proche de 0,5 : plus on répète l'expérience, plus la fréquence se rapproche de la probabilité."
+  - enonce: "On lance un dé 10 000 fois et on obtient 1 702 fois la face 6. Cette fréquence est-elle compatible avec un dé équilibré ?"
+    solution: "Fréquence de 6 : $\\frac{1\\,702}{10\\,000} = 0{,}1702$. Probabilité théorique : $\\frac{1}{6} \\approx 0{,}1667$. L'écart est d'environ 0,0035 : compatible avec un dé équilibré."
+    commentaire: "Avec un si grand nombre de lancers, on s'attend à une fréquence proche de la probabilité."
+  - enonce: "Une punaise est lancée 1 000 fois : elle retombe 620 fois pointe en l'air. Que peut-on dire de la probabilité qu'elle retombe ainsi ?"
+    solution: "Fréquence : $\\frac{620}{1\\,000} = 0{,}62$. On peut estimer que la probabilité est proche de 0,62 (valeur approchée, car elle vient d'une série d'essais)."
+    commentaire: "Ici on ne peut pas calculer la probabilité en comptant des issues équiprobables : on l'estime par la fréquence."
+  - enonce: "On simule avec un logiciel de programmation 100 tirages d'un nombre aléatoire 0 ou 1 et on compte le nombre de 0 obtenus : 56. Puis on recommence avec 10 000 tirages : 4 987 zéros. Que remarque-t-on ?"
+    solution: "Fréquences : $\\frac{56}{100} = 0{,}56$ puis $\\frac{4\\,987}{10\\,000} = 0{,}4987$. Pour 10 000 tirages, la fréquence est très proche de 0,5, probabilité théorique d'un 0."
+contreExemples:
+  - enonce: "On lance une pièce 10 fois et on obtient 7 piles. « La probabilité d'obtenir pile est donc 0,7. »"
+    pourquoiFaux: "Dix essais sont trop peu : la fréquence 0,7 est observée, la probabilité d'une pièce équilibrée reste 0,5. On ne peut estimer une probabilité qu'avec un grand nombre d'essais."
+  - enonce: "« Après cinq « pile » de suite, le prochain lancer a plus de chances de donner « face » pour rééquilibrer. »"
+    pourquoiFaux: "Les lancers sont indépendants : la pièce n'a pas de mémoire. La probabilité de « face » reste $\\frac{1}{2}$ au sixième lancer."
+erreursFrequentes:
+  - erreur: "Croire que sur 100 lancers d'une pièce on obtient exactement 50 piles."
+    cause: "L'élève confond « probabilité 0,5 » (ce qu'on attend en moyenne sur un grand nombre d'essais) avec un résultat garanti."
+    commentAider: "Faire l'expérience (ou la simuler) plusieurs fois : on obtient 47, 52, 55… La fréquence varie, mais elle reste proche de 0,5."
+  - erreur: "Confondre fréquence (observée dans les essais) et probabilité (modèle théorique)."
+    cause: "Les deux nombres s'écrivent de la même façon et, dans les gros échantillons, sont proches."
+    commentAider: "Faire écrire à chaque fois : « fréquence observée sur ... essais » et « probabilité théorique »."
+expliquer:
+  - "Faire une expérience en classe : chacun lance une pièce 10 fois, puis on rassemble les résultats de tous. Les fréquences individuelles sont dispersées, la fréquence de l'ensemble est proche de 0,5."
+  - "Montrer, sur un tableur ou avec Scratch, la courbe de la fréquence en fonction du nombre de lancers : elle oscille beaucoup au début, puis se rapproche d'une valeur stable."
+  - "Comparer avec les sondages : plus on interroge de personnes, plus le résultat est fiable."
+questions:
+  - question: "Une pièce est lancée 200 fois et donne 108 piles. Quelle est la fréquence de pile ?"
+    reponseAttendue: "$\\frac{108}{200} = 0{,}54$."
+  - question: "Pourquoi 10 lancers suffisent-ils rarement pour estimer une probabilité ?"
+    reponseAttendue: "Parce que sur peu d'essais, la fréquence peut s'écarter beaucoup de la probabilité ; elle ne se stabilise que sur un grand nombre d'essais."
+  - question: "Qu'appelle-t-on « stabilisation des fréquences » ?"
+    reponseAttendue: "Quand on répète l'expérience de plus en plus de fois, la fréquence d'un résultat se rapproche d'une valeur fixe : la probabilité."
+  - question: "Une pièce a donné pile quatre fois de suite. Quelle est la probabilité de pile au lancer suivant (pièce équilibrée) ?"
+    reponseAttendue: "$\\frac{1}{2}$ : les lancers sont indépendants."
+vocabulaire:
+  - terme: "fréquence"
+    definition: "Nombre de fois où un résultat s'est produit divisé par le nombre d'essais."
+  - terme: "stabilisation des fréquences"
+    definition: "Phénomène selon lequel la fréquence d'un résultat se rapproche de sa probabilité quand le nombre d'essais augmente."
+  - terme: "simulation"
+    definition: "Expérience répétée par ordinateur (tableur, programme) pour imiter le hasard un grand nombre de fois."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

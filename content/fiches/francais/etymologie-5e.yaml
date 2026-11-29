@@ -86,5 +86,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (dimension historique avec éléments latins, grecs, emprunts ; étymologie pour orthographier un même radical) sont couverts (ph, ch, y, qu)."
+      - "Étymologies vérifiées : sucre (arabe), balcon (italien), sandwich (anglais), pyjama (hindi/ourdou via l'anglais, formulé « langue de l'Inde »), aqua, scribere, graphein, phone, chronos, ducere, guerre (germanique) : exacts. Aucune correction faite."
   majLe: 2026-11-28

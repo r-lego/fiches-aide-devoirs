@@ -38,7 +38,7 @@ exemples:
   - enonce: "« Il était une fois un meunier qui avait trois fils. À sa mort, il ne leur laissa qu'un moulin, un âne et un chat. » Quel genre ?"
     solution: "Un conte : formule d'ouverture « Il était une fois », personnages typiques, début d'histoire sur un héritage simple."
   - enonce: "« PAUL, haussant les épaules. — Je n'ai rien vu. / MARIE. — Tu mens ! » Quel genre ?"
-    solution: "Du théâtre : les répliques sont précédées du nom du personnage, et le texte en italique « haussant les épaules » est une didascalie, indication pour le jeu de l'acteur."
+    solution: "Du théâtre : les répliques sont précédées du nom du personnage, et l'indication « haussant les épaules » est une didascalie, indication pour le jeu de l'acteur."
     commentaire: "Même sans le mot « théâtre », la présentation suffit à le reconnaître."
   - enonce: "« La lune est un grand pain / Posé sur la table du ciel. » Quel genre, et quel indice ?"
     solution: "Un poème : lignes courtes (des vers) et une image (la lune comparée à un pain)."
@@ -49,7 +49,7 @@ contreExemples:
   - enonce: "« Un texte avec des dialogues est forcément du théâtre. »"
     pourquoiFaux: "Un roman ou un conte contiennent aussi des dialogues. Au théâtre, le texte est surtout fait de répliques précédées du nom du personnage, avec des didascalies, sans narrateur."
   - enonce: "« Un texte qui rime est forcément un poème. »"
-    pourquoiFaux: "Certaines fables ou chansons riment sans être des poèmes à proprement parler, et beaucoup de poèmes ne riment pas. La rime est un indice parmi d'autres, pas une preuve."
+    pourquoiFaux: "Une chanson, une comptine ou un slogan riment sans être pour autant des poèmes, et beaucoup de poèmes ne riment pas (vers libres, poèmes en prose). La rime est un indice parmi d'autres, pas une preuve."
 erreursFrequentes:
   - erreur: "Se fonder sur un seul indice (par exemple « il y a des dialogues » donc théâtre)."
     cause: "L'élève cherche une règle simple et ne croise pas les indices."
@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (exemples, théâtre) : « le texte en italique » remplacé par « l'indication « haussant les épaules » », l'énoncé ne montrant pas d'italique."
+      - "Correction (contreExemples, rime) : « certaines fables ou chansons riment sans être des poèmes » était contestable (les fables de La Fontaine sont des poèmes en vers) ; remplacé par chanson, comptine ou slogan, et par le fait que beaucoup de poèmes ne riment pas."
+      - "Item couvert ; genres donnés « par exemple » ; cohérent avec les critères simples attendus (« à l'aide de critères travaillés en classe »)."
   majLe: 2026-11-28

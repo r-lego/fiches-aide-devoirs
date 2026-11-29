@@ -48,7 +48,7 @@ exemples:
     commentaire: "On retrouve dé- dans « défaire » et -ment dans « arrachement » : même régularité."
   - enonce: "Décomposer « **imprévisible** » et trouver deux mots construits de la même façon."
     solution: "im- (contraire) + prévisible (prévoir + -ible) : qui ne peut pas être prévu. Mots analogues : impensable, inimaginable."
-    commentaire: "Le préfixe devient im- devant un radical commençant par p (impossible, imprévu)."
+    commentaire: "Le préfixe devient im- devant un radical commençant par p, b ou m (impossible, imbuvable, immangeable)."
 contreExemples:
   - enonce: "« « Reste » se décompose en re- + ste : « de nouveau » + « ste ». »"
     pourquoiFaux: "« ste » n'est pas un radical et le lien de sens est inexistant. Ce n'est pas un mot construit avec un préfixe : « reste » vient du verbe « rester »."
@@ -64,7 +64,7 @@ erreursFrequentes:
 expliquer:
   - "Comparer avec un jeu de construction : le radical est la pièce de base, le préfixe et le suffixe sont des pièces à clipser avant et après. On peut défaire et refaire."
   - "Faire un tableau à trois colonnes (préfixe, radical, suffixe) pour une dizaine de mots, que l'élève complète avec un surligneur de trois couleurs."
-  - "Proposer de créer des mots plausibles en classe (« dé-ranger », « dé-penser ») puis de vérifier s'ils existent : cela montre la régularité de la formation."
+  - "Proposer de former des mots avec un préfixe (« dé-ranger », « dé-coller ») puis de vérifier dans le dictionnaire qu'ils existent : cela montre la régularité de la formation."
 questions:
   - question: "Que veut dire le préfixe de « refaire » ? Et celui de « défaire » ?"
     reponseAttendue: "re- : de nouveau ; dé- : le contraire, défaire ce qui a été fait."
@@ -87,5 +87,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les trois rattachements (composition ; sens des préfixes et suffixes fréquents ; formation des mots, analogies et régularités) sont couverts dans le cœur de la fiche (comprendre, methode, exemples 2 et 3, questions)."
+      - "Correction : commentaire de l'exemple 3, im- devant p, b ou m (et non seulement p), en cohérence avec erreursFrequentes."
+      - "Correction : piste expliquer 3, « dé-penser » retiré (le mot existe mais n'a aucun lien de sens avec « penser », piège pour la piste « mots plausibles ») ; remplacé par « dé-coller », formulation ajustée (former des mots puis vérifier au dictionnaire)."
+      - "Remarque mineure : « -tion (décoration) » est en réalité -ation (décorer + -ation) ; « télétravail » (télé-) est classé composition dans neologisme-5e mais le préfixe télé- est cité ici ; usages scolaires admis, laissés tels quels."
   majLe: 2026-11-28

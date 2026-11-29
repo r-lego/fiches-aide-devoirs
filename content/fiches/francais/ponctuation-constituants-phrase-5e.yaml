@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Mineur : programme.attendus annonce le rôle des tirets et des parenthèses, mais comprendre, methode, exemples et questions ne les traitent pas ; à ajouter ou à retirer des attendus lors d'une relecture humaine."
+      - "Mineur : methode.redaction imbrique des guillemets (« Ici, « Ce matin » est… »), lisible mais à alléger éventuellement."
+      - "Exemples et contre-exemples vérifiés (ponctuation, constituants) ; terminologie conforme."
   majLe: 2026-11-28

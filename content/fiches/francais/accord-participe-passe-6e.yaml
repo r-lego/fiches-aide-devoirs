@@ -15,7 +15,7 @@ programme:
   attendus:
     - "Accorder le participe passé employé avec l'auxiliaire être avec le sujet."
     - "Savoir que le participe passé employé avec avoir ne s'accorde pas avec le sujet."
-    - "Accorder le participe passé employé avec avoir avec le COD quand celui-ci est un pronom personnel placé avant le verbe (me, te, nous, vous, le, la, l', les)."
+    - "Accorder le participe passé employé avec avoir avec le COD quand celui-ci est un pronom personnel placé avant le verbe (me ou m', te ou t', nous, vous, le, la, l', les)."
     - "Rester sur les verbes étudiés et des cas simples."
   horsProgramme:
     - "Participe passé des verbes pronominaux (« elles se sont lavées »)."
@@ -26,7 +26,7 @@ comprendre: |
   **Avec être**, le participe passé s'accorde en genre et en nombre avec le **sujet**, comme un adjectif attribut : « Elle
   est **partie** », « Ils sont **partis** ».
   **Avec avoir**, le participe passé **ne s'accorde pas avec le sujet** : « Elles ont **chanté** ». Il s'accorde seulement
-  avec le **COD, si celui-ci est placé avant le verbe**. À ce niveau, ce COD est un **pronom personnel** (« me », « te »,
+  avec le **COD, si celui-ci est placé avant le verbe**. À ce niveau, ce COD est un **pronom personnel** (« me » ou « m' », « te » ou « t' »,
   « nous », « vous », « le », « la », « l' », « les ») : « Les pommes, je **les** ai **mangées** » (« les » = les
   pommes, féminin pluriel). Si le COD est placé après le verbe, ou s'il n'y en a pas, le participe ne change pas : « J'ai
   mangé des pommes. »
@@ -94,5 +94,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux items (être ; avoir avec COD pronom personnel antéposé) sont couverts dans le cœur ; hors programme cohérent (pronominaux, « que »)."
+      - "Correction : liste fermée des pronoms COD incomplète dans programme.attendus et comprendre (« m' » et « t' » absents) ; complétée en « me ou m' », « te ou t' »."
+      - "Tous les exemples, contre-exemples et questions vérifiés (venues, chanté, trouvées, vue, prises, oublié)."
+      - "prerequis cite complements-du-verbe-6e et pronoms-personnels-6e, voirAussi francais/accord-participe-passe : fiches à vérifier (non bloquant)."
   majLe: 2026-11-28

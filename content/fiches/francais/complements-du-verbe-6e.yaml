@@ -89,5 +89,11 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (complements-du-verbe, phrase-attribut-sujet-cod) sont couverts : COD, COI, attribut, comparaison attribut/COD en exemples, contre-exemples et questions."
+      - "Terminologie conforme (verbe attributif) ; horsProgramme (COD pronom relatif, impersonnels) non exigé par les items rattachés."
+      - "Exemples et analyses vérifiés."
+      - "Mineur : enBref cite « à » ou « de » pour le COI, tandis que comprendre dit « le plus souvent » ; acceptable."
   majLe: 2026-11-28

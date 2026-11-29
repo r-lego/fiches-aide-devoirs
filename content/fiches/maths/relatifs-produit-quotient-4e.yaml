@@ -1,0 +1,86 @@
+id: maths/relatifs-produit-quotient-4e
+titre: "Multiplier et diviser des nombres relatifs : la règle des signes"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.nombres-relatifs-produit-quotient
+prerequis: [maths/nombres-relatifs-addition-5e, maths/nombres-relatifs-soustraction-5e, maths/decimaux-multiplication-6e, maths/decimaux-division-6e]
+voirAussi: [maths/rationnels-operations-4e, maths/inverse-4e]
+dureeLecture: 5
+enBref: >
+  Pour multiplier ou diviser deux nombres relatifs, on calcule avec leurs valeurs sans signe puis on décide du signe :
+  deux signes identiques donnent un résultat positif, deux signes différents un résultat négatif. Un produit de
+  facteurs est négatif quand il y a un nombre impair de facteurs négatifs.
+programme:
+  attendus:
+    - "Effectuer des produits et des quotients de nombres décimaux relatifs, mentalement ou à la calculatrice."
+    - "Déterminer le signe d'un produit de plusieurs facteurs relatifs avant de le calculer."
+    - "Vérifier un résultat avec la calculatrice et par son signe."
+  horsProgramme: []
+comprendre: |
+  Pour **multiplier** deux nombres relatifs, on multiplie leurs valeurs sans signe, puis on met le signe :
+  « + » si les deux nombres ont le même signe, « − » s'ils ont des signes différents.
+  Ainsi $(-7) \times 3 = -21$, $(-2{,}5) \times (-4) = 10$ et $2{,}4 \times (-0{,}5) = -1{,}2$.
+  Pour **diviser**, la règle est identique : $-12{,}8 \div 2 = -6{,}4$, $-63 \div (-0{,}7) = 90$ et $7{,}2 \div (-5) = -1{,}44$.
+  Pour un produit de **plusieurs facteurs**, on compte les facteurs négatifs : un nombre pair donne un résultat positif, un nombre impair un
+  résultat négatif. Par exemple $(-6{,}7) \times 7 \times (-1{,}24) \times (-0{,}7)$ compte trois facteurs négatifs : le résultat est négatif
+  (la calculatrice donne $-40{,}7092$).
+  Cette règle vient du fait qu'on travaille avec des opposés : multiplier par un nombre négatif, c'est multiplier par le nombre
+  positif correspondant, puis prendre l'opposé. Un produit de deux opposés compense donc : $(-2) \times (-4)$ est l'opposé de $(-2) \times 4$,
+  c'est-à-dire l'opposé de $-8$, soit $8$.
+methode:
+  etapes:
+    - "Déterminer le signe du résultat : compter les facteurs négatifs (pair : « + », impair : « − »). Pour un quotient, appliquer la même règle."
+    - "Calculer le produit ou le quotient des valeurs sans signe."
+    - "Écrire le résultat avec le bon signe."
+    - "Avec la calculatrice, vérifier que le signe affiché est celui annoncé, en mettant des parenthèses autour des nombres négatifs."
+  redaction: "Sur la copie : « $(-2{,}5) \\times (-4)$ : deux facteurs négatifs, donc le résultat est positif ; $2{,}5 \\times 4 = 10$. Donc $(-2{,}5) \\times (-4) = 10$. »"
+exemples:
+  - enonce: "Calculer mentalement : $-7 \\times 3$ ; $-2{,}5 \\times (-4)$ ; $2{,}4 \\times (-0{,}5)$."
+    solution: "$-7 \\times 3 = -21$ ; $-2{,}5 \\times (-4) = 10$ ; $2{,}4 \\times (-0{,}5) = -1{,}2$."
+  - enonce: "Calculer mentalement : $-12{,}8 \\div 2$ ; $-63 \\div (-0{,}7)$ ; $7{,}2 \\div (-5)$."
+    solution: "$-12{,}8 \\div 2 = -6{,}4$ ; $-63 \\div (-0{,}7) = 90$ ; $7{,}2 \\div (-5) = -1{,}44$."
+  - enonce: "Déterminer le signe de $(-6{,}7) \\times 7 \\times (-1{,}24) \\times (-0{,}7)$ puis calculer à la calculatrice."
+    solution: "Trois facteurs négatifs : le résultat est négatif. La calculatrice donne $-40{,}7092$, ce qui confirme le signe."
+  - enonce: "Calculer $\\frac{(-3{,}6) \\times 5}{-0{,}9}$."
+    solution: "Numérateur : $(-3{,}6) \\times 5 = -18$. Le quotient $\\frac{-18}{-0{,}9}$ est positif et vaut $20$."
+    commentaire: "On calcule d'abord le signe pour se donner un moyen de vérifier."
+contreExemples:
+  - enonce: "« $(-3) \\times (-5) = -15$ »"
+    pourquoiFaux: "Deux facteurs négatifs donnent un produit positif : $(-3) \\times (-5) = 15$."
+  - enonce: "« $-18 \\div (-3) = -6$ »"
+    pourquoiFaux: "Un quotient de deux nombres de même signe est positif : $-18 \\div (-3) = 6$, car $6 \\times (-3) = -18$."
+erreursFrequentes:
+  - erreur: "Appliquer au produit la règle de l'addition (« le signe du plus grand ») : écrire $(-2) \\times 5 = 10$ ou $(-4) \\times (-6) = -24$."
+    cause: "L'élève mélange la règle de l'addition (on compare les distances à zéro) et celle de la multiplication (on compte les signes)."
+    commentAider: "Faire écrire séparément « signe » puis « valeur ». Rappeler : addition, on regarde qui est le plus fort ; multiplication, on compte les signes."
+  - erreur: "Oublier des parenthèses à la calculatrice (taper $-7 \\times -3$ ou $7 - 3$)."
+    cause: "La touche « − » de soustraction et la touche « (−) » de signe sont confondues."
+    commentAider: "Faire contrôler le signe avant de taper. Mettre les nombres négatifs entre parenthèses."
+expliquer:
+  - "Interpréter avec une dette ou une température : « moins 7 fois 3 » veut dire 3 fois une dette de 7 €, soit une dette de 21 €. Pour deux négatifs, on peut parler d'« enlever deux dettes de 4 € », ce qui revient à gagner 8 €."
+  - "Compléter un tableau de produits pour voir le motif : $3 \\times (-2) = -6$, $2 \\times (-2) = -4$, $1 \\times (-2) = -2$, $0 \\times (-2) = 0$, puis $-1 \\times (-2) = 2$ : on augmente de 2 à chaque ligne."
+  - "Vérifier un quotient par la multiplication : $-63 \\div (-0{,}7) = 90$ parce que $90 \\times (-0{,}7) = -63$."
+questions:
+  - question: "Calcule $-7 \\times 3$."
+    reponseAttendue: "$-21$."
+  - question: "Calcule $-2{,}5 \\times (-4)$."
+    reponseAttendue: "$10$ : deux facteurs négatifs, résultat positif."
+  - question: "Calcule $-63 \\div (-0{,}7)$."
+    reponseAttendue: "$90$."
+  - question: "Quel est le signe de $(-6{,}7) \\times 7 \\times (-1{,}24) \\times (-0{,}7)$ ?"
+    reponseAttendue: "Négatif : il y a trois facteurs négatifs."
+  - question: "Calcule $7{,}2 \\div (-5)$."
+    reponseAttendue: "$-1{,}44$."
+vocabulaire:
+  - terme: "facteur"
+    definition: "Nombre que l'on multiplie par d'autres dans un produit."
+  - terme: "quotient"
+    definition: "Résultat d'une division."
+pourAllerPlusLoin: |
+  La règle des signes peut se démontrer à partir de la distributivité : $(-2) \times (3 + (-3)) = 0$ donne $-6 + (-2) \times (-3) = 0$,
+  donc $(-2) \times (-3) = 6$. Ce n'est pas un attendu.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

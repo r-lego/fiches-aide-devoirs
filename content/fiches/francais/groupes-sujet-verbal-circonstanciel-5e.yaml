@@ -72,7 +72,7 @@ expliquer:
   - "Faire dire à voix haute le raisonnement, en suivant toujours le même ordre (verbe, sujet, circonstanciel). Verbaliser est attendu au niveau et aide à ne pas deviner."
 questions:
   - question: "Quel est le groupe sujet dans « Demain, mes cousins arrivent par le train. » ? Comment le prouver ?"
-    reponseAttendue: "« Mes cousins » : on peut dire « c'est mes cousins qui arrivent »."
+    reponseAttendue: "« Mes cousins » : on peut dire « ce sont mes cousins qui arrivent »."
   - question: "Quels sont les groupes circonstanciels dans « Ce matin, Inès lit un livre au parc. » ?"
     reponseAttendue: "« Ce matin » (temps) et « au parc » (lieu) : on peut les déplacer et les supprimer."
   - question: "Quel est le groupe verbal dans « La voisine arrose les fleurs » ?"
@@ -92,5 +92,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (questions) : « c'est mes cousins qui arrivent » corrigé en « ce sont mes cousins qui arrivent » (accord de la tournure d'encadrement au pluriel)."
+      - "Exemples et découpages vérifiés ; horsProgramme (fonctions du groupe verbal) cohérent avec la fiche voisine."
   majLe: 2026-11-28

@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés et justes (9π ≈ 28,27 ; 25π ≈ 78,54 ; 20π ≈ 62,83 ; 108π ≈ 339,29 cm³ ≈ 34 cL ; 10π ≈ 31,42 ; 12π ≈ 37,70)."
+      - "L'item ne mentionne pas explicitement la valeur exacte avec π ; la fiche la présente comme attendue à côté de la valeur approchée, ce qui reste raisonnable au niveau."
+      - "Le dernier exemple (conversion en cL) mobilise l'item unités volume et capacité, signalé par le commentaire."
   majLe: 2026-11-28

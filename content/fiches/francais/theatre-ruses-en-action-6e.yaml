@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : La Farce de maître Pathelin (anonyme, XVe siècle, berger qui répond « bée »), Les Fourberies de Scapin (1671, scène du sac, Argante et Géronte), Le Barbier de Séville (1775, déguisements du comte Almaviva, Figaro, Bartholo), Le Jeu de l'amour et du hasard (1730, échange des rôles) vérifiés."
+      - "Rattachement couvert dans le cœur : illusion/réel, artifice/vérité, être/paraître (comprendre, questions), mise en voix et jeu (méthode, expliquer). Œuvres présentées comme souvent étudiées, à confirmer avec l'enseignant."
+      - "Définitions de réplique, didascalie, quiproquo, dupe correctes ; contre-exemples réellement faux."
   majLe: 2026-11-28

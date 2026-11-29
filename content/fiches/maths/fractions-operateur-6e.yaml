@@ -74,5 +74,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés : corrects ; automatismes (2/3 de 12, 3/4 de 10 m) repris. Aucune correction."
   majLe: 2026-11-28

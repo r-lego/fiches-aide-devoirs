@@ -1,0 +1,89 @@
+id: francais/valeurs-temporelles-aspectuelles-5e
+titre: "Les valeurs des temps : temporelles et aspectuelles"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.valeurs-temporelles-et-aspectuelles
+prerequis: [francais/morphologie-temps-simples-composes-5e]
+voirAussi: [francais/modes-indicatif-imperatif-5e, francais/progression-coherence-texte-5e]
+dureeLecture: 5
+enBref: >
+  Un temps dit quand a lieu l'action (valeur temporelle : passé, présent, futur) et comment on la voit (valeur aspectuelle :
+  en cours ou terminée, ponctuelle ou répétée). Dans un récit au passé, l'imparfait décrit et installe le décor, le passé
+  simple ou le passé composé racontent les événements. Les temps composés montrent une action achevée.
+programme:
+  attendus:
+    - "Reconnaitre la valeur temporelle des temps simples et composés étudiés : passé, présent, futur, antériorité."
+    - "Reconnaitre l'aspect : action en cours ou habituelle (imparfait, présent) et action achevée ou ponctuelle (passé simple, temps composés)."
+    - "Employer à bon escient l'imparfait et le passé simple (ou le passé composé) dans un récit."
+    - "Expliquer l'effet du choix d'un temps dans un texte."
+  horsProgramme:
+    - "Les valeurs rares ou littéraires (présent de narration, imparfait de rupture) : à ne pas exiger."
+    - "Le vocabulaire savant de l'aspect (sécant, perfectif, inchoatif) : on reste sur « en cours », « achevé », « ponctuel », « répété »."
+comprendre: |
+  Un verbe ne dit pas seulement **quand** (passé, présent, futur) : il dit aussi **comment** on regarde l'action. C'est ce qu'on appelle les valeurs.
+  La **valeur temporelle** situe l'action par rapport au moment où l'on parle. L'**aspect** précise si l'action est vue en train de se faire, répétée, ou terminée.
+  Au **présent**, on peut parler de ce qui se passe maintenant (« il lit »), d'une habitude (« elle prend le bus ») ou d'une vérité générale (« la Terre tourne »).
+  À l'**imparfait**, on décrit, on installe un décor ou une habitude passée : l'action est vue en cours, sans début ni fin précis (« il pleuvait »).
+  Au **passé simple** ou au **passé composé**, on raconte des événements achevés : « il entra », « il est entré ». Le passé simple est surtout utilisé à l'écrit, dans les récits.
+  Le **plus-que-parfait** marque une action achevée avant une autre dans le passé. Les **temps composés**, en général, montrent une action accomplie (« il a lu »).
+  Le **futur** exprime ce qui n'est pas encore arrivé.
+methode:
+  etapes:
+    - "Repérer le temps du verbe et nommer sa valeur temporelle : passé, présent, futur."
+    - "Se demander : l'action est-elle en cours, répétée, ou terminée ? C'est l'aspect."
+    - "Dans un récit au passé, distinguer l'arrière-plan (imparfait, description) du premier plan (événements au passé simple ou au passé composé)."
+    - "Pour un temps composé, vérifier que l'action est achevée avant le moment considéré."
+    - "Expliquer l'effet du choix : décor, durée, habitude ou événement."
+  redaction: "À l'oral : « « Il pleuvait » est à l'imparfait : il décrit le décor, l'action est en cours. « Nous sommes sortis » est au passé composé : événement achevé. »"
+exemples:
+  - enonce: "Quelle est la valeur des temps : « Il **pleuvait** quand nous **sommes sortis**. » ?"
+    solution: "« Pleuvait » (imparfait) : action en cours, décor. « Sommes sortis » (passé composé) : événement achevé qui interrompt le décor."
+  - enonce: "Quelle est la valeur du présent : « La Terre **tourne** autour du Soleil. » ?"
+    solution: "Présent de vérité générale : l'action est vraie en tout temps."
+  - enonce: "Quelle est la valeur de l'imparfait : « Chaque matin, elle **prenait** le bus. » ?"
+    solution: "Imparfait d'habitude : l'action est répétée dans le passé."
+  - enonce: "Quelle différence d'aspect entre « Il lit. » et « Il a lu. » ?"
+    solution: "« Il lit » : action en cours (présent). « Il a lu » : action accomplie (passé composé)."
+contreExemples:
+  - enonce: "(Affirmation fausse) Le présent ne sert qu'à parler de ce qui se passe au moment où l'on parle."
+    pourquoiFaux: "Il exprime aussi une habitude (« elle prend le bus ») et une vérité générale (« la Terre tourne »)."
+  - enonce: "(Affirmation fausse) L'imparfait sert à raconter les événements principaux d'une histoire."
+    pourquoiFaux: "L'imparfait décrit le décor, la durée ou l'habitude. Les événements achevés se racontent plutôt au passé simple ou au passé composé."
+erreursFrequentes:
+  - erreur: "Employer l'imparfait pour un événement ponctuel (« soudain, il ouvrait la porte »)."
+    cause: "L'élève ne distingue pas l'action en cours de l'événement qui survient."
+    commentAider: "Faire placer l'action sur une ligne : a-t-elle une durée, ou arrive-t-elle d'un coup ? Choisir passé simple ou passé composé si elle arrive d'un coup."
+  - erreur: "Mélanger passé simple et présent dans un récit."
+    cause: "L'élève se laisse emporter par le fil de son histoire."
+    commentAider: "Faire entourer tous les verbes du paragraphe et vérifier qu'ils sont à des temps compatibles."
+  - erreur: "Employer le passé composé ou le passé simple pour une description ou une habitude (« Chaque soir, il lut un chapitre »)."
+    cause: "L'élève retient « passé = événement » et ne voit pas que l'action se répète ou dure."
+    commentAider: "Chercher un indice de répétition (chaque soir, souvent) ou de durée : on attend alors l'imparfait (« il lisait »)."
+expliquer:
+  - "Comparer le récit à une scène de film : l'imparfait est le décor (la pluie qui tombe en continu), le passé simple ou le passé composé sont les actions (le personnage qui entre). On peut changer le décor sans changer l'action, et inversement."
+  - "Faire jouer au jeu de la ligne du temps : tracer une ligne et marquer les actions ponctuelles par des points, les actions en cours par des traits. L'élève choisit le temps d'après le dessin."
+  - "Faire réécrire un même paragraphe en changeant le temps (imparfait contre passé simple) et décrire l'effet : on passe de la description à l'événement."
+questions:
+  - question: "Pourquoi écrit-on « Le soleil brillait. Soudain, un orage éclata. » ?"
+    reponseAttendue: "L'imparfait décrit le décor en cours, le passé simple raconte l'événement soudain."
+  - question: "Quelle est la valeur du présent dans « L'eau bout à 100 degrés » ?"
+    reponseAttendue: "Une vérité générale."
+  - question: "Quel temps pour dire qu'une action était terminée avant une autre dans le passé ?"
+    reponseAttendue: "Le plus-que-parfait (par exemple « il avait fini »)."
+  - question: "Dans « Demain, nous partirons tôt », quelle est la valeur du temps du verbe ?"
+    reponseAttendue: "Le futur : l'action n'a pas encore eu lieu, elle est située après le moment où l'on parle."
+vocabulaire:
+  - terme: "valeur temporelle"
+    definition: "Moment que le temps du verbe indique par rapport à celui où l'on parle : passé, présent, futur."
+  - terme: "aspect"
+    definition: "Façon de voir l'action : en cours, répétée, achevée, ponctuelle."
+  - terme: "action accomplie"
+    definition: "Action terminée, rendue par un temps composé."
+pourAllerPlusLoin: |
+  Le présent peut aussi servir à raconter une histoire passée pour la rendre plus vivante (présent de narration). Ce n'est pas à exiger en 5e.
+  Le conditionnel a lui aussi des valeurs (hypothèse, demande polie comme « je voudrais ») : elles sont étudiées en 4e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

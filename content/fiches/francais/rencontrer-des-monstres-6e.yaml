@@ -96,5 +96,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : Odyssée chant IX (Polyphème, « Personne »), mythe du Minotaure (Thésée, fil d'Ariane), Le Petit Poucet (Perrault, 1697, morale en vers), La Belle et la Bête (Mme Leprince de Beaumont, 1756), Barbe bleue (1697) vérifiés."
+      - "Rattachement couvert dans le cœur : part d'humanité du monstre (peur/compassion), visée éducative du conte. Mineur : la création de nouveaux monstres par l'élève (dernière phrase du programme) n'est pas traitée, ce qui n'est pas exigé par l'extrait de l'item."
+      - "Contre-exemple « Le cyclope et l'ogre existent réellement » très évident mais bien faux ; sans gravité."
   majLe: 2026-11-28

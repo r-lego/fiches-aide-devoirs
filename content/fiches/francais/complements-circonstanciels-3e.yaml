@@ -1,0 +1,82 @@
+id: francais/complements-circonstanciels-3e
+titre: "Identifier les compléments circonstanciels"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.complements-circonstanciels
+prerequis: [francais/complement-circonstanciel-6e, francais/complements-circonstanciels-4e]
+voirAussi: [francais/propositions-subordonnees-3e]
+dureeLecture: 5
+enBref: >
+  Un complément circonstanciel apporte une précision sur les circonstances de l'action : le temps, le lieu, la cause,
+  la conséquence, le moyen, la manière, le but… Il est généralement facultatif et déplaçable. Au collège on les identifie
+  tous, qu'ils soient des mots, des groupes ou des propositions.
+programme:
+  attendus:
+    - "Identifier les compléments circonstanciels dans une phrase."
+    - "Dire ce qu'ils expriment : temps, lieu, cause (cycle 3), conséquence, moyen, manière, but, et d'autres circonstances."
+    - "Les distinguer des compléments essentiels (COD, COI) par la suppression et le déplacement."
+  horsProgramme: []
+comprendre: |
+  Un **complément circonstanciel** donne une précision sur les **circonstances** de ce qui est dit : quand ? où ? pourquoi ? comment ? avec quoi ? dans quel but ? avec quelle conséquence ?
+  Il peut être un mot (« hier »), un groupe (« à cause du verglas »), ou même une proposition (« parce qu'il pleuvait »).
+  Deux manipulations permettent de le repérer. On peut le **supprimer** sans que la phrase perde son sens de base : « Nous irons à la mer » reste correct si l'on retire « demain ».
+  On peut aussi le **déplacer** : « Demain, nous irons à la mer. » Ces tests ne marchent pas pour un COD (« Elle mange une pomme » : « une pomme » est COD, on ne peut pas le déplacer ni le supprimer sans changer la construction du verbe).
+  À partir du collège, on apprend à nommer précisément ce que le complément exprime : le **temps**, le **lieu**, la **cause**, la **conséquence**, le **moyen**, la **manière**, le **but**… Pour trouver sa valeur, on pose une question (« pourquoi ? », « comment ? », « avec quoi ? », « dans quel but ? »).
+methode:
+  etapes:
+    - "Repérer le verbe et son sujet, puis ce qui reste autour."
+    - "Tester un groupe : peut-on le supprimer ? le déplacer ? Si oui, c'est probablement un complément circonstanciel."
+    - "Poser la question qui correspond : quand ? où ? pourquoi ? comment ? avec quoi ? pour quoi faire ?"
+    - "Nommer la circonstance : temps, lieu, cause, conséquence, moyen, manière, but…"
+    - "Distinguer ce qui reste COD ou COI (non déplaçable, non supprimable sans changer la phrase)."
+  redaction: "À l'oral : « « avec une clé » est supprimable et déplaçable ; il répond à « avec quoi ? » : complément circonstanciel de moyen. »"
+exemples:
+  - enonce: "Identifier le complément circonstanciel : « **Demain**, nous irons **à la mer**. »"
+    solution: "« Demain » : complément circonstanciel de temps. « à la mer » : complément circonstanciel de lieu."
+    commentaire: "Les deux répondent à « quand ? » et « où ? » et peuvent se supprimer."
+  - enonce: "Identifier le complément circonstanciel : « Elle a ouvert la porte **avec une clé**. »"
+    solution: "« avec une clé » : complément circonstanciel de moyen."
+    commentaire: "Question : « avec quoi ? ». Le COD « la porte », lui, ne se supprime pas."
+  - enonce: "Identifier le complément circonstanciel : « Il s'entraîne **pour gagner la course**. »"
+    solution: "« pour gagner la course » : complément circonstanciel de but."
+    commentaire: "Question : « dans quel but ? »."
+  - enonce: "Identifier le complément circonstanciel : « Il a tellement ri **qu'il en avait mal au ventre**. »"
+    solution: "« qu'il en avait mal au ventre » : proposition subordonnée, complément circonstanciel de conséquence."
+    commentaire: "On trouve « tellement… que » ou « si… que » devant une conséquence."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Un complément circonstanciel commence toujours par une préposition. »"
+    pourquoiFaux: "Certains sont de simples mots (« hier », « demain »), ou des propositions (« parce qu'il pleuvait »). Ils n'ont pas tous de préposition."
+  - enonce: "(Affirmation fausse) « Dans « Léa a mangé une pomme », « une pomme » est un complément circonstanciel. »"
+    pourquoiFaux: "« une pomme » répond à « mangé quoi ? » : c'est le COD du verbe. On ne peut pas le déplacer librement."
+erreursFrequentes:
+  - erreur: "Confondre un complément circonstanciel de lieu et un COI."
+    cause: "Les deux peuvent commencer par « à » et répondre à une question simple."
+    commentAider: "Tester la suppression et le déplacement : « Il parle à son voisin » ne se déplace pas ; « Il travaille à la bibliothèque » le permet."
+  - erreur: "Nommer le complément seulement par sa forme (« groupe prépositionnel ») sans dire ce qu'il exprime."
+    cause: "L'élève retient la forme mais n'a pas posé la question du sens."
+    commentAider: "Faire poser « pourquoi ? comment ? avec quoi ? » avant de nommer."
+expliquer:
+  - "Comparer la phrase à un dessin : le verbe et ses compléments essentiels sont le dessin de base ; les circonstanciels sont le décor (jour, lieu, ambiance) qu'on peut changer sans refaire le dessin."
+  - "Faire déplacer à l'oral chaque groupe de la phrase en tête, au milieu, à la fin : seuls les compléments circonstanciels « supportent » ces déplacements."
+  - "Dresser une affiche des questions (quand ? où ? pourquoi ? comment ? avec quoi ? pour quoi faire ? avec quel résultat ?) associée à chaque circonstance."
+questions:
+  - question: "Dans « Il est arrivé en retard à cause du verglas », quel est le complément circonstanciel de cause ?"
+    reponseAttendue: "« à cause du verglas » (réponse à « pourquoi ? »)."
+  - question: "Quelle circonstance exprime « avec soin » dans « Elle recopie sa leçon avec soin » ?"
+    reponseAttendue: "La manière : réponse à « comment ? »."
+  - question: "Comment vérifier qu'un groupe est complément circonstanciel ?"
+    reponseAttendue: "Par la suppression et le déplacement : on peut l'enlever ou le déplacer sans changer la construction du verbe."
+  - question: "Dans « Il pleuvait si fort que la route était inondée », que représente « que la route était inondée » ?"
+    reponseAttendue: "Une proposition subordonnée, complément circonstanciel de conséquence."
+vocabulaire:
+  - terme: "complément circonstanciel"
+    definition: "Complément généralement facultatif et déplaçable qui précise une circonstance de l'action (temps, lieu, cause, conséquence, moyen, manière, but…)."
+  - terme: "complément essentiel"
+    definition: "Complément nécessaire à la construction du verbe, comme le COD ou le COI."
+pourAllerPlusLoin: |
+  Il existe d'autres circonstances (condition, opposition, concession, comparaison…), souvent exprimées par des propositions subordonnées. On peut les repérer avec la même démarche.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

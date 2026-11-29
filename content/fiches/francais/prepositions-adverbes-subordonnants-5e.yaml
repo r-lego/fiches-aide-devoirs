@@ -64,7 +64,7 @@ erreursFrequentes:
     commentAider: "Demander à quel mot l'adverbe se rapporte : « moment » a un déterminant, c'est un nom."
   - erreur: "Prendre un mot subordonnant pour un mot coordonnant."
     cause: "Tous deux relient des propositions."
-    commentAider: "Rappeler la liste des mots coordonnants (mais, ou, et, donc, or, ni, car). Un autre mot de liaison (que, quand, si, parce que) est un subordonnant."
+    commentAider: "Rappeler la liste des mots coordonnants (mais, ou, et, donc, or, ni, car). Un mot comme que, quand, si ou parce que est un subordonnant."
 expliquer:
   - "Utiliser l'image de trois outils : la préposition est une pince qui accroche un groupe de mots au reste de la phrase, l'adverbe est un curseur qui règle le sens d'un mot (plus ou moins fort, plus ou moins vite), le mot subordonnant est une porte d'entrée vers une proposition tout entière."
   - "Faire jouer au jeu du suivi : donner un mot comme « après » et fabriquer deux phrases, l'une où il est suivi d'un groupe (« après le repas »), l'autre où il est seul (« viens après »). L'élève voit que la nature change."
@@ -93,5 +93,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : erreursFrequentes (3e), « Un autre mot de liaison (que, quand, si, parce que) est un subordonnant » reformulé en « Un mot comme que, quand, si ou parce que est un subordonnant » (des adverbes de liaison comme puis ou alors ne sont pas des subordonnants)."
+      - "methode, étape 5 : « la préposition ne se supprime pas avec son groupe » est ambigu (un groupe prépositionnel circonstanciel peut se supprimer en bloc) ; à clarifier si la fiche est reprise, non bloquant."
+      - "Item couvert dans le cœur (préposition, adverbe, subordonnant) ; la classification conjonction/pronom relatif est bien renvoyée en horsProgramme et pourAllerPlusLoin (4e)."
   majLe: 2026-11-28

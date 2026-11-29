@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples et contre-exemples recalculés (inégalité triangulaire, angle 70°) : corrects ; triangle 3-4-5 bien rectangle en C."
+      - "Mineur : l'extrait officiel (« à partir de données partielles ») ne détaille pas les trois cas ni l'inégalité triangulaire ; la fiche les retient comme cas usuels, ce qui reste raisonnable et sans dépassement de niveau."
+      - "Mineur : prerequis maths/triangles-particuliers-6e est signalé par content:check comme fiche inexistante (avertissement)."
   majLe: 2026-11-28

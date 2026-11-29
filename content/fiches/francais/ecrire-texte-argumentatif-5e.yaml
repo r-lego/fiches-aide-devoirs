@@ -1,0 +1,88 @@
+id: francais/ecrire-texte-argumentatif-5e
+titre: "Écrire un texte pour convaincre à partir de consignes simples : opinion, arguments, exemples"
+matiere: francais
+rattachements:
+  - college-c4-2026.francais.5e.ecriture.ecrire-textes-invention-reflexion
+prerequis: []
+voirAussi: [francais/ecrire-texte-narratif-descriptif-5e, francais/prendre-la-parole-5e]
+dureeLecture: 4
+enBref: >
+  Un texte argumentatif défend une opinion avec des raisons. On commence par dire ce qu'on pense, on
+  donne deux ou trois arguments, chacun illustré par un exemple, on relie le tout avec des mots de
+  liaison, puis on conclut. À ce niveau, les consignes sont simples et explicitées.
+programme:
+  attendus:
+    - "Écrire un texte à visée argumentative à partir de consignes simples et explicitées."
+    - "Planifier son texte en étant accompagné : opinion, arguments, exemples, conclusion."
+  horsProgramme:
+    - "Les stratégies avancées (réfutation, concession, plan dialectique) : on attend une opinion étayée par des arguments."
+    - "Les textes longs ou les sujets complexes : consignes simples, texte court."
+comprendre: |
+  Argumenter, c'est essayer de convaincre quelqu'un en s'appuyant sur des raisons, non sur la seule insistance. Le texte
+  comporte une **opinion** (ce que l'on défend, appelée aussi thèse), des **arguments** (les raisons qui la soutiennent),
+  des **exemples** (des faits précis qui illustrent chaque argument) et une **conclusion** qui reprend l'opinion.
+  Les **mots de liaison** montrent l'organisation : « d'abord », « ensuite », « enfin » pour ordonner ; « car »,
+  « parce que » pour expliquer ; « par exemple » pour illustrer ; « donc », « c'est pourquoi » pour conclure.
+  Une consigne simple ressemble à : « Pensez-vous que les élèves devraient avoir moins de devoirs ? Donnez deux
+  arguments. » Il faut la lire attentivement : on repère la question, le nombre d'arguments demandés, le destinataire. Un
+  bon argument est précis et en lien avec l'opinion : « les devoirs prennent le temps du sport » est plus utile
+  que « c'est nul ».
+methode:
+  etapes:
+    - "Lire la consigne et repérer la question, le nombre d'arguments, le destinataire."
+    - "Choisir son opinion en une phrase."
+    - "Trouver deux ou trois arguments, et un exemple pour chacun."
+    - "Rédiger : une phrase d'opinion, les arguments reliés par des mots de liaison, une conclusion."
+    - "Relire : chaque argument soutient-il l'opinion ? Les exemples sont-ils précis ?"
+  redaction: "Modèle : « Je pense que … D'abord, … car … Par exemple, … Ensuite, … Enfin, … C'est pourquoi je pense que … »"
+exemples:
+  - enonce: "Consigne : « Faut-il que chaque élève ait un jour sans cartable ? Donnez deux arguments. »"
+    solution: "« Je pense que oui. D'abord, un jour sans cartable soulage le dos des élèves. Par exemple, certains cartables pèsent plus de dix pour cent du poids de l'enfant. Ensuite, cela permet de varier les activités. C'est pourquoi je pense que cette idée est bonne. »"
+    commentaire: "Opinion, deux arguments, un exemple, une conclusion : le schéma attendu."
+  - enonce: "Repérer opinion et argument : « Il faut préférer le vélo, car il ne pollue pas. »"
+    solution: "Opinion : il faut préférer le vélo. Argument : il ne pollue pas."
+    commentaire: "Le mot « car » introduit l'argument."
+contreExemples:
+  - enonce: "« Je pense qu'il faut moins de devoirs parce que c'est nul et que tout le monde le dit. »"
+    pourquoiFaux: "« C'est nul » n'est pas un argument précis, et « tout le monde le dit » n'est pas une raison. Un argument explique ce qui rend l'opinion juste."
+  - enonce: "« Il faut des devoirs. Il faut des devoirs. Il faut vraiment des devoirs. »"
+    pourquoiFaux: "Répéter l'opinion n'est pas argumenter : aucune raison n'est donnée."
+erreursFrequentes:
+  - erreur: "Donner une opinion sans argument, ou un argument sans lien avec l'opinion."
+    cause: "L'élève pense que dire ce qu'il pense suffit."
+    commentAider: "Demander après chaque phrase : « Pourquoi ? » jusqu'à obtenir une vraie raison."
+  - erreur: "Oublier les mots de liaison."
+    cause: "L'élève écrit une phrase après l'autre sans les relier."
+    commentAider: "Faire entourer d'abord, ensuite, enfin, car, donc dans un modèle, puis en placer dans son texte."
+expliquer:
+  - "Comparer avec un procès : on défend une position avec des preuves, pas seulement avec des cris. Chaque argument est une preuve, chaque exemple un témoin."
+  - "Jouer à convaincre un parent de quelque chose (se coucher plus tard) à l'oral avec trois raisons, puis écrire les arguments : l'élève passe de l'oral à l'écrit."
+  - "Proposer un tableau à trois colonnes : opinion, arguments, exemples, à remplir avant d'écrire."
+questions:
+  - question: "Quelle est la différence entre une opinion et un argument ?"
+    reponseAttendue: "L'opinion est ce qu'on pense ; l'argument est la raison qui la soutient."
+  - question: "Quels mots de liaison peux-tu utiliser pour ordonner tes arguments ?"
+    reponseAttendue: "Par exemple : d'abord, ensuite, enfin."
+  - question: "Donne un argument pour ou contre l'uniforme à l'école."
+    reponseAttendue: "Un argument précis lié à l'opinion, par exemple : l'uniforme réduit les différences de vêtements entre élèves."
+  - question: "Que doit contenir la conclusion ?"
+    reponseAttendue: "La reprise de l'opinion, avec un mot comme « c'est pourquoi » ou « donc »."
+vocabulaire:
+  - terme: "argument"
+    definition: "Raison donnée pour soutenir une opinion."
+  - terme: "mot de liaison"
+    definition: "Mot qui relie les idées et montre l'organisation du texte (d'abord, car, donc…)."
+  - terme: "thèse"
+    definition: "Opinion défendue dans un texte argumentatif."
+pourAllerPlusLoin: |
+  Pour aller plus loin, on peut montrer qu'on connait l'opinion contraire avant de la réfuter (« certains pensent que…, mais… »).
+  Ce n'est pas exigé en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item partagé avec ecrire-texte-narratif-descriptif-5e : cette fiche couvre dans son coeur l'écrit argumentatif à partir de consignes simples et la planification accompagnée ; réfutation et concession correctement placées en horsProgramme et pourAllerPlusLoin."
+      - "Exemples relus, contre-exemples réellement faux. Aucune correction factuelle."
+  majLe: 2026-11-28

@@ -17,6 +17,7 @@ programme:
     - "Identifier si une situation relève du modèle de la proportionnalité."
   horsProgramme:
     - "Les procédures de calcul (linéarité, retour à l'unité) et les tableaux sont traités dans la fiche suivante."
+    - "Le « coefficient de proportionnalité » est une notion de 5e : on ne l'emploie pas ici."
     - "Les fonctions linéaires et la représentation graphique ne sont pas à ce niveau."
 comprendre: |
   Au marché, un kilo de pommes coûte 2 €. Deux kilos coûtent 4 €, trois kilos 6 €, dix kilos 20 € : quand la quantité
@@ -73,8 +74,8 @@ questions:
 vocabulaire:
   - terme: "grandeurs proportionnelles"
     definition: "Deux grandeurs telles que multiplier l'une par un nombre multiplie l'autre par le même nombre."
-  - terme: "coefficient de proportionnalité"
-    definition: "Nombre par lequel on multiplie une grandeur pour obtenir l'autre (par exemple 1,5 € par kilo)."
+  - terme: "prix au kilo"
+    definition: "Expression de la vie courante : prix de 1 kg. Si ce prix est le même quelle que soit la masse, le prix est proportionnel à la masse."
 pourAllerPlusLoin: null
 meta:
   statut: genere

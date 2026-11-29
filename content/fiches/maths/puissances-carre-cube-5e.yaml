@@ -88,5 +88,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (5², 3³, 10², 10³, 49 = 7², 27 = 3³, 64 = 8² = 4³, 125 = 5³, 6², 4³, 9²) : exacts. Aucune correction nécessaire."
+      - "Les trois rattachements (puissance-carre-cube, ecrire-puissance-2-ou-3, cube-de-10) sont couverts dans le cœur ; horsProgramme (exposants autres que 2 et 3, exposants négatifs, écriture scientifique, règles de calcul) vérifié : exposants positifs en 4e, exposants négatifs et notation scientifique en 3e."
+      - "Mineur : prérequis maths/operations-sens-6e inexistant (avertissement toléré)."
   majLe: 2026-11-28

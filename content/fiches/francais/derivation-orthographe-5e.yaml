@@ -21,9 +21,9 @@ programme:
 comprendre: |
   Beaucoup de mots finissent par une lettre qu'on n'entend pas : grand, petit, chaud, plomb. Pour savoir laquelle,
   on cherche un mot de la même famille, **dérivé** du premier, où la lettre se prononce : grand → grande, grandeur ;
-  petit → petite ; chaud → chaude, réchauffer ; plomb → plomber. C'est aussi un bon moyen de choisir entre des mots qui se prononcent de la même façon : un « chant »
+  petit → petite ; chaud → chaude, chaudement ; plomb → plomber. C'est aussi un bon moyen de choisir entre des mots qui se prononcent de la même façon : un « chant »
   (chanter) et un « champ » (champêtre).
-  Attention : la lettre n'est pas toujours dans le radical. Dans « abriter », le t appartient au suffixe -ter, et le nom
+  Attention : la lettre n'est pas toujours dans le radical. Dans « abriter », le t n'apparait que dans le verbe, et le nom
   s'écrit « abri » sans t.
   On s'appuie aussi sur des **régularités** de l'écriture, qui deviennent des réflexes : devant b, m, p, on écrit en général m
   et non n (imbattable, emmener, impossible ; exceptions : bonbon, bonbonne, néanmoins) ; la cédille ç se met devant a, o, u pour garder le son [s] (français, garçon,
@@ -49,16 +49,16 @@ exemples:
     commentaire: "Régularité : im- devant m, b, p (immobile, imbuvable, impossible)."
 contreExemples:
   - enonce: "« Le nom « abri » s'écrit « abrit » parce qu'on dit « abriter ». »"
-    pourquoiFaux: "Dans « abriter », le t fait partie du suffixe -ter, ajouté à « abri » pour former le verbe. Le nom de base n'a pas de t. Il faut chercher un mot construit sur le mot, pas l'inverse."
+    pourquoiFaux: "Dans « abriter », le t n'apparait que dans le verbe, formé à partir du nom « abri ». Le nom de base n'a pas de t. Cette astuce a donc une limite : en cas de doute, on vérifie dans le dictionnaire."
   - enonce: "« On écrit « inbattable » car « battre » commence par b. »"
     pourquoiFaux: "Devant b, m, p, on écrit m et non n : « imbattable ». La régularité s'applique aux mots formés avec le préfixe in- devant ces lettres."
 erreursFrequentes:
-  - erreur: "Mettre une lettre muette au hasard (« un dent », « un chap » pour « un champ »)."
+  - erreur: "Mettre une lettre muette au hasard (« une den » pour « une dent », « un chap » pour « un champ »)."
     cause: "L'élève écrit ce qu'il entend et ne pense pas à chercher la famille du mot."
     commentAider: "Lui apprendre le réflexe : « Je cherche un mot de la même famille où j'entends la lettre. »"
   - erreur: "Chercher un mot de la famille qui n'est pas vraiment dérivé (confondre « chaud » et « chaleur »)."
     cause: "Le radical change de forme et l'élève ne vérifie pas."
-    commentAider: "Proposer plusieurs mots et vérifier lequel contient le mot de départ tel quel (réchauffer, chaude)."
+    commentAider: "Proposer plusieurs mots et vérifier lequel contient le mot de départ tel quel (chaude, chaudement)."
 expliquer:
   - "Comparer avec une enquête : la lettre muette est cachée, mais ses « cousins » (grande, grandeur) la font entendre. On cherche un témoin."
   - "Faire fabriquer à l'élève une affiche de régularités, avec un exemple pour chacune, à relire souvent : les régularités se retiennent par la répétition."
@@ -84,5 +84,12 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (dérivation et orthographe ; régularités orthographiques) sont couverts dans attendus, comprendre, methode, exemples et questions."
+      - "Correction : comprendre, « chaud → chaude, réchauffer » (réchauffer ne fait pas entendre le d) remplacé par « chaudement » ; idem dans erreursFrequentes n°2 (« réchauffer » ne contient pas « chaud »)."
+      - "Correction : « abriter », suppression de l'affirmation non sûre « le t appartient au suffixe -ter » (comprendre et contreExemple) ; formulation neutre (le t n'apparait que dans le verbe). Phrase confuse « chercher un mot construit sur le mot, pas l'inverse » remplacée par une limite de l'astuce (vérifier au dictionnaire)."
+      - "Correction : erreursFrequentes n°1, « un dent » (erreur de genre, non de lettre muette) remplacé par « une den » pour « une dent »."
+      - "Remarque mineure : le féminin (grande, petite) est présenté comme « dérivé » alors que c'est de la flexion ; usage scolaire courant, non corrigé."
   majLe: 2026-11-28

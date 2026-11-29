@@ -89,5 +89,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item conjugaison-temps-composes couvert (composition auxiliaire + participe passé, passé composé, plus-que-parfait) ; exemples et contre-exemples vérifiés."
+      - "Liste des verbes conjugués avec être présentée avec « par exemple » (aller, venir, arriver, partir, naître, tomber, rester) + verbes pronominaux : conforme, aucune liste fermée abusive."
+      - "Pas de correction factuelle."
   majLe: 2026-11-28

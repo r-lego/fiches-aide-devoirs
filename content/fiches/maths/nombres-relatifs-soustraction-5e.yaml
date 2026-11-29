@@ -60,7 +60,7 @@ erreursFrequentes:
     cause: "Avec les nombres sans signe, on apprend qu'on soustrait le petit au grand."
     commentAider: "Montrer sur la droite graduée qu'en partant de 5 et en reculant de 8, on passe sous zéro."
 expliquer:
-  - "Utiliser la droite graduée : $(-4) - (-7)$ se lit comme « de quel nombre faut-il partir de $-7$ pour arriver à $-4$ ? » On avance de 3."
+  - "Utiliser la droite graduée : $(-4) - (-7)$ se lit comme « de combien faut-il avancer en partant de $-7$ pour arriver à $-4$ ? » On avance de 3."
   - "Faire un lien avec la monnaie : retirer une dette de 7 € à quelqu'un, c'est lui faire gagner 7 €. Soustraire un nombre négatif revient à ajouter un nombre positif."
   - "Faire vérifier chaque soustraction avec une addition à trou, comme l'élève l'a déjà fait avec les entiers : $2 + \\dots = 7$ se complète par $7 - 2$."
 questions:
@@ -81,5 +81,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs et vérifications par addition recalculés : corrects."
+      - "Correction de clarté : expliquer 1 disait « de quel nombre faut-il partir de −7 pour arriver à −4 ? » (formulation fausse, la réponse étant un déplacement de +3) ; remplacé par « de combien faut-il avancer en partant de −7 pour arriver à −4 ? »."
+      - "horsProgramme : multiplication/division de relatifs en 4e, conforme au référentiel."
   majLe: 2026-11-28

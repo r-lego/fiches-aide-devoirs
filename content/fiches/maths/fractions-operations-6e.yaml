@@ -12,11 +12,10 @@ enBref: >
   revient à répéter la fraction : 3 × 2/5 = 6/5.
 programme:
   attendus:
-    - "Additionner et soustraire des fractions de même dénominateur, ou dont l'un des dénominateurs est un multiple de l'autre."
+    - "Additionner et soustraire des fractions (le programme ne fixe pas de restriction sur les dénominateurs ; les automatismes sur diviseurs et multiples visent surtout les cas de dénominateurs égaux ou multiples l'un de l'autre)."
     - "Multiplier une fraction par un nombre entier."
     - "Résoudre des problèmes mettant en jeu des fractions, et en inventer."
   horsProgramme:
-    - "Additionner des fractions de dénominateurs quelconques sans lien entre eux (1/4 + 1/6) : non exigé en 6e, où l'on réactive diviseurs et multiples pour traiter les cas simples."
     - "Multiplier deux fractions : notion de cycle 4."
 comprendre: |
   Additionner des fractions, c'est regrouper des parts. Cela n'a de sens que si les parts ont la même taille : deux quarts plus un quart font trois quarts, mais un demi plus un quart ne se compte pas tel quel. On commence donc par rendre les parts comparables : $\frac{1}{2} = \frac{2}{4}$, puis $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
@@ -26,7 +25,7 @@ comprendre: |
 methode:
   etapes:
     - "Regarder les dénominateurs : s'ils sont égaux, passer directement à l'étape 3."
-    - "Si l'un est un multiple de l'autre, réécrire la fraction qui en a besoin avec l'autre dénominateur (multiplier numérateur et dénominateur par le même nombre)."
+    - "Si l'un est un multiple de l'autre, réécrire la fraction qui en a besoin avec l'autre dénominateur (multiplier numérateur et dénominateur par le même nombre). Sinon, chercher un multiple commun des deux dénominateurs et réécrire les deux fractions."
     - "Additionner ou soustraire les numérateurs, en gardant le dénominateur commun."
     - "Pour multiplier par un entier : multiplier le numérateur par l'entier, garder le dénominateur."
     - "Simplifier le résultat si possible, et conclure par une phrase dans un problème."
@@ -76,9 +75,13 @@ vocabulaire:
   - terme: "simplifier"
     definition: "Écrire une fraction avec un numérateur et un dénominateur plus petits, en divisant les deux par un même nombre."
 pourAllerPlusLoin: |
-  Quand aucun dénominateur n'est multiple de l'autre (par exemple 1/4 et 1/6), on peut utiliser un multiple commun (12). Cette situation n'est pas exigée en 6e : elle est abordée aux niveaux suivants.
+  Quand aucun dénominateur n'est multiple de l'autre (par exemple 1/4 + 1/6), on utilise un multiple commun (12) : 3/12 + 2/12 = 5/12. Le programme officiel de 6e n'écarte pas ce cas mais ne le détaille pas : les cas simples (dénominateurs égaux ou multiples) sont ceux à privilégier, le reste dépend de ce que l'enseignant a traité.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Vérification dans le texte officiel (programme cycle 3, 6e, « Effectuer des opérations sur les fractions » et automatismes) : « Additionner et soustraire des fractions » sans aucune restriction de dénominateurs ; seul le CM2 plafonne les dénominateurs à 60. Les automatismes sur diviseurs et multiples sont réactivés « en vue de » la simplification, l'addition et la soustraction, ce qui n'exclut pas les dénominateurs quelconques. Le rédacteur avait limité la 6e aux dénominateurs égaux ou multiples et déclaré 1/4 + 1/6 hors programme par inférence : corrigé (attendus nuancés, hors-programme retiré, étape de méthode « sinon multiple commun » ajoutée, pourAllerPlusLoin reformulé : cas non écarté mais non détaillé par le programme)."
+      - "Calculs recalculés : corrects."
   majLe: 2026-11-28

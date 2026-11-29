@@ -20,14 +20,14 @@ programme:
     - "Perspective à point de fuite (perspective centrale) : hors niveau."
 comprendre: |
   La **perspective cavalière** est une façon conventionnelle de dessiner un solide sur une feuille. La face « de face »
-  est dessinée telle qu'elle est (un rectangle pour un pavé, un carré pour un cube, un disque pour un cylindre posé
-  sur sa base). Les arêtes qui partent vers l'arrière sont dessinées **parallèles entre elles**, dans une même
+  est dessinée telle qu'elle est (un rectangle pour un pavé, un carré pour un cube, un disque pour un cylindre couché,
+  dont la base est de face). Les arêtes qui partent vers l'arrière sont dessinées **parallèles entre elles**, dans une même
   direction oblique, et raccourcies. Deux arêtes parallèles dans le solide restent parallèles sur le dessin.
   Les arêtes que l'on ne voit pas (cachées) sont tracées en **pointillés**.
   **Prisme droit** : deux faces identiques et parallèles (les bases, des polygones) reliées par des rectangles. Pour un
   prisme droit à base triangulaire, la base de face est un triangle, et les arêtes d'arrière sont dessinées en biais.
-  **Cylindre de révolution** : deux disques identiques reliés par une surface courbe ; en perspective, les disques
-  deviennent des ellipses.
+  **Cylindre de révolution** : deux disques identiques reliés par une surface courbe ; quand le cylindre est posé sur sa
+  base, les disques (horizontaux) sont dessinés comme des ellipses.
   Le **patron** est la forme à plat. Pour un pavé : 6 rectangles. Pour un prisme droit : les 2 bases et autant de
   rectangles que la base a de côtés. Pour un cylindre : 2 disques et un rectangle dont une dimension est la hauteur
   et l'autre le périmètre du disque.
@@ -90,5 +90,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (comprendre) : le disque « de face » pour un cylindre « posé sur sa base » contredisait la phrase suivante (bases en ellipses) ; reformulé en cylindre couché (base de face) = disque, et cylindre posé sur sa base = bases dessinées en ellipses."
+      - "Exemples vérifiés : patron du cylindre r = 2 cm, 2π×2 ≈ 12,6 cm ; prisme triangulaire 5 faces ; prisme pentagonal 7 faces ; pavé 5×3, 5×2, 3×2."
+      - "Les deux items rattachés sont couverts (construction dans méthode et exemple du cube, mise en relation avec le patron dans exemples et questions). Prérequis non encore écrits (avertissements)."
   majLe: 2026-11-28

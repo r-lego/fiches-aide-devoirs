@@ -88,5 +88,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés : corrects."
+      - "Les deux rattachements (priorites-operatoires, enchainer-operations) sont couverts ; horsProgramme (puissances, relatifs) cohérent avec les fiches existantes."
+      - "Prérequis maths/priorites-operatoires-6e : fiche inexistante pour l'instant."
   majLe: 2026-11-28

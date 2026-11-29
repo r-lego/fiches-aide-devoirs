@@ -68,7 +68,7 @@ erreursFrequentes:
 expliquer:
   - "Utiliser l'image de panneaux routiers : « mais » est un virage serré (le sens change de direction), « donc » une flèche tout droit (on continue), « ou » une bifurcation (un chemin ou l'autre), « car » un panneau qui indique d'où l'on vient. L'élève devine le chemin du sens."
   - "Faire réécrire un même court passage sans aucun mot de liaison (juxtaposition) puis avec des mots coordonnants. Comparer le rythme et la clarté, pour voir ce que chaque choix apporte."
-  - "Faire apprendre la liste à l'aide de la phrase « Mais où est donc Ornicar ? » : on y retrouve les sept mots, dans l'ordre (« Ornicar » se découpe en or, ni, car)."
+  - "Faire apprendre la liste à l'aide de la phrase « Mais où est donc Ornicar ? » : on y retrouve les sept mots, dans l'ordre (« où est » se prononce « ou et » ; « Ornicar » se découpe en or, ni, car)."
 questions:
   - question: "Cite les sept mots coordonnants."
     reponseAttendue: "Mais, ou, et, donc, or, ni, car."
@@ -91,5 +91,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (juxtaposition-et-coordination-effets-de-sens, mots-coordonnants) sont couverts dans le cœur de la fiche."
+      - "Correction mineure (expliquer, 3e piste) : précision « où est » se prononce « ou et » pour que le moyen mnémotechnique « Mais où est donc Ornicar » soit exact (mais, ou, et, donc, or, ni, car)."
+      - "Exemples et contre-exemples vérifiés."
   majLe: 2026-11-28

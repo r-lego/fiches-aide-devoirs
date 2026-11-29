@@ -23,7 +23,7 @@ comprendre: |
   Rencontrer un mot qu'on ne connaît pas est normal, même pour un adulte. L'objectif en 6e n'est pas de tout savoir,
   mais d'avoir des réflexes efficaces et de décider soi-même lequel employer.
   **Déduire.** On relit la phrase et celles qui l'entourent : que dit le texte autour du mot ? On regarde aussi le mot
-  lui-même : reconnaît-on un radical connu (« un **ensoleillé** » rappelle « soleil »), un préfixe (« **in**visible »),
+  lui-même : reconnaît-on un radical connu (« **ensoleillé** » rappelle « soleil »), un préfixe (« **in**visible »),
   un suffixe ? On peut aussi remplacer le mot par un autre que l'on propose.
   **Vérifier.** L'hypothèse tient-elle quand on relit le texte avec le sens proposé ? Si la phrase reste cohérente,
   c'est bon signe ; sinon on corrige.
@@ -84,5 +84,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction : comprendre, « un ensoleillé » remplacé par « ensoleillé » (tournure incorrecte)."
+      - "Rattachement à l'item parent « enrichir-son-vocabulaire » couvert (déduire, vérifier, rechercher ; vocabulaire par discipline)."
+      - "Contenu et exemples vérifiés ; aucune erreur factuelle."
   majLe: 2026-11-28

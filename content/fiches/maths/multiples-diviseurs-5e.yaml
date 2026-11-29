@@ -17,7 +17,7 @@ programme:
     - "Savoir qu'un entier a est un diviseur de b quand b = a × k avec k entier, c'est-à-dire quand le reste de la division euclidienne est nul."
     - "Connaître et utiliser les critères de divisibilité par 3 et par 9 (somme des chiffres)."
   horsProgramme:
-    - "La décomposition en facteurs premiers, le PGCD et le PPCM : ils viennent en 4e et en 3e."
+    - "La décomposition en facteurs premiers et le PGCD : ils viennent plus tard au collège (3e)."
     - "La notion de nombre premier n'est pas exigée ici."
 comprendre: |
   Les **multiples** d'un nombre sont les résultats de sa table : 7, 14, 21, 28… sont les multiples de 7 (et 0 aussi).
@@ -48,7 +48,7 @@ exemples:
     commentaire: null
   - enonce: "2 574 est-il divisible par 9 ? par 3 ? par 2 ?"
     solution: "$2 + 5 + 7 + 4 = 18$, multiple de 9 : 2 574 est divisible par 9, donc aussi par 3 ($2\\,574 = 9 \\times 286$). Il finit par 4 : il est aussi divisible par 2."
-    commentaire: "On peut combiner les critères vus en 6e (2, 5, 10) avec ceux de 3 et 9."
+    commentaire: "On peut combiner les critères vus en CM1 et CM2 (2, 5, 10) avec ceux de 3 et 9."
 contreExemples:
   - enonce: "« 143 est divisible par 3 parce qu'il finit par 3. »"
     pourquoiFaux: "Pour 3, on regarde la somme des chiffres et non le dernier chiffre : $1 + 4 + 3 = 8$, qui n'est pas dans la table de 3. 143 n'est pas divisible par 3."
@@ -87,5 +87,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle : commentaire de l'exemple 4 disait « critères vus en 6e (2, 5, 10) » ; l'extrait 5e dit « vus en CM1 et CM2 ». Corrigé."
+      - "Correction factuelle : horsProgramme annonçait « décomposition en facteurs premiers, PGCD et PPCM en 4e et en 3e » ; le référentiel ne les place qu'en 3e (aucun item 4e) et le PPCM n'y figure pas. Reformulé : « décomposition en facteurs premiers et PGCD : plus tard au collège (3e) »."
+      - "Tous les calculs (4 521 = 3 × 1 507, 2 574 = 9 × 286, 7 305 = 3 × 2 435, 243 = 9 × 27, diviseurs de 36 et de 20) vérifiés. Remarque mineure : la méthode parle de « racine approchée » (jargon pour un adulte non spécialiste) ; à simplifier éventuellement (« jusqu'à ce que les deux nombres se rejoignent »)."
   majLe: 2026-11-28

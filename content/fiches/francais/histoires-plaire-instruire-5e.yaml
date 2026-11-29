@@ -94,5 +94,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées : Fables de La Fontaine (premier recueil) 1668, Contes de Perrault 1697 (moralités en vers), La Petite Sirène d'Andersen 1837, Candide 1759. Aucune correction factuelle."
+      - "Mineur : la dimension « traditions et cultures diverses, y compris francophones » du texte officiel n'est pas abordée. Couverture de l'item (conte, fable, apologue, morale, écriture d'apologues) correcte."
   majLe: 2026-11-28

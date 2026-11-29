@@ -39,7 +39,7 @@ methode:
   redaction: "Modèle : « Dans ce poème, le poète évoque un voyage … Il écrit : « … ». Cette image montre que … » Pour écrire : choisir un lieu (réel ou rêvé), trois sensations (ce que je vois, entends, sens), quelques images ou comparaisons, puis les organiser en strophes."
 exemples:
   - enonce: "Joachim du Bellay, « Heureux qui, comme Ulysse, a fait un beau voyage » (*Les Regrets*, 1558) : un poète loin de chez lui."
-    solution: "Du Bellay, installé à Rome, regrette son pays. Il se compare à Ulysse revenu de son voyage. Le voyage est ici nostalgie : il dit surtout le désir de rentrer."
+    solution: "Du Bellay, installé à Rome, regrette son pays. Il envie Ulysse, revenu chez lui après son long voyage. Le voyage est ici nostalgie : il dit surtout le désir de rentrer."
     commentaire: "Poème de la Renaissance, souvent étudié : permet de voir qu'un voyage peut aussi dire le manque."
   - enonce: "Charles Baudelaire, « L'Invitation au voyage » (*Les Fleurs du mal*, 1857) : un voyage vers un pays rêvé."
     solution: "Le poète invite la personne aimée à partir vers un pays imaginaire de calme et de beauté. Le voyage est un rêve, rendu par la douceur des sons et des images."
@@ -94,5 +94,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (exemples, Du Bellay) : « Il se compare à Ulysse revenu de son voyage » remplacé par « Il envie Ulysse, revenu chez lui après son long voyage » (le poète n'est pas rentré, il envie ceux qui sont revenus)."
+      - "Dates vérifiées : Les Regrets 1558, Les Fleurs du mal 1857, Ma Bohème écrit en 1870, Prose du Transsibérien 1913. Formule de Cendrars citée correctement."
+      - "Mineur : la dimension « traditions poétiques francophones » du texte officiel n'est pas abordée ; « mémoriser un poème » n'est pas dans l'entrée (relève de l'item oral)."
   majLe: 2026-11-28

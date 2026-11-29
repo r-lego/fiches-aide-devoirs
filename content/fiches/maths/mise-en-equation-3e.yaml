@@ -1,0 +1,85 @@
+id: maths/mise-en-equation-3e
+titre: "Mettre un problème en équation et le résoudre"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.problemes-equations
+prerequis: [maths/equation-premier-degre-3e, maths/mise-en-equation-4e, maths/traduire-expression-5e]
+voirAussi: [maths/equation-produit-x2-3e, maths/distributivite-double-3e]
+dureeLecture: 5
+enBref: >
+  Pour résoudre un problème avec une équation, on choisit l'inconnue, on traduit l'énoncé par une égalité, on résout, on
+  vérifie que la solution répond bien à la question et on rédige une phrase de conclusion. Ces problèmes peuvent venir des
+  mathématiques ou d'autres disciplines.
+programme:
+  attendus:
+    - "Résoudre des problèmes qui se ramènent à une équation (nombres, géométrie, tarifs, autres disciplines)."
+    - "Choisir et nommer l'inconnue, traduire l'énoncé en équation, résoudre, vérifier la cohérence, conclure."
+    - "Interpréter la solution dans le contexte (par exemple un nombre de mois entier, une longueur positive)."
+  horsProgramme:
+    - "Les problèmes menant à des équations du second degré générales ou à des systèmes ne sont pas au programme de 3e (les systèmes relèvent du lycée dans ce programme)."
+comprendre: |
+  Mettre un problème en équation, c'est le traduire en langage mathématique. Le travail se fait en quatre temps.
+  1. **Choisir l'inconnue** : « Soit $x$ la largeur du rectangle (en cm) ». On dit toujours ce que représente la lettre,
+     avec son unité.
+  2. **Traduire l'énoncé** : repérer deux quantités égales (ou une quantité connue) et écrire l'égalité. Pour un rectangle
+     dont la longueur dépasse la largeur de 4 cm, la longueur est $x + 4$.
+  3. **Résoudre** l'équation.
+  4. **Vérifier et conclure** : la solution a-t-elle un sens (une longueur positive, un nombre entier de personnes) ? On
+     écrit une phrase de réponse avec l'unité.
+  Les situations sont variées : nombres, périmètres et aires, comparaison de tarifs, vitesses. Le piège vient souvent de la
+  traduction (un périmètre compte deux fois la longueur et deux fois la largeur) et de l'interprétation de la solution.
+methode:
+  etapes:
+    - "Lire l'énoncé en entier et repérer ce qu'on cherche."
+    - "Choisir l'inconnue et écrire « Soit $x$ … » avec l'unité."
+    - "Exprimer les autres quantités avec $x$ et écrire l'égalité qui traduit l'énoncé."
+    - "Résoudre l'équation en détaillant les étapes."
+    - "Vérifier avec les données de l'énoncé, puis conclure par une phrase."
+  redaction: "Sur la copie : « Soit $x$ la largeur en cm. La longueur est $x + 4$. Le périmètre vaut $2(x + x + 4) = 36$. … Donc la largeur est 7 cm et la longueur est 11 cm. »"
+exemples:
+  - enonce: "Je pense à un nombre, je le multiplie par 3, puis j'ajoute 5 et j'obtiens 20. Quel est ce nombre ?"
+    solution: "Soit $x$ le nombre. $3x + 5 = 20$ ; $3x = 15$ ; $x = 5$. Vérification : $3 \\times 5 + 5 = 20$. Le nombre est 5."
+    commentaire: null
+  - enonce: "Un rectangle a pour périmètre 36 cm et sa longueur dépasse sa largeur de 4 cm. Calculer ses dimensions."
+    solution: "Soit $x$ la largeur en cm ; la longueur est $x + 4$. Le périmètre est $2(x + x + 4) = 36$, soit $4x + 8 = 36$ ; $4x = 28$ ; $x = 7$. La largeur est 7 cm, la longueur 11 cm. Vérification : $2 \\times (7 + 11) = 36$."
+    commentaire: null
+  - enonce: "La salle A demande 20 € d'inscription puis 12 € par mois. La salle B demande 18 € par mois, sans inscription. À partir de combien de mois la salle A est-elle moins chère ?"
+    solution: "Soit $x$ le nombre de mois. Prix A : $20 + 12x$ ; prix B : $18x$. Égalité des prix : $20 + 12x = 18x$ ; $20 = 6x$ ; $x = \\frac{20}{6} \\approx 3{,}33$. Pour 3 mois : A coûte 56 € et B 54 € ; pour 4 mois : A coûte 68 € et B 72 €. La salle A est moins chère à partir de 4 mois."
+    commentaire: "La solution de l'équation n'est pas un entier : il faut l'interpréter dans le contexte (nombre de mois entier) en testant 3 et 4."
+  - enonce: "La somme de trois entiers consécutifs est 84. Quels sont ces entiers ?"
+    solution: "Soit $x$ le plus petit. Les trois entiers sont $x$, $x + 1$, $x + 2$. $x + (x + 1) + (x + 2) = 84$ ; $3x + 3 = 84$ ; $x = 27$. Les entiers sont 27, 28 et 29. Vérification : $27 + 28 + 29 = 84$."
+    commentaire: null
+contreExemples:
+  - enonce: "« Pour le rectangle de périmètre 36 cm, l'équation est $x + (x + 4) = 36$. »"
+    pourquoiFaux: "Le périmètre est la somme de tous les côtés, soit deux longueurs et deux largeurs : $2(x + x + 4) = 36$. Avec $x + (x + 4) = 36$, on trouverait $x = 16$, soit un périmètre de 72 cm."
+  - enonce: "« La salle A est moins chère à partir de 3,33 mois. »"
+    pourquoiFaux: "Le nombre de mois est entier : à 3 mois, la salle A (56 €) coûte encore plus cher que la salle B (54 €). Il faut conclure « à partir de 4 mois »."
+erreursFrequentes:
+  - erreur: "Ne pas préciser ce que représente l'inconnue, ou mélanger plusieurs grandeurs sous le même $x$."
+    cause: "L'élève commence les calculs sans avoir structuré le problème."
+    commentAider: "Imposer la phrase « Soit $x$ … en … » avant tout calcul. Faire écrire à côté les autres quantités en fonction de $x$."
+  - erreur: "Résoudre l'équation correctement, mais donner une réponse qui n'a pas de sens (longueur négative, nombre décimal de personnes)."
+    cause: "L'élève oublie de revenir au contexte."
+    commentAider: "Faire relire la question et vérifier avec l'énoncé, en remplaçant les valeurs trouvées."
+expliquer:
+  - "Faire d'abord jouer l'énoncé avec des nombres : « essayons avec 5 mois : combien coûte A ? B ? ». Le calcul répété sert à écrire ensuite le même calcul avec $x$."
+  - "Faire dessiner un schéma (le rectangle avec ses côtés $x$ et $x + 4$, une droite des mois) : la traduction en équation devient visuelle."
+  - "Écrire chaque phrase de l'énoncé en face de la ligne de calcul correspondante, sur deux colonnes (texte / mathématiques)."
+questions:
+  - question: "Un nombre multiplié par 4 puis diminué de 3 donne 17. Quel est ce nombre ? (équation et solution)"
+    reponseAttendue: "$4x - 3 = 17$ ; $4x = 20$ ; $x = 5$."
+  - question: "Un côté d'un triangle équilatéral mesure $x$ cm. Écrire l'équation pour un périmètre de 27 cm."
+    reponseAttendue: "$3x = 27$ donc $x = 9$ cm."
+  - question: "Pourquoi vérifier la solution dans l'énoncé et pas seulement dans l'équation ?"
+    reponseAttendue: "L'équation peut être mal écrite : la vérification dans l'énoncé détecte les erreurs de traduction et les réponses sans sens."
+vocabulaire:
+  - terme: "inconnue"
+    definition: "La grandeur cherchée, représentée par une lettre dont on précise le sens et l'unité."
+  - terme: "mise en équation"
+    definition: "Traduction d'un problème par une égalité qui contient l'inconnue."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

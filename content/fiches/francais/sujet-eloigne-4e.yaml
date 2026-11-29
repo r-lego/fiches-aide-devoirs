@@ -1,0 +1,67 @@
+id: francais/sujet-eloigne-4e
+titre: "Reconnaître le sujet quand il est éloigné du verbe"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.etude-de-la-langue.sujet-cas-complexes
+prerequis: [francais/groupes-sujet-verbal-circonstanciel-5e, francais/fonctions-grammaticales-de-base-5e]
+voirAussi: [francais/accord-sujet-verbe-cas-complexes-4e]
+dureeLecture: 4
+enBref: >
+  Le sujet n'est pas toujours collé au verbe : des compléments peuvent s'intercaler. Pour le retrouver, on part du verbe conjugué,
+  on pose la question « qui est-ce qui ? » ou on encadre par « c'est… qui », et on supprime les compléments déplaçables.
+programme:
+  attendus:
+    - "Reconnaître le sujet dans une phrase simple même quand plusieurs compléments le séparent du verbe."
+    - "Utiliser des manipulations (encadrement, suppression, déplacement) pour justifier le choix du sujet."
+  horsProgramme: []
+comprendre: |
+  Dans « Le chat dort », le sujet est tout près du verbe. Mais dans « Le chat de ma voisine, malgré le bruit de la rue, dort
+  sur le muret », plusieurs groupes se glissent entre le sujet et le verbe. On risque alors de prendre pour sujet le mot qui
+  précède le verbe (« rue »).
+  Le sujet est le groupe qui commande l'accord du verbe : c'est lui qui fait ou subit l'action, ou dont on dit quelque chose.
+  Pour le trouver, on commence par le **verbe conjugué** (« dort »), puis on pose « Qui est-ce qui dort ? » ou on encadre :
+  « C'est le chat de ma voisine qui dort. » On peut aussi **supprimer** les compléments circonstanciels, qu'on peut déplacer
+  ou effacer : « Le chat de ma voisine dort. »
+  Les groupes introduits par une préposition (« de ma voisine », « malgré le bruit ») ne sont pas le sujet à eux seuls :
+  « de ma voisine » complète le nom « chat » et fait partie du groupe sujet.
+methode:
+  etapes:
+    - "Trouver le verbe conjugué (et ses éventuels auxiliaires)."
+    - "Poser « Qui est-ce qui + verbe ? » ou encadrer par « c'est… qui »."
+    - "Supprimer ou déplacer les compléments circonstanciels pour vérifier que la phrase reste correcte."
+    - "Contrôler par l'accord : le verbe s'accorde-t-il bien avec le groupe trouvé ?"
+exemples:
+  - enonce: "Trouver le sujet : Le chat de ma voisine dort sur le muret."
+    solution: "Le sujet est « **Le chat de ma voisine** » (« de ma voisine » complète « chat »)."
+  - enonce: "Trouver le sujet : Les élèves de la 4e B, malgré le froid et la pluie, attendent devant le gymnase."
+    solution: "Le sujet est « **Les élèves de la 4e B** ». Le verbe « attendent » est au pluriel."
+    commentaire: "« Malgré le froid et la pluie » est un complément circonstanciel que l'on peut supprimer."
+  - enonce: "Trouver le sujet : Ma sœur, après un long voyage en train jusqu'à Lyon puis un trajet en bus jusqu'au village, arriva épuisée."
+    solution: "Le sujet est « **Ma sœur** ». Plusieurs compléments la séparent du verbe « arriva »."
+contreExemples:
+  - enonce: "Dans « Le matin, près du lac, les enfants jouent », le sujet est « lac » (affirmation fausse)"
+    pourquoiFaux: "« Près du lac » est un complément circonstanciel de lieu ; le sujet est « les enfants » (« Ce sont les enfants qui jouent »)."
+erreursFrequentes:
+  - erreur: "Prendre pour sujet le mot qui précède immédiatement le verbe."
+    cause: "L'élève lit de gauche à droite et s'arrête au premier nom rencontré."
+    commentAider: "Faire commencer par le verbe, puis poser « Qui est-ce qui ? » et utiliser l'encadrement « c'est… qui »."
+expliquer:
+  - "Comparer le sujet à un chef d'orchestre : les autres groupes de la phrase peuvent entrer ou sortir, lui reste en place car le verbe l'attend."
+  - "Faire barrer au crayon les groupes qu'on peut effacer sans casser la phrase : ce qui reste est le noyau, avec le sujet."
+  - "Faire déplacer un complément circonstanciel au début de la phrase : le sujet, lui, ne peut pas être déplacé librement."
+questions:
+  - question: "Quelle est la première chose à chercher pour trouver le sujet ?"
+    reponseAttendue: "Le verbe conjugué."
+  - question: "Quel est le sujet dans « Mon frère, après son cours de judo, rentre tard » ?"
+    reponseAttendue: "« Mon frère » (« Qui est-ce qui rentre tard ? »)."
+  - question: "Comment vérifier le sujet avec l'encadrement ?"
+    reponseAttendue: "On encadre : « C'est … qui + verbe ». Si la phrase reste correcte, le groupe encadré est le sujet."
+vocabulaire:
+  - terme: "complément circonstanciel"
+    definition: "Groupe qui précise les circonstances de l'action (lieu, temps, cause…) ; on peut le déplacer ou le supprimer."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

@@ -44,7 +44,7 @@ exemples:
     solution: "Scapin utilise la ruse pour tirer d'embarras Octave et Léandre en trompant les pères Argante et Géronte. Le valet mène l'action et domine ses maitres."
     commentaire: "Souvent étudiée en extraits : le comique vient des ruses, des gestes et des mots. À confirmer avec le choix de l'enseignant."
   - enonce: "Marivaux, *Le Jeu de l'amour et du hasard* (1730) : des maitres et des valets échangent leur rôle."
-    solution: "Silvia et Dorante, qui ne se sont jamais vus, décident chacun de se déguiser en valet pour observer l'autre, en échangeant leurs rôles avec leurs valets. Les rôles inversés créent des quiproquos et des révélations sur l'amour."
+    solution: "Silvia et Dorante, qui ne se sont jamais vus, décident chacun de se faire passer pour leur domestique pour observer l'autre, en échangeant leurs rôles avec leurs domestiques (Lisette et Arlequin). Les rôles inversés créent des quiproquos et des révélations sur l'amour."
     commentaire: "Une pièce qui joue sur l'inversion des places : on ne sait plus qui est qui."
   - enonce: "Beaumarchais, *Le Mariage de Figaro* (1784) : un valet qui défie le comte, son maitre."
     solution: "Figaro, valet du comte Almaviva, s'oppose au comte qui veut séduire Suzanne, sa fiancée, et réussit à le tromper. La pièce ridiculise les privilèges de la noblesse."
@@ -94,5 +94,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction (exemples, Marivaux) : Silvia et Dorante ne se « déguisent » pas tous deux « en valet » (Silvia se fait passer pour sa servante Lisette) ; reformulé en « se faire passer pour leur domestique » avec mention de Lisette et Arlequin."
+      - "Dates et intrigues vérifiées : Scapin 1671 (Octave, Léandre, Argante, Géronte), Jeu de l'amour et du hasard 1730, Mariage de Figaro 1784, Ruy Blas 1838. Contre-exemple Ruy Blas (drame, fin tragique) juste."
   majLe: 2026-11-28

@@ -1,0 +1,88 @@
+id: maths/facteurs-premiers-3e
+titre: "Décomposer un entier en produit de facteurs premiers"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.decomposition-facteurs-premiers
+prerequis: [maths/nombres-premiers-4e, maths/multiples-diviseurs-5e, maths/puissances-nombre-4e]
+voirAussi: [maths/fractions-irreductibles-3e, maths/divisibilite-problemes-3e]
+dureeLecture: 4
+enBref: >
+  Un nombre premier a exactement deux diviseurs : 1 et lui-même. Tout entier supérieur ou égal à 2 s'écrit comme un produit
+  de nombres premiers, par exemple $60 = 2 \times 2 \times 3 \times 5 = 2^2 \times 3 \times 5$. On le trouve en divisant
+  successivement par 2, puis 3, puis 5, 7… tant que c'est possible.
+programme:
+  attendus:
+    - "Décomposer un entier naturel en produit de facteurs premiers, à la main (ou avec un tableur ou un logiciel de programmation)."
+    - "Connaître les critères de divisibilité par 2, 3, 5, 9 et 10, et la liste des nombres premiers inférieurs ou égaux à 30 ; savoir déterminer les nombres premiers inférieurs ou égaux à 100."
+    - "Écrire la décomposition avec des puissances ($2^2 \\times 3 \\times 5$)."
+  horsProgramme:
+    - "Les algorithmes avancés de factorisation et la recherche de très grands nombres premiers ne sont pas au programme."
+comprendre: |
+  Un entier supérieur ou égal à 2 est **premier** s'il n'a que deux diviseurs, 1 et lui-même : 2, 3, 5, 7, 11, 13… Le
+  nombre 1 n'est pas premier (il n'a qu'un diviseur). Les nombres premiers jusqu'à 100 sont : 2, 3, 5, 7, 11, 13, 17, 19, 23,
+  29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.
+  Les nombres premiers sont les « briques » des entiers : on peut écrire un entier comme produit de nombres premiers, et
+  cette écriture est unique (à l'ordre près). Ainsi $60 = 2 \times 2 \times 3 \times 5 = 2^2 \times 3 \times 5$.
+  Pour décomposer, on teste les nombres premiers dans l'ordre. On divise par 2 tant que possible, puis par 3, puis 5,
+  puis 7, etc., jusqu'à obtenir 1. Les critères de divisibilité aident : un nombre est divisible par 2 s'il finit par
+  0, 2, 4, 6, 8 ; par 5 s'il finit par 0 ou 5 ; par 3 (ou 9) si la somme de ses chiffres est divisible par 3 (ou 9).
+  Un tableur ou un programme peut aussi faire le travail.
+methode:
+  etapes:
+    - "Chercher si le nombre est divisible par 2 (critère : dernier chiffre pair). Si oui, diviser et recommencer avec le quotient."
+    - "Quand 2 ne convient plus, essayer 3 (somme des chiffres), puis 5 (dernier chiffre 0 ou 5), puis 7, 11, 13…"
+    - "S'arrêter quand le quotient est 1 (ou quand le quotient restant est lui-même un nombre premier)."
+    - "Écrire le produit de tous les facteurs premiers trouvés, de préférence avec des puissances et du plus petit au plus grand."
+    - "Vérifier en recalculant le produit."
+  redaction: "Sur la copie : $306 = 2 \\times 153 = 2 \\times 3 \\times 51 = 2 \\times 3 \\times 3 \\times 17 = 2 \\times 3^2 \\times 17$."
+exemples:
+  - enonce: "Décomposer 60 en produit de facteurs premiers."
+    solution: "$60 = 2 \\times 30 = 2 \\times 2 \\times 15 = 2 \\times 2 \\times 3 \\times 5 = 2^2 \\times 3 \\times 5$."
+    commentaire: "Vérification : $4 \\times 3 \\times 5 = 60$."
+  - enonce: "Décomposer 124."
+    solution: "$124 = 2 \\times 62 = 2 \\times 2 \\times 31 = 2^2 \\times 31$. Le nombre 31 est premier."
+    commentaire: "31 n'est divisible ni par 2, ni par 3, ni par 5 : il figure dans la liste des nombres premiers jusqu'à 100."
+  - enonce: "Décomposer 306."
+    solution: "$306 = 2 \\times 153$ ; $153 = 3 \\times 51 = 3 \\times 3 \\times 17$. Donc $306 = 2 \\times 3^2 \\times 17$."
+    commentaire: "153 : somme des chiffres $1 + 5 + 3 = 9$, divisible par 3 et par 9."
+  - enonce: "Décomposer 2 220."
+    solution: "$2\\,220 = 2 \\times 1\\,110 = 2 \\times 2 \\times 555 = 2^2 \\times 5 \\times 111 = 2^2 \\times 5 \\times 3 \\times 37 = 2^2 \\times 3 \\times 5 \\times 37$."
+    commentaire: "555 se termine par 5 ; 111 a pour somme de chiffres 3, donc est divisible par 3 : $111 = 3 \\times 37$."
+contreExemples:
+  - enonce: "« $36 = 4 \\times 9$ est la décomposition de 36 en facteurs premiers. »"
+    pourquoiFaux: "4 et 9 ne sont pas premiers ($4 = 2 \\times 2$ et $9 = 3 \\times 3$). La décomposition correcte est $36 = 2^2 \\times 3^2$."
+  - enonce: "« 51 est un nombre premier. »"
+    pourquoiFaux: "$51 = 3 \\times 17$ : il est divisible par 3 (somme des chiffres : $5 + 1 = 6$). Un nombre premier n'a que 1 et lui-même comme diviseurs."
+erreursFrequentes:
+  - erreur: "Considérer 1 comme un nombre premier, ou s'arrêter avant d'obtenir uniquement des nombres premiers."
+    cause: "L'élève retient « divisible seulement par 1 et par lui-même » sans voir que 1 n'a qu'un diviseur."
+    commentAider: "Rappeler « deux diviseurs exactement ». Faire vérifier chaque facteur final : est-il dans la liste des nombres premiers ?"
+  - erreur: "Oublier un facteur 2 ou mal compter les exposants."
+    cause: "La décomposition est faite trop vite, sans noter chaque étape."
+    commentAider: "Faire poser les divisions en colonne (nombre à gauche, diviseur premier à droite) et vérifier à la fin par le produit."
+expliquer:
+  - "Utiliser l'image des briques ou des éléments chimiques : on ne peut plus « casser » 2, 3, 5, 7… ; avec eux on construit tous les nombres, comme on construit toutes les molécules avec quelques atomes."
+  - "Présenter la décomposition en arbre : 60 se casse en $2 \\times 30$, puis 30 en $2 \\times 15$, puis 15 en $3 \\times 5$ ; on s'arrête quand toutes les branches finissent par un nombre premier."
+  - "Faire dresser la liste des nombres premiers jusqu'à 100 par le crible d'Ératosthène (barrer les multiples de 2, de 3, de 5, de 7) : l'élève retient mieux ce qu'il a construit."
+questions:
+  - question: "Décomposer 45 en produit de facteurs premiers."
+    reponseAttendue: "$45 = 3 \\times 15 = 3 \\times 3 \\times 5 = 3^2 \\times 5$."
+  - question: "Décomposer 90."
+    reponseAttendue: "$90 = 2 \\times 45 = 2 \\times 3^2 \\times 5$."
+  - question: "91 est-il premier ?"
+    reponseAttendue: "Non : $91 = 7 \\times 13$."
+  - question: "Pourquoi 57 n'est-il pas premier ?"
+    reponseAttendue: "La somme de ses chiffres est $5 + 7 = 12$, divisible par 3 : $57 = 3 \\times 19$."
+vocabulaire:
+  - terme: "nombre premier"
+    definition: "Entier supérieur ou égal à 2 qui n'a que deux diviseurs : 1 et lui-même."
+  - terme: "facteur"
+    definition: "Nombre qui intervient dans un produit : dans $2 \\times 3 \\times 5$, 2, 3 et 5 sont des facteurs."
+  - terme: "décomposition en facteurs premiers"
+    definition: "Écriture d'un entier comme produit de nombres premiers, souvent avec des puissances."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

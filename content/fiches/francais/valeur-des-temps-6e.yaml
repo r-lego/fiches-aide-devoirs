@@ -1,0 +1,94 @@
+id: francais/valeur-des-temps-6e
+titre: "La valeur des temps : discours et récit"
+matiere: francais
+rattachements:
+  - college-c3-2025.francais.6e.grammaire-orthographe-grammaticale.conjugaison-valeur-des-temps
+prerequis: [francais/temps-composes-6e, francais/marques-des-temps-6e]
+voirAussi: [francais/accord-participe-passe-6e]
+dureeLecture: 5
+enBref: >
+  Le temps chronologique (passé, présent, futur) n'est pas le temps verbal (imparfait, passé simple, passé composé…).
+  Chaque temps verbal a des valeurs : le présent, le passé composé et le futur servent surtout au discours ; le passé
+  simple, l'imparfait et le plus-que-parfait au récit.
+programme:
+  attendus:
+    - "Distinguer le temps chronologique (passé, présent, futur) du temps verbal (imparfait, passé simple, passé composé…)."
+    - "Observer, comparer et opposer des phrases et des textes pour repérer des temps du discours, puis des temps du récit."
+    - "Identifier quelques valeurs temporelles des temps (par exemple l'imparfait pour décrire ou dire une habitude, le passé simple pour une action de premier plan)."
+  horsProgramme:
+    - "Classement théorique complet des valeurs de chaque temps et nuances d'aspect : seules quelques valeurs sont à identifier."
+    - "Analyse de textes littéraires complexes (alternance du présent de narration, discours indirect libre)."
+comprendre: |
+  Il faut distinguer deux choses. Le **temps chronologique** situe un fait : passé, présent ou futur. Le **temps verbal**
+  est la forme du verbe : présent, imparfait, passé simple, passé composé, futur, plus-que-parfait. Un même temps verbal
+  peut renvoyer à plusieurs moments : « Demain, je pars » est au présent, mais il s'agit du futur.
+  On observe deux grands ensembles. Les **temps du discours** (présent, passé composé, futur) servent quand quelqu'un
+  parle ou écrit à quelqu'un, dans une situation actuelle : « Hier, j'ai vu un film. » Les **temps du récit** (passé simple,
+  imparfait, plus-que-parfait) servent à raconter une histoire passée : « Il ouvrit la porte. »
+  Quelques valeurs à repérer dans un récit : le **passé simple** présente les actions de premier plan, qui se succèdent ;
+  l'**imparfait** décrit, ou dit ce qui durait ou se répétait (arrière-plan) ; le **plus-que-parfait** indique un fait
+  antérieur à un autre fait passé. « Il pleuvait (imparfait) quand Léa sortit (passé simple). »
+methode:
+  etapes:
+    - "Repérer le temps verbal de chaque verbe (forme, auxiliaire éventuel)."
+    - "Se demander si le texte est un discours (quelqu'un parle à quelqu'un, présent) ou un récit (histoire passée)."
+    - "Dans un récit, distinguer les actions qui font avancer l'histoire (passé simple) du décor ou de ce qui dure (imparfait)."
+    - "Repérer un fait antérieur aux autres (plus-que-parfait)."
+    - "Justifier : « Ce verbe est à l'imparfait, car il décrit la situation. »"
+  redaction: null
+exemples:
+  - enonce: "Dans « Demain, je pars en voyage », quel est le temps verbal et quel est le temps chronologique ?"
+    solution: "Temps verbal : le présent. Temps chronologique : le futur (« demain »)."
+    commentaire: "Le temps verbal et le temps chronologique ne coïncident pas toujours."
+  - enonce: "Dans « Il faisait nuit. Le chat entra dans la cuisine. », quel rôle joue chaque temps ?"
+    solution: "« Faisait » (imparfait) décrit le décor ; « entra » (passé simple) dit l'action qui fait avancer l'histoire."
+  - enonce: "Dans « Quand j'arrivai, Paul était déjà parti. », quel temps indique le fait antérieur ?"
+    solution: "Le plus-que-parfait (« était parti ») : le départ a eu lieu avant l'arrivée, racontée au passé simple (« arrivai »)."
+  - enonce: "Dans « Ce matin, j'ai mangé une pomme », s'agit-il d'un temps du discours ou du récit ?"
+    solution: "Le passé composé : un temps du discours."
+    commentaire: "Celui qui parle présente ce fait par rapport à maintenant."
+contreExemples:
+  - enonce: "(Affirmation fausse) « Le présent exprime toujours le moment où l'on parle. »"
+    pourquoiFaux: "Le présent peut aussi parler du futur (« demain, je pars »), d'une vérité générale (« la Terre tourne ») ou d'une habitude."
+  - enonce: "(Affirmation fausse) « Le passé simple et l'imparfait servent à la même chose dans un récit. »"
+    pourquoiFaux: "Le passé simple fait avancer l'histoire (action ponctuelle) ; l'imparfait décrit ou dit ce qui dure ou se répète."
+erreursFrequentes:
+  - erreur: "Confondre temps chronologique (passé) et temps verbal (imparfait)."
+    cause: "Les deux mots « temps » et « passé » reviennent dans les deux cas."
+    commentAider: "Demander : « Quand cela se passe-t-il ? » (chronologique), puis « Quelle forme du verbe ? » (verbal)."
+  - erreur: "Mélanger les temps du récit et du discours sans raison (« Il entra, puis il a ouvert »)."
+    cause: "L'élève passe du récit à l'oral écrit sans s'en apercevoir."
+    commentAider: "Faire choisir d'abord le cadre (récit ou discours), puis garder les temps de ce cadre."
+expliquer:
+  - "Comparer à un film : l'imparfait est le décor et l'ambiance (arrière-plan), le passé simple est l'action qui avance (premier plan)."
+  - "Faire dessiner une ligne du temps : le plus-que-parfait se place avant le passé simple ou l'imparfait du récit."
+  - "Faire réécrire quelques phrases d'un discours (passé composé) en récit (passé simple) pour observer ce qui change."
+questions:
+  - question: "Quelle différence entre temps chronologique et temps verbal ?"
+    reponseAttendue: "Le temps chronologique situe le fait (passé, présent, futur) ; le temps verbal est la forme du verbe (imparfait, passé simple…)."
+  - question: "Dans « Il pleuvait quand Léa sortit », quel verbe décrit et quel verbe raconte l'action ?"
+    reponseAttendue: "« Pleuvait » (imparfait) décrit ; « sortit » (passé simple) raconte l'action."
+  - question: "Cite des temps du discours."
+    reponseAttendue: "Par exemple le présent, le passé composé, le futur."
+  - question: "À quoi sert le plus-que-parfait ?"
+    reponseAttendue: "À marquer un fait antérieur à un autre fait passé."
+vocabulaire:
+  - terme: "temps verbal"
+    definition: "Forme du verbe (présent, imparfait, passé simple…)."
+  - terme: "temps du récit"
+    definition: "Temps qui servent à raconter une histoire passée (passé simple, imparfait, plus-que-parfait)."
+  - terme: "temps du discours"
+    definition: "Temps utilisés quand on parle ou écrit à quelqu'un (présent, passé composé, futur)."
+pourAllerPlusLoin: |
+  Dans certains récits, l'auteur emploie le présent pour rendre l'action plus vivante (présent de narration). Ce n'est
+  pas un attendu à ce niveau.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Item conjugaison-valeur-des-temps (et sous-item temps chronologique / temps verbal) couvert ; distinction discours/récit et valeurs de l'imparfait, du passé simple et du plus-que-parfait conformes au programme."
+      - "Exemples vérifiés (« arrivai », « était parti », « sortit », « entra »). Note : « j'arrivai » (1re personne du passé simple) et la réécriture discours vers récit supposent le passé simple à toutes personnes, ce qui est cohérent avec le programme mais pas avec la fiche marques-des-temps-6e."
+      - "Pas de correction factuelle."
+  majLe: 2026-11-28

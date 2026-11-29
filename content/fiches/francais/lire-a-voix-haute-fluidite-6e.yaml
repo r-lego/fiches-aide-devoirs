@@ -92,5 +92,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Cible 130 mots par minute vérifiée dans le PDF officiel (Sixième, « Lire avec fluidité » : « en ciblant 130 mots par minute en moyenne ») : la fiche la présente bien comme un repère moyen (horsProgramme). Calculs 156×60÷72 et 117×60÷54 recalculés : 130, justes."
+      - "Mineur : « liaisons » (extrait groupes syntaxiques/ponctuation/liaisons) figure dans les attendus mais n'est pas développé dans comprendre ou la méthode ; non bloquant."
+      - "Aucune correction factuelle."
   majLe: 2026-11-28

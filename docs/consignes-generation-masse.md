@@ -21,6 +21,14 @@ Ces consignes s'appliquent à chaque agent de lot. Elles complètent `docs/guide
 - Avant d'écrire un fichier, vérifie qu'il n'existe pas déjà.
 - `prerequis` / `voirAussi` peuvent pointer vers des fiches d'autres niveaux en utilisant la convention de slug ci-dessus (ex. `maths/fractions-egalite-6e`) même si elles n'existent pas encore : c'est un avertissement, pas une erreur.
 
+## Leçons de la première vague (à appliquer)
+
+- **Ne jamais déclarer une notion « hors programme » ou « pas un attendu » par déduction.** Les extraits du référentiel sont courts : avant d'écrire une restriction de niveau (dénominateurs, personnes de conjugaison, cas d'accord, formules…), vérifie dans le PDF officiel indiqué dans ta consigne (venv Python temporaire hors du dépôt pour pypdf). En cas de doute non levé, n'écris pas de restriction.
+- **Toute fiche de maths a un bloc `methode`** (3 à 6 étapes), y compris les fiches « Automatismes ».
+- **Chaque automatisme officiel cité dans un item rattaché doit apparaître tel quel** (même événement, mêmes nombres) dans un exemple ou une question.
+- **Un item qui dit « ces propriétés » ou « dans ces cas » renvoie à tout ce qui précède** dans le texte officiel : ne le rattache que si la fiche couvre l'ensemble.
+- **Listes fermées complètes** (pronoms COD : le, la, l', les, me, m', te, t', nous, vous ; conjonctions de coordination…) ou explicitement « par exemple ».
+
 ## Qualité et contrôle
 
 - Chaque fiche : `meta.statut: genere`, `meta.generePar: "claude-code/redacteur-fiche@v1"`, `meta.relecture: null`, `meta.majLe: 2026-11-28`.

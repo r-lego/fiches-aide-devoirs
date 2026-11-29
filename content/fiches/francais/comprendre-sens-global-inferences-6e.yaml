@@ -90,5 +90,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements sont couverts dans le cœur (sens global, lecteur autonome, information saillante, inférences, exemples et questions). Aucune correction factuelle."
+      - "Mineur : pourAllerPlusLoin renvoie à « la fiche sur le résumé » (existe : francais/resumer-synthetiser-hierarchiser-6e) ; l'extrait parle de « larges extraits » alors que les exemples sont très courts, acceptable pour des exemples."
   majLe: 2026-11-28

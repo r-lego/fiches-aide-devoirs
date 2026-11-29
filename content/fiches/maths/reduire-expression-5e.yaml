@@ -1,0 +1,90 @@
+id: maths/reduire-expression-5e
+titre: "Réduire une expression littérale de la forme ax + b"
+matiere: maths
+rattachements:
+  - college-c4-2026.maths.5e.nombres-calcul.reduire-expression
+prerequis: [maths/distributivite-5e]
+voirAussi: [maths/substitution-egalite-5e, maths/vocabulaire-calcul-5e]
+dureeLecture: 4
+enBref: >
+  Réduire une expression, c'est regrouper les termes de même sorte pour l'écrire plus court : les termes en x
+  ensemble, les nombres ensemble. 2x + 3 + 4x + 5 devient 6x + 8. On ne peut pas additionner un terme en x
+  et un nombre : 3x + 4 ne se réduit pas.
+programme:
+  attendus:
+    - "Réduire une expression littérale de la forme ax + b, où a et b sont des nombres décimaux, en regroupant les termes en x et les termes constants."
+    - "Reconnaître qu'un terme en x et un nombre ne peuvent pas être regroupés."
+    - "Vérifier une réduction en remplaçant x par une valeur."
+  horsProgramme:
+    - "Les expressions avec $x^2$ (par exemple $x^2 + 3x$) : elles sont étudiées plus tard."
+    - "La double distributivité et les identités remarquables."
+comprendre: |
+  Dans l'expression $2x + 3 + 4x + 5$, il y a deux sortes de termes : ceux avec $x$ ($2x$ et $4x$) et les nombres seuls
+  (3 et 5). On peut regrouper ceux de même sorte, comme on compte ensemble des pommes avec des pommes : 2 fois $x$
+  plus 4 fois $x$ font 6 fois $x$, et $3 + 5 = 8$. Donc $2x + 3 + 4x + 5 = 6x + 8$.
+  Cette idée repose sur la distributivité : $2x + 4x = (2 + 4) \times x = 6x$.
+  On ne peut pas regrouper un terme en $x$ avec un nombre : $3x + 4$ est déjà réduite, comme « 3 pommes et 4 poires ».
+  Écrire $7x$ serait faux (pour $x = 2$, $3x + 4 = 10$ alors que $7x = 14$).
+  Il faut aussi se souvenir que $x$ seul vaut $1 \times x$, donc $x + x = 2x$.
+  On peut toujours vérifier une réduction avec un nombre : les deux expressions doivent donner le même résultat.
+methode:
+  etapes:
+    - "Repérer les termes en $x$ (nombre suivi de $x$) et les termes sans $x$ (nombres seuls), avec le signe qui les précède."
+    - "Regrouper les termes en $x$ et calculer la somme ou la différence de leurs nombres (ex. : $2x + 4x = (2 + 4)x = 6x$)."
+    - "Regrouper les nombres seuls et les calculer."
+    - "Écrire le résultat sous la forme $ax + b$, puis vérifier avec une valeur de $x$."
+  redaction: "Sur la copie : $2x + 3 + 4x + 5 = (2 + 4)x + (3 + 5) = 6x + 8$."
+exemples:
+  - enonce: "Réduire $3x + 5x$ et $x + x$."
+    solution: "$3x + 5x = (3 + 5)x = 8x$. $x + x = 1x + 1x = 2x$."
+    commentaire: null
+  - enonce: "Réduire $2x + 3 + 4x + 5$."
+    solution: "$2x + 3 + 4x + 5 = (2 + 4)x + (3 + 5) = 6x + 8$."
+    commentaire: "Vérification pour $x = 2$ : $4 + 3 + 8 + 5 = 20$ et $6 \\times 2 + 8 = 20$."
+  - enonce: "Réduire $8x - 3x + 4$."
+    solution: "$8x - 3x + 4 = (8 - 3)x + 4 = 5x + 4$."
+    commentaire: "Le terme 4 ne peut pas être regroupé avec $5x$."
+  - enonce: "Réduire $2{,}5x + 1{,}5x + 0{,}3 + 1{,}2$."
+    solution: "$2{,}5x + 1{,}5x + 0{,}3 + 1{,}2 = (2{,}5 + 1{,}5)x + (0{,}3 + 1{,}2) = 4x + 1{,}5$."
+    commentaire: null
+contreExemples:
+  - enonce: "« $3x + 4 = 7x$ »"
+    pourquoiFaux: "Pour $x = 2$ : $3 \\times 2 + 4 = 10$ alors que $7 \\times 2 = 14$. On ne peut pas additionner un terme en $x$ et un nombre seul."
+  - enonce: "« $5x + 2x = 7x^2$ »"
+    pourquoiFaux: "Pour $x = 2$ : $5x + 2x = 14$ alors que $7x^2 = 28$. Regrouper des termes en $x$ ne fait pas apparaître $x^2$ : $5x + 2x = 7x$."
+erreursFrequentes:
+  - erreur: "Additionner tout ensemble (écrire $3x + 4 = 7x$)."
+    cause: "L'élève voit des nombres et des signes + et oublie que la lettre représente une quantité."
+    commentAider: "Parler de pommes et de poires : 3 pommes et 4 poires ne font pas 7 pommes. Vérifier avec un nombre."
+  - erreur: "Oublier le coefficient 1 de $x$ ($x + x = x$ ou $x + 3x = 3x$)."
+    cause: "Le « 1 » n'est pas écrit devant $x$, donc l'élève ne le voit pas."
+    commentAider: "Faire écrire $x = 1 \\times x$ : $x + 3x = 1x + 3x = 4x$."
+expliquer:
+  - "Raconter avec des objets : $2x + 4x$, c'est 2 sacs et 4 sacs, donc 6 sacs, même si on ne sait pas ce qu'il y a dans un sac. Les nombres seuls sont des billes à l'extérieur des sacs, qu'on compte à part."
+  - "Faire colorier les termes en $x$ d'une couleur et les nombres d'une autre, avant de regrouper."
+  - "Faire vérifier chaque réduction avec une valeur choisie par l'élève (1, 2 ou 10) : l'égalité doit tenir."
+questions:
+  - question: "Réduire $4x + 7x$."
+    reponseAttendue: "$11x$."
+  - question: "Réduire $5x + 3 + x + 6$."
+    reponseAttendue: "$6x + 9$."
+  - question: "Réduire $9x - 4x + 2$."
+    reponseAttendue: "$5x + 2$."
+  - question: "$2x + 5$ peut-elle se réduire à $7x$ ? Pourquoi ?"
+    reponseAttendue: "Non : on ne peut pas additionner un terme en $x$ et un nombre. Pour $x = 1$, elle vaut 7, mais pour $x = 2$ elle vaut 9, alors que $7x$ vaut 14."
+vocabulaire:
+  - terme: "réduire"
+    definition: "Regrouper les termes de même sorte pour écrire l'expression plus court."
+  - terme: "terme"
+    definition: "Chacun des éléments additionnés dans une somme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés (8x, 2x, 6x + 8 avec vérification à x = 2, 5x + 4, 4x + 1,5, contre-exemples à x = 2, questions) : exacts. Aucune correction nécessaire."
+      - "Rattachement reduire-expression couvert dans le cœur ; horsProgramme (x², double distributivité, identités remarquables) cohérent."
+      - "Mineur : expliquer[2] suggère de tester avec « 1, 2 ou 10 » ; la valeur 1 peut masquer l'erreur 3x + 4 = 7x (les deux valent 7), comme le montre la question 4. Préférer 2 ou 10 ; non bloquant."
+  majLe: 2026-11-28

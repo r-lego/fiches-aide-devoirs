@@ -77,5 +77,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune correction factuelle : exemples de copie (accents, virgule, majuscule, point) vérifiés, la copie fautive contient bien toutes les erreurs listées."
+      - "Rattachement couvert dans le cœur : les deux sous-items (copier sans erreur ; lisibilité et mise en forme) figurent dans attendus, méthode, exemples et questions."
+      - "Conseils de posture et de tenue du stylo donnés comme des pistes, sans prétention officielle ; horsProgramme adapté (pas de calligraphie imposée)."
   majLe: 2026-11-28

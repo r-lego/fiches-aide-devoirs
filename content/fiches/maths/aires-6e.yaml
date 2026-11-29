@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Texte officiel cycle 3 (6e) vérifié : en 6e seules l'aire du carré et du rectangle et les conversions d'aire sont attendues ; l'aire du triangle, du parallélogramme et du disque n'est pas au programme 6e. Le classement horsProgramme est donc correct (formulation prudente « dans les attendus de cette fiche » acceptable)."
+      - "Les deux rattachements (automatismes-aires, aires) sont couverts : comparaison, 1 cm², quadrillage, 1 m² = 100 dm², 1 cm² = 0,01 dm², conversions, formules. Calculs recalculés : exacts."
+      - "Mineur : expliquer[1] évoque un parallélogramme découpé-recollé, uniquement pour la conservation de l'aire, sans formule : acceptable."
   majLe: 2026-11-28

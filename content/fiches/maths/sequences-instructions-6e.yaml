@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Trois rattachements couverts ; Scratch/robot conformes au texte du programme 6e, variables et conditions bien signalees hors programme. Position du robot de l'exemple 1 verifiee."
+      - "Mineur : l'enonce du second contre-exemple a des guillemets francais imbriques maladroits ; le contre-exemple reste correct. Aucune correction."
   majLe: 2026-11-28

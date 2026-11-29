@@ -83,5 +83,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les deux rattachements (automatismes-vision-espace : identifier les solides ; assemblages-de-cubes) sont couverts dans le cœur de la fiche ; les 7 solides de l'extrait sont tous traités. Exemples recalculés (4+2=6 ; 3+1+2=6). Aucune correction."
+      - "attendus : la mention « patrons de couches » n'apparaît pas dans l'extrait officiel (« Voir dans l'espace des assemblages de cubes ») ; formulation à surveiller (mineur)."
   majLe: 2026-11-28

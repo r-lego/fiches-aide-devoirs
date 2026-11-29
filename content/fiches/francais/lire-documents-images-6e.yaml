@@ -85,5 +85,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Les cinq sous-items sont couverts dans le cœur : nature/source (méthode, exemples 1-2), variété, comparaison (comprendre, question 4), documents composites (exemple 4), image fixe (exemple 3). horsProgramme cohérent. Aucune correction factuelle."
+      - "Mineur : pas d'exemple corrigé de comparaison de documents (seulement question et piste expliquer) ; non bloquant."
   majLe: 2026-11-28

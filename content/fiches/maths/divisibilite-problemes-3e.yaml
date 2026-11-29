@@ -1,0 +1,85 @@
+id: maths/divisibilite-problemes-3e
+titre: "Problèmes de divisibilité : engrenages et phénomènes qui se répètent"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.divisibilite-problemes
+prerequis: [maths/facteurs-premiers-3e, maths/multiples-diviseurs-5e, maths/division-euclidienne-6e]
+voirAussi: [maths/fractions-irreductibles-3e]
+dureeLecture: 5
+enBref: >
+  Quand deux phénomènes se répètent (deux feux qui clignotent, deux roues dentées), la question « quand
+  se retrouvent-ils ensemble ? » se résout avec les multiples communs : le premier moment commun est le plus petit multiple
+  commun. Pour partager en parts égales sans reste, on cherche plutôt un diviseur commun.
+programme:
+  attendus:
+    - "Modéliser une situation (engrenages, conjonction de phénomènes…) par une question sur des multiples ou des diviseurs."
+    - "Résoudre le problème à la main ou avec un tableur : lister les multiples, ou utiliser la décomposition en facteurs premiers."
+    - "Rédiger une réponse avec une phrase, en revenant au contexte (unités de temps, nombre de tours, de dents…)."
+  horsProgramme:
+    - "Le vocabulaire PPCM et PGCD et les algorithmes associés ne sont pas exigés ; on parle de « plus petit multiple commun » ou de « plus grand diviseur commun » en clair."
+comprendre: |
+  Dans un problème de divisibilité, il faut d'abord décider **quelle idée** il utilise.
+  - Deux événements se répètent à intervalles réguliers (un bus toutes les 12 min, un autre toutes les 18 min) : ils
+    coïncident aux instants qui sont **multiples des deux durées**. La première coïncidence est le plus petit multiple
+    commun (ici 36 min).
+  - Deux roues dentées de 24 et 40 dents : elles reviennent ensemble à leur position de départ quand le nombre de dents
+    passées est un multiple commun de 24 et de 40, c'est-à-dire 120 dents (5 tours de la première, 3 de la seconde).
+  - On veut découper ou partager en morceaux **égaux sans reste** (une plaque de $180 \times 120$ cm en carrés les plus
+    grands possible) : la longueur du côté doit être un **diviseur commun** de 180 et 120 ; on prend le plus grand.
+  Pour trouver ces nombres, on peut lister les multiples, ou décomposer en facteurs premiers : un multiple commun
+  contient chaque facteur premier avec son exposant le plus grand, un diviseur commun avec son exposant le plus petit.
+methode:
+  etapes:
+    - "Lire le problème et décider : « ensemble à nouveau » (multiples) ou « partager sans reste » (diviseurs) ?"
+    - "Lister les multiples (ou les diviseurs) de chaque nombre, ou décomposer chaque nombre en facteurs premiers."
+    - "Trouver le plus petit multiple commun (ou le plus grand diviseur commun) selon la question."
+    - "Revenir à la situation : convertir (secondes en minutes, dents en tours) et répondre par une phrase."
+    - "Vérifier : le résultat est-il bien un multiple (ou un diviseur) des deux nombres ?"
+  redaction: "Sur la copie : « $153 = 3^2 \\times 17$ et $187 = 11 \\times 17$ ; le plus petit multiple commun est $3^2 \\times 11 \\times 17 = 1\\,683$. Elles s'allument de nouveau ensemble au bout de 1 683 s, soit 28 min 3 s. »"
+exemples:
+  - enonce: "Un bus passe toutes les 12 minutes et un autre toutes les 18 minutes. Ils partent ensemble à 8 h. À quelle heure repartent-ils ensemble pour la première fois ?"
+    solution: "Multiples de 12 : 12, 24, 36… Multiples de 18 : 18, 36… Le premier multiple commun est 36. Ils repartent ensemble à 8 h 36."
+    commentaire: "Attention : $12 \\times 18 = 216$ est un multiple commun, mais pas le plus petit."
+  - enonce: "Deux roues dentées ont 24 et 40 dents. Après combien de tours de chaque roue reviennent-elles ensemble à leur position de départ ?"
+    solution: "$24 = 2^3 \\times 3$ et $40 = 2^3 \\times 5$. Le plus petit multiple commun est $2^3 \\times 3 \\times 5 = 120$. La première roue fait $120 \\div 24 = 5$ tours et la seconde $120 \\div 40 = 3$ tours."
+    commentaire: null
+  - enonce: "On veut découper une plaque de 180 cm sur 120 cm en carrés identiques, les plus grands possible, sans chute. Quelle est la longueur du côté, et combien de carrés obtient-on ?"
+    solution: "Le côté doit diviser 180 et 120. $180 = 2^2 \\times 3^2 \\times 5$ et $120 = 2^3 \\times 3 \\times 5$ ; le plus grand diviseur commun est $2^2 \\times 3 \\times 5 = 60$. Le côté mesure 60 cm, et on obtient $(180 \\div 60) \\times (120 \\div 60) = 3 \\times 2 = 6$ carrés."
+    commentaire: "Ici on cherche un diviseur commun, pas un multiple commun."
+  - enonce: "Deux ampoules clignotent, l'une toutes les 153 secondes, l'autre toutes les 187 secondes. Elles s'allument ensemble à minuit. Quand s'allument-elles de nouveau ensemble ?"
+    solution: "$153 = 3^2 \\times 17$ et $187 = 11 \\times 17$. Le plus petit multiple commun est $3^2 \\times 11 \\times 17 = 1\\,683$. Or $1\\,683 = 28 \\times 60 + 3$ : elles s'allument de nouveau ensemble à minuit 28 min 3 s."
+    commentaire: "On peut vérifier : $153 \\times 11 = 1\\,683$ et $187 \\times 9 = 1\\,683$."
+contreExemples:
+  - enonce: "« Les deux bus de 12 et 18 minutes repartent ensemble après 6 minutes (le plus grand diviseur commun). »"
+    pourquoiFaux: "À 6 minutes, ni l'un ni l'autre n'est repassé (12 et 18 sont plus grands que 6). Pour un événement qui revient, on cherche un multiple commun : le premier est 36 min."
+  - enonce: "« Le plus petit multiple commun de 12 et 18 est $12 \\times 18 = 216$. »"
+    pourquoiFaux: "216 est bien un multiple commun, mais 36 en est un plus petit ($36 = 3 \\times 12 = 2 \\times 18$). Le produit ne donne pas toujours le plus petit multiple commun."
+erreursFrequentes:
+  - erreur: "Confondre multiple commun et diviseur commun."
+    cause: "Les deux mots se ressemblent ; l'élève applique un outil sans analyser la situation."
+    commentAider: "Demander : « Est-ce que le résultat doit être plus grand ou plus petit que les nombres de l'énoncé ? » Un événement qui revient mène à un nombre plus grand (multiple) ; un partage mène à un nombre plus petit (diviseur)."
+  - erreur: "S'arrêter à un nombre sans le convertir dans l'unité de la question (1 683 secondes au lieu d'une heure)."
+    cause: "L'élève oublie de revenir au contexte."
+    commentAider: "Faire écrire une phrase de réponse avec la bonne unité, et se demander si le résultat est plausible."
+expliquer:
+  - "Faire jouer la situation avec deux élèves (ou deux objets) qui marchent à des rythmes différents : l'un fait un pas toutes les 12 secondes, l'autre toutes les 18. On repère les moments où ils tombent ensemble."
+  - "Pour les engrenages, dessiner deux roues avec un repère à la craie : on tourne et on compte les dents passées. Le moment où les deux repères se retrouvent est un multiple des nombres de dents."
+  - "Pour un partage, utiliser un rectangle quadrillé : on cherche la plus grande taille de carré qui pave le rectangle sans bord restant."
+questions:
+  - question: "Deux feux clignotent toutes les 4 s et toutes les 6 s. Quand sont-ils ensemble ?"
+    reponseAttendue: "Aux multiples de 12 s : le premier moment commun est 12 s après le départ."
+  - question: "Combien de tours font les roues de 20 et 30 dents pour se retrouver dans la même position ?"
+    reponseAttendue: "Le plus petit multiple commun de 20 et 30 est 60 : la première fait 3 tours, la seconde 2 tours."
+  - question: "On veut des paquets identiques avec 24 stylos et 36 crayons, sans reste. Combien de paquets au maximum ?"
+    reponseAttendue: "Il faut un diviseur commun de 24 et 36 ; le plus grand est 12 : 12 paquets, avec 2 stylos et 3 crayons chacun."
+vocabulaire:
+  - terme: "multiple commun"
+    definition: "Nombre qui est un multiple de chacun des nombres considérés."
+  - terme: "diviseur commun"
+    definition: "Nombre qui divise chacun des nombres considérés."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

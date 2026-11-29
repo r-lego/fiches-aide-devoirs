@@ -1,0 +1,89 @@
+id: maths/notation-scientifique-4e
+titre: "Notation scientifique et préfixes de nano à giga"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.4e.nombres-calculs.notation-scientifique
+  - college-c4-2020.maths.4e.nombres-calculs.prefixes-nano-giga
+prerequis: [maths/puissances-de-10-4e, maths/decimaux-reconnaitre-ecritures-6e]
+voirAussi: [maths/ordres-de-grandeur-4e]
+dureeLecture: 5
+enBref: >
+  La notation scientifique écrit un nombre sous la forme $a \times 10^n$ avec $a$ décimal compris entre 1 (inclus) et 10 (exclu)
+  et $n$ entier relatif : $3\,900\,000\,000 = 3{,}9 \times 10^9$. Les préfixes (nano, micro, milli, kilo, méga, giga…)
+  sont des puissances de 10 qui nomment les unités.
+programme:
+  attendus:
+    - "Associer, pour un nombre décimal, écriture décimale, écriture fractionnaire et notation scientifique."
+    - "Écrire un nombre en notation scientifique $a \\times 10^n$ et passer à l'écriture décimale."
+    - "Comparer de très grands ou de très petits nombres positifs avec la notation scientifique."
+    - "Utiliser les préfixes de nano à giga et leurs puissances de 10 (par exemple $3\\ \\mu\\text{L} = 3 \\times 10^{-6}\\ \\text{L}$ ; $7\\ \\text{Mm} = 7 \\times 10^6\\ \\text{m}$)."
+  horsProgramme: []
+comprendre: |
+  Écrire $3\,900\,000\,000$ ou $0{,}00000037$ est lourd et on se trompe sur les zéros. La **notation scientifique** les écrit
+  avec un chiffre non nul avant la virgule suivi d'une puissance de 10 : $3\,900\,000\,000 = 3{,}9 \times 10^9$ et
+  $0{,}00000037 = 3{,}7 \times 10^{-7}$. Le nombre $a$ est compris entre 1 et 10 (1 inclus, 10 exclu), et l'exposant $n$ est un entier relatif.
+  Le signe de l'exposant dit si le nombre est grand (positif) ou petit (négatif).
+  Pour passer à la notation scientifique, on compte de combien de rangs on déplace la virgule pour obtenir un seul chiffre
+  non nul avant elle : vers la gauche pour un grand nombre (exposant positif), vers la droite pour un petit (exposant négatif).
+  Une fraction décimale se traite de même : $\frac{7}{1000} = 0{,}007 = 7 \times 10^{-3}$.
+  Pour comparer deux nombres positifs écrits ainsi, on compare d'abord les exposants, puis, s'ils sont égaux, les nombres $a$.
+  Les **préfixes** sont des puissances de 10 : nano ($10^{-9}$), micro ($10^{-6}$), milli ($10^{-3}$), centi ($10^{-2}$), déci ($10^{-1}$),
+  déca ($10^{1}$), hecto ($10^{2}$), kilo ($10^{3}$), méga ($10^{6}$), giga ($10^{9}$).
+methode:
+  etapes:
+    - "Repérer le chiffre non nul le plus à gauche : c'est lui qui sera avant la virgule."
+    - "Compter le nombre de rangs dont il faut déplacer la virgule pour l'obtenir : c'est la valeur absolue de l'exposant."
+    - "Choisir le signe de l'exposant : positif pour un nombre supérieur ou égal à 10, négatif pour un nombre inférieur à 1."
+    - "Pour un préfixe, le remplacer par sa puissance de 10 et écrire la mesure sous la forme $a \\times 10^n$."
+    - "Pour comparer, comparer les exposants puis les nombres $a$."
+  redaction: "Sur la copie : $0{,}00045 = 4{,}5 \\times 10^{-4}$ (la virgule est déplacée de 4 rangs vers la droite)."
+exemples:
+  - enonce: "Écrire $3\\,900\\,000\\,000$ en notation scientifique."
+    solution: "On déplace la virgule de 9 rangs vers la gauche : $3\\,900\\,000\\,000 = 3{,}9 \\times 10^9$."
+  - enonce: "Écrire $0{,}00045$ en notation scientifique, puis $\\frac{3}{8}$ en notation scientifique."
+    solution: "$0{,}00045 = 4{,}5 \\times 10^{-4}$. Et $\\frac{3}{8} = 0{,}375 = 3{,}75 \\times 10^{-1}$."
+  - enonce: "Convertir $3$ microlitres en litres et $7$ mégamètres en mètres."
+    solution: "$3\\ \\mu\\text{L} = 3 \\times 10^{-6}\\ \\text{L}$ et $7\\ \\text{Mm} = 7 \\times 10^6\\ \\text{m} = 7\\,000\\,000\\ \\text{m}$."
+  - enonce: "Comparer $2{,}5 \\times 10^8$ et $9{,}9 \\times 10^7$, puis $4{,}2 \\times 10^{-3}$ et $3{,}9 \\times 10^{-2}$."
+    solution: "$2{,}5 \\times 10^8 > 9{,}9 \\times 10^7$ car $8 > 7$ (250 000 000 > 99 000 000). $4{,}2 \\times 10^{-3} < 3{,}9 \\times 10^{-2}$ car $-3 < -2$ (0,0042 < 0,039)."
+    commentaire: "On compare d'abord les exposants."
+contreExemples:
+  - enonce: "« $52 \\times 10^5$ est écrit en notation scientifique »"
+    pourquoiFaux: "Le nombre devant la puissance de 10 doit être compris entre 1 et 10 ; 52 est trop grand. Écriture correcte : $52 \\times 10^5 = 5{,}2 \\times 10^6$."
+  - enonce: "« $0{,}00045 = 4{,}5 \\times 10^4$ »"
+    pourquoiFaux: "$4{,}5 \\times 10^4 = 45\\,000$. Le nombre est très petit, l'exposant doit être négatif : $0{,}00045 = 4{,}5 \\times 10^{-4}$."
+erreursFrequentes:
+  - erreur: "Se tromper de signe pour l'exposant d'un petit nombre."
+    cause: "L'élève compte les rangs sans se demander si le nombre est grand ou petit."
+    commentAider: "Demander : « Le nombre est-il plus grand ou plus petit que 1 ? » Un nombre inférieur à 1 a un exposant négatif."
+  - erreur: "Compter le nombre de zéros au lieu du nombre de rangs (écrire $3{,}9 \\times 10^8$ pour $3\\,900\\,000\\,000$)."
+    cause: "L'élève confond « nombre de zéros du nombre » et « nombre de rangs dont on décale la virgule »."
+    commentAider: "Faire placer la virgule dans $3\\,900\\,000\\,000,$ puis la déplacer d'un rang à la fois, en comptant, jusqu'à $3{,}9$ : 9 déplacements."
+expliquer:
+  - "Faire nommer des mesures de la vie courante avec des préfixes : un kilomètre vaut $10^3$ mètres, un gigaoctet vaut $10^9$ octets, un nanomètre vaut $10^{-9}$ mètre. L'élève voit qu'un préfixe est une puissance de 10 écrite avec un mot."
+  - "Comparer avec une loupe : la notation scientifique donne le même nombre à l'échelle près. Le chiffre $a$ dit « combien » (entre 1 et 10) et la puissance de 10 dit « à quelle échelle »."
+  - "Faire travailler sur des cartes (nombre en écriture décimale, en notation scientifique, en fraction) à associer par paires, par exemple $0{,}007$, $7 \\times 10^{-3}$ et $\\frac{7}{1000}$."
+questions:
+  - question: "Écris $3\\,900\\,000\\,000$ en notation scientifique."
+    reponseAttendue: "$3{,}9 \\times 10^9$."
+  - question: "Que vaut $7 \\times 10^{-3}$ en écriture décimale ?"
+    reponseAttendue: "$0{,}007$."
+  - question: "Combien de litres font $3$ microlitres ?"
+    reponseAttendue: "$3 \\times 10^{-6}$ litre, soit $0{,}000003$ litre."
+  - question: "$45 \\times 10^3$ est-il en notation scientifique ? Sinon, comment l'écrire ?"
+    reponseAttendue: "Non, car 45 n'est pas compris entre 1 et 10. On écrit $4{,}5 \\times 10^4$."
+  - question: "Quel nombre est le plus petit : $6 \\times 10^{-5}$ ou $2 \\times 10^{-4}$ ?"
+    reponseAttendue: "$6 \\times 10^{-5} = 0{,}00006$ est plus petit que $2 \\times 10^{-4} = 0{,}0002$."
+vocabulaire:
+  - terme: "notation scientifique"
+    definition: "Écriture d'un nombre sous la forme $a \\times 10^n$, avec $a$ décimal compris entre 1 (inclus) et 10 (exclu) et $n$ entier relatif."
+  - terme: "préfixe"
+    definition: "Mot placé devant une unité pour indiquer une puissance de 10 (kilo pour $10^3$, micro pour $10^{-6}$…)."
+pourAllerPlusLoin: |
+  Les calculatrices affichent les très grands et très petits nombres avec une écriture proche, par exemple « 3,9E9 » pour $3{,}9 \times 10^9$.
+  On peut faire remarquer à l'élève que ce « E » veut dire « fois dix puissance ».
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

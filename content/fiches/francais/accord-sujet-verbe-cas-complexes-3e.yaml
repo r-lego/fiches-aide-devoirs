@@ -1,0 +1,91 @@
+id: francais/accord-sujet-verbe-cas-complexes-3e
+titre: "L'accord du verbe dans les cas complexes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.etude-de-la-langue.accord-sujet-verbe
+prerequis: [francais/accord-sujet-verbe-cas-complexes-5e, francais/accord-sujet-verbe-6e]
+voirAussi: [francais/accord-groupe-nominal-complexe-3e, francais/proposition-relative-pronom-relatif-3e]
+dureeLecture: 5
+enBref: >
+  Le verbe s'accorde avec son sujet, même éloigné, multiple, ou formé d'un collectif. Il faut le repérer :
+  plusieurs sujets font un pluriel, « qui » reprend la personne de son antécédent, et « la plupart de »
+  ou « une dizaine de » demandent un pluriel de sens.
+programme:
+  attendus:
+    - "Accorder le verbe avec un sujet éloigné ou séparé du verbe par un pronom ou un autre groupe."
+    - "Accorder le verbe avec plusieurs noms sujets, ou avec plusieurs personnes (toi et moi, lui et toi)."
+    - "Accorder le verbe quand le sujet est un pronom relatif, un collectif, un distributif ou une expression de quantité."
+    - "Justifier un accord à l'oral ou à l'écrit en désignant le sujet."
+  horsProgramme: []
+comprendre: |
+  Pour accorder un verbe, on cherche toujours le **sujet** : le groupe qui répond à « qui est-ce qui… ? » devant le verbe. Dans les cas complexes, plusieurs pièges :
+  le sujet est **éloigné** du verbe (« Les enfants de ma voisine, malgré le froid, jouent ») ; un **pronom** s'intercale (« Elles les ont vus ») ;
+  il y a **plusieurs sujets** reliés par « et » (« Léa et Tom sont invités »).
+  **Plusieurs personnes** : « mon frère et moi » est équivalent à « nous » (« allons ») ; « toi et lui » est équivalent à « vous » (« êtes »).
+  **Pronom relatif** : « qui » prend la personne et le nombre de son antécédent : « C'est moi qui **ai** gagné », « Ce sont eux qui **parlent** ».
+  **Collectif** (un groupe, la foule) : le verbe s'accorde avec le nom au singulier (« La foule **attend** »). Avec une **quantité** suivie d'un complément pluriel
+  (« la plupart des élèves », « beaucoup de gens », « une dizaine de personnes »), le verbe se met en général au pluriel (« La plupart des élèves **ont** fini »).
+  **Distributif** (chacun, chaque, aucun) : singulier (« Chacun de nous **a** son avis »).
+methode:
+  etapes:
+    - "Repérer le verbe conjugué, puis poser « qui est-ce qui… ? » pour trouver le sujet."
+    - "Barrer provisoirement les compléments, pronoms ou groupes placés entre le sujet et le verbe."
+    - "Compter les sujets : plusieurs sujets reliés par « et » → pluriel ; si plusieurs personnes, remplacer par « nous » ou « vous »."
+    - "Si le sujet est « qui », retrouver son antécédent pour connaître la personne et le nombre."
+    - "S'il y a un collectif, un distributif ou une quantité, appliquer la règle correspondante."
+  redaction: "À l'oral : « Le sujet de « jouent » est « les enfants » ; « de ma voisine » et « malgré le froid » sont entre les deux, ils ne commandent pas. »"
+exemples:
+  - enonce: "Accorder : « Les enfants de ma voisine, malgré le froid, **jou…** dans la cour. »"
+    solution: "Les enfants de ma voisine, malgré le froid, **jouent** dans la cour."
+    commentaire: "Le sujet est « les enfants » ; « ma voisine » et « le froid » ne commandent pas le verbe."
+  - enonce: "Accorder : « Mon frère et moi **all…** au cinéma. »"
+    solution: "Mon frère et moi **allons** au cinéma."
+    commentaire: "« mon frère et moi » peut se remplacer par « nous » : première personne du pluriel."
+  - enonce: "Accorder : « C'est moi qui **a…** gagné. »"
+    solution: "C'est moi qui **ai** gagné."
+    commentaire: "« qui » a pour antécédent « moi » (première personne du singulier) : le verbe s'accorde avec lui."
+  - enonce: "Accorder : « La plupart des élèves **a…** fini leur travail. »"
+    solution: "La plupart des élèves **ont** fini leur travail."
+    commentaire: "Après « la plupart de », on accorde au pluriel avec le complément."
+contreExemples:
+  - enonce: "(Phrase fausse) « Les enfants de ma voisine, malgré le froid, joue dans la cour. »"
+    pourquoiFaux: "Le verbe s'accorde avec le sujet « les enfants », pas avec « le froid » : « jouent »."
+  - enonce: "(Phrase fausse) « C'est moi qui a gagné. »"
+    pourquoiFaux: "« qui » remplace « moi », donc le verbe est à la première personne : « ai »."
+  - enonce: "(Phrase fausse) « La plupart des élèves a fini. »"
+    pourquoiFaux: "Avec « la plupart des élèves », le verbe se met au pluriel : « ont ». "
+erreursFrequentes:
+  - erreur: "Accorder le verbe avec le dernier nom entendu avant lui."
+    cause: "L'oreille entend un nom proche et l'élève oublie de chercher le sujet."
+    commentAider: "Faire poser « qui est-ce qui joue ? » et barrer les compléments pour retrouver le vrai sujet."
+  - erreur: "Mettre le verbe à la 3e personne avec « moi qui » ou « toi qui »."
+    cause: "« qui » ressemble à un sujet de 3e personne ; l'élève oublie qu'il reprend « moi » ou « toi »."
+    commentAider: "Faire remplacer « qui » par son antécédent : « moi, j'ai gagné ». On entend la personne."
+expliquer:
+  - "Utiliser un « test du pronom » : remplacer le sujet par « il », « elle », « ils », « elles », « nous » ou « vous » (« mon frère et moi » : « nous »). Le pronom donne la personne du verbe."
+  - "Faire barrer au crayon tout ce qui est entre le sujet et le verbe : si la phrase est correcte sans lui, ce groupe n'est pas le sujet."
+  - "Pour les quantités, comparer deux phrases de sens : « Une dizaine d'élèves sont venus » (plusieurs personnes) et « La foule attend » (un ensemble) : on voit si l'idée est celle d'un groupe ou de plusieurs individus."
+questions:
+  - question: "Quel est le sujet dans « Les voisins du dessus, très bruyants, **chant…** toute la nuit » ?"
+    reponseAttendue: "« les voisins du dessus » : « chantent » (3e personne du pluriel)."
+  - question: "Accorde : « Toi et moi, nous **sav…** la réponse. »"
+    reponseAttendue: "« savons » : « toi et moi » équivaut à « nous »."
+  - question: "Accorde : « Ce sont mes amis qui **organis…** la fête. »"
+    reponseAttendue: "« organisent » : « qui » reprend « mes amis » (3e personne du pluriel)."
+  - question: "Accorde : « Chacun de nous **doit** ou **doivent** se préparer ? »"
+    reponseAttendue: "« doit » : « chacun » est un distributif au singulier."
+vocabulaire:
+  - terme: "sujet"
+    definition: "Groupe qui fait ou subit l'action du verbe et commande son accord ; on le trouve avec « qui est-ce qui… ? »."
+  - terme: "collectif"
+    definition: "Nom singulier désignant un ensemble de personnes ou de choses (foule, groupe, équipe)."
+  - terme: "distributif"
+    definition: "Mot qui désigne un à un les éléments d'un ensemble : chacun, chaque, aucun."
+pourAllerPlusLoin: |
+  Certains cas laissent le choix selon le sens (« un groupe d'élèves est parti » ou « sont partis »). On peut en discuter, mais on ne l'exige pas :
+  l'important est de savoir justifier l'accord choisi.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

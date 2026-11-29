@@ -78,5 +78,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Frequences recalculees (13/20=0,65 ; 54/100 ; 7/60 environ 0,117 ; 1/6 environ 0,167 ; 12/25=0,48). Loi des grands nombres et intervalles de fluctuation correctement signales hors programme."
+      - "Mineur : la piste expliquer sur simulateur (tableur, Scratch) est conditionnee au choix de l'enseignant, ce qui convient. Aucune correction."
   majLe: 2026-11-28

@@ -83,5 +83,10 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Rattachements automatismes-durees et durees couverts. Tous les calculs recalculés (16 h 25 ; 2 h 35 ; 200 min ; 1 h 30 ; 9 h 15) : exacts."
+      - "Le programme 6e demande des conversions entre système décimal et sexagésimal : traité dans comprendre (1 h 30 = 1,5 h) et le contre-exemple 2,5 h ; un exemple chiffré du type 1,25 h = 1 h 15 min serait un plus, non bloquant."
+      - "Lecture de l'heure et placement des aiguilles : seulement évoqués (attendus, expliquer), acceptable."
   majLe: 2026-11-28

@@ -36,7 +36,7 @@ exemples:
     solution: "Structure : 1 allumette de départ et 2 allumettes par triangle. Pour 10 triangles : $1 + 10 \\times 2 = 21$ allumettes."
     commentaire: "Vérifier sur les premières figures : $1 + 1 \\times 2 = 3$ ; $1 + 2 \\times 2 = 5$."
   - enonce: "Dans le motif des carrés, combien de carrés peut-on faire avec 25 allumettes ?"
-    solution: "On cherche le nombre de carrés $c$ tel que $1 + c \\times 3 = 25$. On calcule : $25 - 1 = 24$ ; $24 \\div 3 = 8$. On peut faire 8 carrés."
+    solution: "On cherche combien de groupes de 3 allumettes on peut ajouter à l'allumette de départ pour arriver à 25 : $25 - 1 = 24$ ; $24 \\div 3 = 8$. On peut faire 8 carrés."
 contreExemples:
   - enonce: "Dans le motif des carrés, la figure 10 contient $10 \\times 4 = 40$ allumettes."
     pourquoiFaux: "Chaque carré supplémentaire partage un côté avec le précédent : il n'ajoute que 3 allumettes, pas 4. La figure 10 a $1 + 10 \\times 3 = 31$ allumettes."
@@ -74,5 +74,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs recalculés (13, 16, 19, 20, 21, 25, 31, 34) : corrects. Exemple 3 : l'inconnue notée $c$ contredisait l'horsProgramme (pas de lettre formelle) ; reformulée en mots. Correction faite."
   majLe: 2026-11-28

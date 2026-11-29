@@ -83,5 +83,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Tous les calculs recalculés et justes (27 ; 60 ; 6×10 = 60 ; 200×50×40 = 400 000 cm³)."
+      - "Contre-exemples réellement faux ; cylindre correctement renvoyé à un autre item en horsProgramme."
   majLe: 2026-11-28

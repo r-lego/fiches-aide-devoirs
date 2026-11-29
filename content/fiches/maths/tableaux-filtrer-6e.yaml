@@ -81,5 +81,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Trois rattachements couverts dans le coeur (mesures, construction, filtrage avec exemples et questions). Exemples relus, aucune correction necessaire."
+      - "Mineur : l'automatisme 6e de lecture de tableau n'est pas repris explicitement (couvert par la fiche prerequis lecture-tableaux-diagrammes-6e)."
   majLe: 2026-11-28

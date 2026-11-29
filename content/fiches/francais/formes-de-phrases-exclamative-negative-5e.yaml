@@ -24,7 +24,7 @@ comprendre: |
   supplémentaire. Une phrase sans forme particulière (déclarative, positive, active, non exclamative) est la phrase « de base ».
   La **forme négative** nie ce qui est dit. Elle s'écrit avec deux mots qui encadrent le verbe conjugué : « Je **ne** mange **pas** de poisson. »
   Au lieu de « pas », on peut avoir « jamais », « plus », « rien », « personne ». Aux temps composés, les deux mots encadrent
-  l'auxiliaire : « Je **n'**ai **pas** mangé. » Le « ne » s'élide devant une voyelle (« n' »).
+  l'auxiliaire : « Je **n'**ai **pas** mangé. » (« personne » fait exception : « Je n'ai vu **personne**. »). Le « ne » s'élide devant une voyelle (« n' »).
   La **forme exclamative** exprime une émotion : surprise, joie, colère. Elle se reconnait au point d'exclamation et souvent à un
   mot exclamatif : « **Quelle** belle journée ! », « **Comme** il est grand ! », « **Que** ce gâteau est bon ! ».
   Les formes se **combinent** avec les types : « Tu ne viens pas ? » est interrogative et négative ; « Comme il ne fait pas chaud ! » est
@@ -89,5 +89,10 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Correction factuelle (comprendre) : « aux temps composés, les deux mots encadrent l'auxiliaire » était trop général ; ajout de l'exception « personne » (« Je n'ai vu personne »), alors que « personne » est cité comme mot de négation."
+      - "Point d'attention : l'item officiel parle de « trois formes » mais n'en nomme que deux entre parenthèses (exclamative et négative) ; la fiche couvre ces deux formes et renvoie les autres à d'autres fiches. Le référentiel ne précise pas la troisième : à confirmer."
+      - "Exemples vérifiés ; orthographe rectifiée (reconnaitre, disparait, plait) cohérente."
   majLe: 2026-11-28

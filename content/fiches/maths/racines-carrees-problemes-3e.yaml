@@ -1,0 +1,88 @@
+id: maths/racines-carrees-problemes-3e
+titre: "Utiliser la racine carrée pour résoudre des problèmes"
+matiere: maths
+rattachements:
+  - college-c4-2020.maths.3e.nombres-calculs.racines-carrees-problemes
+prerequis: [maths/racine-carree-4e, maths/pythagore]
+voirAussi: [maths/equation-produit-x2-3e]
+dureeLecture: 4
+enBref: >
+  La racine carrée d'un nombre positif $a$, notée $\sqrt{a}$, est le nombre positif dont le carré vaut $a$. Elle sert
+  à retrouver le côté d'un carré connaissant son aire, ou un côté d'un triangle rectangle avec le théorème de Pythagore.
+  On donne d'abord la valeur exacte, puis, si on le demande, une valeur approchée.
+programme:
+  attendus:
+    - "Résoudre des problèmes (notamment géométriques) dans lesquels intervient une racine carrée : côté d'un carré d'aire donnée, longueur d'un côté ou d'une diagonale avec le théorème de Pythagore."
+    - "Donner la valeur exacte (par exemple $\\sqrt{17}$) puis une valeur approchée à la précision demandée, avec la calculatrice."
+    - "Reconnaître les carrés parfaits usuels (de 1 à 144) pour donner une racine exacte sans calculatrice."
+  horsProgramme:
+    - "Les règles de calcul sur les radicaux ($\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}$, simplification de $\\sqrt{50}$ en $5\\sqrt{2}$) ne sont pas exigées dans les attendus de 3e."
+comprendre: |
+  Calculer le carré d'un nombre, c'est le multiplier par lui-même. La racine carrée fait le chemin inverse : $\sqrt{49} = 7$
+  parce que $7^2 = 49$. Elle est toujours positive, et on ne peut la calculer que pour un nombre positif ou nul.
+  Beaucoup de racines ne tombent pas juste : $\sqrt{17}$ n'est pas un nombre décimal, la calculatrice affiche seulement
+  une valeur approchée ($4{,}1231\ldots$). On distingue donc la **valeur exacte** ($\sqrt{17}$) de la **valeur approchée**
+  ($4{,}1$ au dixième près), qui s'écrit avec le signe « $\approx$ ».
+  Deux situations reviennent sans cesse. D'abord un carré d'aire $A$ : son côté vaut $\sqrt{A}$. Ensuite le théorème de
+  Pythagore : dans un triangle rectangle, si l'on cherche l'hypoténuse, on calcule la somme des carrés des deux autres
+  côtés, puis on prend la racine carrée de cette somme.
+  Un problème se termine par une phrase avec l'unité et la précision demandée.
+methode:
+  etapes:
+    - "Repérer ce qui est cherché : un côté de carré (aire connue) ou un côté de triangle rectangle."
+    - "Écrire l'égalité qui relie les données (aire $= c^2$, ou égalité de Pythagore avec le bon côté pour hypoténuse)."
+    - "Isoler le carré de l'inconnue, puis écrire la racine carrée : la valeur exacte."
+    - "Si on le demande, donner une valeur approchée avec la calculatrice, à la précision indiquée."
+    - "Conclure par une phrase avec l'unité, et vérifier que le résultat est plausible (une hypoténuse est plus longue que chaque autre côté)."
+  redaction: "Sur la copie : « Dans le triangle ABC rectangle en B, d'après le théorème de Pythagore, $AC^2 = AB^2 + BC^2 = 3^2 + 5^2 = 34$, donc $AC = \\sqrt{34}$ cm $\\approx 5{,}8$ cm. »"
+exemples:
+  - enonce: "Quel est le côté d'un carré d'aire 17 cm² ? Donner la valeur exacte, puis une valeur approchée au millimètre près."
+    solution: "Le côté $c$ vérifie $c^2 = 17$, donc $c = \\sqrt{17}$ cm. Avec la calculatrice, $c \\approx 4{,}1$ cm."
+    commentaire: "Au millimètre près, on garde un chiffre après la virgule en centimètres : $4{,}1231\\ldots \\approx 4{,}1$."
+  - enonce: "ABC est rectangle en A, avec $AB = 6$ cm et $AC = 8$ cm. Calculer BC."
+    solution: "Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$. Donc $BC = \\sqrt{100} = 10$ cm."
+    commentaire: "100 est un carré parfait : la valeur est exacte et décimale."
+  - enonce: "ABC est rectangle en B, avec $AB = 3$ cm et $BC = 5$ cm. Calculer AC (valeur exacte, puis valeur approchée au millimètre près)."
+    solution: "Dans le triangle ABC rectangle en B, d'après le théorème de Pythagore, $AC^2 = 3^2 + 5^2 = 9 + 25 = 34$. Donc $AC = \\sqrt{34}$ cm $\\approx 5{,}8$ cm."
+    commentaire: null
+  - enonce: "Quelle est la longueur de la diagonale d'un carré de côté 5 cm ? (valeur exacte puis arrondie au centième)"
+    solution: "La diagonale partage le carré en deux triangles rectangles isocèles. D'après le théorème de Pythagore, $d^2 = 5^2 + 5^2 = 50$, donc $d = \\sqrt{50}$ cm $\\approx 7{,}07$ cm."
+    commentaire: "La valeur exacte n'a pas besoin d'être simplifiée à ce niveau."
+contreExemples:
+  - enonce: "« $\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$ »"
+    pourquoiFaux: "La racine d'une somme n'est pas la somme des racines : $\\sqrt{9 + 16} = \\sqrt{25} = 5$ et non 7. C'est d'ailleurs l'erreur typique avec Pythagore (le côté de 3-4-5 vaut 5)."
+  - enonce: "« $\\sqrt{50} = 25$ »"
+    pourquoiFaux: "$25^2 = 625$, pas 50. La racine carrée n'est pas la moitié du nombre : $\\sqrt{50} \\approx 7{,}07$ car $7{,}07^2 \\approx 50$."
+erreursFrequentes:
+  - erreur: "Écrire « $AC = 5{,}83$ » avec le signe égal alors que 5,83 est une valeur arrondie."
+    cause: "L'élève recopie l'affichage de la calculatrice sans distinguer valeur exacte et valeur approchée."
+    commentAider: "Faire écrire d'abord $AC = \\sqrt{34}$, puis « $\\approx$ » pour le nombre arrondi. Vérifier : $5{,}83^2 = 33{,}98\\ldots$, proche de 34 mais pas égal."
+  - erreur: "Oublier la racine carrée : s'arrêter à $BC^2 = 100$ et répondre « $BC = 100$ »."
+    cause: "L'élève confond le carré de la longueur et la longueur."
+    commentAider: "Rappeler que $BC^2$ est une aire de carré construit sur BC ; pour retrouver le côté, il faut prendre la racine carrée."
+expliquer:
+  - "Dessiner sur du papier quadrillé un carré de 17 carreaux d'aire : on ne trouve pas de côté entier, mais on voit que le côté est entre 4 et 5 (car $16 < 17 < 25$). Cela donne un encadrement avant de sortir la calculatrice."
+  - "Pour Pythagore, faire construire (ou imaginer) un carré sur chaque côté du triangle rectangle : la racine carrée sert à retrouver la longueur du côté à partir de l'aire de son carré."
+  - "Insister sur l'ordre du raisonnement : d'abord le carré de la longueur, ensuite la racine carrée pour la longueur."
+questions:
+  - question: "Quelle est la racine carrée de 81 ?"
+    reponseAttendue: "$\\sqrt{81} = 9$, car $9^2 = 81$."
+  - question: "Quel est le côté d'un carré d'aire 49 cm² ?"
+    reponseAttendue: "$\\sqrt{49} = 7$ cm."
+  - question: "Entre quels entiers se trouve $\\sqrt{20}$ ?"
+    reponseAttendue: "Entre 4 et 5, car $16 < 20 < 25$ ; la calculatrice donne $\\sqrt{20} \\approx 4{,}47$."
+  - question: "Un triangle rectangle a pour côtés de l'angle droit 5 cm et 12 cm. Quelle est son hypoténuse ?"
+    reponseAttendue: "$5^2 + 12^2 = 25 + 144 = 169$, donc l'hypoténuse mesure $\\sqrt{169} = 13$ cm."
+vocabulaire:
+  - terme: "racine carrée"
+    definition: "La racine carrée d'un nombre positif $a$ est le nombre positif dont le carré est $a$ ; on la note $\\sqrt{a}$."
+  - terme: "valeur exacte / valeur approchée"
+    definition: "$\\sqrt{2}$ est une valeur exacte ; $1{,}41$ est une valeur approchée (signe $\\approx$)."
+  - terme: "carré parfait"
+    definition: "Entier qui est le carré d'un entier : 1, 4, 9, 16, 25, 36…"
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-28

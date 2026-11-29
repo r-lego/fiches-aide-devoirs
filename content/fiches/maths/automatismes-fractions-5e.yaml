@@ -8,12 +8,13 @@ voirAussi: [maths/fractions-addition-soustraction, maths/fractions-comparaison-5
 dureeLecture: 5
 enBref: >
   Ces automatismes sont des réflexes sur les fractions : écriture décimale des fractions simples, fraction vue
-  comme un quotient, fractions égales, écriture « entier plus fraction », additions simples, fraction d'un nombre,
+  comme un quotient, fractions égales, écriture « entier plus fraction », comparaison, additions simples, fraction d'un nombre,
   1 %, 10 % et 50 %, et plusieurs écritures d'un même nombre.
 programme:
   attendus:
     - "Connaître les tables de multiplication et écrire sous forme décimale des fractions simples (1/2, 1/4, 3/4, 3/2, 4/2, 5/2, 1/10, 100/100, 7/1)."
     - "Voir une fraction comme un nombre quotient : 3 × … = 7, puis 3 × 7/3 = 7 ; lire une abscisse sur une droite graduée en tiers, quarts, moitiés, dixièmes."
+    - "Comparer deux fractions (2/7 et 5/7 ; 8/12 et 8/21 ; 3/4 et 7/18 ; 8/3 et 6/7)."
     - "Reconnaître des fractions égales, écrire une fraction sous la forme « entier plus fraction inférieure à 1 » (17/5 = 3 + 2/5)."
     - "Additionner et soustraire des fractions simples, prendre une fraction simple d'un nombre (1/3 de 18), et prendre 1 %, 10 % ou 50 % d'un nombre."
     - "Écrire un même nombre sous plusieurs formes (1,2 = 12/10 = 6/5 = 1 + 1/5 = 120 % = 120/100)."
@@ -30,10 +31,14 @@ comprendre: |
   ($\frac{2}{3} = \frac{10}{15}$) ; chercher combien de fois le dénominateur « rentre » dans le numérateur pour écrire
   $\frac{17}{5} = 3 + \frac{2}{5}$ ; calculer un tiers de 18 en divisant par 3 ; prendre 10 % en divisant par 10 et
   50 % en divisant par 2. Un même nombre peut ainsi avoir plusieurs écritures : $1{,}2 = \frac{12}{10} = \frac{6}{5}$.
+  Pour **comparer** deux fractions, on regarde d'abord si elles ont le même dénominateur (la plus grande a le plus grand
+  numérateur) ou le même numérateur (la plus grande a le plus petit dénominateur), sinon on se ramène à un même dénominateur
+  ou on les compare à 1 ou à $\frac{1}{2}$.
 methode:
   etapes:
     - "Reconnaître le type de question : écriture décimale, fractions égales, entier plus fraction, somme ou différence, fraction ou pourcentage d'un nombre."
     - "Chercher d'abord un repère connu (moitié, quart, dixième, entier) avant de calculer."
+    - "Pour comparer : même dénominateur, on compare les numérateurs ; même numérateur, on compare les dénominateurs ; sinon mettre au même dénominateur ou comparer à 1."
     - "Pour les fractions égales, multiplier ou diviser le numérateur et le dénominateur par le même nombre."
     - "Pour « entier plus fraction », faire la division euclidienne du numérateur par le dénominateur : quotient entier, reste au numérateur."
     - "Contrôler le résultat (un ordre de grandeur, un dessin ou un retour à l'écriture décimale)."
@@ -45,9 +50,9 @@ exemples:
   - enonce: "Compléter $\\frac{2}{3} = \\frac{\\dots}{15}$ et $\\frac{4}{7} = \\frac{\\dots}{14}$. Écrire $\\frac{17}{5}$ sous la forme d'un entier plus une fraction inférieure à 1."
     solution: "$\\frac{2}{3} = \\frac{10}{15}$ (on multiplie par 5) ; $\\frac{4}{7} = \\frac{8}{14}$ (on multiplie par 2). $17 = 3 \\times 5 + 2$, donc $\\frac{17}{5} = 3 + \\frac{2}{5}$."
     commentaire: null
-  - enonce: "Calculer $\\frac{3}{5} + \\frac{4}{5}$ ; $1 - \\frac{2}{3}$ ; $\\frac{4}{7} - \\frac{2}{21}$ ; $3 + \\frac{2}{5}$ ; $\\frac{2}{5} + \\frac{1}{4}$."
-    solution: "$\\frac{3}{5} + \\frac{4}{5} = \\frac{7}{5}$ ; $1 - \\frac{2}{3} = \\frac{3}{3} - \\frac{2}{3} = \\frac{1}{3}$ ; $\\frac{4}{7} - \\frac{2}{21} = \\frac{12}{21} - \\frac{2}{21} = \\frac{10}{21}$ ; $3 + \\frac{2}{5} = \\frac{15}{5} + \\frac{2}{5} = \\frac{17}{5}$ ; $\\frac{2}{5} + \\frac{1}{4} = \\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$."
-    commentaire: "Ces calculs sont détaillés dans la fiche sur l'addition et la soustraction des fractions."
+  - enonce: "Comparer $\\frac{2}{7}$ et $\\frac{5}{7}$ ; $\\frac{8}{12}$ et $\\frac{8}{21}$ ; $\\frac{3}{4}$ et $\\frac{7}{18}$ ; $\\frac{8}{3}$ et $\\frac{6}{7}$."
+    solution: "$\\frac{2}{7} < \\frac{5}{7}$ (même dénominateur, $2 < 5$). $\\frac{8}{12} > \\frac{8}{21}$ (même numérateur : des parts plus grandes quand on coupe en 12 qu'en 21). $\\frac{3}{4} > \\frac{7}{18}$ : $\\frac{3}{4}$ est supérieur à $\\frac{1}{2}$ et $\\frac{7}{18}$ est inférieur à $\\frac{9}{18} = \\frac{1}{2}$. $\\frac{8}{3} > \\frac{6}{7}$ : $\\frac{8}{3}$ est supérieur à 1 et $\\frac{6}{7}$ est inférieur à 1."
+    commentaire: "Chaque couple appelle un repère différent : même dénominateur, même numérateur, la moitié, l'entier 1."
   - enonce: "Calculer le tiers de 18, le quart de 12, puis 1 %, 10 % et 50 % de 240. Écrire 1,2 sous plusieurs formes."
     solution: "Le tiers de 18 : $18 \\div 3 = 6$. Le quart de 12 : $12 \\div 4 = 3$. 1 % de 240 : $240 \\div 100 = 2{,}4$ ; 10 % : $24$ ; 50 % : $120$. Et $1{,}2 = \\frac{12}{10} = \\frac{6}{5} = 1 + \\frac{1}{5} = 120\\,\\% = \\frac{120}{100}$."
     commentaire: "Prendre une fraction d'un nombre, c'est le diviser par le dénominateur (pour une fraction de numérateur 1)."
@@ -71,14 +76,14 @@ expliquer:
   - "Pour les droites graduées, faire compter les graduations : si l'unité est coupée en 4, le point à 3 graduations de 0 a pour abscisse $\\frac{3}{4}$ ; à 6 graduations, $\\frac{6}{4}$ ou $1 + \\frac{2}{4}$."
   - "Pour passer d'une écriture à l'autre, construire un tableau avec une colonne par forme (décimal, fraction, pourcentage) et faire remplir quelques nombres de référence (0,5 ; 0,25 ; 0,1)."
 questions:
-  - question: "Quelle est l'écriture décimale de $\\frac{3}{2}$ ?"
-    reponseAttendue: "1,5."
   - question: "Compléter $5 \\times \\dots = 2$. Quel est le nombre trouvé ?"
     reponseAttendue: "$\\frac{2}{5}$ : le quotient de 2 par 5 (c'est aussi 0,4)."
-  - question: "Écrire $\\frac{23}{4}$ sous la forme d'un entier plus une fraction inférieure à 1."
-    reponseAttendue: "$23 = 5 \\times 4 + 3$, donc $\\frac{23}{4} = 5 + \\frac{3}{4}$."
   - question: "Combien font $\\frac{5}{6} - \\frac{1}{3}$ ? Et le tiers de 24 ?"
     reponseAttendue: "$\\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6}$ (soit $\\frac{1}{2}$). Le tiers de 24 est 8."
+  - question: "Sur une droite graduée en quarts, un point est à 7 graduations de 0. Quelle est son abscisse ?"
+    reponseAttendue: "$\\frac{7}{4}$, soit $1 + \\frac{3}{4}$ (1,75)."
+  - question: "Quelle est la plus grande fraction : $\\frac{8}{12}$ ou $\\frac{8}{21}$ ? Et $\\frac{3}{4}$ ou $\\frac{7}{18}$ ?"
+    reponseAttendue: "$\\frac{8}{12}$ (même numérateur, dénominateur plus petit). $\\frac{3}{4}$ : il dépasse $\\frac{1}{2}$ alors que $\\frac{7}{18}$ est inférieur à $\\frac{1}{2}$."
   - question: "Quelle est la valeur de 10 % de 350 ? et de 50 % de 350 ?"
     reponseAttendue: "10 % de 350 : 35. 50 % de 350 : 175."
 vocabulaire:
