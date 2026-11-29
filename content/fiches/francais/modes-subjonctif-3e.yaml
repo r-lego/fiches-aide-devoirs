@@ -17,7 +17,7 @@ programme:
     - "Identifier le subjonctif présent, passé, imparfait et plus-que-parfait."
   horsProgramme: []
 comprendre: |
-  Le **mode** indique l'attitude de celui qui parle. L'**indicatif** présente un fait réel (« Il vient »). L'**impératif** donne un ordre ou un conseil (« Viens ! »). Le **conditionnel** exprime
+  Le **mode** indique l'attitude de celui qui parle. L'**indicatif** présente un fait réel (« Il vient »). L'**impératif** donne un ordre ou un conseil (« Viens ! »). Le **conditionnel** (temps de l'indicatif, souvent présenté comme un mode à l'école) exprime
   une hypothèse ou une politesse (« Il viendrait »). Le **subjonctif** exprime ce qui est souhaité, voulu, ordonné, douteux, ou ce qui est introduit par certaines conjonctions : « Je veux qu'il **vienne** »,
   « Je doute qu'il **vienne** », « Bien qu'il **pleuve**, nous sortons », « Pour qu'elle **réussisse** ». Il suit en général « que » ou une conjonction comme « bien que », « à condition que », « pour que », « de crainte que ».
   Le subjonctif a quatre temps. Le **présent** (que je chante, que tu finisses, que nous soyons) ; le **passé** (auxiliaire au subjonctif présent + participe passé : qu'il ait chanté, qu'elle soit venue) ;
@@ -27,7 +27,7 @@ methode:
   etapes:
     - "Repérer le verbe introducteur ou la conjonction qui appelle le subjonctif (vouloir que, douter que, bien que, pour que…)."
     - "Décider du temps : présent, ou passé si l'action est accomplie."
-    - "Former le subjonctif présent : base du verbe à « ils » au présent + terminaisons -e, -es, -e, -ions, -iez, -ent (sauf être et avoir)."
+    - "Former le subjonctif présent : base du verbe à « ils » au présent + terminaisons -e, -es, -e, -ions, -iez, -ent (sauf être, avoir et quelques verbes comme aller, faire, pouvoir, savoir, vouloir)."
     - "Former le subjonctif passé : auxiliaire au subjonctif présent + participe passé."
     - "Relire le sens : souhait, doute, ordre, concession, but…"
   redaction: "À l'oral : « « bien que » est suivi du subjonctif : bien qu'il pleuve. »"
@@ -52,7 +52,7 @@ erreursFrequentes:
   - erreur: "Employer l'indicatif après « que » de souhait ou de doute."
     cause: "À l'oral, l'indicatif et le subjonctif se confondent souvent pour les verbes du 1er groupe."
     commentAider: "Faire remplacer par un verbe du 3e groupe (« prendre », « faire ») pour entendre la différence (« qu'il prenne »)."
-  - erreur: "Écrire « que je soit » ou « qu'il ait » pour « que je sois »."
+  - erreur: "Écrire « que je soit » pour « que je sois », ou confondre « soit » et « ait »."
     cause: "Confusion des terminaisons d'être et d'avoir."
     commentAider: "Faire apprendre les deux séries par cœur."
 expliquer:
@@ -67,7 +67,7 @@ questions:
     reponseAttendue: "Parce que « bien que » est suivi du subjonctif."
 vocabulaire:
   - terme: "mode"
-    definition: "Façon dont le verbe présente l'action selon l'attitude de celui qui parle (indicatif, impératif, conditionnel, subjonctif…)."
+    definition: "Façon dont le verbe présente l'action selon l'attitude de celui qui parle (indicatif, impératif, subjonctif ; le conditionnel est souvent présenté comme un mode à l'école)."
   - terme: "subjonctif"
     definition: "Mode qui exprime le souhait, le doute, l'ordre, et qui s'emploie après certaines conjonctions."
 pourAllerPlusLoin: |
@@ -75,5 +75,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conditionnel précisé (temps de l'indicatif, souvent présenté comme mode) ; « sauf être et avoir » complété (aller, faire, pouvoir, savoir, vouloir) ; erreur fréquente « que je soit / qu'il ait » reformulée. Formes recalculées : justes."
+  majLe: 2026-11-29

@@ -1,0 +1,87 @@
+id: francais/demarche-ecriture-reviser-son-ecrit-4e
+titre: "Planifier son écrit et le réviser avec des outils"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.demarche-ecriture
+  - college-c4-2020.francais.4e.ecriture.reviser-son-ecrit
+prerequis:
+  - francais/evaluer-reecrire-son-ecrit-5e
+  - francais/ecrire-texte-argumentatif-5e
+voirAussi:
+  - francais/ecrit-invention-transfert-lectures-4e
+dureeLecture: 4
+enBref: >
+  Écrire se prépare et se retravaille. L'élève planifie son texte (listes de mots, plan, titres provisoires), cherche des
+  idées, puis, après un premier jet, relit à distance, corrige et améliore avec des outils et des critères de relecture
+  élaborés avec la classe.
+programme:
+  attendus:
+    - "Planifier la réalisation de son écrit et mettre en œuvre des stratégies pour trouver des idées ou des éléments du texte à produire (écrits pré-rédactionnels : listes de mots, plans, titres provisoires, citations)."
+    - "Mettre à distance son texte pour l'évaluer et le faire évoluer, en cours d'écriture, lors de la relecture et après coup."
+    - "Réviser son écrit et l'améliorer en recourant à des outils pertinents : critères de relecture élaborés collectivement, dictionnaire, outils numériques, etc."
+  horsProgramme:
+    - "Rédaction entièrement autonome sans aide : l'autonomie se construit progressivement."
+comprendre: |
+  Un bon texte est rarement écrit d'un seul coup. La **démarche d'écriture** se fait en étapes. Avant d'écrire : la **planification**.
+  On cherche des idées (liste de mots, carte mentale, notes sur un texte lu), on les range dans un **plan**, on trouve des **titres
+  provisoires** pour chaque partie. Ce sont des **écrits pré-rédactionnels** (avant la rédaction). Puis vient le **premier jet**, qu'on
+  écrit sans trop s'arrêter.
+  Ensuite, la **révision** : on prend du recul (« mettre à distance son texte »), on relit comme un lecteur et on améliore. On peut
+  réviser pendant l'écriture, à la relecture, et après coup. Les **outils** : une grille de **critères de relecture** faite en
+  classe (consigne respectée ? paragraphes ? accords ? ponctuation ?), le dictionnaire, les tables de conjugaison, un correcteur à utiliser avec esprit critique. On relit plusieurs fois,
+  chacune avec une question différente : le sens d'abord, puis l'orthographe.
+  Pour l'adulte : demander « Qu'est-ce que tu veux améliorer en premier ? » et ne pas corriger à la place de l'élève.
+methode:
+  etapes:
+    - "Lire la consigne et chercher des idées : liste de mots, carte mentale, notes."
+    - "Faire un plan avec des titres provisoires."
+    - "Écrire un premier jet sans se bloquer sur l'orthographe."
+    - "Relire avec la grille de critères : sens, organisation, vocabulaire, puis accords et ponctuation."
+    - "Réécrire les passages à améliorer, vérifier avec les outils, et recopier proprement."
+  redaction: "Grille type : « J'ai respecté la consigne ? J'ai un début, un développement, une fin ? J'ai varié mes mots ? J'ai vérifié les accords (sujet-verbe, groupe nominal) ? J'ai relu la ponctuation ? »"
+exemples:
+  - enonce: "Sujet : décrire un lieu qu'on aime. Quels écrits pré-rédactionnels faire ?"
+    solution: "Une liste de mots (odeurs, couleurs, bruits), un plan (arrivée, ce qu'on voit, ce qu'on ressent) et un titre provisoire par partie."
+    commentaire: "Ces écrits préparent le texte sans le rédiger."
+  - enonce: "Premier jet : « Il y avait un chat. Il était gentil. Il y avait un chien. Il était gentil. » Comment améliorer ?"
+    solution: "Varier le vocabulaire et enchaîner : « Un chat dormait près de la porte. Plus loin, un chien paisible regardait les passants. » On a supprimé les répétitions et ajouté des détails."
+    commentaire: "La révision porte aussi sur le style, pas seulement l'orthographe."
+  - enonce: "Une élève utilise une grille de relecture : elle remarque qu'elle n'a pas de conclusion. Que fait-elle ?"
+    solution: "Elle ajoute une phrase de conclusion qui reprend l'idée principale, puis relit les accords de cette phrase."
+    commentaire: "La grille permet de repérer ce qu'on ne voit pas en relisant au hasard."
+contreExemples:
+  - enonce: "« Quand j'ai écrit mon texte, j'ai fini : je n'ai pas besoin de le relire. »"
+    pourquoiFaux: "Un premier jet contient toujours des maladresses et des erreurs. La relecture et la réécriture font partie de l'écriture."
+erreursFrequentes:
+  - erreur: "Relire une seule fois, pour tout vérifier en même temps."
+    cause: "L'élève ne sait pas sur quoi se concentrer."
+    commentAider: "Faire relire plusieurs fois : le sens, puis les accords, puis la ponctuation, avec une question à chaque fois."
+  - erreur: "Corriger l'orthographe avant d'avoir un texte complet."
+    cause: "L'élève se bloque sur la forme."
+    commentAider: "Écrire d'abord le texte en entier, puis corriger."
+expliquer:
+  - "Comparer à une recette : on prépare les ingrédients (listes de mots), on suit un ordre (plan), on goûte et on rectifie (relecture)."
+  - "Faire relire à voix haute : ce qui sonne mal est souvent à revoir."
+  - "Échanger son texte avec un camarade et utiliser la grille de critères."
+questions:
+  - question: "Quelles idées as-tu notées avant d'écrire ? Dans quel ordre ?"
+    reponseAttendue: "Une liste ou un plan avec des titres provisoires."
+  - question: "Que dit ta grille de relecture ? Qu'est-ce qui n'est pas encore réussi ?"
+    reponseAttendue: "Un ou deux points précis à améliorer."
+  - question: "Quels outils as-tu utilisés pour corriger ?"
+    reponseAttendue: "Dictionnaire, grille de critères, table de conjugaison, correcteur utilisé avec précaution."
+  - question: "Qu'as-tu amélioré entre le premier jet et la version finale ?"
+    reponseAttendue: "Des changements concrets : répétition supprimée, phrase ajoutée, accords vérifiés."
+vocabulaire:
+  - terme: "premier jet"
+    definition: "Première version écrite d'un texte, avant les corrections."
+  - terme: "écrit pré-rédactionnel"
+    definition: "Écrit de préparation : liste de mots, plan, titres provisoires."
+  - terme: "révision"
+    definition: "Relecture pour améliorer et corriger son texte."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

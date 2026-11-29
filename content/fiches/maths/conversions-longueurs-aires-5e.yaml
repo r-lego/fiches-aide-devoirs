@@ -3,7 +3,7 @@ titre: "Problèmes avec conversions d'unités de longueur et d'aire"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.conversions-longueurs-aires
-prerequis: [maths/conversions-longueurs-6e, maths/aire-rectangle-6e]
+prerequis: [maths/longueurs-conversions-perimetre-6e, maths/aires-6e]
 voirAussi: [maths/unites-volume-capacite-5e, maths/aire-parallelogramme-5e]
 dureeLecture: 4
 enBref: >

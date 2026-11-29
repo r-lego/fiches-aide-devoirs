@@ -1,0 +1,100 @@
+id: francais/repondre-questions-comprehension-dnb-3e
+titre: "Répondre aux questions de compréhension et d'interprétation (méthode du brevet)"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.comprehension-ecrit-autonome
+  - college-c4-2020.francais.3e.lecture.justifier-interpretation
+  - college-c4-2020.francais.3e.lecture.adapter-lecture-objectif
+prerequis:
+  - francais/justifier-reponse-s-appuyer-texte-6e
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/langue-litteraire-procedes-stylistiques-3e
+  - francais/decrire-analyser-image-3e
+dureeLecture: 5
+enBref: >
+  Pour réussir les questions de compréhension et d'interprétation (en classe comme au brevet), il faut
+  lire la consigne avant le texte, repérer le verbe qui dit quoi faire (relever, justifier, expliquer…),
+  répondre par une phrase complète, citer le texte entre guillemets, puis expliquer la citation.
+programme:
+  attendus:
+    - "Recourir à des stratégies de lecture pour comprendre un texte, et vérifier sa compréhension de façon autonome."
+    - "Justifier une interprétation en s'appuyant précisément sur le texte."
+    - "Adapter sa lecture à l'objectif affiché (par exemple lire pour répondre à une question, pour comprendre l'ensemble ou pour trouver un détail)."
+    - "Par exemple : formuler des hypothèses sur la fin d'une nouvelle à chute puis, après le dévoilement, retrouver les indices qui l'expliquent ; annoter un texte (souligner, surligner, gloser) pour garder trace de sa compréhension."
+  horsProgramme: []
+comprendre: |
+  Une question de compréhension ou d'interprétation demande de **lire pour un but précis**. On ne lit donc pas
+  de la même façon pour retrouver un détail (relever), comprendre le sens d'ensemble, ou donner une
+  interprétation. Le **verbe de la consigne** guide la réponse : *relever* demande de copier un mot ou une
+  expression ; *justifier* demande de prouver avec une citation ; *expliquer* demande de dire avec ses mots ;
+  *interpréter* demande de dire ce que le texte laisse comprendre, avec ses preuves ; *comparer* demande de
+  chercher des points communs et des différences. Une bonne réponse a toujours la même construction : une
+  **phrase complète** qui répond (j'affirme), une **citation** courte entre guillemets (je cite), une
+  **explication** qui relie la citation à la réponse (j'explique). Pour comprendre en autonomie, on utilise des
+  stratégies : lire le titre, la source, le chapeau (le court texte d'introduction) ; repérer qui parle,
+  où, quand ; deviner un mot par le contexte ; annoter. Dans une nouvelle à chute, on émet des hypothèses,
+  puis on relit pour trouver les indices. Pour l'adulte qui aide : demander « où est-ce écrit ? » après chaque réponse.
+methode:
+  etapes:
+    - "Lire la consigne et entourer le verbe (relever, justifier, expliquer, interpréter, comparer) ; repérer le nombre de réponses attendues."
+    - "Lire le paratexte (titre, auteur, date, source, chapeau) puis le texte en l'annotant : personnages, lieu, temps, mots-clés."
+    - "Chercher dans le texte la partie qui répond à la question et la souligner."
+    - "Rédiger : une phrase complète qui répond, une citation courte entre guillemets, une explication."
+    - "Se relire : la réponse correspond-elle au verbe de la consigne ? La citation est-elle exacte ? L'orthographe est-elle soignée ?"
+  redaction: "Modèle : « Léa éprouve de l'inquiétude / de l'hésitation. Le texte le montre : « Elle n'osait pas l'ouvrir ». Cette expression indique qu'elle craint le contenu de la lettre. »"
+exemples:
+  - enonce: "Texte inventé pour l'exercice : « Léa regardait la pluie. Dans sa poche, la lettre était toujours là, froissée à force d'être relue. Elle n'osait pas l'ouvrir. » Question : quel sentiment éprouve Léa ? Justifiez votre réponse."
+    solution: "Léa éprouve de l'appréhension (de l'inquiétude). Elle « n'osait pas l'ouvrir » : elle hésite à lire la lettre. On le comprend aussi par « froissée à force d'être relue » : elle l'a prise et reprise sans oser l'ouvrir."
+    commentaire: "Le verbe est « justifier » : il faut au moins une citation exacte, suivie d'une explication."
+  - enonce: "Même texte. Question : « Relevez deux expressions qui montrent que Léa est préoccupée. »"
+    solution: "« Elle n'osait pas l'ouvrir » ; « froissée à force d'être relue »."
+    commentaire: "« Relever » demande seulement de copier les expressions, sans explication."
+  - enonce: "Dans une nouvelle à chute, un narrateur parle d'un étrange voisin qui sort chaque nuit avec une valise. À la fin, on apprend qu'il est musicien et que la valise contient un violon. Comment travailler sur les indices ?"
+    solution: "Avant la fin, noter les hypothèses (cambrioleur ? espion ?). Après la fin, relire et chercher les indices qui annonçaient la vérité : les heures de sortie, la forme de la valise, des notes entendues par la fenêtre."
+    commentaire: "Exemple inventé, mais la démarche (hypothèses, puis indices) est celle des attendus de 3e."
+contreExemples:
+  - enonce: "Réponse d'élève à la question « Quel sentiment éprouve Léa ? Justifiez. » : « Peur. »"
+    pourquoiFaux: "La réponse n'est pas une phrase, n'est pas justifiée et ne contient aucune citation, alors que le verbe « justifier » l'exige. Elle ne peut obtenir tous les points."
+  - enonce: "Réponse : « Léa a reçu une lettre qui lui annonce une mauvaise nouvelle. »"
+    pourquoiFaux: "Le texte ne dit pas le contenu de la lettre : c'est une invention. Une interprétation doit s'appuyer sur des indices précis du texte, pas sur ce que l'élève imagine."
+erreursFrequentes:
+  - erreur: "Recopier un long passage au lieu de choisir le mot ou la phrase qui répond."
+    cause: "L'élève ne sait pas quelle partie est utile ; il copie pour être sûr de ne rien oublier."
+    commentAider: "Lui faire souligner le mot-clé de la question, puis le mot-clé de la réponse dans le texte : la citation s'arrête là."
+  - erreur: "Citer sans expliquer (« Elle n'osait pas l'ouvrir. » et rien d'autre)."
+    cause: "L'élève croit que la citation parle d'elle-même."
+    commentAider: "Ajouter systématiquement « Cela montre que … » après la citation."
+  - erreur: "Ne pas tenir compte du verbe de la consigne (expliquer au lieu de relever, par exemple)."
+    cause: "Lecture trop rapide de la consigne."
+    commentAider: "Faire entourer le verbe en rouge et dire à voix haute ce qu'il demande."
+expliquer:
+  - "Comparer avec une enquête : le texte est la scène de crime, les citations sont les indices, l'explication est le raisonnement du détective. Sans indice, pas de preuve ; sans raisonnement, pas de conclusion."
+  - "Faire préparer un petit tableau à trois colonnes : « Je réponds », « Je cite », « J'explique », à remplir pour chaque question avant de rédiger."
+  - "Habituer l'élève à annoter un texte avec trois couleurs (personnages, lieux, sentiments) avant de lire les questions."
+questions:
+  - question: "Quel est le verbe de la consigne et que demande-t-il ?"
+    reponseAttendue: "Par exemple : « justifier » demande une citation et une explication ; « relever » demande de copier sans expliquer."
+  - question: "Où, dans le texte, trouves-tu la réponse ? Recopie le mot ou la phrase."
+    reponseAttendue: "Une citation courte, exacte, entre guillemets."
+  - question: "Que montre cette citation ? Explique avec tes mots."
+    reponseAttendue: "Une explication reliant la citation à la réponse (cela montre que…)."
+  - question: "Quelle hypothèse fais-tu sur la suite ? Quel indice te le fait penser ?"
+    reponseAttendue: "Une hypothèse plausible, appuyée sur un indice du texte."
+vocabulaire:
+  - terme: "paratexte"
+    definition: "Ce qui entoure le texte : titre, nom de l'auteur, date, source, chapeau, notes."
+  - terme: "citation"
+    definition: "Mot, expression ou phrase recopiés exactement dans le texte et mis entre guillemets."
+  - terme: "interpréter"
+    definition: "Dire ce que le texte laisse comprendre, en s'appuyant sur des indices."
+  - terme: "nouvelle à chute"
+    definition: "Récit court dont la fin surprenante éclaire autrement tout ce qui précède."
+pourAllerPlusLoin: |
+  Facultatif : pour les questions qui demandent un paragraphe (« Analysez… »), reprendre le schéma
+  « j'affirme, je cite, j'explique » plusieurs fois et relier les paragraphes par des mots de liaison.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

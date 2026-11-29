@@ -3,7 +3,7 @@ titre: "Calculer le volume d'un cube, d'un pavé droit, d'un prisme droit"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.volume-cube-pave-prisme
-prerequis: [maths/volume-pave-6e, maths/aire-rectangle-6e]
+prerequis: [maths/volumes-6e, maths/aires-6e]
 voirAussi: [maths/unites-volume-capacite-5e, maths/aire-triangle-5e, maths/aire-disque-volume-cylindre-5e]
 dureeLecture: 4
 enBref: >

@@ -3,8 +3,8 @@ titre: "Proportionnalité en géométrie : échelles, agrandissements et réduct
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.proportionnalite-geometrie
-prerequis: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e, maths/proportionnalite-tableau-graphique-5e]
-voirAussi: [maths/thales-3e, maths/homothetie-3e, maths/evolution-coefficient-multiplicateur-3e]
+prerequis: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e, maths/agrandissement-reduction-4e]
+voirAussi: [maths/thales-3e, maths/homothetie-3e, maths/evolution-coefficient-multiplicateur-3e, maths/proportionnalite-configurations-3e, maths/grandeurs-transformations-3e]
 dureeLecture: 4
 enBref: >
   Quand on agrandit ou réduit une figure, toutes les longueurs sont multipliées par un même nombre k

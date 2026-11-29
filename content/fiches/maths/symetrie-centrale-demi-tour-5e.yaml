@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.demi-tour-definition
   - college-c4-2026.maths.5e.espace-geometrie.demi-tour-proprietes
-prerequis: [maths/symetrie-axiale-6e, maths/milieu-segment-6e]
+prerequis: [maths/symetrie-axiale-6e, maths/distance-milieu-6e]
 voirAussi: [maths/symetrie-axiale-automatismes-5e, maths/parallelogramme-proprietes-5e]
 dureeLecture: 5
 enBref: >

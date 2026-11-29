@@ -3,7 +3,7 @@ titre: "Calculer des probabilités par dénombrement (une ou deux épreuves)"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.probabilites-denombrement
-prerequis: [maths/probabilite-vocabulaire-5e, maths/equiprobabilite-echelle-5e, maths/probabilite-calcul-6e]
+prerequis: [maths/probabilite-vocabulaire-5e, maths/equiprobabilite-echelle-5e, maths/probabilites-calcul-4e]
 voirAussi: [maths/frequence-probabilite-3e]
 dureeLecture: 5
 enBref: >

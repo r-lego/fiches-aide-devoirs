@@ -3,7 +3,7 @@ titre: "Simplifier une fraction pour la rendre irréductible"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.nombres-calculs.fractions-irreductibles
-prerequis: [maths/facteurs-premiers-3e, maths/egalite-fractions-4e, maths/fractions-comparaison-5e]
+prerequis: [maths/facteurs-premiers-3e, maths/egalite-fractions-4e, maths/fractions-simplifier-4e]
 voirAussi: [maths/rationnels-operations-3e, maths/divisibilite-problemes-3e]
 dureeLecture: 4
 enBref: >

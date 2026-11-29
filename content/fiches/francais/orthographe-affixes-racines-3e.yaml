@@ -20,7 +20,7 @@ comprendre: |
   Un **préfixe** se place avant le radical, un **suffixe** après. Leur orthographe est parfois influencée par le radical. Le préfixe **in-** devient **im-** devant b, m, p (impossible, immobile),
   **il-** devant l (illisible), **ir-** devant r (irréel). Le préfixe **ad-** se transforme souvent au contact de la consonne suivante : « apporter » (ad- + porter), « accourir » (ad- + courir).
   Des suffixes moins fréquents s'écrivent de façon régulière : **-erie** (boulangerie), **-eur / -euse** (chanteur), **-ation** (organisation). Parfois le radical change : « changer » devient « changement » (le g garde le e devant -ment).
-  Les **racines** latines et grecques les plus productives se retrouvent dans de nombreux mots : **graph-** (écrire : graphie, photographie), **dict-** (dire : dictée, prédire), **scrib- / script-** (écrire : écrire, description, manuscrit), **chrono-** (temps), **bio-** (vie), **phone** (voix).
+  Les **racines** latines et grecques les plus productives se retrouvent dans de nombreux mots : **graph-** (écrire : graphie, photographie), **dict-** (dire : dictée, prédire), **scrib- / script-** (écrire : écrire, description, manuscrit), **chrono-** (temps), **bio-** (vie), **phon(o)-** (voix : téléphone, phonétique).
   Retrouver la racine aide à écrire le mot : « télégraphe » et « télégramme » partagent « télé » (loin) et une racine d'écriture.
 methode:
   etapes:
@@ -56,7 +56,7 @@ questions:
   - question: "Que signifie la racine « graph- » ?"
     reponseAttendue: "Écrire (photographie, graphie)."
   - question: "Trouve deux mots de la famille de « dicter »."
-    reponseAttendue: "Par exemple : dictée, dictateur, prédire."
+    reponseAttendue: "Par exemple : dictée, dictateur, dictionnaire."
 vocabulaire:
   - terme: "préfixe"
     definition: "Élément placé avant le radical, qui modifie le sens du mot."
@@ -69,5 +69,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "« phone » corrigé en « phon(o)- » ; question : « prédire » remplacé par « dictionnaire » (famille de dicter)."
+  majLe: 2026-11-29

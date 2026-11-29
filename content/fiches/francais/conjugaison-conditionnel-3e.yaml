@@ -15,7 +15,7 @@ programme:
     - "Mémoriser le conditionnel passé et ses formes pour être, avoir et les verbes réguliers et irréguliers étudiés."
   horsProgramme: []
 comprendre: |
-  Le programme présente le **conditionnel** parmi les modes de conjugaison. Le **conditionnel présent** se forme avec la **base du futur** et les **terminaisons de l'imparfait** :
+  Le **conditionnel** est analysé comme un temps de l'indicatif (certaines présentations scolaires le rangent parmi les modes : on suit celle de l'enseignant). Le **conditionnel présent** se forme avec la **base du futur** et les **terminaisons de l'imparfait** :
   « je chanter**ais** », « tu finir**ais** », « il prendr**ait** », « nous viendr**ions** ». Le **conditionnel passé** se forme avec l'**auxiliaire être ou avoir au conditionnel présent** + le **participe passé** :
   « j'aurais chanté », « elle serait venue ».
   Il sert à exprimer une **hypothèse** (« Si j'avais le temps, je viendrais »), un **regret** ou un **reproche** (« Tu aurais pu me prévenir »), une demande **polie** (« Pourriez-vous m'aider ? »),
@@ -63,11 +63,14 @@ questions:
     reponseAttendue: "« si j'avais su » : après « si », pas de conditionnel."
 vocabulaire:
   - terme: "conditionnel"
-    definition: "Forme verbale (présent ou passé) qui exprime l'hypothèse, le souhait, le regret ou la politesse."
+    definition: "Temps de l'indicatif (présent ou passé) qui exprime l'hypothèse, le souhait, le regret ou la politesse."
 pourAllerPlusLoin: |
-  Certaines grammaires analysent le conditionnel comme un temps de l'indicatif ; en classe, on suit la présentation de l'enseignant.
+  La terminologie officielle range le conditionnel parmi les temps de l'indicatif, alors que l'usage scolaire en fait parfois un mode ; en classe, on suit la présentation de l'enseignant.
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Conditionnel aligné sur la terminologie officielle (temps de l'indicatif, présentation scolaire comme mode signalée) dans comprendre, vocabulaire et pourAllerPlusLoin. Formes recalculées : justes."
+  majLe: 2026-11-29

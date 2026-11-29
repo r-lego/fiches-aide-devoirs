@@ -17,7 +17,7 @@ programme:
   horsProgramme: []
 comprendre: |
   Pour qu'un texte soit compréhensible, il faut que les phrases soient reliées entre elles.
-  Les **éléments de reprise** désignent la même personne ou chose sans répéter le mot : « Marie » devient « elle », « la jeune fille », « l'héroïne ». Ils assurent la continuité.
+  Les **éléments de reprise** désignent la même personne ou chose sans répéter le mot : « Marie » devient « elle », « la jeune fille », « l'héroïne » ; on peut aussi reprendre par un nom plus général (« le chien » devient « l'animal »). Ils assurent la continuité.
   Les **connecteurs** relient les phrases ou les paragraphes et indiquent la relation : le temps (« ensuite », « enfin »), le lieu (« là-bas »), la cause (« parce que », « car »),
   la conséquence (« donc », « c'est pourquoi »), l'opposition (« mais », « pourtant »), l'addition (« de plus »).
   Enfin, l'**organisation** du texte se voit : paragraphes séparés par un retour à la ligne, titres, alinéas, majuscules, ponctuation.
@@ -35,7 +35,7 @@ exemples:
   - enonce: "Quelle relation marque chaque connecteur : « Il a plu ; pourtant nous sommes sortis, donc nous sommes rentrés trempés » ?"
     solution: "« pourtant » : opposition ; « donc » : conséquence."
   - enonce: "Ajouter un connecteur qui convient : « Léa est en retard, ___ elle a raté son bus. »"
-    solution: "« car » ou « parce qu'elle a raté son bus » (cause)."
+    solution: "« car » (cause)."
     commentaire: "On choisit le connecteur selon la relation voulue : cause ici."
 contreExemples:
   - enonce: "(Emploi faux) « Il a plu, donc nous sommes sortis sans parapluie, car nous sommes restés à la maison. »"
@@ -67,5 +67,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "exemples : solution « parce qu'elle a raté son bus » (incompatible avec la phrase à compléter) retirée ; comprendre : ajout de la reprise par un nom plus général (attendu du programme)."
+  majLe: 2026-11-29

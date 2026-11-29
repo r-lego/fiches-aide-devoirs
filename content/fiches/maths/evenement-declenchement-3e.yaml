@@ -3,7 +3,7 @@ titre: "Déclencher un script par un événement"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.algorithmique-programmation.evenement-declenchement
-prerequis: [maths/scripts-boucles-conditions-3e, maths/algorithme-programme-3e]
+prerequis: [maths/scripts-boucles-conditions-3e, maths/algorithme-programme-3e, maths/evenement-declenchement-4e]
 voirAussi: [maths/variable-informatique-3e, maths/blocs-personnalises-3e]
 dureeLecture: 4
 enBref: >

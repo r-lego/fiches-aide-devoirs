@@ -3,7 +3,7 @@ titre: "Parallélisme et angles : alternes-internes et correspondants"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.parallelisme-angles
-prerequis: [maths/automatismes-angles-5e, maths/droites-paralleles-6e]
+prerequis: [maths/automatismes-angles-5e]
 voirAussi: [maths/somme-angles-triangle-5e, maths/rediger-une-demonstration]
 dureeLecture: 5
 enBref: >

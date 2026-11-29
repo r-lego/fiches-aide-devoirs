@@ -92,5 +92,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples, contre-exemples et accords recalculés : justes ; aucune correction nécessaire."
+  majLe: 2026-11-29

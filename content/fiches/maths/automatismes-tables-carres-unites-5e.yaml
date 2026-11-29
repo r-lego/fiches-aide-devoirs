@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.puissances-automatismes
   - college-c4-2026.maths.5e.nombres-calcul.carres-0-12
-prerequis: [maths/operations-sens-6e]
+prerequis: []
 voirAussi: [maths/puissances-carre-cube-5e, maths/automatismes-calcul-entiers-decimaux-5e]
 dureeLecture: 4
 enBref: >

@@ -4,8 +4,8 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.fractions-addition
   - college-c4-2026.maths.5e.nombres-calcul.fractions-problemes-addition
-prerequis: [maths/fractions-egalite, maths/fractions-comparaison]
-voirAussi: [maths/multiples-diviseurs]
+prerequis: [maths/egalite-fractions-4e, maths/fractions-comparaison-5e, maths/fractions-operations-6e]
+voirAussi: [maths/multiples-diviseurs-5e]
 dureeLecture: 5
 enBref: >
   On ne peut additionner ou soustraire que des parts de même taille. Si les dénominateurs sont

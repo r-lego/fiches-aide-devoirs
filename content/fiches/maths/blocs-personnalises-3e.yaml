@@ -3,7 +3,7 @@ titre: "Décomposer un problème en sous-problèmes : les blocs personnalisés"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.algorithmique-programmation.sous-problemes-blocs
-prerequis: [maths/scripts-boucles-conditions-3e, maths/variable-informatique-3e]
+prerequis: [maths/scripts-boucles-conditions-3e, maths/variable-informatique-3e, maths/sous-problemes-blocs-4e]
 voirAussi: [maths/evenement-declenchement-3e]
 dureeLecture: 4
 enBref: >

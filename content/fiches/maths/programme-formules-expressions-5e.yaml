@@ -6,7 +6,7 @@ rattachements:
   - college-c4-2026.maths.5e.pensee-informatique.calculer-formules-programme
   - college-c4-2026.maths.5e.pensee-informatique.prevoir-expression
 prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/priorites-operatoires-5e]
-voirAussi: [maths/formules-5e, maths/boucle-inconditionnelle-5e]
+voirAussi: [maths/formule-dependance-5e, maths/boucle-inconditionnelle-5e]
 dureeLecture: 5
 enBref: >
   Dans un langage par blocs, une formule s'écrit en emboitant des blocs d'opérations, et une variable garde en

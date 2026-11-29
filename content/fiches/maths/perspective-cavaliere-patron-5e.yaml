@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.perspective-cavaliere-solides
   - college-c4-2026.maths.5e.espace-geometrie.patron-perspective
-prerequis: [maths/solides-usuels-6e, maths/patron-pave-6e]
+prerequis: [maths/solides-assemblages-cubes-6e]
 voirAussi: [maths/volume-cube-pave-prisme-5e, maths/aire-disque-volume-cylindre-5e]
 dureeLecture: 5
 enBref: >

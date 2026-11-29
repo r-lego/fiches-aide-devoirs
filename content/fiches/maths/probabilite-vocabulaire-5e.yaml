@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.donnees-probabilites.hasard-problemes-simples
   - college-c4-2026.maths.5e.donnees-probabilites.probabilite-vocabulaire
-prerequis: []
+prerequis: [maths/probabilite-calcul-6e]
 voirAussi: [maths/equiprobabilite-echelle-5e, maths/experience-aleatoire-repetee-5e]
 dureeLecture: 4
 enBref: >

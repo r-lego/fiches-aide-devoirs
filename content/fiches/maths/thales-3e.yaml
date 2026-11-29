@@ -3,7 +3,7 @@ titre: "Le théorème de Thalès et sa réciproque"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.espace-geometrie.thales
-prerequis: [maths/pythagore, maths/proportionnalite-reconnaitre-situations-5e, maths/proportionnalite-geometrie-3e]
+prerequis: [maths/pythagore, maths/proportionnalite-geometrie-3e, maths/thales-4e]
 voirAussi: [maths/triangles-semblables-3e, maths/rediger-une-demonstration]
 dureeLecture: 5
 enBref: >

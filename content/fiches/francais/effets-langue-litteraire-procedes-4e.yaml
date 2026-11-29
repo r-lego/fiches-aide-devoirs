@@ -1,0 +1,87 @@
+id: francais/effets-langue-litteraire-procedes-4e
+titre: "Les effets de la langue littéraire et les procédés stylistiques"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.effets-esthetiques-langue-litteraire
+  - college-c4-2020.francais.4e.lecture.procedes-stylistiques
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/niveaux-de-langue-4e
+dureeLecture: 5
+enBref: >
+  Les écrivains choisissent leurs mots et leurs images pour produire un effet. L'élève apprend à repérer quelques
+  procédés (comparaison, métaphore, figures d'opposition, niveaux de langue…) et à expliquer ce qu'ils apportent au sens du
+  texte : le choix d'écriture éclaire le sens de l'œuvre.
+programme:
+  attendus:
+    - "Percevoir certains effets esthétiques et significatifs de la langue littéraire, et les reconnaître et les apprécier d'un texte à l'autre."
+    - "Comprendre que le choix d'écriture éclaire le sens de l'œuvre."
+    - "Analyser ces effets avec des notions simples d'analyse littéraire et de procédés stylistiques (par exemple figures d'opposition, variations de niveaux de langue, images dans un poème)."
+  horsProgramme:
+    - "Nomenclature complète des figures de style : on retient quelques procédés courants et surtout leur effet."
+comprendre: |
+  Écrire, c'est choisir. Un auteur peut dire « il avait peur » ou comparer sa peur à « une main glacée dans le dos » :
+  la seconde formulation fait **sentir** la peur. Repérer un **procédé stylistique**, ce n'est pas seulement lui donner un nom : c'est
+  expliquer **l'effet produit** et le **lien avec le sens du texte**. Voici quelques procédés courants. La **comparaison** rapproche
+  deux choses avec un mot de comparaison (« comme », « tel »). La **métaphore** les rapproche sans mot de comparaison. Les **figures
+  d'opposition** (par exemple l'antithèse) mettent face à face des contraires et font sentir un déchirement, par exemple dans un passage de tragédie. La
+  **répétition** insiste. Les **niveaux de langue** (soutenu, courant, familier) caractérisent un personnage ou une époque : un langage
+  familier dans une nouvelle réaliste peut servir à montrer la vérité d'un milieu social.
+  Pour l'adulte : demander « Que ressent-on à la lecture ? Quels mots produisent cet effet ? ».
+methode:
+  etapes:
+    - "Lire le passage et dire ce qu'on ressent ou l'idée principale."
+    - "Chercher les mots ou groupes de mots qui produisent cet effet (images, contrastes, répétitions, niveau de langue)."
+    - "Nommer le procédé si on le connaît (comparaison, métaphore, opposition…)."
+    - "Expliquer l'effet : qu'est-ce que cela fait voir, sentir, comprendre ?"
+    - "Relier au sens du texte : pourquoi l'auteur a-t-il écrit ainsi ?"
+  redaction: "Modèle : « L'auteur utilise une comparaison : « … comme … ». Cette image fait comprendre que … et renforce l'idée que … »"
+exemples:
+  - enonce: "« Ses mains tremblaient comme des feuilles. » Quel est le procédé, et quel est son effet ?"
+    solution: "Une comparaison (mot « comme »). Elle fait voir la fragilité et la peur du personnage en le rapprochant d'une feuille agitée par le vent."
+    commentaire: "On nomme le procédé, puis on explique l'effet."
+  - enonce: "« Cette ville est une fourmilière. » Quel est le procédé ?"
+    solution: "Une métaphore : la ville est identifiée à une fourmilière sans mot de comparaison. L'image suggère la foule, l'agitation et l'anonymat."
+    commentaire: "Sans « comme », c'est une métaphore et non une comparaison."
+  - enonce: "Dans une réplique de tragédie, un personnage dit : « Je t'aime et je dois te quitter. » Quel effet produit l'opposition ?"
+    solution: "Une opposition entre l'amour et le devoir : elle exprime le déchirement du personnage, partagé entre deux sentiments contraires."
+    commentaire: "Phrase inventée pour illustrer ; dans une vraie tragédie, on s'appuie sur les figures d'opposition pour comprendre les sentiments."
+contreExemples:
+  - enonce: "« Il est rapide comme l'éclair » est une métaphore."
+    pourquoiFaux: "C'est une comparaison : le mot « comme » relie les deux termes. Une métaphore n'aurait pas de mot de comparaison (« c'est un éclair »)."
+erreursFrequentes:
+  - erreur: "Relever un procédé et s'arrêter au nom, sans expliquer."
+    cause: "L'élève pense que nommer suffit."
+    commentAider: "Ajouter la question : « Qu'est-ce que cela nous fait comprendre ou ressentir ? »"
+  - erreur: "Voir des procédés partout, sans lien avec le sens."
+    cause: "L'élève cherche une liste de figures à relever."
+    commentAider: "Partir de l'effet ressenti puis chercher les mots qui le produisent."
+expliquer:
+  - "Comparer l'auteur à un peintre : le même paysage peut être dessiné en noir et blanc ou en couleurs vives ; le choix change l'impression."
+  - "Faire réécrire une phrase simple de plusieurs façons (neutre, avec comparaison, avec répétition) et comparer l'effet."
+  - "Demander de remplacer un mot familier par un mot soutenu dans un dialogue, et de dire ce que le personnage devient."
+questions:
+  - question: "Quelle impression te laisse ce passage ?"
+    reponseAttendue: "Une impression ressentie (peur, tendresse, ironie), exprimée avec un mot précis."
+  - question: "Quel mot ou quelle image produit cette impression ?"
+    reponseAttendue: "Un mot ou une expression relevés, éventuellement nommés (comparaison, métaphore…)."
+  - question: "Pourquoi l'auteur a-t-il choisi ce mot ou cette image plutôt qu'un autre ?"
+    reponseAttendue: "Une explication reliée au sens : pour faire sentir, insister, opposer, caractériser un personnage."
+  - question: "Le niveau de langue de ce personnage est-il adapté ? Qu'apprend-on de lui ?"
+    reponseAttendue: "Un niveau repéré (familier, courant, soutenu) et ce qu'il révèle (milieu, caractère, époque)."
+vocabulaire:
+  - terme: "comparaison"
+    definition: "Rapprochement de deux éléments à l'aide d'un mot comme « comme » ou « tel »."
+  - terme: "métaphore"
+    definition: "Rapprochement de deux éléments sans mot de comparaison."
+  - terme: "antithèse"
+    definition: "Figure qui met en opposition deux idées contraires."
+  - terme: "procédé stylistique"
+    definition: "Moyen d'écriture choisi par l'auteur pour produire un effet."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

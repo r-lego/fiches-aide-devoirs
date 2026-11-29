@@ -1,0 +1,84 @@
+id: francais/ecrit-invention-transfert-lectures-4e
+titre: "Écrire un texte d'invention en réinvestissant ses lectures"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.ecrit-invention
+  - college-c4-2020.francais.4e.ecriture.transferer-lectures-dans-ecrit
+prerequis:
+  - francais/ecrire-texte-narratif-descriptif-5e
+  - francais/ecrire-textes-personnels-6e
+voirAussi:
+  - francais/demarche-ecriture-reviser-son-ecrit-4e
+dureeLecture: 5
+enBref: >
+  En réponse à une consigne, l'élève rédige un texte d'invention dans un genre littéraire du programme (scène de théâtre,
+  nouvelle, poème, récit…), cohérent et correct. Il s'appuie sur ses lectures : il réutilise le lexique et les tournures
+  de phrase découverts dans les textes lus et étudiés.
+programme:
+  attendus:
+    - "Rédiger, en réponse à une consigne d'écriture, un écrit d'invention s'inscrivant dans un genre littéraire du programme, en assurant sa cohérence et en respectant les principales normes de la langue écrite."
+    - "Transférer dans ses propres écrits le lexique et les tournures syntaxiques découverts lors de lectures (par exemple composer un texte à partir de contraintes empruntées aux textes lus)."
+    - "Connaître les principaux genres littéraires et leurs caractéristiques : par exemple ajouter une scène à une comédie lue en classe en respectant les caractéristiques de l'écriture théâtrale et la cohérence de l'intrigue."
+  horsProgramme:
+    - "Imposer un genre ou un sujet précis : cela dépend de la consigne donnée par l'enseignant."
+comprendre: |
+  Un **écrit d'invention** est un texte que l'élève imagine, en suivant une **consigne** : « Ajoutez une scène à la comédie lue »,
+  « Écrivez la suite de la nouvelle », « Racontez l'histoire du point de vue d'un autre personnage ». Pour réussir, il faut d'abord **bien lire la
+  consigne** (genre, personnages, longueur, contraintes). Ensuite, on respecte les **caractéristiques du genre** : au théâtre, des répliques
+  précédées du nom du personnage et des didascalies ; dans une nouvelle, un récit bref avec une chute ; dans un poème, des images et un rythme.
+  Il faut aussi la **cohérence** : le texte reste fidèle à l'histoire, aux personnages et au temps du récit, sans contradiction.
+  Le **transfert des lectures** consiste à réutiliser ce qu'on a lu : des mots (le lexique d'une époque, d'un milieu), des tournures
+  (une phrase longue, une énumération, une structure répétée). On s'inspire sans recopier. Pour l'adulte : relire ensemble un passage
+  modèle et repérer deux ou trois expressions ou constructions que l'élève pourra réutiliser.
+methode:
+  etapes:
+    - "Lire la consigne : genre, sujet, personnages, longueur, contraintes à respecter."
+    - "Relire un texte modèle et noter des mots et des tournures à réemployer."
+    - "Faire un plan ou une liste d'idées : début, événement, fin."
+    - "Rédiger en respectant les caractéristiques du genre et la cohérence."
+    - "Relire : consigne respectée ? Mots et tournures empruntés ? Orthographe ?"
+  redaction: "Pour une scène de théâtre : nom du personnage suivi d'un deux-points, réplique, didascalies entre parenthèses ou en italique ; pour un récit : un temps du passé cohérent, des paragraphes."
+exemples:
+  - enonce: "Consigne : « Ajoutez une scène à la comédie lue en classe, où deux personnages se disputent. » Comment commencer ?"
+    solution: "Rappeler les personnages et le lieu, puis écrire des répliques : « LE MAÎTRE. — (furieux) Où est mon bâton ? » ; « LE VALET. — Je… je ne sais pas, maître. » Les didascalies indiquent le ton et le geste."
+    commentaire: "On respecte la forme du théâtre et l'intrigue de la pièce lue."
+  - enonce: "Une nouvelle commence par : « La nuit tombait sur la ville quand le téléphone sonna. » Proposer une suite avec une chute."
+    solution: "Une suite brève : « C'était lui. Il se tut. Au bout du fil, une voix, sa propre voix, lui dit de ne pas ouvrir la porte. » La chute surprend le lecteur."
+    commentaire: "Récit court, une seule situation, une fin qui surprend."
+  - enonce: "Texte avec contrainte syntaxique empruntée à un texte lu : une phrase qui commence quatre fois de la même façon."
+    solution: "« Je me souviens de la cour d'école, je me souviens des cris, je me souviens du vent, je me souviens de mon premier ami. » La répétition est un procédé repris d'un texte lu."
+    commentaire: "On s'inspire de la construction, pas du contenu."
+contreExemples:
+  - enonce: "Une élève demande d'ajouter une scène de théâtre et écrit un récit au passé sans noms de personnages ni répliques."
+    pourquoiFaux: "La consigne demande une scène de théâtre : le genre n'est pas respecté. Il faut des répliques avec le nom des personnages et des didascalies."
+erreursFrequentes:
+  - erreur: "Écrire une histoire qui contredit celle du texte lu (un personnage mort qui réapparaît, un lieu qui change)."
+    cause: "L'élève invente sans relire l'œuvre."
+    commentAider: "Faire une liste des faits à respecter (personnages, lieu, époque, sentiments) avant d'écrire."
+  - erreur: "Recopier des phrases du texte modèle."
+    cause: "L'élève confond s'inspirer et copier."
+    commentAider: "Garder la construction et changer les mots et le sujet."
+expliquer:
+  - "Comparer avec la musique : on reprend le rythme d'un morceau pour composer le sien."
+  - "Faire souligner dans un texte lu cinq mots ou tournures à réemployer et demander de les utiliser dans une phrase nouvelle."
+  - "Faire jouer à voix haute la scène écrite : les maladresses s'entendent."
+questions:
+  - question: "Que demande exactement la consigne (genre, sujet, longueur) ?"
+    reponseAttendue: "Une reformulation avec le genre, les personnages et les contraintes."
+  - question: "Quelles caractéristiques du genre dois-tu respecter ?"
+    reponseAttendue: "Par exemple répliques et didascalies pour le théâtre, chute pour la nouvelle."
+  - question: "Quels mots ou quelles tournures du texte lu peux-tu réemployer ?"
+    reponseAttendue: "Deux ou trois mots ou constructions repérés, réutilisés dans un contexte nouveau."
+  - question: "Ton histoire reste-t-elle cohérente avec ce qui précède ?"
+    reponseAttendue: "Une vérification des personnages, du lieu, du temps."
+vocabulaire:
+  - terme: "écrit d'invention"
+    definition: "Texte imaginé par l'élève en réponse à une consigne."
+  - terme: "cohérence"
+    definition: "Absence de contradiction : le texte tient ensemble du début à la fin."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.nombres-calculs.fractions-simplifier
 prerequis: [maths/egalite-fractions-4e, maths/decomposition-facteurs-premiers-4e]
-voirAussi: [maths/rationnels-operations-4e]
+voirAussi: [maths/rationnels-operations-4e, maths/fractions-irreductibles-3e]
 dureeLecture: 4
 enBref: >
   Simplifier une fraction, c'est diviser son numérateur et son dénominateur par un même diviseur commun. Elle est irréductible quand

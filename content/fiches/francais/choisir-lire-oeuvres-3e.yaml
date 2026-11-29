@@ -1,0 +1,96 @@
+id: francais/choisir-lire-oeuvres-3e
+titre: "Choisir ses lectures, lire des œuvres complètes et en rendre compte"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.choisir-un-livre
+  - college-c4-2020.francais.3e.lecture.lire-oeuvre-complete
+  - college-c4-2020.francais.3e.lecture.lectures-minimales-par-niveau
+prerequis:
+  - francais/lire-une-oeuvre-6e
+  - francais/apprehender-une-oeuvre-5e
+voirAussi:
+  - francais/exprimer-avis-oeuvre-oral-ecrit-3e
+  - francais/compte-rendu-oral-expose-3e
+dureeLecture: 5
+enBref: >
+  En 3e, l'élève choisit des livres adaptés à son niveau, à ses goûts et à ses besoins, et lit des œuvres
+  entières : au moins trois en lecture intégrale étudiées en classe, au moins trois en lecture cursive et
+  trois groupements de textes. Il sait ensuite rendre compte de sa lecture, à l'oral ou dans un journal de bord.
+programme:
+  attendus:
+    - "Savoir choisir un livre adapté à son niveau de lecture, à ses goûts et à ses besoins."
+    - "Lire une œuvre complète et rendre compte oralement de sa lecture."
+    - "Lire et comprendre au moins trois œuvres complètes du patrimoine étudiées en classe (lecture intégrale), au moins trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et au moins trois groupements de textes."
+    - "Par exemple : s'engager dans la lecture de plusieurs œuvres, échanger avec ses pairs et avec des professionnels du livre, tenir un journal de bord de ses lectures."
+  horsProgramme:
+    - "Imposer une liste d'œuvres : le choix des titres revient à l'enseignant (lecture intégrale) et à l'élève ou à la classe (lecture cursive) selon les projets de la classe."
+comprendre: |
+  Au collège, on lit de deux façons. La **lecture intégrale** est celle d'une œuvre entière, étudiée avec le
+  professeur ; la **lecture cursive** est une lecture plus libre d'une œuvre entière (notamment de littérature
+  de jeunesse), faite en grande partie seul, sans étude détaillée. Un **groupement de textes** réunit plusieurs
+  extraits autour d'un thème ou d'un genre. Choisir un livre, c'est faire coïncider trois choses : son
+  **niveau de lecture** (ni trop facile, ni décourageant), ses **goûts** (aventure, enquête, poésie, bandes
+  dessinées…) et ses **besoins** (découvrir un auteur, préparer une présentation, se détendre, comprendre un
+  sujet). On peut lire la quatrième de couverture, quelques lignes au hasard, demander conseil à un
+  bibliothécaire ou à un camarade. Pour **rendre compte** d'une lecture, on peut présenter à l'oral des
+  informations sur l'auteur, un résumé, un extrait lu et justifié, un avis appuyé sur le texte, un lien avec une autre
+  œuvre, ou tenir un **journal de bord** où l'on note régulièrement ses lectures et ses réactions. Pour l'adulte
+  qui aide : fréquenter ensemble la médiathèque et demander à l'élève de parler du livre à table.
+methode:
+  etapes:
+    - "Choisir : lire la quatrième de couverture et une page ouverte au hasard ; si trop de mots ou de phrases bloquent la lecture, choisir un livre plus accessible."
+    - "Se fixer un rythme de lecture régulier (quelques pages par jour) et noter la date et l'avancement."
+    - "Pendant la lecture, noter dans un carnet : les personnages, un passage marquant, une question, un avis."
+    - "Préparer le compte rendu : auteur, résumé sans la fin, un extrait choisi et justifié, avis argumenté, lien avec une autre œuvre."
+    - "Présenter à l'oral ou écrire dans le journal de bord en utilisant ses notes."
+  redaction: "Plan de présentation orale : « Voici l'auteur et le titre. L'histoire raconte … (sans dévoiler la fin). J'ai choisi de lire ce passage parce que … Mon avis : … car … Ce livre me fait penser à … »"
+exemples:
+  - enonce: "Un élève aime les histoires d'aventure mais lit lentement. Comment choisir un livre pour sa lecture cursive ?"
+    solution: "Il feuillette deux ou trois romans d'aventure de littérature de jeunesse, lit la quatrième de couverture et une page au milieu, puis garde celui qu'il comprend sans effort excessif et qui lui donne envie de continuer."
+    commentaire: "Les trois critères (niveau, goûts, besoins) sont réunis."
+  - enonce: "Construire un compte rendu oral d'un livre lu en cursive."
+    solution: "1) informations sur l'auteur ; 2) résumé de l'œuvre ; 3) lecture d'un extrait choisi, avec une raison ; 4) avis appuyé sur le texte ; 5) lien avec une autre œuvre (film, tableau, autre livre)."
+    commentaire: "Ces cinq éléments sont ceux donnés comme exemple de réussite dans les attendus de 3e."
+  - enonce: "Écrire une entrée de journal de bord de lecture."
+    solution: "« 12 novembre. J'ai lu les chapitres 4 à 6. Le héros ment à son ami et je trouve cela injuste, car … Je me demande s'il va avouer. Page 72 : « … » (citation courte). »"
+    commentaire: "Le journal est régulier, personnel, appuyé sur le texte."
+contreExemples:
+  - enonce: "« Un livre « adapté à mon niveau » est forcément un livre très court ou très facile. »"
+    pourquoiFaux: "L'adaptation tient compte du niveau, mais aussi des goûts et des besoins : un livre peut être long et accessible, ou court et difficile. L'idée est de trouver un livre que l'on peut lire sans se décourager et qui fait progresser."
+  - enonce: "« Rendre compte d'un livre, c'est le raconter en entier, y compris la fin. »"
+    pourquoiFaux: "Le compte rendu choisit l'essentiel : résumé sans la fin, extrait, avis argumenté. Raconter toute l'histoire ne montre pas qu'on a compris ni réfléchi."
+erreursFrequentes:
+  - erreur: "Abandonner un livre trop difficile sans en chercher un autre, ou ne lire que des livres très faciles."
+    cause: "L'élève n'a pas appris à tester un livre avant de le choisir, ou n'ose pas demander conseil."
+    commentAider: "Faire le test de la page ouverte au hasard, et proposer à l'élève trois titres à comparer au CDI ou à la médiathèque."
+  - erreur: "Lire l'œuvre au dernier moment sans carnet ni notes."
+    cause: "La lecture cursive n'est pas évaluée à chaque chapitre ; l'élève la repousse."
+    commentAider: "Fixer un petit rythme et une ligne par jour dans un carnet : date, pages lues, impression."
+expliquer:
+  - "Comparer avec le choix d'une série ou d'un film : on regarde un résumé, on essaie les premières minutes, on demande conseil. C'est la même chose pour un livre."
+  - "Proposer à l'élève de parler à quelqu'un de son livre en trois phrases (qui, quoi, ce que j'en pense) : c'est un bon entraînement avant le compte rendu."
+  - "Un journal de bord de lecture peut être un simple cahier : une date, une ligne sur ce qui s'est passé, une ligne sur ce qu'il en pense."
+questions:
+  - question: "Pourquoi as-tu choisi ce livre ? Correspond-il à ton niveau, à tes goûts, à un besoin ?"
+    reponseAttendue: "Une réponse qui s'appuie sur au moins un des trois critères."
+  - question: "Quelle est la différence entre lecture intégrale et lecture cursive ?"
+    reponseAttendue: "Intégrale : œuvre entière étudiée en classe avec le professeur ; cursive : œuvre entière lue plus librement, en grande partie seul."
+  - question: "Comment présenterais-tu ce livre à la classe, en cinq éléments ?"
+    reponseAttendue: "Auteur, résumé sans la fin, extrait choisi et justifié, avis argumenté, lien avec une autre œuvre."
+  - question: "Qu'as-tu noté dans ton journal de bord cette semaine ?"
+    reponseAttendue: "Pages lues, un événement, une réaction personnelle ou une question."
+vocabulaire:
+  - terme: "lecture intégrale"
+    definition: "Lecture d'une œuvre entière, étudiée en classe avec le professeur."
+  - terme: "lecture cursive"
+    definition: "Lecture d'une œuvre entière plus libre, en grande partie en autonomie."
+  - terme: "groupement de textes"
+    definition: "Ensemble d'extraits réunis autour d'un thème, d'un genre ou d'une question."
+  - terme: "journal de bord"
+    definition: "Cahier où l'élève note régulièrement ses lectures et ses réactions."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

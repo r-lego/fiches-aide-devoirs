@@ -3,7 +3,7 @@ titre: "Automatismes : fractions et nombres rationnels"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.nombres-rationnels-automatismes
-prerequis: [maths/fractions-egalite-6e]
+prerequis: [maths/fractions-comparer-6e]
 voirAussi: [maths/fractions-addition-soustraction, maths/fractions-comparaison-5e]
 dureeLecture: 5
 enBref: >

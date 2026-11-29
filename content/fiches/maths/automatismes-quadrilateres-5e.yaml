@@ -3,7 +3,7 @@ titre: "Automatismes : reconnaître et justifier des quadrilatères dans une fig
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.parallelogrammes-automatismes
-prerequis: [maths/quadrilateres-6e]
+prerequis: []
 voirAussi: [maths/parallelogramme-proprietes-5e, maths/parallelogrammes-particuliers-5e]
 dureeLecture: 4
 enBref: >

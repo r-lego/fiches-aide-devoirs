@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.nombres-calculs.decomposition-facteurs-premiers
 prerequis: [maths/nombres-premiers-4e, maths/multiples-diviseurs-5e, maths/puissances-nombre-4e]
-voirAussi: [maths/fractions-irreductibles-3e, maths/divisibilite-problemes-3e]
+voirAussi: [maths/fractions-irreductibles-3e, maths/divisibilite-problemes-3e, maths/decomposition-facteurs-premiers-4e]
 dureeLecture: 4
 enBref: >
   Un nombre premier a exactement deux diviseurs : 1 et lui-même. Tout entier supérieur ou égal à 2 s'écrit comme un produit

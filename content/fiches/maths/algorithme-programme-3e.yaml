@@ -3,7 +3,7 @@ titre: "Algorithme et programme : l'algorithmique débranchée"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.algorithmique-programmation.algorithme-programme
-prerequis: [maths/sequences-instructions-6e, maths/programme-sequence-entrees-sorties-5e]
+prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/algorithme-programme-4e]
 voirAussi: [maths/scripts-boucles-conditions-3e]
 dureeLecture: 4
 enBref: >

@@ -52,7 +52,7 @@ contreExemples:
   - enonce: "(Affirmation fausse) « Dans « Je lui parle », « lui » est un pronom adverbial. »"
     pourquoiFaux: "« lui » est un pronom personnel. Seuls « en » et « y » sont des pronoms adverbiaux."
 erreursFrequentes:
-  - erreur: "Confondre déterminant indéfini et pronom indéfini (« chaque », « plusieurs », « certains »)."
+  - erreur: "Confondre déterminant indéfini et pronom indéfini (« tout », « plusieurs », « certains » ; « chaque », lui, n'est que déterminant, son pronom est « chacun »)."
     cause: "Les mêmes mots peuvent être l'un ou l'autre, et l'élève retient la forme sans regarder la place."
     commentAider: "Faire poser la question : « Y a-t-il un nom juste après ? » Si oui, déterminant ; sinon, pronom."
   - erreur: "Prendre « en » dans « en voiture » ou « en été » pour un pronom adverbial."
@@ -83,5 +83,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "erreursFrequentes : « chaque » cité comme pouvant être pronom (faux : seul déterminant, pronom = chacun) ; remplacé par « tout » et précision ajoutée."
+  majLe: 2026-11-29

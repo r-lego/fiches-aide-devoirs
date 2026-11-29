@@ -3,7 +3,7 @@ titre: "Automatismes : triangles codés, troisième angle, médiatrice et cercle
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.triangles-automatismes
-prerequis: [maths/triangles-particuliers-6e, maths/angles-6e]
+prerequis: [maths/triangles-angles-6e, maths/angles-6e]
 voirAussi: [maths/somme-angles-triangle-5e, maths/mediatrices-cercle-circonscrit-5e]
 dureeLecture: 4
 enBref: >

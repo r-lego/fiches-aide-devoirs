@@ -3,7 +3,7 @@ titre: "La variable informatique dans un programme"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.algorithmique-programmation.variable-informatique
-prerequis: [maths/scripts-boucles-conditions-3e, maths/programme-sequence-entrees-sorties-5e, maths/fonction-vocabulaire-notations-3e]
+prerequis: [maths/scripts-boucles-conditions-3e, maths/fonction-vocabulaire-notations-3e, maths/variable-informatique-4e]
 voirAussi: [maths/blocs-personnalises-3e]
 dureeLecture: 4
 enBref: >

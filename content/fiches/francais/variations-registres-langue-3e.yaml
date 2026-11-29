@@ -19,7 +19,7 @@ programme:
 comprendre: |
   On ne parle pas de la même façon à un ami, à un enseignant, ou dans un discours : c'est ce qu'on appelle les **niveaux de langue** (ou registres de langue).
   Le **familier** (« bagnole », « Je suis crevé ») est celui de la conversation entre proches. Le **courant** (« voiture », « Je suis fatigué ») convient à la plupart des
-  situations. Le **soutenu** (« automobile », « Je suis épuisé ») est précis et recherché : on le choisit dans un exposé, une lecture ou un écrit formel.
+  situations. Le **soutenu** (« automobile », « Je suis exténué ») est précis et recherché : on le choisit dans un exposé, une lecture ou un écrit formel.
   Le niveau se reconnaît au **lexique** et à la **syntaxe** (« Qu'as-tu dit ? » plutôt que « T'as dit quoi ? »).
   À l'oral scolaire, on évite le familier et on peut enrichir son propos avec quelques mots soutenus choisis à bon escient (« demeure » pour « maison », « s'exprimer » pour « causer »).
   La langue **varie** aussi : dans le temps (le sens des mots évolue : « souris » désigne un animal, puis un objet d'ordinateur), selon le lieu, le contexte, ou le moyen
@@ -53,7 +53,7 @@ erreursFrequentes:
     commentAider: "Montrer que le familier est correct entre amis et inadapté à l'oral scolaire : tout dépend de la situation."
 expliquer:
   - "Comparer des vêtements et des registres : on ne s'habille pas pareil pour un anniversaire entre amis et pour une cérémonie ; de même, on ne choisit pas les mêmes mots. Ce n'est pas bon ou mauvais, c'est adapté ou non."
-  - "Faire faire des « échelles » : à partir d'un mot courant (manger), chercher un mot familier (bouffer) et un mot soutenu (se nourrir, déguster)."
+  - "Faire faire des « échelles » : à partir d'un mot courant (manger), chercher un mot familier (bouffer) et un mot soutenu (se nourrir, se restaurer)."
 questions:
   - question: "Donne un mot courant et un mot soutenu pour « maison »."
     reponseAttendue: "Par exemple : « maison » (courant), « demeure » ou « résidence » (soutenu)."
@@ -73,5 +73,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « épuisé » (registre courant) remplacé par « exténué » pour l'exemple soutenu ; expliquer : « déguster » (pas un synonyme de registre) remplacé par « se restaurer »."
+  majLe: 2026-11-29

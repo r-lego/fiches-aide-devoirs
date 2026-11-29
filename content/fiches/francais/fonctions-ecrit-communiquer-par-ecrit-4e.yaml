@@ -1,0 +1,85 @@
+id: francais/fonctions-ecrit-communiquer-par-ecrit-4e
+titre: "Les fonctions de l'écrit : son rôle dans l'histoire et communiquer par écrit"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.role-historique-social-ecriture
+  - college-c4-2020.francais.4e.ecriture.communiquer-par-ecrit
+prerequis:
+  - francais/ecrire-textes-personnels-6e
+  - francais/ecrire-texte-narratif-descriptif-5e
+voirAussi:
+  - francais/ecrits-de-travail-prise-de-notes-4e
+dureeLecture: 5
+enBref: >
+  L'écrit sert à garder la mémoire, à organiser la société, à communiquer et à exprimer ce qu'on pense. L'élève observe les
+  écrits de différentes périodes historiques, puis apprend à écrire sur différents supports (papier, numérique) en
+  tenant compte du destinataire : lettre ou courriel administratif, texte explicatif, avis argumenté.
+programme:
+  attendus:
+    - "Observer les formes et les fonctions des écrits de différentes périodes historiques et comprendre les enjeux sociaux et psychologiques de l'écriture."
+    - "Organiser l'information dans des formes d'écrits variées, choisies en fonction de leurs usages, en suivant les consignes du professeur."
+    - "Communiquer par écrit, sur support papier ou numérique, un sentiment, un point de vue, un jugement argumenté en tenant compte du destinataire et en respectant les principales normes de la langue écrite ; rédiger un texte de 2 000 à 3 000 signes environ selon les écrits demandés."
+  horsProgramme:
+    - "Histoire détaillée de l'écriture ou de l'imprimerie : on observe des exemples d'écrits."
+comprendre: |
+  Depuis toujours, on écrit pour **garder une trace** (registres, chroniques), pour **commander ou organiser** (lois, règlements, contrats),
+  pour **communiquer** à distance (lettres) et pour **exprimer** ses pensées (journal intime, poèmes). Observer des écrits
+  de différentes époques montre que leur forme dépend de leur fonction. Exemple : en 1539, l'édit de Villers-Cotterêts impose le
+  français dans les actes officiels du royaume ; l'écrit sert alors à organiser l'administration. L'écriture a aussi une **dimension
+  personnelle** : écrire aide à mettre ses idées et ses sentiments en ordre.
+  Quand l'élève écrit à son tour, il choisit la **forme** selon le **destinataire** et le **but** : une lettre ou un courriel
+  administratif (pour demander un rendez-vous ou organiser une sortie : formule d'appel, objet, demande claire, formule de politesse), un texte
+  explicatif (expliquer un phénomène observé en sciences), un avis argumenté. Il respecte les **normes** (orthographe, ponctuation, paragraphes), sur
+  papier comme à l'écran. Longueur attendue : environ 2 000 à 3 000 signes selon l'écrit.
+methode:
+  etapes:
+    - "Se demander : pour qui j'écris, et pourquoi (informer, demander, expliquer, convaincre, exprimer) ?"
+    - "Choisir la forme adaptée (lettre, courriel, texte explicatif, avis) et son niveau de langue."
+    - "Organiser les informations : plan, paragraphes, formules d'ouverture et de clôture."
+    - "Rédiger en soignant l'orthographe et la ponctuation, et un vocabulaire adapté."
+    - "Relire en pensant au destinataire : est-ce clair ? Poli ? Complet ?"
+  redaction: "Modèle de courriel : objet précis ; « Madame, Monsieur, » ; je me présente et je demande … (dates, raison) ; « Je vous remercie par avance. Cordialement, » + nom."
+exemples:
+  - enonce: "Écrire un courriel pour demander un rendez-vous à la conseillère d'orientation."
+    solution: "Objet : « Demande de rendez-vous » ; « Madame, » ; « Élève de 4e …, je souhaite vous rencontrer pour parler de mon orientation. Je suis disponible le mardi ou le jeudi après-midi. » ; « Je vous remercie. Cordialement, » + prénom, nom, classe."
+    commentaire: "Un destinataire adulte : politesse et demande claire."
+  - enonce: "Rédiger un texte explicatif pour faire comprendre un phénomène vu en sciences (par exemple, pourquoi un glaçon fond)."
+    solution: "Annoncer le phénomène, décrire ce qu'on observe, donner la cause (la chaleur de l'air et de l'eau fait fondre la glace), conclure. Environ 2 000 signes."
+    commentaire: "But : expliquer, avec un vocabulaire précis."
+  - enonce: "Quel est le rôle d'un registre de classe, d'une lettre à un ami, d'un journal intime ?"
+    solution: "Le registre garde une trace et organise (présences) ; la lettre communique à distance ; le journal intime permet d'exprimer ses pensées et d'y voir plus clair."
+    commentaire: "Trois écrits, trois fonctions."
+contreExemples:
+  - enonce: "« Je peux écrire un courriel à un professeur comme un message à un copain : « Salut, tu peux me dire quand on se voit ? ». »"
+    pourquoiFaux: "Le niveau de langue doit s'adapter au destinataire : à un adulte, on emploie un registre soutenu ou courant poli, avec une formule d'appel et de politesse."
+erreursFrequentes:
+  - erreur: "Oublier le destinataire et écrire sans objet ni formule de politesse."
+    cause: "L'élève écrit comme à l'oral."
+    commentAider: "Fournir un modèle de courriel avec les rubriques (objet, appel, demande, politesse, signature)."
+  - erreur: "Texte trop court ou mal organisé."
+    cause: "Pas de plan ni de paragraphes."
+    commentAider: "Faire d'abord une liste d'idées, ordonnée, puis écrire un paragraphe par idée."
+expliquer:
+  - "Faire collecter des écrits à la maison (ticket, carte postale, règlement, recette) et dire à quoi ils servent."
+  - "Écrire le même message à un ami, puis au directeur : repérer les différences."
+  - "Faire relire à voix haute en se mettant à la place du destinataire."
+questions:
+  - question: "À quoi sert cet écrit (garder une trace, organiser, communiquer, exprimer) ?"
+    reponseAttendue: "Une fonction identifiée avec une justification."
+  - question: "Pour qui écris-tu, et comment cela change-t-il ta façon d'écrire ?"
+    reponseAttendue: "Un destinataire précis, avec un niveau de langue et des formules adaptés."
+  - question: "Ton écrit a-t-il tous les éléments (objet, appel, demande, politesse) ?"
+    reponseAttendue: "Une vérification point par point."
+  - question: "As-tu relu pour l'orthographe et la ponctuation ?"
+    reponseAttendue: "Oui, avec une relecture ciblée sur les accords et la ponctuation."
+vocabulaire:
+  - terme: "destinataire"
+    definition: "Personne à qui l'on s'adresse dans un écrit."
+  - terme: "formule de politesse"
+    definition: "Phrase qui termine une lettre ou un courriel de façon respectueuse."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

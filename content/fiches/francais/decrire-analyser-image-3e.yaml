@@ -1,0 +1,96 @@
+id: francais/decrire-analyser-image-3e
+titre: "Décrire et analyser une image, relier texte et œuvre d'art (question du brevet)"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.analyse-image
+  - college-c4-2020.francais.3e.lecture.comparaison-texte-image-dnb
+  - college-c4-2020.francais.3e.lecture.relier-oeuvre-litteraire-artistique
+prerequis:
+  - francais/lire-documents-images-6e
+voirAussi:
+  - francais/repondre-questions-comprehension-dnb-3e
+  - francais/documents-non-litteraires-3e
+dureeLecture: 5
+enBref: >
+  Pour analyser une image fixe (tableau, photographie, affiche) ou mobile (extrait de film), on la décrit
+  avec un vocabulaire précis (formes, couleurs, plans, cadrage, point de vue), puis on l'interprète. Au
+  brevet, la question de comparaison entre un texte et une image demande une réponse construite et cohérente.
+programme:
+  attendus:
+    - "Décrire une image fixe ou mobile en utilisant un vocabulaire adapté (formes, couleurs, contrastes, plans, cadrage et point de vue) ; comprendre le hors-champ et l'implicite."
+    - "Comprendre la mise en relation d'un texte avec une œuvre picturale et les analyser."
+    - "Répondre de façon construite et cohérente à la question du brevet sur la comparaison entre le texte et l'image."
+    - "Relier œuvre littéraire et œuvre artistique."
+    - "Par exemple : décrire et analyser une image de propagande ; comprendre la portée polémique ou argumentative d'une image (caricature, publicité…)."
+  horsProgramme: []
+comprendre: |
+  Une image est un message construit : on y retrouve des **choix** de l'artiste. Pour la décrire, on repère
+  d'abord ce qui est représenté (au premier plan, à l'arrière-plan), puis la **composition** (les formes,
+  les lignes), les **couleurs** et les **contrastes**. Pour une photographie ou un film, on ajoute le **cadrage**
+  (ce qui est montré), les **plans** (plan d'ensemble, plan rapproché, gros plan), le **point de vue** (vue d'en
+  haut en plongée, d'en bas en contre-plongée) et le **hors-champ** (ce qui n'est pas montré mais suggéré). On
+  interprète ensuite : que veut montrer l'image, quel effet produit-elle ? Une **caricature**, une **affiche de
+  propagande** ou une publicité cherchent à convaincre ; il faut les replacer dans leur contexte historique. Pour
+  relier un texte et une image, on compare : le sujet, le regard porté, les moyens (mots d'un côté, formes et couleurs de
+  l'autre), l'effet sur le spectateur. Au brevet, la question demande en général de dire comment le texte et
+  l'image se rejoignent ou se distinguent, avec des éléments précis des deux. Pour l'adulte qui aide :
+  demander « qu'est-ce que tu vois d'abord ? puis qu'est-ce que ça veut dire ? ».
+methode:
+  etapes:
+    - "Identifier l'image : nature (tableau, photographie, affiche, film), auteur, titre, date, contexte."
+    - "Décrire : premier plan et arrière-plan, formes, couleurs, contrastes ; pour un film ou une photographie, plans, cadrage, point de vue."
+    - "Repérer le hors-champ et l'implicite : que suggère ce qu'on ne voit pas ?"
+    - "Interpréter : message, effet produit, intention (dénoncer, émouvoir, convaincre), en s'appuyant sur ce qu'on a décrit."
+    - "Si la question compare un texte et une image : chercher points communs, différences et effets produits, citer le texte et décrire l'image, puis conclure en une phrase."
+    - "Rédiger un paragraphe construit : j'affirme, je décris ou je cite, j'explique."
+  redaction: "Modèle : « Le texte et l'image dénoncent tous deux … Dans le texte, l'auteur emploie … (citation). Dans l'image, le peintre utilise … (couleurs, composition). Cependant, le texte … alors que l'image … Ainsi, tous deux … »"
+exemples:
+  - enonce: "Pablo Picasso, *Guernica* (1937), tableau en noir, blanc et gris. Comment le décrire et que montre-t-il ?"
+    solution: "On y voit des corps déformés, des visages qui crient, un cheval, une femme qui porte un enfant mort : composition confuse et angoisse. L'absence de couleurs et les formes brisées expriment l'horreur de la guerre. Le tableau fait référence au bombardement de la ville basque de Guernica pendant la guerre d'Espagne."
+    commentaire: "Œuvre souvent étudiée en lien avec l'histoire du XXe siècle. À confirmer avec le choix de l'enseignant."
+  - enonce: "Honoré Daumier, *Gargantua* (lithographie, 1831), caricature d'un roi qui avale des sacs d'argent. Quelle est son intention ?"
+    solution: "C'est une caricature satirique : en exagérant la taille du personnage et en le montrant mangeant l'argent du peuple, Daumier critique le pouvoir et les impôts. L'exagération est un moyen de convaincre."
+    commentaire: "Daumier a été condamné pour cette image. Exemple de portée polémique d'une image."
+  - enonce: "Question du brevet type : « En quoi le poème de Paul Éluard (« La Victoire de Guernica », 1937) et le tableau de Picasso se rejoignent-ils ? » Comment construire la réponse ?"
+    solution: "Annoncer : les deux dénoncent la violence du bombardement et rendent hommage aux victimes. Dans le texte, citer des mots qui disent la douleur ; dans l'image, citer les formes brisées, le noir et blanc. Montrer la différence (mots/formes) et conclure sur l'effet commun d'émotion."
+    commentaire: "Le rapprochement de ces deux œuvres est souvent proposé ; les détails de la question dépendent du sujet. À vérifier avec le texte étudié."
+contreExemples:
+  - enonce: "Réponse d'élève : « Dans le tableau, il y a des gens et des couleurs. Dans le texte, il y a des phrases. »"
+    pourquoiFaux: "Cette réponse ne précise ni les éléments décrits ni leur effet, et elle ne compare rien. Une réponse construite nomme des éléments précis de chaque document et dit en quoi ils se rapprochent ou s'opposent."
+  - enonce: "« Une image se comprend d'un coup d'œil ; il n'y a pas besoin de la décrire. »"
+    pourquoiFaux: "Une image est construite : la description des choix (plans, cadrage, couleurs, composition) est nécessaire pour comprendre ce qu'elle veut dire et quel effet elle produit."
+erreursFrequentes:
+  - erreur: "Raconter l'image au lieu de l'analyser."
+    cause: "L'élève dit « on voit… » mais n'explique pas ce que cela montre."
+    commentAider: "Après chaque élément décrit, ajouter « ce qui montre que… » ou « ce qui produit l'effet de… »."
+  - erreur: "Ne traiter que le texte ou que l'image dans une question de comparaison."
+    cause: "L'élève est plus à l'aise avec l'un des deux supports et oublie de les confronter."
+    commentAider: "Faire un tableau à deux colonnes (texte / image) avec une ligne par point commun et une ligne par différence."
+expliquer:
+  - "Comparer le texte et l'image à deux témoins qui racontent le même événement avec des moyens différents : l'un avec des mots, l'autre avec des formes et des couleurs. On compare ce qu'ils disent et comment ils le disent."
+  - "Faire décrire une image à quelqu'un qui ne la voit pas, puis lui demander de la dessiner : cela montre ce qui a été oublié."
+  - "Pour apprendre le vocabulaire des plans, observer ensemble quelques images d'un film ou de photographies et nommer le plan (d'ensemble, rapproché, gros plan)."
+questions:
+  - question: "Que voit-on au premier plan ? À l'arrière-plan ? Quelles couleurs dominent ?"
+    reponseAttendue: "Une description précise de la composition, avec le vocabulaire adapté."
+  - question: "Quel effet l'artiste cherche-t-il à produire et par quels moyens ?"
+    reponseAttendue: "Un effet (émotion, dénonciation, humour) justifié par des choix précis (couleurs, cadrage, exagération)."
+  - question: "Dans quel contexte historique cette image a-t-elle été créée ? Cela éclaire-t-il son sens ?"
+    reponseAttendue: "Le contexte (époque, événement) et son rôle dans l'interprétation, par exemple pour une affiche de propagande."
+  - question: "En quoi le texte et l'image se rejoignent-ils ? En quoi diffèrent-ils ?"
+    reponseAttendue: "Au moins un point commun et une différence, avec une citation du texte et un élément de l'image."
+vocabulaire:
+  - terme: "plan"
+    definition: "Distance à laquelle on voit le sujet (par exemple plan d'ensemble, plan rapproché, gros plan)."
+  - terme: "cadrage"
+    definition: "Choix de ce qui est montré dans l'image et de ce qui est laissé de côté."
+  - terme: "hors-champ"
+    definition: "Ce qui n'est pas montré dans l'image mais que l'on devine."
+  - terme: "caricature"
+    definition: "Image qui exagère certains traits pour se moquer ou critiquer."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

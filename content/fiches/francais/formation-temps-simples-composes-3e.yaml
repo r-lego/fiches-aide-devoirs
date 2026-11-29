@@ -18,11 +18,11 @@ programme:
   horsProgramme: []
 comprendre: |
   Une forme verbale se découpe en **radical** (qui porte le sens) et **terminaison** (qui porte le temps et la personne) : « chant- » + « -erons » : nous chanterons. Un verbe peut avoir
-  plusieurs **bases verbales** : « prendre » a pren- (nous prenons), prend- (il prend), pr- (ils prennent) et prendr- (futur et conditionnel : je prendrai).
+  plusieurs **bases verbales** : « prendre » a pren- (nous prenons), prend- (il prend), prenn- (ils prennent) et prendr- (futur et conditionnel : je prendrai).
   Connaître les bases permet de former les temps **simples** : présent, imparfait, passé simple, futur, conditionnel présent, subjonctif présent, impératif présent.
   Les **temps composés** se forment avec l'**auxiliaire** (être ou avoir) conjugué à un temps simple, suivi du **participe passé**. À chaque temps simple de l'indicatif correspond
   un temps composé : présent → passé composé (j'ai fini), imparfait → plus-que-parfait (j'avais fini), passé simple → passé antérieur (j'eus fini), futur → futur antérieur (j'aurai fini).
-  Le participe passé a des formes en **é** (chanté), **i** (fini), **u** (vendu) et des formes à consonne finale (pris, mis, écrit, ouvert, fait, dit). Ces mêmes principes s'appliquent aux modes du subjonctif, du conditionnel et de l'impératif.
+  Le participe passé a des formes en **é** (chanté), **i** (fini), **u** (vendu) et des formes à consonne finale (pris, mis, écrit, ouvert, fait, dit). Ces mêmes principes s'appliquent au subjonctif, au conditionnel (temps de l'indicatif) et à l'impératif.
 methode:
   etapes:
     - "Repérer le temps et le mode demandés, et la personne."
@@ -50,7 +50,7 @@ contreExemples:
 erreursFrequentes:
   - erreur: "Confondre participe passé et forme du passé simple (« il a prit »)."
     cause: "Les deux formes se prononcent presque de la même manière."
-    commentAider: "Remplacer par un verbe du 1er groupe : « il a chanté » ; on obtient un participe en « é » : on écrit « pris » avec un s."
+    commentAider: "Mettre au féminin pour entendre la consonne : « la page qu'il a prise » ; on écrit donc « pris » avec un s."
   - erreur: "Choisir le mauvais auxiliaire."
     cause: "L'élève ne sait pas quels verbes se conjuguent avec être."
     commentAider: "Rappeler les verbes de mouvement ou de changement d'état (partir, venir, arriver, naître…) et les formes pronominales, qui se conjuguent avec être."
@@ -74,5 +74,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : base de « ils prennent » corrigée (« pr- » → « prenn- ») ; erreursFrequentes : aide « il a prit » reformulée (test du féminin) ; mention des « modes du conditionnel » alignée sur la terminologie officielle."
+  majLe: 2026-11-29

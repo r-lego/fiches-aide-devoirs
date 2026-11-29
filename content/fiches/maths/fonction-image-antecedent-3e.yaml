@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.image-fonction
   - college-c4-2020.maths.3e.donnees-fonctions.antecedent-fonction
-prerequis: [maths/fonction-vocabulaire-notations-3e, maths/fonction-modes-representation-3e, maths/equations-simples-5e]
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/fonction-modes-representation-3e, maths/lecture-graphique-image-antecedent-4e]
 voirAussi: [maths/equation-premier-degre-3e, maths/equation-produit-x2-3e]
 dureeLecture: 5
 enBref: >

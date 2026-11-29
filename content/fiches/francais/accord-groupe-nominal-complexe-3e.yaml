@@ -19,7 +19,7 @@ programme:
 comprendre: |
   Dans un groupe nominal, le **nom** est le « donneur d'accord » : le déterminant et les adjectifs reprennent son genre et son nombre
   (« ces **petites** maisons **blanches** »). Le groupe devient complexe quand plusieurs mots peuvent tromper.
-  **Plusieurs noms** : un adjectif placé après « un garçon et une fille » se rapporte aux deux et se met au masculin pluriel
+  **Plusieurs noms** : un adjectif placé après « un garçon et une fille » se rapporte en général aux deux et se met au masculin pluriel
   (« attentifs ») ; avec deux noms féminins, il est au féminin pluriel (« des pommes et des poires mûres »). Quand un nom est
   complété par « de + nom » (« une boîte de chocolats »), l'accord dépend du sens : on dit « une boîte de chocolats fondants » si ce sont les
   chocolats qui fondent.
@@ -89,5 +89,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « se rapporte aux deux » nuancé en « en général » (le sens décide, cohérent avec la méthode)."
+  majLe: 2026-11-29

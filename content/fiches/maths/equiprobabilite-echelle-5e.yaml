@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.donnees-probabilites.equiprobabilite
   - college-c4-2026.maths.5e.donnees-probabilites.probabilites-automatismes
-prerequis: [maths/probabilite-vocabulaire-5e, maths/effectifs-frequences-5e]
+prerequis: [maths/probabilite-vocabulaire-5e, maths/effectifs-frequences-5e, maths/probabilite-calcul-6e]
 voirAussi: [maths/experience-aleatoire-repetee-5e, maths/pourcentages-proportions-5e]
 dureeLecture: 5
 enBref: >

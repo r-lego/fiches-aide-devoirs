@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.algorithmique-programmation.variable-informatique
 prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/boucle-inconditionnelle-5e]
-voirAussi: [maths/boucles-conditions-4e, maths/algorithme-programme-4e]
+voirAussi: [maths/boucles-conditions-4e, maths/algorithme-programme-4e, maths/variable-informatique-3e]
 dureeLecture: 4
 enBref: >
   Une variable est une « boîte » nommée qui contient une valeur, que l'on peut lire et modifier pendant l'exécution d'un

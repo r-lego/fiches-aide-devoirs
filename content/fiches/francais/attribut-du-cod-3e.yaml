@@ -41,9 +41,9 @@ exemples:
   - enonce: "Identifier l'attribut du COD : « Ce bruit rend mon chat **nerveux**. »"
     solution: "COD : « mon chat ». Attribut du COD : « nerveux »."
     commentaire: "Le verbe « rendre » attribue un état au COD."
-  - enonce: "Analyser la phrase ambiguë : « Je crois cet homme aveugle. »"
-    solution: "Première lecture : « aveugle » est attribut du COD (« Je crois que cet homme est aveugle »). Seconde lecture : « aveugle » est épithète de « homme » (« Je crois cet homme, qui est aveugle »), c'est-à-dire que je fais confiance à cet homme."
-    commentaire: "La glose permet de lever l'ambiguïté."
+  - enonce: "Identifier l'attribut du COD : « Les juges ont déclaré l'accusé **coupable**. »"
+    solution: "COD : « l'accusé ». Attribut du COD : « coupable »."
+    commentaire: "Glose : « Les juges ont déclaré que l'accusé était coupable ». Comparer avec « l'accusé coupable » (épithète) dans « J'ai vu l'accusé coupable de ce vol »."
 contreExemples:
   - enonce: "(Analyse fausse) « Dans « Je trouve ce film magnifique », « magnifique » est attribut du sujet. »"
     pourquoiFaux: "« magnifique » qualifie « ce film », qui est le COD, et non « je ». C'est un attribut du COD."
@@ -79,5 +79,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "exemples : exemple ambigu « Je crois cet homme aveugle » (seconde lecture douteuse) remplacé par « Les juges ont déclaré l'accusé coupable »."
+  majLe: 2026-11-29

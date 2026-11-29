@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.grandeurs-mesures.grandeurs-geometriques-transformations
 prerequis: [maths/symetrie-axiale-automatismes-5e, maths/symetrie-centrale-demi-tour-5e, maths/agrandissement-reduction-4e]
-voirAussi: [maths/proportionnalite-configurations-3e]
+voirAussi: [maths/proportionnalite-configurations-3e, maths/proportionnalite-geometrie-3e]
 dureeLecture: 5
 enBref: >
   Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires et les volumes. Une

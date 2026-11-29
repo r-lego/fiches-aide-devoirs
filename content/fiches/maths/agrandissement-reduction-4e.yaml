@@ -5,7 +5,7 @@ rattachements:
   - college-c4-2020.maths.4e.grandeurs-mesures.agrandissement-reduction-calculs
   - college-c4-2020.maths.4e.donnees-fonctions.proportionnalite-geometrie
 prerequis: [maths/echelles-6e, maths/proportionnalite-coefficient-procedures-5e, maths/volume-cube-pave-prisme-5e]
-voirAussi: [maths/thales-4e]
+voirAussi: [maths/thales-4e, maths/proportionnalite-geometrie-3e]
 dureeLecture: 5
 enBref: >
   Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les

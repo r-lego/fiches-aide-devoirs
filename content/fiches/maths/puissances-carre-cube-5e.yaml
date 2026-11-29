@@ -5,7 +5,7 @@ rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.puissance-carre-cube
   - college-c4-2026.maths.5e.nombres-calcul.ecrire-puissance-2-ou-3
   - college-c4-2026.maths.5e.nombres-calcul.cube-de-10
-prerequis: [maths/operations-sens-6e]
+prerequis: []
 voirAussi: [maths/automatismes-tables-carres-unites-5e, maths/puissances-valeur-numerique-5e]
 dureeLecture: 4
 enBref: >

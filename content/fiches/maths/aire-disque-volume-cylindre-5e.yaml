@@ -3,7 +3,7 @@ titre: "Aire d'un disque et volume d'un cylindre de révolution"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.aire-disque-volume-cylindre
-prerequis: [maths/perimetre-cercle-6e, maths/volume-cube-pave-prisme-5e]
+prerequis: [maths/perimetre-disque-6e, maths/volume-cube-pave-prisme-5e]
 voirAussi: [maths/unites-volume-capacite-5e, maths/perspective-cavaliere-patron-5e]
 dureeLecture: 4
 enBref: >

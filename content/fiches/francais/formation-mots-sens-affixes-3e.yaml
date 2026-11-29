@@ -19,7 +19,7 @@ programme:
 comprendre: |
   Un mot peut être **dérivé** (radical + préfixe ou suffixe : « re-faire », « chant-eur ») ou **composé** (deux mots ou éléments : « porte-monnaie », « bibliothèque »).
   Chaque élément a un sens. Quelques préfixes : **re-** (répétition : refaire), **in-/dé-/mal-** (contraire : inutile, défaire, malheureux), **pré-** (avant : prévoir), **anti-** (contre : antibiotique).
-  Quelques suffixes : **-able** (qui peut être : lisible, mangeable), **-eur** (celui qui fait : chanteur), **-ation** (l'action : organisation).
+  Quelques suffixes : **-able** (qui peut être : mangeable, faisable), **-eur** (celui qui fait : chanteur), **-ation** (l'action : organisation).
   Des **racines grecques et latines** donnent de nombreux mots : **télé** (loin), **phone** (voix), **graph** (écrire), **bio** (vie), **chrono** (temps), **aqua** (eau), **terr** (terre) : « téléphone » signifie « voix lointaine ».
   La **néologie** crée des mots nouveaux (« courriel » : courrier + électronique) ; les **emprunts** viennent d'autres langues (« week-end », « pizza », « algèbre »). Les **locutions** sont des groupes figés (« pomme de terre »).
   Connaître ces éléments permet de deviner le sens d'un mot nouveau.
@@ -66,5 +66,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « lisible » cité pour le suffixe -able (c'est -ible) remplacé par « faisable ». « re- » dans « refuser » : affirmation correcte."
+  majLe: 2026-11-29

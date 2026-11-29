@@ -1,0 +1,91 @@
+id: francais/documents-non-litteraires-3e
+titre: "Lire des textes non littéraires et des documents composites"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.documents-non-litteraires
+prerequis:
+  - francais/lire-documents-images-6e
+voirAussi:
+  - francais/decrire-analyser-image-3e
+  - francais/discours-argumentatif-procedes-3e
+dureeLecture: 5
+enBref: >
+  Un article de presse, un essai, un texte documentaire, un schéma, un graphique ou un tableau ne se lisent
+  pas comme un roman. Il faut repérer la source, la date, la visée et l'organisation du document, puis
+  croiser les informations des textes et des images.
+programme:
+  attendus:
+    - "Connaître les caractéristiques génériques des différents documents étudiés : articles de presse d'information et scientifique, essais, textes documentaires, schémas, graphiques, tableaux, images fixes et mobiles, etc."
+    - "Lire et comprendre en autonomie des textes variés, des images et des documents composites sur différents supports (papier, numérique)."
+    - "Par exemple : prendre en note les éléments importants d'un document composite."
+  horsProgramme: []
+comprendre: |
+  Un document **non littéraire** sert surtout à informer, expliquer ou argumenter, sans chercher d'abord un effet
+  littéraire. Chaque type de document a ses repères. L'**article de presse d'information** a un titre, un
+  chapeau (court résumé), des intertitres, une source et une date ; il répond en général aux questions :
+  qui, quoi, quand, où, comment, pourquoi. L'**article scientifique** (ou de vulgarisation) explique un
+  phénomène, avec un vocabulaire précis. L'**essai** est un texte de réflexion personnelle qui défend des idées
+  (par exemple les *Essais* de Montaigne, 1580). Le **texte documentaire** présente des connaissances de façon
+  organisée. Un **schéma** montre une organisation ou un fonctionnement ; un **graphique** (courbe, histogramme,
+  diagramme) montre une évolution ou une comparaison ; un **tableau** classe des données. Pour les
+  graphiques, on lit le titre, la légende, les axes, les unités et la source. Dans un **document composite**, textes,
+  images et chiffres se complètent : il faut les mettre en relation. Pour l'adulte qui aide : demander
+  « qui a écrit ce document, quand, pour qui, et pourquoi ? ».
+methode:
+  etapes:
+    - "Identifier le type de document, la source (qui publie), la date et l'auteur."
+    - "Repérer la visée : informer, expliquer ou défendre une opinion."
+    - "Observer l'organisation (titre, chapeau, intertitres, légende, axes) et en déduire l'idée générale."
+    - "Relever les informations essentielles et les noter en quelques mots-clés ; croiser texte et image."
+    - "Garder un regard critique : la source est-elle fiable ? Les chiffres sont-ils datés ? Est-ce un fait ou une opinion ?"
+  redaction: null
+exemples:
+  - enonce: "Un article de presse porte le titre « Un collège plante 200 arbres dans sa cour », avec un chapeau et la date du jour. Que peut-on dire de ce document avant même de le lire ?"
+    solution: "C'est un article d'information (titre court, chapeau, date). On peut s'attendre à trouver : qui, quoi, quand, où, pourquoi, avec peut-être des témoignages."
+    commentaire: "Exemple inventé pour illustrer les repères d'un article."
+  - enonce: "Un graphique en courbe, intitulé « Température moyenne annuelle de 1950 à 2020 », avec un axe horizontal (années) et un axe vertical (degrés). Comment le lire ?"
+    solution: "On lit d'abord le titre, puis les axes et l'unité, puis on décrit l'évolution (par exemple : la courbe monte), et on vérifie la source et la date du graphique avant de conclure."
+    commentaire: "Exemple de lecture ; les valeurs réelles dépendent du document étudié en classe."
+  - enonce: "Les *Essais* de Montaigne (1580) sont-ils un roman ?"
+    solution: "Non : c'est un essai, un texte de réflexion où l'auteur partage ses idées et son expérience. Il argumente au lieu de raconter une histoire inventée."
+    commentaire: "Souvent étudié par extraits. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Tout ce qui est écrit dans un article de presse est un fait objectif. »"
+    pourquoiFaux: "Un article d'information rapporte surtout des faits, mais il peut contenir des opinions, des choix de mots et de titres. Il faut distinguer ce qui est vérifiable (un fait, un chiffre) de ce qui est un avis."
+  - enonce: "« Un graphique prouve forcément ce que dit l'article qui l'accompagne. »"
+    pourquoiFaux: "Un graphique donne des données précises (période, unité, source) qu'il faut lire soi-même. L'article peut les interpréter de façon partielle."
+erreursFrequentes:
+  - erreur: "Lire un article de presse ou un graphique comme un récit, du début à la fin, sans repérer la structure."
+    cause: "L'élève n'a pas l'habitude d'utiliser le titre, le chapeau et la légende pour aller à l'essentiel."
+    commentAider: "Lui faire d'abord lire le titre, le chapeau et les intertitres, et dire ce qu'il en attend avant de lire le reste."
+  - erreur: "Oublier de lire l'unité, la source ou la date d'un graphique ou d'un tableau."
+    cause: "L'élève se concentre sur la forme de la courbe ou des colonnes."
+    commentAider: "Dresser une liste de contrôle : titre, axes, unités, source, date, avant de décrire."
+expliquer:
+  - "Comparer chaque type de document à un mode d'emploi : un graphique est une carte, un tableau est un rangement, un schéma est un plan. On apprend à lire la légende, comme celle d'une carte routière."
+  - "Faire chercher dans un journal ou sur un site d'information la distinction entre un fait (« le collège a planté 200 arbres ») et une opinion (« c'est une excellente idée »)."
+  - "Proposer de transformer un graphique en deux phrases (ce qu'il montre, ce qu'il ne dit pas) pour s'entraîner à l'expliquer."
+questions:
+  - question: "Quel est le type de ce document ? À quoi le vois-tu ?"
+    reponseAttendue: "Un type précis (article, graphique, schéma…) justifié par des repères (titre, chapeau, axes, légende)."
+  - question: "Qui a publié ce document, quand, et dans quel but ?"
+    reponseAttendue: "Une source, une date et une visée (informer, expliquer, défendre une idée)."
+  - question: "Que montre ce graphique (ou ce tableau) ? Quelle est l'unité ?"
+    reponseAttendue: "Une description exacte avec les axes et l'unité, puis une conclusion prudente."
+  - question: "Quelle information le texte donne-t-il que l'image n'indique pas ? Et inversement ?"
+    reponseAttendue: "Un exemple précis de complémentarité entre le texte et l'image."
+vocabulaire:
+  - terme: "chapeau"
+    definition: "Court texte placé sous le titre d'un article, qui en résume l'essentiel."
+  - terme: "essai"
+    definition: "Texte de réflexion où l'auteur développe ses idées de façon personnelle."
+  - terme: "document composite"
+    definition: "Document qui associe plusieurs éléments (textes, images, graphiques, tableaux)."
+  - terme: "légende"
+    definition: "Texte qui explique ce que montre une image, un schéma ou un graphique."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

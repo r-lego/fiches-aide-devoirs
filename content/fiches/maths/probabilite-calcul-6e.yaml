@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c3-2025.maths.6e.donnees-probabilites.probabilite-nombre-entre-0-et-1
   - college-c3-2025.maths.6e.donnees-probabilites.probabilite-equiprobabilite
-prerequis: [maths/fractions-sens-6e]
+prerequis: [maths/fractions-sens-quotient-6e]
 voirAussi: [maths/probabilite-frequences-6e]
 dureeLecture: 5
 enBref: >

@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.algorithmique-programmation.evenement-declenchement
 prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/sequences-instructions-6e]
-voirAussi: [maths/boucles-conditions-4e]
+voirAussi: [maths/boucles-conditions-4e, maths/evenement-declenchement-3e]
 dureeLecture: 3
 enBref: >
   Dans un langage à blocs comme Scratch, un script ne démarre pas tout seul : il est déclenché par un événement (clic sur le

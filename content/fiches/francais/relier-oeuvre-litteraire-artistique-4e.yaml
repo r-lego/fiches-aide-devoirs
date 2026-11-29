@@ -1,0 +1,80 @@
+id: francais/relier-oeuvre-litteraire-artistique-4e
+titre: "Relier une œuvre littéraire et une œuvre artistique"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.lecture.relier-oeuvre-litteraire-artistique
+prerequis:
+  - francais/lire-documents-images-6e
+voirAussi:
+  - francais/documents-images-lire-decrire-4e
+dureeLecture: 4
+enBref: >
+  L'élève établit des liens entre un texte ou une œuvre littéraire et une œuvre artistique qu'il choisit (tableau,
+  sculpture, photographie, film). Il justifie son choix par des raisons esthétiques (ce qu'on voit), de thème (de quoi on
+  parle) et historiques (à quelle époque).
+programme:
+  attendus:
+    - "Établir des liens entre une œuvre littéraire et une œuvre artistique choisie."
+    - "Choisir, parmi plusieurs œuvres proposées, celle qui illustre le mieux un texte sur les plans esthétique, thématique et historique, et justifier cette mise en relation."
+  horsProgramme:
+    - "Histoire de l'art détaillée : on s'appuie sur ce qu'on voit, sur le thème et sur l'époque."
+comprendre: |
+  Écrivains et artistes s'inspirent parfois des mêmes sujets, des mêmes événements ou des mêmes émotions. Relier un texte et une
+  œuvre d'art, c'est expliquer ce qu'ils ont en commun, avec **trois entrées**. **Esthétique** : comment c'est fait
+  (couleurs, lumière, formes, mouvement, style du texte). **Thème** : de quoi parlent-ils (la liberté, la ville, la mort,
+  l'amour) ? **Histoire** : à quelle époque, dans quel contexte (une révolution, un mouvement artistique) ? On peut aussi
+  noter une **différence**, tout aussi intéressante : le tableau montre un instant, le texte raconte une suite.
+  On travaille en trois temps : **décrire** l'œuvre d'art, **rapprocher** du texte avec un exemple précis de chaque côté,
+  puis **justifier** son choix. Pour l'adulte : demander « Pourquoi ce tableau plutôt qu'un autre ? ».
+methode:
+  etapes:
+    - "Décrire l'œuvre d'art : ce qu'on voit (personnages, couleurs, lumière, composition)."
+    - "Résumer le texte : thème et ambiance."
+    - "Chercher les points communs : esthétique, thème, époque."
+    - "Relever un exemple précis dans le texte et un détail précis dans l'œuvre."
+    - "Justifier le choix en une ou deux phrases, et noter une différence si possible."
+  redaction: "Modèle : « J'ai choisi ce tableau parce que, comme le texte, il montre … (thème). Les couleurs …, comme les mots …, créent … Les deux datent de … »"
+exemples:
+  - enonce: "Eugène Delacroix, *La Liberté guidant le peuple* (1830), rapprochée d'un extrait de roman sur les barricades du XIXe siècle, par exemple Victor Hugo, *Les Misérables* (1862)."
+    solution: "Thème commun : le peuple qui se soulève, la liberté. Époque : le XIXe siècle et ses révolutions. Esthétique : le mouvement et la foule dans le tableau, le rythme des phrases dans le texte."
+    commentaire: "Rapprochement souvent proposé. À confirmer avec le choix de l'enseignant."
+  - enonce: "Gustave Courbet, *Un enterrement à Ornans* (1849-1850), rapproché d'une nouvelle réaliste."
+    solution: "Même esthétique réaliste : des gens ordinaires, sans idéalisation, sur une grande toile comme pour un sujet noble. Les nouvelles réalistes, elles aussi, montrent la société telle qu'elle est."
+    commentaire: "À confirmer avec le choix de l'enseignant."
+  - enonce: "Parmi trois tableaux proposés, comment choisir celui qui illustre le mieux un texte sombre sur la ville au XIXe siècle ?"
+    solution: "Comparer les trois : un tableau aux couleurs grises et à la foule serrée illustre mieux le thème et l'ambiance, et s'il date de la même époque, le choix est justifié sur les trois plans."
+    commentaire: "Comparer des œuvres aide à justifier."
+contreExemples:
+  - enonce: "« J'ai choisi ce tableau parce qu'il est beau. »"
+    pourquoiFaux: "Ce n'est pas une justification : il faut dire en quoi l'œuvre rejoint le texte (thème, esthétique, époque), avec des détails précis des deux."
+erreursFrequentes:
+  - erreur: "Décrire l'œuvre d'art sans la relier au texte."
+    cause: "L'élève fait deux descriptions séparées."
+    commentAider: "Demander : « Qu'est-ce que ce détail du tableau a en commun avec cette phrase ? »"
+  - erreur: "Ne chercher que des ressemblances."
+    cause: "L'élève pense que relier, c'est dire « c'est pareil »."
+    commentAider: "Chercher aussi une différence (un instant fixé / une histoire racontée) : elle enrichit l'analyse."
+expliquer:
+  - "Comparer à une bande-son pour un film : on choisit la musique qui va avec l'ambiance et on explique pourquoi."
+  - "Demander de choisir, parmi trois images, celle qu'on mettrait sur la couverture du livre, et de dire pourquoi."
+  - "Faire légender un tableau avec une phrase du texte."
+questions:
+  - question: "Que vois-tu dans cette œuvre (personnages, couleurs, lumière) ?"
+    reponseAttendue: "Une description précise, du premier plan à l'arrière-plan."
+  - question: "Quel thème le texte et l'œuvre ont-ils en commun ?"
+    reponseAttendue: "Un thème nommé (liberté, solitude, ville…), justifié par un détail dans chaque œuvre."
+  - question: "À quelle époque appartiennent-ils ? Est-ce la même ?"
+    reponseAttendue: "Les dates ou les siècles, et le lien éventuel avec un événement ou un mouvement."
+  - question: "Pourquoi cette œuvre plutôt qu'une autre ?"
+    reponseAttendue: "Une justification en deux ou trois raisons (esthétique, thème, histoire)."
+vocabulaire:
+  - terme: "œuvre artistique"
+    definition: "Création d'un artiste : tableau, sculpture, photographie, film, musique."
+  - terme: "esthétique"
+    definition: "Ce qui touche à la beauté et à la manière dont une œuvre est faite."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

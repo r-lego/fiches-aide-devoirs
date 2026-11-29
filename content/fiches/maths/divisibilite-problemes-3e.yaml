@@ -3,7 +3,7 @@ titre: "Problèmes de divisibilité : engrenages et phénomènes qui se répète
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.nombres-calculs.divisibilite-problemes
-prerequis: [maths/facteurs-premiers-3e, maths/multiples-diviseurs-5e, maths/division-euclidienne-6e]
+prerequis: [maths/facteurs-premiers-3e, maths/multiples-diviseurs-5e, maths/divisibilite-problemes-4e]
 voirAussi: [maths/fractions-irreductibles-3e]
 dureeLecture: 5
 enBref: >

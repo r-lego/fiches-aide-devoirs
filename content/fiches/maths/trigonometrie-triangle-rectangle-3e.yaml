@@ -3,7 +3,7 @@ titre: "Cosinus, sinus et tangente dans le triangle rectangle"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.espace-geometrie.lignes-trigonometriques
-prerequis: [maths/pythagore, maths/triangles-semblables-3e, maths/proportionnalite-geometrie-3e]
+prerequis: [maths/pythagore, maths/triangles-semblables-3e, maths/cosinus-4e]
 voirAussi: [maths/thales-3e, maths/rediger-une-demonstration]
 dureeLecture: 5
 enBref: >

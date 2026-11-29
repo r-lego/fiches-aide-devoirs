@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.algorithmique-programmation.boucles-conditions
   - college-c4-2020.maths.3e.algorithmique-programmation.ecrire-programme
-prerequis: [maths/boucle-inconditionnelle-5e, maths/algorithme-programme-3e, maths/sequences-instructions-6e]
+prerequis: [maths/boucle-inconditionnelle-5e, maths/algorithme-programme-3e, maths/boucles-conditions-4e]
 voirAussi: [maths/variable-informatique-3e, maths/blocs-personnalises-3e]
 dureeLecture: 5
 enBref: >

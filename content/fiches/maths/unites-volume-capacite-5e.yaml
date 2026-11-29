@@ -3,7 +3,7 @@ titre: "Unités de volume et de capacité : connaître et convertir"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.unites-volume-capacite
-prerequis: [maths/volume-cube-pave-prisme-5e, maths/conversions-longueurs-6e]
+prerequis: [maths/volume-cube-pave-prisme-5e, maths/longueurs-conversions-perimetre-6e]
 voirAussi: [maths/conversions-longueurs-aires-5e]
 dureeLecture: 4
 enBref: >

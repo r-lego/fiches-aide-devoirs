@@ -3,7 +3,7 @@ titre: "Calculer avec des nombres rationnels (fractions et décimaux)"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.nombres-calculs.rationnels-operations
-prerequis: [maths/fractions-addition-soustraction, maths/nombres-relatifs-addition-5e, maths/fractions-operations-4e]
+prerequis: [maths/fractions-addition-soustraction, maths/nombres-relatifs-addition-5e, maths/rationnels-operations-4e]
 voirAussi: [maths/fractions-irreductibles-3e, maths/priorites-operatoires-5e]
 dureeLecture: 5
 enBref: >

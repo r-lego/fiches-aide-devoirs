@@ -3,7 +3,7 @@ titre: "Fonction : variable, image, antécédent et notations"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.notion-fonction
-prerequis: [maths/formule-dependance-5e, maths/en-fonction-de-tableau-valeurs-5e, maths/substitution-egalite-5e]
+prerequis: [maths/en-fonction-de-tableau-valeurs-5e, maths/substitution-egalite-5e, maths/dependance-grandeurs-representations-4e]
 voirAussi: [maths/fonction-modes-representation-3e, maths/fonction-image-antecedent-3e]
 dureeLecture: 4
 enBref: >

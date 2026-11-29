@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.proportionnalite-fonctions.tableau-depuis-formule
   - college-c4-2026.maths.5e.proportionnalite-fonctions.formule-dependance
-prerequis: [maths/en-fonction-de-tableau-valeurs-5e, maths/formules-5e]
+prerequis: [maths/en-fonction-de-tableau-valeurs-5e]
 voirAussi: [maths/graphique-cartesien-points-5e, maths/proportionnalite-reconnaitre-situations-5e]
 dureeLecture: 5
 enBref: >

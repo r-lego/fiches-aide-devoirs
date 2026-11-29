@@ -3,7 +3,7 @@ titre: "Automatismes : vues d'empilements de cubes, dénombrement, cube et patro
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.representation-espace-automatismes
-prerequis: [maths/solides-usuels-6e]
+prerequis: [maths/solides-assemblages-cubes-6e]
 voirAussi: [maths/perspective-cavaliere-patron-5e, maths/volume-cube-pave-prisme-5e]
 dureeLecture: 4
 enBref: >

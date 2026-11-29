@@ -5,7 +5,7 @@ rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.nombres-relatifs-definition
   - college-c4-2026.maths.5e.nombres-calcul.positif-negatif
   - college-c4-2026.maths.5e.nombres-calcul.relatifs-grandeurs
-prerequis: [maths/nombres-decimaux-6e]
+prerequis: [maths/decimaux-demi-droite-graduee-6e]
 voirAussi: [maths/relatifs-droite-graduee-comparaison-5e, maths/nombres-relatifs-problemes-5e]
 dureeLecture: 4
 enBref: >

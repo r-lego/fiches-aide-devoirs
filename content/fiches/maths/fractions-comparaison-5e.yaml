@@ -3,7 +3,7 @@ titre: "Comparer des fractions"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.fractions-comparaison
-prerequis: [maths/fractions-egalite-6e]
+prerequis: [maths/fractions-comparer-6e]
 voirAussi: [maths/fractions-addition-soustraction, maths/automatismes-fractions-5e]
 dureeLecture: 4
 enBref: >

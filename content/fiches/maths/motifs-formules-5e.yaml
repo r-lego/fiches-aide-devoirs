@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.calcul-litteral-automatismes
   - college-c4-2026.maths.5e.nombres-calcul.formules
-prerequis: [maths/operations-sens-6e]
+prerequis: []
 voirAussi: [maths/substitution-egalite-5e, maths/reduire-expression-5e]
 dureeLecture: 5
 enBref: >

@@ -70,5 +70,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Transformations vérifiées (pronoms, temps, futur→conditionnel, demain→le lendemain, interrogative indirecte) : justes ; aucune correction."
+  majLe: 2026-11-29

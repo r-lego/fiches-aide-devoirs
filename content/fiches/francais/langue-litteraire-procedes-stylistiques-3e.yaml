@@ -1,0 +1,95 @@
+id: francais/langue-litteraire-procedes-stylistiques-3e
+titre: "Percevoir les effets de la langue littéraire : procédés stylistiques"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.effets-esthetiques-langue-litteraire
+  - college-c4-2020.francais.3e.lecture.procedes-stylistiques
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+  - francais/jeux-de-mots-sonorites-5e
+voirAussi:
+  - francais/repondre-questions-comprehension-dnb-3e
+  - francais/visions-poetiques-du-monde-3e
+dureeLecture: 5
+enBref: >
+  La langue littéraire n'est pas seulement belle : ses choix (images, répétitions, sonorités, rythme,
+  vocabulaire) produisent des effets et du sens. Pour analyser un texte, on repère un procédé, on le
+  nomme, on le cite et on explique l'effet qu'il produit.
+programme:
+  attendus:
+    - "Percevoir les effets esthétiques et significatifs de la langue littéraire, et les interpréter pour formuler un jugement."
+    - "Analyser les sources de ces effets : notions d'analyse littéraire, procédés stylistiques."
+    - "Utiliser des outils d'analyse des textes et prendre appui sur l'analyse pour proposer une interprétation cohérente."
+    - "Par exemple : avoir recours à la comparaison et à la métaphore pour enrichir un écrit."
+  horsProgramme: []
+comprendre: |
+  Un auteur choisit ses mots et leur organisation pour produire un effet : émouvoir, faire rire, faire voir,
+  faire réfléchir. Un **procédé stylistique** est un de ces choix repérables. Voici les principaux, à citer par
+  exemple : la **comparaison** (rapprochement de deux éléments par un mot comme « comme » ou « semblable à ») ; la
+  **métaphore** (comparaison sans mot de comparaison) ; la **personnification** (une chose ou un animal agit
+  comme une personne) ; l'**hyperbole** (exagération) ; l'**antithèse** (opposition de deux idées proches) ; la
+  **répétition** ou l'**anaphore** (même mot au début de plusieurs phrases) ; l'**accumulation** (série de termes) ;
+  l'**allitération** et l'**assonance** (répétition de consonnes ou de voyelles). On repère aussi le **champ
+  lexical** (les mots d'un même thème), le **rythme** et la **ponctuation**. Analyser, c'est d'abord repérer un
+  procédé, puis expliquer l'effet qu'il produit **dans ce texte précis**, pas seulement le nommer. Pour l'adulte qui
+  aide : demander « qu'est-ce que ce mot (cette image) fait ressentir ? pourquoi l'auteur l'a-t-il choisi ? ».
+methode:
+  etapes:
+    - "Lire le texte une première fois pour l'impression générale (ce que je ressens, ce que je comprends)."
+    - "Relever un procédé précis (une image, une répétition, un champ lexical) et le citer entre guillemets."
+    - "Le nommer avec le terme exact (comparaison, métaphore, anaphore…)."
+    - "Expliquer l'effet : que fait-il voir, ressentir ou comprendre ? Que dit-il de l'idée de l'auteur ?"
+    - "Rédiger un court paragraphe : j'affirme, je cite, j'explique, en reliant à l'interprétation d'ensemble."
+  redaction: "Modèle : « L'auteur emploie une comparaison : « … ». Elle rapproche … de …, ce qui donne l'impression que … Cet effet montre que … »"
+exemples:
+  - enonce: "Charles Baudelaire, « L'Albatros » : « Le Poète est semblable au prince des nuées ». Quel procédé ? Quel effet ?"
+    solution: "Une comparaison (« est semblable à ») entre le poète et l'oiseau : elle montre que le poète, grand quand il crée, est maladroit et moqué dans la vie ordinaire, comme l'albatros sur le pont du navire."
+    commentaire: "Œuvre souvent étudiée ; vers à vérifier sur l'édition utilisée en classe."
+  - enonce: "Guillaume Apollinaire, « Le Pont Mirabeau » (*Alcools*, 1913) : « Vienne la nuit sonne l'heure / Les jours s'en vont je demeure ». Quel procédé ? Quel effet ?"
+    solution: "Une répétition (ce refrain revient dans le poème) et une antithèse (« s'en vont » / « je demeure ») : l'effet est de faire sentir le temps qui passe alors que le poète reste immobile et triste."
+    commentaire: "Poème souvent étudié. Le texte original est sans ponctuation."
+  - enonce: "Jean Racine, *Andromaque* (1667) : « Pour qui sont ces serpents qui sifflent sur vos têtes ? ». Quel procédé ? Quel effet ?"
+    solution: "Une allitération en [s] (« serpents », « sifflent ») : la répétition du son reproduit le sifflement des serpents et crée un effet d'angoisse."
+  - enonce: "Phrase inventée : « Cet orage est un monstre qui avale la ville. » Quel procédé ?"
+    solution: "Une métaphore (sans « comme ») avec une personnification (l'orage est un monstre qui avale) : elle rend l'orage menaçant et énorme."
+    commentaire: "Exemple pour s'entraîner à repérer le procédé et son effet."
+contreExemples:
+  - enonce: "« Pour analyser un texte, il suffit de relever tous les procédés et de les nommer. »"
+    pourquoiFaux: "Nommer ne suffit pas : il faut expliquer l'effet produit dans le texte. Une liste de noms sans explication ne répond pas à la question « pourquoi l'auteur écrit-il ainsi ? »."
+  - enonce: "« La métaphore et la comparaison, c'est la même chose. »"
+    pourquoiFaux: "La comparaison utilise un mot de comparaison (comme, semblable à), la métaphore l'omet : « Il est fort comme un lion » est une comparaison, « C'est un lion » est une métaphore."
+erreursFrequentes:
+  - erreur: "Relever un procédé sans le citer ni expliquer son effet."
+    cause: "L'élève croit que le nom du procédé suffit comme réponse."
+    commentAider: "Imposer toujours la séquence : nom du procédé, citation, effet (« ce qui montre que… »)."
+  - erreur: "Employer un mot de vocabulaire littéraire à mauvais escient (par exemple appeler « métaphore » toute image)."
+    cause: "Les définitions ne sont pas précises."
+    commentAider: "Faire un petit répertoire personnel avec une définition et un exemple pour chaque procédé."
+expliquer:
+  - "Comparer l'auteur à un cuisinier : il choisit des ingrédients (mots) et des assaisonnements (images, sons) pour un goût précis. Analyser, c'est dire quel goût il a voulu."
+  - "Faire remplacer un mot ou une image du texte par un autre, plus banal, et demander ce qui change : cela fait voir l'effet de l'original."
+  - "Lire un poème à voix haute en insistant sur les sons répétés pour faire entendre les allitérations et les assonances."
+questions:
+  - question: "Quelle image ou quelle répétition te frappe dans ce passage ?"
+    reponseAttendue: "Un relevé exact, mis entre guillemets."
+  - question: "Comment s'appelle ce procédé ? Qu'est-ce qui permet de l'identifier ?"
+    reponseAttendue: "Le terme exact (comparaison, métaphore, anaphore…) avec son indice (mot de comparaison, répétition au début des phrases…)."
+  - question: "Quel effet produit-il sur le lecteur ?"
+    reponseAttendue: "Un effet précis (impression, sentiment, idée) lié au texte."
+  - question: "Que révèle ce procédé sur le point de vue de l'auteur ?"
+    reponseAttendue: "Une interprétation cohérente : ce que l'auteur veut faire comprendre ou ressentir."
+vocabulaire:
+  - terme: "comparaison"
+    definition: "Rapprochement de deux éléments à l'aide d'un mot de comparaison (comme, semblable à…)."
+  - terme: "métaphore"
+    definition: "Rapprochement de deux éléments sans mot de comparaison."
+  - terme: "anaphore"
+    definition: "Répétition d'un même mot ou d'une même expression au début de phrases ou de vers successifs."
+  - terme: "champ lexical"
+    definition: "Ensemble de mots qui se rapportent à un même thème."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.parallelogramme-definition
   - college-c4-2026.maths.5e.espace-geometrie.construire-parallelogrammes
-prerequis: [maths/droites-paralleles-6e, maths/quadrilateres-6e]
+prerequis: []
 voirAussi: [maths/parallelogramme-proprietes-5e, maths/symetrie-centrale-demi-tour-5e]
 dureeLecture: 4
 enBref: >

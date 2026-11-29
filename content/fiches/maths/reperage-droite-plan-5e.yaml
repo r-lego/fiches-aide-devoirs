@@ -5,8 +5,8 @@ rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.reperage-automatismes
   - college-c4-2026.maths.5e.espace-geometrie.reperage-droite-graduee
   - college-c4-2026.maths.5e.espace-geometrie.reperage-plan
-prerequis: [maths/nombres-decimaux-6e, maths/reperage-droite-6e]
-voirAussi: [maths/nombres-relatifs-droite-graduee-5e, maths/proportionnalite-graphique-5e]
+prerequis: [maths/decimaux-demi-droite-graduee-6e]
+voirAussi: [maths/relatifs-droite-graduee-comparaison-5e, maths/proportionnalite-tableau-graphique-5e]
 dureeLecture: 4
 enBref: >
   Sur une droite graduée, un point est repéré par un nombre, son abscisse. Dans le plan muni d'un repère orthogonal,

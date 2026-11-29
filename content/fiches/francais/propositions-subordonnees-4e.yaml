@@ -1,5 +1,5 @@
 id: francais/propositions-subordonnees-4e
-titre: "Les propositions subordonnées : conjonctive, interrogative indirecte, relative, infinitive, participiale"
+titre: "Les propositions subordonnées : conjonctive, interrogative indirecte, relative"
 matiere: francais
 rattachements:
   - college-c4-2020.francais.4e.etude-de-la-langue.propositions-subordonnees
@@ -7,13 +7,14 @@ prerequis: [francais/relations-entre-propositions-5e, francais/prepositions-adve
 voirAussi: [francais/juxtaposition-coordination-subordination-4e, francais/pronoms-4e]
 dureeLecture: 4
 enBref: >
-  Une proposition subordonnée dépend d'une principale et a une fonction par rapport à elle. On distingue la conjonctive (que, quand…), l'interrogative indirecte (si, où…), la relative (qui, que, dont, où…), l'infinitive et la participiale. Le « que » conjonction ne se confond pas avec le « que » pronom relatif.
+  Une proposition subordonnée dépend d'une principale et a une fonction par rapport à elle. On distingue la conjonctive (que, quand…), l'interrogative indirecte (si, où…), la relative (qui, que, dont, où…). Le « que » conjonction ne se confond pas avec le « que » pronom relatif.
 programme:
   attendus:
     - "Identifier une proposition subordonnée et sa proposition principale."
     - "Distinguer la subordonnée relative de la conjonctive et identifier l'interrogative indirecte."
     - "Repérer sa position et sa fonction (complément du verbe, complément circonstanciel, complément d'un nom)."
-  horsProgramme: []
+  horsProgramme:
+    - "Subordonnées infinitives et participiales (identifiées en 3e)"
 comprendre: |
   Une proposition subordonnée complète une autre et occupe une **fonction** dans la phrase.
   - **Conjonctive** : introduite par une conjonction de subordination. Avec « que », elle est le plus souvent complément du verbe
@@ -22,15 +23,13 @@ comprendre: |
   - **Interrogative indirecte** : question rapportée : « Il demande **si tu viens**. »
   - **Relative** : introduite par un pronom relatif (qui, que, dont, où…), elle complète un nom, l'antécédent : « Le livre **que je lis**
     est passionnant. » Ici « que » reprend « le livre ».
-  - **Infinitive** : verbe à l'infinitif avec son propre sujet : « J'entends **les oiseaux chanter**. »
-  - **Participiale** : verbe au participe avec son sujet : « **Le soleil couché**, nous rentrons. »
-  Pour ne pas confondre les deux « que » : le pronom relatif reprend un nom et on peut le remplacer par « lequel » ; la conjonction
+  Pour ne pas confondre les deux « que » : le pronom relatif reprend un nom et on peut le remplacer par le nom qu'il reprend (« Je lis le livre ») ; la conjonction
   introduit seulement la proposition.
 methode:
   etapes:
-    - "Délimiter la proposition subordonnée (verbe conjugué ou infinitif/participe avec son sujet)."
-    - "Regarder le mot qui l'introduit : conjonction, mot interrogatif, pronom relatif ; ou son absence (infinitive, participiale)."
-    - "Pour « que » : essayer « lequel » ; si c'est possible, c'est un pronom relatif."
+    - "Délimiter la proposition subordonnée (organisée autour d'un verbe conjugué)."
+    - "Regarder le mot qui l'introduit : conjonction, mot interrogatif ou pronom relatif."
+    - "Pour « que » : chercher le nom qu'il reprend (« Le livre que je lis » : je lis le livre) ; si on le trouve, c'est un pronom relatif."
     - "Dire où elle se place et à quoi elle se rattache."
 exemples:
   - enonce: "Nature ? Je pense **que tu as raison**."
@@ -39,15 +38,13 @@ exemples:
     solution: "Conjonctive, complément circonstanciel de temps ; elle peut être déplacée après la principale."
   - enonce: "Nature ? Le livre **que je lis** est passionnant. Il demande **si tu viens**."
     solution: "« Que je lis » : relative, complément de l'antécédent « livre ». « Si tu viens » : interrogative indirecte."
-  - enonce: "Nature ? J'entends **les oiseaux chanter**. **Le soleil couché**, nous rentrons."
-    solution: "Infinitive pour la première, participiale pour la seconde."
 contreExemples:
   - enonce: "Dans « Le livre que je lis », « que » est une conjonction de subordination. (affirmation fausse)"
-    pourquoiFaux: "« Que » reprend « le livre » (on peut dire « lequel ») : c'est un pronom relatif, qui introduit une relative."
+    pourquoiFaux: "« Que » reprend « le livre » (« je lis le livre ») : c'est un pronom relatif, qui introduit une relative."
 erreursFrequentes:
   - erreur: "Confondre « que » relatif et « que » conjonction."
     cause: "Le mot est le même, mais sa nature est différente."
-    commentAider: "Faire la substitution par « lequel » et chercher si « que » représente un nom."
+    commentAider: "Chercher dans la proposition le nom que « que » reprend (« je lis le livre ») pour confirmer que « que » représente un nom."
 expliquer:
   - "Faire un tableau à trois colonnes : le mot qui introduit, la fonction de la subordonnée, un exemple."
   - "Faire déplacer la subordonnée : si elle se déplace, c'est un complément circonstanciel ; si elle suit toujours le verbe, c'est un complément du verbe."
@@ -58,15 +55,20 @@ questions:
   - question: "Que complète une proposition subordonnée relative ?"
     reponseAttendue: "Un nom, son antécédent."
   - question: "Comment distinguer les deux « que » ?"
-    reponseAttendue: "Le relatif remplace un nom et peut devenir « lequel » ; la conjonction introduit seulement la proposition."
+    reponseAttendue: "Le relatif reprend un nom (« le livre que je lis » : je lis le livre) ; la conjonction introduit seulement la proposition."
 vocabulaire:
   - terme: "subordonnée relative"
     definition: "Proposition introduite par un pronom relatif, qui complète un nom."
   - terme: "interrogative indirecte"
     definition: "Question rapportée dans une subordonnée, sans point d'interrogation."
-pourAllerPlusLoin: null
+pourAllerPlusLoin: |
+  Il existe aussi des subordonnées sans mot subordonnant : l'infinitive (« J'entends les oiseaux chanter ») et la participiale (« Le soleil couché, nous rentrons »). Elles sont identifiées plus tard (3e).
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "Infinitives et participiales (identifiées en 3e d'après les repères Eduscol) retirées du cœur et du titre, signalées en horsProgramme et pourAllerPlusLoin."
+      - "Test « que → lequel » faux pour le relatif COD (« le livre lequel je lis ») : remplacé par la recherche du nom repris."
+  majLe: 2026-11-29

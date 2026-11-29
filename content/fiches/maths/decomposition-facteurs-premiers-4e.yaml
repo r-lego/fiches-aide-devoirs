@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.nombres-calculs.decomposition-facteurs-premiers
 prerequis: [maths/nombres-premiers-4e, maths/multiples-diviseurs-5e]
-voirAussi: [maths/fractions-simplifier-4e, maths/divisibilite-problemes-4e]
+voirAussi: [maths/fractions-simplifier-4e, maths/divisibilite-problemes-4e, maths/facteurs-premiers-3e]
 dureeLecture: 4
 enBref: >
   Tout entier supérieur ou égal à 2 s'écrit comme un produit de nombres premiers : $780 = 2^2 \times 3 \times 5 \times 13$.

@@ -1,0 +1,96 @@
+id: francais/genres-litteraires-caracteristiques-3e
+titre: "Les genres littéraires et leurs caractéristiques"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.lire-oeuvres-genres
+  - college-c4-2020.francais.3e.lecture.caracteristiques-esthetique-genres
+prerequis:
+  - francais/reconnaitre-genre-texte-6e
+  - francais/reperes-litteraires-culturels-5e
+voirAussi:
+  - francais/situer-oeuvre-epoque-3e
+  - francais/langue-litteraire-procedes-stylistiques-3e
+dureeLecture: 5
+enBref: >
+  Un genre littéraire est une famille d'œuvres qui partagent des caractéristiques : le récit (roman,
+  nouvelle), la poésie, le théâtre, l'essai, le discours… Savoir reconnaître le genre aide à comprendre
+  ce que l'auteur cherche à faire et à choisir la bonne méthode de lecture.
+programme:
+  attendus:
+    - "Lire des œuvres appartenant à différents genres littéraires."
+    - "Connaître les principaux genres littéraires et leurs caractéristiques majeures."
+    - "Par exemple : repérer la visée argumentative dans des textes de différentes natures (une fable, un discours, un récit de science-fiction)."
+  horsProgramme: []
+comprendre: |
+  Un **genre** regroupe des œuvres qui se ressemblent par leur forme, leur manière de dire et leur but. Le **récit**
+  raconte une histoire : le **roman** est long et développe des personnages et une intrigue ; la **nouvelle** est
+  plus courte, centrée sur une action, et se termine souvent par une **chute** surprenante. Le **conte** et la **fable**
+  racontent une histoire brève ; la fable se termine par une morale. La **poésie** joue sur les mots, les
+  sonorités, le rythme et les images ; elle peut être en vers, rimés ou non, ou en prose (poème en prose). Le **théâtre** est écrit pour
+  être joué : il est fait de dialogues (répliques) et de **didascalies** (indications de jeu), et se divise en
+  actes et scènes. Il comprend des formes comme la comédie, la tragédie, le drame. L'**essai**, le **discours** ou la
+  **lettre** servent à défendre des idées. Un même thème peut être traité dans plusieurs genres. Reconnaître le
+  genre, c'est donc repérer ses indices : mise en page (vers, répliques), narrateur, présence de dialogues,
+  longueur. Pour l'adulte qui aide : demander « à quoi vois-tu que c'est un poème ? une pièce ? une nouvelle ? ».
+methode:
+  etapes:
+    - "Observer la mise en page : paragraphes continus (récit), vers et strophes (poème), répliques et noms de personnages (théâtre)."
+    - "Repérer qui parle : un narrateur (récit), un « je » lyrique (poésie), des personnages qui dialoguent (théâtre), un auteur qui argumente (essai, discours)."
+    - "Chercher l'intention : raconter, émouvoir, faire rire, faire réfléchir, convaincre."
+    - "Relever deux ou trois caractéristiques du genre dans le texte et les citer."
+    - "Rédiger : « Ce texte est … ; on le voit à … ; il cherche à … »."
+  redaction: "Modèle : « Cet extrait appartient au genre théâtral : il est composé de répliques précédées du nom des personnages et de didascalies. L'auteur cherche à faire rire par … »"
+exemples:
+  - enonce: "Guy de Maupassant, « La Parure » (1884) : une femme perd un collier prêté et s'endette pendant dix ans pour le remplacer ; à la fin, on apprend que le collier était faux. De quel genre s'agit-il ?"
+    solution: "Une nouvelle : récit court, centré sur une action, qui se termine par une chute surprenante (le collier était faux)."
+    commentaire: "Œuvre souvent étudiée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Victor Hugo, *Les Misérables* (1862). De quel genre s'agit-il ?"
+    solution: "Un roman : récit très long, avec de nombreux personnages et plusieurs intrigues qui se croisent."
+    commentaire: "Souvent lu en extraits, rarement en entier au collège."
+  - enonce: "Charles Baudelaire, « L'Albatros », dans *Les Fleurs du mal* (1857). De quel genre s'agit-il ?"
+    solution: "Un poème en vers : il est organisé en strophes, joue sur les images (l'albatros représente le poète) et vise à émouvoir et à faire réfléchir."
+  - enonce: "Molière, *Le Malade imaginaire* (1673). De quel genre s'agit-il ?"
+    solution: "Une pièce de théâtre, plus précisément une comédie : elle est écrite pour être jouée (répliques, didascalies) et cherche à faire rire en se moquant d'un travers."
+    commentaire: "Œuvre souvent étudiée ; la pièce a été créée du vivant de Molière, en 1673."
+contreExemples:
+  - enonce: "« La nouvelle est un petit roman. »"
+    pourquoiFaux: "Une nouvelle n'est pas un roman raccourci : elle est brève, resserrée sur un événement ou une situation, avec peu de personnages, et souvent une chute. Le roman développe une intrigue sur la durée."
+  - enonce: "« Un texte en prose n'est jamais de la poésie. »"
+    pourquoiFaux: "Il existe des poèmes en prose, sans vers ni rimes, mais travaillés pour leurs images, leurs sons et leur rythme. La poésie ne se définit pas seulement par la rime."
+erreursFrequentes:
+  - erreur: "Confondre le genre et le thème (par exemple dire « c'est un texte sur l'amour, donc c'est un poème »)."
+    cause: "L'élève regarde le sujet au lieu de la forme."
+    commentAider: "Demander à l'élève de décrire d'abord la forme du texte, puis ce dont il parle."
+  - erreur: "Lire une pièce de théâtre comme un roman, sans tenir compte des didascalies."
+    cause: "L'élève ne perçoit pas que le texte est fait pour être joué."
+    commentAider: "Lui faire lire à voix haute une scène en tenant compte des indications de jeu, ou la jouer à deux."
+expliquer:
+  - "Comparer les genres à des familles de films (comédie, policier, aventure) : on reconnaît le genre à des signes (décor, musique, rythme) comme on reconnaît un genre littéraire à sa forme et à sa manière de dire."
+  - "Faire classer plusieurs textes courts (un extrait de roman, un poème, une scène de théâtre) en demandant de justifier chaque classement par un indice."
+  - "Faire réécrire un même court épisode sous forme de récit, puis de scène de théâtre, pour sentir la différence."
+questions:
+  - question: "À quel genre appartient ce texte ? Quels indices te le montrent ?"
+    reponseAttendue: "Un genre nommé et deux indices précis (mise en page, narrateur, dialogue, vers…)."
+  - question: "Quelle différence fais-tu entre un roman et une nouvelle ?"
+    reponseAttendue: "Longueur et développement différents ; nouvelle brève, centrée sur un événement, souvent avec une chute."
+  - question: "Pourquoi la fable est-elle un récit qui argumente ?"
+    reponseAttendue: "Elle raconte une histoire brève pour illustrer une leçon (la morale), donc pour défendre une idée."
+  - question: "Pourquoi les didascalies sont-elles importantes dans une pièce de théâtre ?"
+    reponseAttendue: "Elles indiquent comment jouer (gestes, lieu, ton) : le texte est fait pour être mis en scène."
+vocabulaire:
+  - terme: "genre littéraire"
+    definition: "Famille d'œuvres qui partagent des caractéristiques de forme et de but (roman, poésie, théâtre…)."
+  - terme: "chute"
+    definition: "Fin brusque et surprenante d'une nouvelle."
+  - terme: "didascalie"
+    definition: "Indication de l'auteur dans une pièce de théâtre sur les gestes, les lieux ou le ton."
+  - terme: "poème en prose"
+    definition: "Poème écrit sans vers, mais travaillé pour ses images, ses sons et son rythme."
+pourAllerPlusLoin: |
+  Facultatif : comparer comment un même thème (la ville, la guerre, l'amour) est traité dans un poème,
+  un récit et une pièce de théâtre. On voit ainsi que le genre influence la manière de dire.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

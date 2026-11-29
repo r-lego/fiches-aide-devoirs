@@ -17,7 +17,7 @@ programme:
   horsProgramme: []
 comprendre: |
   La ponctuation n'est pas décorative : elle indique la structure de la phrase.
-  - La **virgule** sépare des éléments d'une énumération, isole un complément détaché ou une apposition (« Léa, fatiguée, s'est endormie »), encadre une incise. Elle ne sépare jamais le sujet de son verbe.
+  - La **virgule** sépare des éléments d'une énumération, isole un complément détaché ou une apposition (« Léa, fatiguée, s'est endormie »), encadre une incise. En général, elle ne sépare pas le sujet de son verbe (sauf pour encadrer un élément détaché : « Léa, fatiguée, s'est endormie »).
   - Le **point-virgule** relie deux propositions indépendantes proches par le sens : « Il pleuvait ; nous sommes restés à la maison. »
   - Les **deux-points** annoncent une explication, une énumération ou des paroles rapportées.
   - Les **tirets** marquent le changement de locuteur dans un dialogue ou encadrent une incise ; les **parenthèses** isolent une précision ; les **guillemets** encadrent des paroles ou une citation.
@@ -69,5 +69,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « ne sépare jamais le sujet de son verbe » nuancé (virgules encadrant un élément détaché)."
+  majLe: 2026-11-29

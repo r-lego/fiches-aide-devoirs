@@ -3,7 +3,7 @@ titre: "Passer d'un mode de représentation d'une fonction à un autre"
 matiere: maths
 rattachements:
   - college-c4-2020.maths.3e.donnees-fonctions.modes-representation-fonction
-prerequis: [maths/fonction-vocabulaire-notations-3e, maths/graphique-cartesien-points-5e, maths/en-fonction-de-tableau-valeurs-5e]
+prerequis: [maths/fonction-vocabulaire-notations-3e, maths/graphique-cartesien-points-5e, maths/lecture-graphique-image-antecedent-4e]
 voirAussi: [maths/fonction-image-antecedent-3e, maths/fonction-affine-representation-3e]
 dureeLecture: 5
 enBref: >

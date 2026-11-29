@@ -6,7 +6,7 @@ rattachements:
   - college-c4-2026.maths.5e.donnees-probabilites.lire-tableaux-diagrammes
   - college-c4-2026.maths.5e.donnees-probabilites.representer-donnees
   - college-c4-2026.maths.5e.donnees-probabilites.choisir-representation
-prerequis: [maths/lire-tableaux-diagrammes-6e]
+prerequis: [maths/lecture-tableaux-diagrammes-6e]
 voirAussi: [maths/effectifs-frequences-5e, maths/graphique-cartesien-points-5e]
 dureeLecture: 5
 enBref: >

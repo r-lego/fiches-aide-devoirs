@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-situations
   - college-c4-2026.maths.5e.proportionnalite-fonctions.proportionnalite-reconnaitre
-prerequis: [maths/proportionnalite-6e]
+prerequis: [maths/proportionnalite-definition-6e]
 voirAussi: [maths/proportionnalite-coefficient-procedures-5e, maths/proportionnalite-tableau-graphique-5e]
 dureeLecture: 5
 enBref: >

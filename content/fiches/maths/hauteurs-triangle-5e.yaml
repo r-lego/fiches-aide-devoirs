@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.hauteurs
   - college-c4-2026.maths.5e.espace-geometrie.hauteurs-concourantes
-prerequis: [maths/droites-perpendiculaires-6e, maths/automatismes-triangles-5e]
+prerequis: [maths/automatismes-triangles-5e]
 voirAussi: [maths/aire-triangle-5e, maths/medianes-triangle-5e, maths/mediatrices-cercle-circonscrit-5e]
 dureeLecture: 4
 enBref: >

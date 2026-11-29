@@ -4,8 +4,8 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.espace-geometrie.pythagore
   - college-c4-2026.maths.4e.espace-geometrie.pythagore
-prerequis: [maths/racine-carree, maths/carres-parfaits]
-voirAussi: [maths/thales, maths/cosinus]
+prerequis: [maths/racine-carree-4e]
+voirAussi: [maths/thales-4e, maths/cosinus-4e]
 dureeLecture: 5
 enBref: >
   Dans un triangle rectangle, le carré du plus grand côté (l'hypoténuse) est égal à la somme

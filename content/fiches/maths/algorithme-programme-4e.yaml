@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2020.maths.4e.algorithmique-programmation.algorithme-programme
 prerequis: [maths/programme-sequence-entrees-sorties-5e, maths/sequences-instructions-6e]
-voirAussi: [maths/boucles-conditions-4e, maths/variable-informatique-4e]
+voirAussi: [maths/boucles-conditions-4e, maths/variable-informatique-4e, maths/algorithme-programme-3e]
 dureeLecture: 4
 enBref: >
   Un algorithme est une suite d'instructions précises, dans un ordre donné, qui permet de résoudre un problème. Un

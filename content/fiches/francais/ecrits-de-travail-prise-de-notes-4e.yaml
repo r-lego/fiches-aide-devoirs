@@ -1,0 +1,82 @@
+id: francais/ecrits-de-travail-prise-de-notes-4e
+titre: "Écrire pour penser et apprendre : résumer, expliquer sa démarche, prendre des notes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.ecrits-de-travail-reflexifs
+  - college-c4-2020.francais.4e.ecriture.prise-de-notes
+prerequis:
+  - francais/ecrire-pour-apprendre-memoriser-5e
+  - francais/apprendre-sa-lecon-trace-ecrite-6e
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  L'écrit n'est pas qu'un produit à rendre : c'est un outil pour penser. En 4e, l'élève résume un document, explique et
+  justifie la démarche qu'il a suivie, réalise une fiche de révision et apprend quelques techniques de prise de notes
+  (phrases, énoncés succincts, mots-clés).
+programme:
+  attendus:
+    - "Utiliser l'écrit pour penser et pour apprendre : résumer un document, prendre des notes sur un texte, expliquer la démarche choisie ; la pratique de l'écrit devient plus réflexive, pour expliquer et justifier."
+    - "Connaître quelques techniques et usages de la prise de notes (par exemple prendre en note les idées essentielles d'un exposé sous une forme qui convient)."
+    - "Réaliser une fiche de révision à partir d'un cours, sous la forme qui convient à sa façon d'apprendre."
+  horsProgramme:
+    - "Méthodes de prise de notes normalisées ou abréviations complexes : chaque élève trouve la forme qui lui convient."
+comprendre: |
+  Écrire aide à **penser** : on y voit plus clair en mettant ses idées par écrit. À ce niveau, trois pratiques. Le **résumé** garde
+  l'essentiel d'un document, avec ses mots, en bien plus court. L'**écrit réflexif** consiste à **expliquer et justifier** : « J'ai
+  choisi cette méthode parce que… », « J'ai trouvé la réponse en… » ; l'élève raconte et explique sa démarche. Enfin la **prise de notes** :
+  noter, pendant une écoute (cours, exposé d'un camarade) ou une lecture, **l'essentiel** sous une forme rapide et personnelle : mots-clés, phrases
+  très courtes, flèches, schémas. On ne cherche pas à tout écrire.
+  La **fiche de révision** réorganise un cours : titres, définitions, exemples, schéma, dans la forme qui convient à celui qui apprend (carte mentale, tableau, liste).
+  Pour l'adulte : regarder les notes de l'élève et demander « Tu comprendras encore ça dans quinze jours ? ».
+methode:
+  etapes:
+    - "Avant de noter : se demander quel est le but (retenir, réviser, préparer un exposé)."
+    - "Repérer les informations principales et les mots-clés ; ignorer les détails."
+    - "Noter vite : mots-clés, abréviations personnelles, flèches, numéros pour ordonner."
+    - "Relire juste après pour compléter ce qui manque et mettre en forme."
+    - "Pour résumer ou réviser : réduire à l'essentiel, avec ses mots et un titre par idée."
+  redaction: "Modèle d'écrit réflexif : « Pour résoudre cet exercice, j'ai d'abord … ; j'ai choisi … parce que … ; la difficulté a été … ; la prochaine fois, je … »"
+exemples:
+  - enonce: "Prendre en note l'idée essentielle de : « Les abeilles butinent les fleurs pour récolter le nectar, qu'elles transforment en miel ; en passant de fleur en fleur, elles transportent aussi le pollen et favorisent la reproduction des plantes. »"
+    solution: "Notes : abeilles → nectar → miel ; pollen transporté → reproduction des plantes. Les mots-clés et les flèches suffisent."
+    commentaire: "Les notes sont personnelles : une autre forme (phrases succinctes) est aussi correcte."
+  - enonce: "Un élève résout un exercice et doit « expliquer la démarche ». Que peut-il écrire ?"
+    solution: "« J'ai relu l'énoncé, j'ai entouré les mots importants, j'ai fait un brouillon avec un schéma, puis j'ai vérifié mon résultat. Mon erreur venait d'un mot oublié. »"
+    commentaire: "Justifier, c'est dire pourquoi on a procédé ainsi."
+  - enonce: "Réaliser une fiche de révision à partir d'une leçon de grammaire."
+    solution: "Un titre, la définition en une phrase, deux exemples en couleur, une erreur à éviter. Un élève qui aime les images pourra faire une carte mentale."
+    commentaire: "On choisit la forme qui aide à apprendre."
+contreExemples:
+  - enonce: "« Pour prendre de bonnes notes, il faut écrire des phrases complètes pour tout ce que dit le professeur. »"
+    pourquoiFaux: "On n'a pas le temps et on perd l'essentiel. Une bonne prise de notes sélectionne : mots-clés et énoncés succincts."
+erreursFrequentes:
+  - erreur: "Recopier le texte presque en entier au lieu de résumer."
+    cause: "L'élève n'ose pas choisir ce qui est important."
+    commentAider: "Fixer une limite (trois lignes) et demander de souligner d'abord les mots indispensables."
+  - erreur: "Notes illisibles ou incompréhensibles quelques jours plus tard."
+    cause: "Les abréviations ne sont pas stables, rien n'est structuré."
+    commentAider: "Utiliser quelques signes toujours les mêmes, des titres, et relire le soir même."
+expliquer:
+  - "Comparer la prise de notes à un SMS : on garde l'essentiel pour être compris vite, pas tous les mots."
+  - "S'entraîner avec un court reportage radio ou vidéo : prendre des notes, puis reconstituer le contenu à l'oral."
+  - "Faire deux fiches de révision (liste, carte mentale) et choisir laquelle aide à apprendre."
+questions:
+  - question: "Quelle est l'idée essentielle de ce passage ?"
+    reponseAttendue: "Une phrase courte qui garde l'information principale."
+  - question: "Quels sont les mots-clés à noter ?"
+    reponseAttendue: "Quelques mots indispensables (noms, verbes, chiffres) et non des phrases entières."
+  - question: "Comment as-tu trouvé ta réponse ?"
+    reponseAttendue: "Une démarche expliquée étape par étape, avec une justification."
+  - question: "Comprendras-tu encore tes notes dans quelques jours ?"
+    reponseAttendue: "Oui si elles sont structurées, avec des titres et des signes toujours identiques."
+vocabulaire:
+  - terme: "résumé"
+    definition: "Version courte d'un texte qui garde l'essentiel, avec ses propres mots."
+  - terme: "mot-clé"
+    definition: "Mot essentiel qui permet de retrouver une idée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

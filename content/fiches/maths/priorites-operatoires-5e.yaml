@@ -4,7 +4,7 @@ matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.nombres-calcul.priorites-operatoires
   - college-c4-2026.maths.5e.nombres-calcul.enchainer-operations
-prerequis: [maths/priorites-operatoires-6e]
+prerequis: []
 voirAussi: [maths/traduire-expression-5e, maths/puissances-valeur-numerique-5e]
 dureeLecture: 4
 enBref: >

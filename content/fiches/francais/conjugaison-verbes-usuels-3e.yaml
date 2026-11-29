@@ -23,7 +23,7 @@ comprendre: |
   Les verbes du 3e groupe ont des bases verbales qui changent : « faire » (nous faisons, vous faites, ils font), « aller » (vais, allons, ir-), « dire » (vous dites), « venir » (ils viennent, je viendrai),
   « pouvoir » (je peux, nous pouvons, je pourrai), « voir » (je verrai), « vouloir » (je veux, je voudrai), « prendre » (ils prennent), « savoir » (je sais, je saurai),
   « falloir » (impersonnel : il faut, il fallait, il faudra) et « valoir » (il vaut, ils valent, il vaudra).
-  Pour les mémoriser, on s'appuie sur les régularités (les terminaisons du futur et du conditionnel sont les mêmes pour tous) et on s'entraîne à tous les temps étudiés.
+  Pour les mémoriser, on s'appuie sur les régularités (le futur et le conditionnel présent ont la même base verbale pour un verbe donné) et on s'entraîne à tous les temps étudiés.
 methode:
   etapes:
     - "Identifier le groupe du verbe, ou le reconnaître comme verbe irrégulier."
@@ -73,5 +73,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « terminaisons du futur et du conditionnel les mêmes pour tous » inexact (-rai/-rais) corrigé en « même base verbale ». Toutes les formes conjuguées recalculées : justes."
+  majLe: 2026-11-29

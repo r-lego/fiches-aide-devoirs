@@ -21,8 +21,7 @@ comprendre: |
   À l'écrit, le lecteur est absent : tout doit être dans le texte. On écrit des phrases complètes, on garde le « ne » de la négation, on ponctue, on
   accorde, on choisit un registre adapté à la situation (souvent le registre courant).
   **Transposer de l'oral à l'écrit**, c'est donc supprimer les hésitations et les répétitions inutiles, compléter les phrases, remplacer les mots familiers, ponctuer.
-  **De l'écrit à l'oral**, on fait l'inverse : on raccourcit les phrases trop longues, on répète une idée importante, on soigne l'intonation. L'écrit agit
-  aussi sur l'oral par les **liaisons** (« les enfants_ont »), et l'oral sur l'écrit par l'**élision** (« l'ami », « j'ai »).
+  **De l'écrit à l'oral**, on fait l'inverse : on raccourcit les phrases trop longues, on répète une idée importante, on soigne l'intonation. À l'oral soigné, on fait les **liaisons** (« les enfants_ont ») ; à l'écrit, l'**élision** est notée par l'apostrophe (« l'ami », « j'ai »).
 methode:
   etapes:
     - "Lire (ou écouter) l'énoncé de départ et repérer à qui il s'adresse et dans quelle situation."
@@ -70,5 +69,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
-  majLe: 2026-11-28
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : affirmation inventée « l'écrit agit sur l'oral par les liaisons, l'oral sur l'écrit par l'élision » remplacée par une formulation exacte."
+  majLe: 2026-11-29

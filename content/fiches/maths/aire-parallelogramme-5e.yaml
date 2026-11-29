@@ -3,7 +3,7 @@ titre: "Calculer l'aire d'un parallélogramme et de figures complexes"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.aire-parallelogramme
-prerequis: [maths/aire-rectangle-6e, maths/aire-triangle-5e]
+prerequis: [maths/aires-6e, maths/aire-triangle-5e]
 voirAussi: [maths/conversions-longueurs-aires-5e, maths/parallelogramme-proprietes-5e]
 dureeLecture: 4
 enBref: >

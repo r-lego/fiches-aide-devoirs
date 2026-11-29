@@ -1,0 +1,94 @@
+id: francais/situer-oeuvre-epoque-3e
+titre: "Situer une œuvre dans son époque : repères d'histoire littéraire et culturelle"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.lecture.lire-textes-epoques
+  - college-c4-2020.francais.3e.lecture.situer-oeuvre-epoque-contexte
+  - college-c4-2020.francais.3e.lecture.reperes-histoire-litteraire
+prerequis:
+  - francais/reperes-litteraires-culturels-5e
+voirAussi:
+  - francais/genres-litteraires-caracteristiques-3e
+  - francais/agir-dans-la-cite-individu-pouvoir-3e
+dureeLecture: 5
+enBref: >
+  Une œuvre est liée à l'époque où elle est écrite : événements, idées, goûts. En 3e, l'élève lit des
+  textes de différentes époques en lien avec le programme d'histoire, retient quelques grands repères
+  et sait s'appuyer sur ses connaissances historiques pour éclairer un texte.
+programme:
+  attendus:
+    - "Lire des textes appartenant à différentes époques, en lien avec le programme d'histoire."
+    - "Situer les œuvres lues dans leur époque et leur contexte de création."
+    - "Avoir des repères d'histoire littéraire et culturelle, en lien avec le programme d'histoire."
+    - "Par exemple : enrichir et appuyer l'analyse d'un poème engagé du XXe siècle par ses connaissances historiques sur la Seconde Guerre mondiale."
+  horsProgramme:
+    - "Mémoriser une liste d'écrivains et de dates : on cherche des repères qui servent à comprendre les textes lus."
+comprendre: |
+  Pour comprendre un texte, il est utile de savoir **quand** et **dans quelles circonstances** il a été écrit. Voici
+  des repères simples, à adapter aux œuvres lues : le **Moyen Âge** (du Ve au XVe siècle), la **Renaissance**
+  (XVIe siècle), le **XVIIe siècle** (classicisme, Molière, La Fontaine), le **XVIIIe siècle** (siècle des Lumières,
+  Voltaire), le **XIXe siècle** (romantisme, réalisme, Hugo) et le **XXe siècle** (guerres mondiales, avant-gardes
+  artistiques, engagement). En 3e, le programme d'histoire du XXe siècle (« L'Europe, un théâtre majeur des
+  guerres totales ») éclaire les œuvres lues en français. Le **contexte** d'une œuvre est l'ensemble des événements
+  et des idées qui l'entourent : une œuvre peut dénoncer, soutenir, se souvenir ou s'évader. Pour situer une
+  œuvre : relever la date, l'auteur, la situation historique, puis se demander ce que le texte dit de son époque
+  ou en réponse à elle. Pour l'adulte qui aide : demander « qu'est-ce qui se passe à ce moment-là dans le
+  monde ? en quoi cela éclaire-t-il le texte ? ».
+methode:
+  etapes:
+    - "Relever la date de publication ou de composition, le nom de l'auteur et le titre."
+    - "Situer l'époque sur une frise (siècle, événement important) et se rappeler le cours d'histoire correspondant."
+    - "Chercher dans le texte des allusions à cette époque (mots, événements, personnes, valeurs)."
+    - "Expliquer en quoi le contexte éclaire le sens du texte (pourquoi l'auteur écrit ainsi à ce moment-là)."
+    - "Rédiger : « Ce texte est écrit en … (date). À cette époque, … Cela explique que … »."
+  redaction: "Modèle : « Ce poème a été publié en 1942, pendant l'Occupation. À cette époque, la liberté de parole était interdite. Le poète la célèbre pour résister. Cela montre que … »"
+exemples:
+  - enonce: "Voltaire, *Candide* (1759). Quel est le contexte ?"
+    solution: "Le XVIIIe siècle, siècle des Lumières : les écrivains critiquent l'intolérance, l'injustice et les guerres au nom de la raison. Voltaire s'en sert pour dénoncer les excès de son temps."
+    commentaire: "Œuvre souvent étudiée ; à confirmer avec le choix de l'enseignant."
+  - enonce: "Victor Hugo, *Les Châtiments* (1853). Quel est le contexte ?"
+    solution: "Le Second Empire : Napoléon III a pris le pouvoir par un coup d'État en 1851 ; Hugo, en exil, publie un recueil de poèmes satiriques et indignés contre lui."
+    commentaire: "Recueil souvent étudié par extraits ; l'exil de Hugo explique la violence du ton."
+  - enonce: "Paul Éluard, « Liberté » (1942). Quel est le contexte ?"
+    solution: "L'Occupation de la France pendant la Seconde Guerre mondiale : le poème est publié en pleine période de censure ; il devient un symbole de la Résistance."
+    commentaire: "Poème souvent étudié en lien avec l'histoire du XXe siècle. À vérifier avec la version étudiée en classe."
+  - enonce: "Quelle information historique faut-il connaître pour bien comprendre un poème publié en 1942 en France ?"
+    solution: "La France est alors occupée par l'armée allemande ; la liberté d'expression est contrôlée ; des écrivains publient clandestinement ou en utilisant des images pour résister."
+contreExemples:
+  - enonce: "« Un texte ancien ne peut rien nous dire aujourd'hui, car l'époque est trop différente. »"
+    pourquoiFaux: "Les œuvres du passé parlent de sentiments, de justice, de pouvoir, de liberté qui nous concernent encore ; le contexte aide à les comprendre sans les enfermer dans leur époque."
+  - enonce: "« Pour comprendre un texte, il suffit de connaître la date à laquelle il a été écrit. »"
+    pourquoiFaux: "La date n'est qu'un repère. Il faut aussi savoir ce qui se passait, ce que l'auteur voulait dire et comment le texte réagit à son époque."
+erreursFrequentes:
+  - erreur: "Plaquer des connaissances historiques sans les relier au texte."
+    cause: "L'élève récite son cours d'histoire au lieu d'analyser les indices du texte."
+    commentAider: "Demander : « Quel mot ou quelle phrase du texte te fait penser à cet événement ? »"
+  - erreur: "Situer l'œuvre à une mauvaise époque (confondre les siècles)."
+    cause: "Les repères chronologiques ne sont pas mémorisés."
+    commentAider: "Utiliser une frise simple avec quelques œuvres et événements, à compléter au fil des lectures."
+expliquer:
+  - "Comparer avec une photographie de famille : on la comprend mieux en connaissant la date, le lieu et les circonstances. De même, une œuvre se comprend mieux avec son contexte."
+  - "Construire avec l'élève une frise à compléter au fil de l'année : on y place chaque œuvre lue et un événement important de son époque."
+  - "Choisir un texte court et lui demander : « Si ce texte avait été écrit cent ans plus tôt, qu'est-ce qui serait différent ? »"
+questions:
+  - question: "En quelle année ce texte a-t-il été écrit ? Dans quel siècle se situe-t-on ?"
+    reponseAttendue: "Une date, un siècle et le repère correspondant (par exemple XVIIIe siècle, Lumières)."
+  - question: "Que se passe-t-il à cette époque dans l'histoire ?"
+    reponseAttendue: "Un événement ou une situation importante, relié au cours d'histoire."
+  - question: "Quel mot ou quelle idée du texte montre le lien avec cette époque ?"
+    reponseAttendue: "Une citation ou une idée précise du texte reliée à l'événement."
+  - question: "Pourquoi l'auteur écrit-il ce texte à ce moment-là ?"
+    reponseAttendue: "Une intention (dénoncer, résister, témoigner, espérer) appuyée sur le contexte."
+vocabulaire:
+  - terme: "contexte"
+    definition: "Ensemble des événements et des idées de l'époque où une œuvre est créée."
+  - terme: "siècle des Lumières"
+    definition: "XVIIIe siècle, où des penseurs et des écrivains défendent la raison, la tolérance et la liberté."
+  - terme: "engagement"
+    definition: "Fait de prendre position, par ses écrits, dans les débats ou les combats de son époque."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-11-29

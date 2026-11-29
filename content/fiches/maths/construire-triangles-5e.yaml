@@ -3,7 +3,7 @@ titre: "Construire un triangle à partir de données partielles"
 matiere: maths
 rattachements:
   - college-c4-2026.maths.5e.espace-geometrie.construire-triangles
-prerequis: [maths/triangles-particuliers-6e, maths/angles-6e]
+prerequis: [maths/triangles-angles-6e, maths/angles-6e]
 voirAussi: [maths/somme-angles-triangle-5e, maths/rediger-une-demonstration]
 dureeLecture: 5
 enBref: >
