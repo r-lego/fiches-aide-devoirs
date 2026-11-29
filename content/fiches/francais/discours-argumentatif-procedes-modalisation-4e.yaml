@@ -1,0 +1,91 @@
+id: francais/discours-argumentatif-procedes-modalisation-4e
+titre: "Le discours argumentatif : fonctions, procédés et modalisation"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.discours-argumentatif
+  - college-c4-2020.francais.4e.ecriture.procedes-argumentation
+  - college-c4-2020.francais.4e.ecriture.modalisation
+prerequis:
+  - francais/ecrire-texte-argumentatif-5e
+voirAussi:
+  - francais/structurer-texte-argumentatif-4e
+  - francais/debat-oral-4e
+dureeLecture: 5
+enBref: >
+  Un discours argumentatif cherche à convaincre ou à persuader. L'élève apprend à reconnaître la thèse (l'idée défendue), les
+  arguments et les exemples, à repérer les procédés qui étayent l'argumentation (organisation, choix des exemples) et à
+  utiliser la modalisation pour nuancer ou marquer son jugement.
+programme:
+  attendus:
+    - "Connaître les principales fonctions et caractéristiques des discours argumentatifs."
+    - "Repérer et identifier des procédés destinés à étayer une argumentation : organisation du propos, choix des exemples, modalisation."
+    - "Savoir recourir à la modalisation dans ses propres écrits."
+  horsProgramme:
+    - "Typologie savante des raisonnements (déduction, induction, syllogisme) : on reste sur thèse, arguments, exemples."
+comprendre: |
+  **Argumenter**, c'est défendre une idée avec des raisons pour amener l'autre à la partager. Un discours argumentatif a une
+  **thèse** (l'opinion défendue), des **arguments** (les raisons) et des **exemples** (des faits précis qui illustrent chaque argument). Il peut
+  chercher à **convaincre** (par la raison) ou à **persuader** (en touchant les émotions). Les **procédés** qui le renforcent : une
+  **organisation** claire (arguments ordonnés, du moins fort au plus fort, par exemple, avec des mots de liaison), des **exemples
+  bien choisis** (précis, vérifiables, parlants) et la **modalisation**.
+  La **modalisation** exprime l'attitude de celui qui parle : degré de certitude ou jugement. On la marque par des mots comme « peut-être », « sans doute », « certainement »,
+  par des verbes (« il semble que », « je crois », « on peut penser »), par le conditionnel (« ce serait… ») ou par des mots qui jugent (« malheureusement », « heureusement »,
+  « absurde »). Bien dosée, elle rend un propos nuancé et honnête ; en trop, elle l'affaiblit.
+  Pour l'adulte : demander « Quelle idée est défendue ? Quelles raisons ? Quel exemple ? ».
+methode:
+  etapes:
+    - "Trouver la thèse : quelle opinion est défendue ?"
+    - "Relever les arguments : quelles raisons sont données ? Les numéroter."
+    - "Repérer l'exemple qui illustre chaque argument."
+    - "Observer l'organisation (ordre des arguments, mots de liaison) et la modalisation (mots de certitude, de doute, de jugement)."
+    - "Pour écrire : choisir ses arguments, un exemple par argument, et doser la modalisation."
+  redaction: "Modèle : « L'auteur défend l'idée que … Il avance d'abord que … ; il l'illustre par l'exemple de … Il emploie « sans doute » pour nuancer son propos. »"
+exemples:
+  - enonce: "« Il faut lire davantage. D'abord, la lecture enrichit le vocabulaire : un élève qui lit beaucoup connaît plus de mots. Ensuite, elle apaise : beaucoup de lecteurs lisent le soir pour se détendre. » Repérer thèse, arguments et exemples."
+    solution: "Thèse : il faut lire davantage. Argument 1 : la lecture enrichit le vocabulaire (exemple : l'élève qui lit connaît plus de mots). Argument 2 : elle apaise (exemple : lire le soir)."
+    commentaire: "« D'abord », « ensuite » marquent l'organisation."
+  - enonce: "Repérer la modalisation : « Le collège devrait peut-être commencer plus tard, car il semble que les élèves soient fatigués. »"
+    solution: "Le conditionnel « devrait », l'adverbe « peut-être » et « il semble que » expriment un propos nuancé (doute, prudence), non une certitude."
+    commentaire: "La modalisation s'écrit avec des mots, un verbe ou un mode (conditionnel)."
+  - enonce: "Deux exemples pour l'argument « Le sport aide à se concentrer » : « Mon cousin fait du sport » ou « Une classe qui commence la journée par une activité physique est plus attentive. » Lequel choisir ?"
+    solution: "Le second : plus général, précis et convaincant. Le premier est un cas isolé, peu parlant."
+    commentaire: "Un exemple doit illustrer l'argument."
+contreExemples:
+  - enonce: "« Un bon texte argumentatif doit éviter toute nuance et affirmer chaque idée comme une certitude absolue. »"
+    pourquoiFaux: "Un propos trop catégorique perd en crédibilité. La modalisation permet de nuancer et de montrer qu'on connaît les limites de son idée."
+erreursFrequentes:
+  - erreur: "Donner une opinion sans argument (« Je pense que c'est nul »)."
+    cause: "L'élève confond opinion et argumentation."
+    commentAider: "Demander « Pourquoi ? » puis « Peux-tu donner un exemple ? »."
+  - erreur: "Confondre argument et exemple."
+    cause: "Les deux semblent « donner des raisons »."
+    commentAider: "Expliquer : l'argument est l'idée qui soutient la thèse ; l'exemple est un fait précis qui l'illustre."
+expliquer:
+  - "Comparer à un tribunal : la thèse est l'accusation, les arguments sont les raisons, les exemples sont les preuves."
+  - "Faire défendre une même opinion avec une phrase très catégorique, puis nuancée, et comparer."
+  - "Faire souligner dans un texte les mots de liaison qui ordonnent les arguments."
+questions:
+  - question: "Quelle est l'idée défendue par l'auteur ?"
+    reponseAttendue: "La thèse formulée en une phrase."
+  - question: "Quelles raisons donne-t-il, et quel exemple pour chacune ?"
+    reponseAttendue: "Au moins deux arguments, chacun associé à un exemple précis."
+  - question: "Quels mots nuancent ou renforcent le propos ?"
+    reponseAttendue: "Des mots de modalisation relevés (peut-être, sans doute, il semble que, conditionnel…) avec leur effet."
+  - question: "Dans quel ordre les arguments sont-ils présentés ? Pourquoi ?"
+    reponseAttendue: "Un ordre repéré (du moins fort au plus fort, ou autre) avec les mots de liaison."
+vocabulaire:
+  - terme: "thèse"
+    definition: "Idée ou opinion défendue dans un texte argumentatif."
+  - terme: "argument"
+    definition: "Raison avancée pour soutenir la thèse."
+  - terme: "modalisation"
+    definition: "Façon dont celui qui parle exprime sa certitude, son doute ou son jugement."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples recalculés et vérifiés, rattachements couverts dans le cœur de la fiche ; aucune erreur factuelle."
+  majLe: 2026-11-29

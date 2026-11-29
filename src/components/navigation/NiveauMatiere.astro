@@ -12,6 +12,7 @@ import Icone from '../ui/Icone.astro';
 import type { MatiereId } from '../../schemas';
 import { loadFiches, loadMatieres, loadProgrammes, loadReferentiels } from '../../lib/data';
 import { anneeCourante, programmeEnVigueur } from '../../lib/programmes';
+import { renderMarkdownInline } from '../../lib/markdown';
 import { anneesAGenerer, estAutomatisme, fichesParDomaine, resoudreNiveauMatiere, tronquer } from '../../lib/referentiel';
 import { NIVEAUX, type AnneeScolaire, type Niveau } from '../../schemas/common';
 
@@ -147,7 +148,7 @@ const description = programme
                 {g.fiches.map((f) => (
                   <li>
                     <Carte titre={f.titre} href={`/fiches/${f.id}/`} matiere={matiere.id as MatiereId}>
-                      <span class="fiche-resume">{tronquer(f.enBref, 110)}</span>
+                      <span class="fiche-resume" set:html={renderMarkdownInline(tronquer(f.enBref, 110))} />
                       <span class="fiche-duree">
                         <Icone nom="horloge" taille={14} /> {f.dureeLecture} min de lecture
                       </span>

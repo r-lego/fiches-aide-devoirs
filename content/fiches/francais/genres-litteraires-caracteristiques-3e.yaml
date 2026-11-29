@@ -25,7 +25,7 @@ comprendre: |
   Un **genre** regroupe des œuvres qui se ressemblent par leur forme, leur manière de dire et leur but. Le **récit**
   raconte une histoire : le **roman** est long et développe des personnages et une intrigue ; la **nouvelle** est
   plus courte, centrée sur une action, et se termine souvent par une **chute** surprenante. Le **conte** et la **fable**
-  racontent une histoire brève ; la fable se termine par une morale. La **poésie** joue sur les mots, les
+  racontent une histoire brève ; la fable comporte une morale, souvent placée à la fin. La **poésie** joue sur les mots, les
   sonorités, le rythme et les images ; elle peut être en vers, rimés ou non, ou en prose (poème en prose). Le **théâtre** est écrit pour
   être joué : il est fait de dialogues (répliques) et de **didascalies** (indications de jeu), et se divise en
   actes et scènes. Il comprend des formes comme la comédie, la tragédie, le drame. L'**essai**, le **discours** ou la
@@ -46,7 +46,7 @@ exemples:
     commentaire: "Œuvre souvent étudiée. À confirmer avec le choix de l'enseignant."
   - enonce: "Victor Hugo, *Les Misérables* (1862). De quel genre s'agit-il ?"
     solution: "Un roman : récit très long, avec de nombreux personnages et plusieurs intrigues qui se croisent."
-    commentaire: "Souvent lu en extraits, rarement en entier au collège."
+    commentaire: "Souvent lu par extraits."
   - enonce: "Charles Baudelaire, « L'Albatros », dans *Les Fleurs du mal* (1857). De quel genre s'agit-il ?"
     solution: "Un poème en vers : il est organisé en strophes, joue sur les images (l'albatros représente le poète) et vise à émouvoir et à faire réfléchir."
   - enonce: "Molière, *Le Malade imaginaire* (1673). De quel genre s'agit-il ?"
@@ -92,5 +92,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « la fable se termine par une morale » nuancé (morale souvent à la fin, parfois au début)."
   majLe: 2026-11-29

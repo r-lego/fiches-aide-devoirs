@@ -1,0 +1,97 @@
+id: francais/visions-poetiques-du-monde-3e
+titre: "Visions poétiques du monde : poésie et nature, du romantisme à nos jours"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.culture-litteraire.visions-poetiques-du-monde
+prerequis:
+  - francais/voyager-en-poesie-5e
+  - francais/poesie-mots-et-merveilles-6e
+voirAussi:
+  - francais/langue-litteraire-procedes-stylistiques-3e
+  - francais/genres-litteraires-caracteristiques-3e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait découvrir des poèmes et des textes de prose poétique, du romantisme à nos jours.
+  La poésie joue de toutes les ressources de la langue pour célébrer le monde, la nature et notre
+  présence au monde, ou pour s'interroger sur leur sens ; chaque poète a sa vision.
+programme:
+  attendus:
+    - "Découvrir des œuvres et des textes relevant principalement de la poésie, du romantisme à nos jours."
+    - "Comprendre que la poésie joue de toutes les ressources de la langue pour célébrer et intensifier notre présence au monde, et pour en interroger le sens."
+    - "Percevoir le rôle central du rapport à la nature dans cette célébration du « chant du monde »."
+    - "Cultiver la sensibilité à la beauté des textes poétiques et s'interroger sur le rapport au monde qu'ils invitent le lecteur à éprouver par l'expérience de leur lecture."
+  horsProgramme:
+    - "Exiger la connaissance d'une œuvre précise : le choix des poèmes revient à l'enseignant."
+comprendre: |
+  Un poème ne se contente pas de décrire le monde : il le fait **voir autrement** et **ressentir**. Le poète choisit
+  des mots pour leur **sens**, leur **sonorité** et leur **rythme**, et joue des **images** (comparaisons, métaphores,
+  personnifications). Depuis le **romantisme** (début du XIXe siècle), beaucoup de poètes expriment ce qu'ils
+  ressentent devant la nature : un paysage devient le miroir d'un sentiment. D'autres poètes, plus tard, regardent
+  les objets du quotidien (Ponge), la ville (Baudelaire, Apollinaire), les êtres et les saisons, avec des formes
+  nouvelles : vers libres, poèmes en prose. Chaque poète a donc sa **vision du monde**, qui s'inscrit dans une
+  **esthétique** (une manière de concevoir la beauté), propre à son époque. On peut les rapprocher de **paysages
+  en peinture**. L'élève apprend à lire un poème en laissant venir l'impression, puis en repérant comment les mots la
+  produisent. Pour l'adulte qui aide : demander « qu'est-ce que tu vois, que ressens-tu, quels mots te le font ressentir ? ».
+methode:
+  etapes:
+    - "Lire le poème à voix haute et noter l'impression générale (ce que je vois, ce que je ressens)."
+    - "Repérer le thème et le rapport au monde (nature, ville, objet, saison) et qui parle (« je » du poète ?)."
+    - "Relever deux ou trois procédés précis (image, sonorités, rythme, champ lexical) et les citer."
+    - "Expliquer en quoi ils font voir le monde autrement et quelle vision du monde est proposée."
+    - "Rédiger : j'affirme, je cite, j'explique ; terminer par ce que le poème m'a fait ressentir."
+  redaction: "Modèle : « Dans ce poème, le poète célèbre / interroge … Il compare … à … : « … ». Cette image fait voir … comme … et révèle sa vision du monde : … »"
+exemples:
+  - enonce: "Victor Hugo, *Les Contemplations* (1856), par exemple « Demain, dès l'aube… » : un père marche vers la tombe de sa fille."
+    solution: "Poème romantique où le paysage (la campagne, la forêt, la montagne) accompagne la douleur du poète : la nature est traversée par un sentiment intime."
+    commentaire: "Poème souvent étudié. Œuvre à confirmer avec le choix de l'enseignant."
+  - enonce: "Charles Baudelaire, *Les Fleurs du mal* (1857) et *Le Spleen de Paris* (1869, publié après sa mort), recueil de poèmes en prose consacré à la vie dans la ville."
+    solution: "Baudelaire regarde le monde moderne (la ville, la foule) et en tire de la beauté comme de la tristesse ; ses poèmes en prose montrent que la poésie ne passe pas toujours par les vers."
+    commentaire: "Souvent étudié par extraits."
+  - enonce: "Francis Ponge, *Le Parti pris des choses* (1942) : poèmes en prose sur des objets du quotidien (par exemple « Le Cageot »)."
+    solution: "Ponge regarde des objets ordinaires avec attention et invente des mots précis pour les faire voir autrement. La poésie célèbre alors le monde le plus simple."
+    commentaire: "Auteur cité dans les attendus de 3e comme modèle d'écriture."
+  - enonce: "Peindre un paysage : Claude Monet, *Impression, soleil levant* (1872) ou Caspar David Friedrich, *Le Voyageur contemplant une mer de nuages* (vers 1818). Quel rapprochement avec la poésie ?"
+    solution: "Comme le poète, le peintre fait voir un paysage à travers une impression ou un sentiment : calme brumeux chez Monet, face-à-face avec l'immensité chez Friedrich."
+    commentaire: "Le programme invite à rapprocher poèmes et paysages en peinture ; ce sont des exemples possibles."
+contreExemples:
+  - enonce: "« Un poème doit toujours rimer et être écrit en vers. »"
+    pourquoiFaux: "Il existe des poèmes en vers libres (sans rimes régulières) et des poèmes en prose. Ce qui fait la poésie, c'est le travail sur les images, les sons, le rythme, pas seulement la rime."
+  - enonce: "« Un poème n'a qu'un sens caché que le poète a voulu mettre, et il faut le deviner. »"
+    pourquoiFaux: "Un poème est ouvert : le lecteur peut ressentir et interpréter, à condition de s'appuyer sur les mots du texte. On ne cherche pas un code secret mais une compréhension justifiée."
+erreursFrequentes:
+  - erreur: "Paraphraser le poème (le redire en prose) au lieu d'analyser comment il fait ressentir."
+    cause: "L'élève cherche à « traduire » le poème."
+    commentAider: "Lui demander : « Qu'est-ce que ces mots-là font ressentir que d'autres mots n'auraient pas fait ressentir ? »"
+  - erreur: "Dire « j'aime » ou « je n'aime pas » sans appuyer l'avis sur le texte."
+    cause: "L'élève confond avis personnel et justification."
+    commentAider: "Demander une citation qui explique ce qu'il ressent."
+expliquer:
+  - "Comparer le poète à un photographe : le sujet est le même (une rue, un arbre), mais le cadrage, la lumière et le point de vue changent tout. C'est ce que font les mots du poète."
+  - "Faire écrire à l'élève trois phrases sur un objet ou un paysage de son quotidien, puis les transformer avec une comparaison et une métaphore pour montrer la différence."
+  - "Lire le même poème à voix haute de deux façons (vite, lentement) pour sentir le rôle du rythme."
+questions:
+  - question: "Qu'est-ce que le poète te fait voir et ressentir dans ce poème ?"
+    reponseAttendue: "Une impression précise, justifiée par des mots ou des images du texte."
+  - question: "Quelle image ou quelle sonorité te paraît la plus forte ? Pourquoi ?"
+    reponseAttendue: "Un procédé relevé (comparaison, métaphore, allitération…), cité et expliqué."
+  - question: "Quel rapport à la nature (ou au monde) ce poème exprime-t-il ?"
+    reponseAttendue: "Admiration, mélancolie, inquiétude… avec une preuve dans le texte."
+  - question: "Quel paysage peint pourrait-on rapprocher de ce poème, et pourquoi ?"
+    reponseAttendue: "Un tableau et un point commun (couleurs, sentiment, composition) argumenté."
+vocabulaire:
+  - terme: "romantisme"
+    definition: "Mouvement artistique et littéraire du XIXe siècle qui exprime les sentiments personnels et le lien à la nature."
+  - terme: "vers libre"
+    definition: "Vers sans rime régulière ni mesure fixe."
+  - terme: "poème en prose"
+    definition: "Poème écrit sans vers, travaillé pour ses images et son rythme."
+  - terme: "vision du monde"
+    definition: "Manière propre à un auteur de regarder et de comprendre le monde."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

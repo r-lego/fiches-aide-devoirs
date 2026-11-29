@@ -1,0 +1,93 @@
+id: francais/culture-litteraire-dire-l-amour-4e
+titre: "Dire l'amour : poèmes et textes sur le sentiment amoureux"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.dire-l-amour
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/effets-langue-litteraire-procedes-4e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait découvrir des poèmes d'amour de différentes époques, de l'Antiquité à nos jours, et parfois une
+  tragédie, une comédie ou un drame. L'élève comprend les nuances du sentiment amoureux, pourquoi l'amour est un thème majeur
+  des arts, et le rôle des images et des références dans la poésie amoureuse.
+programme:
+  attendus:
+    - "Découvrir des poèmes de différentes époques exprimant les variations du discours amoureux (un ensemble de poèmes d'amour, de l'Antiquité à nos jours)."
+    - "Comprendre les nuances du sentiment amoureux et quelques raisons qui en font un thème majeur de l'expression littéraire et artistique."
+    - "S'interroger sur le rôle des images et des références dans la poésie amoureuse ; on peut aussi étudier une tragédie du XVIIe siècle, une comédie du XVIIIe siècle ou un drame du XIXe siècle, ou des extraits de nouvelles, de romans et de films."
+  horsProgramme:
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+    - "Histoire détaillée de la poésie amoureuse : on situe simplement les textes dans le temps."
+comprendre: |
+  L'amour est l'un des grands thèmes de la littérature et de l'art, parce qu'il touche tout le monde et qu'il a mille nuances : le
+  bonheur, le désir, l'attente, la jalousie, la souffrance de l'absence, la déception. Les poètes de toutes les époques cherchent des mots et des
+  **images** pour le dire : comparer l'être aimé à une fleur ou à une étoile, parler du cœur qui brûle ou qui se glace. On parle du
+  **discours amoureux** : la façon dont on déclare, on célèbre ou on regrette son amour.
+  Lire des poèmes de plusieurs époques montre ce qui change (le vocabulaire, les formes, les références, comme les mythes de l'Antiquité) et ce qui reste (les
+  sentiments). L'élève s'interroge sur le **rôle des images** (que fait voir cette comparaison ?) et des **références** (pourquoi
+  citer un personnage de la mythologie ?). Une tragédie, une comédie ou un drame montrent l'amour en action, avec ses obstacles.
+  Pour l'adulte : lire le poème à voix haute, demander « Qui parle ? À qui ? Quel sentiment ? Quelles images ? ».
+methode:
+  etapes:
+    - "Lire le poème à voix haute : qui parle, à qui, de quel amour (heureux, perdu, impossible) ?"
+    - "Repérer le sentiment dominant et ses nuances (joie, mélancolie, désir, souffrance)."
+    - "Relever les images (comparaisons, métaphores) et les références (mythologie, nature)."
+    - "Expliquer ce que ces images font ressentir ou comprendre."
+    - "Rédiger : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « Dans ce poème, le poète exprime … (sentiment). Il compare … à …, ce qui montre que … Cette image fait ressentir … »"
+exemples:
+  - enonce: "Ronsard, *Sonnets pour Hélène* (1578), ou Louise Labé, *Sonnets* (1555) : poètes de la Renaissance. Que montrent-ils de l'amour ?"
+    solution: "Ronsard s'adresse à une femme aimée et joue avec le temps qui passe ; Louise Labé exprime avec force la passion et la souffrance de l'amour, à la première personne. Des sentiments différents dans la même forme, le sonnet (quatorze vers)."
+    commentaire: "Œuvres souvent étudiées par extraits. À confirmer avec le choix de l'enseignant."
+  - enonce: "Apollinaire, « Le Pont Mirabeau » (*Alcools*, 1913), ou Paul Éluard, *L'Amour la poésie* (1929) : poètes du XXe siècle."
+    solution: "Apollinaire dit la fuite de l'amour avec le refrain, comme l'eau qui coule ; Éluard célèbre l'être aimé avec des images libres. Le vocabulaire et les formes changent, le sentiment reste."
+    commentaire: "Souvent proposés en groupement. À confirmer avec le choix de l'enseignant."
+  - enonce: "Racine, *Phèdre* (1677), tragédie, ou Marivaux, *Le Jeu de l'amour et du hasard* (1730), comédie : comment l'amour y est-il montré ?"
+    solution: "Chez Racine, la passion mène à la souffrance et à la mort ; chez Marivaux, deux jeunes gens se déguisent et découvrent leur amour en riant. Une même thématique, des tons opposés (tragique, comique)."
+    commentaire: "Œuvres souvent étudiées, une seule par classe en lecture intégrale. À confirmer avec le choix de l'enseignant."
+  - enonce: "Edmond Rostand, *Cyrano de Bergerac* (1897) : un amour qui n'ose pas se dire."
+    solution: "Cyrano aime Roxane mais, complexé par son nez, prête ses mots à un autre : le texte montre l'amour qui passe par les mots, la beauté des déclarations et le sacrifice."
+    commentaire: "Souvent proposée par extraits (comédie héroïque). À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Tous les poèmes d'amour parlent d'un amour heureux. »"
+    pourquoiFaux: "L'amour s'exprime aussi par l'absence, la jalousie, la souffrance ou la déception (par exemple chez Louise Labé ou Apollinaire). Les variations du discours amoureux sont justement l'objet du questionnement."
+  - enonce: "« Un poème d'amour parle forcément d'une vraie histoire vécue par le poète. »"
+    pourquoiFaux: "Le poète met en scène un sentiment, avec des images et des conventions ; le « je » du poème n'est pas toujours le poète tel qu'il a vécu."
+erreursFrequentes:
+  - erreur: "Résumer ce que dit le poème sans parler des images."
+    cause: "L'élève traite le poème comme un texte en prose."
+    commentAider: "Demander : « Avec quoi compare-t-il l'être aimé ? Qu'est-ce que cela fait imaginer ? »"
+  - erreur: "Ne pas comprendre les références à la mythologie ou à des mots anciens."
+    cause: "Le texte est ancien et ses repères sont inconnus."
+    commentAider: "Chercher ensemble le mot ou le nom (dictionnaire, note du livre), puis relire."
+expliquer:
+  - "Partir de la vie : une chanson d'amour actuelle utilise aussi des images (cœur, feu, étoiles). Comparer avec un poème ancien."
+  - "Demander à l'élève d'écrire deux vers où il compare quelqu'un qu'il aime à un élément de la nature, puis d'expliquer l'effet."
+  - "Faire un tableau avec trois poèmes : sentiment, image principale, époque."
+questions:
+  - question: "Qui parle dans ce poème, et à qui ?"
+    reponseAttendue: "Le poète ou une voix poétique qui s'adresse à l'être aimé, ou au lecteur."
+  - question: "Quel sentiment domine : joie, tristesse, désir, regret ?"
+    reponseAttendue: "Un sentiment nommé et justifié par un mot ou un vers cité."
+  - question: "Quelle image trouves-tu la plus forte ? Que fait-elle comprendre ?"
+    reponseAttendue: "Une image relevée (comparaison ou métaphore) et expliquée."
+  - question: "Qu'est-ce qui change entre un poème ancien et un poème récent ?"
+    reponseAttendue: "La langue, les formes, les références ; le sentiment reste proche."
+vocabulaire:
+  - terme: "discours amoureux"
+    definition: "Manière de dire, de déclarer ou de regretter son amour."
+  - terme: "sonnet"
+    definition: "Poème de quatorze vers : deux quatrains puis deux tercets."
+  - terme: "tragédie"
+    definition: "Pièce de théâtre à l'issue le plus souvent fatale, qui met en scène des sentiments forts."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Œuvres, auteurs et dates vérifiés (Ronsard 1578, Labé 1555, Apollinaire 1913, Éluard 1929, Racine 1677, Marivaux 1730, Rostand 1897) ; aucune erreur. Aucun exemple antique malgré « de l'Antiquité à nos jours » : mineur, le choix revient à l'enseignant."
+  majLe: 2026-11-29

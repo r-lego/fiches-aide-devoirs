@@ -23,7 +23,7 @@ programme:
     - "Lire et comprendre au moins trois œuvres complètes du patrimoine étudiées en classe (lecture intégrale), au moins trois œuvres complètes, notamment de littérature de jeunesse, en lecture cursive, et au moins trois groupements de textes."
     - "Par exemple : s'engager dans la lecture de plusieurs œuvres, échanger avec ses pairs et avec des professionnels du livre, tenir un journal de bord de ses lectures."
   horsProgramme:
-    - "Imposer une liste d'œuvres : le choix des titres revient à l'enseignant (lecture intégrale) et à l'élève ou à la classe (lecture cursive) selon les projets de la classe."
+    - "Imposer une liste d'œuvres : le choix des titres revient à l'enseignant et aux projets de la classe."
 comprendre: |
   Au collège, on lit de deux façons. La **lecture intégrale** est celle d'une œuvre entière, étudiée avec le
   professeur ; la **lecture cursive** est une lecture plus libre d'une œuvre entière (notamment de littérature
@@ -92,5 +92,7 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques: []
   majLe: 2026-11-29

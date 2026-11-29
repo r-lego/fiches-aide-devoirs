@@ -1,0 +1,97 @@
+id: francais/agir-dans-la-cite-individu-pouvoir-3e
+titre: "Agir dans la cité : individu et pouvoir au XXe siècle"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.culture-litteraire.agir-dans-la-cite-individu-pouvoir
+prerequis:
+  - francais/reperes-litteraires-culturels-5e
+voirAussi:
+  - francais/situer-oeuvre-epoque-3e
+  - francais/decrire-analyser-image-3e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait lire des œuvres du XXe siècle liées aux grands bouleversements historiques :
+  guerres mondiales, régimes totalitaires. Il montre que la littérature fait plus que témoigner : elle
+  engage, résiste, et pose la question de l'individu face au pouvoir.
+programme:
+  attendus:
+    - "Découvrir des œuvres et textes du XXe siècle appartenant à des genres divers et liés à des bouleversements historiques majeurs."
+    - "Comprendre en quoi les textes littéraires dépassent le statut de document historique et pourquoi ils visent au-delà du témoignage et de la simple efficacité rhétorique."
+    - "S'interroger sur les notions d'engagement et de résistance, et sur le rapport à l'histoire qui caractérise les œuvres et textes étudiés."
+    - "En lien avec le programme d'histoire (guerres mondiales, entre-deux-guerres, régimes fascistes et totalitaires), lire une œuvre ou la partie significative d'une œuvre portant un regard sur l'histoire du siècle (lecture intégrale)."
+  horsProgramme:
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Au XXe siècle, deux guerres mondiales, la montée des **régimes totalitaires** et de la violence de masse
+  bouleversent l'Europe. Des écrivains, des poètes, des artistes réagissent. Leurs œuvres ne sont pas de simples
+  **documents historiques** : même quand elles témoignent, elles **choisissent** une forme (récit, poème, théâtre,
+  roman, image) pour faire comprendre et ressentir ce que l'on ne peut pas toujours dire de façon directe. Elles peuvent
+  **dénoncer**, **résister** (par exemple en publiant clandestinement), **s'engager** (prendre position) ou
+  **transmettre la mémoire**. L'élève apprend à lire ces textes en les situant dans leur contexte historique (cours d'histoire
+  sur les guerres totales) et à se demander : que veut dire l'auteur ? Comment sa forme sert-elle son message ? En quoi
+  le texte dépasse-t-il le témoignage ? Il s'interroge aussi sur l'individu : que peut une personne face à un pouvoir
+  qui l'écrase ? Pour l'adulte qui aide : relier le cours d'histoire au texte lu et demander « pourquoi
+  écrire cela à ce moment-là ? ».
+methode:
+  etapes:
+    - "Situer l'œuvre : auteur, date, événement historique, situation de l'auteur (soldat, résistant, exilé, témoin)."
+    - "Repérer le genre et ce que le texte montre (une scène, une idée, un sentiment) en citant un passage."
+    - "Se demander quelle est la visée : témoigner, dénoncer, résister, rendre hommage, alerter."
+    - "Chercher ce que le texte fait en plus de raconter : images, émotions, ironie, symboles qui donnent une portée plus large."
+    - "Rédiger un paragraphe qui relie le texte et son contexte : j'affirme, je cite, j'explique avec une connaissance historique."
+  redaction: "Modèle : « Ce texte, écrit en … pendant …, a pour but de … L'auteur choisit … (genre, procédé) : « … ». Cela dépasse le simple témoignage car … »"
+exemples:
+  - enonce: "Vercors, *Le Silence de la mer* (1942) : un officier allemand loge chez un oncle et sa nièce qui refusent de lui parler."
+    solution: "Récit publié clandestinement sous l'Occupation, devenu symbole de la résistance de la parole : le silence des deux Français est une forme de lutte. Le texte dépasse le témoignage en montrant la complexité des personnages."
+    commentaire: "Œuvre souvent étudiée en lien avec l'histoire du XXe siècle (lecture intégrale possible). À confirmer avec le choix de l'enseignant."
+  - enonce: "Paul Éluard, « Liberté » (1942)."
+    solution: "Poème qui répète « J'écris ton nom » : la liberté devient peu à peu un cri de résistance. Il montre qu'un poème peut être un acte d'engagement."
+    commentaire: "Poème souvent étudié. À vérifier avec la version étudiée en classe."
+  - enonce: "Pablo Picasso, *Guernica* (1937) et Charlie Chaplin, *Le Dictateur* (1940) : des œuvres picturale et cinématographique sur la guerre et la dictature."
+    solution: "Deux arts, deux regards : le tableau dénonce l'horreur d'un bombardement ; le film se moque d'un dictateur pour alerter. Ils prolongent l'engagement des écrivains."
+    commentaire: "Le programme prévoit aussi des œuvres picturales ou cinématographiques. Exemples parmi d'autres."
+  - enonce: "Primo Levi, *Si c'est un homme* (1947) : témoignage d'un rescapé d'Auschwitz."
+    solution: "Texte qui dépasse le simple témoignage : par la construction du récit, il fait comprendre ce que représente la déshumanisation et transmet la mémoire."
+    commentaire: "Œuvre souvent étudiée par extraits. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un texte écrit pendant la guerre est un simple document historique, qui dit exactement ce qui s'est passé. »"
+    pourquoiFaux: "Un texte littéraire choisit ses mots, ses images, sa forme ; il témoigne mais interprète aussi. Il ne se limite pas à un compte rendu de faits, et il vise un effet sur le lecteur."
+  - enonce: "« Résister, c'est seulement prendre les armes. »"
+    pourquoiFaux: "On peut résister par la parole : écrire, publier clandestinement, chanter, dessiner. Les œuvres étudiées en classe montrent plusieurs formes de résistance."
+erreursFrequentes:
+  - erreur: "Résumer le cours d'histoire sans analyser le texte."
+    cause: "L'élève utilise ses connaissances au lieu de les relier à des indices précis."
+    commentAider: "Demander : « Quel mot du texte te fait penser à cet événement ? »"
+  - erreur: "Confondre engagement et propagande."
+    cause: "Les deux cherchent à convaincre, mais l'élève ne distingue pas les moyens et les buts."
+    commentAider: "Comparer : un texte engagé défend des valeurs en respectant la complexité des choses ; la propagande simplifie et manipule. Utiliser un exemple d'affiche."
+expliquer:
+  - "Comparer le texte à un témoin devant un tribunal : un témoin raconte, mais l'écrivain choisit comment, pour que le lecteur comprenne et ressente. La forme fait partie du message."
+  - "Associer chaque œuvre lue à un événement du cours d'histoire sur une frise : l'élève voit pourquoi elle a été écrite à ce moment-là."
+  - "Demander ce qu'on peut écrire, dessiner ou dire pour défendre une idée sans violence : cela fait comprendre l'engagement."
+questions:
+  - question: "Dans quel contexte historique ce texte a-t-il été écrit ? Qui est l'auteur ?"
+    reponseAttendue: "Une date, un événement et la situation de l'auteur, reliés au cours d'histoire."
+  - question: "Que veut montrer ou défendre l'auteur ?"
+    reponseAttendue: "Une visée précise (témoigner, dénoncer, résister) justifiée par une citation."
+  - question: "En quoi ce texte est-il plus qu'un simple document historique ?"
+    reponseAttendue: "Par sa forme, ses images, ses émotions, sa portée universelle, il dépasse le témoignage."
+  - question: "Comment l'auteur résiste-t-il ou s'engage-t-il avec ses mots ?"
+    reponseAttendue: "Un moyen précis (publication clandestine, ironie, répétition, symbole) expliqué."
+vocabulaire:
+  - terme: "totalitarisme"
+    definition: "Régime où le pouvoir contrôle toute la société et supprime les libertés."
+  - terme: "engagement"
+    definition: "Fait de prendre position par ses écrits ou ses actes dans les combats de son époque."
+  - terme: "résistance"
+    definition: "Action menée contre un pouvoir injuste ou un occupant, y compris par la parole ou l'écriture."
+  - terme: "témoignage"
+    definition: "Récit de ce qu'on a vu ou vécu, pour le faire connaître."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

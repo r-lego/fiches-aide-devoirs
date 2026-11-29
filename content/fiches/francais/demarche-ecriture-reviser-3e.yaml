@@ -1,0 +1,92 @@
+id: francais/demarche-ecriture-reviser-3e
+titre: "Démarche d'écriture : planifier, rédiger, relire et améliorer son texte"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.ecriture.demarche-ecriture
+  - college-c4-2020.francais.3e.ecriture.reviser-son-ecrit
+prerequis:
+  - francais/reviser-ameliorer-texte-6e
+  - francais/evaluer-reecrire-son-ecrit-5e
+voirAussi:
+  - francais/ecrit-invention-3e
+  - francais/ecrire-texte-argumentatif-3e
+dureeLecture: 5
+enBref: >
+  Écrire efficacement, c'est suivre une démarche : comprendre la consigne, planifier au brouillon, rédiger,
+  puis relire en plusieurs fois avec une liste de critères. En 3e, l'élève prend du recul sur son texte
+  pour l'évaluer et l'améliorer, avant, pendant et après l'écriture.
+programme:
+  attendus:
+    - "Acquérir et mettre en œuvre une démarche d'écriture, qui doit devenir progressivement autonome : planifier la production et mettre en œuvre des stratégies pour trouver des idées."
+    - "Vérifier et améliorer la qualité de son texte, en cours d'écriture, lors de la relecture et a posteriori, en prenant de la distance pour l'évaluer."
+    - "Réviser ses écrits en utilisant différents outils."
+    - "Par exemple : réaliser systématiquement des écrits pré-rédactionnels ; après un premier jet, corriger et améliorer en suivant des critères de relecture élaborés seul ou collectivement ; améliorer son texte après une lecture partagée ou une publication numérique."
+  horsProgramme: []
+comprendre: |
+  Une démarche d'écriture comporte quatre temps. **Comprendre et préparer** : lire la consigne, chercher des
+  idées, réaliser un **écrit pré-rédactionnel** (liste d'idées, carte mentale, plan). **Rédiger un premier jet**
+  : on met les idées en texte sans s'arrêter sur chaque détail. **Réviser** : on relit avec **distance**, en
+  se mettant à la place du lecteur, et on améliore en plusieurs relectures, chacune avec un critère (le sens et
+  la cohérence, la richesse des mots et des phrases, l'orthographe, la ponctuation). **Terminer** : on recopie
+  ou on met en forme. On peut aussi améliorer un texte **après coup** : après la lecture d'un camarade, une mise en
+  commun en classe ou une publication numérique. Les **outils** sont variés : grille de critères, liste des
+  erreurs fréquentes, dictionnaire, correcteur orthographique (à utiliser avec esprit critique, car il ne
+  voit pas toutes les erreurs). Pour prendre de la distance, on peut relire le lendemain, lire à voix haute ou
+  demander un regard extérieur. Pour l'adulte qui aide : relire un texte avec lui en lui posant une question à la fois.
+methode:
+  etapes:
+    - "Lire la consigne, noter les contraintes, puis chercher des idées (liste, carte mentale) et les ordonner en un plan."
+    - "Rédiger un premier jet complet, sans se bloquer sur l'orthographe d'un mot."
+    - "Relire en plusieurs passages : 1) sens et cohérence ; 2) vocabulaire et enchaînements ; 3) orthographe et accords ; 4) ponctuation."
+    - "Prendre de la distance : lire à voix haute, laisser reposer le texte, ou demander l'avis d'un lecteur."
+    - "Améliorer, recopier ou publier, et garder une trace des erreurs corrigées pour les éviter la fois suivante."
+  redaction: null
+exemples:
+  - enonce: "Un élève doit écrire une suite de récit. Voici son brouillon : « 1) le héros arrive ; 2) il trouve un secret ; 3) il décide de se taire ». Que représente ce document ?"
+    solution: "Un écrit pré-rédactionnel : un plan en trois étapes qui organise les idées avant la rédaction."
+  - enonce: "Premier jet : « Il était triste. Il est parti. Il est arrivé. Il a pleuré. » Comment l'améliorer ?"
+    solution: "Version améliorée : « Triste, il est parti sans se retourner. En arrivant chez lui, il a pleuré. » On a relié les phrases, évité les répétitions et précisé le sentiment."
+    commentaire: "Relecture sur l'enchaînement des phrases et le vocabulaire."
+  - enonce: "Créer une liste de relecture à partir de ses erreurs fréquentes. Un exemple ?"
+    solution: "□ J'ai vérifié que chaque phrase a un verbe conjugué. □ J'ai contrôlé l'accord sujet-verbe. □ J'ai relu les participes passés. □ J'ai vérifié les majuscules et les points. □ Les temps du récit sont cohérents."
+    commentaire: "La liste est personnelle ou élaborée en classe ; elle évolue avec les progrès."
+contreExemples:
+  - enonce: "« Relire, c'est parcourir son texte une seule fois en cherchant les fautes d'orthographe. »"
+    pourquoiFaux: "Une seule relecture ne peut pas tout contrôler. Il faut relire plusieurs fois, avec un critère par relecture (sens, enchaînements, orthographe, ponctuation)."
+  - enonce: "« Un correcteur orthographique corrige toutes les erreurs : inutile de se relire. »"
+    pourquoiFaux: "Le correcteur ne repère pas toutes les erreurs (par exemple un mot existant mais mal choisi, ou un accord mal compris). Il aide, mais ne remplace pas la relecture."
+erreursFrequentes:
+  - erreur: "Commencer à écrire directement, sans brouillon ni plan."
+    cause: "L'élève craint de perdre du temps ou ne voit pas l'utilité de planifier."
+    commentAider: "Lui montrer qu'un plan de trois lignes au brouillon fait gagner du temps pendant la rédaction."
+  - erreur: "Relire sans rien changer (« je trouve que c'est bien »)."
+    cause: "L'élève n'arrive pas à voir son texte avec le regard d'un lecteur."
+    commentAider: "Lui faire lire son texte à voix haute et lui demander de souligner une phrase qu'il pourrait améliorer."
+expliquer:
+  - "Comparer l'écriture à la fabrication d'un meuble : on prépare le plan, on assemble les pièces, puis on ponce et on vérifie. Le premier jet est l'assemblage, la révision est le ponçage."
+  - "Faire relire un texte avec des crayons de couleurs : une couleur par critère (sens, orthographe, ponctuation). On voit ce qu'on a vérifié."
+  - "Proposer de relire le texte d'un camarade avec la grille et d'échanger ensuite : on comprend mieux ses propres erreurs en repérant celles des autres."
+questions:
+  - question: "Qu'as-tu préparé avant d'écrire (idées, plan) ?"
+    reponseAttendue: "Un écrit pré-rédactionnel (liste, plan, carte mentale) en rapport avec la consigne."
+  - question: "Combien de relectures as-tu faites et pour vérifier quoi ?"
+    reponseAttendue: "Plusieurs relectures, chacune avec un critère (sens, vocabulaire, orthographe, ponctuation)."
+  - question: "Qu'as-tu changé après avoir lu ton texte à voix haute ou après l'avis d'un camarade ?"
+    reponseAttendue: "Une amélioration précise (phrase, mot, enchaînement)."
+  - question: "Quelles sont tes erreurs les plus fréquentes et comment les repères-tu ?"
+    reponseAttendue: "Une ou deux erreurs identifiées et une stratégie de repérage."
+vocabulaire:
+  - terme: "écrit pré-rédactionnel"
+    definition: "Écrit de préparation : liste d'idées, carte mentale, plan."
+  - terme: "premier jet"
+    definition: "Première version complète du texte."
+  - terme: "révision"
+    definition: "Relecture pour améliorer le texte (sens, enchaînements, orthographe, ponctuation)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

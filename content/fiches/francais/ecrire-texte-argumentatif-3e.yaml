@@ -1,0 +1,98 @@
+id: francais/ecrire-texte-argumentatif-3e
+titre: "Écrire un texte argumentatif structuré (sujet de réflexion du brevet)"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.ecriture.structurer-texte-argumentatif
+  - college-c4-2020.francais.3e.ecriture.modalisation
+prerequis:
+  - francais/ecrire-texte-argumentatif-5e
+  - francais/discours-argumentatif-procedes-3e
+voirAussi:
+  - francais/demarche-ecriture-reviser-3e
+  - francais/exprimer-avis-oeuvre-oral-ecrit-3e
+dureeLecture: 5
+enBref: >
+  Un texte argumentatif a une introduction qui pose la question, un développement en paragraphes (un
+  argument et un exemple précis par paragraphe), et une conclusion qui répond. La modalisation permet de
+  nuancer. Au brevet, c'est la méthode du sujet de réflexion.
+programme:
+  attendus:
+    - "Structurer clairement un texte argumentatif et l'illustrer d'exemples précis."
+    - "Donner une cohérence aux paragraphes rédigés, qu'ils soient d'analyse littéraire ou argumentatifs."
+    - "Savoir recourir à la modalisation."
+    - "Rédiger un texte de 2 000 à 3 000 signes selon le type d'écrit demandé."
+    - "Par exemple : à partir d'un même article, rédiger un texte explicatif, un article argumentatif et une lettre ouverte pour faire partager son point de vue."
+  horsProgramme: []
+comprendre: |
+  Pour argumenter par écrit, on organise sa pensée en **trois temps**. L'**introduction** présente le sujet (**amener**),
+  pose la question (**problématique**) et annonce le plan. Le **développement** se compose de **paragraphes** : chacun
+  défend **une idée** (l'argument), l'illustre par un **exemple précis** (une œuvre lue, un fait historique, une
+  expérience), puis explique le lien avec la thèse. Des mots de liaison (d'abord, ensuite, en effet, pourtant, donc)
+  relient les idées. La **conclusion** répond à la question et peut ouvrir sur une autre. La **modalisation** permet de
+  **nuancer** : « il semble », « souvent », « peut-être », ou au contraire d'affirmer (« certainement »). Elle évite les
+  affirmations trop absolues. Selon le sujet, on peut choisir un **plan thématique** (plusieurs idées qui soutiennent la
+  thèse) ou un plan qui présente d'abord un point de vue, puis un autre (« oui, mais »). Au brevet, on prévoit un temps de
+  brouillon et un temps de relecture. Pour l'adulte qui aide : demander « quelle est ta thèse, quel est ton
+  meilleur exemple ? ».
+methode:
+  etapes:
+    - "Lire le sujet, repérer le mot-clé et la question ; choisir sa thèse."
+    - "Au brouillon : noter deux ou trois arguments, un exemple précis pour chacun, et choisir le plan."
+    - "Rédiger l'introduction : amener le sujet, poser la question, annoncer le plan."
+    - "Rédiger un paragraphe par argument : idée, exemple précis, explication ; relier les paragraphes par des mots de liaison."
+    - "Conclure en répondant à la question et nuancer avec des modalisateurs ; relire (orthographe, ponctuation, longueur)."
+  redaction: "Modèle de paragraphe : « Tout d'abord, [argument]. En effet, [explication]. Par exemple, [exemple précis]. Ainsi, [lien avec la thèse]. »"
+exemples:
+  - enonce: "Sujet : « Les réseaux sociaux rapprochent-ils vraiment les gens ? » Écrire une introduction."
+    solution: "« Aujourd'hui, la plupart des adolescents utilisent des réseaux sociaux pour échanger. On peut pourtant se demander s'ils rapprochent vraiment les gens. Nous verrons d'abord qu'ils facilitent le contact, puis qu'ils peuvent isoler. »"
+    commentaire: "L'introduction amène le sujet, pose la question et annonce un plan en deux parties."
+  - enonce: "Sujet : même sujet. Écrire un paragraphe de développement."
+    solution: "« Tout d'abord, les réseaux sociaux permettent de garder le contact à distance. En effet, ils offrent la possibilité d'échanger sans attendre. Par exemple, un élève qui déménage peut continuer à parler avec ses amis chaque jour. Ainsi, ils semblent rapprocher les gens. »"
+    commentaire: "Un paragraphe : idée, exemple précis, explication, lien avec la thèse. « Semble » nuance."
+  - enonce: "Réécrire cette phrase trop affirmative en la nuançant : « Les réseaux sociaux rendent tout le monde seul. »"
+    solution: "« Les réseaux sociaux peuvent isoler certaines personnes, surtout quand ils remplacent les rencontres réelles. »"
+    commentaire: "« Peuvent », « certaines », « surtout » modalisent."
+  - enonce: "Écrire une conclusion pour ce sujet."
+    solution: "« En conclusion, les réseaux sociaux facilitent le contact mais ne remplacent pas les rencontres. Tout dépend donc de la manière dont on les utilise. »"
+contreExemples:
+  - enonce: "« Un paragraphe argumentatif, c'est une liste d'idées, sans exemple. »"
+    pourquoiFaux: "Un paragraphe doit avoir une seule idée développée, appuyée par un exemple précis et reliée à la thèse. Sans exemple, l'argument reste abstrait."
+  - enonce: "« Plus on emploie de mots comme « toujours » et « jamais », plus le texte est convaincant. »"
+    pourquoiFaux: "Les formules absolues sont souvent fausses et se réfutent facilement par un seul contre-exemple. Une argumentation solide nuance (« souvent », « le plus souvent ») et le lecteur la prend plus au sérieux."
+erreursFrequentes:
+  - erreur: "Oublier de poser la question dans l'introduction ou de répondre dans la conclusion."
+    cause: "L'élève traite le sujet sans l'avoir reformulé."
+    commentAider: "Lui faire écrire la question en haut de sa copie et vérifier à la fin que la conclusion y répond."
+  - erreur: "Écrire un seul grand paragraphe sans transitions ni exemples."
+    cause: "L'élève ne planifie pas son plan et manque d'exemples."
+    commentAider: "Lui faire noter au brouillon un exemple par argument avant de rédiger, et sauter une ligne entre les paragraphes."
+expliquer:
+  - "Comparer le texte à une maison : l'introduction est l'entrée, chaque paragraphe est une pièce avec une fonction, la conclusion est la sortie. Les mots de liaison sont les portes."
+  - "Faire remplir un tableau avec trois colonnes : « argument », « exemple », « lien avec la thèse » avant de rédiger."
+  - "S'entraîner à moduler la même phrase avec différents modalisateurs (« sans doute », « certainement », « il me semble ») et à dire ce qui change."
+questions:
+  - question: "Quelle est ta thèse ? Quels sont tes deux arguments ?"
+    reponseAttendue: "Une thèse formulée clairement et deux arguments distincts."
+  - question: "Quel exemple précis illustre chaque argument ?"
+    reponseAttendue: "Un exemple tiré d'une lecture, de l'histoire ou d'une expérience, pas une généralité."
+  - question: "Comment ton introduction présente-t-elle le sujet et annonce-t-elle le plan ?"
+    reponseAttendue: "Une phrase d'amorce, la question, l'annonce du plan."
+  - question: "Quels modalisateurs emploies-tu pour nuancer ?"
+    reponseAttendue: "Des exemples précis : peut-être, souvent, il semble que…"
+vocabulaire:
+  - terme: "problématique"
+    definition: "Question que pose le sujet et à laquelle le texte répond."
+  - terme: "paragraphe argumentatif"
+    definition: "Paragraphe qui défend une idée avec un exemple et une explication."
+  - terme: "connecteur logique"
+    definition: "Mot qui relie deux idées en exprimant un lien (cause, conséquence, opposition…)."
+  - terme: "modalisateur"
+    definition: "Mot qui nuance ou renforce l'affirmation (peut-être, sans doute, certainement)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

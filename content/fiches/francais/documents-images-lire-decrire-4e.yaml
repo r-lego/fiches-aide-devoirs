@@ -84,5 +84,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples recalculés et vérifiés, rattachements couverts dans le cœur de la fiche ; aucune erreur factuelle."
   majLe: 2026-11-29

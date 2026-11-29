@@ -49,7 +49,7 @@ exemples:
     solution: "« Je me souviens de la cour d'école, je me souviens des cris, je me souviens du vent, je me souviens de mon premier ami. » La répétition est un procédé repris d'un texte lu."
     commentaire: "On s'inspire de la construction, pas du contenu."
 contreExemples:
-  - enonce: "Une élève demande d'ajouter une scène de théâtre et écrit un récit au passé sans noms de personnages ni répliques."
+  - enonce: "La consigne demande d'ajouter une scène de théâtre ; une élève écrit un récit au passé, sans noms de personnages ni répliques."
     pourquoiFaux: "La consigne demande une scène de théâtre : le genre n'est pas respecté. Il faut des répliques avec le nom des personnages et des didascalies."
 erreursFrequentes:
   - erreur: "Écrire une histoire qui contredit celle du texte lu (un personnage mort qui réapparaît, un lieu qui change)."
@@ -80,5 +80,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "contreExemples : énoncé reformulé (« Une élève demande… » attribuait la consigne à l'élève) ; contenu inchangé."
   majLe: 2026-11-29

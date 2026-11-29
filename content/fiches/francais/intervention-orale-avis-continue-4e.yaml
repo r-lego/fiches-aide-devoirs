@@ -79,5 +79,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Restriction « cinq minutes en 4e, dix en 3e » confirmée par les repères Eduscol."
   majLe: 2026-11-29

@@ -1,0 +1,93 @@
+id: francais/culture-litteraire-ville-lieu-de-tous-les-possibles-4e
+titre: "La ville, lieu de tous les possibles ?"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.ville-lieu-de-tous-les-possibles
+prerequis:
+  - francais/lire-comprendre-interpreter-apprecier-5e
+voirAussi:
+  - francais/relier-oeuvre-litteraire-artistique-4e
+dureeLecture: 5
+enBref: >
+  Ce questionnement complémentaire (au choix de l'enseignant, un au moins par année) montre comment la ville inspire
+  écrivains et artistes, qui la représentent dans sa diversité et ses contradictions : lieu de liberté et de rencontres, mais
+  aussi de solitude, de peurs ou de désillusion.
+programme:
+  attendus:
+    - "Montrer comment la ville inspire les écrivains (poètes, auteurs de romans policiers, grands romanciers des XIXe et XXe siècles) et les artistes qui la représentent dans sa diversité, sa complexité et ses contradictions."
+    - "S'interroger sur les ambivalences des représentations du milieu urbain : lieu d'évasion, de liberté, de rencontres, de découvertes, mais aussi de perdition, de solitude, de désillusion, de peurs ou d'utopies."
+    - "Réfléchir aux conséquences à venir du développement des mégalopoles."
+  horsProgramme:
+    - "Exiger une œuvre précise ou ce questionnement : il est complémentaire et laissé au choix de l'enseignant."
+    - "Histoire de l'urbanisme : on lit des textes, des images, des extraits de films."
+comprendre: |
+  La ville fascine et inquiète à la fois. Pour beaucoup d'auteurs, c'est un lieu de **possibles** : on y rencontre des gens, on y trouve du
+  travail, on peut y changer de vie. Mais c'est aussi un lieu de **contradictions** : foule et solitude, richesse et pauvreté, liberté et
+  anonymat, vitesse et fatigue. Les écrivains la décrivent de façons très variées : des **descriptions** précises dans les grands romans du
+  XIXe siècle, une **vision poétique** chez les poètes, une **atmosphère** de mystère dans le roman policier, ou une ville imaginée dans le roman d'anticipation.
+  Les artistes (peintres, photographes, cinéastes, auteurs de bandes dessinées) la représentent aussi. Le questionnement invite à se demander quelle
+  ville est montrée (belle ? dangereuse ?) et ce que cela dit de celui qui regarde, et à réfléchir aux **conséquences du développement
+  des mégalopoles** (très grandes villes).
+  Pour l'adulte : demander « Est-ce une ville où l'on aurait envie d'aller ? Quels mots le montrent ? ».
+methode:
+  etapes:
+    - "Repérer la ville décrite et le point de vue (habitant, passant, étranger, poète)."
+    - "Relever les mots qui décrivent la ville : lieux, bruits, foule, lumières."
+    - "Distinguer ce qui séduit de ce qui inquiète : liberté, rencontres, danger, solitude."
+    - "Dire quelle image de la ville l'auteur donne, et pourquoi."
+    - "Rédiger : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « Pour l'auteur, la ville est … (lieu de liberté ou menaçant). Il écrit : « … ». Cela montre que … Mais il suggère aussi que … »"
+exemples:
+  - enonce: "Charles Baudelaire, « À une passante » (dans *Les Fleurs du mal*, section « Tableaux parisiens », 1861)."
+    solution: "Le poète croise une inconnue dans la rue bruyante et en tombe amoureux en un instant. La ville est un lieu de rencontre fugitive : la foule rapproche et sépare."
+    commentaire: "Poème souvent proposé. À confirmer avec le choix de l'enseignant."
+  - enonce: "Émile Zola, *Au Bonheur des Dames* (1883) : un roman sur un grand magasin parisien."
+    solution: "La ville moderne est un lieu d'ambition et de transformation : le grand magasin attire la clientèle et ruine les petits commerçants. La ville a deux visages, fascinant et cruel."
+    commentaire: "Souvent proposé par extraits. À confirmer avec le choix de l'enseignant."
+  - enonce: "Georges Simenon, enquêtes du commissaire Maigret (à partir de 1931) : la ville dans le roman policier."
+    solution: "Paris est un décor d'enquête : quartiers, bistrots, pluie. La ville cache des secrets et des solitudes que le commissaire découvre peu à peu."
+    commentaire: "Exemple d'un cycle de romans policiers souvent proposé. À confirmer avec le choix de l'enseignant."
+  - enonce: "Fritz Lang, *Metropolis* (film, 1927) : une ville imaginée dans le futur."
+    solution: "Une ville divisée entre des riches qui vivent en hauteur et des ouvriers qui travaillent en bas : l'anticipation montre les risques d'une grande ville inégalitaire."
+    commentaire: "Exemple de film d'anticipation. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Dans les livres, la ville est toujours un lieu de liberté et de bonheur. »"
+    pourquoiFaux: "La ville est souvent représentée avec des contradictions : aussi lieu de solitude, de peurs et de désillusion. Le questionnement porte sur ces ambivalences."
+  - enonce: "« Un roman policier qui se passe en ville n'a rien à dire sur la ville. »"
+    pourquoiFaux: "Dans le roman policier, la ville est un décor mais aussi un personnage : quartiers, anonymat et foule créent le mystère."
+erreursFrequentes:
+  - erreur: "Décrire la ville sans dire quelle impression elle donne."
+    cause: "L'élève relève des lieux sans les interpréter."
+    commentAider: "Demander : « Ce lieu fait-il peur ou donne-t-il envie ? Quel mot le montre ? »"
+  - erreur: "Ne voir qu'un seul visage de la ville."
+    cause: "L'élève retient la première impression."
+    commentAider: "Chercher dans le texte un mot positif et un mot négatif sur la même ville."
+expliquer:
+  - "Partir du vécu : demander à l'élève de décrire sa ville ou la plus grande qu'il connaît, avec un mot qui séduit et un mot qui dérange."
+  - "Demander de photographier ou de dessiner un même quartier à deux moments (jour, nuit) et de comparer l'impression."
+  - "Faire écrire quatre lignes sur un trajet en métro ou en bus, du point de vue d'un touriste puis d'un habitant."
+questions:
+  - question: "Quelle ville est décrite, et par qui ?"
+    reponseAttendue: "Le lieu et le point de vue (passant, habitant, étranger, poète)."
+  - question: "Quelles qualités de la ville le texte montre-t-il ?"
+    reponseAttendue: "Par exemple liberté, rencontres, mouvement, modernité, avec des mots cités."
+  - question: "Quels dangers ou quelles difficultés montre-t-il ?"
+    reponseAttendue: "Par exemple solitude, foule, pauvreté, peur, avec un passage cité."
+  - question: "La ville est-elle montrée de la même façon dans le texte et dans l'image ou le film proposé ?"
+    reponseAttendue: "Une comparaison des deux visions, avec une ressemblance et une différence."
+vocabulaire:
+  - terme: "ambivalence"
+    definition: "Fait d'avoir deux aspects opposés en même temps (par exemple, attirant et inquiétant)."
+  - terme: "mégalopole"
+    definition: "Très grande ville, ou ensemble de villes très peuplées."
+  - terme: "roman d'anticipation"
+    definition: "Roman qui imagine l'avenir (société, techniques, villes)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Œuvres et dates vérifiées (Tableaux parisiens 1861, Au Bonheur des Dames 1883, Maigret dès 1931, Metropolis 1927) ; aucune erreur."
+  majLe: 2026-11-29

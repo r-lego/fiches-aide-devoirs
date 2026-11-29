@@ -81,5 +81,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Édit de Villers-Cotterêts 1539 vérifié ; longueur 2 000 à 3 000 signes conforme à l'extrait."
   majLe: 2026-11-29

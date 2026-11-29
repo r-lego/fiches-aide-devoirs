@@ -1,0 +1,94 @@
+id: francais/culture-litteraire-fiction-interroger-reel-4e
+titre: "La fiction pour interroger le réel : réalisme, naturalisme et fantastique"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.fiction-interroger-reel
+prerequis:
+  - francais/histoires-plaire-instruire-5e
+  - francais/genres-litteraires-caracteristiques-4e
+voirAussi:
+  - francais/situer-oeuvre-epoque-contexte-4e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait lire des romans ou nouvelles réalistes ou naturalistes du XIXe siècle (lecture intégrale) et une
+  nouvelle fantastique (lecture intégrale). L'élève comprend l'ambition de ces récits : représenter la société, et, pour le fantastique,
+  interroger les limites du réel ; il observe comment les personnages sont représentés.
+programme:
+  attendus:
+    - "Découvrir des œuvres et des textes narratifs relevant de l'esthétique réaliste ou naturaliste (roman ou nouvelles réalistes ou naturalistes en lecture intégrale), en lien avec le programme d'histoire sur le XIXe siècle ; éventuellement s'appuyer sur une adaptation cinématographique ou télévisuelle."
+    - "Comprendre les ambitions du roman réaliste ou naturaliste au XIXe siècle en matière de représentation de la société."
+    - "Lire une nouvelle fantastique (lecture intégrale), comprendre comment elle interroge le statut et les limites du réel, et s'interroger sur la représentation des personnages et leur rôle dans la représentation de la réalité."
+  horsProgramme:
+    - "Exiger une œuvre précise : le choix des œuvres revient à l'enseignant."
+    - "Théories littéraires du réalisme ou du naturalisme : on observe comment le texte montre le réel."
+comprendre: |
+  Au XIXe siècle, des romanciers veulent **représenter la société telle qu'elle est** : les milieux (ouvriers, bourgeois, paysans,
+  employés), les métiers, l'argent, le décor. C'est l'**esthétique réaliste**. Le **naturalisme**, qui en est proche, veut en plus étudier comment le milieu et
+  l'hérédité influencent les personnages. Ces auteurs décrivent avec précision (lieux, vêtements, langage) pour donner l'impression du vrai.
+  Mais un roman réaliste reste une **fiction** : l'auteur choisit, construit, et peut critiquer la société.
+  Le **fantastique** s'écrit lui aussi dans un cadre réaliste (lieux, personnages ordinaires), mais un événement inexplicable surgit : le
+  lecteur et le narrateur hésitent entre une explication naturelle (rêve, folie) et surnaturelle. Le fantastique **interroge ainsi les limites du réel**.
+  Dans tous les cas, on étudie la manière dont les **personnages** sont représentés (milieu, langage, caractère) et ce que cela dit du monde.
+  Pour l'adulte : demander « Qu'est-ce que l'auteur nous montre de la société ? Qu'est-ce qui, au contraire, ne s'explique pas ? ».
+methode:
+  etapes:
+    - "Situer l'œuvre : auteur, date, société décrite (lien avec le cours d'histoire sur le XIXe siècle)."
+    - "Relever les détails qui donnent l'impression du réel (lieux, métiers, argent, langage)."
+    - "Décrire un personnage : milieu, caractère, façon de parler, rôle."
+    - "Pour une nouvelle fantastique : repérer le moment où l'inexplicable surgit et le doute du narrateur."
+    - "Rédiger : j'affirme, je cite, j'explique."
+  redaction: "Modèle : « L'auteur cherche à représenter la société de son temps. Il décrit … (citation). Cela montre que … Le personnage de … représente … »"
+exemples:
+  - enonce: "Guy de Maupassant, « Boule de suif » (1880) ou « La Parure » (1884) : nouvelles réalistes."
+    solution: "« La Parure » raconte l'histoire d'une femme de milieu modeste qui rêve de richesse ; sa vie est bouleversée par une parure perdue. Le récit peint la société du XIXe siècle et ses apparences, avec une chute qui surprend. « Boule de suif » montre l'hypocrisie de bourgeois pendant la guerre de 1870."
+    commentaire: "Œuvres souvent étudiées. À confirmer avec le choix de l'enseignant."
+  - enonce: "Émile Zola, *Germinal* (1885), roman naturaliste : que montre-t-il ?"
+    solution: "La vie des mineurs dans le nord de la France, leurs conditions de travail et la grève. Zola veut décrire un milieu et ses conditions de vie avec précision, et en dénoncer la dureté."
+    commentaire: "Souvent étudié par extraits ; il existe une adaptation cinématographique (Claude Berri, 1993). À confirmer avec le choix de l'enseignant."
+  - enonce: "Honoré de Balzac, *Le Père Goriot* (1835) : un roman réaliste."
+    solution: "Il peint la société parisienne, la pension Vauquer, l'argent et l'ambition d'un jeune provincial, Rastignac. Les lieux et les personnages sont décrits avec précision."
+    commentaire: "Œuvre souvent citée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Guy de Maupassant, *Le Horla* (1886, version longue en 1887) ou Prosper Mérimée, *La Vénus d'Ille* (1837) : nouvelles fantastiques."
+    solution: "Dans les deux cas, un cadre réel (la campagne, un narrateur ordinaire) est troublé par un événement inexplicable ; le doute (folie ? surnaturel ?) interroge les limites du réel."
+    commentaire: "Souvent proposées en lecture intégrale. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Un roman réaliste est un reportage : tout ce qu'il raconte est vrai. »"
+    pourquoiFaux: "Le roman réaliste cherche à représenter le réel, mais reste une fiction : l'auteur invente personnages et situations, qu'il construit pour montrer ou critiquer la société."
+  - enonce: "« Une histoire de fantôme est forcément fantastique. »"
+    pourquoiFaux: "Dans un conte merveilleux, un fantôme peut être accepté sans surprise. Le fantastique suppose un cadre réel et un doute devant l'inexplicable."
+erreursFrequentes:
+  - erreur: "Dire que le réalisme n'est qu'une description sans intérêt."
+    cause: "L'élève ne voit pas la visée : montrer, et parfois critiquer, la société."
+    commentAider: "Demander : « Pourquoi l'auteur décrit-il cette pension ou cette mine avec autant de détails ? Qu'est-ce que cela montre ? »"
+  - erreur: "Résumer l'histoire sans analyser la représentation des personnages."
+    cause: "Le travail porte sur l'intrigue seulement."
+    commentAider: "Faire relever deux détails (vêtements, langage, milieu) et dire ce qu'ils montrent."
+expliquer:
+  - "Comparer avec la photographie : l'auteur réaliste cadre un morceau de société, mais le cadrage est un choix."
+  - "Faire écrire une courte description réaliste (une cuisine, une classe) avec cinq détails précis."
+  - "Pour le fantastique : lire à voix haute le moment où l'étrange apparaît et demander ce qu'on ressent."
+questions:
+  - question: "Quelle société, quel milieu l'auteur montre-t-il ?"
+    reponseAttendue: "Un milieu précis (ouvriers, bourgeois, employés…) décrit avec des détails relevés dans le texte."
+  - question: "Quels détails donnent l'impression du vrai ?"
+    reponseAttendue: "Des lieux, des métiers, des sommes d'argent, des façons de parler, cités brièvement."
+  - question: "Que représente ce personnage ?"
+    reponseAttendue: "Un type social ou un caractère, justifié par ses actes et ses paroles."
+  - question: "À quel moment l'inexplicable surgit-il ? Le narrateur hésite-t-il ?"
+    reponseAttendue: "Le passage précis et l'expression du doute entre explication naturelle et surnaturelle."
+vocabulaire:
+  - terme: "réalisme"
+    definition: "Esthétique qui cherche à représenter la réalité, notamment sociale, avec précision."
+  - terme: "naturalisme"
+    definition: "Courant proche du réalisme qui étudie l'influence du milieu et de l'hérédité sur les êtres."
+  - terme: "fantastique"
+    definition: "Genre où un événement inexplicable surgit dans le réel et fait hésiter entre explications naturelle et surnaturelle."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Œuvres, genres et dates vérifiés (Boule de suif 1880, Parure 1884, Germinal 1885 et film de Berri 1993, Père Goriot 1835, Horla 1886/1887, Vénus d'Ille 1837) ; aucune erreur."
+  majLe: 2026-11-29

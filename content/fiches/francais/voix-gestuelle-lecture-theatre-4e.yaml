@@ -80,5 +80,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Restriction « 15 à 20 lignes en 4e, 20 à 25 en 3e » confirmée par les repères Eduscol."
   majLe: 2026-11-29

@@ -1,0 +1,90 @@
+id: francais/culture-litteraire-informer-s-informer-deformer-4e
+titre: "Informer, s'informer, déformer : presse et médias"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.informer-s-informer-deformer
+prerequis:
+  - francais/lire-documents-images-6e
+voirAussi:
+  - francais/documents-images-lire-decrire-4e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait étudier des articles, reportages et images d'information, sur des supports variés, autour d'un même
+  événement. L'élève comprend l'importance de vérifier et de recouper les sources, la différence entre un fait et une information,
+  et les effets de la rédaction, de la citation réduite et du montage.
+programme:
+  attendus:
+    - "Découvrir des articles, des reportages et des images d'information sur des supports et des formats variés (presse, radio, télévision, médias numériques), à propos d'un même événement, d'une question de société ou d'une thématique."
+    - "Comprendre l'importance de la vérification et du recoupement des sources, la différence entre fait brut et information, les effets de la rédaction, de la citation réduite et du montage."
+    - "S'interroger sur les évolutions éditoriales de l'information."
+  horsProgramme:
+    - "Exiger des connaissances sur l'économie des médias ou le droit de la presse : on analyse des documents."
+comprendre: |
+  Un **fait brut** est ce qui s'est passé (un accident, un résultat sportif). Une **information** est ce qu'un média en fait : il choisit
+  quoi dire, dans quel ordre, avec quel titre et quelle image. Selon la manière de rédiger, la même nouvelle peut produire des
+  impressions différentes. Une **citation réduite** (une phrase sortie de son contexte) ou un **montage** (images ou sons assemblés) peuvent changer le
+  sens de ce qu'a dit ou fait quelqu'un. D'où l'importance de la **vérification** : qui dit cela ? D'où vient l'information ? Une seule source ne suffit pas
+  : on **recoupe** en comparant plusieurs sources indépendantes (journal, radio, site officiel).
+  Les médias évoluent : l'information circule vite sur le numérique et les réseaux sociaux, où des écrits non vérifiés se répandent. On s'interroge sur ces **évolutions
+  éditoriales**. Des documents de **propagande** cherchent au contraire à influencer plutôt qu'à informer.
+  Pour l'adulte : demander « Qui a écrit cela, dans quel but ? As-tu vu une autre source ? ».
+methode:
+  etapes:
+    - "Identifier le document : support, auteur, date, but."
+    - "Séparer le fait (ce qui s'est passé) de la manière dont il est présenté (titre, mots, image)."
+    - "Comparer avec au moins une autre source sur le même événement."
+    - "Repérer les effets : titre accrocheur, citation coupée, image choisie, montage."
+    - "Conclure : cette information est-elle fiable ? Qu'est-ce qui manque ?"
+  redaction: "Modèle : « Le fait est que … Le journal A le présente comme … (titre : « … »), alors que B insiste sur … Ces différences montrent que … »"
+exemples:
+  - enonce: "Deux titres pour le même événement : « Match nul entre l'équipe A et l'équipe B » et « L'équipe A sauve un point in extremis ». Que remarque-t-on ?"
+    solution: "Le fait est le même (un match nul), mais le second titre ajoute un jugement (« sauve », « in extremis »). Le choix des mots oriente la lecture."
+    commentaire: "Séparer le fait de sa mise en forme."
+  - enonce: "Un ministre déclare : « Cette mesure est peut-être utile, mais elle coûte trop cher. » Un article ne cite que : « Cette mesure est utile. » Quel effet ?"
+    solution: "Une citation réduite change le sens : on a supprimé la restriction. Pour vérifier, on cherche la déclaration complète dans une autre source."
+    commentaire: "Citation inventée pour l'exemple."
+  - enonce: "Un message sur un réseau social affirme un fait surprenant, sans source. Comment vérifier ?"
+    solution: "Chercher qui l'a écrit, la date, si une source reconnue (agence de presse, journal, site officiel) rapporte la même chose, et si l'image est ancienne ou détournée."
+    commentaire: "Recouper avec plusieurs sources indépendantes."
+  - enonce: "Maupassant, *Bel-Ami* (1885), ou le film *Citizen Kane* (1941) : des œuvres qui parlent du monde de la presse. Que montrent-elles ?"
+    solution: "Elles montrent des journalistes ou des patrons de presse qui peuvent utiliser l'information pour acquérir du pouvoir ou de l'influence."
+    commentaire: "Exemples possibles d'œuvres sur la presse. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Si une information est reprise par beaucoup de personnes, elle est forcément vraie. »"
+    pourquoiFaux: "Une fausse information peut être partagée des milliers de fois. Il faut vérifier la source d'origine et recouper avec d'autres sources indépendantes."
+erreursFrequentes:
+  - erreur: "Croire une information parce qu'elle est écrite ou illustrée par une photo."
+    cause: "L'élève pense que ce qui est publié est forcément exact."
+    commentAider: "Demander : « Qui a écrit ? Quelle est la source ? Où est la date ? » et chercher une deuxième source."
+  - erreur: "Confondre fait et opinion."
+    cause: "Les deux peuvent se trouver dans la même phrase."
+    commentAider: "Souligner d'une couleur les faits vérifiables, d'une autre les jugements."
+expliquer:
+  - "Comparer avec le jeu du téléphone : le message change de forme à chaque personne qui le répète."
+  - "Prendre deux journaux sur le même événement et faire souligner ce qui est identique et ce qui diffère."
+  - "Couper une phrase en deux et demander à l'élève ce qu'elle veut dire dans chaque cas."
+questions:
+  - question: "Quel est le fait ? Qu'est-ce qui est ajouté par la façon de le présenter ?"
+    reponseAttendue: "Le fait brut isolé, puis les mots, le titre ou l'image qui orientent."
+  - question: "Qui est l'auteur de cette information, et quel est son but ?"
+    reponseAttendue: "Une source identifiée et un but (informer, convaincre, vendre, influencer)."
+  - question: "Une autre source dit-elle la même chose ?"
+    reponseAttendue: "Une comparaison avec au moins un autre média."
+  - question: "Une phrase ou une image a-t-elle été coupée ou isolée ? Qu'est-ce qui change ?"
+    reponseAttendue: "Un exemple de citation réduite ou de montage et son effet."
+vocabulaire:
+  - terme: "fait brut"
+    definition: "Ce qui s'est réellement passé, avant que les médias le présentent."
+  - terme: "recouper"
+    definition: "Comparer plusieurs sources indépendantes pour vérifier une information."
+  - terme: "propagande"
+    definition: "Communication destinée à influencer l'opinion plus qu'à informer."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Bel-Ami 1885 et Citizen Kane 1941 vérifiés ; exemples et contre-exemple justes."
+  majLe: 2026-11-29

@@ -1,0 +1,98 @@
+id: francais/progres-et-reves-scientifiques-3e
+titre: "Progrès et rêves scientifiques : science-fiction, utopies et dystopies"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.culture-litteraire.progres-et-reves-scientifiques
+prerequis:
+  - francais/rencontrer-des-monstres-6e
+voirAussi:
+  - francais/discours-argumentatif-procedes-3e
+  - francais/situer-oeuvre-epoque-3e
+dureeLecture: 5
+enBref: >
+  Ce questionnement complémentaire explore comment la littérature imagine la science et le progrès : le
+  savant génial ou dangereux, les récits d'anticipation, les utopies et les dystopies. Ces œuvres
+  expriment les espoirs et les peurs de leur époque, y compris sur l'environnement.
+programme:
+  attendus:
+    - "S'interroger sur l'idée du progrès scientifique, notamment au XIXe siècle, tantôt exalté et mythifié, tantôt objet de répulsion ou de désillusion."
+    - "Poser la question des rapports entre les sciences et la littérature, notamment à travers des œuvres mettant en scène la figure du savant, créateur génial et bienfaiteur, ou figure malfaisante et diabolique."
+    - "Interroger l'ambition de l'art à penser, imaginer voire anticiper le progrès scientifique et technologique."
+    - "Étudier les récits d'anticipation, utopies ou dystopies, comme expression des interrogations, des angoisses et des espoirs de l'humanité, y compris en matière d'environnement."
+  horsProgramme:
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  Au XIXe siècle, les sciences et les techniques transforment la vie (chemin de fer, électricité, médecine). Certains
+  écrivains **exaltent** le progrès, d'autres s'en **méfient**. La littérature raconte alors des histoires où la
+  science est au cœur : des voyages extraordinaires, des inventions, des expériences qui échappent à leur
+  créateur. La figure du **savant** est ambivalente : bienfaiteur et génie, ou savant fou et dangereux. Ces textes relèvent
+  souvent de la **science-fiction** ou du **récit d'anticipation**, qui imaginent l'avenir à partir de ce que la
+  science rend possible. Une **utopie** décrit une société idéale ; une **dystopie** décrit au contraire une société
+  qui a mal tourné (surveillance, perte de liberté, catastrophe écologique). Ces histoires ne parlent pas seulement
+  du futur : elles interrogent **notre présent**, ses espoirs et ses angoisses, y compris à propos de
+  l'environnement. L'élève apprend à repérer ce qui est imaginé, ce qu'il en pense l'auteur, et comment il
+  argumente (le récit de science-fiction peut défendre une idée). Pour l'adulte qui aide : demander « ce monde
+  imaginé, est-ce un rêve ou un avertissement ? ».
+methode:
+  etapes:
+    - "Situer l'œuvre : auteur, date, état des sciences à cette époque, genre (roman, nouvelle, récit d'anticipation)."
+    - "Repérer ce qui est imaginé (invention, société, savant) et ce que cela change pour les personnages."
+    - "Se demander quel regard l'auteur porte : admiration, inquiétude, critique ; relever un passage qui le montre."
+    - "Chercher le lien avec le monde réel : quelle crainte ou quel espoir de l'époque (ou d'aujourd'hui) ce monde exprime-t-il ?"
+    - "Rédiger : j'affirme, je cite, j'explique, en reliant le monde imaginé à une question actuelle."
+  redaction: "Modèle : « Dans ce récit, l'auteur imagine … Cette invention / cette société montre que … Il écrit : « … ». On comprend qu'il cherche à nous avertir / à nous faire rêver … »"
+exemples:
+  - enonce: "Jules Verne, *De la Terre à la Lune* (1865) et *Vingt mille lieues sous les mers* (1870) : voyages extraordinaires où la science et la technique permettent d'explorer l'espace et les mers."
+    solution: "Verne imagine à partir des connaissances de son temps : le progrès est source d'aventure et d'émerveillement. Le capitaine Nemo, génie amer, montre aussi une figure ambivalente du savant."
+    commentaire: "Œuvres souvent étudiées ou lues en cursive. À confirmer avec le choix de l'enseignant."
+  - enonce: "Mary Shelley, *Frankenstein* (1818) : un jeune savant crée un être vivant qui lui échappe."
+    solution: "Roman où la science dépasse son créateur : Victor Frankenstein est un génie qui devient responsable d'une catastrophe. La figure du savant y est inquiétante."
+    commentaire: "Souvent étudié par extraits. Exemple de méfiance devant le progrès."
+  - enonce: "Ray Bradbury, *Fahrenheit 451* (1953) et Aldous Huxley, *Le Meilleur des mondes* (1932) : sociétés futures où la technologie sert à contrôler les individus."
+    solution: "Deux dystopies : on y brûle les livres (Bradbury), on conditionne les êtres humains (Huxley). Elles avertissent sur la perte de liberté et de pensée."
+    commentaire: "Exemples fréquents de dystopies, souvent lues par extraits."
+  - enonce: "Récit inventé : « En 2150, les villes flottent sur des mers montées de dix mètres, et les enfants n'ont jamais vu un arbre. » Utopie ou dystopie ?"
+    solution: "Plutôt une dystopie : l'auteur imagine un avenir où l'environnement est détruit, pour alerter sur le présent. Le récit d'anticipation exprime ici une angoisse écologique."
+    commentaire: "Exemple inventé pour s'entraîner."
+contreExemples:
+  - enonce: "« La science-fiction parle uniquement du futur et n'a aucun lien avec le monde actuel. »"
+    pourquoiFaux: "Les récits d'anticipation partent des préoccupations de leur époque (progrès, guerre, surveillance, environnement). Ils parlent du futur pour interroger le présent."
+  - enonce: "« Dans la littérature, le savant est toujours un héros qui sauve l'humanité. »"
+    pourquoiFaux: "Les écrivains montrent des savants très divers : bienfaiteurs, mais aussi dangereux ou dépassés par leurs créations, comme Frankenstein. La figure est ambivalente."
+erreursFrequentes:
+  - erreur: "Confondre utopie et dystopie."
+    cause: "Les deux mots se ressemblent."
+    commentAider: "Retenir : utopie = société idéale (« rêve ») ; dystopie = société cauchemardesque (« avertissement ») ; vérifier avec un exemple."
+  - erreur: "Résumer l'intrigue de science-fiction sans en dégager la portée."
+    cause: "L'élève reste dans l'histoire et ne se demande pas ce que l'auteur veut faire comprendre."
+    commentAider: "Poser : « Quel problème actuel ce monde imaginaire met-il en lumière ? »"
+expliquer:
+  - "Comparer la science-fiction à un miroir déformant : elle grossit certains traits de notre monde pour mieux les montrer."
+  - "Demander à l'élève d'imaginer en trois phrases une invention qui changerait la vie dans cinquante ans, puis de dire si c'est un espoir ou une crainte."
+  - "Rapprocher un récit d'anticipation et un article de presse récent sur une innovation pour voir ce qui les relie."
+questions:
+  - question: "Qu'est-ce que l'auteur imagine dans ce récit ? Comment le monde est-il changé ?"
+    reponseAttendue: "Une invention ou une société décrite précisément, avec les conséquences pour les personnages."
+  - question: "Quel regard l'auteur porte-t-il sur le progrès : confiance, inquiétude, critique ?"
+    reponseAttendue: "Un regard justifié par une citation ou une scène."
+  - question: "Ce monde est-il une utopie ou une dystopie ? Pourquoi ?"
+    reponseAttendue: "Une réponse justifiée par les caractéristiques du monde imaginé (idéal, ou contrôlé et menaçant)."
+  - question: "À quelle préoccupation de notre monde ce récit fait-il penser ?"
+    reponseAttendue: "Un lien avec un sujet actuel (écologie, surveillance, intelligence artificielle…)."
+vocabulaire:
+  - terme: "science-fiction"
+    definition: "Genre qui imagine des mondes, des techniques ou des sociétés possibles à partir des sciences."
+  - terme: "récit d'anticipation"
+    definition: "Récit qui imagine l'avenir à partir de ce que la science ou la société rend possible."
+  - terme: "utopie"
+    definition: "Description d'une société idéale."
+  - terme: "dystopie"
+    definition: "Description d'une société où tout a mal tourné : contrôle, injustice, catastrophe."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

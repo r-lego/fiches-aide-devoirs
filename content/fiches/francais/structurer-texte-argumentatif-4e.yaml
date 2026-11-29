@@ -1,0 +1,85 @@
+id: francais/structurer-texte-argumentatif-4e
+titre: "Structurer un texte argumentatif et l'illustrer d'exemples précis"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.ecriture.structurer-texte-argumentatif
+prerequis:
+  - francais/ecrire-texte-argumentatif-5e
+voirAussi:
+  - francais/discours-argumentatif-procedes-modalisation-4e
+dureeLecture: 4
+enBref: >
+  L'élève apprend à construire un texte argumentatif clair : introduction qui pose la question, paragraphes avec un argument et un
+  exemple précis, conclusion. Il choisit des arguments pertinents, les hiérarchise et les relie par des connecteurs logiques.
+programme:
+  attendus:
+    - "Structurer un texte argumentatif et l'illustrer avec des exemples précis."
+    - "Choisir avec pertinence les arguments et les hiérarchiser dans son écrit."
+    - "Rétablir la structure d'un texte argumentatif, par exemple en y implantant les connecteurs logiques qui rendent compte de la démonstration ; à partir d'un argument, proposer un exemple qui l'illustre et rédiger le paragraphe."
+  horsProgramme:
+    - "Plans rhétoriques savants (dialectique, comparatif) : on attend une structure claire en paragraphes."
+comprendre: |
+  Un texte argumentatif se lit facilement quand il est **bien construit**. On le structure ainsi : une **introduction** (on présente le sujet
+  et on pose la question ou la thèse), un **développement** de deux ou trois paragraphes (chaque paragraphe contient **un argument** et **un
+  exemple précis**), puis une **conclusion** (on résume la position et on peut ouvrir sur une idée plus large). Chaque paragraphe est séparé par un retour
+  à la ligne ou un alinéa.
+  Choisir ses arguments, c'est garder les plus **pertinents** (qui répondent bien à la question) et les **hiérarchiser** : par exemple en
+  terminant par le plus fort. Les **connecteurs logiques** marquent la démonstration : l'ordre (« d'abord », « ensuite », « enfin »), l'addition
+  (« de plus »), la cause (« car », « parce que »), la conséquence (« donc », « c'est pourquoi »), l'opposition (« mais », « pourtant »). L'**exemple** doit être précis (un fait,
+  un chiffre, une situation) plutôt que vague.
+  Pour l'adulte : relire le paragraphe en demandant « Où est l'argument ? Où est l'exemple ? ».
+methode:
+  etapes:
+    - "Poser la question et choisir sa thèse."
+    - "Lister des arguments, choisir les deux ou trois plus forts, et les ordonner."
+    - "Associer à chaque argument un exemple précis."
+    - "Rédiger : introduction, un paragraphe par argument (argument, exemple, bref bilan), conclusion."
+    - "Relier avec des connecteurs logiques et relire."
+  redaction: "Paragraphe type : « D'abord, … (argument). En effet, … (exemple : …). C'est pourquoi … (bilan). »"
+exemples:
+  - enonce: "Question : « Faut-il limiter le temps passé sur les écrans ? » Rédiger un paragraphe à partir de l'argument : « Les écrans fatiguent. »"
+    solution: "« D'abord, les écrans fatiguent. En effet, un élève qui regarde son écran jusqu'à minuit dort moins : le lendemain, il a du mal à se concentrer en classe. C'est pourquoi il faut limiter leur usage le soir. »"
+    commentaire: "Un argument, un exemple précis, un bilan, un connecteur par étape."
+  - enonce: "Rétablir les connecteurs : « Le vélo est bon pour la santé. ___ il ne pollue pas. ___ il faut en faire davantage. »"
+    solution: "« Le vélo est bon pour la santé. De plus, il ne pollue pas. Donc il faut en faire davantage. »"
+    commentaire: "« De plus » ajoute un argument ; « donc » exprime la conséquence."
+  - enonce: "Choisir entre deux exemples pour l'argument « La lecture développe l'imagination » : « Beaucoup de gens lisent » ou « Quand on lit un roman, on se fabrique ses propres images des personnages, alors qu'un film les impose. »"
+    solution: "Le second, qui illustre précisément l'argument. Le premier ne dit rien sur l'imagination."
+    commentaire: "L'exemple doit illustrer l'argument, pas seulement l'accompagner."
+contreExemples:
+  - enonce: "« Un texte argumentatif, c'est une liste d'opinions les unes à la suite des autres, sans lien. »"
+    pourquoiFaux: "Sans connecteurs ni organisation, le lecteur ne voit pas la démonstration. Les arguments doivent être choisis, ordonnés et reliés."
+erreursFrequentes:
+  - erreur: "Un paragraphe sans exemple, ou avec un exemple trop vague (« comme tout le monde le sait »)."
+    cause: "L'élève pense que l'argument se suffit à lui-même."
+    commentAider: "Demander : « Peux-tu donner un cas précis ? Quand, qui, quoi ? »"
+  - erreur: "Empiler les arguments dans un seul paragraphe."
+    cause: "Pas de plan."
+    commentAider: "Un argument par paragraphe : aller à la ligne à chaque argument."
+expliquer:
+  - "Comparer le texte à un escalier : chaque marche (paragraphe) mène à la suivante, et les connecteurs sont les rampes."
+  - "Mélanger les phrases d'un paragraphe et demander de les remettre dans l'ordre."
+  - "Utiliser trois couleurs : argument, exemple, bilan."
+questions:
+  - question: "Quelle est ta thèse, en une phrase ?"
+    reponseAttendue: "Une opinion claire, qui répond à la question posée."
+  - question: "Quels arguments gardes-tu, et dans quel ordre ?"
+    reponseAttendue: "Deux ou trois arguments pertinents, ordonnés, souvent du plus faible au plus fort."
+  - question: "Quel exemple précis illustre cet argument ?"
+    reponseAttendue: "Un fait, une situation ou un chiffre précis."
+  - question: "Quels connecteurs relient tes idées ?"
+    reponseAttendue: "Des connecteurs logiques variés (d'abord, de plus, car, donc, mais)."
+vocabulaire:
+  - terme: "connecteur logique"
+    definition: "Mot ou expression qui relie deux idées et montre leur rapport (cause, conséquence, opposition, addition)."
+  - terme: "hiérarchiser"
+    definition: "Classer les arguments selon leur importance."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Exemples recalculés et vérifiés, rattachements couverts dans le cœur de la fiche ; aucune erreur factuelle."
+  majLe: 2026-11-29

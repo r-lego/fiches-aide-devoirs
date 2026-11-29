@@ -1,0 +1,93 @@
+id: francais/ecrit-invention-3e
+titre: "Rédiger un écrit d'invention (sujet d'imagination du brevet)"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.ecriture.ecrit-invention
+  - college-c4-2020.francais.3e.ecriture.transferer-lectures-dans-ecrit
+prerequis:
+  - francais/ecrire-texte-narratif-descriptif-5e
+  - francais/ecrire-textes-personnels-6e
+voirAussi:
+  - francais/demarche-ecriture-reviser-3e
+  - francais/langue-litteraire-procedes-stylistiques-3e
+dureeLecture: 5
+enBref: >
+  Un écrit d'invention répond à une consigne précise : un genre à respecter (lettre, poème en prose,
+  suite de récit…), un point de vue, un contexte. Il s'appuie sur les lectures (lexique, tournures,
+  procédés) et doit être cohérent et correctement écrit. Au brevet, c'est le principe du sujet d'imagination.
+programme:
+  attendus:
+    - "Rédiger, en réponse à une consigne d'écriture, un écrit d'invention s'inscrivant dans un genre littéraire du programme, en s'assurant de sa cohérence et en respectant les principales normes de la langue écrite."
+    - "Transférer dans ses propres écrits le lexique et les tournures syntaxiques découverts lors de lectures."
+    - "Par exemple : rédiger la réponse à une lettre de Poilu en respectant les codes de la lettre et en tenant compte du contexte de la Première Guerre mondiale ; écrire des poèmes en prose à la manière de Francis Ponge ; recourir à la comparaison et à la métaphore pour enrichir un écrit."
+    - "Rédiger un texte de 2 000 à 3 000 signes selon le type d'écrit demandé."
+  horsProgramme: []
+comprendre: |
+  Un écrit d'invention est un texte que l'on imagine à partir d'une **consigne** : continuer un récit, écrire une
+  lettre de réponse, changer de point de vue, décrire un lieu, composer un poème en prose. La consigne fixe des
+  **contraintes** qu'il faut respecter : genre (récit, lettre, poème…), narrateur (je ou il), temps
+  (passé ou présent), personnages, époque, longueur. Pour être **cohérent**, le texte garde les mêmes personnages, le
+  même point de vue, le même système de temps et enchaîne les idées par des mots de liaison. Le **transfert de
+  lectures** consiste à réutiliser dans son texte des mots, des tournures de phrase ou des procédés
+  rencontrés en lisant (par exemple le vocabulaire de la guerre en lisant des lettres de Poilus, une comparaison
+  ou une métaphore). Il faut enfin respecter les **normes** : orthographe, accords, ponctuation, paragraphes.
+  Au brevet, on cherche aussi à bien gérer le temps : lire la consigne, planifier au brouillon, rédiger, relire.
+  Pour l'adulte qui aide : lui faire reformuler la consigne avec ses mots avant d'écrire.
+methode:
+  etapes:
+    - "Lire la consigne et noter les contraintes : genre, personnes, époque, point de vue, temps, longueur."
+    - "Relire le texte support ou les lectures utiles et relever du vocabulaire, des tournures et des procédés à réutiliser."
+    - "Au brouillon : choisir le plan (début, développement, fin) et noter les idées essentielles."
+    - "Rédiger en gardant le même point de vue et les mêmes temps ; soigner les liens entre les phrases ; employer au moins une image (comparaison ou métaphore)."
+    - "Relire pour vérifier la cohérence et corriger l'orthographe, les accords et la ponctuation."
+  redaction: null
+exemples:
+  - enonce: "Consigne : « Vous êtes la sœur d'un Poilu. Écrivez-lui la réponse à la lettre qu'il vous a envoyée du front. » Quelles sont les contraintes et un début possible ?"
+    solution: "Contraintes : une lettre (lieu et date, formule d'appel, formule de fin), narratrice sœur, époque de la Première Guerre mondiale, ton affectueux. Début possible : « Paris, le 12 mars 1916. Mon cher Louis, ta lettre m'est parvenue hier et j'ai pleuré de joie en la lisant… »."
+    commentaire: "Exemple de consigne donnée dans les attendus de 3e. Le vocabulaire de la guerre (tranchées, permission, front, courrier) est à réemployer."
+  - enonce: "Consigne : « Écrivez un court poème en prose qui porte un regard nouveau sur un objet du quotidien, à la manière de Francis Ponge (*Le Parti pris des choses*, 1942). » Un exemple ?"
+    solution: "« Le trombone n'est qu'un fil de fer qui a appris à se plier. Il tient les feuilles ensemble comme une main qui n'ose pas lâcher. »"
+    commentaire: "Texte inventé pour l'exemple : regard décalé, comparaison, objet banal rendu étonnant."
+  - enonce: "Consigne : « Continuez le récit en gardant le point de vue du narrateur (je) et le temps du passé. » Début : « Je venais de fermer la porte quand j'ai entendu un bruit. » Quel enchaînement peut être cohérent ?"
+    solution: "« Je me suis retourné lentement : une ombre bougeait dans le couloir. J'ai retenu mon souffle… » Le récit reste à la première personne et au passé composé."
+    commentaire: "Le passage à la troisième personne ou au présent romprait la cohérence."
+contreExemples:
+  - enonce: "Consigne : « Écrivez la réponse d'un Poilu à une lettre. » Début d'élève : « Salut les copains ! Aujourd'hui, j'ai joué à la console… »"
+    pourquoiFaux: "Le texte ne respecte pas le contexte de la Première Guerre mondiale ni les codes de la lettre. Il faut du vocabulaire adapté (front, tranchée…), une date et une formule d'appel."
+  - enonce: "Un récit commence à la première personne au passé composé, puis continue à la troisième personne au présent."
+    pourquoiFaux: "Le changement de narrateur et de temps rompt la cohérence du texte et perd le lecteur : on garde le même point de vue et le même système de temps, sauf effet voulu."
+erreursFrequentes:
+  - erreur: "Ne pas tenir compte de toutes les contraintes de la consigne."
+    cause: "L'élève lit rapidement et se précipite sur la rédaction."
+    commentAider: "Lui faire écrire une liste de contraintes en haut du brouillon et la cocher à la fin."
+  - erreur: "Écrire un texte sans lien avec les lectures, au vocabulaire pauvre et répété."
+    cause: "L'élève n'a pas relevé de lexique ou d'images pendant ses lectures."
+    commentAider: "Constituer ensemble une petite liste de dix mots ou expressions du thème et exiger d'en employer cinq."
+expliquer:
+  - "Comparer la consigne à un cahier des charges : on peut être très créatif, mais il faut respecter les contraintes, comme un architecte qui respecte la taille du terrain."
+  - "Faire écrire d'abord le plan en trois phrases (début, milieu, fin), puis développer chaque phrase en un paragraphe."
+  - "S'entraîner à transférer : lire un court extrait, souligner trois expressions, et les réutiliser dans une phrase de son propre texte."
+questions:
+  - question: "Quelles sont les contraintes de la consigne ? Fais-en la liste."
+    reponseAttendue: "Genre, narrateur, époque, temps, personnages, longueur, selon la consigne."
+  - question: "Quel vocabulaire ou quelle image de tes lectures peux-tu réutiliser ?"
+    reponseAttendue: "Deux ou trois mots ou procédés précis (par exemple une comparaison) qui correspondent au thème."
+  - question: "Quel plan as-tu choisi pour ton écrit ? Est-il cohérent ?"
+    reponseAttendue: "Un début, un développement, une fin, avec les mêmes personnages et le même point de vue."
+  - question: "Qu'as-tu corrigé en relisant ?"
+    reponseAttendue: "Des erreurs précises (accords, ponctuation, temps), et la vérification des contraintes."
+vocabulaire:
+  - terme: "écrit d'invention"
+    definition: "Texte imaginé en réponse à une consigne (récit, lettre, poème, description…)."
+  - terme: "cohérence"
+    definition: "Qualité d'un texte dont les idées, les personnages, le point de vue et les temps restent logiques du début à la fin."
+  - terme: "poème en prose"
+    definition: "Poème sans vers, travaillé pour ses images et son rythme."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

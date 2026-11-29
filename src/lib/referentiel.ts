@@ -136,7 +136,9 @@ export function tronquer(texte: string, max: number): string {
   if (t.length <= max) return t;
   const coupe = t.slice(0, max);
   const espace = coupe.lastIndexOf(' ');
-  const base = espace > max * 0.5 ? coupe.slice(0, espace) : coupe;
+  let base = espace > max * 0.5 ? coupe.slice(0, espace) : coupe;
+  // Ne jamais couper au milieu d'une formule LaTeX `$…$` : on recule avant le `$` ouvrant.
+  if ((base.match(/\$/g) ?? []).length % 2 === 1) base = base.slice(0, base.lastIndexOf('$'));
   return `${base.replace(/[\s,;:.\-–—(]+$/, '')}…`;
 }
 

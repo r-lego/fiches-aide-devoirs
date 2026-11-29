@@ -81,5 +81,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Avare 1668, Candide 1759, Père Goriot 1835 (monarchie de Juillet) vérifiés ; aucune erreur."
   majLe: 2026-11-29

@@ -76,5 +76,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Delacroix 1830, Courbet 1849-1850, Misérables 1862 vérifiés ; aucune erreur."
   majLe: 2026-11-29

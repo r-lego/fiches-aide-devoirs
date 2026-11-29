@@ -1,0 +1,94 @@
+id: francais/culture-litteraire-individu-societe-confrontations-valeurs-4e
+titre: "Individu et société : confrontations de valeurs"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.4e.culture-litteraire.individu-societe-confrontations-valeurs
+prerequis:
+  - francais/heros-destins-romanesques-5e
+  - francais/histoires-plaire-instruire-5e
+voirAussi:
+  - francais/genres-litteraires-caracteristiques-4e
+dureeLecture: 5
+enBref: >
+  Ce questionnement fait lire, au théâtre (une tragédie ou tragicomédie du XVIIe siècle ou une comédie du XVIIIe siècle,
+  en lecture intégrale) et parfois dans des romans ou nouvelles, des personnages qui défendent des valeurs opposées. L'élève comprend
+  que le conflit fait avancer l'action et se demande si ces valeurs peuvent se concilier.
+programme:
+  attendus:
+    - "Découvrir, à travers des textes des genres dramatique et romanesque, la confrontation des valeurs portées par les personnages."
+    - "Comprendre que la structure et le dynamisme de l'action dramatique ou romanesque ont partie liée avec les conflits, et saisir quels intérêts et quelles valeurs ils mettent en jeu."
+    - "S'interroger sur les conciliations possibles ou non entre les systèmes de valeurs mis en jeu ; lecture intégrale d'une tragédie ou tragicomédie du XVIIe siècle ou d'une comédie du XVIIIe siècle, éventuellement groupement d'extraits de romans ou de nouvelles."
+  horsProgramme:
+    - "Exiger une œuvre précise : le choix des œuvres revient à l'enseignant."
+    - "Analyse détaillée de la versification ou des règles du théâtre classique : on lit surtout les conflits."
+comprendre: |
+  Une **valeur**, c'est ce qui compte pour un personnage : l'honneur, l'amour, le devoir, la liberté, la justice, l'argent, le rang
+  social. Souvent, deux personnages (ou un personnage déchiré) défendent des valeurs qui s'opposent : c'est la **confrontation de valeurs**. Dans une pièce
+  de théâtre ou un roman, ce **conflit** crée la tension : il fait avancer l'action (un problème, des choix, des conséquences).
+  L'élève cherche donc : qui veut quoi ? au nom de quoi ? Quels sont les **enjeux** (ce qu'on peut gagner ou perdre) ? Il se demande aussi si une
+  **conciliation** est possible (arriver à respecter les deux valeurs) ou si le conflit mène à une issue tragique (tragédie), à un dénouement heureux (comédie), ou
+  entre les deux (tragicomédie).
+  Pour l'adulte : après chaque acte ou chaque scène, demander « Que veut chaque personnage ? Qu'est-ce qui l'empêche ? ». La
+  structure de l'intrigue (début, nœud, dénouement) découle de ces conflits.
+methode:
+  etapes:
+    - "Repérer les personnages en conflit et ce que chacun veut."
+    - "Nommer les valeurs en jeu (honneur, amour, devoir, liberté, justice…)."
+    - "Chercher les enjeux : que risque chaque personnage ?"
+    - "Suivre l'évolution : le conflit s'aggrave-t-il, se résout-il, comment ?"
+    - "Rédiger : j'affirme, je cite une réplique, j'explique."
+  redaction: "Modèle : « Dans cette scène, X défend … tandis que Y défend … Le texte dit : « … ». Cela montre que les deux valeurs s'opposent car … »"
+exemples:
+  - enonce: "Corneille, *Le Cid* (1637), tragicomédie : quelles valeurs s'opposent ?"
+    solution: "L'amour de Rodrigue et Chimène s'oppose à l'honneur familial : Rodrigue doit venger son père, ce qui met son amour en danger. Le conflit de l'honneur et de l'amour fait avancer toute l'action."
+    commentaire: "Œuvre souvent étudiée en lecture intégrale. Corneille l'a d'abord qualifiée de tragicomédie. À confirmer avec le choix de l'enseignant."
+  - enonce: "Racine, *Andromaque* (1667), tragédie : comment se croisent les passions ?"
+    solution: "Chaque personnage aime quelqu'un qui en aime un autre ; ces passions s'opposent aux devoirs politiques et aux engagements, et mènent à une issue tragique."
+    commentaire: "Souvent étudiée. À confirmer avec le choix de l'enseignant."
+  - enonce: "Marivaux, *L'Île des esclaves* (1725), ou Beaumarchais, *Le Mariage de Figaro* (1784), comédies du XVIIIe siècle : quelles valeurs sont confrontées ?"
+    solution: "Chez Marivaux, des maîtres et des esclaves inversent leurs rôles et s'interrogent sur l'égalité ; chez Beaumarchais, Figaro, valet, défend sa liberté et sa dignité face à son maître. Les valeurs d'égalité et de liberté s'opposent aux privilèges de la société de l'époque."
+    commentaire: "Comédies souvent proposées en lecture intégrale. À confirmer avec le choix de l'enseignant."
+  - enonce: "Victor Hugo, *Claude Gueux* (1834), récit court : quelles valeurs s'opposent ?"
+    solution: "La justice des tribunaux s'oppose à la justice morale que revendique un homme réduit à la misère. Le récit pose la question de la responsabilité de la société."
+    commentaire: "Peut figurer dans un groupement d'extraits de romans ou de nouvelles. À confirmer avec le choix de l'enseignant."
+contreExemples:
+  - enonce: "« Dans une tragédie, un personnage a toujours tort et l'autre toujours raison. »"
+    pourquoiFaux: "Souvent, chaque personnage a ses raisons et défend une valeur légitime ; c'est ce qui rend le conflit difficile à résoudre."
+  - enonce: "« Une comédie du XVIIIe siècle ne parle pas de sujets sérieux, puisqu'elle est drôle. »"
+    pourquoiFaux: "La comédie fait rire, mais elle peut traiter de l'égalité, de la liberté ou des privilèges ; le rire sert à faire réfléchir."
+erreursFrequentes:
+  - erreur: "Résumer l'intrigue sans parler de ce qui oppose les personnages."
+    cause: "L'élève raconte l'histoire au lieu d'analyser le conflit."
+    commentAider: "Poser : « Qui s'oppose à qui ? Pour quelle valeur ? »"
+  - erreur: "Juger les personnages avec les valeurs d'aujourd'hui sans voir celles de l'époque."
+    cause: "L'élève oublie le contexte de l'œuvre."
+    commentAider: "Chercher ce qu'est l'honneur ou le rang social à l'époque, puis comparer avec aujourd'hui."
+expliquer:
+  - "Partir d'un dilemme du quotidien : tenir une promesse à un ami ou dire la vérité à ses parents. Les valeurs s'opposent."
+  - "Faire un tableau à deux colonnes pour deux personnages : ce qu'il veut, la valeur défendue, ce qu'il risque."
+  - "Faire rejouer une scène de conflit à deux voix."
+questions:
+  - question: "Qui s'oppose à qui dans cette scène ?"
+    reponseAttendue: "Deux personnages (ou un personnage et la société) avec leurs intentions."
+  - question: "Quelle valeur défend chacun ?"
+    reponseAttendue: "Par exemple honneur, amour, devoir, liberté, justice, justifiées par une réplique."
+  - question: "Que risque chaque personnage ?"
+    reponseAttendue: "Les enjeux : perdre l'être aimé, l'honneur, la liberté, la vie, une position sociale."
+  - question: "Les deux valeurs peuvent-elles se concilier ? Pourquoi ?"
+    reponseAttendue: "Une réponse justifiée par l'évolution de l'action (conciliation ou issue tragique)."
+vocabulaire:
+  - terme: "valeur"
+    definition: "Ce qui compte pour une personne ou une société (honneur, liberté, justice…)."
+  - terme: "enjeu"
+    definition: "Ce que l'on peut gagner ou perdre dans une situation."
+  - terme: "tragicomédie"
+    definition: "Pièce du XVIIe siècle mêlant des éléments tragiques et un dénouement heureux."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Œuvres, genres et dates vérifiés (Cid 1637 tragicomédie, Andromaque 1667, Île des esclaves 1725, Figaro 1784, Claude Gueux 1834) ; aucune erreur."
+  majLe: 2026-11-29

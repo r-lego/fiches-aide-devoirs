@@ -1,0 +1,95 @@
+id: francais/ecrits-pour-penser-prise-de-notes-3e
+titre: "Écrire pour penser et apprendre : écrits de travail et prise de notes"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.ecriture.role-historique-social-ecriture
+  - college-c4-2020.francais.3e.ecriture.ecrits-de-travail-reflexifs
+  - college-c4-2020.francais.3e.ecriture.prise-de-notes
+prerequis:
+  - francais/apprendre-sa-lecon-trace-ecrite-6e
+  - francais/ecrire-pour-apprendre-memoriser-5e
+voirAussi:
+  - francais/demarche-ecriture-reviser-3e
+  - francais/compte-rendu-oral-expose-3e
+dureeLecture: 5
+enBref: >
+  L'écrit n'est pas seulement fait pour communiquer : on écrit aussi pour réfléchir (brouillon, annotation,
+  justification d'une réponse) et pour retenir (prise de notes). En 3e, l'élève utilise ces écrits de
+  travail avec méthode et comprend pourquoi l'écriture a toujours eu un rôle important dans la société.
+programme:
+  attendus:
+    - "Comprendre le rôle historique et social de l'écriture."
+    - "Utiliser l'écrit pour penser et pour apprendre."
+    - "Recourir régulièrement aux écrits réflexifs pour expliquer une démarche, justifier une réponse, argumenter un propos."
+    - "Connaître les techniques et les usages de la prise de notes."
+    - "Par exemple : préparer un brouillon en planifiant les idées essentielles ; prendre en note les éléments importants d'un document composite ; annoter un texte (souligner, surligner, gloser) pour garder trace de sa compréhension."
+  horsProgramme: []
+comprendre: |
+  L'écriture est née dans les sociétés anciennes (en Mésopotamie et en Égypte, il y a plus de cinq mille ans)
+  pour garder la mémoire : compter, enregistrer des lois, des échanges, des événements. Avec l'imprimerie (milieu du
+  XVe siècle), les écrits circulent largement et les idées se diffusent. Aujourd'hui, l'écrit sert encore à
+  conserver, à communiquer, à créer, mais aussi à **penser**. Les **écrits de travail** sont des écrits pour soi : un
+  brouillon (idées en vrac, plan), une annotation (on souligne, on surligne, on explique en marge, on « glose »),
+  un carnet de bord. Les **écrits réflexifs** servent à expliquer comment on a fait (« j'ai d'abord… »), à justifier
+  une réponse (« j'ai choisi… parce que… ») ou à défendre une idée. La **prise de notes** consiste à écrire
+  l'essentiel d'un cours, d'un exposé, d'un document : mots-clés, abréviations, flèches, listes. On ne note pas
+  tout : on repère l'information importante, on la reformule brièvement, on relit et complète après. Pour
+  l'adulte qui aide : lui demander d'expliquer, avec ses notes, le cours du jour.
+methode:
+  etapes:
+    - "Avant d'écrire ou de lire, se demander : à quoi vont servir ces notes (comprendre, réviser, préparer un exposé) ?"
+    - "Prendre en note l'essentiel : mots-clés, idées, dates, noms ; abréger (par exemple « ds » pour dans, « qq » pour quelque, « → » pour donc) et structurer (titres, tirets, flèches)."
+    - "Pour un texte : souligner ou surligner les mots importants, ajouter une courte note dans la marge (gloser) pour dire ce qu'on a compris."
+    - "Pour un brouillon : noter les idées en vrac, les regrouper, puis choisir un ordre (plan)."
+    - "Relire ses notes le jour même, les compléter et vérifier qu'elles permettent de réexpliquer le sujet à quelqu'un d'autre."
+  redaction: null
+exemples:
+  - enonce: "Pendant un exposé, l'orateur dit : « Au XVe siècle, l'imprimerie de Gutenberg permet de fabriquer des livres plus vite et à moindre coût. Les idées se diffusent beaucoup plus largement. » Comment prendre des notes ?"
+    solution: "XVe s. : imprimerie (Gutenberg) → livres plus rapides, moins chers → idées diffusées largement."
+    commentaire: "On garde mots-clés, date, nom, relation de cause (→). La phrase de l'orateur n'est pas recopiée."
+  - enonce: "Un élève lit : « Le renard flatte le corbeau pour obtenir son fromage. » Comment annote-t-il ?"
+    solution: "Il souligne « flatte » et note dans la marge : « le renard est rusé : il utilise des compliments pour tromper »."
+    commentaire: "Cette note « glose » le mot : elle garde la trace de la compréhension."
+  - enonce: "Expliquer par écrit sa démarche dans un problème de lecture : « Pourquoi ai-je choisi cette réponse ? »"
+    solution: "« J'ai d'abord relu la consigne qui demande de justifier. J'ai choisi la phrase « … » parce qu'elle montre que … »."
+    commentaire: "Écrit réflexif : il explique le raisonnement, pas seulement le résultat."
+contreExemples:
+  - enonce: "« Prendre des notes, c'est écrire tout ce que dit le professeur ou tout ce que contient le document. »"
+    pourquoiFaux: "On ne peut pas tout écrire et ce serait peu utile. Prendre des notes consiste à choisir l'essentiel et à le reformuler brièvement pour pouvoir le relire facilement."
+  - enonce: "« Un brouillon est inutile : il vaut mieux écrire directement au propre pour gagner du temps. »"
+    pourquoiFaux: "Le brouillon permet de rassembler les idées et de planifier ; sans lui, le texte final risque d'être désorganisé. Il fait gagner du temps au moment de rédiger."
+erreursFrequentes:
+  - erreur: "Recopier le texte ou la parole de l'enseignant presque mot à mot, et ne plus pouvoir relire ses notes."
+    cause: "L'élève a peur d'oublier ; il n'a pas appris à hiérarchiser ni à abréger."
+    commentAider: "S'entraîner sur un court extrait lu à voix haute : noter seulement cinq mots-clés, puis reconstituer l'idée avec eux."
+  - erreur: "Ne jamais relire ni compléter ses notes."
+    cause: "Les notes sont vues comme un geste obligatoire pendant le cours, pas comme un outil de révision."
+    commentAider: "Prévoir cinq minutes le jour même pour relire, corriger et ajouter ce qui manque."
+expliquer:
+  - "Comparer la prise de notes à une carte de randonnée : on ne dessine pas chaque arbre, seulement les repères qui permettent de retrouver son chemin."
+  - "Faire prendre en note un court extrait d'émission, puis demander à l'élève de réexpliquer le contenu à quelqu'un sans regarder l'enregistrement, avec ses seules notes."
+  - "Montrer qu'un écrit réflexif peut tenir en trois lignes : « J'ai fait…, j'ai rencontré ce problème…, j'ai trouvé la solution en… »."
+questions:
+  - question: "À quoi servait l'écriture dans les sociétés anciennes, et à quoi sert-elle aujourd'hui ?"
+    reponseAttendue: "Garder la mémoire (comptes, lois, récits), communiquer et diffuser des idées, mais aussi apprendre et réfléchir."
+  - question: "Comment prends-tu des notes sur un texte ? Que soulignes-tu ?"
+    reponseAttendue: "Des mots-clés et des idées essentielles, avec des abréviations et une courte note dans la marge."
+  - question: "Pourquoi un brouillon est-il utile avant d'écrire un texte ?"
+    reponseAttendue: "Pour rassembler les idées, les ordonner et planifier ; il évite de perdre le fil pendant la rédaction."
+  - question: "Écris en trois phrases comment tu as trouvé ta réponse."
+    reponseAttendue: "Un écrit réflexif qui décrit la démarche (j'ai d'abord…, ensuite…, donc…)."
+vocabulaire:
+  - terme: "écrit réflexif"
+    definition: "Écrit où l'on explique sa démarche, justifie une réponse ou argumente un propos."
+  - terme: "glose"
+    definition: "Courte note qui explique un mot ou un passage."
+  - terme: "prise de notes"
+    definition: "Fait d'écrire l'essentiel de ce qu'on entend ou lit, de façon brève et organisée."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

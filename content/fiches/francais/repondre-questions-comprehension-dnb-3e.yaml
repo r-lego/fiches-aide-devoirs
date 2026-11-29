@@ -55,7 +55,7 @@ exemples:
     commentaire: "Exemple inventé, mais la démarche (hypothèses, puis indices) est celle des attendus de 3e."
 contreExemples:
   - enonce: "Réponse d'élève à la question « Quel sentiment éprouve Léa ? Justifiez. » : « Peur. »"
-    pourquoiFaux: "La réponse n'est pas une phrase, n'est pas justifiée et ne contient aucune citation, alors que le verbe « justifier » l'exige. Elle ne peut obtenir tous les points."
+    pourquoiFaux: "La réponse n'est pas une phrase, n'est pas justifiée et ne contient aucune citation, alors que le verbe « justifier » l'exige. Elle est donc incomplète."
   - enonce: "Réponse : « Léa a reçu une lettre qui lui annonce une mauvaise nouvelle. »"
     pourquoiFaux: "Le texte ne dit pas le contenu de la lettre : c'est une invention. Une interprétation doit s'appuyer sur des indices précis du texte, pas sur ce que l'élève imagine."
 erreursFrequentes:
@@ -96,5 +96,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Contre-exemple « Peur. » : retrait de l'affirmation sur l'obtention des points (barème non sourcé), remplacée par « incomplète »."
   majLe: 2026-11-29

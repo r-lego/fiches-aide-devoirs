@@ -21,8 +21,7 @@ programme:
     - "Situer les œuvres lues dans leur époque et leur contexte de création."
     - "Avoir des repères d'histoire littéraire et culturelle, en lien avec le programme d'histoire."
     - "Par exemple : enrichir et appuyer l'analyse d'un poème engagé du XXe siècle par ses connaissances historiques sur la Seconde Guerre mondiale."
-  horsProgramme:
-    - "Mémoriser une liste d'écrivains et de dates : on cherche des repères qui servent à comprendre les textes lus."
+  horsProgramme: []
 comprendre: |
   Pour comprendre un texte, il est utile de savoir **quand** et **dans quelles circonstances** il a été écrit. Voici
   des repères simples, à adapter aux œuvres lues : le **Moyen Âge** (du Ve au XVe siècle), la **Renaissance**
@@ -90,5 +89,7 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques: []
   majLe: 2026-11-29

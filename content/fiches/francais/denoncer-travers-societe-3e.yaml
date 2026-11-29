@@ -1,0 +1,95 @@
+id: francais/denoncer-travers-societe-3e
+titre: "Dénoncer les travers de la société : la satire"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.culture-litteraire.denoncer-travers-societe
+prerequis:
+  - francais/theatre-societe-sens-dessus-dessous-5e
+voirAussi:
+  - francais/discours-argumentatif-procedes-3e
+  - francais/decrire-analyser-image-3e
+dureeLecture: 5
+enBref: >
+  Ce questionnement porte sur la satire : des textes et des images qui se moquent des défauts de la société
+  ou des puissants pour les dénoncer. L'élève apprend à repérer l'ironie, l'exagération et les autres
+  moyens de la satire, à comprendre ce qu'elle vise et jusqu'où elle peut aller.
+programme:
+  attendus:
+    - "Découvrir des œuvres, des textes et des images à visée satirique, relevant de différents arts, genres et formes."
+    - "Comprendre les raisons, les visées et les modalités de la satire, les effets d'ironie, de grossissement, de rabaissement ou de déplacement dont elle joue, en apprécier le sel et en saisir la portée et les limites."
+    - "S'interroger sur la dimension morale et sociale du comique satirique."
+  horsProgramme:
+    - "Exiger la connaissance d'une œuvre précise : le choix des œuvres revient à l'enseignant."
+comprendre: |
+  La **satire** se moque des défauts d'une société, d'un groupe ou d'une personne pour les critiquer : hypocrisie,
+  injustice, vanité, abus de pouvoir. Elle fait rire, mais son but est de **dénoncer**. Elle prend des formes
+  variées : poème satirique, roman, fable, conte philosophique ou drolatique, pamphlet (texte court, vif,
+  polémique), dessin de presse, caricature, bande dessinée, spectacle ou chronique. Ses moyens sont l'**ironie**
+  (dire autre chose que ce que l'on pense), le **grossissement** (exagérer), le **rabaissement** (rendre ridicule
+  ce qui se prend pour grand) et le **déplacement** (montrer notre société dans un pays ou un temps lointains, par exemple). Pour
+  l'élève, il s'agit de se demander : qui est visé ? quel défaut est dénoncé ? par quels moyens ? Il s'interroge aussi
+  sur la **portée** (ce que la satire change) et ses **limites** : une satire peut devenir injuste ou blessante
+  si elle attaque des personnes plutôt que des comportements. Pour l'adulte qui aide : demander « de quoi se
+  moque-t-on ? pour dire quoi ? ».
+methode:
+  etapes:
+    - "Identifier la forme (texte, dessin, spectacle), l'auteur, l'époque et ce qui est visé (un défaut, un groupe, un pouvoir)."
+    - "Repérer les moyens de la satire : ironie, exagération, rabaissement, déplacement, comique de situation ou de mots."
+    - "Dire ce que l'auteur dénonce vraiment (l'idée derrière le rire) : cherche-t-il à corriger, à avertir, à faire réfléchir ?"
+    - "Citer un ou deux exemples précis et expliquer leur effet."
+    - "Rédiger un court paragraphe : j'affirme, je cite (ou je décris l'image), j'explique."
+  redaction: "Modèle : « Dans cet extrait, l'auteur se moque de … Il emploie l'ironie : « … ». En faisant semblant de …, il dénonce … Le rire sert donc à … »"
+exemples:
+  - enonce: "Jean de La Fontaine, *Fables* (1668-1694), par exemple « Le Corbeau et le Renard » : un flatteur obtient le fromage d'un vaniteux."
+    solution: "La fable se moque de la vanité du corbeau (il se laisse flatter) et de la ruse du flatteur ; la morale avertit : « Tout flatteur vit aux dépens de celui qui l'écoute »."
+    commentaire: "Fables souvent étudiées. Les animaux jouent un rôle de déplacement : on parle des hommes à travers eux."
+  - enonce: "Voltaire, *Candide* (1759), conte philosophique : le héros reçoit de son maître Pangloss la leçon que « tout est pour le mieux » alors qu'il subit guerres et catastrophes."
+    solution: "Voltaire se moque de l'optimisme naïf en accumulant des malheurs que Pangloss continue à justifier ; l'ironie dénonce l'aveuglement et l'injustice."
+    commentaire: "Œuvre souvent étudiée par extraits ou en entier. À confirmer avec le choix de l'enseignant."
+  - enonce: "Honoré Daumier, *Gargantua* (1831), lithographie : un roi énorme avale l'argent du peuple."
+    solution: "Une caricature : le grossissement (taille du roi) et le rabaissement (il mange de l'argent) critiquent un pouvoir qui s'enrichit aux dépens des citoyens."
+    commentaire: "Voir la fiche sur l'analyse d'une image. Exemple de satire en images."
+  - enonce: "Victor Hugo, *Napoléon le Petit* (pamphlet, 1852) et *Les Châtiments* (poèmes, 1853) : textes écrits contre Napoléon III."
+    solution: "Deux formes pour une même attaque : le pamphlet, texte polémique en prose, et un recueil de poèmes satiriques. Hugo, en exil, dénonce le pouvoir en jouant sur l'ironie et l'indignation."
+contreExemples:
+  - enonce: "« La satire est un humour gratuit qui ne cherche qu'à faire rire. »"
+    pourquoiFaux: "Le rire de la satire a un but : critiquer des défauts ou des abus. Elle prend position, même si elle le fait en riant."
+  - enonce: "« Quand un auteur satirique parle d'un défaut, c'est qu'il l'approuve. »"
+    pourquoiFaux: "Souvent, l'ironie consiste à faire semblant d'approuver pour mieux dénoncer. Il faut lire entre les lignes et repérer l'écart entre ce qui est dit et ce qui est pensé."
+erreursFrequentes:
+  - erreur: "Prendre un passage ironique au premier degré."
+    cause: "L'élève ne perçoit pas l'ironie ou ne connaît pas le contexte."
+    commentAider: "Demander : « Est-ce que l'auteur pense vraiment ce qu'il écrit ? Qu'est-ce qui montre le contraire ? »"
+  - erreur: "Relever des procédés comiques sans dire ce qui est dénoncé."
+    cause: "L'élève s'arrête au rire sans chercher la cible."
+    commentAider: "Ajouter la question : « Qui est visé ? Que reproche-t-on ? »"
+expliquer:
+  - "Comparer avec un dessin de presse : on rit d'abord, puis on comprend ce qui est critiqué. Montrer un dessin récent et demander ce qu'il veut dire."
+  - "Demander à l'élève d'inventer une courte satire d'un défaut du quotidien (la vantardise, la flatterie) en exagérant pour en faire voir le ridicule."
+  - "Travailler la différence entre se moquer d'un comportement (satire) et se moquer d'une personne (moquerie qui peut blesser) : c'est la limite de la satire."
+questions:
+  - question: "Qui ou quoi est visé dans ce texte ou cette image ? Quel défaut est dénoncé ?"
+    reponseAttendue: "Une cible précise (un personnage, un groupe, un pouvoir) et un défaut (vanité, injustice, hypocrisie…)."
+  - question: "Quels moyens la satire emploie-t-elle (ironie, exagération, rabaissement, déplacement) ?"
+    reponseAttendue: "Un ou deux moyens relevés avec une citation ou un élément de l'image."
+  - question: "Qu'est-ce que l'auteur veut faire comprendre derrière le rire ?"
+    reponseAttendue: "Une idée précise (critiquer l'optimisme aveugle, dénoncer un abus de pouvoir…)."
+  - question: "Une satire peut-elle aller trop loin ? Pourquoi ?"
+    reponseAttendue: "Oui, si elle attaque des personnes de façon injuste ou blessante ; la satire vise des comportements ou des abus."
+vocabulaire:
+  - terme: "satire"
+    definition: "Œuvre ou texte qui se moque des défauts d'une société ou de personnes pour les critiquer."
+  - terme: "ironie"
+    definition: "Manière de dire autre chose que ce qu'on pense, de façon à le faire deviner, pour se moquer."
+  - terme: "pamphlet"
+    definition: "Texte court, vif et polémique, qui attaque un pouvoir ou une personne."
+  - terme: "caricature"
+    definition: "Image qui exagère certains traits pour critiquer ou se moquer."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

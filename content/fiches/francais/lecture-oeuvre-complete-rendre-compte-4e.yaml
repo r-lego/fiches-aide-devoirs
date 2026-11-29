@@ -84,5 +84,8 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Minimum de trois œuvres / trois cursives / trois groupements confirmé par les attendus de 4e ; Petit Prince 1943 exact."
   majLe: 2026-11-29

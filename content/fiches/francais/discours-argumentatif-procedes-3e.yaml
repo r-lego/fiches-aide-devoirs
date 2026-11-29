@@ -1,0 +1,94 @@
+id: francais/discours-argumentatif-procedes-3e
+titre: "Les discours argumentatifs : convaincre, persuader et repérer les procédés"
+matiere: francais
+rattachements:
+  - college-c4-2020.francais.3e.ecriture.discours-argumentatif
+  - college-c4-2020.francais.3e.ecriture.procedes-argumentation
+prerequis:
+  - francais/ecrire-texte-argumentatif-5e
+voirAussi:
+  - francais/ecrire-texte-argumentatif-3e
+  - francais/comprendre-discours-oral-implicite-3e
+dureeLecture: 5
+enBref: >
+  Un discours argumentatif cherche à faire partager une idée : on convainc par des raisons, on persuade
+  en touchant la sensibilité. Pour l'analyser, on repère la thèse, les arguments, les exemples, et les
+  procédés qui les soutiennent (organisation du propos, choix des exemples, modalisation).
+programme:
+  attendus:
+    - "Connaître les principales fonctions et caractéristiques des discours argumentatifs et distinguer, dans l'argumentation, le fait de persuader ou de convaincre."
+    - "Repérer et identifier des procédés destinés à étayer une argumentation (organisation du propos, choix des exemples, modalisation)."
+    - "Par exemple : repérer la visée argumentative dans des textes de différentes natures (une fable, un discours, un récit de science-fiction)."
+  horsProgramme: []
+comprendre: |
+  Un **discours argumentatif** défend une **thèse** (une idée) auprès d'un destinataire. Il peut avoir plusieurs
+  fonctions, par exemple convaincre, persuader, ou examiner le pour et le contre. **Convaincre**, c'est
+  s'adresser à la raison, avec des arguments logiques et des exemples. **Persuader**, c'est toucher la sensibilité :
+  émotions, images frappantes, répétitions. Les textes argumentatifs sont variés : discours, essai, lettre
+  ouverte, article, mais aussi fable, récit de science-fiction, caricature, publicité, qui argumentent de façon
+  indirecte. Pour étayer l'argumentation, l'auteur utilise des **procédés** : l'**organisation du propos** (plan,
+  connecteurs logiques comme *car*, *donc*, *mais*, *en effet*), le **choix des exemples** (faits précis, références
+  historiques, témoignages, exemples frappants) et la **modalisation** (mots qui expriment la certitude ou le doute :
+  *certainement*, *peut-être*, *il me semble*). Pour analyser, on repère la thèse, on distingue arguments
+  et exemples, puis on se demande quel effet chaque procédé produit sur le destinataire. Pour l'adulte qui aide :
+  demander « de quoi veut-il me convaincre ? avec quelles raisons ? »
+methode:
+  etapes:
+    - "Identifier la situation : qui parle, à qui, sur quel sujet, quand ?"
+    - "Trouver la thèse (ce que l'auteur défend), même si elle n'est pas dite explicitement (fable, récit)."
+    - "Repérer les arguments (raisons) et les exemples qui les illustrent ; relever les connecteurs qui organisent le texte."
+    - "Dire si l'auteur cherche surtout à convaincre ou à persuader, et par quels moyens (raison, émotion, modalisation)."
+    - "Rédiger : « La thèse est … ; l'auteur emploie … (procédé) pour … »."
+  redaction: "Modèle : « L'auteur défend l'idée que … Pour convaincre, il avance l'argument … qu'il illustre par l'exemple de … Pour persuader, il emploie … (répétition, exagération, question), ce qui donne … »"
+exemples:
+  - enonce: "Jean de La Fontaine, « Le Loup et l'Agneau » (*Fables*, 1668) : « La raison du plus fort est toujours la meilleure ». Quelle est la visée argumentative de la fable ?"
+    solution: "La fable raconte une injustice pour dénoncer la loi du plus fort : le loup prétend avoir raison, mais ses accusations sont fausses. La fable argumente de façon indirecte, par l'histoire, et la morale résume l'idée."
+    commentaire: "Fable souvent étudiée. Le vers cité est la première phrase de la morale, que l'histoire met en scène pour en faire voir l'injustice."
+  - enonce: "Émile Zola, « J'accuse…! » (lettre ouverte au président de la République, *L'Aurore*, 13 janvier 1898). Quel type de texte est-ce et comment argumente-t-il ?"
+    solution: "Une lettre ouverte, publiée dans un journal. Zola accuse des responsables de l'injustice dans l'affaire Dreyfus ; il répète « J'accuse » pour frapper les esprits (persuader) et donne des faits pour prouver (convaincre)."
+    commentaire: "Texte souvent étudié par extraits. À confirmer avec le choix de l'enseignant."
+  - enonce: "Dans un article, un auteur écrit : « Il faut sans doute limiter l'usage des écrans. D'abord, ils perturbent le sommeil (une étude le montre). Ensuite, ils réduisent le temps passé à lire. » Repérer thèse, arguments, modalisation et connecteurs."
+    solution: "Thèse : il faut limiter l'usage des écrans. Arguments : les écrans perturbent le sommeil ; ils réduisent le temps de lecture. Exemple : une étude. Modalisation : « sans doute ». Connecteurs : « d'abord », « ensuite »."
+    commentaire: "Texte inventé pour l'entraînement."
+contreExemples:
+  - enonce: "« Convaincre et persuader, c'est exactement la même chose. »"
+    pourquoiFaux: "Convaincre s'adresse à la raison (arguments, preuves) ; persuader s'adresse aux émotions et à la sensibilité (images, répétitions, exagération). Un texte peut faire les deux, mais ce ne sont pas les mêmes moyens."
+  - enonce: "« Un exemple prouve toujours que la thèse est vraie. »"
+    pourquoiFaux: "Un exemple illustre un argument mais ne suffit pas à tout prouver : un cas isolé n'est pas une preuve générale. Les exemples bien choisis renforcent l'argument, mais ne le remplacent pas."
+erreursFrequentes:
+  - erreur: "Confondre thèse, argument et exemple."
+    cause: "L'élève ne distingue pas l'idée défendue, la raison qui la soutient et le cas qui l'illustre."
+    commentAider: "Poser les questions : « De quoi veut-on me convaincre ? » (thèse), « pourquoi ? » (argument), « par exemple ? » (exemple)."
+  - erreur: "Croire qu'un texte qui raconte (fable, récit) n'argumente pas."
+    cause: "L'élève associe argumentation et discours direct."
+    commentAider: "Demander : « Quelle leçon ce récit veut-il faire retenir ? Par quels moyens ? »"
+expliquer:
+  - "Comparer le discours argumentatif à un avocat : il défend une thèse (le client est innocent), donne des raisons (arguments) et des preuves (exemples), et cherche à toucher les jurés (persuader)."
+  - "Faire souligner dans un texte en trois couleurs : thèse, arguments, exemples. On voit l'organisation du propos."
+  - "Faire remplacer un mot modalisateur (« sans doute ») par un autre (« certainement ») et comparer l'effet sur le lecteur."
+questions:
+  - question: "Quelle est la thèse de l'auteur ? Comment la reconnais-tu ?"
+    reponseAttendue: "Une thèse formulée en une phrase, avec les indices qui la montrent (mots, morale, ton)."
+  - question: "Quels arguments et quels exemples soutiennent la thèse ?"
+    reponseAttendue: "Au moins un argument et un exemple précis, repérés dans le texte."
+  - question: "L'auteur cherche-t-il à convaincre ou à persuader ? Par quels moyens ?"
+    reponseAttendue: "Une réponse justifiée par des procédés précis (raisonnement, émotion, répétition…)."
+  - question: "Quel mot ou quelle expression modalise le propos, et quel effet produit-elle ?"
+    reponseAttendue: "Un modalisateur relevé (peut-être, sans doute, certainement) et son effet de nuance ou d'assurance."
+vocabulaire:
+  - terme: "thèse"
+    definition: "Idée que l'auteur défend."
+  - terme: "convaincre"
+    definition: "Faire adopter une idée par des raisons et des preuves."
+  - terme: "persuader"
+    definition: "Faire adopter une idée en touchant la sensibilité."
+  - terme: "modalisation"
+    definition: "Marques qui montrent le degré de certitude ou le jugement de celui qui parle (peut-être, sans doute, il me semble)."
+pourAllerPlusLoin: null
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-11-29

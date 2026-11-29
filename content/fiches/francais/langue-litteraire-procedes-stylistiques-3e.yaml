@@ -27,7 +27,7 @@ comprendre: |
   faire réfléchir. Un **procédé stylistique** est un de ces choix repérables. Voici les principaux, à citer par
   exemple : la **comparaison** (rapprochement de deux éléments par un mot comme « comme » ou « semblable à ») ; la
   **métaphore** (comparaison sans mot de comparaison) ; la **personnification** (une chose ou un animal agit
-  comme une personne) ; l'**hyperbole** (exagération) ; l'**antithèse** (opposition de deux idées proches) ; la
+  comme une personne) ; l'**hyperbole** (exagération) ; l'**antithèse** (opposition de deux mots ou de deux idées rapprochés dans une même phrase) ; la
   **répétition** ou l'**anaphore** (même mot au début de plusieurs phrases) ; l'**accumulation** (série de termes) ;
   l'**allitération** et l'**assonance** (répétition de consonnes ou de voyelles). On repère aussi le **champ
   lexical** (les mots d'un même thème), le **rythme** et la **ponctuation**. Analyser, c'est d'abord repérer un
@@ -51,7 +51,7 @@ exemples:
   - enonce: "Jean Racine, *Andromaque* (1667) : « Pour qui sont ces serpents qui sifflent sur vos têtes ? ». Quel procédé ? Quel effet ?"
     solution: "Une allitération en [s] (« serpents », « sifflent ») : la répétition du son reproduit le sifflement des serpents et crée un effet d'angoisse."
   - enonce: "Phrase inventée : « Cet orage est un monstre qui avale la ville. » Quel procédé ?"
-    solution: "Une métaphore (sans « comme ») avec une personnification (l'orage est un monstre qui avale) : elle rend l'orage menaçant et énorme."
+    solution: "Une métaphore (« l'orage est un monstre », sans « comme »), prolongée par le verbe « avale » : elle rend l'orage menaçant et énorme."
     commentaire: "Exemple pour s'entraîner à repérer le procédé et son effet."
 contreExemples:
   - enonce: "« Pour analyser un texte, il suffit de relever tous les procédés et de les nommer. »"
@@ -91,5 +91,9 @@ pourAllerPlusLoin: null
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : définition de l'antithèse corrigée (« idées proches » est inexact)."
+      - "Exemple de l'orage : « personnification » retirée (un monstre n'est pas une personne), remplacée par métaphore prolongée par le verbe."
   majLe: 2026-11-29
