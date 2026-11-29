@@ -25,6 +25,7 @@ import {
   itemsSansFiche,
   programmeEnVigueur,
 } from './programmes';
+import { fichesPubliees } from './publication';
 
 let cache: Promise<{
   matieres: Matiere[];
@@ -38,7 +39,10 @@ function load() {
     matieres: (await getCollection('matieres')).map((e) => e.data).sort((a, b) => a.ordre - b.ordre),
     programmes: (await getCollection('programmes')).map((e) => e.data),
     referentiels: (await getCollection('referentiels')).map((e) => e.data),
-    fiches: (await getCollection('fiches')).map((e) => e.data),
+    fiches: fichesPubliees(
+      (await getCollection('fiches')).map((e) => e.data),
+      process.env.PUBLIER_TOUT === '1' || process.env.FIXTURES === '1',
+    ),
   }))();
   return cache;
 }

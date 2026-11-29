@@ -23,7 +23,8 @@ Ces consignes s'appliquent à chaque agent de lot. Elles complètent `docs/guide
 
 ## Leçons de la première vague (à appliquer)
 
-- **Ne jamais déclarer une notion « hors programme » ou « pas un attendu » par déduction.** Les extraits du référentiel sont courts : avant d'écrire une restriction de niveau (dénominateurs, personnes de conjugaison, cas d'accord, formules…), vérifie dans le PDF officiel indiqué dans ta consigne (venv Python temporaire hors du dépôt pour pypdf). En cas de doute non levé, n'écris pas de restriction.
+- **Ne jamais déclarer une notion « hors programme » ou « pas un attendu » par déduction.** Les extraits du référentiel sont courts : avant d'écrire une restriction de niveau (dénominateurs, personnes de conjugaison, cas d'accord, formules…), vérifie dans le texte officiel. **Les textes officiels sont déjà extraits** dans `/Users/raphael/DEV/EducationPlan/pdfs/txt/*.txt` : utilise `grep -n -i` puis une lecture ciblée ; n'extrais pas les PDF toi-même et ne lis pas un texte entier. En cas de doute non levé, n'écris pas de restriction.
+- **Économise les tokens** : ne relis pas les 5 fiches pilotes en entier (une seule suffit comme modèle), ne relis pas les fichiers déjà lus, et lance `pnpm content:check --fiche <id>` une fois par fiche, pas plus.
 - **Toute fiche de maths a un bloc `methode`** (3 à 6 étapes), y compris les fiches « Automatismes ».
 - **Chaque automatisme officiel cité dans un item rattaché doit apparaître tel quel** (même événement, mêmes nombres) dans un exemple ou une question.
 - **Un item qui dit « ces propriétés » ou « dans ces cas » renvoie à tout ce qui précède** dans le texte officiel : ne le rattache que si la fiche couvre l'ensemble.
