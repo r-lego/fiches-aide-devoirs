@@ -6,6 +6,7 @@ rattachements:
   - college-c4-2020.francais.3e.ecriture.procedes-argumentation
 prerequis:
   - francais/ecrire-texte-argumentatif-5e
+  - francais/discours-argumentatif-procedes-modalisation-4e
 voirAussi:
   - francais/ecrire-texte-argumentatif-3e
   - francais/comprendre-discours-oral-implicite-3e

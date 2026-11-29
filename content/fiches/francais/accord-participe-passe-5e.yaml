@@ -3,7 +3,7 @@ titre: "L'accord du participe passé avec être et avec avoir"
 matiere: francais
 rattachements:
   - college-c4-2026.francais.5e.grammaire-orthographe-grammaticale.accord-participe-passe-etre-avoir
-prerequis: [francais/morphologie-temps-simples-composes-5e, francais/fonctions-grammaticales-de-base-5e]
+prerequis: [francais/morphologie-temps-simples-composes-5e, francais/fonctions-grammaticales-de-base-5e, francais/accord-participe-passe-6e]
 voirAussi: [francais/attribut-du-sujet-5e, francais/determinants-pronoms-5e]
 dureeLecture: 5
 enBref: >
@@ -25,7 +25,7 @@ comprendre: |
   au passé composé, ce verbe prend avoir et « été » ne change jamais : « Elles ont été tristes. »
   Les **verbes attributifs** (être, devenir, rester, sembler, paraitre…) relient le sujet à un attribut. Certains le sont
   **occasionnellement** : tomber, naitre… « Elle est tombée malade » (= devenue malade). Avec être, le participe s'accorde avec le sujet :
-  « Mes sœurs sont restées calmes. » Avec sembler, l'auxiliaire est avoir : « Elles ont semblé calmes » (pas d'accord).
+  « Mes sœurs sont restées calmes. »
   **Avec avoir**, il ne s'accorde pas avec le sujet. Il s'accorde avec le **COD** si ce COD est placé **avant** le verbe. Ce COD est souvent un
   pronom personnel : me (m'), te (t'), le, la (l'), nous, vous, les. « Les clés, je **les** ai trouvées. » Si le COD est après le verbe, ou s'il n'y en a pas, le participe ne change pas :
   « J'ai trouvé les clés. »

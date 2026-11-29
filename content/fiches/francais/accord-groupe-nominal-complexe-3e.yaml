@@ -3,7 +3,7 @@ titre: "L'accord dans le groupe nominal complexe (plusieurs noms, plusieurs adje
 matiere: francais
 rattachements:
   - college-c4-2020.francais.3e.etude-de-la-langue.accord-groupe-nominal
-prerequis: [francais/chaines-accord-groupe-nominal-5e, francais/accord-groupe-nominal-4e]
+prerequis: [francais/chaines-accord-groupe-nominal-5e, francais/accord-groupe-nominal-complexe-4e]
 voirAussi: [francais/accord-apposition-3e, francais/accord-sujet-verbe-cas-complexes-3e]
 dureeLecture: 5
 enBref: >

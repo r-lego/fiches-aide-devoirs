@@ -3,7 +3,7 @@ titre: "Insérer des paroles rapportées : discours direct, indirect et indirect
 matiere: francais
 rattachements:
   - college-c4-2020.francais.3e.etude-de-la-langue.paroles-rapportees
-prerequis: [francais/discours-direct-indirect-5e, francais/ponctuation-constituants-phrase-5e]
+prerequis: [francais/discours-direct-indirect-5e, francais/ponctuation-constituants-phrase-5e, francais/paroles-rapportees-4e]
 voirAussi: [francais/ponctuation-3e]
 dureeLecture: 5
 enBref: >
