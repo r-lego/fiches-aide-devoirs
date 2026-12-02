@@ -36,6 +36,21 @@ exemples:
   - enonce: "ABC est un triangle isocèle en A et $\\widehat{BAC} = 40°$. Calculer $\\widehat{ABC}$."
     solution: "La somme des angles d'un triangle vaut 180°, donc $\\widehat{ABC} + \\widehat{ACB} = 180 - 40 = 140°$. Le triangle est isocèle en A, donc $\\widehat{ABC} = \\widehat{ACB}$ : chacun vaut $140 \\div 2 = 70°$."
   - enonce: "ABC est rectangle en A avec AB = 6 cm et AC = 8 cm. Calculer BC, puis la longueur de la hauteur issue de A."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [0, 8], H: [3.84, 2.88] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: A, a: H, style: accent }]
+      anglesDroits:
+        - { en: A, entre: [B, C] }
+        - { en: H, entre: [A, B] }
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: A, a: C, texte: "8 cm" }
+        - { de: B, a: C, texte: "?" }
+        - { de: A, a: H, texte: "?" }
+      alt: "Triangle ABC rectangle en A avec AB = 6 cm et AC = 8 cm. H est le pied de la hauteur issue de A sur [BC] (angle droit en H). Les longueurs BC et AH sont inconnues (notées ?)."
+      legende: "La hauteur [AH] est en trait accentué."
     solution: "D'après le théorème de Pythagore, $BC^2 = 6^2 + 8^2 = 100$, donc $BC = 10$ cm. L'aire du triangle vaut $\\frac{6 \\times 8}{2} = 24$ cm². Avec la base [BC] et la hauteur AH : $\\frac{10 \\times AH}{2} = 24$, donc $AH = 4{,}8$ cm."
     commentaire: "On calcule l'aire de deux façons pour trouver la hauteur."
   - enonce: "Dans ABC, M est sur [AB], N est sur [AC], (MN) // (BC), AM = 3, AB = 9, AC = 6 et BC = 12 (en cm). Calculer MN, AN et le périmètre de AMN."
@@ -77,4 +92,4 @@ meta:
     remarques:
       - "Contre-exemple isocèle : justification illogique reformulée (40 + 40 + 40 = 120 et non 180)."
       - "Ajout d'une question utilisant le cosinus, cité dans l'attendu mais absent du cœur."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

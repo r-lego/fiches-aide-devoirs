@@ -38,11 +38,29 @@ methode:
   redaction: "Programme de construction : « 1) Tracer $[AB]$ de longueur 5 cm. 2) Tracer l'arc de cercle de centre A et de rayon 4 cm. 3) Tracer l'arc de cercle de centre B et de rayon 3 cm. 4) Ils se coupent en C. 5) Tracer $[AC]$ et $[BC]$. »"
 exemples:
   - enonce: "Construire un triangle ABC tel que $AB = 5$ cm, $AC = 4$ cm et $BC = 3$ cm."
+    figure:
+      type: geometrie-triangle
+      sommets: [A, B, C]
+      cotes: { AB: 5, AC: 4, BC: 3 }
+      unite: cm
+      alt: "Triangle ABC dont les trois côtés mesurent AB = 5 cm, AC = 4 cm et BC = 3 cm."
+      legende: "Croquis du triangle à construire."
     solution: "On trace $[AB]$ de 5 cm, puis un arc de centre A et de rayon 4 cm et un arc de centre B et de rayon 3 cm. Ils se coupent en C. Le triangle existe car $5 < 4 + 3 = 7$."
     commentaire: "Ce triangle particulier est rectangle en C : on peut le constater en vérifiant à l'équerre."
   - enonce: "Construire un triangle EFG tel que $EF = 6$ cm, $EG = 4$ cm et $\\widehat{FEG} = 50°$."
     solution: "On trace $[EF]$ de 6 cm. En E, on trace un angle de 50° avec le rapporteur, puis on place G sur le côté de l'angle à 4 cm de E. On relie F à G."
   - enonce: "Construire un triangle KLM tel que $KL = 6$ cm, $\\widehat{K} = 50°$ et $\\widehat{L} = 60°$. Que vaut $\\widehat{M}$ ?"
+    figure:
+      type: geometrie
+      points: { K: [0, 0], L: [6, 0], M: [3.554, 4.236] }
+      polygones: [{ sommets: [K, L, M] }]
+      angles:
+        - { en: K, entre: [L, M], mesure: 50 }
+        - { en: L, entre: [K, M], mesure: 60 }
+        - { en: M, entre: [K, L], mesure: "?" }
+      longueurs: [{ de: K, a: L, texte: "6 cm" }]
+      alt: "Triangle KLM avec KL = 6 cm, un angle de 50° en K et un angle de 60° en L. L'angle en M est noté ?."
+      legende: "Un côté et les deux angles adjacents."
     solution: "On trace $[KL]$ de 6 cm, un angle de 50° en K et de 60° en L ; les demi-droites se coupent en M. Par la somme des angles : $\\widehat{M} = 180° - (50° + 60°) = 70°$."
   - enonce: "Peut-on construire un triangle de côtés 2 cm, 3 cm et 7 cm ?"
     solution: "Non : $7 > 2 + 3 = 5$. Les deux arcs de cercle ne se coupent pas."
@@ -89,4 +107,4 @@ meta:
       - "Exemples et contre-exemples recalculés (inégalité triangulaire, angle 70°) : corrects ; triangle 3-4-5 bien rectangle en C."
       - "Mineur : l'extrait officiel (« à partir de données partielles ») ne détaille pas les trois cas ni l'inégalité triangulaire ; la fiche les retient comme cas usuels, ce qui reste raisonnable et sans dépassement de niveau."
       - "Mineur : prerequis maths/triangles-particuliers-6e est signalé par content:check comme fiche inexistante (avertissement)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

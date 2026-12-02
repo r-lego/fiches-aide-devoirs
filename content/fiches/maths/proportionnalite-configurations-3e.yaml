@@ -37,9 +37,35 @@ exemples:
     solution: "$8 \\times 1{,}5 = 12$ cm."
     commentaire: null
   - enonce: "Les triangles ABC et DEF sont semblables, avec $AB = 6$ cm, $BC = 9$ cm, $AC = 12$ cm et $DE = 4$ cm (côté correspondant à AB). Calculer EF et DF."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [8.25, 8.7142], D: [10, 0], E: [14, 0], F: [15.5, 5.8095] }
+      polygones: [{ sommets: [A, B, C] }, { sommets: [D, E, F] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: B, a: C, texte: "9 cm" }
+        - { de: A, a: C, texte: "12 cm" }
+        - { de: D, a: E, texte: "4 cm" }
+        - { de: E, a: F, texte: "?" }
+        - { de: D, a: F, texte: "?" }
+      alt: "Deux triangles semblables. ABC : AB = 6 cm, BC = 9 cm, AC = 12 cm. DEF, plus petit : DE = 4 cm (côté correspondant à AB) ; EF et DF sont inconnues."
+      legende: "ABC et DEF sont semblables."
     solution: "$k = \\frac{DE}{AB} = \\frac{4}{6} = \\frac{2}{3}$. Donc $EF = \\frac{2}{3} \\times 9 = 6$ cm et $DF = \\frac{2}{3} \\times 12 = 8$ cm."
     commentaire: "Vérification : $4 : 6 : 8$ correspond bien à $6 : 9 : 12$ avec le même coefficient."
   - enonce: "Dans le triangle ABC, D est sur [AB], E est sur [AC], (DE) est parallèle à (BC), $AD = 3$ cm, $AB = 5$ cm, $BC = 8$ cm. Calculer DE."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [5, 0], C: [1, 6.9282], D: [3, 0], E: [0.6, 4.1569] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: D, a: E }]
+      parallelismes: [{ marque: 1, segments: [[D, E], [B, C]] }]
+      longueurs:
+        - { de: A, a: D, texte: "3 cm", cote: gauche }
+        - { de: A, a: B, texte: "5 cm", cote: droite }
+        - { de: B, a: C, texte: "8 cm" }
+        - { de: D, a: E, texte: "?" }
+      alt: "Triangle ABC avec D sur [AB] et E sur [AC], (DE) parallèle à (BC). AD = 3 cm, AB = 5 cm, BC = 8 cm ; DE est inconnue."
+      legende: "(DE) // (BC)."
     solution: "Les triangles ADE et ABC sont semblables, de coefficient $\\frac{AD}{AB} = \\frac{3}{5} = 0{,}6$. Donc $DE = 0{,}6 \\times 8 = 4{,}8$ cm."
     commentaire: "C'est la configuration de Thalès, traitée dans sa propre fiche."
   - enonce: "Une homothétie de rapport $-2$ transforme un segment [AB] de 3 cm en [A'B']. Calculer A'B'."
@@ -81,4 +107,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

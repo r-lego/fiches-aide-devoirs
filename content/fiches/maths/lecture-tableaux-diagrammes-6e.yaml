@@ -37,6 +37,13 @@ exemples:
   - enonce: "Un tableau donne les sports préférés de 30 élèves : football 12, basket 8, natation 5, danse 5. Combien d'élèves préfèrent la natation ? Quel est le sport le plus choisi ?"
     solution: "5 élèves préfèrent la natation. Le sport le plus choisi est le football (12 élèves)."
   - enonce: "Un diagramme en barres montre le nombre de livres lus par trois élèves : 4, 7 et 10. Que lit-on pour le deuxième élève ?"
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{ nom: "Élève 1", valeur: 4 }, { nom: "Élève 2", valeur: 7 }, { nom: "Élève 3", valeur: 10 }]
+      axeVertical: { titre: "Livres lus", pas: 1, max: 10 }
+      afficherValeurs: false
+      alt: "Diagramme en barres du nombre de livres lus : 4 pour l'élève 1, 7 pour l'élève 2 et 10 pour l'élève 3."
     solution: "7 livres."
     commentaire: "Avant de lire, on regarde si une graduation vaut 1 ou 2 livres."
   - enonce: "Dans un diagramme circulaire, la moitié du disque correspond à « pomme ». 24 personnes ont répondu. Combien ont choisi la pomme ?"
@@ -81,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "Extrait de l'automatisme couvert (tableau, barres, circulaire, courbe, lecture immédiate) ; exemples recalculés (12+8+5+5=30 ; 24/2=12 ; 18-12=6). Contre-exemples réellement faux (axe ne partant pas de 0 : A=25, B=30 ; secteurs = parts, pas effectifs). Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -44,6 +44,15 @@ exemples:
   - enonce: "Convertir 0,75 m³ en litres."
     solution: "$0{,}75$ m³ $= 750$ dm³ $= 750$ L."
   - enonce: "Un aquarium a pour dimensions 50 cm, 30 cm et 40 cm. Combien de litres d'eau contient-il quand il est plein ?"
+    figure:
+      type: solide
+      forme: pave
+      longueur: 50
+      largeur: 30
+      hauteur: 40
+      unite: cm
+      alt: "Aquarium en forme de pavé droit en perspective cavalière : 50 cm de long, 30 cm de large et 40 cm de haut."
+      legende: "L'aquarium : 50 cm, 30 cm, 40 cm."
     solution: "Volume : $50 \\times 30 \\times 40 = 60\\,000$ cm³ $= 60$ dm³ $= 60$ L."
     commentaire: "On calcule le volume d'abord, puis on convertit."
 contreExemples:
@@ -86,4 +95,4 @@ meta:
       - "Correction orthographique (expliquer) : « le cube pleine d'eau » devient « le cube plein d'eau »."
       - "Conversions recalculées et justes (3 200 cm³ ; 2,5 L ; 750 L ; 60 L ; 3,5 L ; 1 L) ; contre-exemples réellement faux."
       - "Mineur : la dernière piste d'expliquer (trois colonnes par unité) répète en partie comprendre."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

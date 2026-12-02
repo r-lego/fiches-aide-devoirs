@@ -43,9 +43,25 @@ exemples:
     solution: "Prix : 1,20 € ; 2,40 € ; 3,60 € ; 4,80 €. Les points (1 ; 1,2), (2 ; 2,4), (3 ; 3,6), (4 ; 4,8) sont alignés avec l'origine (0 ; 0)."
     commentaire: "On place d'abord l'origine pour voir qu'elle est alignée avec les autres points."
   - enonce: "Un nuage de points est formé de (1 ; 2), (2 ; 4), (3 ; 6), (5 ; 10). Est-il associé à une situation de proportionnalité ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 6], y: [0, 12] }
+      orthonorme: false
+      axes: { x: { graduation: 1 }, y: { graduation: 2 } }
+      points: [{ nom: A, x: 1, y: 2 }, { nom: B, x: 2, y: 4 }, { nom: C, x: 3, y: 6 }, { nom: D, x: 5, y: 10 }]
+      alt: "Repère avec quatre points : (1 ; 2), (2 ; 4), (3 ; 6) et (5 ; 10). Aucune droite n'est tracée ; l'origine (0 ; 0) est visible."
+      legende: "Nuage de points à examiner : alignés avec l'origine ?"
     solution: "Les points sont alignés avec l'origine : $\\frac{2}{1} = \\frac{4}{2} = \\frac{6}{3} = \\frac{10}{5} = 2$. Oui, le coefficient est 2."
     commentaire: "On confirme la lecture graphique par le calcul des quotients."
   - enonce: "Une salle de sport demande 10 € d'inscription plus 2 € par séance. Points : (0 ; 10), (1 ; 12), (2 ; 14), (3 ; 16). Y a-t-il proportionnalité ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 4], y: [0, 18] }
+      orthonorme: false
+      axes: { x: { nom: "séances", graduation: 1 }, y: { nom: "prix (€)", graduation: 2 } }
+      points: [{ nom: A, x: 0, y: 10 }, { nom: B, x: 1, y: 12 }, { nom: C, x: 2, y: 14 }, { nom: D, x: 3, y: 16 }]
+      alt: "Repère avec quatre points : (0 ; 10), (1 ; 12), (2 ; 14) et (3 ; 16). Aucune droite n'est tracée ; le premier point est sur l'axe vertical, au-dessus de l'origine."
+      legende: "Prix payé selon le nombre de séances."
     solution: "Les points sont alignés mais la droite ne passe pas par l'origine (0 ; 0) : pour 0 séance on paie 10 €. Il n'y a pas de proportionnalité."
     commentaire: "Le tableau confirme : $\\frac{12}{1} = 12$ alors que $\\frac{14}{2} = 7$."
   - enonce: "Taille d'un enfant selon son âge : points (2 ; 85), (4 ; 100), (8 ; 130), (12 ; 150). Y a-t-il proportionnalité ?"
@@ -95,4 +111,4 @@ meta:
       - "Les trois rattachements (tableau ou graphique, nuage de points entre données discrètes, caractérisation graphique) sont couverts dans attendus, comprendre, méthode, exemples et questions."
       - "Exemples recalculés (quotients 2 ; 12 et 7 ; 42,5 / 25 / 16,25 / 12,5) : exacts. Contre-exemples réellement faux."
       - "horsProgramme (formule y = ax, fonction linéaire) non exigé par les items rattachés."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

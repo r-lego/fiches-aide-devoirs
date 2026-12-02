@@ -35,8 +35,24 @@ methode:
   redaction: "On écrit : « D'après le graphique, au bout de 6 minutes, la température du four est de 110 °C. »"
 exemples:
   - enonce: "Le graphique donne la température d'un four (en °C) en fonction du temps (en min). La courbe est faite de segments joignant les points (0 ; 20), (4 ; 80), (8 ; 140), (12 ; 180). Quelle est la température au bout de 4 minutes ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 12], y: [0, 200] }
+      orthonorme: false
+      axes: { x: { nom: "temps (min)", graduation: 2 }, y: { nom: "température (°C)", graduation: 40 } }
+      lignes: [{ nom: four, points: [[0, 20], [4, 80], [8, 140], [12, 180]] }]
+      lectures: [{ x: 4, y: 80, sur: four, depuis: x, etiquettes: { y: "?" } }]
+      alt: "Courbe de la température du four en fonction du temps, faite de segments joignant (0 ; 20), (4 ; 80), (8 ; 140) et (12 ; 180). Depuis 4 minutes sur l'axe horizontal, on monte jusqu'à la courbe ; la température lue est inconnue (notée ?)."
     solution: "Le point d'abscisse 4 a pour ordonnée 80. Au bout de 4 minutes, la température est de 80 °C."
   - enonce: "Avec le même graphique, au bout de combien de temps la température atteint-elle 140 °C ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 12], y: [0, 200] }
+      orthonorme: false
+      axes: { x: { nom: "temps (min)", graduation: 2 }, y: { nom: "température (°C)", graduation: 40 } }
+      lignes: [{ nom: four, points: [[0, 20], [4, 80], [8, 140], [12, 180]] }]
+      lectures: [{ x: 8, y: 140, sur: four, depuis: y, etiquettes: { x: "?" } }]
+      alt: "Courbe de la température du four en fonction du temps, faite de segments joignant (0 ; 20), (4 ; 80), (8 ; 140) et (12 ; 180). Depuis 140 °C sur l'axe vertical, on rejoint la courbe ; le temps lu est inconnu (noté ?)."
     solution: "Le point d'ordonnée 140 a pour abscisse 8. La température atteint 140 °C au bout de 8 minutes."
   - enonce: "Toujours avec ce graphique : quelle est la température au bout de 6 minutes, et la montée est-elle plus rapide avant ou après 8 minutes ?"
     solution: "Entre 4 et 8 minutes, la température passe de 80 à 140 °C : au milieu (6 min), elle est de 110 °C. Avant 8 minutes, elle gagne 15 °C par minute ($\\frac{60}{4}$) ; après, 10 °C par minute ($\\frac{40}{4}$) : la montée est plus rapide avant 8 minutes."
@@ -78,4 +94,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

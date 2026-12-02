@@ -37,9 +37,34 @@ exemples:
   - enonce: "Un parallélogramme a une base de 7 cm et la hauteur correspondante de 4 cm. Calculer son aire."
     solution: "$\\mathcal{A} = 7 \\times 4 = 28$ cm²."
   - enonce: "Un parallélogramme ABCD a $AB = 8$ cm, $AD = 5$ cm et la hauteur relative à [AB] mesure 4 cm. Calculer son aire."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [8, 0], C: [11, 4], D: [3, 4], H: [3, 0] }
+      nomsCaches: [H]
+      polygones: [{ sommets: [A, B, C, D] }]
+      segments: [{ de: D, a: H, style: pointille }]
+      anglesDroits: [{ en: H, entre: [D, B] }]
+      longueurs:
+        - { de: A, a: B, texte: "8 cm", cote: droite }
+        - { de: A, a: D, texte: "5 cm", cote: gauche }
+        - { de: D, a: H, texte: "4 cm" }
+      alt: "Parallélogramme ABCD avec AB = 8 cm et AD = 5 cm. Le segment [DH], en pointillés, est la hauteur relative à [AB] : son pied H sur (AB), non nommé sur la figure, forme un angle droit ; elle mesure 4 cm."
+      legende: "La hauteur [DH] est plus courte que le côté oblique [AD]."
     solution: "Base [AB] et hauteur 4 cm : $\\mathcal{A} = 8 \\times 4 = 32$ cm²."
     commentaire: "5 cm est la longueur du côté oblique, pas une hauteur : on ne l'utilise pas."
   - enonce: "Une figure est formée d'un rectangle de 6 cm sur 4 cm surmonté d'un triangle de base 6 cm (le côté du rectangle) et de hauteur 3 cm. Calculer son aire."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [6, 4], D: [0, 4], E: [2, 7], F: [2, 4] }
+      polygones: [{ sommets: [A, B, C, D] }, { sommets: [D, C, E] }]
+      segments: [{ de: E, a: F, style: pointille }]
+      anglesDroits: [{ en: F, entre: [E, C] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: B, a: C, texte: "4 cm" }
+        - { de: E, a: F, texte: "3 cm", cote: gauche }
+      alt: "Figure formée d'un rectangle ABCD de 6 cm sur 4 cm (AB = 6 cm, BC = 4 cm), surmonté d'un triangle DCE dont la base est le côté [DC] de 6 cm. La hauteur du triangle, tracée en pointillés depuis E jusqu'au côté [DC], mesure 3 cm."
+      legende: "Un rectangle et un triangle à additionner."
     solution: "Rectangle : $6 \\times 4 = 24$ cm². Triangle : $\\dfrac{6 \\times 3}{2} = 9$ cm². Aire totale : $24 + 9 = 33$ cm²."
   - enonce: "Un parallélogramme a pour aire 36 cm² et pour base 9 cm. Quelle est la hauteur ?"
     solution: "$9 \\times h = 36$, donc $h = 36 \\div 9 = 4$ cm."
@@ -82,4 +107,4 @@ meta:
     remarques:
       - "Calculs recalculés (28, 32, 33 cm², hauteur 4 cm, base 8 cm, 76 cm²) justes ; contre-exemples réellement faux ; rattachement couvert dans le coeur."
       - "Mineur : la découpe-recollage décrite suppose que le pied de la hauteur tombe sur la base, cas standard à ce niveau."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

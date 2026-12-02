@@ -41,6 +41,17 @@ exemples:
     solution: "$\\frac{54}{360} = 0{,}15$, soit 15 %."
     commentaire: "La part en pourcentage est l'angle divisé par 360."
   - enonce: "Âge des adhérents d'un club : 11 ans (5 adhérents), 13 ans (20), 14 ans (9), 15 ans (2). Calculer les angles du diagramme circulaire."
+    figure:
+      type: diagramme
+      variante: circulaire
+      secteurs:
+        - { nom: "11 ans : 5 adhérents", valeur: 5 }
+        - { nom: "13 ans : 20 adhérents", valeur: 20 }
+        - { nom: "14 ans : 9 adhérents", valeur: 9 }
+        - { nom: "15 ans : 2 adhérents", valeur: 2 }
+      afficher: aucun
+      alt: "Diagramme circulaire de l'âge des adhérents du club : 11 ans, 5 adhérents ; 13 ans, 20 adhérents ; 14 ans, 9 adhérents ; 15 ans, 2 adhérents."
+      legende: "Les secteurs sont proportionnels aux effectifs ; les angles restent à calculer."
     solution: "L'effectif total est $5 + 20 + 9 + 2 = 36$. Angles : $5 \\times \\frac{360}{36} = 50$ degrés ; $20 \\times 10 = 200$ degrés ; $9 \\times 10 = 90$ degrés ; $2 \\times 10 = 20$ degrés. Vérification : $50 + 200 + 90 + 20 = 360$."
     commentaire: "Ici 360 divisé par 36 donne 10 : chaque adhérent correspond à 10 degrés."
 contreExemples:
@@ -82,4 +93,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

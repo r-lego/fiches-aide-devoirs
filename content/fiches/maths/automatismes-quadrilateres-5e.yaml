@@ -41,6 +41,13 @@ exemples:
   - enonce: "Dans une figure, le quadrilatère EFGH a trois angles droits codés. Que peut-on dire ?"
     solution: "Un quadrilatère avec trois angles droits est un rectangle (le quatrième angle est aussi droit)."
   - enonce: "Dans un quadrillage, on repère les points A(0 ; 0), B(4 ; 0), C(5 ; 2), D(1 ; 2). Quelle est la nature de ABCD ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [4, 0], C: [5, 2], D: [1, 2] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      afficherGrille: true
+      alt: "Sur un quadrillage, le quadrilatère ABCD de sommets A(0 ; 0), B(4 ; 0), C(5 ; 2) et D(1 ; 2). [AB] et [DC] sont horizontaux de 4 carreaux ; [AD] et [BC] vont chacun de 1 carreau vers la droite et 2 vers le haut."
+      legende: "ABCD sur quadrillage."
     solution: "[AB] et [DC] ont la même longueur (4 carreaux) et sont horizontaux, donc parallèles ; [AD] et [BC] sont obtenus par le même déplacement (1 à droite, 2 en haut), donc parallèles et de même longueur. C'est un parallélogramme."
     commentaire: "On utilise ici la propriété « deux côtés opposés parallèles et de même longueur »."
   - enonce: "Une figure comporte un polygone à 6 côtés et un autre à 5 côtés. Comment les nomme-t-on ?"
@@ -83,4 +90,4 @@ meta:
     verdict: ok
     remarques:
       - "Automatismes officiels repris ; exemple A(0;0) B(4;0) C(5;2) D(1;2) vérifié (parallélogramme) ; contre-exemples réellement faux ; bloc methode présent. Les exemples restent simples par rapport à « figures complexes » (mineur)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

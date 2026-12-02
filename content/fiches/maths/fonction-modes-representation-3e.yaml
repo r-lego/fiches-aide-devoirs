@@ -41,6 +41,13 @@ exemples:
     solution: "$f(-1) = -3$ ; $f(0) = -1$ ; $f(1) = 1$ ; $f(2) = 3$ ; $f(3) = 5$."
     commentaire: "Ces points sont alignés : c'est le cas d'une fonction affine."
   - enonce: "Un tableau donne $x = 0\\,;\\,1\\,;\\,2$ et $f(x) = 1\\,;\\,3\\,;\\,5$. Placer les points dans un repère. Quelle expression convient ?"
+    figure:
+      type: repere
+      fenetre: { x: [-1, 3], y: [-1, 6] }
+      axes: { x: { graduation: 1 }, y: { graduation: 1 } }
+      lignes: [{ points: [[0, 1], [1, 3], [2, 5]], marqueurs: true }]
+      alt: "Repère avec trois points de coordonnées (0 ; 1), (1 ; 3) et (2 ; 5), reliés par un segment : ils sont alignés."
+      legende: "Les trois points du tableau sont alignés."
     solution: "Points $(0\\,;\\,1)$, $(1\\,;\\,3)$, $(2\\,;\\,5)$ : ils sont alignés. L'expression $f(x) = 2x + 1$ convient : $f(0) = 1$, $f(1) = 3$, $f(2) = 5$."
     commentaire: "On vérifie l'expression sur chaque colonne du tableau."
   - enonce: "Programme : « Choisir un nombre, ajouter 5, puis multiplier le résultat par 2 ». Écrire la fonction $f$ associée et calculer $f(1)$."
@@ -87,4 +94,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

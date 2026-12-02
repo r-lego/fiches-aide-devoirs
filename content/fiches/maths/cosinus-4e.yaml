@@ -34,6 +34,17 @@ methode:
   redaction: "« Dans le triangle ABC rectangle en A : $\\cos(\\widehat{ABC}) = \\frac{AB}{BC} = \\frac{4}{5}$, donc $\\widehat{ABC} \\approx 36{,}9°$. »"
 exemples:
   - enonce: "ABC est un triangle rectangle en A tel que AB = 4 cm et BC = 5 cm. Calculer la mesure de l'angle $\\widehat{ABC}$, arrondie au dixième de degré."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [4, 0], C: [0, 3] }
+      polygones: [{ sommets: [A, B, C] }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      angles: [{ en: B, entre: [A, C], mesure: "?" }]
+      longueurs:
+        - { de: A, a: B, texte: "4 cm" }
+        - { de: B, a: C, texte: "5 cm" }
+      alt: "Triangle ABC rectangle en A. AB = 4 cm, l'hypoténuse BC = 5 cm. La mesure de l'angle en B est inconnue (notée ?)."
+      legende: "L'angle cherché est en B ; son côté adjacent est [AB], l'hypoténuse est [BC]."
     solution: "$\\cos(\\widehat{ABC}) = \\frac{AB}{BC} = \\frac{4}{5} = 0{,}8$, donc $\\widehat{ABC} \\approx 36{,}9°$."
   - enonce: "ABC est rectangle en A, avec AB = 6 cm et BC = 10 cm. Calculer $\\widehat{ABC}$ au dixième de degré."
     solution: "$\\cos(\\widehat{ABC}) = \\frac{6}{10} = 0{,}6$, donc $\\widehat{ABC} \\approx 53{,}1°$."
@@ -78,4 +89,4 @@ meta:
     verdict: ok
     remarques:
       - "Seul le cosinus est attendu en 4e : sinus et tangente ajoutés dans horsProgramme."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

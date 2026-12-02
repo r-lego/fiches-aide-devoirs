@@ -43,6 +43,14 @@ exemples:
   - enonce: "ABCD est un parallélogramme avec $AB = 5$ cm et $BC = 3$ cm. Que valent DC et AD ? Quel est le périmètre ?"
     solution: "Les côtés opposés sont égaux : $DC = 5$ cm et $AD = 3$ cm. Périmètre : $5 + 3 + 5 + 3 = 16$ cm."
   - enonce: "ABCD est un parallélogramme de diagonales [AC] et [BD] qui se coupent en O. $AC = 8$ cm et $BD = 6$ cm. Que valent OA, OB, OC, OD ?"
+    figure:
+      type: geometrie
+      points: { A: [-4, 0], B: [1.8, -2.4], C: [4, 0], D: [-1.8, 2.4], O: [0, 0] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      segments: [{ de: A, a: C, style: pointille }, { de: B, a: D, style: pointille }]
+      segmentsEgaux: [{ marque: 1, segments: [[A, O], [O, C]] }, { marque: 2, segments: [[B, O], [O, D]] }]
+      alt: "Parallélogramme ABCD dont les diagonales [AC] et [BD], en pointillés, se coupent en O. AC mesure 8 cm et BD mesure 6 cm. O est le milieu des deux diagonales : OA et OC sont codés égaux (un trait), OB et OD aussi (deux traits)."
+      legende: "AC = 8 cm, BD = 6 cm ; O est le milieu de [AC] et de [BD]."
     solution: "O est le milieu de [AC] : $OA = OC = 4$ cm. O est le milieu de [BD] : $OB = OD = 3$ cm."
   - enonce: "EFGH est un quadrilatère non croisé avec $EF = GH = 4$ cm et $FG = HE = 2{,}5$ cm. Quelle est sa nature ?"
     solution: "Ses côtés opposés sont égaux deux à deux, donc c'est un parallélogramme."
@@ -88,4 +96,4 @@ meta:
       - "Correction factuelle (comprendre) : la propriété caractéristique « deux côtés opposés parallèles et de même longueur » nécessite aussi un quadrilatère non croisé ; ajout de la précision."
       - "Correction factuelle (expliquer) : « plier un parallélogramme pour faire coïncider A avec C » est faux (un parallélogramme quelconque n'a pas d'axe de symétrie) ; remplacé par une manipulation de demi-tour autour de O (piquer avec une pointe de compas). Cette piste voisine désormais avec la 3e (demi-tour) sans la contredire."
       - "Exemples recalculés (périmètre 16 cm, OA = OC = 4, OB = OD = 3) et contre-exemples (trapèze isocèle) justes ; les deux rattachements sont couverts."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

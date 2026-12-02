@@ -36,6 +36,23 @@ methode:
   redaction: "On écrit : « Dans les triangles ABC et CDA : $AB = CD$, $BC = DA$ et [AC] est commun. D'après le cas des trois côtés égaux, les triangles sont égaux. »"
 exemples:
   - enonce: "Les triangles ABC et DEF vérifient $AB = DE = 5$ cm, $AC = DF = 4$ cm et $\\widehat{BAC} = \\widehat{EDF} = 50°$. Sont-ils égaux ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [5, 0], C: [2.5712, 3.0642], D: [7, 0], E: [12, 0], F: [9.5712, 3.0642] }
+      polygones: [{ sommets: [A, B, C] }, { sommets: [D, E, F] }]
+      segmentsEgaux:
+        - { marque: 1, segments: [[A, B], [D, E]] }
+        - { marque: 2, segments: [[A, C], [D, F]] }
+      angles:
+        - { en: A, entre: [B, C], mesure: 50 }
+        - { en: D, entre: [E, F], mesure: 50 }
+      longueurs:
+        - { de: A, a: B, texte: "5 cm", cote: droite }
+        - { de: A, a: C, texte: "4 cm", cote: gauche }
+        - { de: D, a: E, texte: "5 cm", cote: droite }
+        - { de: D, a: F, texte: "4 cm", cote: gauche }
+      alt: "Deux triangles ABC et DEF côte à côte. AB = DE = 5 cm (un trait), AC = DF = 4 cm (deux traits), et les angles en A et en D mesurent 50° chacun."
+      legende: "Les traits identiques codent les côtés de même longueur."
     solution: "Deux côtés sont égaux deux à deux et l'angle compris entre eux ($\\widehat{A}$ entre [AB] et [AC], $\\widehat{D}$ entre [DE] et [DF]) est égal : les triangles sont égaux (deuxième cas)."
   - enonce: "Dans le triangle ABC, $\\widehat{B} = 40°$ et $\\widehat{C} = 70°$ ; dans le triangle DEF, $\\widehat{E} = 40°$ et $\\widehat{F} = 70°$, et $BC = EF = 6$ cm. Sont-ils égaux ?"
     solution: "Le côté [BC] est compris entre les angles $\\widehat{B}$ et $\\widehat{C}$ ; [EF] est compris entre $\\widehat{E}$ et $\\widehat{F}$. Les triangles sont égaux (troisième cas)."
@@ -77,4 +94,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -51,6 +51,13 @@ exemples:
     solution: "$\\frac{2}{5} + \\frac{1}{4} = \\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$"
     commentaire: "Aucun dénominateur n'est multiple de l'autre : on prend 5 × 4 = 20 comme dénominateur commun."
   - enonce: "Léa mange $\\frac{1}{3}$ d'une tablette de chocolat et Hugo en mange $\\frac{1}{4}$. Quelle fraction de la tablette ont-ils mangée ensemble ? Quelle fraction en reste-t-il ?"
+    figure:
+      type: fraction-parts
+      forme: barre
+      parts: 12
+      coloriees: 7
+      afficherFraction: false
+      alt: "Tablette partagée en 12 parts égales ; 7 parts sont coloriées (celles mangées par Léa et Hugo) et 5 ne le sont pas."
     solution: "Ensemble : $\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$. Il reste : $1 - \\frac{7}{12} = \\frac{12}{12} - \\frac{7}{12} = \\frac{5}{12}$. Ils ont mangé les $\\frac{7}{12}$ de la tablette et il en reste les $\\frac{5}{12}$."
     commentaire: "Vérification : $\\frac{7}{12} + \\frac{5}{12} = \\frac{12}{12} = 1$, la tablette entière. Le mot « ensemble » signale une addition, « il reste » une soustraction à partir de 1."
 contreExemples:
@@ -109,4 +116,4 @@ meta:
       - "La simplification est correctement placée dans horsProgramme et pourAllerPlusLoin : l'item fractions-simplifier appartient au référentiel 4e."
       - "Contre-exemples réellement faux (2/7 < 1/3 ; 5/5 = 1 < 3) et explications correctes. LaTeX cohérent (antislashs doublés entre guillemets, non doublés dans les blocs | et >). Longueurs conformes (enBref 268 caractères, comprendre environ 183 mots)."
       - "Mineur, non bloquant : le rattachement porte sur les deux items fractions-addition et fractions-problemes-addition, ce qui est cohérent avec le contenu."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -37,8 +37,33 @@ methode:
   redaction: "« Dans le triangle $ABC$, $M \\in (AB)$, $N \\in (AC)$ et $(MN) \\parallel (BC)$. D'après le théorème de Thalès, $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$. Donc $\\frac{3}{7{,}5} = \\frac{MN}{10}$, d'où $MN = \\frac{3 \\times 10}{7{,}5} = 4$ cm. »"
 exemples:
   - enonce: "Triangles emboîtés : dans le triangle $ABC$, $M \\in [AB]$, $N \\in [AC]$, $(MN) \\parallel (BC)$, $AM = 3$ cm, $AB = 7{,}5$ cm, $BC = 10$ cm. Calculer $MN$."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [7.5, 0], C: [2.5, 8.6458], M: [3, 0], N: [1, 3.4583] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: M, a: N }]
+      parallelismes: [{ marque: 1, segments: [[M, N], [B, C]] }]
+      longueurs:
+        - { de: A, a: M, texte: "3 cm", cote: droite }
+        - { de: A, a: B, texte: "7,5 cm", cote: gauche }
+        - { de: B, a: C, texte: "10 cm" }
+        - { de: M, a: N, texte: "?" }
+      alt: "Triangle ABC avec M sur [AB] et N sur [AC], (MN) parallèle à (BC). AM = 3 cm, AB = 7,5 cm, BC = 10 cm ; MN est inconnue."
+      legende: "Triangles emboîtés : (MN) // (BC)."
     solution: "D'après Thalès, $\\frac{AM}{AB} = \\frac{MN}{BC}$, donc $\\frac{3}{7{,}5} = \\frac{MN}{10}$ et $MN = \\frac{3 \\times 10}{7{,}5} = 4$ cm."
   - enonce: "Papillon : les droites $(AD)$ et $(BC)$ se coupent en $O$, $(AB) \\parallel (CD)$, $OA = 4$ cm, $OD = 6$ cm, $OB = 5$ cm. Calculer $OC$."
+    figure:
+      type: geometrie
+      points: { A: [-4, 0], D: [6, 0], B: [-3, 4], C: [4.5, -6], O: [0, 0] }
+      segments: [{ de: A, a: D }, { de: B, a: C }, { de: A, a: B }, { de: D, a: C }]
+      parallelismes: [{ marque: 1, segments: [[A, B], [D, C]] }]
+      longueurs:
+        - { de: O, a: A, texte: "4 cm", cote: droite }
+        - { de: O, a: D, texte: "6 cm", cote: gauche }
+        - { de: O, a: B, texte: "5 cm", cote: gauche }
+        - { de: O, a: C, texte: "?", cote: droite }
+      alt: "Papillon : les droites (AD) et (BC) se coupent en O, entre A et D et entre B et C. (AB) est parallèle à (CD). OA = 4 cm, OD = 6 cm, OB = 5 cm ; OC est inconnue."
+      legende: "Papillon : (AB) // (CD)."
     solution: "D'après Thalès dans les triangles $OAB$ et $ODC$ : $\\frac{OA}{OD} = \\frac{OB}{OC}$, soit $\\frac{4}{6} = \\frac{5}{OC}$, donc $OC = \\frac{5 \\times 6}{4} = 7{,}5$ cm."
     commentaire: "$O$ est entre $A$ et $D$ et entre $B$ et $C$ : c'est la configuration du papillon."
   - enonce: "Réciproque : $O$ est entre $A$ et $D$ et entre $B$ et $C$, avec $OA = 2$, $OD = 3$, $OB = 4$, $OC = 6$. Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?"
@@ -85,4 +110,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs vérifiés (MN = 4 ; OC = 7,5 ; rapports) ; les deux configurations sont traitées, ce qui couvre l'item (extrait centré sur les triangles emboîtés)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

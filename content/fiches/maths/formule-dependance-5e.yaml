@@ -39,6 +39,13 @@ methode:
   redaction: "Sur la copie : « $P = 10 + 3 \\times n$. Pour $n = 2$ : $P = 10 + 3 \\times 2 = 10 + 6 = 16$. »"
 exemples:
   - enonce: "Un parking coûte 2 € par heure. Écrire une formule donnant le prix $P$ en fonction du nombre d'heures $h$, puis compléter un tableau pour 1, 2, 3 et 5 heures."
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "h (heures)", valeurs: [1, 2, 3, 5] }
+        - { entete: "P (€)", valeurs: ["?", "?", "?", "?"] }
+      alt: "Tableau à compléter : pour h égal 1, 2, 3 et 5 heures, les quatre prix P en euros sont à calculer."
+      legende: "Prix à calculer pour chaque durée."
     solution: "$P = 2 \\times h$. h : 1 ; 2 ; 3 ; 5 — P (en €) : 2 ; 4 ; 6 ; 10."
     commentaire: "C'est une situation de proportionnalité : le coefficient est 2 (€ par heure)."
   - enonce: "Une piscine demande 10 € d'abonnement puis 3 € par entrée. Écrire la formule du prix $P$ en fonction du nombre $n$ d'entrées et calculer $P$ pour $n = 0$, 2 et 5."
@@ -89,4 +96,4 @@ meta:
       - "Les deux rattachements (tableau depuis une formule, produire une formule simple) sont couverts dans le cœur de la fiche."
       - "Tous les calculs recalculés (2 × h ; 10 + 3n : 10, 16, 25 ; 3 × 7,5 = 22,5 ; 5 + 4h : 17, 13 et 9) : exacts. Contre-exemples réellement faux."
       - "horsProgramme (f(x), résolution d'équation) non exigé par les items rattachés."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

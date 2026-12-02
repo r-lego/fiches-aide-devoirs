@@ -45,6 +45,17 @@ exemples:
     solution: "$(-2{,}5) - (+1{,}5) = (-2{,}5) + (-1{,}5) = -4$."
     commentaire: null
   - enonce: "Quel écart y a-t-il entre $-5$ °C et $+12$ °C ? Calculer aussi $(+3{,}2) - (-1{,}8)$."
+    figure:
+      type: droite-graduee
+      debut: -6
+      fin: 13
+      subdivisions: 1
+      libellesTous: 2
+      points:
+        - { nom: A, valeur: -5 }
+        - { nom: B, valeur: 12 }
+      alt: "Droite graduée de −6 à 13 : le point A est à −5 °C et le point B à +12 °C ; l'écart est la distance qui les sépare."
+      legende: "A : −5 °C ; B : +12 °C. L'écart est la distance AB."
     solution: "Écart : $(+12) - (-5) = (+12) + (+5) = +17$, soit 17 °C. Et $(+3{,}2) - (-1{,}8) = (+3{,}2) + (+1{,}8) = +5$."
     commentaire: "On soustrait toujours la valeur de départ de la valeur d'arrivée pour obtenir une variation."
 contreExemples:
@@ -87,4 +98,4 @@ meta:
       - "Tous les calculs et vérifications par addition recalculés : corrects."
       - "Correction de clarté : expliquer 1 disait « de quel nombre faut-il partir de −7 pour arriver à −4 ? » (formulation fausse, la réponse étant un déplacement de +3) ; remplacé par « de combien faut-il avancer en partant de −7 pour arriver à −4 ? »."
       - "horsProgramme : multiplication/division de relatifs en 4e, conforme au référentiel."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

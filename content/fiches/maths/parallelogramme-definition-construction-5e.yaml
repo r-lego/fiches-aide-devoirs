@@ -29,6 +29,16 @@ comprendre: |
   À partir de deux côtés consécutifs et de l'angle compris : on trace [AB], puis l'angle $\widehat{ABC}$ au rapporteur et on
   place C avec la longueur BC ; on termine par les deux parallèles comme ci-dessus.
   D'autres constructions utilisent les diagonales (voir la fiche sur les propriétés du parallélogramme).
+figures:
+  - type: geometrie
+    points: { A: [0, 0], B: [5, 0], C: [6.5, 2.8], D: [1.5, 2.8] }
+    polygones: [{ sommets: [A, B, C, D] }]
+    segments: [{ de: A, a: C, style: pointille }, { de: B, a: D, style: pointille }]
+    parallelismes:
+      - { marque: 1, segments: [[A, B], [D, C]] }
+      - { marque: 2, segments: [[A, D], [B, C]] }
+    alt: "Parallélogramme ABCD : A en bas à gauche, B en bas à droite, C en haut à droite, D en haut à gauche. Les côtés opposés [AB] et [DC] sont codés parallèles (un chevron), [AD] et [BC] aussi (deux chevrons). Les diagonales [AC] et [BD] sont tracées en pointillés."
+    legende: "Côtés opposés parallèles ; diagonales [AC] et [BD]."
 methode:
   etapes:
     - "Faire un croquis à main levée avec les données et noter les lettres dans l'ordre (A, B, C, D autour du quadrilatère)."
@@ -87,4 +97,4 @@ meta:
       - "Les deux rattachements (définition, construction) sont couverts dans le coeur ; contre-exemples (trapèze, diagonales confondues avec côtés) réellement faux."
       - "Mineur : la construction au compas (AD = BC, DC = AB) s'appuie sur une propriété traitée dans la fiche suivante ; acceptable car signalée comme contrôle."
       - "Mineur : expliquer, 2e piste, la phrase sur le parallélogramme articulé est un peu elliptique (côtés opposés égaux, donc parallélogramme) ; non modifiée."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -39,6 +39,14 @@ methode:
   redaction: "« 12 stylos, c'est 3 fois 4 stylos. Le prix est donc multiplié par 3 : 6 × 3 = 18. 12 stylos coûtent 18 €. »"
 exemples:
   - enonce: "4 stylos coûtent 6 €. Quel est le prix de 12 stylos ?"
+    figure:
+      type: tableau
+      proportionnel: true
+      lignes:
+        - { entete: "Stylos", valeurs: [4, 12] }
+        - { entete: "Prix (€)", valeurs: [6, "?"] }
+      flechesColonnes: [{ de: 0, vers: 1, coefficient: 3 }]
+      alt: "Tableau de proportionnalité : 4 stylos coûtent 6 €, 12 stylos coûtent « ? » ; on passe de 4 à 12 stylos en multipliant par 3."
     solution: "Tableau : 4 → 6 ; 12 → ?. On passe de 4 à 12 en multipliant par 3, donc 6 × 3 = 18. Prix : 18 €."
   - enonce: "2 kg de cerises coûtent 5 € et 3 kg coûtent 7,50 €. Combien coûtent 5 kg ?"
     solution: "5 kg = 2 kg + 3 kg, donc le prix est 5 € + 7,50 € = 12,50 €."
@@ -89,4 +97,4 @@ meta:
       - "Point d'attention verifie dans le PDF cycle 3 (partie Sixieme) : seules sont attendues linearite multiplicative/additive et retour a l'unite, tableau et fleches ; le coefficient de proportionnalite et le produit en croix ne sont pas au programme de 6e (coefficient = item de 5e). Le horsProgramme est donc coherent et la fiche n'exige pas le coefficient."
       - "Les deux rattachements (resoudre, representer) sont couverts dans le coeur. Tous les calculs recalcules (18 ; 12,50 ; 15 ; 450 ; 13,50 ; 4 ; 180). Aucune correction."
       - "Mineur : le programme demande que le tableau porte le nom de chaque grandeur et son unite ; la methode pourrait le preciser."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

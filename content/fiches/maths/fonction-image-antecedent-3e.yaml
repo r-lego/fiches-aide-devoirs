@@ -38,6 +38,14 @@ methode:
   redaction: "« On cherche l'antécédent de 10 par $f$ : on résout $-3x - 4 = 10$, soit $-3x = 14$, donc $x = -\\frac{14}{3}$. L'antécédent de 10 par $f$ est $-\\frac{14}{3}$. »"
 exemples:
   - enonce: "Soit $f(x) = -3x - 4$. Calculer l'image de 2."
+    figure:
+      type: repere
+      fenetre: {x: [-4, 4], y: [-12, 4]}
+      axes: {x: {graduation: 2}, y: {graduation: 4}}
+      droites: [{a: -3, b: -4, nom: f, forme: fonction}]
+      lectures: [{x: 2, y: -10, sur: f, depuis: x, etiquettes: {y: "?"}}]
+      alt: "Repère avec la droite de f(x) = -3x - 4, qui descend. On part de l'abscisse 2 sur l'axe horizontal, on descend jusqu'à la droite, puis on lit l'ordonnée sur l'axe vertical : c'est l'image de 2, ici notée ?."
+      legende: "Lire l'image de 2 : de l'axe horizontal vers la droite, puis vers l'axe vertical."
     solution: "$f(2) = -3 \\times 2 - 4 = -6 - 4 = -10$. L'image de 2 est $-10$."
   - enonce: "Un tableau de valeurs donne : $x = -2\\,;\\,0\\,;\\,3\\,;\\,5$ et $f(x) = 4\\,;\\,1\\,;\\,-5\\,;\\,-9$. Quelle est l'image de 3 ? Quel est un antécédent de 1 ?"
     solution: "L'image de 3 est $-5$. L'antécédent de 1 est 0, car $f(0) = 1$."
@@ -85,4 +93,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

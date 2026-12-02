@@ -41,6 +41,14 @@ methode:
   redaction: "Sur la copie : « 20 % de 45 € : $\\frac{20}{100} \\times 45 = 9$ €. Prix après réduction : $45 - 9 = 36$ €. »"
 exemples:
   - enonce: "Dans une classe de 24 élèves, 18 sont des filles. Quelle est la proportion de filles en pourcentage ?"
+    figure:
+      type: fraction-parts
+      forme: barre
+      parts: 24
+      coloriees: 18
+      afficherFraction: false
+      alt: "Barre partagée en 24 parts égales, une par élève ; 18 parts sont coloriées, les filles."
+      legende: "24 élèves, dont 18 filles."
     solution: "$\\frac{18}{24} = \\frac{3}{4} = 0{,}75 = 75\\,\\%$."
     commentaire: "Le tout est la classe entière (24), la partie est les filles (18)."
   - enonce: "Calculer 25 % de 60, puis 30 % de 80."
@@ -99,4 +107,4 @@ meta:
       - "Correction factuelle : contre-exemple 1, 25 ÷ 60 = 0,41 corrigé en 25 ÷ 60 ≈ 0,42 (valeur approchée arrondie correctement ; 0,4166…)."
       - "Rattachements couverts dans le cœur ; l'automatisme 5e (pourcentage de voix de chaque candidat) est repris par l'exemple 1 (proportion de filles)."
       - "horsProgramme (coefficient multiplicateur) cohérent avec le référentiel : il figure en 4e. Tous les calculs d'exemples et de questions recalculés : exacts."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

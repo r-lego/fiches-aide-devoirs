@@ -37,6 +37,19 @@ methode:
   redaction: "« Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). D'après le théorème de Thalès : $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$. »"
 exemples:
   - enonce: "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). On a AB = 6 cm, AM = 2 cm, AC = 9 cm. Calculer AN."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [5.4, 7.2], M: [2, 0], N: [1.8, 2.4] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: M, a: N }]
+      parallelismes: [{ marque: 1, segments: [[M, N], [B, C]] }]
+      longueurs:
+        - { de: A, a: M, texte: "2 cm", cote: droite }
+        - { de: A, a: B, texte: "6 cm", cote: gauche }
+        - { de: A, a: N, texte: "?", cote: gauche }
+        - { de: A, a: C, texte: "9 cm", cote: droite }
+      alt: "Triangle ABC avec le point M sur [AB] et le point N sur [AC] ; les droites (MN) et (BC) sont parallèles. AM = 2 cm, AB = 6 cm, AC = 9 cm ; la longueur AN est inconnue (notée ?)."
+      legende: "Triangles emboîtés AMN et ABC ; les chevrons codent (MN) // (BC)."
     solution: "D'après le théorème de Thalès, $\\frac{AM}{AB} = \\frac{AN}{AC}$, soit $\\frac{2}{6} = \\frac{AN}{9}$. Donc $AN = \\frac{2 \\times 9}{6} = 3$ cm."
   - enonce: "Même configuration : AB = 5 cm, AM = 2 cm, BC = 10 cm. Calculer MN."
     solution: "$\\frac{AM}{AB} = \\frac{MN}{BC}$, soit $\\frac{2}{5} = \\frac{MN}{10}$. Donc $MN = \\frac{2 \\times 10}{5} = 4$ cm."
@@ -78,4 +91,4 @@ meta:
     verdict: ok
     remarques:
       - "Attendus 4e limités aux triangles emboîtés : configuration du papillon ajoutée dans horsProgramme."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

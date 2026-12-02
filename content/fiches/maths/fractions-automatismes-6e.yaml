@@ -37,6 +37,13 @@ exemples:
   - enonce: "Écrire à virgule : $\\frac{3}{4}$ ; $\\frac{5}{2}$ ; $\\frac{4}{2}$. Puis écrire 0,25 en fraction."
     solution: "$\\frac{3}{4} = 0{,}75$ ; $\\frac{5}{2} = 2{,}5$ ; $\\frac{4}{2} = 2$ ; $0{,}25 = \\frac{1}{4}$."
   - enonce: "Un disque est partagé en 8 parts égales dont 3 sont colorées. Quelle fraction est colorée ?"
+    figure:
+      type: fraction-parts
+      forme: disque
+      parts: 8
+      coloriees: 3
+      afficherFraction: false
+      alt: "Disque partagé en 8 parts égales dont 3 sont coloriées."
     solution: "$\\frac{3}{8}$ du disque est coloré."
     commentaire: "Si les 8 parts n'étaient pas égales, on ne pourrait pas écrire cette fraction."
   - enonce: "Calculer $\\frac{2}{3}$ de 12 œufs, puis $\\frac{3}{4}$ de 10 m."
@@ -81,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et conversions recalculés : corrects ; les automatismes officiels (égalités à trous, écritures décimales, 2/3 de 12, 3/4 de 10 m) sont repris. Mineur : les égalités 1 − 1/2 et 1/2 − 1/4 de la liste officielle ne figurent pas explicitement dans les exemples. Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

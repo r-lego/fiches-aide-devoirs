@@ -44,9 +44,23 @@ exemples:
     solution: "Oui, si l'on garde la même recette : pour deux fois plus de personnes, il faut deux fois plus de farine. Pour 6 personnes : $200 \\div 4 = 50$ g par personne, donc $50 \\times 6 = 300$ g."
     commentaire: "Le contexte (même recette) fournit la proportionnalité. Les procédures de calcul sont détaillées dans une autre fiche."
   - enonce: "Le tableau donne le prix de lots de crayons. Nombre de crayons : 2, 4, 6. Prix en euros : 5, 10, 15. Est-ce un tableau de proportionnalité ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Nombre de crayons", valeurs: [2, 4, 6] }
+        - { entete: "Prix (€)", valeurs: [5, 10, 15] }
+      alt: "Tableau : 2 crayons coûtent 5 euros, 4 crayons 10 euros, 6 crayons 15 euros."
+      legende: "Prix de lots de crayons."
     solution: "$\\frac{5}{2} = 2{,}5$ ; $\\frac{10}{4} = 2{,}5$ ; $\\frac{15}{6} = 2{,}5$. Les quotients sont égaux : oui, avec le coefficient 2,5."
     commentaire: "On peut aussi voir que la deuxième colonne est le double de la première (4 = 2 × 2 et 10 = 2 × 5)."
   - enonce: "Une salle de sport demande 10 € d'inscription plus 2 € par séance. Le tableau donne le prix payé : 1 séance : 12 € ; 2 séances : 14 € ; 3 séances : 16 €. Est-ce un tableau de proportionnalité ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Séances", valeurs: [1, 2, 3] }
+        - { entete: "Prix (€)", valeurs: [12, 14, 16] }
+      alt: "Tableau : 1 séance coûte 12 euros, 2 séances 14 euros, 3 séances 16 euros."
+      legende: "Prix payé selon le nombre de séances."
     solution: "$\\frac{12}{1} = 12$ ; $\\frac{14}{2} = 7$ ; $\\frac{16}{3}$ n'est pas égal à 12 ni à 7. Les quotients sont différents : ce n'est pas un tableau de proportionnalité. De plus, 2 séances ne coûtent pas le double de 1 séance (14 € contre 24 €)."
     commentaire: "Le prix fixe d'inscription casse la proportionnalité : avec 0 séance, on paie déjà 10 €."
   - enonce: "Le côté d'un carré mesure 1 cm, 2 cm, puis 3 cm. L'aire est 1, 4, puis 9 cm². L'aire est-elle proportionnelle au côté ? Et le périmètre ?"
@@ -97,4 +111,4 @@ meta:
       - "Calculs recalcules (200/4x6=300 ; quotients 2,5 ; 12 et 7 ; perimetre 4,8,12 ; 0,4) : justes. Contre-exemples reellement faux."
       - "Mineur : prerequis maths/proportionnalite-6e n'existe pas (les fiches existantes sont proportionnalite-definition-6e et proportionnalite-resoudre-6e) : a corriger."
       - "Mineur : la piste expliquer 2 (valeur zero) repete la derniere phrase de comprendre."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

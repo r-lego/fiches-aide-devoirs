@@ -41,6 +41,22 @@ exemples:
   - enonce: "Un taxi facture 3 € de prise en charge puis 1,50 € par kilomètre. Écrire le prix $f(x)$ pour $x$ km. Quelle distance correspond à 24 € ?"
     solution: "$f(x) = 1{,}5x + 3$. On résout $1{,}5x + 3 = 24$ : $1{,}5x = 21$, donc $x = 14$ : la course fait 14 km."
   - enonce: "On enlève quatre carrés identiques de côté $x$ aux coins d'un rectangle de 20 cm sur 13 cm. Exprimer l'aire restante $A(x)$ puis déterminer $x$ pour que cette aire soit 208,16 cm²."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [20, 0], C: [20, 13], D: [0, 13], P: [2, 0], Q: [0, 2], R: [18, 0], S: [20, 2], T: [20, 11], U: [18, 13], V: [2, 13], W: [0, 11], X1: [2, 2], X2: [18, 2], X3: [18, 11], X4: [2, 11] }
+      nomsCaches: [P, Q, R, S, T, U, V, W, X1, X2, X3, X4]
+      polygones:
+        - { sommets: [A, B, C, D] }
+        - { sommets: [A, P, X1, Q], style: pointille }
+        - { sommets: [R, B, S, X2], style: pointille }
+        - { sommets: [X3, T, C, U], style: pointille }
+        - { sommets: [W, X4, V, D], style: pointille }
+      longueurs:
+        - { de: A, a: B, texte: "20 cm", cote: droite }
+        - { de: B, a: C, texte: "13 cm", cote: droite }
+        - { de: A, a: P, texte: "x", cote: gauche }
+      alt: "Rectangle ABCD de 20 cm sur 13 cm. Aux quatre coins, un carré de côté x est découpé (dessiné en pointillés)."
+      legende: "Quatre carrés de côté x aux coins."
     solution: "$A(x) = 20 \\times 13 - 4x^2 = 260 - 4x^2$, avec $0 < x < 6{,}5$. On résout $260 - 4x^2 = 208{,}16$ : $4x^2 = 51{,}84$, $x^2 = 12{,}96$, donc $x = 3{,}6$ cm (car $3{,}6^2 = 12{,}96$ et $x > 0$)."
     commentaire: "Le côté ne peut pas dépasser 6,5 cm (moitié de la largeur 13 cm). On peut aussi chercher la valeur avec un tableau de valeurs, ou la lire sur la courbe de $A$ : la consigne autorise la méthode de son choix."
 contreExemples:
@@ -81,4 +97,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

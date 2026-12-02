@@ -34,6 +34,12 @@ exemples:
     solution: "$40 \\div 5 = 8$ donc $\\frac{1}{5}$ de 40 est 8 ; $\\frac{3}{5}$ de 40 est $3 \\times 8 = 24$."
     commentaire: "Calculer d'abord un cinquième, puis trois fois ce cinquième."
   - enonce: "Calculer les $\\frac{3}{4}$ de 10 m."
+    figure:
+      type: fraction-parts
+      forme: barre
+      parts: 4
+      coloriees: 3
+      alt: "Barre partagée en 4 parts égales dont 3 sont coloriées : les trois quarts."
     solution: "$\\frac{3}{4} \\times 10 = 10 \\div 4 \\times 3 = 2{,}5 \\times 3 = 7{,}5$ m."
   - enonce: "Une classe compte 28 élèves. Les $\\frac{3}{7}$ d'entre eux sont demi-pensionnaires. Combien y en a-t-il ?"
     solution: "$28 \\div 7 = 4$ ; $3 \\times 4 = 12$. Il y a 12 élèves demi-pensionnaires."
@@ -78,4 +84,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalculés : corrects ; automatismes (2/3 de 12, 3/4 de 10 m) repris. Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

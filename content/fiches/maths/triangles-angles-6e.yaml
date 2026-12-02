@@ -39,6 +39,15 @@ methode:
   redaction: "« Dans le triangle ABC, la somme des angles est 180°. Donc $\\widehat{C} = 180° - 50° - 60° = 70°$. »"
 exemples:
   - enonce: "Dans un triangle ABC, $\\widehat{A} = 50°$ et $\\widehat{B} = 60°$. Que vaut $\\widehat{C}$ ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [3.555, 4.236] }
+      polygones: [{ sommets: [A, B, C] }]
+      angles:
+        - { en: A, entre: [B, C], mesure: 50 }
+        - { en: B, entre: [C, A], mesure: 60 }
+        - { en: C, entre: [A, B], mesure: "?" }
+      alt: "Triangle ABC avec un angle de 50° en A et un angle de 60° en B ; l'angle en C est marqué « ? »."
     solution: "$\\widehat{C} = 180° - (50° + 60°) = 70°$."
   - enonce: "Un triangle isocèle en A a un angle au sommet $\\widehat{A} = 40°$. Que valent les angles à la base ?"
     solution: "Il reste 180° − 40° = 140° à partager en deux angles égaux : 140° ÷ 2 = 70° chacun."
@@ -89,4 +98,4 @@ meta:
       - "horsProgramme : « le cercle circonscrit et les médiatrices du triangle ont leur propre fiche » renvoie à un attendu du même item : formulation de renvoi, non d'exclusion, acceptée."
       - "Correction : erreursFrequentes (isocèle), commentAider : « les angles égaux sont ceux situés à leurs extrémités, à la base » était ambigu (l'angle au sommet est aussi à l'extrémité des côtés égaux) ; reformulé en « situés aux extrémités de la base, en face des côtés égaux »."
       - "comprendre : la remarque « un côté doit toujours être plus petit que la somme des deux autres » est présentée comme constat de construction ; l'inégalité triangulaire n'est pas un attendu formel (mineur)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -40,6 +40,16 @@ methode:
   redaction: "« L'aire du rectangle est $\\mathcal{A} = 7 \\times 4 = 28$ cm². »"
 exemples:
   - enonce: "Quelle est l'aire d'un rectangle de 7 cm sur 4 cm ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [7, 0], C: [7, 4], D: [0, 4] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      anglesDroits: [{ en: A, entre: [B, D] }]
+      afficherGrille: true
+      longueurs:
+        - { de: A, a: B, texte: "7 cm" }
+        - { de: B, a: C, texte: "4 cm", cote: droite }
+      alt: "Rectangle ABCD de 7 cm sur 4 cm, sur un quadrillage de carreaux de 1 cm : 4 rangées de 7 carreaux."
     solution: "Aire = 7 × 4 = 28 cm²."
     commentaire: "Cela revient à compter 4 rangées de 7 carreaux de 1 cm de côté."
   - enonce: "Quelle est l'aire d'un carré de 1,5 m de côté ?"
@@ -89,4 +99,4 @@ meta:
       - "Texte officiel cycle 3 (6e) vérifié : en 6e seules l'aire du carré et du rectangle et les conversions d'aire sont attendues ; l'aire du triangle, du parallélogramme et du disque n'est pas au programme 6e. Le classement horsProgramme est donc correct (formulation prudente « dans les attendus de cette fiche » acceptable)."
       - "Les deux rattachements (automatismes-aires, aires) sont couverts : comparaison, 1 cm², quadrillage, 1 m² = 100 dm², 1 cm² = 0,01 dm², conversions, formules. Calculs recalculés : exacts."
       - "Mineur : expliquer[1] évoque un parallélogramme découpé-recollé, uniquement pour la conservation de l'aire, sans formule : acceptable."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

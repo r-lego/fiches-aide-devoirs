@@ -46,6 +46,14 @@ exemples:
     solution: "Obtenir un 5 : $\\frac{1}{6}$ (environ 0,17, soit 17 %). Obtenir un nombre pair : $\\frac{3}{6} = \\frac{1}{2} = 0{,}5 = 50\\,\\%$."
     commentaire: "La fraction $\\frac{1}{6}$ est plus précise que la valeur approchée 0,17."
   - enonce: "Une urne contient 5 boules rouges, 3 bleues et 2 vertes, indiscernables au toucher. On tire une boule au hasard. Donner la probabilité de tirer une boule bleue sous trois formes."
+    figure:
+      type: fraction-parts
+      forme: barre
+      parts: 10
+      coloriees: 3
+      afficherFraction: false
+      alt: "Barre partagée en 10 parts égales, une par boule de l'urne ; 3 parts sont coloriées, les 3 boules bleues."
+      legende: "10 boules, dont 3 bleues."
     solution: "Il y a 10 boules, dont 3 bleues : $\\frac{3}{10} = 0{,}3 = 30\\,\\%$."
     commentaire: "On compte les boules, pas les couleurs."
   - enonce: "Placer sur une échelle de 0 à 1 les évènements : A « obtenir pile avec une pièce équilibrée » ; B « obtenir un nombre inférieur à 7 avec un dé » ; C « obtenir 7 avec un dé » ; D « gagner au loto » ; E « ne pas obtenir la bonne combinaison au loto »."
@@ -96,4 +104,4 @@ meta:
     verdict: ok
     remarques:
       - "Contrôle rapide : calculs et automatismes officiels (échelle, trois formes, « une chance sur quatre ») repris ; rattachements couverts dans le cœur ; aucune correction nécessaire."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

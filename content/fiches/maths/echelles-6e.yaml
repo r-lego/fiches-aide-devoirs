@@ -38,6 +38,15 @@ exemples:
   - enonce: "Une carte est à l'échelle 1/50 000. Deux villes sont à 6 cm sur la carte. Quelle distance réelle ?"
     solution: "6 × 50 000 = 300 000 cm. Or 100 000 cm = 1 km, donc 300 000 cm = 3 km."
   - enonce: "Sur un plan à l'échelle 1/100, une pièce mesure 5 cm sur 4 cm. Quelles sont ses dimensions réelles ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [5, 0], C: [5, 4], D: [0, 4] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      anglesDroits: [{ en: A, entre: [B, D] }]
+      longueurs:
+        - { de: A, a: B, texte: "5 cm" }
+        - { de: B, a: C, texte: "4 cm", cote: droite }
+      alt: "Rectangle représentant la pièce sur le plan à l'échelle 1/100 : 5 cm de long sur 4 cm de large."
     solution: "5 × 100 = 500 cm = 5 m et 4 × 100 = 400 cm = 4 m. La pièce mesure 5 m sur 4 m."
   - enonce: "Une voiture de 4 m de long est reproduite à l'échelle 1/20 pour une maquette. Quelle est la longueur de la maquette ?"
     solution: "4 m = 400 cm. 400 ÷ 20 = 20 cm."
@@ -78,4 +87,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalcules (6x50 000=300 000 cm=3 km ; 500 cm ; 400/20=20 cm ; 200 000 cm=2 km ; 2 000/500=4 cm). Contre-exemples reellement faux. Item « s'initier » respecte (cas entiers simples, aires hors programme). Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

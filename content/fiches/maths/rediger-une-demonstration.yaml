@@ -53,6 +53,16 @@ methode:
     Pythagore, $BC^2 = AB^2 + AC^2$. Donc $BC^2 = 36 + 64 = 100$, d'où BC = 10 cm. »
 exemples:
   - enonce: "ABCD est un parallélogramme de centre I. On sait que AC = 9 cm. Quelle est la longueur AI ? Rédiger."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [5.5, -3], C: [9, 0], D: [3.5, 3], I: [4.5, 0] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      segments: [{ de: A, a: C, style: pointille }, { de: B, a: D, style: pointille }]
+      longueurs:
+        - { de: A, a: C, texte: "9 cm", cote: gauche }
+        - { de: A, a: I, texte: "?", cote: droite }
+      alt: "Parallélogramme ABCD de centre I, point d'intersection de ses diagonales [AC] et [BD]. AC = 9 cm ; AI est inconnue."
+      legende: "ABCD parallélogramme de centre I."
     solution: |
       **On sait que** ABCD est un parallélogramme de centre I (I est le point d'intersection de ses diagonales) et que AC = 9 cm.
       **Or** les diagonales d'un parallélogramme se coupent en leur milieu.
@@ -72,6 +82,18 @@ exemples:
       **Donc** le triangle EFG est rectangle en F.
     commentaire: "Ici, on ne sait pas encore que le triangle est rectangle : c'est pour cela qu'on utilise la réciproque. Les calculs servent de données."
   - enonce: "ABC est rectangle en A, avec AB = 6 cm et AC = 8 cm. M est le milieu de [BC]. Calculer BM."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [0, 8], M: [3, 4] }
+      polygones: [{ sommets: [A, B, C] }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      segmentsEgaux: [{ marque: 1, segments: [[B, M], [M, C]] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: A, a: C, texte: "8 cm" }
+        - { de: B, a: M, texte: "?" }
+      alt: "Triangle ABC rectangle en A, AB = 6 cm, AC = 8 cm. M est le milieu de [BC] (BM et MC codés égaux). BM est inconnue."
+      legende: "M milieu de [BC]."
     solution: |
       **On sait que** ABC est rectangle en A, avec AB = 6 cm et AC = 8 cm.
       **Or** d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$, donc BC = 10 cm.
@@ -133,4 +155,4 @@ meta:
       - "Les trois contre-exemples sont réellement fautifs (conclusion utilisée comme donnée, figure prise pour preuve, théorème direct au lieu de la réciproque), avec explications correctes."
       - "Rattachement 3e pertinent (même intitulé, extrait 3e centré sur rotation et homothétie, correctement signalé dans horsProgramme et pourAllerPlusLoin). Mineur : l'extrait 4e cite la translation, non mentionnée dans la fiche ; sans conséquence car aucun exemple ne la requiert."
       - "Longueurs conformes (enBref environ 330 caractères, comprendre environ 200 mots, 4 exemples, 3 contre-exemples, 3 erreurs, 4 questions)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

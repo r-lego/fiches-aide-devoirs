@@ -37,9 +37,36 @@ methode:
   redaction: "« Dans le triangle $ABC$ rectangle en $A$, d'après le théorème de Pythagore, $BC^2 = 6^2 + 8^2 = 100$, donc $BC = 10$ cm. L'aire du triangle vaut $\\frac{6 \\times 8}{2} = 24$ cm². »"
 exemples:
   - enonce: "Le triangle $ABC$ est rectangle en $A$ avec $AB = 6$ cm et $AC = 8$ cm. $H$ est le pied de la hauteur issue de $A$. Calculer $AH$."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [0, 8], H: [3.84, 2.88] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: A, a: H, style: accent }]
+      anglesDroits: [{ en: A, entre: [B, C] }, { en: H, entre: [A, B] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: A, a: C, texte: "8 cm" }
+        - { de: A, a: H, texte: "?" }
+      alt: "Triangle ABC rectangle en A, AB = 6 cm, AC = 8 cm. H est le pied de la hauteur issue de A sur [BC] (angle droit en H). AH est inconnue."
+      legende: "Hauteur [AH] issue de l'angle droit."
     solution: "Pythagore : $BC^2 = 36 + 64 = 100$, $BC = 10$ cm. Aire : $\\frac{AB \\times AC}{2} = 24$ cm², et aussi $\\frac{BC \\times AH}{2} = 5 \\times AH$. Donc $5 \\times AH = 24$ et $AH = 4{,}8$ cm."
     commentaire: "On calcule l'aire de deux façons différentes."
   - enonce: "Le triangle $ABC$ est rectangle en $A$ avec $AB = 9$ cm et $AC = 12$ cm. $M \\in [AB]$ avec $AM = 3$ cm et $N \\in [AC]$ tel que $(MN) \\parallel (BC)$. Calculer $BC$ puis $MN$."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [9, 0], C: [0, 12], M: [3, 0], N: [0, 4] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: M, a: N }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      parallelismes: [{ marque: 1, segments: [[M, N], [B, C]] }]
+      longueurs:
+        - { de: A, a: M, texte: "3 cm", cote: droite }
+        - { de: A, a: B, texte: "9 cm", cote: gauche }
+        - { de: A, a: C, texte: "12 cm" }
+        - { de: B, a: C, texte: "?" }
+        - { de: M, a: N, texte: "?" }
+      alt: "Triangle ABC rectangle en A, AB = 9 cm et AC = 12 cm. M est sur [AB] avec AM = 3 cm, N est sur [AC], (MN) est parallèle à (BC). BC et MN sont inconnues."
+      legende: "(MN) // (BC)."
     solution: "Pythagore : $BC^2 = 81 + 144 = 225$, $BC = 15$ cm. Thalès : $\\frac{AM}{AB} = \\frac{MN}{BC}$, soit $\\frac{3}{9} = \\frac{MN}{15}$, donc $MN = 5$ cm."
   - enonce: "Un hexagone est formé de 6 triangles équilatéraux de côté 4 cm obtenus par des rotations successives de 60° autour d'un sommet commun. Calculer son aire (valeur approchée au dixième)."
     solution: "Hauteur d'un triangle équilatéral de côté 4 : $h^2 = 4^2 - 2^2 = 12$, $h = \\sqrt{12} \\approx 3{,}46$ cm. Aire d'un triangle : $\\frac{4 \\times 3{,}46}{2} \\approx 6{,}93$ cm². Les rotations conservent les aires : $6 \\times 6{,}93 \\approx 41{,}6$ cm²."
@@ -82,4 +109,4 @@ meta:
     verdict: ok
     remarques:
       - "L'extrait de l'item cite « la translation » (probable coquille du référentiel) ; le texte officiel 3e parle de rotation et d'homothétie, que la fiche traite. Calculs recalculés (AH = 4,8 ; MN = 5 ; aire hexagone 41,57 cm²)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

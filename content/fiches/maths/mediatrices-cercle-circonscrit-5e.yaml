@@ -45,6 +45,17 @@ exemples:
     solution: "P est à égale distance de K et L : P est sur la médiatrice de [KL]."
     commentaire: "C'est la réciproque de la propriété. Elle sert à prouver qu'un point est sur une médiatrice."
   - enonce: "Tracer le cercle circonscrit à un triangle ABC. Décrire les étapes."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [2, 4], O: [3, 1], I: [3, 0], J: [1, 2] }
+      nomsCaches: [I, J]
+      polygones: [{ sommets: [A, B, C] }]
+      droites: [{ par: [I, O] }, { par: [J, O] }]
+      cercles: [{ centre: O, par: A, contient: [B, C] }]
+      segmentsEgaux: [{ marque: 1, segments: [[A, I], [I, B]] }, { marque: 2, segments: [[A, J], [J, C]] }]
+      anglesDroits: [{ en: I, entre: [A, O] }, { en: J, entre: [A, O] }]
+      alt: "Triangle ABC. Les médiatrices de [AB] et de [AC], perpendiculaires à ces côtés en leurs milieux (codés par des traits égaux), se coupent en O. Le cercle de centre O passant par A passe aussi par B et par C : c'est le cercle circonscrit au triangle."
+      legende: "Deux médiatrices suffisent pour trouver O."
     solution: "On trace les médiatrices de [AB] et de [AC]. Elles se coupent en O. On trace le cercle de centre O passant par A ; il passe aussi par B et C."
   - enonce: "Le triangle ABC est isocèle en A. Quelle droite est un axe de symétrie du triangle ?"
     solution: "La médiatrice de [BC] (la base) : elle passe par A et par le milieu de [BC]."
@@ -92,4 +103,4 @@ meta:
     verdict: ok
     remarques:
       - "Triangles particuliers traités : isocèle et équilatéral ; cercle circonscrit du triangle rectangle correctement laissé en pourAllerPlusLoin (objectif de 4e dans le programme) ; propriétés et contre-exemples vérifiés ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

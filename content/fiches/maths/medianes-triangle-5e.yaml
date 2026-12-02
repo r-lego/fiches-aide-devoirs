@@ -38,6 +38,19 @@ exemples:
   - enonce: "Dans le triangle ABC, $BC = 10$ cm. Quelle est la longueur de BM, où M est le milieu de [BC] ?"
     solution: "$BM = 10 \\div 2 = 5$ cm."
   - enonce: "ABC a pour base $BC = 10$ cm et pour hauteur issue de A la longueur 6 cm. M est le milieu de [BC]. Calculer les aires de ABC, ABM et ACM."
+    figure:
+      type: geometrie
+      points: { B: [0, 0], C: [10, 0], A: [3, 6], M: [5, 0], H: [3, 0] }
+      nomsCaches: [H, M]
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: A, a: M }, { de: A, a: H, style: pointille }]
+      anglesDroits: [{ en: H, entre: [A, M] }]
+      segmentsEgaux: [{ marque: 1, segments: [[B, M], [M, C]] }]
+      longueurs:
+        - { de: B, a: C, texte: "10 cm", cote: droite }
+        - { de: A, a: H, texte: "6 cm", cote: gauche }
+      alt: "Triangle ABC de base BC = 10 cm. Le milieu M de [BC] (non nommé sur la figure ; ses deux moitiés sont codées égales) est relié à A par la médiane. La hauteur issue de A, en pointillés, est perpendiculaire à [BC] et mesure 6 cm."
+      legende: "La médiane et la hauteur issues de A."
     solution: "$\\mathcal{A}_{ABC} = \\dfrac{10 \\times 6}{2} = 30$ cm². Avec $BM = MC = 5$ cm : $\\mathcal{A}_{ABM} = \\dfrac{5 \\times 6}{2} = 15$ cm² et $\\mathcal{A}_{ACM} = 15$ cm². Chacune est la moitié de 30 cm²."
   - enonce: "Rédiger la démonstration que la médiane [AM] partage ABC en deux triangles de même aire."
     solution: "Soit H le pied de la hauteur issue de A. $\\mathcal{A}_{ABM} = \\dfrac{BM \\times AH}{2}$ et $\\mathcal{A}_{ACM} = \\dfrac{MC \\times AH}{2}$. Or M est le milieu de [BC], donc $BM = MC$. Les deux aires sont donc égales."
@@ -83,4 +96,4 @@ meta:
     remarques:
       - "Aucune anomalie bloquante : les deux rattachements sont couverts dans le coeur (définition, tracé, démonstration) ; calculs recalculés (5 cm, 30/15/15 cm², 12 cm²) justes ; centre de gravité signalé hors niveau."
       - "Mineur : le tracé du milieu à la règle graduée est la seule méthode décrite ; la médiatrice n'est pas exigée ici."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

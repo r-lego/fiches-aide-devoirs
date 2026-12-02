@@ -40,6 +40,13 @@ exemples:
   - enonce: "Calculer $3 \\times \\frac{2}{5}$ et $4 \\times \\frac{3}{8}$."
     solution: "$3 \\times \\frac{2}{5} = \\frac{6}{5}$ ; $4 \\times \\frac{3}{8} = \\frac{12}{8} = \\frac{3}{2}$."
   - enonce: "Léa mange $\\frac{1}{4}$ d'un gâteau et Tom en mange $\\frac{3}{8}$. Quelle part ont-ils mangée ? Quelle part reste-t-il ?"
+    figure:
+      type: fraction-parts
+      forme: barre
+      parts: 8
+      coloriees: 5
+      afficherFraction: false
+      alt: "Barre du gâteau partagée en 8 parts égales ; 5 parts sont coloriées, les parts mangées par Léa et Tom, et 3 parts restent."
     solution: "$\\frac{1}{4} + \\frac{3}{8} = \\frac{2}{8} + \\frac{3}{8} = \\frac{5}{8}$ du gâteau a été mangé. Il reste $1 - \\frac{5}{8} = \\frac{8}{8} - \\frac{5}{8} = \\frac{3}{8}$ du gâteau."
 contreExemples:
   - enonce: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{6}$"
@@ -84,4 +91,4 @@ meta:
     remarques:
       - "Vérification dans le texte officiel (programme cycle 3, 6e, « Effectuer des opérations sur les fractions » et automatismes) : « Additionner et soustraire des fractions » sans aucune restriction de dénominateurs ; seul le CM2 plafonne les dénominateurs à 60. Les automatismes sur diviseurs et multiples sont réactivés « en vue de » la simplification, l'addition et la soustraction, ce qui n'exclut pas les dénominateurs quelconques. Le rédacteur avait limité la 6e aux dénominateurs égaux ou multiples et déclaré 1/4 + 1/6 hors programme par inférence : corrigé (attendus nuancés, hors-programme retiré, étape de méthode « sinon multiple commun » ajoutée, pourAllerPlusLoin reformulé : cas non écarté mais non détaillé par le programme)."
       - "Calculs recalculés : corrects."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

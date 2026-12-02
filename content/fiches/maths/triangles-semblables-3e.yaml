@@ -41,6 +41,19 @@ exemples:
     solution: "Dans $ABC$, $\\widehat{C} = 180° - 50° - 60° = 70°$. Dans $DEF$, $\\widehat{E} = 180° - 50° - 70° = 60°$. Les angles sont égaux deux à deux ($50°$, $60°$, $70°$) : les triangles sont semblables."
     commentaire: "Il suffisait de remarquer deux angles égaux (50° et 70°, puis 60° par la somme)."
   - enonce: "Les triangles $ABC$ et $DEF$ sont semblables, avec $AB = 6$, $BC = 9$, $AC = 12$ et $DE = 4$. Calculer $EF$ et $DF$."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [8.25, 8.7142], D: [10, 0], E: [14, 0], F: [15.5, 5.8095] }
+      polygones: [{ sommets: [A, B, C] }, { sommets: [D, E, F] }]
+      longueurs:
+        - { de: A, a: B, texte: "6" }
+        - { de: B, a: C, texte: "9" }
+        - { de: A, a: C, texte: "12" }
+        - { de: D, a: E, texte: "4" }
+        - { de: E, a: F, texte: "?" }
+        - { de: D, a: F, texte: "?" }
+      alt: "Deux triangles semblables. ABC : AB = 6, BC = 9, AC = 12. DEF, plus petit : DE = 4 ; EF et DF sont inconnues."
+      legende: "ABC et DEF sont semblables."
     solution: "$k = \\frac{DE}{AB} = \\frac{4}{6} = \\frac{2}{3}$. $EF = 9 \\times \\frac{2}{3} = 6$ et $DF = 12 \\times \\frac{2}{3} = 8$."
   - enonce: "Un triangle de côtés 3, 4, 6 et un triangle de côtés 6, 8, 10 sont-ils semblables ?"
     solution: "Rapports (côtés rangés) : $\\frac{6}{3} = 2$, $\\frac{8}{4} = 2$, mais $\\frac{10}{6} \\approx 1{,}67$. Les rapports ne sont pas tous égaux : les triangles ne sont pas semblables."
@@ -82,4 +95,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

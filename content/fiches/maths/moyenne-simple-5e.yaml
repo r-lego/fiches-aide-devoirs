@@ -39,6 +39,14 @@ methode:
   redaction: "Sur la copie : « Moyenne $= \\frac{12 + 15 + 9 + 14}{4} = \\frac{50}{4} = 12{,}5$. La moyenne des quatre notes est 12,5. »"
 exemples:
   - enonce: "Les températures maximales de cinq jours sont 18, 20, 17, 21 et 19 degrés Celsius. Calculer la température moyenne."
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{ nom: "Jour 1", valeur: 18 }, { nom: "Jour 2", valeur: 20 }, { nom: "Jour 3", valeur: 17 }, { nom: "Jour 4", valeur: 21 }, { nom: "Jour 5", valeur: 19 }]
+      axeVertical: { titre: "Température (°C)", pas: 5, max: 25 }
+      axeHorizontal: { titre: "Jour" }
+      alt: "Diagramme en barres des températures maximales de cinq jours : 18, 20, 17, 21 et 19 degrés Celsius."
+      legende: "Températures maximales des cinq jours."
     solution: "$\\frac{18 + 20 + 17 + 21 + 19}{5} = \\frac{95}{5} = 19$. La température moyenne est de 19 °C."
     commentaire: "Résultat compris entre 17 et 21 : cohérent."
   - enonce: "Un joueur marque 3, 0, 6 et 3 points lors de quatre matchs. Calculer sa moyenne de points par match."
@@ -87,4 +95,4 @@ meta:
       - "Item unique couvert (calcul et interpretation dans attendus, comprendre, methode, exemples, questions). Calculs recalcules : 50/4=12,5 ; 95/5=19 ; 12/4=3 ; 36-21=15 ; 28/4=7 ; 36/3=12 ; 52/4=13 ; 15/3=5 ; 24/3=8 ; 12/3=4 : tous justes."
       - "Contre-exemples reellement faux ; moyenne ponderee et mediane correctement mises en horsProgramme."
       - "Mineur : l'avertissement content:check porte sur le prerequis maths/statistiques-recueillir-representer-5e (indirect, lie au prerequis inexistant maths/lire-tableaux-diagrammes-6e) ; maths/operations-sens-problemes-5e a verifier."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

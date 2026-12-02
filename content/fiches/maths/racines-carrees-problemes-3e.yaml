@@ -42,9 +42,29 @@ exemples:
     solution: "Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$. Donc $BC = \\sqrt{100} = 10$ cm."
     commentaire: "100 est un carré parfait : la valeur est exacte et décimale."
   - enonce: "ABC est rectangle en B, avec $AB = 3$ cm et $BC = 5$ cm. Calculer AC (valeur exacte, puis valeur approchée au millimètre près)."
+    figure:
+      type: geometrie-triangle
+      sommets: [A, B, C]
+      angleDroit: B
+      cotes: { AB: 3, BC: 5, AC: 5.83095 }
+      unite: cm
+      masquer: [AC]
+      hypotenuse: true
+      alt: "Triangle ABC rectangle en B. AB = 3 cm, BC = 5 cm ; AC, l'hypoténuse, est inconnue."
     solution: "Dans le triangle ABC rectangle en B, d'après le théorème de Pythagore, $AC^2 = 3^2 + 5^2 = 9 + 25 = 34$. Donc $AC = \\sqrt{34}$ cm $\\approx 5{,}8$ cm."
     commentaire: null
   - enonce: "Quelle est la longueur de la diagonale d'un carré de côté 5 cm ? (valeur exacte puis arrondie au centième)"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [5, 0], C: [5, 5], D: [0, 5] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      segments: [{ de: A, a: C, style: accent }]
+      anglesDroits: [{ en: B, entre: [A, C] }]
+      longueurs:
+        - { de: A, a: B, texte: "5 cm" }
+        - { de: A, a: C, texte: "?" }
+      alt: "Carré ABCD de côté 5 cm, avec sa diagonale [AC] en trait épais. La longueur AC est inconnue."
+      legende: "Diagonale d'un carré de côté 5 cm."
     solution: "La diagonale partage le carré en deux triangles rectangles isocèles. D'après le théorème de Pythagore, $d^2 = 5^2 + 5^2 = 50$, donc $d = \\sqrt{50}$ cm $\\approx 7{,}07$ cm."
     commentaire: "La valeur exacte n'a pas besoin d'être simplifiée à ce niveau."
 contreExemples:
@@ -87,4 +107,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

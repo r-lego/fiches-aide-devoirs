@@ -36,6 +36,27 @@ comprendre: |
   les hommes libres de l'empire.
   La **paix romaine** (*Pax romana*) désigne la longue période, surtout aux Ier et IIe siècles, où l'empire connaît relativement peu de guerres à
   l'intérieur, ce qui favorise le commerce et les échanges.
+figures:
+  - type: frise
+    debut: -60
+    fin: 220
+    pas: 20
+    reperes:
+      - date: "-58"
+        titre: "Début de la conquête de la Gaule"
+        details: ["Jules César (58-51 av. J.-C.)"]
+      - date: "-52"
+        titre: "Bataille d'Alésia"
+      - date: "-27"
+        titre: "Auguste, premier empereur"
+      - date: "117"
+        titre: "Extension maximale"
+        details: ["Trajan"]
+      - date: "212"
+        titre: "Citoyenneté romaine étendue"
+        details: ["Caracalla"]
+    alt: "Frise de 60 av. J.-C. à 220 ap. J.-C. : en 58 av. J.-C., début de la conquête de la Gaule par Jules César (jusqu'en 51) ; en 52 av. J.-C., bataille d'Alésia ; en 27 av. J.-C., Auguste devient le premier empereur ; en 117 ap. J.-C., sous Trajan, l'empire atteint son extension maximale ; en 212, Caracalla accorde la citoyenneté romaine à presque tous les hommes libres."
+    legende: "De la conquête de la Gaule à Caracalla."
 methode:
   etapes:
     - "Lire la carte : quel est le titre, quelle date, quelles régions l'empire couvre-t-il ?"

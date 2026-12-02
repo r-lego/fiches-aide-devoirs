@@ -39,6 +39,14 @@ methode:
   redaction: "« L'effectif total est $4 + 6 + 10 + 8 + 5 + 4 + 3 = 40$. Il y a $8 + 5 + 4 + 3 = 20$ personnes qui chaussent au moins du 40, donc la fréquence est $\\frac{20}{40} = 0{,}5$, soit 50 %. »"
 exemples:
   - enonce: "Un tableau donne les pointures de 40 personnes : 37 : 4 ; 38 : 6 ; 39 : 10 ; 40 : 8 ; 41 : 5 ; 42 : 4 ; 43 : 3. Quel est l'effectif total ? Quelle est la fréquence de la pointure 39 ?"
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{nom: "37", valeur: 4}, {nom: "38", valeur: 6}, {nom: "39", valeur: 10}, {nom: "40", valeur: 8}, {nom: "41", valeur: 5}, {nom: "42", valeur: 4}, {nom: "43", valeur: 3}]
+      axeVertical: {titre: "Effectif", pas: 2, max: 10}
+      axeHorizontal: {titre: "Pointure"}
+      alt: "Diagramme en bâtons des pointures de 40 personnes : 37 : 4 ; 38 : 6 ; 39 : 10 ; 40 : 8 ; 41 : 5 ; 42 : 4 ; 43 : 3. La pointure 39 a le plus grand effectif."
+      legende: "Effectif de chaque pointure (40 personnes)."
     solution: "Effectif total : $4 + 6 + 10 + 8 + 5 + 4 + 3 = 40$. Fréquence de la pointure 39 : $\\frac{10}{40} = 0{,}25$, soit 25 %."
   - enonce: "Avec le même tableau : combien de personnes chaussent au moins du 40 ? Combien chaussent entre 38 et 41 (inclus) ?"
     solution: "Au moins du 40 : $8 + 5 + 4 + 3 = 20$ personnes. Entre 38 et 41 : $6 + 10 + 8 + 5 = 29$ personnes."
@@ -86,4 +94,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

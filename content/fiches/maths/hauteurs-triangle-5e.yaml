@@ -30,6 +30,21 @@ comprendre: |
   Il y a une propriété remarquable : **les trois hauteurs d'un triangle se coupent en un seul point**. On dit qu'elles sont
   **concourantes**. Ce point est à l'intérieur du triangle si tous les angles sont aigus, au sommet de l'angle droit pour un
   triangle rectangle, et à l'extérieur pour un triangle obtusangle. Tracer deux hauteurs suffit alors pour trouver la troisième.
+figures:
+  - type: geometrie
+    points: { A: [2, 4], B: [0, 0], C: [6, 0], P: [2, 0], Q: [3, 3], R: [1.2, 2.4], O: [2, 2] }
+    nomsCaches: [P, Q, R, O]
+    polygones: [{ sommets: [A, B, C] }]
+    segments:
+      - { de: A, a: P, style: pointille }
+      - { de: B, a: Q, style: pointille }
+      - { de: C, a: R, style: pointille }
+    anglesDroits:
+      - { en: P, entre: [A, C] }
+      - { en: Q, entre: [B, A] }
+      - { en: R, entre: [C, A] }
+    alt: "Triangle ABC dont les trois angles sont aigus. Les trois hauteurs, tracées en pointillés depuis chaque sommet perpendiculairement au côté opposé, se coupent en un même point à l'intérieur du triangle. Chaque pied de hauteur est marqué par un angle droit."
+    legende: "Les trois hauteurs sont concourantes."
 methode:
   etapes:
     - "Choisir un sommet et repérer le côté opposé."
@@ -45,6 +60,14 @@ exemples:
     solution: "(AB) est perpendiculaire à (AC) et passe par B : c'est la hauteur issue de B. De même (AC) est la hauteur issue de C. Ces deux hauteurs se coupent en A, donc les trois hauteurs se coupent en A (la troisième, issue de A, passe aussi par A)."
     commentaire: "Dans un triangle rectangle, le point de concours est le sommet de l'angle droit."
   - enonce: "Dans un triangle ABC où l'angle en B est obtus, la hauteur issue de A est-elle à l'intérieur du triangle ?"
+    figure:
+      type: geometrie
+      points: { B: [0, 0], C: [5, 0], A: [-2, 3], H: [-2, 0] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: H, a: B, style: pointille }, { de: A, a: H, style: pointille }]
+      anglesDroits: [{ en: H, entre: [A, B] }]
+      alt: "Triangle ABC dont l'angle en B est obtus. Le point H est sur le prolongement de [CB] au-delà de B. La hauteur issue de A, le segment [AH] en pointillés, est perpendiculaire à (BC) en H et se trouve à l'extérieur du triangle."
+      legende: "La hauteur issue de A est à l'extérieur."
     solution: "Non : la perpendiculaire à (BC) passant par A coupe la droite (BC) sur le prolongement de [BC], en dehors du segment. La hauteur est à l'extérieur du triangle."
 contreExemples:
   - enonce: "« La hauteur issue de A est le segment qui joint A au milieu de [BC]. »"
@@ -90,4 +113,4 @@ meta:
       - "Items « hauteurs » et « hauteurs concourantes » couverts dans le cœur (définition, tracé dans les trois types de triangles, concours) ; énoncés exacts (triangle rectangle : concours au sommet de l'angle droit ; obtusangle : orthocentre extérieur)."
       - "Correction effectuée : expliquer, première piste, « suspendre le triangle » contredisait « côté posé au sol » ; reformulée en triangle dressé sur un côté."
       - "Mineur : prerequis maths/droites-perpendiculaires-6e n'existe pas encore (avertissement content:check)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

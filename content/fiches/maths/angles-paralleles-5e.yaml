@@ -39,6 +39,20 @@ methode:
   redaction: "« Les droites (d₁) et (d₂) sont parallèles. Les angles $\\widehat{A}$ et $\\widehat{B}$ sont alternes-internes, donc égaux : $\\widehat{B} = 52°$. » Pour le parallélisme : « Les angles alternes-internes mesurent tous les deux 65°, donc (d₁) et (d₂) sont parallèles. »"
 exemples:
   - enonce: "Les droites (d₁) et (d₂) sont parallèles et coupées par une sécante. Un angle de 52° est formé par (d₁) et la sécante. Quel est son angle alterne-interne par rapport à (d₂) ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], A1: [-4, 0], A2: [4, 0], B: [-2.34, -3], B2: [2, -3], B1: [-6, -3] }
+      nomsCaches: [A1, A2, B1, B2]
+      droites:
+        - { par: [A1, A2], nom: "(d₁)" }
+        - { par: [B1, B2], nom: "(d₂)" }
+        - { par: [A, B], nom: "(s)" }
+      parallelismes: [{ marque: 1, segments: [[A1, A], [B, B2]] }]
+      angles:
+        - { en: A, entre: [B, A1], mesure: 52 }
+        - { en: B, entre: [A, B2], mesure: "?" }
+      alt: "Deux droites parallèles (d₁) et (d₂), horizontales, coupées par une sécante (s) qui descend vers la gauche. Au point A, sur (d₁), l'angle entre la sécante (vers le bas) et (d₁) (vers la gauche) mesure 52°. Au point B, sur (d₂), l'angle alterne-interne, entre la sécante (vers le haut) et (d₂) (vers la droite), est noté ?."
+      legende: "Angles alternes-internes : en forme de Z."
     solution: "Les droites sont parallèles, donc les angles alternes-internes sont égaux : l'angle cherché mesure 52°."
   - enonce: "(d₁) et (d₂) sont coupées par une sécante. Deux angles alternes-internes mesurent 65° et 65°. Que peut-on dire de (d₁) et (d₂) ?"
     solution: "Deux angles alternes-internes sont égaux, donc (d₁) et (d₂) sont parallèles."
@@ -88,4 +102,4 @@ meta:
       - "Item « Caractériser le parallélisme par les angles » couvert dans le cœur (propriété et réciproque, exemples chiffrés recalculés, contre-exemples réellement faux)."
       - "Mineur : exemple 4, l'énoncé « angle adjacent à ce correspondant... de l'autre côté de (d₂) » est lourd ; résultat 128° correct."
       - "Mineur : l'analogie des rails dans expliquer est seulement évoquée, non développée."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

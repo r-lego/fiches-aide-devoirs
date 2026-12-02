@@ -32,6 +32,20 @@ comprendre: |
   rectangles que la base a de côtés. Pour un cylindre : 2 disques et un rectangle dont une dimension est la hauteur
   et l'autre le périmètre du disque.
   Pour relier les deux, on repère une face de départ puis on regarde, de proche en proche, quelles faces la touchent.
+figures:
+  - type: solide
+    forme: cube
+    cote: 4
+    unite: cm
+    alt: "Cube d'arête 4 cm en perspective cavalière : la face avant est un carré en vraie grandeur, les arêtes de profondeur sont parallèles, obliques et raccourcies, et les trois arêtes cachées sont en pointillés."
+    legende: "Cube d'arête 4 cm : arêtes cachées en pointillés."
+  - type: solide
+    forme: cylindre
+    rayon: 2
+    hauteur: 5
+    unite: cm
+    alt: "Cylindre de révolution de rayon 2 cm et de hauteur 5 cm, posé sur sa base ; les disques du haut et du bas sont dessinés comme des ellipses, et l'arc caché de la base est en pointillés."
+    legende: "Cylindre de rayon 2 cm et de hauteur 5 cm."
 methode:
   etapes:
     - "Repérer la face de face et la dessiner en vraie grandeur (rectangle, carré, triangle, disque)."
@@ -96,4 +110,4 @@ meta:
       - "Correction factuelle (comprendre) : le disque « de face » pour un cylindre « posé sur sa base » contredisait la phrase suivante (bases en ellipses) ; reformulé en cylindre couché (base de face) = disque, et cylindre posé sur sa base = bases dessinées en ellipses."
       - "Exemples vérifiés : patron du cylindre r = 2 cm, 2π×2 ≈ 12,6 cm ; prisme triangulaire 5 faces ; prisme pentagonal 7 faces ; pavé 5×3, 5×2, 3×2."
       - "Les deux items rattachés sont couverts (construction dans méthode et exemple du cube, mise en relation avec le patron dans exemples et questions). Prérequis non encore écrits (avertissements)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -42,6 +42,15 @@ exemples:
     solution: "Les points sont A(8 ; 12), B(10 ; 15) et C(12 ; 19). Pour A : on avance jusqu'à 8 sur l'axe horizontal et on monte jusqu'à 12."
     commentaire: "Le nombre de la première ligne se lit toujours sur l'axe horizontal."
   - enonce: "Sur le graphique de la température d'une serre (points (8 ; 12), (10 ; 15), (12 ; 19), (14 ; 21), (16 ; 18)), quelle est la température à 12 h ? À quel moment la température est-elle maximale ?"
+    figure:
+      type: repere
+      fenetre: { x: [6, 18], y: [10, 24] }
+      orthonorme: false
+      axes: { x: { nom: "heure (h)", graduation: 2 }, y: { nom: "température (°C)", graduation: 2 } }
+      lignes: [{ nom: serre, points: [[8, 12], [10, 15], [12, 19], [14, 21], [16, 18]], marqueurs: true }]
+      lectures: [{ x: 12, y: 19, sur: serre, depuis: x, etiquettes: { y: "?" } }]
+      alt: "Graphique de la température d'une serre selon l'heure : points (8 ; 12), (10 ; 15), (12 ; 19), (14 ; 21) et (16 ; 18), reliés par une ligne. Une lecture en pointillés part de 12 h vers la courbe, la température lue est à trouver."
+      legende: "Température de la serre au cours de la journée."
     solution: "À 12 h, la température est de 19 °C. Elle est maximale à 14 h, avec 21 °C."
     commentaire: "On lit l'ordonnée du point d'abscisse 12, puis le point le plus haut."
   - enonce: "Avec le même graphique, décrire l'évolution entre 8 h et 16 h."
@@ -91,4 +100,4 @@ meta:
       - "Les deux rattachements (placer des points d'un tableau de valeurs ; lire et interpréter un graphique par courbe ou nuage de points) sont couverts dans le cœur de la fiche."
       - "Exemples, contre-exemples et questions vérifiés : cohérents (coordonnées, évolution de la température)."
       - "Mineur : l'étape 1 de la méthode dit « lire (ou construire) le repère » alors que horsProgramme précise que le repère est donné ou facile à construire : compatible."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -38,6 +38,13 @@ methode:
   redaction: "« La translation conserve les longueurs, donc $A'B' = AB = 5$ cm. Elle conserve les angles, donc $\\widehat{A'B'C'} = \\widehat{ABC} = 70°$. »"
 exemples:
   - enonce: "Sur papier quadrillé, le triangle ABC a pour sommets A(1 ; 1), B(4 ; 1), C(2 ; 3). On le translate de 3 carreaux vers la droite et 2 vers le haut. Donner les sommets de l'image."
+    figure:
+      type: geometrie
+      points: { A: [1, 1], B: [4, 1], C: [2, 3] }
+      polygones: [{ sommets: [A, B, C] }]
+      afficherGrille: true
+      alt: "Triangle ABC sur quadrillage, de sommets A(1 ; 1), B(4 ; 1) et C(2 ; 3)."
+      legende: "Triangle de départ ; l'image est à construire en comptant les carreaux."
     solution: "A'(4 ; 3), B'(7 ; 3), C'(5 ; 5). On ajoute 3 à chaque abscisse et 2 à chaque ordonnée."
   - enonce: "Le triangle ABC a une aire de 12 cm² et un angle $\\widehat{B}$ de 70°. Son image A'B'C' par une translation a quelle aire et quel angle en B' ?"
     solution: "La translation conserve les aires et les angles : l'aire de A'B'C' est 12 cm² et $\\widehat{B'} = 70°$."
@@ -80,4 +87,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

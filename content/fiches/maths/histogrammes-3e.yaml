@@ -40,6 +40,14 @@ methode:
   redaction: "« L'effectif de la classe $[30\\,;\\,34[$ est 1 100, donc sa fréquence est $\\frac{1\\,100}{2\\,500} = 0{,}44$, soit 44 %. »"
 exemples:
   - enonce: "Un histogramme donne le temps de trajet de 40 élèves. Les rectangles ont pour hauteurs : 6 pour $[0\\,;\\,10[$, 14 pour $[10\\,;\\,20[$, 12 pour $[20\\,;\\,30[$ et 8 pour $[30\\,;\\,40[$ (en minutes). Quelle est la classe la plus fréquente ? Combien d'élèves mettent 20 min ou plus ?"
+    figure:
+      type: diagramme
+      variante: histogramme
+      classes: [{de: 0, a: 10, valeur: 6}, {de: 10, a: 20, valeur: 14}, {de: 20, a: 30, valeur: 12}, {de: 30, a: 40, valeur: 8}]
+      axeVertical: {titre: "Effectif", pas: 2, max: 14}
+      axeHorizontal: {titre: "Temps de trajet (min)"}
+      alt: "Histogramme du temps de trajet de 40 élèves, quatre rectangles collés de même largeur : 6 élèves pour [0 ; 10[, 14 pour [10 ; 20[, 12 pour [20 ; 30[ et 8 pour [30 ; 40[ minutes. Le rectangle le plus haut est celui de [10 ; 20[."
+      legende: "Temps de trajet de 40 élèves, par classes de 10 minutes."
     solution: "La classe la plus fréquente est $[10\\,;\\,20[$ (rectangle le plus haut, 14 élèves). Les élèves qui mettent 20 min ou plus sont dans $[20\\,;\\,30[$ et $[30\\,;\\,40[$ : $12 + 8 = 20$ élèves."
     commentaire: "On vérifie l'effectif total : $6 + 14 + 12 + 8 = 40$."
   - enonce: "Une enquête sur 2 500 personnes donne l'âge auquel elles ont trouvé un emploi correspondant à leur qualification : $[18\\,;\\,22[$ : 100 ; $[22\\,;\\,26[$ : 200 ; $[26\\,;\\,30[$ : 400 ; $[30\\,;\\,34[$ : 1 100 ; $[34\\,;\\,38[$ : 700. Représenter ces résultats par un histogramme."
@@ -88,4 +96,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

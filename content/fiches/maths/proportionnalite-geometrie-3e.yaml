@@ -43,6 +43,18 @@ exemples:
     solution: "$4 \\times 25\\,000 = 100\\,000$ cm $= 1\\,000$ m $= 1$ km."
     commentaire: "On convertit à la fin : 100 000 cm = 1 000 m = 1 km."
   - enonce: "Un rectangle de 6 cm sur 4 cm est agrandi avec un coefficient $k = 1{,}5$. Quelles sont les dimensions du rectangle obtenu ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [6, 4], D: [0, 4], E: [8, 0], F: [17, 0], G: [17, 6], H: [8, 6] }
+      polygones: [{ sommets: [A, B, C, D] }, { sommets: [E, F, G, H] }]
+      anglesDroits: [{ en: A, entre: [B, D] }, { en: E, entre: [F, H] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: B, a: C, texte: "4 cm" }
+        - { de: E, a: F, texte: "?" }
+        - { de: F, a: G, texte: "?" }
+      alt: "Un rectangle de 6 cm sur 4 cm et son agrandissement de coefficient 1,5, dessiné à côté. Les deux dimensions de l'agrandissement sont inconnues (?)."
+      legende: "Rectangle et agrandissement de coefficient 1,5."
     solution: "$6 \\times 1{,}5 = 9$ cm et $4 \\times 1{,}5 = 6$ cm : le rectangle obtenu mesure 9 cm sur 6 cm."
   - enonce: "Un triangle ABC a pour côtés $AB = 4$ cm et $BC = 6$ cm. On l'agrandit en un triangle A'B'C' tel que $A'B' = 10$ cm. Calculer $B'C'$."
     solution: "Coefficient : $k = \\frac{10}{4} = 2{,}5$. Donc $B'C' = 6 \\times 2{,}5 = 15$ cm."
@@ -89,4 +101,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

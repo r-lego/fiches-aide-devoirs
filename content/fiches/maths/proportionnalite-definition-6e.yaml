@@ -40,6 +40,12 @@ methode:
   redaction: "« 3 kg coûtent 6 € ; 6 kg coûtent 12 €. Quand la masse est multipliée par 2, le prix aussi : le prix est proportionnel à la masse. »"
 exemples:
   - enonce: "3 kg de pommes coûtent 4,50 € et 5 kg coûtent 7,50 €. Le prix est-il proportionnel à la masse ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Masse (kg)", valeurs: [3, 5] }
+        - { entete: "Prix (€)", valeurs: ["4,50", "7,50"] }
+      alt: "Tableau à deux colonnes : 3 kg de pommes coûtent 4,50 € et 5 kg coûtent 7,50 €."
     solution: "Le prix de 1 kg est 4,50 ÷ 3 = 1,50 € dans le premier cas et 7,50 ÷ 5 = 1,50 € dans le second : le prix au kilo est le même, donc oui, il y a proportionnalité."
     commentaire: "Un « prix au kilo » constant est le signe de la proportionnalité."
   - enonce: "Un livreur demande 5 € de frais fixes et 2 € par kilo. 1 kg coûte donc 7 € et 2 kg 9 €. Le prix est-il proportionnel à la masse ?"
@@ -84,4 +90,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalculés (prix au kilo 1,50 €, cahiers 7,50 € attendus) ; restriction « coefficient de proportionnalité = 5e » confirmée par le programme ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

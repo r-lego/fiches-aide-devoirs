@@ -33,8 +33,20 @@ methode:
   redaction: "On écrit la formule avec les lettres, puis le remplacement par les nombres, puis le résultat : « $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm³ »."
 exemples:
   - enonce: "Une pyramide a pour base un carré de 6 cm de côté et pour hauteur 10 cm. Calculer son volume."
+    figure:
+      type: solide
+      forme: pyramide
+      cote: 6
+      hauteur: 10
+      alt: "Pyramide à base carrée de 6 cm de côté et de 10 cm de hauteur."
     solution: "Aire de la base : $6 \\times 6 = 36$ cm². $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm³."
   - enonce: "Un cône a un rayon de base de 3 cm et une hauteur de 5 cm. Donner son volume exact puis arrondi au dixième."
+    figure:
+      type: solide
+      forme: cone
+      rayon: 3
+      hauteur: 5
+      alt: "Cône de rayon de base 3 cm et de hauteur 5 cm."
     solution: "$V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 5 = 15\\pi$ cm³, soit environ 47,1 cm³."
   - enonce: "Un cône de révolution a un rayon de 4 cm et une hauteur de 9 cm. Quel est son volume, arrondi au dixième ?"
     solution: "$V = \\frac{1}{3} \\times \\pi \\times 4^2 \\times 9 = 48\\pi$ cm³, soit environ 150,8 cm³."
@@ -77,4 +89,4 @@ meta:
     verdict: ok
     remarques:
       - "Item rattaché limité à pyramide et cône (extrait et attendus eduscol) : couvert dans le cœur (formules, exemples, questions). Prisme, cylindre et boule relèvent d'autres items ; calculs vérifiés."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

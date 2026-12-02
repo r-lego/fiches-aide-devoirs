@@ -41,6 +41,17 @@ exemples:
   - enonce: "Un triangle est rectangle en A, avec $AB = 3$ cm et $AC = 4$ cm. Calculer son aire."
     solution: "On prend [AB] comme base : la hauteur correspondante est [AC] (perpendiculaire). $\\mathcal{A} = \\dfrac{3 \\times 4}{2} = 6$ cm²."
   - enonce: "Un triangle ABC a une base $BC = 6$ cm. Le sommet A est à 4 cm de la droite (BC) et son pied tombe à l'extérieur du segment [BC]. Calculer l'aire."
+    figure:
+      type: geometrie
+      points: { B: [0, 0], C: [6, 0], A: [8, 4], H: [8, 0] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: C, a: H, style: pointille }, { de: A, a: H, style: pointille }]
+      anglesDroits: [{ en: H, entre: [A, C] }]
+      longueurs:
+        - { de: B, a: C, texte: "6 cm" }
+        - { de: A, a: H, texte: "4 cm" }
+      alt: "Triangle ABC de base BC = 6 cm. Le sommet A est à 4 cm de la droite (BC) ; son pied H est à l'extérieur du segment [BC], sur son prolongement en pointillés au-delà de C. La hauteur [AH], en pointillés, est perpendiculaire à (BC)."
+      legende: "La hauteur tombe à l'extérieur du triangle."
     solution: "La hauteur issue de A mesure 4 cm, même si elle est à l'extérieur du triangle. $\\mathcal{A} = \\dfrac{6 \\times 4}{2} = 12$ cm²."
   - enonce: "Un triangle a pour côtés [AB] de 10 cm et [AC] de 12 cm. La hauteur relative à [AB] mesure 6 cm. Quelle est la hauteur relative à [AC] ?"
     solution: "Aire : $\\dfrac{10 \\times 6}{2} = 30$ cm². Avec la base [AC] : $\\dfrac{12 \\times h}{2} = 30$, donc $12 \\times h = 60$ et $h = 5$ cm."
@@ -85,4 +96,4 @@ meta:
       - "Item « Calculer l'aire d'un triangle » couvert (base/hauteur, triangle rectangle, hauteur extérieure, hauteur manquante) ; tous les calculs recalculés (20, 6, 12, 30 puis h = 5, 15, 24, h = 4), corrects."
       - "Mineur : comprendre justifie la formule en « découpant en deux triangles rectangles », ce qui ne marche pas tel quel quand la hauteur est extérieure ; le cas reste couvert par l'exemple 3."
       - "Mineur : prerequis maths/aire-rectangle-6e n'existe pas (la fiche existante est maths/aires-6e) : à corriger côté prérequis."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

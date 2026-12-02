@@ -31,6 +31,15 @@ comprendre: |
   **Triangle rectangle en A** : les côtés [AB] et [AC] sont perpendiculaires. La hauteur issue de B est (AB) et celle issue
   de C est (AC) : deux hauteurs sont des côtés, et les trois hauteurs se coupent en A. En général ce triangle n'a pas d'axe de
   symétrie (sauf s'il est aussi isocèle).
+figures:
+  - type: geometrie
+    points: { A: [0, 5], B: [-4, 0], C: [4, 0], I: [0, 0] }
+    polygones: [{ sommets: [A, B, C] }]
+    segments: [{ de: A, a: I, style: pointille }]
+    segmentsEgaux: [{ marque: 1, segments: [[A, B], [A, C]] }, { marque: 2, segments: [[B, I], [I, C]] }]
+    anglesDroits: [{ en: I, entre: [A, C] }]
+    alt: "Triangle ABC isocèle en A (AB et AC codés égaux), I est le milieu de la base [BC] (BI et IC codés égaux). La droite (AI), en pointillés, est perpendiculaire à (BC) : c'est à la fois la médiatrice, la hauteur et la médiane issues de A, et l'axe de symétrie du triangle."
+    legende: "Triangle isocèle : (AI) est médiatrice, hauteur et médiane."
 methode:
   etapes:
     - "Identifier la nature du triangle à partir du codage (côtés égaux, angle droit) et nommer le sommet principal d'un isocèle."
@@ -46,6 +55,18 @@ exemples:
     solution: "Trois axes de symétrie, un par sommet. Aire : $\\frac{6 \\times 5{,}2}{2} = 15{,}6$ cm² environ."
     commentaire: "La hauteur mesurée est une valeur approchée, donc l'aire aussi."
   - enonce: "ABC est rectangle en A, avec AB = 3 cm et AC = 4 cm. Quelles sont les hauteurs issues de B et de C ? Où se coupent les trois hauteurs ? Que dire des aires des deux triangles formés par la médiane issue de A ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [3, 0], C: [0, 4], M: [1.5, 2] }
+      polygones: [{ sommets: [A, B, C] }]
+      segments: [{ de: A, a: M, style: pointille }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      segmentsEgaux: [{ marque: 1, segments: [[B, M], [M, C]] }]
+      longueurs:
+        - { de: A, a: B, texte: "3 cm" }
+        - { de: A, a: C, texte: "4 cm", cote: gauche }
+      alt: "Triangle ABC rectangle en A, avec AB = 3 cm et AC = 4 cm. M est le milieu de [BC] (BM et MC codés égaux) ; la médiane [AM] est tracée en pointillés."
+      legende: "Triangle rectangle en A et sa médiane [AM]."
     solution: "La hauteur issue de B est (AB) et celle issue de C est (AC) ; les trois hauteurs se coupent en A. Aire de ABC : $\\frac{3 \\times 4}{2} = 6$ cm². La médiane issue de A le partage en deux triangles d'aire $3$ cm² chacun."
 contreExemples:
   - enonce: "« Dans tout triangle, la hauteur issue de A est aussi la médiane et la médiatrice de [BC]. » (faux)"
@@ -90,4 +111,4 @@ meta:
       - "comprendre : « trois droites partent d'un sommet » inexact pour la médiatrice, reformulé."
       - "programme.attendus[0] : mention ambiguë « cercle circonscrit à 5e » retirée ; erreursFrequentes[0] : précisé « non équilatéral »."
       - "Médiatrices, hauteurs et médianes couvertes dans le cœur pour isocèle, équilatéral, rectangle (rectangle : hauteurs et médiane ; cercle circonscrit du rectangle correctement hors programme 5e). Calculs recalculés (hauteur 5,2 ; aires 15,6 et 6/3 cm²)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

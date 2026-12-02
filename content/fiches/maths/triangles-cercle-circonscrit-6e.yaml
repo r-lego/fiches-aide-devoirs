@@ -35,6 +35,20 @@ methode:
   redaction: "« O est sur les médiatrices de [AB] et [BC], donc OA = OB et OB = OC, donc OA = OB = OC. Le cercle de centre O passant par A passe aussi par B et C : c'est le cercle circonscrit à ABC. »"
 exemples:
   - enonce: "Construire le cercle circonscrit à un triangle ABC avec AB = 6 cm, AC = 5 cm et BC = 4 cm."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [3.75, 3.3072], O: [3, 0.378], M1: [3, 0], M2: [1.875, 1.6536] }
+      nomsCaches: [M1, M2]
+      polygones: [{ sommets: [A, B, C] }]
+      droites:
+        - { par: [M1, O], style: pointille }
+        - { par: [M2, O], style: pointille }
+      cercles: [{ centre: O, par: A, contient: [B, C], style: accent }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm", cote: droite }
+        - { de: A, a: C, texte: "5 cm", cote: gauche }
+        - { de: B, a: C, texte: "4 cm", cote: droite }
+      alt: "Triangle ABC avec AB = 6 cm, AC = 5 cm et BC = 4 cm. Les médiatrices de [AB] et de [AC], en pointillés, se coupent en O. Le cercle de centre O passe par A, B et C."
     solution: "On trace les médiatrices de [AB] et de [AC] ; elles se coupent en O. On trace le cercle de centre O qui passe par A : il passe aussi par B et C."
   - enonce: "O est le centre du cercle circonscrit à ABC et OA = 3,7 cm. Que valent OB et OC ?"
     solution: "O est équidistant des trois sommets : OB = OC = OA = 3,7 cm."
@@ -78,4 +92,4 @@ meta:
     remarques:
       - "contreExemples[0] : explication fausse (« ne passe pas par le sommet A, qui est son centre ») corrigée : un cercle de centre A ne peut pas passer par A."
       - "Rattachement à l'item parent « Triangles » dont seuls les sous-items médiatrices concourantes et cercle circonscrit sont traités ici (les autres le sont par maths/triangles-angles-6e) : acceptable."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -42,6 +42,18 @@ exemples:
     solution: "Issues favorables : 3 et 6, donc 2 sur 6. $P = \\frac{2}{6} = \\frac{1}{3} \\approx 0{,}33$ (soit environ 33 %)."
     commentaire: "Il faut simplifier la fraction si possible et arrondir si l'on donne une écriture décimale."
   - enonce: "Une fléchette tombe au hasard sur une cible circulaire de rayon 10 cm. La zone centrale est un disque de rayon 5 cm. Quelle est la probabilité de toucher la zone centrale ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], P: [5, 0] }
+      cercles:
+        - { centre: O, rayon: 10 }
+        - { centre: O, rayon: 5, contient: [P] }
+      segments: [{ de: O, a: P }]
+      nomsCaches: [P]
+      longueurs:
+        - { de: O, a: P, texte: "5 cm", cote: droite }
+      alt: "Cible formée de deux cercles de même centre O : le grand a un rayon de 10 cm (donné dans l'énoncé), le petit (zone centrale) un rayon de 5 cm, indiqué sur la figure."
+      legende: "Cible de rayon 10 cm ; la zone centrale a pour rayon 5 cm."
     solution: "Aire totale : $\\pi \\times 10^2 = 100\\pi$. Aire centrale : $\\pi \\times 5^2 = 25\\pi$. $P = \\frac{25\\pi}{100\\pi} = \\frac{1}{4} = 0{,}25 = 25\\ \\%$."
     commentaire: "Le rapport des aires donne la probabilité si la fléchette tombe au hasard sur la cible."
   - enonce: "Un osselet a 4 faces. D'après des observations, les probabilités de trois faces sont 0,1, 0,4 et 0,4. Quelle est la probabilité de la quatrième ?"
@@ -86,4 +98,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

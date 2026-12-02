@@ -42,12 +42,27 @@ methode:
   redaction: "« Sur la droite graduée, entre 0 et 1 il y a 4 parts égales : une graduation vaut $0{,}25$. Le point A est à 5 graduations de l'origine, donc son abscisse est $5 \\times 0{,}25 = 1{,}25$. » Dans le plan : « Le point B a pour abscisse 4 et pour ordonnée 1 ; on note $B(4\\,;\\,1)$. »"
 exemples:
   - enonce: "Sur une demi-droite graduée, il y a 5 parts égales entre 0 et 1. Le point A est à la 3e graduation après 0. Quelle est son abscisse ?"
+    figure:
+      type: droite-graduee
+      fin: 2
+      subdivisions: 5
+      points:
+        - { nom: A, num: 3, den: 5, etiquette: "?" }
+      alt: "Demi-droite graduée de 0 à 2, chaque unité partagée en 5 parts égales. Le point A est à la 3e graduation après 0 ; son abscisse est à trouver."
+      legende: "Abscisse de A à trouver."
     solution: "Une graduation vaut $1 \\div 5 = 0{,}2$. Le point A est à 3 graduations de l'origine : son abscisse est $3 \\times 0{,}2 = 0{,}6$."
     commentaire: "Ce type de question fait partie des automatismes du niveau : repérer un nombre décimal sur une demi-droite graduée."
   - enonce: "Sur une demi-droite graduée, un trait est marqué 2 et le trait suivant marqué 3, avec 10 parts égales entre les deux. Où placer le point d'abscisse 2,7 ?"
     solution: "Une graduation vaut $1 \\div 10 = 0{,}1$. De 2 à 2,7 il y a 7 graduations : le point est au 7e trait après le trait marqué 2, soit 3 traits avant le trait marqué 3."
     commentaire: "Placer un point d'abscisse décimale : on repart du dernier nombre entier marqué."
   - enonce: "Dans un repère orthogonal, le point M est à 3 carreaux à droite de l'origine et 2 carreaux au-dessus (1 carreau = 1 unité sur chaque axe). Quelles sont ses coordonnées ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 5], y: [0, 4] }
+      axes: { x: { graduation: 1 }, y: { graduation: 1 } }
+      points: [{ nom: M, x: 3, y: 2 }]
+      alt: "Repère quadrillé avec le point M, situé 3 carreaux à droite de l'origine et 2 carreaux au-dessus ; ses coordonnées sont à trouver."
+      legende: "Coordonnées de M à lire."
     solution: "L'abscisse est 3 (horizontal) et l'ordonnée est 2 (vertical) : $M(3\\,;\\,2)$."
   - enonce: "Dans un repère orthogonal où 1 carreau vaut 1 unité, placer le point $N(1\\,;\\,4)$. Où se trouve-t-il par rapport au point $P(4\\,;\\,1)$ ?"
     solution: "N : 1 vers la droite, 4 vers le haut. P : 4 vers la droite, 1 vers le haut. Les deux points sont différents."
@@ -98,4 +113,4 @@ meta:
       - "Les trois items rattachés (automatismes décimaux, droite graduée, repère orthogonal) sont couverts dans attendus, exemples et questions ; exemples recalculés (0,2 ; 0,6 ; 0,25 ; 0,75) justes."
       - "horsProgramme sur les coordonnées négatives : formulation prudente (l'item ne les précise pas) ; à confirmer avec la progression de la classe, car les relatifs sont étudiés en 5e."
       - "Prérequis et voirAussi : fiches pas encore écrites (avertissements seulement)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

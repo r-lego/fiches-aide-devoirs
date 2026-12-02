@@ -45,6 +45,18 @@ exemples:
     solution: "$\\widehat{C} = 180° - (90° + 35°) = 55°$."
     commentaire: "Dans un triangle rectangle, les deux angles aigus ont pour somme 90° : $35° + 55° = 90°$."
   - enonce: "Dans la figure où la parallèle à (BC) passe par A, l'angle alterne-interne de $\\widehat{B}$ mesure 62° et celui de $\\widehat{C}$ mesure 48°. Calculer $\\widehat{A}$."
+    figure:
+      type: geometrie
+      points: { B: [0, 0], C: [5, 0], A: [1.856, 3.491], L: [-1.5, 3.491], R: [5.5, 3.491] }
+      nomsCaches: [L, R]
+      polygones: [{ sommets: [A, B, C] }]
+      droites: [{ par: [L, R], nom: "(d)" }]
+      angles:
+        - { en: A, entre: [B, L], mesure: 62 }
+        - { en: A, entre: [C, R], mesure: 48 }
+        - { en: A, entre: [B, C], mesure: "?" }
+      alt: "Triangle ABC avec BC horizontale en bas et A au-dessus. La droite (d) passe par A, parallèle à (BC). À gauche de A, l'angle entre [AB] et (d) mesure 62° ; à droite de A, l'angle entre [AC] et (d) mesure 48° ; l'angle en A du triangle, entre [AB] et [AC], est noté ?."
+      legende: "Les trois angles en A forment un angle plat."
     solution: "Avec l'angle plat, $\\widehat{A} + 62° + 48° = 180°$, donc $\\widehat{A} = 180° - 110° = 70°$."
 contreExemples:
   - enonce: "Un triangle a pour angles 90°, 60° et 40°."
@@ -84,4 +96,4 @@ meta:
     remarques:
       - "Item « Connaitre la somme des angles d'un triangle et savoir la démontrer » couvert : démonstration par la parallèle dans comprendre et questions ; exemples recalculés (70°, 70°, 55°, 70°), corrects."
       - "Mineur : la démonstration n'apparaît pas dans methode (méthode centrée sur le calcul), acceptable car elle est dans comprendre et dans la dernière question."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

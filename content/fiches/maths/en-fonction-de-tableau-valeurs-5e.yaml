@@ -43,6 +43,13 @@ exemples:
     solution: "Côté (cm) : 1 ; 2 ; 3 ; 4. Aire (cm²) : 1 ; 4 ; 9 ; 16."
     commentaire: "Chaque aire se calcule par côté × côté : $1 \\times 1 = 1$, $2 \\times 2 = 4$, $3 \\times 3 = 9$, $4 \\times 4 = 16$."
   - enonce: "Températures relevées dans une serre : à 8 h : 12 °C ; 10 h : 15 °C ; 12 h : 19 °C ; 14 h : 21 °C ; 16 h : 18 °C. Quelle est la température à 12 h ? À quelle heure est-elle maximale ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Heure (h)", valeurs: [8, 10, 12, 14, 16] }
+        - { entete: "Température (°C)", valeurs: [12, 15, 19, 21, 18] }
+      alt: "Tableau à deux lignes : heure 8, 10, 12, 14, 16 ; température en degrés Celsius 12, 15, 19, 21, 18."
+      legende: "Températures relevées dans la serre."
     solution: "À 12 h : 19 °C. La température est maximale à 14 h (21 °C)."
     commentaire: "La température dépend de l'heure : on parle de la température en fonction de l'heure."
   - enonce: "Dans le même tableau, entre quelles heures la température diminue-t-elle ? De combien ?"
@@ -90,4 +97,4 @@ meta:
       - "Les trois rattachements (en fonction de, produire un tableau, lire et interpréter un tableau) sont couverts dans le cœur de la fiche."
       - "Exemples et questions recalculés (aires 1, 4, 9, 16 ; écarts 3, 5, 7 ; 21 − 18 = 3 ; périmètres 4, 8, 12, 20) : exacts."
       - "Mineur : « toujours » dans comprendre et expliquer, sans conséquence factuelle."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

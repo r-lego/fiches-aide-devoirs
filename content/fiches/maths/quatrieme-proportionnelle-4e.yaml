@@ -36,6 +36,13 @@ methode:
   redaction: "On écrit un tableau, on indique l'opération (par exemple « × 1,7 »), puis le calcul $6 \\times 13{,}6 \\div 8 = 10{,}2$ et la phrase de conclusion."
 exemples:
   - enonce: "Huit briques identiques pèsent 13,6 kg. Combien pèsent six de ces briques ?"
+    figure:
+      type: tableau
+      proportionnel: true
+      lignes:
+        - { entete: "Nombre de briques", valeurs: [8, 6] }
+        - { entete: "Masse (kg)", valeurs: ["13,6", "?"] }
+      alt: "Tableau de proportionnalité : 8 briques pèsent 13,6 kg ; 6 briques pèsent une masse inconnue (notée ?)."
     solution: "Par l'unité : une brique pèse $13{,}6 \\div 8 = 1{,}7$ kg, six briques pèsent $6 \\times 1{,}7 = 10{,}2$ kg. Par un calcul direct : $6 \\times 13{,}6 \\div 8 = 10{,}2$ kg."
     commentaire: "Toute procédure juste est acceptée."
   - enonce: "Calculer 35 % de 240 euros."
@@ -78,4 +85,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -40,11 +40,28 @@ exemples:
   - enonce: "Quel patron faut-il pour un pavé droit ?"
     solution: "Six rectangles, deux à deux identiques (devant/derrière, dessus/dessous, côtés), disposés de façon à se replier sans se chevaucher."
   - enonce: "Un cylindre a pour rayon 3 cm et pour hauteur 8 cm. Quelles sont les dimensions de son patron ?"
+    figure:
+      type: solide
+      forme: cylindre
+      rayon: 3
+      hauteur: 8
+      alt: "Cylindre de rayon 3 cm et de hauteur 8 cm, en perspective cavalière."
     solution: "Deux disques de rayon 3 cm, et un rectangle de hauteur 8 cm et de longueur $2\\pi \\times 3 = 6\\pi \\approx 18{,}85$ cm."
     commentaire: "La longueur du rectangle est le périmètre d'un disque de base."
   - enonce: "On coupe un cube d'arête 4 cm par un plan parallèle à une face. Quelle est la section ?"
     solution: "Un carré de côté 4 cm, égal aux faces du cube."
   - enonce: "Une boule de rayon 5 cm est coupée par un plan situé à 3 cm de son centre. Quelle est la section ? Calculer son rayon."
+    figure:
+      type: geometrie
+      points: { H: [0, 0], M: [4, 0], O: [0, 3] }
+      polygones: [{ sommets: [O, H, M] }]
+      anglesDroits: [{ en: H, entre: [O, M] }]
+      longueurs:
+        - { de: O, a: M, texte: "5 cm" }
+        - { de: O, a: H, texte: "3 cm", cote: droite }
+        - { de: H, a: M, texte: "?" }
+      alt: "Triangle OHM rectangle en H : O est le centre de la boule, H le centre de la section, M un point de son bord. OM = 5 cm, OH = 3 cm ; HM, le rayon de la section, est inconnu."
+      legende: "Triangle rectangle OHM."
     solution: "La section est un disque. Avec le centre O de la boule, le centre H du disque et un point M de son bord : OHM est rectangle en H avec $OM = 5$ et $OH = 3$. $HM^2 = 5^2 - 3^2 = 16$, donc $HM = 4$ cm."
     commentaire: "Si le plan passait par le centre, le rayon serait 5 cm : c'est un grand cercle."
 contreExemples:
@@ -87,4 +104,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

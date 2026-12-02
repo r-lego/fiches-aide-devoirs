@@ -33,6 +33,13 @@ methode:
   redaction: "Sur la copie, on précise la valeur d'une graduation : « Entre 2 et 3 il y a 10 intervalles, donc une graduation vaut 0,1 ; le point A est à 7 graduations après 2, donc son abscisse est 2,7. »"
 exemples:
   - enonce: "Sur une demi-droite graduée où l'unité est partagée en 10, le point A est situé 4 graduations après le nombre 3. Quelle est son abscisse ?"
+    figure:
+      type: droite-graduee
+      debut: 3
+      fin: 4
+      subdivisions: 10
+      points: [{ nom: A, valeur: 3.4, etiquette: "?" }]
+      alt: "Demi-droite graduée de 3 à 4, l'unité partagée en 10 parts égales. Le point A est situé 4 graduations après 3 ; son abscisse est marquée « ? »."
     solution: "Une graduation vaut 0,1. Le point A est à 4 dixièmes après 3 : son abscisse est 3,4."
   - enonce: "Placer le point B d'abscisse 1,8 sur une demi-droite graduée de 0 à 3, avec 10 intervalles par unité."
     solution: "On place 1, puis on compte 8 graduations (8 dixièmes) vers la droite : B est situé entre 1,7 et 1,9, soit 2 graduations avant 2."
@@ -79,4 +86,4 @@ meta:
     remarques:
       - "Exemples et questions recalculés : justes."
       - "Mineur : un seul contre-exemple (suffisant au regard du guide)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -33,6 +33,14 @@ comprendre: |
 methode: null
 exemples:
   - enonce: "Sur un schéma, le triangle ABC a un petit carré dans l'angle en A, et les côtés [AB] et [AC] portent chacun un trait identique. Quelle est la nature de ABC ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [4, 0], C: [0, 4] }
+      polygones: [{ sommets: [A, B, C] }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      segmentsEgaux: [{ marque: 1, segments: [[A, B], [A, C]] }]
+      alt: "Triangle ABC avec un petit carré dans l'angle en A (angle droit) et un même trait codé sur les côtés [AB] et [AC] (longueurs égales)."
+      legende: "Schéma codé : angle droit et côtés égaux."
     solution: "Le petit carré indique un angle droit en A : ABC est rectangle en A. Les traits identiques indiquent $AB = AC$ : il est aussi isocèle en A. C'est donc un triangle rectangle isocèle."
     commentaire: "Un même triangle peut avoir plusieurs natures à la fois ; on les cite toutes quand le codage les montre."
   - enonce: "Un triangle a deux angles de 50° et 65°. Quel est le troisième angle ?"
@@ -83,4 +91,4 @@ meta:
     remarques:
       - "Les trois automatismes « Triangles » (schéma codé, 3e angle, médiatrice et cercle circonscrit) sont couverts ; calculs recalculés, corrects."
       - "Mineur : prerequis maths/triangles-particuliers-6e est signalé par content:check comme fiche inexistante (avertissement, fiche pas encore écrite)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

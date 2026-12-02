@@ -35,6 +35,13 @@ exemples:
   - enonce: "Comparer $\\frac{3}{4}$ et $\\frac{5}{8}$ ; puis $\\frac{2}{3}$ et $\\frac{2}{5}$."
     solution: "$\\frac{3}{4} = \\frac{6}{8} > \\frac{5}{8}$, donc $\\frac{3}{4} > \\frac{5}{8}$. À même numérateur, des tiers sont plus grands que des cinquièmes : $\\frac{2}{3} > \\frac{2}{5}$."
   - enonce: "Encadrer $\\frac{7}{4}$ par deux nombres entiers consécutifs."
+    figure:
+      type: droite-graduee
+      debut: 0
+      fin: 2
+      subdivisions: 4
+      points: [{ nom: A, num: 7, den: 4 }]
+      alt: "Droite graduée de 0 à 2, chaque unité partagée en quatre parts égales. Le point A, d'abscisse 7/4, est entre 1 et 2."
     solution: "$1 = \\frac{4}{4}$ et $2 = \\frac{8}{4}$ ; comme $4 < 7 < 8$, on a $1 < \\frac{7}{4} < 2$."
   - enonce: "Ranger dans l'ordre croissant : $\\frac{7}{4}$ ; $1 + \\frac{1}{2}$ ; $\\frac{5}{8}$ ; 2."
     solution: "En huitièmes : $\\frac{14}{8}$ ; $\\frac{12}{8}$ ; $\\frac{5}{8}$ ; $\\frac{16}{8}$. L'ordre croissant est $\\frac{5}{8} < 1 + \\frac{1}{2} < \\frac{7}{4} < 2$."
@@ -81,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalculés : corrects. Vérification dans le texte officiel (6e, « Comparer des fractions ») : aucune restriction sur les dénominateurs. Le rédacteur avait déclaré hors programme la comparaison de dénominateurs quelconques, par inférence. Corrigé : attendus précisés (le programme ne fixe pas de restriction) et horsProgramme remplacé par « ne pas exiger le plus petit dénominateur commun »."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

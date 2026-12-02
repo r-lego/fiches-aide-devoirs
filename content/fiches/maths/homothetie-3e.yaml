@@ -38,11 +38,25 @@ exemples:
   - enonce: "Construire l'image du point $A$ par l'homothétie de centre $O$ et de rapport 3, avec $OA = 2$ cm."
     solution: "$A'$ est sur la demi-droite $[OA)$ avec $OA' = 3 \\times 2 = 6$ cm."
   - enonce: "Dans le repère d'origine $O$, $A$ a pour coordonnées $(2\\,;\\,1)$. Donner les coordonnées de l'image de $A$ par l'homothétie de centre $O$ et de rapport 2, puis de rapport $-0{,}5$."
+    figure:
+      type: repere
+      fenetre: { x: [-2, 5], y: [-2, 3] }
+      points: [{ nom: A, x: 2, y: 1, coordonnees: true }]
+      alt: "Repère orthonormé d'origine O avec le point A de coordonnées (2 ; 1), à droite de l'axe vertical et au-dessus de l'axe horizontal."
+      legende: "Le point A dans le repère d'origine O."
     solution: "Rapport 2 : $(4\\,;\\,2)$. Rapport $-0{,}5$ : $(-1\\,;\\,-0{,}5)$, de l'autre côté de $O$."
     commentaire: "Quand le centre est l'origine, on multiplie chaque coordonnée par $k$."
   - enonce: "Un rectangle $ABCD$ de dimensions 4 cm sur 3 cm est réduit par une homothétie de rapport 0,5. Quelles sont ses dimensions, son aire ?"
     solution: "Dimensions : $4 \\times 0{,}5 = 2$ cm et $3 \\times 0{,}5 = 1{,}5$ cm. Aire : $2 \\times 1{,}5 = 3$ cm², soit $12 \\times 0{,}25 = 3$ cm² : l'aire a été multipliée par $0{,}5^2 = 0{,}25$."
   - enonce: "Une homothétie envoie $A$ sur $A'$ avec $OA = 4$ cm, $OA' = 10$ cm, $A$ et $A'$ du même côté de $O$. Quel est le rapport ? Un volume de 20 cm³ devient quoi ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [4, 0], "A'": [10, 0] }
+      segments: [{ de: O, a: "A'" }]
+      longueurs:
+        - { de: O, a: A, texte: "4 cm", cote: droite }
+        - { de: O, a: "A'", texte: "10 cm", cote: gauche }
+      alt: "Trois points alignés dans cet ordre : O, A puis A'. OA = 4 cm et OA' = 10 cm, A et A' du même côté de O."
     solution: "$k = \\frac{OA'}{OA} = \\frac{10}{4} = 2{,}5$ (positif : même côté). Volume : $20 \\times 2{,}5^3 = 20 \\times 15{,}625 = 312{,}5$ cm³."
 contreExemples:
   - enonce: "« Dans une homothétie de rapport 3, l'aire est multipliée par 3. »"
@@ -82,4 +96,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalculés (coordonnées, aires, 312,5 cm³) et rapport négatif conforme aux attendus (k non nul) : justes."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

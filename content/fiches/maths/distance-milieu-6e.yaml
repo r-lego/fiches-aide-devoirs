@@ -42,6 +42,16 @@ exemples:
   - enonce: "M est le milieu de [AB] et AB = 9 cm. Calculer AM."
     solution: "M est le milieu, donc AM = MB et AM + MB = 9 cm. Donc AM = 9 ÷ 2 = 4,5 cm."
   - enonce: "Sur la droite graduée, A est à 3 cm de l'origine O et B à 11 cm de O (du même côté). Où est le milieu M de [AB] ?"
+    figure:
+      type: droite-graduee
+      debut: 0
+      fin: 12
+      subdivisions: 1
+      points:
+        - { nom: A, valeur: 3 }
+        - { nom: B, valeur: 11 }
+        - { nom: M, valeur: 7, etiquette: "?" }
+      alt: "Demi-droite graduée de 0 à 12, de centimètre en centimètre. A est à 3 cm de l'origine, B à 11 cm ; M, le milieu de [AB], est marqué « ? »."
     solution: "AB = 11 − 3 = 8 cm, donc AM = 4 cm. M est à 3 + 4 = 7 cm de O."
     commentaire: "On vérifie : 7 − 3 = 4 et 11 − 7 = 4 : M est bien à la même distance de A et de B."
 contreExemples:
@@ -85,4 +95,4 @@ meta:
     remarques:
       - "Rattachement distances couvert (définition de la distance, du milieu) avec exemples, questions et erreurs plausibles. Calculs recalculés : exacts."
       - "Contre-exemples réellement faux (équidistant hors segment ; AM = 3, MB = 5)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -27,6 +27,18 @@ comprendre: |
   puis on résout l'égalité. **Calculer un angle** : on connaît deux longueurs ; on écrit le rapport, puis on utilise la touche $\cos^{-1}$, $\sin^{-1}$ ou $\tan^{-1}$ de la calculatrice
   (réglée en degrés). Les valeurs données par la calculatrice sont approchées, on arrondit en fin de calcul.
   Ces rapports n'ont de sens que dans un triangle rectangle.
+figures:
+  - type: geometrie
+    points: { A: [0, 0], B: [6, 0], C: [0, 8] }
+    polygones: [{ sommets: [A, B, C] }]
+    anglesDroits: [{ en: A, entre: [B, C] }]
+    angles: [{ en: B, entre: [A, C], mesure: "?" }]
+    longueurs:
+      - { de: A, a: B, texte: "adjacent" }
+      - { de: A, a: C, texte: "opposé" }
+      - { de: B, a: C, texte: "hypoténuse" }
+    alt: "Triangle ABC rectangle en A. Par rapport à l'angle en B : le côté AB, qui touche B, est le côté adjacent ; le côté AC, en face de B, est le côté opposé ; le côté BC, en face de l'angle droit, est l'hypoténuse."
+    legende: "Les trois côtés vus depuis l'angle B."
 methode:
   etapes:
     - "Vérifier que le triangle est rectangle, repérer l'angle étudié et nommer hypoténuse, côté adjacent et côté opposé par rapport à lui."
@@ -39,6 +51,18 @@ exemples:
   - enonce: "Le triangle $ABC$ est rectangle en $A$ avec $AB = 6$ cm et $BC = 10$ cm. Calculer la mesure de $\\widehat{B}$ au degré près."
     solution: "$AB$ est adjacent à $\\widehat{B}$, $BC$ est l'hypoténuse : $\\cos \\widehat{B} = \\frac{6}{10} = 0{,}6$. Donc $\\widehat{B} = \\cos^{-1}(0{,}6) \\approx 53°$."
   - enonce: "Le triangle $ABC$ est rectangle en $A$, $\\widehat{B} = 35°$ et $BC = 12$ cm. Calculer $AC$ puis $AB$ au centième près."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [9.8298, 0], C: [0, 6.8829] }
+      polygones: [{ sommets: [A, B, C] }]
+      anglesDroits: [{ en: A, entre: [B, C] }]
+      angles: [{ en: B, entre: [A, C], mesure: 35 }]
+      longueurs:
+        - { de: B, a: C, texte: "12 cm" }
+        - { de: A, a: B, texte: "?" }
+        - { de: A, a: C, texte: "?" }
+      alt: "Triangle ABC rectangle en A. L'angle en B mesure 35° et BC = 12 cm (hypoténuse) ; AB et AC sont inconnues."
+      legende: "Angle de 35° en B, hypoténuse de 12 cm."
     solution: "$\\sin \\widehat{B} = \\frac{AC}{BC}$ donc $AC = 12 \\times \\sin 35° \\approx 6{,}88$ cm. $\\cos \\widehat{B} = \\frac{AB}{BC}$ donc $AB = 12 \\times \\cos 35° \\approx 9{,}83$ cm."
     commentaire: "Contrôle avec Pythagore : $6{,}88^2 + 9{,}83^2 \\approx 144 = 12^2$."
   - enonce: "Le triangle $ABC$ est rectangle en $A$, $AB = 7$ cm et $\\widehat{B} = 40°$. Calculer $AC$ au centième près."
@@ -85,4 +109,4 @@ meta:
     verdict: ok
     remarques:
       - "Tous les calculs trigonométriques recalculés (53°, 6,88 ; 9,83 ; 5,87 ; 22,6°) : justes."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

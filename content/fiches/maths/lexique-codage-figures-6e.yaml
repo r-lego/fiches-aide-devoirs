@@ -41,6 +41,15 @@ exemples:
   - enonce: "Un quadrilatère a quatre angles droits codés et quatre côtés portant chacun un trait identique. Quelle est sa nature ?"
     solution: "C'est un carré : quatre angles droits et quatre côtés de même longueur."
   - enonce: "Un quadrilatère a quatre angles droits ; les côtés opposés portent des traits identiques (un trait sur la longueur, deux sur la largeur). Quelle est sa nature ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [6, 4], D: [0, 4] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      anglesDroits: [{ en: A, entre: [B, D] }, { en: B, entre: [A, C] }, { en: C, entre: [B, D] }, { en: D, entre: [A, C] }]
+      segmentsEgaux:
+        - { marque: 1, segments: [[A, B], [D, C]] }
+        - { marque: 2, segments: [[B, C], [A, D]] }
+      alt: "Quadrilatère ABCD avec quatre angles droits codés. Les côtés AB et DC portent un trait chacun ; les côtés BC et AD portent deux traits chacun."
     solution: "C'est un rectangle (et pas un carré : les côtés voisins n'ont pas la même longueur)."
   - enonce: "Combien d'axes de symétrie ont un carré, un rectangle non carré et un triangle équilatéral ?"
     solution: "Carré : 4 axes (les 2 diagonales et les 2 droites qui passent par les milieux de côtés opposés). Rectangle : 2 axes (les droites qui passent par les milieux des côtés opposés). Triangle équilatéral : 3 axes."
@@ -87,4 +96,4 @@ meta:
       - "Rattachement automatismes-configurations-planes (codage, reconnaître carré/rectangle/triangle, axes de symétrie, coder) couvert dans les attendus, comprendre, exemples, questions."
       - "Nombres d'axes (rectangle 2, carré 4, équilatéral 3, isocèle 1, quelconque 0) et contre-exemples exacts ; terminologie correcte."
       - "Mineur : l'analogie du code de la route est peu développée."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

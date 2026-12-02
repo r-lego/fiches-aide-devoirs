@@ -41,6 +41,13 @@ exemples:
   - enonce: "Un cercle de centre O a pour rayon 3 cm. A est tel que OA = 3 cm, B tel que OB = 2,5 cm et C tel que OC = 4 cm. Où sont-ils par rapport au cercle ?"
     solution: "A est sur le cercle (OA = 3). B est dans le disque, à l'intérieur du cercle (OB < 3). C est à l'extérieur (OC > 3)."
   - enonce: "[AB] est un diamètre d'un cercle de centre O, et AB = 10 cm. Que valent OA et OB ? Cite une corde qui n'est pas un diamètre."
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [-5, 0], B: [5, 0], M: [3, 4] }
+      cercles: [{ centre: O, rayon: 5, contient: [A, B, M] }]
+      segments: [{ de: A, a: B, style: accent }, { de: A, a: M }]
+      longueurs: [{ de: A, a: B, texte: "10 cm", cote: gauche }]
+      alt: "Cercle de centre O. [AB], de 10 cm, est un diamètre : il passe par O. M est un autre point du cercle et [AM] est une corde qui ne passe pas par O."
     solution: "O est le milieu de [AB] : OA = OB = 5 cm. Si M est un point du cercle distinct de A et B, [AM] est une corde qui ne passe pas par le centre : ce n'est pas un diamètre."
   - enonce: "Je cherche un point situé à 4 cm de A et à 3 cm de B, avec AB = 5 cm. Comment le trouver ?"
     solution: "Il est sur le cercle de centre A et de rayon 4 cm, et sur le cercle de centre B et de rayon 3 cm : on trace les deux cercles et on prend leur point d'intersection (il y en a deux)."
@@ -90,4 +97,4 @@ meta:
     remarques:
       - "Rattachement cercles-disques couvert (définitions, ensembles de points, distances à un point). Calculs recalculés : exacts (triangle 3-4-5 : deux points d'intersection)."
       - "Mineur : comprendre dit « périmètre pour le cercle, aire pour le disque » ; le programme parle de périmètre du disque (abus toléré) : nuance à ne pas opposer à l'élève."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

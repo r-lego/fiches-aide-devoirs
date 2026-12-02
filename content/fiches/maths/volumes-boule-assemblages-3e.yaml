@@ -36,6 +36,11 @@ methode:
   redaction: "Sur la copie : $V_{\\text{boule}} = \\frac{4}{3} \\times \\pi \\times 3^3 = 36\\pi\\ \\text{cm}^3 \\approx 113{,}1\\ \\text{cm}^3$."
 exemples:
   - enonce: "Calculer le volume d'une boule de rayon 3 cm (valeur exacte, puis arrondie au dixième)."
+    figure:
+      type: solide
+      forme: boule
+      rayon: 3
+      alt: "Boule de rayon 3 cm."
     solution: "$V = \\frac{4}{3} \\times \\pi \\times 3^3 = \\frac{4}{3} \\times 27 \\times \\pi = 36\\pi$ cm³ $\\approx 113{,}1$ cm³."
     commentaire: null
   - enonce: "Calculer le volume d'un ballon de diamètre 10 cm. Donner le résultat en litres, arrondi au centième."
@@ -83,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs, contre-exemples et rattachements vérifiés (relecture rapide) : RAS."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

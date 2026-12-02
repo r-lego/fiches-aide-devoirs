@@ -39,6 +39,13 @@ methode:
   redaction: "Sur la copie : « À l'étape $n$, il y a $3 \\times n + 1$ allumettes. Pour $n = 20$ : $3 \\times 20 + 1 = 61$. »"
 exemples:
   - enonce: "On aligne des carrés avec des allumettes : 1 carré demande 4 allumettes, 2 carrés en demandent 7, 3 carrés en demandent 10. Combien en faut-il pour 4 carrés, puis pour $n$ carrés ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Carrés", valeurs: [1, 2, 3, 4] }
+        - { entete: "Allumettes", valeurs: [4, 7, 10, "?"] }
+      alt: "Tableau : 1 carré demande 4 allumettes, 2 carrés 7, 3 carrés 10, et 4 carrés un nombre d'allumettes à trouver."
+      legende: "Allumettes nécessaires selon le nombre de carrés."
     solution: "À chaque étape, on ajoute 3 allumettes : pour 4 carrés, $10 + 3 = 13$. Pour $n$ carrés : $3 \\times n + 1$."
     commentaire: "Test : $n = 1$ donne 4, $n = 2$ donne 7, $n = 3$ donne 10."
   - enonce: "Écrire avec la lettre $n$ : le double de $n$, le triple de $n$, le carré de $n$, le successeur de $n$, le prédécesseur de $n$."
@@ -93,4 +100,4 @@ meta:
       - "Rattachement calcul-litteral-automatismes : les quatre automatismes sont couverts dans le cœur. La ligne « Nombre quotient » l'est par programme.attendus, le dernier paragraphe de comprendre, l'exemple 4 (3 × … = 7, trou 7/3) et expliquer. Rattachement formules couvert (double, triple, carré, successeur, prédécesseur, périmètre, aire)."
       - "horsProgramme : « démontrer qu'une formule est vraie pour tous les nombres » est renvoyé aux fiches suivantes ; l'item 5e demontrer-calcul-litteral n'est pas rattaché ici, donc cohérent."
       - "Mineur : prérequis maths/operations-sens-6e inexistant (avertissement toléré)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

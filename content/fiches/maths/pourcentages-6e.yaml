@@ -35,6 +35,12 @@ exemples:
   - enonce: "Écrire 25 %, 50 % et 10 % en fractions, puis en nombres décimaux."
     solution: "$25\\ \\% = \\frac{25}{100} = 0{,}25$ (un quart) ; $50\\ \\% = \\frac{50}{100} = 0{,}5$ (une moitié) ; $10\\ \\% = \\frac{10}{100} = 0{,}1$ (un dixième)."
   - enonce: "Dans une classe de 20 élèves, 12 sont demi-pensionnaires. Quel pourcentage cela représente-t-il ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Élèves", valeurs: [20, 12] }
+        - { entete: "Pourcentage", valeurs: [100, "?"] }
+      alt: "Tableau : la classe entière, 20 élèves, correspond à 100 % ; les 12 demi-pensionnaires correspondent à « ? » %."
     solution: "$\\frac{12}{20} = \\frac{60}{100}$, soit 60 % des élèves."
     commentaire: "On passe de 20 à 100 en multipliant par 5 ; on fait de même au numérateur."
   - enonce: "Calculer 25 % de 60 et 10 % de 350."
@@ -82,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs recalculés (60 %, 15, 35, 24 €, 13,50 €, etc.) : corrects. La remise est traitée par soustraction, sans coefficient multiplicateur (signalé hors programme). Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

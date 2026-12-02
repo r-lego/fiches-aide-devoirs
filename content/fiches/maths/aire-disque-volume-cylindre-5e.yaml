@@ -36,11 +36,27 @@ methode:
   redaction: "« Le rayon du disque est $5$ cm. $\\mathcal{A} = \\pi \\times 5 \\times 5 = 25\\pi \\approx 78{,}54$ cm² (arrondi au centième). »"
 exemples:
   - enonce: "Calculer l'aire d'un disque de rayon 3 cm : valeur exacte, puis valeur approchée au centième."
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [3, 0] }
+      cercles: [{ centre: O, rayon: 3, contient: [A] }]
+      segments: [{ de: O, a: A }]
+      longueurs: [{ de: O, a: A, texte: "3 cm" }]
+      alt: "Disque de centre O et de rayon 3 cm : le segment [OA] joint le centre O à un point A du cercle et mesure 3 cm."
+      legende: "Disque de rayon 3 cm."
     solution: "$\\mathcal{A} = \\pi \\times 3 \\times 3 = 9\\pi$ cm², soit environ 28,27 cm²."
   - enonce: "Calculer l'aire d'un disque de diamètre 10 cm (valeur approchée au centième)."
     solution: "Le rayon est $10 \\div 2 = 5$ cm. $\\mathcal{A} = \\pi \\times 5 \\times 5 = 25\\pi \\approx 78{,}54$ cm²."
     commentaire: "On commence toujours par le rayon."
   - enonce: "Calculer le volume d'un cylindre de révolution de rayon 2 cm et de hauteur 5 cm (valeur exacte, puis approchée au centième)."
+    figure:
+      type: solide
+      forme: cylindre
+      rayon: 2
+      hauteur: 5
+      unite: cm
+      alt: "Cylindre de révolution de rayon 2 cm et de hauteur 5 cm."
+      legende: "Cylindre de rayon 2 cm et de hauteur 5 cm."
     solution: "$V = \\pi \\times 2 \\times 2 \\times 5 = 20\\pi$ cm³, soit environ 62,83 cm³."
   - enonce: "Une canette cylindrique a un rayon de 3 cm et une hauteur de 12 cm. Quelle est sa capacité en centilitres, arrondie à l'unité ?"
     solution: "$V = \\pi \\times 3 \\times 3 \\times 12 = 108\\pi \\approx 339{,}29$ cm³. Or 1 cm³ = 1 mL, donc la capacité est environ 339 mL, soit environ 34 cL."
@@ -87,4 +103,4 @@ meta:
       - "Calculs recalculés et justes (9π ≈ 28,27 ; 25π ≈ 78,54 ; 20π ≈ 62,83 ; 108π ≈ 339,29 cm³ ≈ 34 cL ; 10π ≈ 31,42 ; 12π ≈ 37,70)."
       - "L'item ne mentionne pas explicitement la valeur exacte avec π ; la fiche la présente comme attendue à côté de la valeur approchée, ce qui reste raisonnable au niveau."
       - "Le dernier exemple (conversion en cL) mobilise l'item unités volume et capacité, signalé par le commentaire."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

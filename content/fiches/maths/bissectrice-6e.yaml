@@ -36,6 +36,17 @@ methode:
   redaction: "« $[Oz)$ est la bissectrice de l'angle $\\widehat{xOy}$ donc $\\widehat{xOz} = \\widehat{zOy} = 70° \\div 2 = 35°$. »"
 exemples:
   - enonce: "L'angle $\\widehat{xOy}$ mesure 70°. Quelle est la mesure des angles formés par sa bissectrice ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], x: [4, 0], z: [3.2766, 2.2943], y: [1.3681, 3.7588] }
+      demiDroites:
+        - { origine: O, par: x }
+        - { origine: O, par: y }
+        - { origine: O, par: z, style: accent }
+      anglesEgaux:
+        - marque: 1
+          angles: [{ en: O, entre: [x, z] }, { en: O, entre: [z, y] }]
+      alt: "Angle xOy (de 70° d'après l'énoncé). Sa bissectrice [Oz), en trait épais, le partage en deux angles codés de même mesure, xOz et zOy."
     solution: "Chacun mesure 70° ÷ 2 = 35°."
   - enonce: "$[Oz)$ est la bissectrice de l'angle $\\widehat{xOy}$ et $\\widehat{xOz} = 28°$. Quelle est la mesure de $\\widehat{xOy}$ ?"
     solution: "$\\widehat{xOy} = 2 \\times 28° = 56°$."
@@ -80,4 +91,4 @@ meta:
     remarques:
       - "Définition, constructions (rapporteur, compas), exemples recalculés (70/2=35, 2x28=56, 110/2=55). Contre-exemples réellement faux. Aucune correction."
       - "expliquer, 3e piste (ouverture d'un compas ou d'une porte) peu développée (mineur)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

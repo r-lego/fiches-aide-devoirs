@@ -50,6 +50,16 @@ exemples:
     solution: "Un losange est un parallélogramme ; avec un angle droit, c'est un rectangle. Étant aussi un losange, c'est un carré."
 contreExemples:
   - enonce: "« Un quadrilatère dont les diagonales sont perpendiculaires est un losange. »"
+    figure:
+      type: geometrie
+      points: { A: [-3, 0], B: [0, -2], C: [5, 0], D: [0, 2], O: [0, 0] }
+      nomsCaches: [O]
+      polygones: [{ sommets: [A, B, C, D] }]
+      segments: [{ de: A, a: C, style: pointille }, { de: B, a: D, style: pointille }]
+      anglesDroits: [{ en: O, entre: [A, D] }]
+      segmentsEgaux: [{ marque: 1, segments: [[A, B], [A, D]] }, { marque: 2, segments: [[C, B], [C, D]] }]
+      alt: "Quadrilatère ABCD en forme de cerf-volant : ses diagonales [AC] et [BD], en pointillés, sont perpendiculaires (angle droit codé), mais elles n'ont pas le même milieu. Les côtés [AB] et [AD] sont codés égaux (un trait), [CB] et [CD] aussi (deux traits) ; les quatre côtés ne sont pas égaux."
+      legende: "Diagonales perpendiculaires, mais pas un losange."
     pourquoiFaux: "Il faut aussi que ce soit un parallélogramme (diagonales de même milieu). Un cerf-volant a des diagonales perpendiculaires mais pas quatre côtés égaux."
   - enonce: "« Un quadrilatère dont les diagonales ont la même longueur est un rectangle. »"
     pourquoiFaux: "Il faut aussi que ce soit un parallélogramme : un trapèze isocèle a des diagonales de même longueur sans être un rectangle."
@@ -89,4 +99,4 @@ meta:
     remarques:
       - "Les deux rattachements sont couverts (définitions et propriétés caractéristiques) ; contre-exemples (cerf-volant, trapèze isocèle) réellement faux ; horsProgramme cohérent."
       - "Mineur : la 2e piste expliquer (plier un carré selon une diagonale) reste vague sur le lien avec les diagonales perpendiculaires et de même longueur ; la formule « si, et seulement si » est à expliquer à l'adulte oralement."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

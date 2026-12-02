@@ -37,6 +37,14 @@ methode:
   redaction: "Sur la copie : « Fréquence des élèves en bus : $\\frac{8}{20} = 0{,}4 = 40\\,\\%$. »"
 exemples:
   - enonce: "Dans une classe de 20 élèves, 8 viennent en bus, 4 à vélo, 5 à pied et 3 en voiture. Calculer la fréquence des élèves en bus, sous les trois formes."
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{ nom: Bus, valeur: 8 }, { nom: Vélo, valeur: 4 }, { nom: À pied, valeur: 5 }, { nom: Voiture, valeur: 3 }]
+      axeVertical: { titre: "Nombre d'élèves", pas: 2, max: 8 }
+      axeHorizontal: { titre: "Mode de transport" }
+      alt: "Diagramme en barres des modes de transport de 20 élèves : bus 8, vélo 4, à pied 5, voiture 3."
+      legende: "Effectifs des 20 élèves selon le mode de transport."
     solution: "$\\frac{8}{20} = \\frac{2}{5} = 0{,}4 = 40\\,\\%$"
     commentaire: "Ici on a l'effectif de chaque mode, et l'effectif total 8 + 4 + 5 + 3 = 20."
   - enonce: "Avec les mêmes données, calculer les fréquences de « vélo », « à pied » et « voiture » en pourcentage, puis vérifier le total."
@@ -90,4 +98,4 @@ meta:
       - "Item unique couvert dans le coeur (attendus, methode, exemples, questions). Calculs recalcules : 8/20=2/5=0,4=40 % ; 4/20, 5/20, 3/20 (somme 100 %) ; 3/8=0,375 ; 0,25x32=8 ; 5/25=0,2 ; 0,6x50=30 : justes."
       - "Contre-exemples reellement faux et expliques ; horsProgramme coherent avec l'item."
       - "Mineur : prerequis maths/statistiques-recueillir-representer-5e valide, mais voirAussi pointe vers maths/pourcentages-proportions-5e a verifier a l'ecriture."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

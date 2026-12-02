@@ -35,8 +35,24 @@ methode:
   redaction: "On écrit : « Les points sont alignés avec l'origine, donc le prix est proportionnel à la masse. Le coefficient est $\\frac{6}{3} = 2$ (euros par kilo). »"
 exemples:
   - enonce: "Un graphique montre le prix en fonction de la masse de pommes : les points (0 ; 0), (1 ; 2), (3 ; 6), (5 ; 10) sont alignés. Le prix est-il proportionnel à la masse ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 6], y: [0, 12] }
+      orthonorme: false
+      axes: { x: { nom: "masse (kg)", graduation: 1 }, y: { nom: "prix (€)", graduation: 2 } }
+      lignes: [{ nom: "(d)", points: [[0, 0], [6, 12]] }]
+      points: [{ nom: O, x: 0, y: 0, sur: "(d)", coordonnees: true }, { nom: A, x: 1, y: 2, sur: "(d)", coordonnees: true }, { nom: B, x: 3, y: 6, sur: "(d)", coordonnees: true }, { nom: C, x: 5, y: 10, sur: "(d)", coordonnees: true }]
+      alt: "Repère : masse en kilogrammes en abscisse, prix en euros en ordonnée. Les points (0 ; 0), (1 ; 2), (3 ; 6) et (5 ; 10) sont alignés sur une droite (d) qui passe par l'origine."
     solution: "Les points sont alignés et la droite passe par l'origine (0 ; 0). Le prix est proportionnel à la masse. Le coefficient est 2 : $\\frac{6}{3} = \\frac{10}{5} = 2$ euros par kilo."
   - enonce: "Une salle de sport demande 5 € d'inscription puis 2 € par séance. On trace le coût total en fonction du nombre de séances : (0 ; 5), (1 ; 7), (2 ; 9), (3 ; 11). Y a-t-il proportionnalité ?"
+    figure:
+      type: repere
+      fenetre: { x: [0, 4], y: [0, 12] }
+      orthonorme: false
+      axes: { x: { nom: "séances", graduation: 1 }, y: { nom: "coût (€)", graduation: 2 } }
+      lignes: [{ nom: "(d)", points: [[0, 5], [3.5, 12]] }]
+      points: [{ nom: A, x: 0, y: 5, sur: "(d)", coordonnees: true }, { nom: B, x: 1, y: 7, sur: "(d)", coordonnees: true }, { nom: C, x: 2, y: 9, sur: "(d)", coordonnees: true }, { nom: D, x: 3, y: 11, sur: "(d)", coordonnees: true }]
+      alt: "Repère : nombre de séances en abscisse, coût total en euros en ordonnée. Les points (0 ; 5), (1 ; 7), (2 ; 9) et (3 ; 11) sont alignés sur une droite (d) qui ne passe pas par l'origine : elle coupe l'axe vertical en 5."
     solution: "Les points sont alignés, mais la droite ne passe pas par l'origine : 0 séance coûte 5 €. Le coût n'est pas proportionnel au nombre de séances."
     commentaire: "Les rapports ne sont pas égaux : $\\frac{7}{1} = 7$ mais $\\frac{9}{2} = 4{,}5$."
   - enonce: "La température d'un four, en fonction du temps, est représentée par une courbe qui monte de plus en plus lentement. Y a-t-il proportionnalité entre le temps et la température ?"
@@ -78,4 +94,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

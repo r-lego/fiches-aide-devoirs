@@ -41,6 +41,16 @@ exemples:
     solution: "$(-4) + (+9) = +5$. À midi, il fait $+5$ °C."
     commentaire: "Contrôle : de $-4$ à 0, il y a 4 degrés, puis encore 5 degrés : 9 en tout."
   - enonce: "La température passe de $+3$ °C à $-6$ °C. Quelle est la variation ?"
+    figure:
+      type: droite-graduee
+      debut: -7
+      fin: 4
+      subdivisions: 1
+      points:
+        - { nom: Départ, valeur: 3 }
+        - { nom: Arrivée, valeur: -6 }
+      alt: "Droite graduée de −7 à 4 : le point « Départ » est à +3 °C et le point « Arrivée » à −6 °C, plus à gauche."
+      legende: "De +3 °C à −6 °C : la température a baissé."
     solution: "Variation : $(-6) - (+3) = (-6) + (-3) = -9$. La température a baissé de 9 °C."
     commentaire: "Variation = valeur finale moins valeur initiale. Le signe moins indique une baisse."
   - enonce: "Le solde d'un compte est de $-35$ €. On dépense 20 € puis on dépose 80 €. Quel est le nouveau solde ?"
@@ -89,4 +99,4 @@ meta:
       - "Tous les calculs recalculés (exemples, contre-exemples, questions) : exacts. Aucune correction nécessaire."
       - "Rattachement unique relatifs-problemes couvert dans le cœur (traduction par un relatif, valeur finale, variation, conclusion avec unité) ; horsProgramme (multiplication et division de relatifs en 4e) cohérent avec le référentiel."
       - "Mineur : les automatismes « addition à trou » du domaine relatifs ne sont pas repris ; ils ne concernent pas directement la notion, pas bloquant."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

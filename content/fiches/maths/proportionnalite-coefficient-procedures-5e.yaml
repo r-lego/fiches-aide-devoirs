@@ -42,6 +42,14 @@ methode:
   redaction: "Sur la copie : « Pour 4 personnes : 240 g. Pour 1 personne : $240 \\div 4 = 60$ g. Pour 6 personnes : $60 \\times 6 = 360$ g. »"
 exemples:
   - enonce: "Pour 4 personnes, une recette demande 240 g de riz. Quelles quantités pour 2, 8 et 6 personnes ?"
+    figure:
+      type: tableau
+      lignes:
+        - { entete: "Personnes", valeurs: [4, 2, 8, 6] }
+        - { entete: "Riz (g)", valeurs: [240, "?", "?", "?"] }
+      flechesColonnes: [{ de: 0, vers: 1, coefficient: 2, operation: diviser }, { de: 0, vers: 2, coefficient: 2 }]
+      alt: "Tableau : pour 4 personnes, 240 g de riz ; les quantités pour 2, 8 et 6 personnes sont à trouver. Une flèche indique ÷ 2 de 4 à 2 personnes, une autre × 2 de 4 à 8 personnes."
+      legende: "Passer de 4 à 2 personnes (÷ 2) et à 8 personnes (× 2)."
     solution: "2 personnes : $240 \\div 2 = 120$ g. 8 personnes : $240 \\times 2 = 480$ g. 6 personnes : $120 + 240 = 360$ g (car 6 = 2 + 4)."
     commentaire: "Ces trois cas correspondent aux automatismes du niveau : on verbalise la procédure (« pour 8, je double ; pour 6, j'additionne les valeurs de 2 et de 4 »)."
   - enonce: "Un kilogramme de tomates coûte 2,80 €. Quel est le prix de 3 kg ? de 4,3 kg ?"
@@ -102,4 +110,4 @@ meta:
       - "Rattachements couverts : coefficient (prix unitaire, vitesse moyenne, echelle en exemples 2 a 4 et questions) ; Automatismes (recette 2, 8, 6 personnes, tomates 3 kg et 4,3 kg, pourcentage de voix des delegues : exemple 1, 2 et question 4). Reconnaissance de la proportionnalite renvoyee a la fiche prerequise (etape 1 de la methode)."
       - "Calculs recalcules (120, 480, 360 ; 2,8x4,3=12,04 ; 75 km/h, 225 km ; 150 000 cm=1,5 km ; 3 ; 18 ; 2,50 ; 20 ; 15 km/h ; 50 % ; 2 km) : tous justes."
       - "Mineur : prerequis maths/proportionnalite-6e n'existe pas (voir proportionnalite-definition-6e et proportionnalite-resoudre-6e) ; l'enonce de l'exemple 3 dit « vitesse moyenne constante », formulation a nuancer sans etre fausse."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

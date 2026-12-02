@@ -30,6 +30,13 @@ comprendre: |
   Le symétrique d'une droite est une droite **parallèle** à celle-ci. Le symétrique d'un cercle est un cercle de même
   rayon. Une figure peut aussi être sa propre symétrique : on dit alors qu'elle a un centre de symétrie (par exemple
   un parallélogramme).
+figures:
+  - type: geometrie
+    points: { O: [0, 0], A: [2, 1], B: [4, 1], C: [3, 3], A': [-2, -1], B': [-4, -1], C': [-3, -3] }
+    polygones: [{ sommets: [A, B, C] }, { sommets: ["A'", "B'", "C'"] }]
+    segments: [{ de: A, a: "A'", style: pointille }, { de: B, a: "B'", style: pointille }, { de: C, a: "C'", style: pointille }]
+    alt: "Triangle ABC et son symétrique A'B'C' par rapport à un point O, placé au milieu du dessin. Les segments [AA'], [BB'] et [CC'], en pointillés, passent tous par O. Le second triangle est le premier « la tête en bas »."
+    legende: "Le demi-tour de centre O envoie ABC sur A'B'C'."
 methode:
   etapes:
     - "Repérer le centre O et le point A à transformer."
@@ -89,4 +96,4 @@ meta:
     remarques:
       - "Définition, construction et propriétés (longueurs, angles, alignement, aires, image d'une droite parallèle) justes ; exemples recalculés (AA' = 6 cm, 50°, symétrique de A = C dans le parallélogramme) ; contre-exemples réellement faux."
       - "Les deux items rattachés sont couverts dans le cœur. Le symétrique d'un cercle, mentionné en comprendre, dépasse légèrement l'item mais est exact."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

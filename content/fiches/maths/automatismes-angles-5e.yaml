@@ -35,8 +35,30 @@ exemples:
   - enonce: "Quel est le nom d'un angle de 90° ? de 180° ? de 360° ?"
     solution: "90° : angle droit ; 180° : angle plat ; 360° : angle plein."
   - enonce: "Deux droites sécantes forment un angle de 40°. Que mesure l'angle opposé par le sommet ? Que mesurent les deux autres angles ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [-3, 0], B: [3, 0], C: [2.298, 1.928], D: [-2.298, -1.928] }
+      nomsCaches: [O]
+      droites: [{ par: [A, B] }, { par: [C, D] }]
+      angles:
+        - { en: O, entre: [B, C], mesure: 40 }
+        - { en: O, entre: [C, A], mesure: "?" }
+        - { en: O, entre: [A, D], mesure: "?" }
+        - { en: O, entre: [D, B], mesure: "?" }
+      alt: "Deux droites sécantes en O. L'un des quatre angles, celui du haut à droite, mesure 40° ; les trois autres angles (en haut à gauche, en bas à gauche, en bas à droite) sont notés ?."
+      legende: "Quatre angles à trouver ou à nommer."
     solution: "L'angle opposé par le sommet mesure aussi 40°. Un autre angle est adjacent et supplémentaire de celui de 40° : il mesure $180° - 40° = 140°$, et l'angle qui lui est opposé aussi."
   - enonce: "La demi-droite [Oz) partage l'angle $\\widehat{xOy}$ de 70° en deux angles de 35°. Quel est le nom de [Oz) ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], x: [4, 0], z: [3.2766, 2.2943], y: [1.3681, 3.7588] }
+      demiDroites: [{ origine: O, par: x }, { origine: O, par: z, style: pointille }, { origine: O, par: y }]
+      anglesEgaux: [{ marque: 1, angles: [{ en: O, entre: [x, z] }, { en: O, entre: [z, y] }] }]
+      angles:
+        - { en: O, entre: [x, z], mesure: 35 }
+        - { en: O, entre: [z, y], mesure: 35 }
+      alt: "Angle xOy de 70° dont le côté [Ox) est horizontal. La demi-droite [Oz), en pointillés, passe à l'intérieur de l'angle et le partage en deux angles xOz et zOy de 35° chacun, codés égaux."
+      legende: "Deux angles de 35° codés égaux."
     solution: "C'est la bissectrice de l'angle $\\widehat{xOy}$ : elle le partage en deux angles égaux."
   - enonce: "Un angle de 110° est-il aigu ou obtus ? Et un angle de 35° ?"
     solution: "110° est plus grand que 90° et plus petit que 180° : angle obtus. 35° est plus petit que 90° : angle aigu."
@@ -81,4 +103,4 @@ meta:
     remarques:
       - "Tous les attendus des 4 automatismes « Angles » (extrait 5e) sont couverts dans attendus, comprendre, exemples et questions ; exemples et calculs recalculés, corrects."
       - "Mineur : l'item des angles de l'équerre n'apparaît en question que pour l'équerre isocèle ; on peut ajouter plus tard une question sur l'équerre 30°-60°-90°."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

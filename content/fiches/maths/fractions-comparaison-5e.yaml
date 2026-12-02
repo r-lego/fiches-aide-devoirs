@@ -47,6 +47,14 @@ exemples:
     solution: "$\\frac{3}{4} > \\frac{1}{2}$ (3 est plus que la moitié de 4) et $\\frac{7}{18} < \\frac{1}{2}$ (7 est moins que la moitié de 18) : $\\frac{3}{4} > \\frac{7}{18}$. $\\frac{8}{3} > 1$ (8 > 3) et $\\frac{6}{7} < 1$ : $\\frac{8}{3} > \\frac{6}{7}$."
     commentaire: "Un repère évite de chercher un dénominateur commun."
   - enonce: "Comparer $\\frac{3}{4}$ et $\\frac{5}{6}$, puis ranger dans l'ordre croissant $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$."
+    figure:
+      type: droite-graduee
+      fin: 1
+      subdivisions: 12
+      libellesTous: 12
+      points: []
+      alt: "Demi-droite graduée de 0 à 1 dont l'unité est partagée en 12 parts égales ; aucun point n'est placé : on peut y placer 1/2, 2/3, 3/4 et 5/6."
+      legende: "Unité partagée en 12 : le dénominateur commun des fractions à comparer."
     solution: "$\\frac{3}{4} = \\frac{9}{12}$ et $\\frac{5}{6} = \\frac{10}{12}$, donc $\\frac{3}{4} < \\frac{5}{6}$. Avec 12 : $\\frac{1}{2} = \\frac{6}{12}$, $\\frac{2}{3} = \\frac{8}{12}$, $\\frac{3}{4} = \\frac{9}{12}$, donc $\\frac{1}{2} < \\frac{2}{3} < \\frac{3}{4}$."
     commentaire: "12 est un multiple commun de 2, 3 et 4."
 contreExemples:
@@ -90,4 +98,4 @@ meta:
       - "Les quatre comparaisons de l'automatisme 5e (2/7 et 5/7 ; 8/12 et 8/21 ; 3/4 et 7/18 ; 8/3 et 6/7) sont reprises dans les exemples ; contre-exemples réellement faux et bien expliqués."
       - "Mineur : horsProgramme sur les produits en croix est formulé comme « pas la méthode de cette fiche » plutôt que « à ne pas exiger » ; acceptable."
       - "Mineur : le prérequis maths/fractions-egalite-6e n'existe pas encore comme fiche (avertissement toléré)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

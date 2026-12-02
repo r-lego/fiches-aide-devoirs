@@ -47,6 +47,14 @@ exemples:
     solution: "Bleu : 5 ; vert : 4 ; rouge : 3 ; total : 12."
     commentaire: "Compter en barrant chaque réponse au fur et à mesure évite les oublis. Le total 5 + 4 + 3 = 12 confirme que toutes les réponses sont comptées."
   - enonce: "Un diagramme en barres montre le mode de transport de 20 élèves : bus 8, vélo 4, à pied 5, voiture 3. Quel est le mode le plus utilisé ? Combien d'élèves ne viennent ni en bus ni en voiture ?"
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{ nom: Bus, valeur: 8 }, { nom: Vélo, valeur: 4 }, { nom: À pied, valeur: 5 }, { nom: Voiture, valeur: 3 }]
+      axeVertical: { titre: "Nombre d'élèves", pas: 2, max: 8 }
+      axeHorizontal: { titre: "Mode de transport" }
+      alt: "Diagramme en barres du mode de transport de 20 élèves : bus 8, vélo 4, à pied 5, voiture 3."
+      legende: "Mode de transport de 20 élèves."
     solution: "Le bus (la barre la plus haute, 8 élèves). Ni en bus ni en voiture : 4 + 5 = 9 élèves."
     commentaire: "On lit la hauteur de chaque barre sur l'axe gradué, puis on répond par une phrase."
   - enonce: "On veut montrer (a) l'évolution de la température d'une serre au cours d'une journée, (b) la répartition des 20 élèves selon leur mode de transport, (c) quelle activité a eu le plus de succès parmi quatre propositions. Quelle représentation choisir pour chaque cas ?"
@@ -100,4 +108,4 @@ meta:
       - "Exemples recalcules (5+4+3=12 ; 8+4+5+3=20 ; 4+5=9) : justes."
       - "Mineur : prerequis maths/lire-tableaux-diagrammes-6e n'existe pas encore (avertissement content:check)."
       - "Mineur : la piste expliquer 3 reprend en partie la derniere phrase de comprendre."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

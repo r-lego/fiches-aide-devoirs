@@ -36,6 +36,17 @@ exemples:
     solution: "1. Tracer [AB] de 5 cm. 2. Tracer le cercle de centre A de rayon 5 cm. 3. Tracer le cercle de centre B de rayon 5 cm. 4. Nommer C un point d'intersection des deux cercles. 5. Tracer [AC] et [BC]."
     commentaire: "AC = AB = BC = 5 cm : on utilise les rayons des cercles."
   - enonce: "Mettre en œuvre : « Tracer un cercle de centre O et de rayon 3 cm. Placer un point A sur ce cercle. Tracer la perpendiculaire à (OA) passant par A. Placer sur cette droite le point B tel que AB = 4 cm. Tracer [OB]. » Quelle est la longueur OB ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [3, 0], B: [3, 4] }
+      cercles: [{ centre: O, rayon: 3, contient: [A] }]
+      segments: [{ de: O, a: A }, { de: A, a: B }, { de: O, a: B }]
+      anglesDroits: [{ en: A, entre: [O, B] }]
+      longueurs:
+        - { de: O, a: A, texte: "3 cm" }
+        - { de: A, a: B, texte: "4 cm" }
+        - { de: O, a: B, texte: "?" }
+      alt: "Cercle de centre O et de rayon 3 cm, avec le point A sur le cercle. Le point B est sur la perpendiculaire à (OA) passant par A, avec AB = 4 cm. Le segment [OB] est tracé, sa longueur est inconnue (notée ?)."
     solution: "Le triangle OAB est rectangle en A, avec OA = 3 cm et AB = 4 cm. D'après le théorème de Pythagore, $OB^2 = 3^2 + 4^2 = 25$, donc $OB = 5$ cm."
     commentaire: "On peut contrôler la figure en mesurant OB."
   - enonce: "Écrire un protocole de construction d'un parallélogramme ABDC à partir d'un triangle ABC, en utilisant une translation."
@@ -76,4 +87,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -39,6 +39,14 @@ exemples:
     solution: "Plus grande note : 15 ; plus petite : 7. Étendue : $15 - 7 = 8$ points."
     commentaire: "Le fait que 15 apparaisse deux fois n'a aucune importance pour l'étendue."
   - enonce: "Nombre de frères et sœurs dans un groupe : 0 : 5 élèves ; 1 : 9 élèves ; 2 : 4 élèves ; 3 : 2 élèves. Calculer l'étendue."
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{nom: "0", valeur: 5}, {nom: "1", valeur: 9}, {nom: "2", valeur: 4}, {nom: "3", valeur: 2}]
+      axeVertical: {titre: "Nombre d'élèves", pas: 1, max: 9}
+      axeHorizontal: {titre: "Frères et sœurs"}
+      alt: "Diagramme en bâtons du nombre de frères et sœurs : 0 pour 5 élèves, 1 pour 9 élèves, 2 pour 4 élèves, 3 pour 2 élèves."
+      legende: "Effectifs par nombre de frères et sœurs."
     solution: "Plus petite valeur : 0 ; plus grande : 3. Étendue : $3 - 0 = 3$ frères et sœurs."
     commentaire: "Les effectifs (5, 9, 4, 2) ne servent pas ici : on regarde les valeurs 0 et 3."
   - enonce: "Les temps de trajet de 40 élèves sont regroupés en classes : $[0\\,;\\,10[$, $[10\\,;\\,20[$, $[20\\,;\\,30[$ et $[30\\,;\\,40[$ (en minutes). Quelle est l'étendue lue sur l'histogramme ?"
@@ -82,4 +90,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

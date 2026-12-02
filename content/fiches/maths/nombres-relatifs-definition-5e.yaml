@@ -49,6 +49,16 @@ exemples:
     solution: "On a 60 € à ajouter à une dette de 45 € : il reste 15 € en positif. Le nouveau solde est $+15$ €, strictement positif."
     commentaire: "On peut raisonner avec les mots (dette, argent) avant de connaître les règles de calcul."
   - enonce: "À 6 h, il fait $-3$ °C. À midi, il fait $+5$ °C. Dans quel sens la température a-t-elle changé ?"
+    figure:
+      type: droite-graduee
+      debut: -4
+      fin: 6
+      subdivisions: 1
+      points:
+        - { nom: "6 h", valeur: -3 }
+        - { nom: "midi", valeur: 5 }
+      alt: "Droite graduée de −4 à 6 : le point « 6 h » est à −3 °C et le point « midi » à +5 °C, à droite, donc plus haut en température."
+      legende: "Températures de 6 h et de midi sur la droite graduée."
     solution: "Elle a augmenté : de $-3$ °C à 0 °C, il y a 3 degrés ; de 0 °C à $+5$ °C, il y en a 5. En tout, 8 degrés de plus."
     commentaire: "La température est passée d'une valeur strictement négative à une valeur strictement positive."
 contreExemples:
@@ -102,4 +112,4 @@ meta:
       - "Conforme à l'extrait : définir les relatifs, positif/strictement positif/négatif/strictement négatif, grandeurs (température, altitude, temps, solde) ; les trois rattachements sont couverts dans le cœur."
       - "horsProgramme : multiplication et division de relatifs en 4e, conforme au référentiel (relatifs-multiplication, relatifs-division en 4e)."
       - "Prérequis maths/nombres-decimaux-6e : fiche inexistante pour l'instant."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -48,6 +48,15 @@ exemples:
     solution: "125 cm = 1,25 m ; 7 dm = 0,7 m."
     commentaire: "Cela revient à lire : 1 m, 2 dm, 5 cm. 1 dm = 0,1 m, donc 7 dm = 0,7 m."
   - enonce: "Calculer le périmètre d'un carré de côté 6,5 cm, puis celui d'un rectangle de 8 cm sur 3 cm."
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [8, 0], C: [8, 3], D: [0, 3] }
+      polygones: [{ sommets: [A, B, C, D] }]
+      anglesDroits: [{ en: A, entre: [B, D] }]
+      longueurs:
+        - { de: A, a: B, texte: "8 cm" }
+        - { de: B, a: C, texte: "3 cm", cote: droite }
+      alt: "Rectangle ABCD de 8 cm de long et 3 cm de large ; le périmètre est la longueur de son contour."
     solution: "Carré : 4 × 6,5 = 26 cm. Rectangle : 2 × (8 + 3) = 2 × 11 = 22 cm."
   - enonce: "Un rectangle mesure 1,2 m de long et 75 cm de large. Quel est son périmètre en mètres ?"
     solution: "75 cm = 0,75 m. P = 2 × (1,2 + 0,75) = 2 × 1,95 = 3,9 m."
@@ -92,4 +101,4 @@ meta:
       - "Rattachement automatismes-longueurs couvert dans le coeur (préfixes, relations, conversion vers/depuis le mètre, compas, périmètre carré/rectangle). Calculs recalculés : exacts."
       - "horsProgramme : « le périmètre du disque … fait l'objet d'une autre fiche » n'est pas un hors-programme 6e (il est au programme, item longueurs) mais un renvoi ; formulation à clarifier, non bloquant."
       - "Le tableau de conversion est proposé comme aide : admis en 6e (l'interdiction ne vise que le cours moyen)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

@@ -42,6 +42,14 @@ exemples:
     solution: "« Pile » : $\\frac{17}{40} = 0{,}425 = 42{,}5\\,\\%$. « Face » : $40 - 17 = 23$ fois, soit $\\frac{23}{40} = 0{,}575 = 57{,}5\\,\\%$."
     commentaire: "Les deux fréquences s'ajoutent : $0{,}425 + 0{,}575 = 1$."
   - enonce: "On lance un dé 50 fois : 1 sort 7 fois, 2 sort 9 fois, 3 sort 8 fois, 4 sort 10 fois, 5 sort 6 fois et 6 sort 10 fois. Construire le tableau d'effectifs et de fréquences."
+    figure:
+      type: diagramme
+      variante: barres
+      categories: [{ nom: "1", valeur: 7 }, { nom: "2", valeur: 9 }, { nom: "3", valeur: 8 }, { nom: "4", valeur: 10 }, { nom: "5", valeur: 6 }, { nom: "6", valeur: 10 }]
+      axeVertical: { titre: "Effectif", pas: 2, max: 10 }
+      axeHorizontal: { titre: "Face obtenue" }
+      alt: "Diagramme en barres des 50 lancers d'un dé : 1 sort 7 fois, 2 sort 9 fois, 3 sort 8 fois, 4 sort 10 fois, 5 sort 6 fois, 6 sort 10 fois."
+      legende: "Effectifs des 50 lancers."
     solution: "Effectif total : $7 + 9 + 8 + 10 + 6 + 10 = 50$. Fréquences : 0,14 ; 0,18 ; 0,16 ; 0,2 ; 0,12 ; 0,2. Leur somme est $0{,}14 + 0{,}18 + 0{,}16 + 0{,}2 + 0{,}12 + 0{,}2 = 1$."
     commentaire: "Les fréquences sont proches de $\\frac{1}{6}$ (environ 0,17) sans lui être égales."
   - enonce: "Deux élèves lancent chacun une pièce 10 fois. Léa obtient 7 « pile », Max obtient 4 « pile ». L'un des deux s'est-il trompé ?"
@@ -92,4 +100,4 @@ meta:
       - "Item unique couvert dans le coeur : repetition materielle, tableau d'effectifs et de frequences (methode, exemples 1-2, questions). Calculs recalcules (17/40=0,425 ; 23/40=0,575 ; effectifs du de = 50 et frequences de somme 1 ; 11/20=0,55 ; 3/20=0,15 ; 7/20=0,35) : justes."
       - "La tendance des frequences est presentee comme une observation (pas de loi des grands nombres formelle), conforme a horsProgramme."
       - "Mineur : le contre-exemple 1 utilise la probabilite 1/2 sans que equiprobabilite-echelle-5e soit en prerequis (elle est en voirAussi)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

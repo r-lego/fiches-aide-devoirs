@@ -50,6 +50,17 @@ exemples:
   - enonce: "Une roue de vélo a un diamètre de 60 cm. Quelle distance parcourt le vélo en un tour de roue (au centimètre près) ?"
     solution: "P = π × 60 = 60π ≈ 188 cm (à la calculatrice : 188,49…), soit environ 1,88 m."
   - enonce: "Un rectangle de 6 cm sur 4 cm porte, sur son petit côté (4 cm), un demi-cercle extérieur de diamètre 4 cm. Quel est le périmètre de la figure obtenue ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], B: [6, 0], C: [6, 4], D: [0, 4], O: [6, 2] }
+      nomsCaches: [O]
+      polygones: [{ sommets: [A, B, C, D] }]
+      arcs: [{ centre: O, de: B, a: C, style: accent }]
+      anglesDroits: [{ en: A, entre: [B, D] }]
+      longueurs:
+        - { de: A, a: B, texte: "6 cm" }
+        - { de: B, a: C, texte: "4 cm", cote: gauche }
+      alt: "Rectangle ABCD de 6 cm sur 4 cm. Sur le petit côté [BC], de 4 cm, un demi-cercle extérieur de diamètre BC est tracé en trait épais."
     solution: "Le contour comprend les deux côtés de 6 cm, le côté opposé de 4 cm et le demi-cercle. Demi-cercle : (π × 4) ÷ 2 = 2π ≈ 6,28 cm. Total : 6 + 6 + 4 + 6,28 = 22,28 cm, soit environ 22,3 cm."
     commentaire: "Le côté de 4 cm qui porte le demi-cercle n'est plus sur le contour : on ne le compte pas."
 contreExemples:
@@ -94,4 +105,4 @@ meta:
       - "Texte officiel cycle 3 (6e, Longueurs) vérifié : proportionnalité au diamètre, formule, calcul, figures composées, problèmes : tout est traité dans le coeur. Aire du disque bien hors programme 6e."
       - "Calculs recalculés (10π, 8π≈25,1, 60π≈188 cm, figure composée 22,28 cm, 6π≈18,8) : exacts. Contre-exemples réellement faux."
       - "Mineur : expliquer[0] (ficelle autour d'objets ronds) recoupe l'ouverture de comprendre."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

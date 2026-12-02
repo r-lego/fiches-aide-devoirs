@@ -43,6 +43,14 @@ exemples:
   - enonce: "Quel est le supplémentaire d'un angle de 65° ?"
     solution: "180° − 65° = 115°."
   - enonce: "Deux droites sécantes forment un angle de 40°. Quelles sont les mesures des trois autres angles ?"
+    figure:
+      type: geometrie
+      points: { O: [0, 0], A: [4, 0], C: [-4, 0], B: [3.0642, 2.5712], D: [-3.0642, -2.5712] }
+      segments: [{ de: A, a: C }, { de: B, a: D }]
+      angles:
+        - { en: O, entre: [A, B], mesure: 40 }
+        - { en: O, entre: [B, C], mesure: "?" }
+      alt: "Deux droites sécantes en O. L'angle AOB mesure 40° ; l'angle voisin BOC est marqué « ? »."
     solution: "L'angle opposé par le sommet mesure aussi 40°. Les deux autres sont supplémentaires de 40° : 180° − 40° = 140° chacun."
     commentaire: "On obtient 40° + 140° + 40° + 140° = 360° : un tour complet."
   - enonce: "Construire un angle $\\widehat{AOB}$ de 50°."
@@ -89,4 +97,4 @@ meta:
     verdict: ok
     remarques:
       - "Lexique, mesure et construction conformes à l'extrait ; exemples recalculés (180-65=115, 40+140+40+140=360). Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

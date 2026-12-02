@@ -42,6 +42,15 @@ exemples:
   - enonce: "A et B ont pour symétriques A' et B'. On sait que AB = 4,5 cm. Que vaut A'B' ?"
     solution: "La symétrie conserve les longueurs : A'B' = AB = 4,5 cm."
   - enonce: "Construire le symétrique du triangle ABC par rapport à (d), où B est sur (d)."
+    figure:
+      type: geometrie
+      points: { P: [0, -3], Q: [0, 3], A: [-3, 2], B: [0, 0], C: [-2, -2], "A'": [3, 2], "C'": [2, -2] }
+      nomsCaches: [P, Q]
+      droites: [{ par: [P, Q], nom: "(d)" }]
+      polygones:
+        - { sommets: [A, B, C] }
+        - { sommets: ["A'", B, "C'"], style: pointille }
+      alt: "Triangle ABC dont le sommet B est sur la droite (d). Son symétrique par rapport à (d), en pointillés, est le triangle A'BC' : B reste à sa place, A' et C' sont de l'autre côté de (d)."
     solution: "B est sur (d), donc B' = B. On construit A' et C' comme symétriques de A et C, puis on trace le triangle A'B'C'. Il a les mêmes longueurs et les mêmes angles que ABC."
   - enonce: "Un cercle de centre O et de rayon 2 cm est symétrique par rapport à (d). Que peut-on dire de son symétrique ?"
     solution: "C'est un cercle de centre O', symétrique de O, et de même rayon 2 cm."
@@ -86,4 +95,4 @@ meta:
       - "Automatisme « reconnaître si une figure possède des axes de symétrie » : traité par maths/lexique-codage-figures-6e, non repris ici ; vocabulaire « axe de symétrie » défini comme axe de la symétrie (acceptable, à préciser éventuellement)."
       - "contreExemples, 1er : formulation un peu confuse (« à la même hauteur ») mais réellement faux (mineur)."
       - "attendus : « droites, cercles et figures » va légèrement au-delà de l'extrait sans le déborder (constructions)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02
