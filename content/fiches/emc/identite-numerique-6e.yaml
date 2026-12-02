@@ -1,0 +1,84 @@
+id: emc/identite-numerique-6e
+titre: "Identité numérique : données, traces et réputation en ligne"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.droits-vie-privee.identite-contexte-numerique
+prerequis: []
+voirAussi:
+  - emc/vie-privee-6e
+  - emc/majorite-numerique-6e
+  - emc/emi-6e
+dureeLecture: 5
+enBref: >
+  Le droit à la vie privée doit aussi être respecté dans l'univers numérique et sur les réseaux sociaux.
+  On y laisse des données personnelles et des traces numériques, qui construisent une réputation en ligne
+  et qu'il faut apprendre à protéger.
+programme:
+  attendus:
+    - "Comprendre que le droit à la vie privée s'applique aussi dans l'univers numérique et les réseaux sociaux."
+    - "Savoir ce que sont des données personnelles, des traces numériques, la réputation numérique."
+    - "Comprendre la nécessité de protéger ses traces numériques et leur incidence sur la réputation d'une personne."
+  horsProgramme:
+    - "Le détail technique du fonctionnement des algorithmes et des cookies : ce n'est pas demandé en 6e."
+comprendre: |
+  Sur internet aussi, on a une **identité** : un nom, un pseudo, une photo, des publications. Elle s'appelle
+  l'**identité numérique**. Chaque action laisse des **traces numériques** : messages, photos, recherches,
+  « j'aime », historique. Certaines informations sont des **données personnelles** : tout ce qui permet
+  d'identifier une personne (nom, adresse, photo, numéro de téléphone…).
+  Ces traces et ces données construisent une **réputation numérique** : l'image que les autres peuvent se faire
+  de soi à partir de ce qui est en ligne. Elles peuvent être utilisées à des fins commerciales (publicité
+  ciblée) ou à d'autres fins, par exemple politiques. En Europe, le règlement général sur la protection des
+  données (RGPD, 2016, applicable depuis 2018) protège les données personnelles ; en France, la CNIL veille à
+  son application. Effacer une publication est parfois difficile : le programme parle de tension entre droit à
+  l'oubli et difficulté à le faire valoir.
+  Pour l'adulte qui aide : réfléchir avec l'enfant avant de publier, sans dramatiser. Les ressources de la CNIL
+  et PIX peuvent servir de support.
+methode:
+  etapes:
+    - "Avant de publier : se demander quelles informations personnelles sont visibles."
+    - "Se demander qui pourrait voir ou conserver ce contenu, aujourd'hui et plus tard."
+    - "Régler la confidentialité du compte et choisir un mot de passe solide."
+    - "En cas de doute ou de problème : demander de l'aide à un adulte."
+exemples:
+  - enonce: "Une élève publie une photo de classe avec le nom du collège. Quelles données personnelles apparaissent ?"
+    solution: "Son visage et celui de ses camarades, le lieu où elle étudie : autant d'informations qui permettent de les identifier."
+  - enonce: "Qu'est-ce qu'une trace numérique ?"
+    solution: "Toute information laissée en ligne, volontairement (publication) ou non (historique, recherches)."
+contreExemples:
+  - enonce: "« Ce que je publie disparaît quand je le supprime. »"
+    pourquoiFaux: "Un contenu peut avoir été copié, enregistré ou partagé avant sa suppression : l'effacer complètement est difficile."
+  - enonce: "« Mes données personnelles n'intéressent personne. »"
+    pourquoiFaux: "Elles peuvent être utilisées à des fins commerciales ou autres, d'où la nécessité de les protéger."
+erreursFrequentes:
+  - erreur: "Croire que la réputation en ligne ne concerne que les adultes."
+    cause: "L'élève pense que ce qui est publié n'aura pas de suite."
+    commentAider: "Chercher avec lui son prénom dans un moteur de recherche et observer ce qui apparaît."
+expliquer:
+  - "Comparer les traces numériques aux empreintes dans la neige : on les laisse sans toujours y penser."
+  - "Faire lister les informations qu'on ne donnerait pas à un inconnu dans la rue."
+questions:
+  - question: "Qu'est-ce qu'une donnée personnelle ?"
+    reponseAttendue: "Une information qui permet d'identifier une personne : nom, adresse, photo, numéro de téléphone."
+  - question: "Qu'est-ce que la réputation numérique ?"
+    reponseAttendue: "L'image qu'une personne donne d'elle en ligne, à partir de ce qui est visible sur elle."
+  - question: "Pourquoi faut-il protéger ses traces numériques ?"
+    reponseAttendue: "Elles peuvent être utilisées à des fins commerciales ou autres et influencer la réputation ; les effacer est difficile."
+vocabulaire:
+  - terme: "identité numérique"
+    definition: "Ensemble des informations qui représentent une personne sur internet."
+  - terme: "donnée personnelle"
+    definition: "Information qui permet d'identifier directement ou indirectement une personne."
+  - terme: "trace numérique"
+    definition: "Information laissée en ligne par une activité."
+  - terme: "réputation numérique"
+    definition: "Image d'une personne construite par ce qui est visible d'elle en ligne."
+  - terme: "CNIL"
+    definition: "Commission nationale de l'informatique et des libertés, autorité française qui veille à la protection des données personnelles."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "RGPD (2016, applicable depuis 2018), CNIL, droit à l'oubli : conformes au programme."
+  majLe: 2026-12-02

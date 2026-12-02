@@ -1,0 +1,92 @@
+id: histoire-geo/societe-urbaine-5e
+titre: "L'émergence d'une nouvelle société urbaine (XIIe-XIIIe siècles)"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t2-societe-urbaine
+prerequis:
+  - histoire-geo/ordre-seigneurial-5e
+voirAussi:
+  - histoire-geo/etat-monarchique-5e
+dureeLecture: 5
+enBref: >
+  À partir du XIIe siècle, les villes d'Occident grandissent : on y vit autrement que dans les campagnes, avec des marchands, des
+  artisans, des bourgeois, des écoliers. L'élève comprend pourquoi les villes se développent, ce qui change dans les modes de vie
+  et comment l'économie de marché se développe.
+programme:
+  attendus:
+    - "Comprendre que le mouvement urbain, qui s'amorce principalement au XIIe siècle, fait apparaître de nouveaux modes de vie."
+    - "Comprendre que les villes stimulent l'économie marchande (commerce, artisanat, monnaie)."
+    - "Situer cette évolution par rapport à la société seigneuriale des campagnes."
+  horsProgramme:
+    - "Le fonctionnement détaillé des institutions urbaines (organisation précise des communes, statuts des métiers)."
+    - "L'histoire de chaque grande ville."
+comprendre: |
+  Pendant longtemps, l'Occident compte peu de villes. À partir du **XIIe siècle**, les campagnes produisent plus de nourriture
+  (grâce aux défrichements et aux progrès techniques), la population augmente et de plus en plus de gens s'installent dans les villes.
+  La ville est entourée de **remparts**, elle a un marché, une cathédrale ou une église, et des rues occupées par des
+  **artisans** (boulangers, tisserands, forgerons) regroupés par métiers, et par des **marchands**. Les échanges se multiplient :
+  des **foires** (comme celles de Champagne) attirent des marchands de toute l'Europe, et l'usage de la monnaie se répand.
+  Les habitants des villes, les **bourgeois**, cherchent à obtenir plus de liberté vis-à-vis du seigneur : certaines villes
+  obtiennent des **chartes** qui leur donnent des droits, et se gouvernent en partie elles-mêmes. Les villes sont aussi des lieux
+  de savoir : des **universités** naissent (Bologne, Paris, Oxford) et on construit de grandes **cathédrales gothiques**.
+  La ville est un monde différent de la seigneurie : on y est souvent libre, on y vit de son métier et pas de la terre.
+methode:
+  etapes:
+    - "Lire un plan ou une image de ville médiévale : repérer remparts, marché, cathédrale, ateliers, ponts."
+    - "Identifier les groupes qui y vivent (marchands, artisans, clercs, écoliers, pauvres) et leur activité."
+    - "Chercher ce qui fait grandir l'économie : marchés, foires, monnaie, routes commerciales."
+    - "Comparer avec la campagne : mode de vie, activité, relation au seigneur."
+  redaction: "Modèle : « Au XIIe siècle, la ville se développe parce que … Elle change la société car … » Citer une activité, un lieu, une date."
+exemples:
+  - enonce: "Pourquoi les villes se développent-elles à partir du XIIe siècle ?"
+    solution: "Les campagnes produisent davantage, la population augmente, et le commerce se développe. Les marchands et les artisans s'installent dans les villes, où il y a des marchés et des routes."
+    commentaire: "Une bonne réponse relie campagne et ville : sans surplus agricole, pas de croissance urbaine."
+  - enonce: "À quoi servent les foires de Champagne ?"
+    solution: "Ce sont de grands rendez-vous commerciaux, à Troyes, Provins, Lagny et Bar-sur-Aube, où des marchands de toute l'Europe viennent vendre et acheter, notamment des draps et des produits de luxe."
+    commentaire: "Un exemple de lieu d'échanges qui stimule l'économie marchande."
+  - enonce: "Quelle différence de mode de vie entre un artisan de la ville et un paysan de la seigneurie ?"
+    solution: "L'artisan vit de son métier et de la vente de ses produits, dans une ville avec un marché et souvent plus de liberté. Le paysan vit de la terre et doit des redevances et des corvées à son seigneur."
+    commentaire: "À présenter en deux colonnes : activité, lien avec le seigneur, lieu de vie."
+contreExemples:
+  - enonce: "« Au Moyen Âge, il n'y a aucune ville. »"
+    pourquoiFaux: "Il existe des villes, mais elles sont moins nombreuses. Elles se développent beaucoup à partir du XIIe siècle."
+  - enonce: "« Tous les habitants d'une ville sont des marchands. »"
+    pourquoiFaux: "On y trouve aussi des artisans, des clercs, des écoliers, des ouvriers et des pauvres."
+  - enonce: "« Dans la ville, tout le monde dépend d'un seigneur comme à la campagne. »"
+    pourquoiFaux: "Beaucoup de villes obtiennent des droits (chartes) et se gouvernent en partie elles-mêmes, ce qui est nouveau."
+erreursFrequentes:
+  - erreur: "Dire que les villes apparaissent « à cause du commerce » sans lien avec les campagnes."
+    cause: "L'élève retient l'idée de marchands sans comprendre l'importance de la croissance agricole."
+    commentAider: "Demander : « Qui nourrit les habitants de la ville ? » pour retrouver le lien avec le thème précédent."
+expliquer:
+  - "Partir d'une ville de la région qui a des remparts, une rue des Tanneurs ou une halle : retrouver dans les noms de rues les anciens métiers du Moyen Âge."
+  - "Faire dessiner deux schémas : une seigneurie (château, champs) et une ville (remparts, marché, cathédrale). L'élève entoure ce qui est nouveau en ville."
+questions:
+  - question: "À quel siècle le mouvement urbain s'amorce-t-il principalement ?"
+    reponseAttendue: "Au XIIe siècle."
+  - question: "Cite deux métiers que l'on trouve dans une ville médiévale."
+    reponseAttendue: "Par exemple : boulanger, tisserand, forgeron, tanneur."
+  - question: "Pourquoi les villes stimulent-elles l'économie marchande ?"
+    reponseAttendue: "Elles regroupent marchés, foires, artisans et marchands, et développent l'usage de la monnaie."
+  - question: "Quels lieux montrent que la ville est aussi un lieu de savoir et de culture ?"
+    reponseAttendue: "Les universités et les cathédrales gothiques."
+vocabulaire:
+  - terme: "bourgeois"
+    definition: "Habitant d'une ville au Moyen Âge, souvent artisan ou marchand."
+  - terme: "foire"
+    definition: "Grand marché périodique où se retrouvent marchands et acheteurs de loin."
+  - terme: "charte"
+    definition: "Texte écrit qui donne des droits à une ville ou à ses habitants."
+  - terme: "économie marchande"
+    definition: "Économie où l'on produit et échange des biens pour les vendre, avec de la monnaie."
+pourAllerPlusLoin: |
+  Facultatif : les premières universités apparaissent vers 1200 (Bologne, Paris, Oxford). Notre-Dame de Paris est commencée en 1163.
+  Ces repères ne sont pas imposés par le programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

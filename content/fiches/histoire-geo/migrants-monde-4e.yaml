@@ -1,0 +1,91 @@
+id: histoire-geo/migrants-monde-4e
+titre: "Un monde de migrants : les migrations internationales"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t2-monde-de-migrants
+prerequis: []
+voirAussi:
+  - histoire-geo/tourisme-espaces-4e
+dureeLecture: 5
+enBref: >
+  Chaque année, des millions de personnes migrent d'un pays à un autre, pour des raisons très variées. Les migrations ne vont pas
+  seulement du Sud vers l'Europe : beaucoup ont lieu au sein même des continents, notamment entre pays du Sud.
+programme:
+  attendus:
+    - "Comprendre l'importance des grands mouvements transnationaux de population."
+    - "Connaître la variété des motivations des migrants (Erasmus, suite de conflits, crise climatique, raisons économiques, etc.)."
+    - "Comprendre que la géographie des migrations n'est pas centrée sur la seule Europe, ni sur les seuls mouvements des Suds vers les Nords, mais comporte aussi des migrations intracontinentales sud-sud."
+    - "Mener une étude de cas locale ou régionale, au choix du professeur, mise en perspective à l'échelle mondiale."
+  horsProgramme:
+    - "Statistiques détaillées par pays, qui évoluent chaque année."
+    - "Débat politique sur les politiques migratoires : le cours reste factuel."
+    - "Choix de l'étude de cas : il revient à l'enseignant."
+comprendre: |
+  Question : qui migre, pourquoi, et où ?
+  Un **migrant** est une personne qui quitte son pays pour s'installer ailleurs, de façon temporaire ou durable. Les Nations unies comptent environ 280 millions de migrants internationaux
+  en 2020, soit environ 3,6 % de la population mondiale : c'est beaucoup en valeur absolue, mais la grande majorité des humains vivent dans leur pays de naissance.
+  Les raisons sont variées : études ou échanges (programme Erasmus), travail et recherche d'un meilleur revenu, fuite d'un conflit ou de persécutions (les **réfugiés**), conséquences du changement climatique,
+  regroupement familial. Les flux ne sont pas centrés sur l'Europe : d'importantes migrations se font d'un pays du Sud à un autre (migrations **sud-sud**), par exemple en Afrique, ou vers les pays pétroliers du
+  golfe Persique, qui accueillent beaucoup de travailleurs venus d'Asie du Sud. Les grandes destinations sont aussi l'Amérique du Nord, l'Europe et le Golfe.
+  Les motivations, les trajets et les conditions du voyage sont variés, et les migrants ne forment pas un groupe uniforme.
+  Pour l'adulte : le sujet est souvent au centre de l'actualité ; le cours cherche à donner des repères factuels (qui, pourquoi, où, avec quelles conséquences), sans prendre parti.
+methode:
+  etapes:
+    - "Lire la carte : où partent les flux, où arrivent-ils, quelle est leur importance (flèches, épaisseur) ?"
+    - "Distinguer les causes : économiques, politiques, climatiques, éducatives, familiales."
+    - "Repérer l'échelle : locale, régionale (au sein d'un continent) ou mondiale."
+    - "Choisir un exemple précis (étude de cas) et le replacer dans le monde."
+    - "Rédiger : je définis, je cite une cause et un exemple, je précise les destinations."
+exemples:
+  - enonce: "Cite des motifs de migration cités dans le programme."
+    solution: "Les études et échanges (Erasmus), la fuite devant des conflits, la crise climatique, des raisons économiques."
+    commentaire: "Une même personne peut avoir plusieurs raisons à la fois."
+  - enonce: "Qu'est-ce qu'une migration sud-sud ?"
+    solution: "Un déplacement d'un pays du Sud vers un autre pays du Sud, par exemple entre pays voisins d'Afrique, ou d'Asie du Sud vers les pays du golfe Persique."
+    commentaire: "Beaucoup de migrations restent au sein du même continent."
+  - enonce: "Quel est l'intérêt d'une étude de cas locale ou régionale ?"
+    solution: "Elle permet de comprendre concrètement un flux migratoire (origines, causes, conséquences) avant de le replacer à l'échelle du monde."
+    commentaire: "Le choix de l'exemple revient à l'enseignant."
+contreExemples:
+  - enonce: "« La plupart des migrants du monde vont vers l'Europe. »"
+    pourquoiFaux: "Les migrations internationales concernent tous les continents. Beaucoup se font au sein même des continents, notamment entre pays du Sud, et l'Amérique du Nord ou le Golfe sont aussi de grandes destinations."
+  - enonce: "« Tous les migrants fuient la guerre. »"
+    pourquoiFaux: "Les motifs sont variés : travail, études, famille, climat, conflits. Les réfugiés ne sont qu'une partie des migrants."
+erreursFrequentes:
+  - erreur: "Confondre migrant, immigré, émigré et réfugié."
+    cause: "Les mots sont proches et employés au quotidien comme des synonymes."
+    commentAider: "Émigré : vu depuis le pays de départ. Immigré : vu depuis le pays d'arrivée. Réfugié : personne qui fuit un danger (persécution, guerre) et est protégée par le droit international. Migrant est le mot général."
+expliquer:
+  - "Faire chercher dans la famille ou dans la classe quelqu'un qui a déménagé dans un autre pays : pourquoi, comment ?"
+  - "Dessiner une carte du monde et y tracer quelques flux : cela montre que les flèches ne vont pas toutes vers l'Europe."
+  - "Insister sur le vocabulaire précis plutôt que sur les opinions."
+questions:
+  - question: "Qu'est-ce qu'un migrant ?"
+    reponseAttendue: "Une personne qui quitte son pays pour s'installer dans un autre, de façon temporaire ou durable."
+  - question: "Donne trois raisons pour lesquelles des personnes migrent."
+    reponseAttendue: "Par exemple : études (Erasmus), travail et revenus, fuite d'un conflit, crise climatique."
+  - question: "Qu'est-ce qu'une migration sud-sud ? Donne un exemple de région concernée."
+    reponseAttendue: "Une migration entre deux pays du Sud, par exemple en Afrique ou d'Asie du Sud vers le golfe Persique."
+  - question: "La géographie des migrations est-elle centrée sur l'Europe ? Explique."
+    reponseAttendue: "Non : il y a des flux dans tous les continents, beaucoup sont intracontinentaux, et le Golfe ou l'Amérique du Nord sont de grandes destinations."
+vocabulaire:
+  - terme: "migrant"
+    definition: "Personne qui quitte son pays pour s'installer dans un autre."
+  - terme: "réfugié"
+    definition: "Personne qui a fui son pays pour échapper à un danger (guerre, persécution) et est protégée par le droit international."
+  - terme: "migration transnationale"
+    definition: "Déplacement de population qui traverse une ou plusieurs frontières entre États."
+  - terme: "migration sud-sud"
+    definition: "Migration entre deux pays du Sud."
+  - terme: "flux migratoire"
+    definition: "Ensemble des personnes qui se déplacent d'un lieu vers un autre pendant une période donnée."
+pourAllerPlusLoin: |
+  Facultatif : le programme Erasmus, créé en 1987, permet aux étudiants européens de faire une partie de leurs études à l'étranger.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

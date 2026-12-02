@@ -1,0 +1,89 @@
+id: histoire-geo/etat-monarchique-5e
+titre: "L'affirmation de l'État monarchique : Capétiens et Valois"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t2-etat-monarchique
+prerequis:
+  - histoire-geo/ordre-seigneurial-5e
+voirAussi:
+  - histoire-geo/prince-renaissance-roi-absolu-5e
+dureeLecture: 5
+enBref: >
+  Du Xe au XVe siècle, les rois de France, d'abord peu puissants, étendent leur domaine, s'imposent face aux seigneurs et construisent
+  une administration. L'élève découvre comment le gouvernement royal pose les bases d'un État moderne, sous les Capétiens puis les Valois.
+programme:
+  attendus:
+    - "Comprendre comment le gouvernement royal s'impose progressivement face aux pouvoirs féodaux."
+    - "Comprendre comment le roi étend son domaine."
+    - "Comprendre comment se développe un appareil administratif plus efficace pour contrôler le royaume."
+  horsProgramme:
+    - "Le détail des généalogies et des successions royales."
+    - "Le détail des opérations militaires de la guerre de Cent Ans."
+comprendre: |
+  Quand **Hugues Capet** devient roi en **987**, le roi de France est un seigneur parmi d'autres : son pouvoir réel s'exerce surtout
+  sur son **domaine royal**, une petite région autour de Paris. Ses successeurs, les **Capétiens**, étendent ce domaine, par la guerre
+  (Philippe Auguste prend la Normandie en 1204, remporte la bataille de **Bouvines** en 1214), par des héritages et des achats.
+  Ils se font respecter : Saint Louis (Louis IX, roi de 1226 à 1270) rend la justice, et Philippe le Bel (1285-1314) réunit pour la
+  première fois les États généraux (1302). Le roi s'appuie sur des agents (baillis, sénéchaux) et sur des institutions (le Parlement,
+  qui juge, la Chambre des comptes, qui contrôle les finances) : c'est l'**administration royale**. Le roi lève aussi des impôts.
+  En 1328 commence la dynastie des **Valois**. La **guerre de Cent Ans** (1337-1453) oppose les rois de France et d'Angleterre. Elle
+  affaiblit le royaume mais, sous Charles VII, elle renforce l'État : un impôt permanent (la taille) et une armée permanente
+  apparaissent. Les rois sont alors plus forts face aux grands seigneurs.
+methode:
+  etapes:
+    - "Placer sur une frise les rois et les dates clés : 987, 1214, 1226-1270, 1285-1314, 1328, 1337-1453."
+    - "Sur une carte, repérer le domaine royal à deux dates (vers 987 et vers 1300) et voir son extension."
+    - "Pour un roi, relever ce qu'il fait pour renforcer son pouvoir (conquête, justice, impôt, administration)."
+    - "Conclure : le roi devient plus puissant parce que … et ses adversaires (seigneurs, roi d'Angleterre) …"
+  redaction: "Modèle : « Sous le règne de …, le roi renforce son pouvoir en … Cela lui permet de … » Citer la date et le nom du roi."
+exemples:
+  - enonce: "Comment les Capétiens agrandissent-ils le domaine royal ?"
+    solution: "Par la guerre (Normandie prise par Philippe Auguste en 1204, victoire de Bouvines en 1214), mais aussi par des mariages, des héritages et des achats de terres."
+    commentaire: "Une carte du domaine royal à plusieurs dates est le meilleur outil pour visualiser cette extension."
+  - enonce: "Qui sont les baillis et les sénéchaux ?"
+    solution: "Ce sont des agents du roi envoyés dans les provinces pour rendre la justice, lever les impôts et faire respecter les décisions royales. Ils font partie de l'administration royale."
+    commentaire: "Un exemple concret de la façon dont le roi contrôle son royaume."
+  - enonce: "Quels éléments montrent que le roi est plus puissant à la fin de la guerre de Cent Ans qu'au début ?"
+    solution: "Sous Charles VII, le roi dispose d'un impôt permanent (la taille) et d'une armée permanente. Les seigneurs ont plus de mal à lui résister."
+    commentaire: "La guerre est aussi un moteur de construction de l'État."
+contreExemples:
+  - enonce: "« Dès 987, le roi de France gouverne tout le royaume. »"
+    pourquoiFaux: "En 987, le roi n'a de pouvoir réel que sur son domaine ; de puissants seigneurs gouvernent leurs propres territoires."
+  - enonce: "« Les Valois ont succédé directement à Charlemagne. »"
+    pourquoiFaux: "Les Valois arrivent en 1328, après les Capétiens directs. Charlemagne est bien antérieur (VIIIe-IXe siècle)."
+  - enonce: "« La guerre de Cent Ans a duré exactement cent ans. »"
+    pourquoiFaux: "Elle dure de 1337 à 1453, soit 116 ans, avec des périodes de paix."
+erreursFrequentes:
+  - erreur: "Confondre Capétiens et Valois, ou les dates de règne."
+    cause: "Les noms de rois (Philippe, Louis, Charles) se répètent."
+    commentAider: "Faire une frise avec deux couleurs : Capétiens (de 987 à 1328) et Valois (à partir de 1328)."
+expliquer:
+  - "Comparer le roi à un chef d'équipe qui, au départ, ne contrôle que son petit groupe, puis gagne le droit de décider pour tous grâce à des règles, des agents et des moyens financiers. Demander à l'élève quels sont ces moyens."
+  - "Utiliser une carte de France avec le domaine royal en 987, en 1180 et en 1328, en coloriant la différence."
+questions:
+  - question: "En quelle année Hugues Capet devient-il roi, et quelle dynastie fonde-t-il ?"
+    reponseAttendue: "En 987 ; la dynastie des Capétiens."
+  - question: "Comment le roi étend-il son domaine ?"
+    reponseAttendue: "Par la guerre, les héritages, les mariages et les achats."
+  - question: "Cite deux éléments de l'administration royale."
+    reponseAttendue: "Par exemple : les baillis et sénéchaux, le Parlement, la Chambre des comptes, les impôts."
+  - question: "Quand commence la guerre de Cent Ans et que renforce-t-elle finalement ?"
+    reponseAttendue: "En 1337 ; sous Charles VII, elle renforce l'État royal (impôt et armée permanents)."
+vocabulaire:
+  - terme: "domaine royal"
+    definition: "Territoire que le roi gouverne directement."
+  - terme: "administration"
+    definition: "Ensemble des agents et des services chargés de faire fonctionner un État."
+  - terme: "États généraux"
+    definition: "Assemblée de représentants du clergé, de la noblesse et des villes réunie par le roi."
+pourAllerPlusLoin: |
+  Facultatif : Jeanne d'Arc (1412-1431) joue un rôle dans la guerre de Cent Ans ; la guerre se termine en 1453 (bataille de Castillon).
+  Ces repères ne sont pas imposés par le programme, pas plus que les dates et noms donnés dans « Comprendre » (987, 1204, 1214, 1302, 1328, 1337-1453, rois cités) : ce sont des choix usuels pour illustrer le texte officiel.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "pourAllerPlusLoin : ajout que les dates et rois de « Comprendre » (987, 1204, 1214, 1302, 1328, 1337-1453) ne sont pas imposés par le programme. Dates vérifiées."
+  majLe: 2026-12-02

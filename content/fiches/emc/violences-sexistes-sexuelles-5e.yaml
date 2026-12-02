@@ -1,0 +1,92 @@
+id: emc/violences-sexistes-sexuelles-5e
+titre: "Violences sexistes et sexuelles : agir pour la sécurité de toutes et tous"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.transversaux.evars-violences-sexistes-sexuelles
+prerequis:
+  - emc/egalite-femmes-hommes-5e
+  - emc/evars-6e
+voirAussi:
+  - emc/harcelement-discours-haine-5e
+dureeLecture: 5
+enBref: >
+  Les violences sexistes et sexuelles persistent. Elles sont interdites et punies par la loi, et elles nécessitent l'action
+  des pouvoirs publics et de la société civile. En 5e, on étudie la prévention pour assurer la sécurité de toutes et tous
+  et on apprend à qui s'adresser.
+programme:
+  attendus:
+    - "Savoir que les violences sexistes et sexuelles persistent et qu'elles nécessitent l'action des pouvoirs publics et de la société civile (lien avec l'égalité femmes-hommes)."
+    - "Étudier la prévention des violences sexistes et sexuelles pour assurer la sécurité de toutes et tous, en lien avec l'éducation à la vie affective, relationnelle et sexuelle."
+  horsProgramme:
+    - "Le détail des qualifications pénales et des peines : l'élève retient que ces violences sont punies et qu'il existe des aides."
+    - "Toute description explicite de violences : ce n'est pas utile ; la fiche reste centrée sur les notions, la loi, la prévention et l'aide."
+comprendre: |
+  Les **violences sexistes** sont des violences, des insultes, des humiliations ou des comportements qui visent une personne
+  parce qu'elle est une fille ou une femme (ou parce qu'elle est un garçon ou un homme), et qui s'appuient sur des stéréotypes
+  de genre. Les **violences sexuelles** sont tous les actes à caractère sexuel imposés à une personne sans son consentement.
+  Dans les deux cas, ce sont des atteintes à la dignité et à l'égalité, interdites et punies par la loi.
+  Elles persistent aujourd'hui, ce qui explique l'action des **pouvoirs publics** (lois, sanctions, campagnes, dispositifs
+  d'écoute) et de la **société civile** (associations d'aide aux victimes, d'éducation). La **prévention** commence par
+  la connaissance : respecter le consentement et l'intimité, savoir dire non, savoir que personne n'a le droit d'imposer un geste,
+  une image ou un message à caractère sexuel. En cas de difficulté, il faut en parler à un adulte de confiance (famille,
+  infirmière, médecin, enseignant) ; des numéros nationaux gratuits existent, par exemple le 119 (enfance en danger) et le 3919
+  (violences faites aux femmes).
+  Pour l'adulte qui aide : écouter sans juger, ne jamais faire porter la responsabilité à la personne victime, et orienter vers
+  un professionnel si besoin.
+methode:
+  etapes:
+    - "Repérer la situation sans détail inutile : un propos sexiste ? un geste ou un message imposé ?"
+    - "Se demander : la personne était-elle d'accord (consentement) ? Y a-t-il atteinte à sa dignité ou à son égalité ?"
+    - "Rappeler la règle : c'est interdit et puni par la loi, et la responsabilité est toujours celle de l'auteur."
+    - "Chercher à qui en parler : adulte de confiance, établissement, numéro d'aide, police ou gendarmerie."
+    - "Identifier ce que la prévention peut changer (éducation, règles, sensibilisation)."
+exemples:
+  - enonce: "Un élève répète à une camarade qu'elle ne peut pas faire du football « parce que c'est un sport de garçons » et se moque d'elle. De quoi s'agit-il ?"
+    solution: "D'un comportement sexiste fondé sur un stéréotype de genre. S'il se répète et blesse, il peut relever du harcèlement ; ce n'est pas anodin."
+    commentaire: "Fait le lien entre stéréotype, sexisme et violences, sans entrer dans des situations graves."
+  - enonce: "Quelqu'un envoie à un élève une photo ou un message à caractère sexuel qu'il n'a pas demandés. Que peut-il faire ?"
+    solution: "Ne pas répondre ni partager, conserver une preuve, en parler à un adulte de confiance, signaler. Imposer ce type de contenu à quelqu'un n'est pas acceptable ; la responsabilité est à celui qui l'envoie."
+    commentaire: "Une conduite concrète à tenir, sans jamais culpabiliser la personne qui reçoit."
+  - enonce: "Qui agit contre les violences sexistes et sexuelles ?"
+    solution: "Les pouvoirs publics (lois, police, justice, campagnes d'information, numéros d'écoute) et la société civile (associations d'aide aux victimes, d'éducation, de prévention)."
+    commentaire: "Le programme insiste sur l'action conjointe des pouvoirs publics et de la société civile."
+contreExemples:
+  - enonce: "« Ce n'est pas grave, c'est seulement une blague ou un jeu. »"
+    pourquoiFaux: "Un geste ou un propos à caractère sexuel ou sexiste imposé à quelqu'un qui ne le souhaite pas porte atteinte à sa dignité. Intention de plaisanter ne retire pas la souffrance ni le caractère interdit."
+  - enonce: "« Ces violences n'existent plus, il y a l'égalité en droits. »"
+    pourquoiFaux: "Le programme le dit explicitement : ces violences persistent, ce qui nécessite l'action des pouvoirs publics et de la société civile."
+erreursFrequentes:
+  - erreur: "Penser que la victime est responsable (tenue, attitude)."
+    cause: "Idées reçues entendues autour de soi."
+    commentAider: "Rappeler un seul principe : la responsabilité d'un acte interdit est toujours celle de la personne qui le commet."
+  - erreur: "Ne pas savoir qu'on peut demander de l'aide, ou croire qu'il faut tout régler seul."
+    cause: "Honte, peur de ne pas être cru, ignorance des dispositifs."
+    commentAider: "Lister ensemble trois personnes de confiance et un numéro d'aide ; dire clairement qu'en parler est le bon réflexe."
+expliquer:
+  - "Rester sur des mots simples : respect, accord de l'autre, intimité, égalité. Utiliser des situations très ordinaires (une moquerie, un message non voulu) avant d'évoquer des cas plus graves."
+  - "Faire dresser, avec l'élève, une liste des personnes à qui il pourrait en parler à l'école, à la maison et ailleurs, et noter les numéros d'aide."
+  - "Relier à l'égalité : le sexisme repose sur des stéréotypes ; le combattre, c'est travailler sur les idées reçues dès l'école."
+questions:
+  - question: "Qu'est-ce qu'une violence sexiste ? Donne un exemple simple."
+    reponseAttendue: "Un acte ou un propos qui vise une personne à cause de son sexe en s'appuyant sur des stéréotypes ; par exemple une moquerie qui dit qu'un sport est réservé aux garçons."
+  - question: "Pourquoi le consentement est-il essentiel ?"
+    reponseAttendue: "Parce que personne n'a le droit d'imposer à une autre personne un geste, une image ou un message à caractère sexuel ; sans accord, c'est interdit et puni."
+  - question: "Qui agit contre ces violences ?"
+    reponseAttendue: "Les pouvoirs publics (lois, justice, police, campagnes, numéros d'écoute) et la société civile (associations)."
+  - question: "À qui peut-on en parler et quel numéro peut-on appeler ?"
+    reponseAttendue: "Un adulte de confiance (famille, infirmière, enseignant) ; par exemple le 119 pour l'enfance en danger ou le 3919 pour les violences faites aux femmes."
+vocabulaire:
+  - terme: "violences sexistes"
+    definition: "Violences, insultes ou comportements qui visent une personne à cause de son sexe, en s'appuyant sur des stéréotypes."
+  - terme: "violences sexuelles"
+    definition: "Actes à caractère sexuel imposés à une personne sans son consentement."
+  - terme: "consentement"
+    definition: "Accord libre de la personne, qui peut toujours être refusé ou retiré."
+pourAllerPlusLoin: |
+  Facultatif : le thème est traité en lien avec l'éducation à la vie affective, relationnelle et sexuelle, qui fait l'objet de
+  séances à l'école. Pour approfondir, on peut chercher le rôle des associations d'aide aux victimes de la région.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

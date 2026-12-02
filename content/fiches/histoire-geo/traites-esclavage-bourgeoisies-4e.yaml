@@ -1,0 +1,98 @@
+id: histoire-geo/traites-esclavage-bourgeoisies-4e
+titre: "Commerce atlantique, traites négrières et esclavage au XVIIIe siècle"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t1-bourgeoisies-negoces-traites-esclavage
+prerequis: []
+voirAussi:
+  - histoire-geo/conquetes-coloniales-4e
+dureeLecture: 5
+enBref: >
+  Au XVIIIe siècle, les ports de la façade atlantique s'enrichissent grâce au commerce avec les colonies
+  de plantation (sucre, café), qui repose sur la traite atlantique et sur l'esclavage de millions
+  d'Africains. L'élève doit comprendre comment fonctionnait ce système et qui en profitait.
+programme:
+  attendus:
+    - "Comprendre l'enrichissement de la façade atlantique grâce aux échanges liés à l'économie de plantation dans les colonies."
+    - "Comprendre le développement de la traite atlantique, en lien avec les traites négrières en Afrique."
+    - "Comprendre l'essor de l'esclavage dans les colonies."
+    - "Identifier les acteurs de ces échanges (armateurs, négociants, planteurs, esclaves), sans se limiter aux personnages politiques."
+  horsProgramme:
+    - "Statistiques détaillées par voyage ou par port : on retient des ordres de grandeur."
+    - "Choix de ports ou de colonies particuliers : le programme n'impose pas d'exemple, c'est le choix de l'enseignant."
+comprendre: |
+  Question de fond : comment des ports comme Nantes, Bordeaux ou La Rochelle se sont-ils enrichis au XVIIIe siècle, et à quel prix humain ?
+  Dans les colonies d'Amérique (par exemple Saint-Domingue, aux Antilles), les planteurs produisent du sucre, du café ou du coton
+  pour l'Europe. Cette économie de **plantation** demande beaucoup de travail : les Européens font venir des Africains réduits en
+  **esclavage**. C'est la **traite atlantique** : des navires partent d'Europe avec des marchandises, achètent des captifs sur les côtes
+  d'Afrique (des captifs souvent capturés par d'autres puissances africaines, dans le cadre des traites négrières déjà existantes en Afrique),
+  les transportent de force en Amérique dans des conditions terribles, puis reviennent en Europe chargés de sucre, de café ou de coton.
+  On parle de « commerce triangulaire », mais une grande partie du commerce colonial se faisait directement entre l'Europe et les colonies.
+  Les acteurs : **armateurs** et **négociants** (la bourgeoisie marchande des ports), planteurs, administrateurs, et surtout les esclaves,
+  qui n'ont aucun droit. En France, le **Code noir** (1685, sous Louis XIV) fixe le statut des esclaves aux colonies. Au total, plus de
+  12 millions d'Africains ont été embarqués de force vers l'Amérique entre le XVIe et le XIXe siècle.
+  Pour l'adulte : on peut présenter ce thème sans le réduire à un « triangle » : insister sur l'esclave comme être humain, sur la violence du système, et sur les résistances (révoltes, fuites).
+methode:
+  etapes:
+    - "Situer sur un planisphère les trois espaces : Europe, côtes d'Afrique, Amérique (Antilles, Brésil...)."
+    - "Suivre le trajet d'un navire : ce qui part, ce qui est embarqué, ce qui revient."
+    - "Pour un document (extrait de livre de bord, gravure, plan de navire négrier), identifier sa nature, son auteur, sa date, son point de vue."
+    - "Se demander qui s'enrichit, qui subit, et comment on le sait."
+    - "Rédiger un court paragraphe : j'explique le système, je donne un exemple précis, je nomme les acteurs."
+  redaction: "Modèle : « Au XVIIIe siècle, les armateurs de ... envoient des navires vers ... Les captifs africains sont ... Ce commerce enrichit ... mais il repose sur ... »"
+exemples:
+  - enonce: "Quelle est la fonction du port de Nantes au XVIIIe siècle ?"
+    solution: "Nantes est le premier port négrier français : des armateurs y organisent des expéditions de traite vers l'Afrique, puis vers les Antilles, et la ville s'enrichit aussi par la vente du sucre et du café."
+    commentaire: "Bordeaux s'enrichit surtout par le commerce colonial (sucre, café) et La Rochelle ou Le Havre par des expéditions de traite. Le programme laisse le choix du port étudié."
+  - enonce: "Saint-Domingue (aujourd'hui Haïti) est-elle une colonie importante pour la France ?"
+    solution: "Oui : c'est une colonie de plantation très rentable (sucre, café), qui compte à la fin du siècle des centaines de milliers d'esclaves. Elle joue un grand rôle dans l'enrichissement des ports français."
+    commentaire: "En 1791, les esclaves de Saint-Domingue se soulèvent ; Haïti devient indépendante en 1804 (à relier avec la Révolution française)."
+  - enonce: "Que dit le Code noir de 1685 des esclaves ?"
+    solution: "Il organise l'esclavage dans les colonies françaises : il traite les esclaves comme des biens, avec des règles très dures (punitions, interdictions), même s'il fixe aussi quelques obligations aux maîtres."
+    commentaire: "Texte à présenter comme un document d'époque : il montre la logique du système, il ne la justifie pas."
+contreExemples:
+  - enonce: "« Les esclaves venaient tous d'Afrique et ont tous été achetés directement par des Français. »"
+    pourquoiFaux: "Les Français ne sont pas les seuls : Portugais, Britanniques, Espagnols, Néerlandais participent à la traite. Et sur les côtes d'Afrique, des captifs étaient aussi vendus par des pouvoirs africains qui pratiquaient déjà des traites."
+  - enonce: "« Le commerce triangulaire explique à lui seul toute la richesse des ports. »"
+    pourquoiFaux: "Une grande partie des richesses vient aussi du commerce direct avec les colonies (sucre, café, indigo), qui repose lui aussi sur le travail des esclaves. Le « triangle » n'est qu'un des circuits."
+erreursFrequentes:
+  - erreur: "Parler de la traite sans parler des personnes réduites en esclavage ni de leurs résistances."
+    cause: "Les cartes et les schémas montrent des flèches et des marchandises, et l'élève oublie les êtres humains."
+    commentAider: "Demander : « Que vit une personne capturée ? Que fait-elle pour résister ? » (révoltes sur les navires, fuites, révolte de Saint-Domingue en 1791.)"
+  - erreur: "Croire que l'esclavage a été aboli en 1789 ou que la France l'a aboli une fois pour toutes en 1794."
+    cause: "L'élève retient la Révolution comme une date unique."
+    commentAider: "Les dates : abolition en 1794 (Convention), rétablissement de l'esclavage en 1802, abolition définitive en France en 1848 (voir la fiche sur les conquêtes coloniales)."
+expliquer:
+  - "Faire dessiner trois colonnes : ce qui se vend, ce qui se produit, qui y gagne. L'enfant voit que tout repose sur le travail forcé."
+  - "Chercher sur une carte actuelle le port le plus proche de chez soi et se demander s'il a pu faire partie de ce commerce."
+  - "Rappeler que l'on étudie les faits pour les comprendre : le vocabulaire (esclave, captif, armateur) doit rester précis."
+questions:
+  - question: "Qu'est-ce que la traite atlantique ?"
+    reponseAttendue: "Le commerce d'êtres humains africains capturés, transportés de force par bateau en Amérique, où ils sont réduits en esclavage dans les plantations."
+  - question: "Pourquoi les planteurs ont-ils besoin d'une main-d'oeuvre aussi nombreuse ?"
+    reponseAttendue: "Les plantations de sucre, de café ou de coton demandent un travail intense et continu ; les planteurs préfèrent des esclaves, dont ils ne paient pas le travail."
+  - question: "Qui s'enrichit grâce à ce commerce ? Donne un exemple de ville."
+    reponseAttendue: "Armateurs, négociants et planteurs. Exemple : Nantes, Bordeaux ou La Rochelle (au choix)."
+  - question: "Quel texte français fixe le statut des esclaves dans les colonies ? Quand a-t-il été publié ?"
+    reponseAttendue: "Le Code noir, en 1685 (sous Louis XIV)."
+vocabulaire:
+  - terme: "traite atlantique"
+    definition: "Commerce des captifs africains transportés par bateau vers l'Amérique, du XVIe au XIXe siècle."
+  - terme: "esclavage"
+    definition: "Situation d'une personne considérée comme la propriété d'une autre, sans liberté ni droits."
+  - terme: "économie de plantation"
+    definition: "Grande exploitation agricole coloniale qui produit pour l'exportation (sucre, café, coton) avec une main-d'oeuvre forcée."
+  - terme: "armateur"
+    definition: "Personne qui équipe un navire et finance son voyage."
+  - terme: "bourgeoisie marchande"
+    definition: "Groupe de négociants et d'armateurs enrichis par le commerce."
+pourAllerPlusLoin: |
+  Facultatif : la traite par les Européens a été interdite par le Royaume-Uni en 1807. Le sujet se prolonge dans le thème « Conquêtes et sociétés coloniales » avec l'abolition de l'esclavage en 1848.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

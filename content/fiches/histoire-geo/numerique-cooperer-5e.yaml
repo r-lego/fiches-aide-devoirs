@@ -1,0 +1,93 @@
+id: histoire-geo/numerique-cooperer-5e
+titre: "Méthode : s'informer dans le monde du numérique et coopérer"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.competences.sinformer-numerique
+  - hg-c4-2020.histoire-geo.5e.competences.cooperer-mutualiser
+  - hg-c4-2020.histoire-geo.4e.competences.sinformer-numerique
+  - hg-c4-2020.histoire-geo.4e.competences.cooperer-mutualiser
+  - hg-c4-2020.histoire-geo.3e.competences.sinformer-numerique
+  - hg-c4-2020.histoire-geo.3e.competences.cooperer-mutualiser
+prerequis:
+  - histoire-geo/analyser-comprendre-document-5e
+voirAussi:
+  - histoire-geo/raisonner-justifier-langages-5e
+dureeLecture: 5
+enBref: >
+  Fiche de méthode valable pour tout le cycle 4 (5e, 4e, 3e) : chercher une information en ligne, en vérifier la source, exercer son esprit critique,
+  puis travailler en groupe en répartissant les tâches, en discutant et en produisant ensemble, avec ou sans outils numériques.
+programme:
+  attendus:
+    - "Connaître différents systèmes d'information et les utiliser ; trouver, sélectionner et exploiter des informations."
+    - "Utiliser des moteurs de recherche, des encyclopédies et dictionnaires en ligne, des manuels numériques, des systèmes d'information géographique."
+    - "Vérifier l'origine, la source des informations et leur pertinence ; exercer son esprit critique sur les données numériques."
+    - "Organiser son travail dans un groupe, adapter son rythme, discuter, argumenter, négocier une solution commune et utiliser des outils numériques pour des réalisations collectives."
+  horsProgramme:
+    - "Les aspects techniques du fonctionnement des moteurs de recherche et des réseaux."
+comprendre: |
+  Sur Internet, on trouve beaucoup d'informations, mais toutes ne sont pas fiables. S'informer, c'est **chercher** avec de bons mots-clés dans un
+  **moteur de recherche**, une encyclopédie ou un site de ressources documentaires, **sélectionner** les résultats utiles, puis **vérifier**
+  leur **source** : qui a écrit ? Quand ? Dans quel but ? Une information est plus fiable si plusieurs sources indépendantes et sérieuses
+  (institutions, musées, archives, publications scientifiques) la confirment. Pour une carte, on peut utiliser un **système d'information
+  géographique** (SIG) pour comparer des données.
+  **Coopérer**, c'est travailler à plusieurs : on répartit les rôles, on respecte le rythme de chacun, on discute et on argumente, puis on
+  s'accorde sur une production commune (exposé, affiche, carte, diaporama). Les outils numériques (documents partagés, présentations en ligne)
+  permettent de construire ensemble, à condition de savoir qui a fait quoi et de citer ses sources.
+methode:
+  etapes:
+    - "Formuler précisément la question et choisir deux ou trois mots-clés."
+    - "Chercher dans plusieurs types de sources (encyclopédie, site officiel, manuel numérique) plutôt que dans un seul."
+    - "Vérifier chaque source : auteur, date, organisme, but ; recouper avec au moins une autre source."
+    - "Noter les informations retenues et l'adresse de la source."
+    - "En groupe : répartir les rôles (recherche, rédaction, présentation), fixer un calendrier, mettre en commun, discuter, décider ensemble."
+  redaction: "Modèle de source : « Titre de la page, nom de l'organisme, date de consultation, adresse. » Modèle de répartition : « Élève A cherche …, élève B rédige …, élève C présente … »"
+exemples:
+  - enonce: "Tu cherches la date de la prise de Bagdad par les Mongols. Que fais-tu ?"
+    solution: "Je cherche avec les mots « prise de Bagdad Mongols » dans une encyclopédie en ligne et sur un site d'institution. Je note la date (1258), je vérifie qu'au moins deux sources sérieuses donnent la même et je note l'adresse de chaque source."
+    commentaire: "La vérification par recoupement protège des erreurs."
+  - enonce: "Une page web affirme un fait surprenant sans auteur ni date. Que faire ?"
+    solution: "Je cherche l'auteur et la date. Si je ne les trouve pas, je ne retiens pas l'information telle quelle et je la vérifie dans une source fiable (musée, archives, encyclopédie, institution)."
+    commentaire: "L'absence d'auteur ou de date doit alerter."
+  - enonce: "Un groupe de quatre élèves prépare un exposé sur les énergies renouvelables. Comment s'organiser ?"
+    solution: "Chacun prend un rôle : recherche de documents, rédaction, carte ou schéma, présentation orale. Le groupe fixe un calendrier, met en commun, discute des désaccords, décide et cite ses sources."
+    commentaire: "Une coopération réussie est équilibrée : chacun apporte ses compétences et son temps."
+contreExemples:
+  - enonce: "« Si une information est en haut de la page de résultats, elle est forcément vraie. »"
+    pourquoiFaux: "Le classement d'un moteur de recherche ne garantit pas la fiabilité : il peut dépendre de publicités ou de la popularité."
+  - enonce: "« Une vidéo ou une image trouvée en ligne est toujours authentique. »"
+    pourquoiFaux: "Une image peut être retouchée, détournée ou sortie de son contexte : on vérifie sa source et son origine."
+  - enonce: "« Travailler en groupe, c'est copier ce qu'un seul élève a fait. »"
+    pourquoiFaux: "La coopération suppose que chacun participe, partage ses connaissances et que le groupe décide ensemble."
+erreursFrequentes:
+  - erreur: "Copier-coller une information sans vérifier ni citer la source."
+    cause: "L'élève manque de temps ou croit que la première page trouvée est suffisante."
+    commentAider: "Imposer la règle : « une information = une source vérifiée + une deuxième pour recouper ». Faire noter l'adresse à côté de chaque information."
+expliquer:
+  - "Prendre deux pages web sur le même sujet (l'une d'une institution, l'autre d'un blog anonyme) et lister ensemble ce qui permet de les distinguer."
+  - "Organiser une mini-enquête en famille : chacun cherche la même information avec des mots-clés différents, puis on compare les sources et les réponses."
+questions:
+  - question: "Quelles questions poser pour vérifier une source en ligne ?"
+    reponseAttendue: "Qui l'a écrite ? Quand ? Pour quelle raison ? D'autres sources fiables disent-elles la même chose ?"
+  - question: "Donne deux types de sources numériques fiables."
+    reponseAttendue: "Par exemple : site d'une institution, d'un musée ou d'archives, encyclopédie en ligne, publication scientifique, manuel numérique."
+  - question: "Comment répartir les tâches dans un travail de groupe ?"
+    reponseAttendue: "En donnant à chacun un rôle (recherche, rédaction, illustration, présentation) et en fixant un calendrier."
+  - question: "Que faire en cas de désaccord dans un groupe ?"
+    reponseAttendue: "Discuter, argumenter avec des faits, écouter les autres et négocier une solution commune."
+vocabulaire:
+  - terme: "source"
+    definition: "Origine d'une information (personne, organisme, document) dont on vérifie la fiabilité."
+  - terme: "recouper"
+    definition: "Comparer plusieurs sources indépendantes pour confirmer une information."
+  - terme: "système d'information géographique (SIG)"
+    definition: "Outil numérique qui permet de superposer et d'étudier des données localisées sur une carte."
+pourAllerPlusLoin: |
+  Facultatif : les moteurs de recherche personnalisent parfois les résultats selon l'utilisateur ; comparer avec un camarade montre que les résultats peuvent différer.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Valable de la 5e à la 3e ; exemples tirés de la 5e, la démarche est générale."
+  majLe: 2026-12-02

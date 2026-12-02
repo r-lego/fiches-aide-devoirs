@@ -1,0 +1,79 @@
+id: emc/vie-privee-6e
+titre: "Le droit à la vie privée : intimité et droit à l'image"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.droits-vie-privee.vie-privee
+prerequis: []
+voirAussi:
+  - emc/identite-numerique-6e
+  - emc/evars-6e
+dureeLecture: 5
+enBref: >
+  L'enfant comme l'adulte a droit au respect de sa vie privée. Ce droit comprend l'intimité et la protection
+  du droit à l'image. Il est garanti par plusieurs textes, dont la Convention internationale des droits de
+  l'enfant (art. 16), la DDHC et la Charte des droits fondamentaux de l'Union européenne.
+programme:
+  attendus:
+    - "Savoir que l'enfant comme l'adulte a droit au respect de sa vie privée (CIDE, DDHC, Charte des droits fondamentaux de l'Union européenne)."
+    - "Comprendre que ce droit comprend le droit à l'intimité et la protection du droit à l'image."
+    - "Comprendre que le droit à la vie privée est adossé au droit à la vie (art. 6) et au droit à un nom et à une nationalité (art. 7 et 8) de la CIDE."
+  horsProgramme:
+    - "Le détail des procédures judiciaires en cas d'atteinte à la vie privée : ce n'est pas demandé en 6e."
+comprendre: |
+  La **vie privée** est ce qui concerne chacun personnellement : sa famille, sa maison, ses affaires,
+  sa correspondance, ses émotions. Chacun a le droit de **décider ce qu'il en montre** et à qui.
+  Le droit au respect de la vie privée comprend le **droit à l'intimité** (ce qui relève de la personne la plus
+  personnelle) et la protection du **droit à l'image** (on ne peut pas diffuser la photo ou la vidéo d'une
+  personne sans son accord).
+  Ce droit s'applique à l'**enfant comme à l'adulte**. Il est affirmé dans la Convention internationale des droits
+  de l'enfant du 20 novembre 1989 (article 16), dans la Déclaration des droits de l'homme et du citoyen du 26 août
+  1789 et dans la Charte des droits fondamentaux de l'Union européenne (2000). Dans la CIDE, il est adossé au droit
+  à la vie (article 6) et au droit à un nom et à une nationalité (articles 7 et 8) : c'est la dignité de la personne
+  qui fonde le respect de sa vie privée.
+  Pour l'adulte qui aide : un exemple concret, comme demander avant de publier la photo d'un camarade, aide à
+  comprendre que le droit de l'un est le devoir des autres.
+methode:
+  etapes:
+    - "Identifier ce qui relève de la vie privée dans la situation (photo, message, information personnelle)."
+    - "Se demander si la personne concernée a donné son accord."
+    - "Repérer le droit en jeu : intimité ou droit à l'image."
+    - "Conclure : ce qui doit être respecté, et ce qu'on peut faire (demander, supprimer, en parler à un adulte)."
+exemples:
+  - enonce: "Un élève veut publier une photo de classe sur un réseau social. Que doit-il faire ?"
+    solution: "Demander l'accord des personnes visibles (droit à l'image) ; pour les mineurs, l'accord des parents est en pratique nécessaire."
+  - enonce: "Un camarade partage dans un groupe un secret qu'on lui avait confié. Quel droit est en cause ?"
+    solution: "Le droit au respect de la vie privée et à l'intimité de la personne dont on a parlé."
+contreExemples:
+  - enonce: "« Seuls les adultes ont droit à la vie privée. »"
+    pourquoiFaux: "L'enfant comme l'adulte a droit au respect de sa vie privée (CIDE, art. 16)."
+  - enonce: "« Si une photo est dans mon téléphone, je peux la publier comme je veux. »"
+    pourquoiFaux: "Les personnes photographiées ont un droit à l'image : leur accord est nécessaire pour diffuser leur photo."
+erreursFrequentes:
+  - erreur: "Penser que rien n'est privé quand on est sur internet."
+    cause: "La frontière entre ce qu'on montre et ce qu'on garde est floue en ligne."
+    commentAider: "Demander : « Montrerais-tu cela à tout le monde dans la cour ? »"
+expliquer:
+  - "Partir de situations concrètes : le journal intime, les messages entre amis, le carnet de correspondance."
+  - "Faire dresser deux listes : ce que je peux montrer à tous / ce que je garde pour moi ou pour des proches."
+questions:
+  - question: "Qui a droit au respect de sa vie privée ?"
+    reponseAttendue: "L'enfant comme l'adulte."
+  - question: "Que comprend le droit au respect de la vie privée ?"
+    reponseAttendue: "Le droit à l'intimité et la protection du droit à l'image."
+  - question: "Pourquoi faut-il demander avant de diffuser la photo de quelqu'un ?"
+    reponseAttendue: "Parce que chacun a un droit à l'image : on ne peut pas diffuser sa photo sans son accord."
+vocabulaire:
+  - terme: "vie privée"
+    definition: "Ce qui concerne la personne, sa famille, son intimité, que chacun a le droit de protéger."
+  - terme: "intimité"
+    definition: "Ce qu'il y a de plus personnel chez quelqu'un, que l'on garde pour soi."
+  - terme: "droit à l'image"
+    definition: "Droit de contrôler la diffusion de son image (photo, vidéo)."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "CIDE art. 6, 7, 8, 16 et Charte des droits fondamentaux de l'UE (2000) vérifiées."
+  majLe: 2026-12-02

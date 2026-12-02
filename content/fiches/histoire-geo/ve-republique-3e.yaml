@@ -1,0 +1,96 @@
+id: histoire-geo/ve-republique-3e
+titre: "La Ve République : de la République gaullienne à l'alternance et à la cohabitation"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t3-ve-republique
+prerequis:
+  - histoire-geo/refonder-republique-1944-1947-3e
+voirAussi:
+  - histoire-geo/femmes-hommes-societe-1950-1980-3e
+dureeLecture: 6
+enBref: >
+  En 1958, le retour du général de Gaulle au pouvoir donne naissance à la Ve République, qui renforce le pouvoir
+  exécutif et s'appuie sur le scrutin majoritaire. Depuis, elle a connu l'alternance (1981) et la cohabitation (1986).
+  L'histoire contextualise ici l'étude des institutions, reprise en EMC.
+programme:
+  attendus:
+    - "Comprendre le retour au pouvoir du général de Gaulle en 1958 et la naissance de la Ve République."
+    - "Connaître le renforcement du pouvoir exécutif et le scrutin majoritaire."
+    - "Situer l'alternance et la cohabitation dans l'histoire de la Ve République."
+  horsProgramme:
+    - "Le détail de toutes les révisions de la Constitution et de tous les gouvernements."
+    - "Les analyses partisanes : on reste factuel et équilibré."
+comprendre: |
+  En 1958, la IVe République est en crise, notamment à cause de la guerre d'Algérie. Le général de Gaulle revient au
+  pouvoir en juin 1958. Une nouvelle constitution, approuvée par référendum le 28 septembre 1958, fonde la Ve République.
+  Elle renforce le pouvoir exécutif : le président de la République, qui nomme le Premier ministre, dispose de
+  pouvoirs importants. Depuis 1962 (référendum du 28 octobre), le président est élu au suffrage universel direct. Les
+  députés de l'Assemblée nationale sont élus au scrutin majoritaire à deux tours. De Gaulle quitte le pouvoir en 1969.
+  Les présidents suivants sont Georges Pompidou (1969-1974) et Valéry Giscard d'Estaing (1974-1981). Le 10 mai 1981,
+  François Mitterrand est élu : c'est la première **alternance** (passage du pouvoir à un camp politique opposé).
+  Il y a eu ensuite des périodes de **cohabitation**, quand le président et la majorité à l'Assemblée sont de camps
+  opposés : 1986-1988, 1993-1995 et 1997-2002. Le quinquennat remplace le septennat à partir de 2002 (référendum de 2000).
+methode:
+  etapes:
+    - "Placer sur une frise : 1958, 1962, 1969, 1981, 1986, 2000."
+    - "Pour chaque événement, dire ce qu'il change dans l'exercice du pouvoir."
+    - "Distinguer élection du président (suffrage universel direct) et élection des députés (scrutin majoritaire)."
+    - "Rester factuel : décrire les institutions, sans donner d'opinion partisane."
+  redaction: "Modèle : « En …, … Cela renforce … / Cela montre que … »"
+exemples:
+  - enonce: "Question de cours : comment le pouvoir exécutif est-il renforcé dans la Constitution de 1958 ?"
+    solution: "Le président de la République dispose de pouvoirs étendus (il nomme le Premier ministre, peut dissoudre l'Assemblée nationale, soumettre certains textes à référendum) et, depuis 1962, il est élu directement par les citoyens."
+    commentaire: "L'étude précise des institutions se fait aussi en EMC."
+  - enonce: "Qu'est-ce que le scrutin majoritaire à deux tours ?"
+    solution: "Un mode de vote où le candidat qui arrive en tête est élu ; s'il n'obtient pas assez de voix au premier tour, un second tour est organisé entre les candidats les mieux placés."
+    commentaire: "Définition volontairement simple : les règles précises dépendent du type d'élection."
+  - enonce: "Qu'appelle-t-on cohabitation ? Donner une période."
+    solution: "Une situation où le président de la République et le Premier ministre appartiennent à des camps politiques opposés. Par exemple 1986-1988."
+    commentaire: "La cohabitation montre que la Constitution permet des équilibres différents."
+contreExemples:
+  - enonce: "« L'alternance, c'est quand le président change. »"
+    pourquoiFaux: "L'alternance signifie le passage du pouvoir à un camp politique opposé. Un président peut changer au sein du même camp sans qu'il y ait alternance."
+  - enonce: "« La Ve République est née en 1946. »"
+    pourquoiFaux: "1946 est la IVe République. La Ve République est fondée en 1958."
+erreursFrequentes:
+  - erreur: "Confondre le rôle du président de la République et celui du Premier ministre."
+    cause: "Les deux dirigent l'exécutif, avec des rôles différents."
+    commentAider: "Un schéma simple : le président est élu par les citoyens et nomme le Premier ministre, qui dirige le gouvernement."
+  - erreur: "Croire que la cohabitation est une crise."
+    cause: "Le mot évoque un désaccord."
+    commentAider: "Expliquer que c'est une situation prévue par la Constitution, où chacun exerce ses pouvoirs."
+expliquer:
+  - "Faire un schéma avec les citoyens qui élisent le président et les députés, puis le Premier ministre et le gouvernement."
+  - "Utiliser une frise des présidents de 1959 à aujourd'hui, avec l'alternance de 1981 et les trois cohabitations."
+  - "Présenter les faits sans donner d'opinion : le rôle de l'histoire est de comprendre, non de juger."
+questions:
+  - question: "Pourquoi le général de Gaulle revient-il au pouvoir en 1958 ?"
+    reponseAttendue: "Dans une période de crise de la IVe République, liée notamment à la guerre d'Algérie."
+  - question: "Quelles sont les deux caractéristiques de la Ve République citées au programme ?"
+    reponseAttendue: "Le renforcement du pouvoir exécutif et le scrutin majoritaire."
+  - question: "Quelle est la première alternance sous la Ve République ?"
+    reponseAttendue: "L'élection de François Mitterrand le 10 mai 1981."
+  - question: "Qu'est-ce qu'une cohabitation ?"
+    reponseAttendue: "Une période où le président et la majorité de l'Assemblée nationale (donc le Premier ministre) sont de camps opposés."
+vocabulaire:
+  - terme: "pouvoir exécutif"
+    definition: "Le pouvoir qui applique les lois : président de la République et gouvernement."
+  - terme: "scrutin majoritaire"
+    definition: "Mode d'élection où le candidat qui obtient le plus de voix l'emporte."
+  - terme: "alternance"
+    definition: "Passage du pouvoir à un camp politique opposé."
+  - terme: "cohabitation"
+    definition: "Situation où le président et le Premier ministre sont de camps politiques opposés."
+  - terme: "suffrage universel direct"
+    definition: "Vote de tous les citoyens, sans intermédiaire."
+pourAllerPlusLoin: |
+  Facultatif : les événements de mai 1968 ou la démission de de Gaulle en 1969 peuvent compléter l'étude.
+  Les institutions sont reprises en EMC.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées (référendums 1958 et 1962, 10 mai 1981, cohabitations 1986-88, 1993-95, 1997-2002, quinquennat 2002). Aucune correction."
+  majLe: 2026-12-02

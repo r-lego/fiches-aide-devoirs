@@ -1,0 +1,68 @@
+id: emc/emi-6e
+titre: "EMI en 6e : vie privée et vie publique en ligne, données et traces"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.enseignements-transversaux.emi
+prerequis: []
+voirAussi:
+  - emc/identite-numerique-6e
+  - emc/majorite-numerique-6e
+  - emc/vie-privee-6e
+dureeLecture: 4
+enBref: >
+  L'éducation aux médias et à l'information (EMI) en 6e porte sur la différence entre vie privée et vie publique en
+  ligne, le droit à l'intimité et à l'image, la majorité numérique à 15 ans, et la réflexion sur les données
+  personnelles et les traces numériques.
+programme:
+  attendus:
+    - "Distinguer vie privée et vie publique en ligne."
+    - "Connaître le droit à l'intimité et le droit à l'image, et expliquer la majorité numérique à 15 ans."
+    - "Réfléchir aux données personnelles et aux traces numériques."
+  horsProgramme:
+    - "Les thèmes d'EMI des autres niveaux (discours de haine, liberté de la presse, sondages, intelligence artificielle…) : ils sont abordés plus tard."
+comprendre: |
+  L'**EMI** apprend à utiliser les médias et internet de façon éclairée. En 6e, elle part de la **vie privée** :
+  ce que l'on garde pour soi ou pour ses proches. En ligne, on distingue :
+  - la **vie privée** (messages à des amis, photos de famille) ;
+  - la **vie publique** (ce qui est publié pour être vu de tous, par exemple un blog ou un compte public).
+  Dans les deux cas, le **droit à l'intimité** et le **droit à l'image** s'appliquent. La **majorité numérique** est
+  fixée à 15 ans par la loi du 7 juillet 2023 (son application dépend de conditions, voir la fiche dédiée). Enfin, l'élève réfléchit aux **données personnelles** et aux **traces
+  numériques** qu'il laisse. Les fiches « Identité numérique » et « Majorité numérique » détaillent ces notions.
+methode:
+  etapes:
+    - "Se demander : ce contenu est-il privé ou public ?"
+    - "Se demander qui peut le voir et le conserver."
+    - "Se demander si les personnes concernées sont d'accord."
+    - "Choisir : publier, restreindre, ne pas publier."
+exemples:
+  - enonce: "Une photo envoyée à une seule amie est-elle une publication publique ?"
+    solution: "Non : c'est un échange privé, mais l'amie peut la transférer ; il faut donc rester prudent."
+  - enonce: "Un compte ouvert à tout le monde est-il de la vie privée ou publique ?"
+    solution: "Publique : tout le monde peut voir et partager ce qui s'y trouve."
+contreExemples:
+  - enonce: "« Un message privé reste toujours privé. »"
+    pourquoiFaux: "Le destinataire peut le copier ou le diffuser : rien ne garantit la confidentialité."
+erreursFrequentes:
+  - erreur: "Ne pas distinguer espace privé et espace public en ligne."
+    cause: "Les réglages de confidentialité sont peu connus."
+    commentAider: "Regarder ensemble les paramètres de confidentialité d'un compte."
+expliquer:
+  - "Comparer un compte public à une affiche dans la rue et un message privé à une lettre."
+questions:
+  - question: "Quelle différence y a-t-il entre vie privée et vie publique en ligne ?"
+    reponseAttendue: "La vie privée est ce que l'on garde pour soi ou ses proches ; la vie publique est ce qui est visible de tous."
+  - question: "À quel âge la majorité numérique est-elle fixée ?"
+    reponseAttendue: "À quinze ans."
+  - question: "Pourquoi réfléchir à ses traces numériques ?"
+    reponseAttendue: "Parce qu'elles sont difficiles à effacer et influencent la réputation."
+vocabulaire:
+  - terme: "EMI"
+    definition: "Éducation aux médias et à l'information."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Précision de prudence sur l'application de la loi du 7 juillet 2023, alignée sur la fiche majorité numérique."
+  majLe: 2026-12-02

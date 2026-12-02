@@ -1,0 +1,97 @@
+id: histoire-geo/femmes-hommes-societe-1950-1980-3e
+titre: "Femmes et hommes dans la société française des années 1950 aux années 1980"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t3-femmes-hommes-societe-1950-1980
+prerequis:
+  - histoire-geo/refonder-republique-1944-1947-3e
+voirAussi:
+  - histoire-geo/ve-republique-3e
+dureeLecture: 6
+enBref: >
+  De 1950 aux années 1980, la société française change : place des femmes, nouvelles aspirations de la jeunesse,
+  immigration, vieillissement, montée du chômage. La loi s'adapte (contraception, IVG, égalité) et le débat
+  politique permet de comprendre l'exercice de la citoyenneté.
+programme:
+  attendus:
+    - "Connaître les transformations de la société française : place des femmes, aspirations de la jeunesse, immigration, vieillissement, chômage."
+    - "Comprendre que ces changements font évoluer le modèle social républicain."
+    - "Étudier quelques exemples d'adaptation de la législation aux évolutions de la société, pour comprendre le débat politique et l'exercice de la citoyenneté."
+  horsProgramme:
+    - "Toutes les lois de la période : quelques exemples suffisent, au choix du professeur."
+    - "Le détail des statistiques économiques et sociales."
+comprendre: |
+  Après 1945, la France connaît une forte croissance économique, les Trente Glorieuses (jusqu'au milieu des années 1970),
+  et un baby-boom. La société change. Les femmes travaillent de plus en plus et revendiquent l'égalité : en 1965,
+  une loi permet à la femme mariée de travailler sans l'autorisation de son mari ; en 1967, la loi Neuwirth autorise la
+  contraception ; en 1975, la loi Veil dépénalise l'interruption volontaire de grossesse (IVG), après un grand débat
+  public et politique, et la loi sur le divorce par consentement mutuel est adoptée. La jeunesse, nombreuse, a de
+  nouvelles aspirations (études, culture, liberté) qui s'expriment notamment en mai 1968. La société accueille aussi
+  des immigrés, venus travailler en France. À partir de 1973-1974, avec la crise économique (choc pétrolier), le chômage
+  augmente et l'immigration de travail est suspendue en 1974. La population vieillit : on vit plus longtemps. Ces changements
+  font évoluer le modèle social républicain, et la loi s'adapte pour répondre à la société : c'est ainsi que les citoyens
+  participent au débat politique.
+methode:
+  etapes:
+    - "Placer sur une frise : 1965, 1967, 1968, 1974, 1975."
+    - "Classer les changements en colonnes : femmes, jeunesse, immigration, vieillissement, chômage."
+    - "Pour une loi : dire l'année, ce qu'elle change, la raison de ce changement et le débat qu'elle suscite."
+    - "Dans un développement, relier une évolution de la société à une réponse politique."
+  redaction: "Modèle : « La loi de … (année) répond à … Elle permet … Elle a été débattue parce que … »"
+exemples:
+  - enonce: "Question de cours : citer deux lois qui changent la vie des femmes entre 1965 et 1975."
+    solution: "La loi de 1965 (la femme mariée peut travailler et gérer ses biens sans l'accord de son mari), la loi Neuwirth de 1967 (contraception), la loi Veil de 1975 (IVG)."
+    commentaire: "Au choix du professeur, d'autres exemples sont possibles (égalité de rémunération en 1972, divorce en 1975)."
+  - enonce: "Pourquoi la loi Veil (1975) est-elle un exemple de débat politique ?"
+    solution: "Parce qu'elle a donné lieu à de longues discussions au Parlement et dans la société, avec des opinions opposées, avant d'être adoptée : elle montre comment une loi évolue avec la société."
+    commentaire: "Présenter les faits et les arguments sans prendre parti."
+  - enonce: "Pourquoi le chômage devient-il un enjeu à partir des années 1970 ?"
+    solution: "Parce que la croissance ralentit après le choc pétrolier de 1973 : les entreprises créent moins d'emplois et le chômage augmente durablement."
+    commentaire: "Cette montée du chômage fait évoluer le modèle social."
+contreExemples:
+  - enonce: "« Les femmes votent et travaillent à égalité avec les hommes depuis 1945. »"
+    pourquoiFaux: "Elles votent depuis 1945, mais beaucoup de droits égaux viennent plus tard (par exemple en 1965 pour travailler sans l'accord du mari, en 1972 pour l'égalité de rémunération)."
+  - enonce: "« Les Trente Glorieuses durent jusqu'à aujourd'hui. »"
+    pourquoiFaux: "Les Trente Glorieuses sont une période de forte croissance (1945-milieu des années 1970). Ensuite, la croissance ralentit et le chômage augmente."
+erreursFrequentes:
+  - erreur: "Mélanger les lois et leurs dates."
+    cause: "Plusieurs lois de la même période sur les droits des femmes."
+    commentAider: "Faire une frise avec un mot par loi : 1965 travail, 1967 contraception, 1975 IVG."
+  - erreur: "Présenter ces lois comme des évidences et oublier le débat."
+    cause: "L'élève juge avec le regard d'aujourd'hui."
+    commentAider: "Demander : « Qui était pour, qui était contre à l'époque, et pourquoi ? »"
+expliquer:
+  - "Interroger un grand-parent : comment était la vie en 1970 ? Le travail des femmes ? La musique ? La famille ?"
+  - "Faire un tableau « avant » et « après » pour une loi."
+  - "Rappeler que ce sujet touche aux valeurs : rester factuel."
+questions:
+  - question: "Citer trois transformations de la société française entre 1950 et 1980."
+    reponseAttendue: "Par exemple le travail des femmes, de nouvelles aspirations de la jeunesse, l'immigration, le vieillissement de la population, la montée du chômage."
+  - question: "Que permet la loi Neuwirth de 1967 ?"
+    reponseAttendue: "L'autorisation de la contraception."
+  - question: "Pourquoi la loi s'adapte-t-elle aux changements de la société ?"
+    reponseAttendue: "Parce que la société évolue et que les citoyens et leurs représentants débattent pour que la loi réponde aux nouveaux besoins."
+  - question: "Quand l'immigration de travail est-elle suspendue ?"
+    reponseAttendue: "En 1974."
+vocabulaire:
+  - terme: "Trente Glorieuses"
+    definition: "Période de forte croissance économique en France, de 1945 au milieu des années 1970."
+  - terme: "baby-boom"
+    definition: "Forte hausse des naissances après la Deuxième Guerre mondiale."
+  - terme: "IVG"
+    definition: "Interruption volontaire de grossesse."
+  - terme: "immigration"
+    definition: "Arrivée dans un pays de personnes venues d'ailleurs pour s'y installer."
+  - terme: "chômage"
+    definition: "Situation des personnes qui cherchent un emploi sans en trouver."
+pourAllerPlusLoin: |
+  Facultatif : la création du Secrétariat d'État à la condition féminine (1974) ou la mixité scolaire (années 1960-1970)
+  peuvent compléter l'étude. Le choix des lois revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Lois vérifiées (1965, Neuwirth 1967, 1972, Veil et divorce 1975, immigration 1974). Aucune correction."
+  majLe: 2026-12-02

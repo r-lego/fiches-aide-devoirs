@@ -1,0 +1,97 @@
+id: histoire-geo/raisonner-justifier-langages-5e
+titre: "Méthode : raisonner, justifier et pratiquer différents langages (développement construit, croquis)"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.competences.raisonner-justifier
+  - hg-c4-2020.histoire-geo.5e.competences.pratiquer-langages
+  - hg-c4-2020.histoire-geo.4e.competences.raisonner-justifier
+  - hg-c4-2020.histoire-geo.4e.competences.pratiquer-langages
+  - hg-c4-2020.histoire-geo.3e.competences.raisonner-justifier
+  - hg-c4-2020.histoire-geo.3e.competences.pratiquer-langages
+prerequis:
+  - histoire-geo/analyser-comprendre-document-5e
+voirAussi:
+  - histoire-geo/numerique-cooperer-5e
+dureeLecture: 6
+enBref: >
+  Fiche de méthode valable pour tout le cycle 4 (5e, 4e, 3e) : se poser des questions, formuler une hypothèse, justifier une réponse, puis
+  la communiquer avec les langages de la discipline : paragraphe ou développement construit, schéma, croquis, présentation orale.
+programme:
+  attendus:
+    - "Poser des questions, construire des hypothèses d'interprétation, vérifier des données et des sources, justifier une démarche ou une interprétation."
+    - "Écrire pour construire sa pensée et son savoir, pour argumenter et pour communiquer ; s'exprimer à l'oral ; connaître les caractéristiques des récits et des descriptions ; s'initier aux techniques d'argumentation."
+    - "Réaliser des productions graphiques et cartographiques, des diaporamas ou productions audiovisuelles ; utiliser un lexique spécifique en contexte."
+  horsProgramme:
+    - "Les épreuves de rédaction longues ou les exigences du lycée ; au collège, on s'exerce à des paragraphes et à des productions courtes, avec un guidage."
+comprendre: |
+  Raisonner, c'est ne pas se contenter de recopier un cours : on **pose une question** (pourquoi ? comment ? avec quelles conséquences ?),
+  on propose une **hypothèse**, on cherche dans les documents de quoi la **vérifier**, puis on **justifie** sa réponse avec des
+  faits précis. Le **développement construit** est un texte organisé en paragraphes : une courte introduction qui reprend la question,
+  deux ou trois paragraphes qui répondent chacun à une idée avec des exemples datés et localisés, et une conclusion qui répond à
+  la question. Chaque paragraphe suit le schéma « j'affirme, je prouve avec un fait précis, j'explique ».
+  Les autres langages servent aussi à communiquer : le **croquis** (carte simplifiée avec une légende organisée), le schéma, la
+  description d'un paysage, le récit d'un événement, l'exposé oral, le diaporama. On emploie le **vocabulaire de la discipline** (par exemple
+  « seigneurie », « ODD », « aléa ») en l'expliquant dans son contexte.
+methode:
+  etapes:
+    - "Lire la question et repérer les mots-clés (verbe, notion, lieu, période)."
+    - "Faire un brouillon : lister les idées et les faits précis (dates, lieux, noms) qui répondent à la question."
+    - "Organiser en 2 ou 3 paragraphes, chacun avec une idée, un exemple, une explication ; ajouter une introduction et une conclusion."
+    - "Croquis : titre, fond de carte, 3 à 5 figurés choisis (zones, points, flèches), légende organisée en parties, nomenclature."
+    - "Se relire : dates exactes, noms bien orthographiés, vocabulaire de la discipline, phrases complètes."
+  redaction: "Modèle de paragraphe : « Première idée : … Par exemple, en … (date), à … (lieu), … Cela montre que … » Pour un croquis : « Légende : I. … (titre de partie) ; figuré : … »"
+exemples:
+  - enonce: "Question : « Comment le pouvoir des rois de France augmente-t-il du Xe au XVe siècle ? » Propose un plan de développement construit."
+    solution: "Introduction : en 987, le roi n'a de pouvoir que sur son domaine. Idée 1 : il étend son domaine (exemple : Normandie en 1204). Idée 2 : il construit une administration et lève des impôts (exemple : baillis, taille). Conclusion : à la fin de la guerre de Cent Ans (1453), le roi est beaucoup plus puissant."
+    commentaire: "Chaque paragraphe contient un fait précis daté ; la conclusion répond à la question."
+  - enonce: "Réaliser un croquis des inégalités de richesse dans le monde : quelle démarche suivre ?"
+    solution: "Choisir un fond de carte du monde, un titre (« Richesse et pauvreté dans le monde »), trois zones de couleur (pays riches, émergents, pauvres), des figurés explicités dans la légende, quelques noms de pays ou d'ensembles, et classer la légende en parties (I. Pays riches ; II. Pays émergents ; III. Pays pauvres)."
+    commentaire: "Un croquis simplifie : on ne reproduit pas tous les détails d'une carte, on choisit ce qui répond à la question."
+  - enonce: "Justifier une réponse : « Le réchauffement climatique a-t-il les mêmes effets partout ? »"
+    solution: "Hypothèse : non. Justification : en montagne, les glaciers fondent ; sur les littoraux, la mer monte ; en zones sèches, les sécheresses s'aggravent. Chaque fait est associé à une région."
+    commentaire: "Justifier, c'est donner un fait précis qui appuie l'affirmation."
+contreExemples:
+  - enonce: "« Un développement construit, c'est un texte qui recopie le cours. »"
+    pourquoiFaux: "Il faut répondre à une question précise, organiser ses idées en paragraphes et les prouver avec des exemples."
+  - enonce: "« Un croquis, c'est un dessin le plus joli possible. »"
+    pourquoiFaux: "Un croquis est un schéma simple, avec un titre, une légende organisée et des figurés cohérents ; la lisibilité compte plus que le dessin."
+  - enonce: "« Raisonner, c'est donner son opinion personnelle. »"
+    pourquoiFaux: "En histoire-géographie, on justifie par des faits, des documents et des connaissances, et pas seulement par une opinion."
+erreursFrequentes:
+  - erreur: "Écrire sans répondre à la question posée."
+    cause: "L'élève raconte tout ce qu'il sait sur le thème sans lire précisément la question."
+    commentAider: "Souligner le verbe et le mot-clé de la question, puis relire la conclusion pour vérifier qu'elle y répond."
+  - erreur: "Une légende de croquis en liste désordonnée, sans titres de parties."
+    cause: "L'élève ajoute les figurés au fur et à mesure sans plan."
+    commentAider: "Faire d'abord le plan de la légende (trois parties maximum), puis choisir les couleurs."
+expliquer:
+  - "Entraîner l'élève à « prouver » à l'oral : chaque affirmation est suivie de « parce que » et d'un fait précis (date, lieu, nom)."
+  - "Faire un croquis d'un trajet quotidien (de la maison au collège) avec légende organisée pour comprendre la logique d'un figuré, puis transposer à un territoire."
+questions:
+  - question: "Quelles sont les étapes d'un paragraphe argumenté ?"
+    reponseAttendue: "J'affirme, je prouve avec un fait précis (date, lieu, nom), j'explique."
+  - question: "Que doit contenir un croquis ?"
+    reponseAttendue: "Un titre, un fond de carte, des figurés, une légende organisée, des noms de lieux (nomenclature)."
+  - question: "Comment vérifier une hypothèse en histoire-géographie ?"
+    reponseAttendue: "En cherchant dans des documents et dans ses connaissances des faits précis qui confirment ou non l'hypothèse."
+  - question: "Pourquoi employer le vocabulaire de la discipline ?"
+    reponseAttendue: "Pour être précis et se faire comprendre : chaque mot (seigneurie, aléa, ODD…) a un sens exact."
+vocabulaire:
+  - terme: "hypothèse"
+    definition: "Réponse possible à une question, que l'on cherche ensuite à vérifier."
+  - terme: "développement construit"
+    definition: "Texte organisé en introduction, paragraphes argumentés et conclusion, qui répond à une question."
+  - terme: "croquis"
+    definition: "Carte simplifiée qui répond à une question, avec une légende organisée."
+  - terme: "figuré"
+    definition: "Signe (couleur, point, flèche, hachure) qui représente une information sur une carte."
+pourAllerPlusLoin: |
+  Facultatif : en fin de cycle, l'élève peut être amené à réaliser un diaporama ou une production audiovisuelle, et à argumenter à l'oral en s'appuyant sur des notes.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Valable de la 5e à la 3e ; exemples tirés de la 5e, la démarche est générale."
+  majLe: 2026-12-02

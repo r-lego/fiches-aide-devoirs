@@ -1,0 +1,97 @@
+id: histoire-geo/empire-romain-conquetes-romanisation-6e
+titre: "L'empire romain : conquêtes, paix romaine et romanisation"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.empire-romain
+prerequis:
+  - histoire-geo/rome-mythe-fondation-6e
+voirAussi:
+  - histoire-geo/chretiens-empire-romain-6e
+  - histoire-geo/route-soie-chine-han-6e
+dureeLecture: 5
+enBref: >
+  Par une suite de conquêtes, Rome construit un immense empire autour de la Méditerranée, rassemblant des peuples
+  très différents. Son unité repose sur le pouvoir de l'empereur, sur la romanisation et sur le prestige de Rome.
+  La paix romaine favorise les échanges.
+programme:
+  attendus:
+    - "Comprendre que l'enchaînement des conquêtes aboutit à un vaste empire marqué par la diversité des sociétés et des cultures."
+    - "Savoir que son unité est assurée par le pouvoir impérial, la romanisation et le mythe prestigieux de l'Urbs (Rome)."
+    - "Se rappeler la conquête de la Gaule par César, abordée en CM1."
+  horsProgramme:
+    - "Histoire politique détaillée (guerres civiles, liste des empereurs) : on retient les grandes lignes."
+    - "Fin de l'empire d'Occident : elle n'est pas dans le programme de 6e."
+comprendre: |
+  Rome, d'abord une cité, étend peu à peu son territoire par des **conquêtes** : l'Italie, puis les rivages de la
+  Méditerranée, et la **Gaule**, conquise par **Jules César** entre 58 et 51 av. J.-C. (la bataille d'Alésia a lieu en
+  52 av. J.-C.). En **27 av. J.-C.**, **Auguste** devient le premier **empereur** : Rome n'est plus une république, le
+  pouvoir est concentré dans les mains d'un seul homme. L'empire est alors très vaste, autour de la Méditerranée que
+  les Romains appellent *Mare nostrum* (« notre mer »). Il atteint son extension maximale au début du IIe siècle ap. J.-C., sous
+  l'empereur **Trajan** (117).
+  Comment tenir un territoire si grand et si divers ? Par **l'empereur** et l'armée, qui gardent les frontières (le *limes*),
+  par la **romanisation** et par le prestige de **Rome** (l'*Urbs*, « la Ville »), capitale et modèle. La romanisation
+  est la diffusion du mode de vie romain : le latin, le droit, des villes construites sur le même modèle (forum, thermes,
+  théâtres, amphithéâtres), des routes, des aqueducs (comme le pont du Gard, en Gaule). Beaucoup d'habitants
+  gardent pourtant leurs langues et leurs cultures. En 212 ap. J.-C., l'empereur Caracalla accorde la citoyenneté romaine à presque tous
+  les hommes libres de l'empire.
+  La **paix romaine** (*Pax romana*) désigne la longue période, surtout aux Ier et IIe siècles, où l'empire connaît relativement peu de guerres à
+  l'intérieur, ce qui favorise le commerce et les échanges.
+methode:
+  etapes:
+    - "Lire la carte : quel est le titre, quelle date, quelles régions l'empire couvre-t-il ?"
+    - "Repérer Rome, la Méditerranée et la Gaule, puis les frontières."
+    - "Identifier le document (monument, inscription, texte) : que montre-t-il de la romanisation ?"
+    - "Relever des éléments romains (latin, forum, route, thermes) et des éléments locaux."
+    - "Conclure : « L'empire est uni par… mais reste divers car… »"
+  redaction: "Modèle : « Rome conquiert … Auguste devient empereur en … L'empire est unifié par … Ce monument montre la romanisation parce que … »"
+exemples:
+  - enonce: "Question de cours : « Comment l'empire romain, immense et divers, tient-il ensemble ? »"
+    solution: "Par le pouvoir de l'empereur et de l'armée, par la romanisation (latin, droit, villes et routes) et par le prestige de Rome."
+  - enonce: "Le pont du Gard, aqueduc construit au Ier siècle ap. J.-C. en Gaule romaine."
+    solution: "Il montre la romanisation : les Romains construisent des ouvrages d'ingénierie pour amener l'eau dans les villes comme Nîmes."
+  - enonce: "Une carte historique montre l'empire romain autour de la Méditerranée au IIe siècle ap. J.-C., avec Rome, la Gaule et la Syrie."
+    solution: "On y voit l'étendue de l'empire sur trois continents (Europe, Afrique du Nord, Asie), avec la Méditerranée en son centre."
+    commentaire: "La carte permet de revoir les repères spatiaux du programme."
+contreExemples:
+  - enonce: "« Tous les habitants de l'empire romain parlaient latin et vivaient comme à Rome. »"
+    pourquoiFaux: "La romanisation est progressive et inégale : beaucoup gardaient leurs langues, croyances et coutumes, surtout à la campagne."
+  - enonce: "« Auguste est le premier roi de Rome. »"
+    pourquoiFaux: "Auguste est le premier empereur ; Rome a connu des rois avant la République, selon la tradition."
+erreursFrequentes:
+  - erreur: "Confondre république et empire, ou ne pas savoir qui est César."
+    cause: "Jules César est célèbre mais n'a pas été empereur ; Auguste est son fils adoptif et le premier empereur."
+    commentAider: "Faire une frise : fondation légendaire (753), République, conquête de la Gaule (58-51), Auguste (27 av. J.-C.)."
+expliquer:
+  - "Chercher autour de chez soi des traces romaines (noms de villes, mots latins, vestiges, routes) pour comprendre la romanisation."
+  - "Comparer l'empire à une grande entreprise : un chef, des règles communes, une langue de travail, mais des équipes très différentes."
+questions:
+  - question: "Qui est Auguste ? En quelle année devient-il empereur ?"
+    reponseAttendue: "Le premier empereur romain ; en 27 av. J.-C."
+  - question: "Qu'est-ce que la romanisation ? Donne deux exemples."
+    reponseAttendue: "La diffusion du mode de vie romain : latin, droit, villes avec forum et thermes, routes, aqueducs."
+  - question: "Comment appelle-t-on la Méditerranée dans l'empire romain ?"
+    reponseAttendue: "*Mare nostrum*, « notre mer »."
+  - question: "Que désigne l'Urbs ?"
+    reponseAttendue: "La ville de Rome (« la Ville »), capitale prestigieuse de l'empire."
+vocabulaire:
+  - terme: "empire"
+    definition: "Vaste territoire formé de peuples différents, dirigé par un empereur."
+  - terme: "romanisation"
+    definition: "Diffusion de la langue, des lois et du mode de vie romains dans l'empire."
+  - terme: "empereur"
+    definition: "Chef de l'empire romain (premier : Auguste, en 27 av. J.-C.)."
+  - terme: "Urbs"
+    definition: "Mot latin pour désigner Rome, « la Ville »."
+  - terme: "paix romaine"
+    definition: "Période de relative paix intérieure et d'échanges dans l'empire, surtout aux Ier et IIe siècles."
+pourAllerPlusLoin: |
+  Facultatif : l'édit de Caracalla (212) étend la citoyenneté romaine. Le *limes* désigne les fortifications et
+  frontières de l'empire.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

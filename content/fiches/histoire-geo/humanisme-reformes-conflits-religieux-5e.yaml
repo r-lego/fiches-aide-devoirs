@@ -1,0 +1,90 @@
+id: histoire-geo/humanisme-reformes-conflits-religieux-5e
+titre: "Humanisme, réformes et conflits religieux"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t3-humanisme-reformes-conflits-religieux
+prerequis:
+  - histoire-geo/charles-quint-soliman-5e
+voirAussi:
+  - histoire-geo/prince-renaissance-roi-absolu-5e
+dureeLecture: 6
+enBref: >
+  Aux XVe et XVIe siècles, l'Europe change : l'imprimerie diffuse les idées, les humanistes redécouvrent les textes anciens, des savants
+  et des artistes innovent, et l'Église est contestée. L'élève comprend comment ces bouleversements transforment la religion et les
+  rapports entre les pouvoirs politiques et la religion, jusqu'aux guerres de religion en France.
+programme:
+  attendus:
+    - "Comprendre les bouleversements scientifiques, techniques, culturels et religieux que connaît l'Europe de la Renaissance."
+    - "Réinterroger les relations entre pouvoirs politiques et religion."
+  horsProgramme:
+    - "Les différences théologiques détaillées entre luthériens, calvinistes et catholiques."
+    - "Le détail des étapes de chaque guerre de religion."
+comprendre: |
+  La **Renaissance** désigne la période où les Européens redécouvrent les textes et l'art de l'Antiquité et inventent de nouvelles
+  façons de penser. L'**imprimerie**, mise au point par Gutenberg vers 1450 à Mayence, permet de diffuser beaucoup plus de livres
+  et d'idées. Les **humanistes**, comme Érasme, font confiance à l'être humain, à l'éducation et à l'esprit critique. Des artistes
+  (Léonard de Vinci) et des savants (Copernic, qui place le Soleil au centre en 1543) renouvellent l'art et la science.
+  Au même moment, des chrétiens critiquent l'Église catholique. En **1517**, le moine allemand **Martin Luther** publie ses
+  critiques à Wittenberg ; c'est le début de la **Réforme**. Calvin, installé à Genève, diffuse aussi ses idées à partir de 1536.
+  Les chrétiens sont désormais divisés entre **catholiques** et **protestants**. L'Église catholique réagit au concile de Trente
+  (1545-1563). Les rois doivent choisir une attitude face à ces divisions. En France, les **guerres de religion** (1562-1598)
+  opposent catholiques et protestants ; le massacre de la **Saint-Barthélemy** a lieu en août 1572. Elles se terminent par l'**édit
+  de Nantes** (1598), signé par Henri IV, qui accorde aux protestants une certaine liberté de culte.
+methode:
+  etapes:
+    - "Placer sur une frise : vers 1450 (imprimerie), 1517 (Luther), 1536 (Calvin), 1545-1563 (Trente), 1562 (début des guerres de religion en France), 1572, 1598."
+    - "Pour un humaniste, un artiste ou un savant : noter son pays, son domaine, ce qu'il apporte de nouveau."
+    - "Distinguer les causes religieuses et politiques d'un conflit (qui veut quoi : fidèles, rois, grandes familles)."
+    - "Conclure sur la relation entre le roi et la religion : tolérance, interdiction, compromis."
+  redaction: "Modèle : « L'imprimerie permet … donc les idées de Luther … Le roi de France … » Toujours dater les événements."
+exemples:
+  - enonce: "En quoi l'imprimerie change-t-elle l'Europe ?"
+    solution: "Elle permet de fabriquer beaucoup de livres à moindre coût, ce qui diffuse rapidement les idées (humanistes, scientifiques, religieuses). Les écrits de Luther, par exemple, sont imprimés et lus dans toute l'Europe."
+    commentaire: "Les élèves peuvent comparer avec Internet aujourd'hui : un moyen nouveau de diffuser des idées."
+  - enonce: "Qui est Luther, et qu'est-ce que la Réforme ?"
+    solution: "Martin Luther est un moine allemand qui critique des pratiques de l'Église catholique à partir de 1517. Ses idées entraînent la naissance des Églises protestantes : c'est la Réforme."
+    commentaire: "Calvin (à Genève) est l'autre grand réformateur à connaître à ce niveau."
+  - enonce: "Comment l'édit de Nantes met-il fin aux guerres de religion en France ?"
+    solution: "En 1598, Henri IV accorde aux protestants une liberté de culte limitée et des places de sûreté, tout en gardant la religion catholique comme religion du royaume. Il rétablit la paix par un compromis."
+    commentaire: "L'édit sera révoqué en 1685 par Louis XIV."
+contreExemples:
+  - enonce: "« Les guerres de religion opposent les chrétiens et les musulmans. »"
+    pourquoiFaux: "Les guerres de religion en France opposent des chrétiens catholiques et des chrétiens protestants."
+  - enonce: "« La Renaissance, c'est la fin de la religion. »"
+    pourquoiFaux: "La religion reste très importante ; les humanistes sont presque tous chrétiens. Ce qui change, c'est la manière de lire les textes et de penser."
+  - enonce: "« Gutenberg a inventé l'écriture. »"
+    pourquoiFaux: "L'écriture existe depuis des millénaires. Gutenberg perfectionne vers 1450 l'imprimerie à caractères mobiles en Europe."
+erreursFrequentes:
+  - erreur: "Mélanger Renaissance, humanisme et Réforme."
+    cause: "Les trois sont contemporains et liés, mais ne désignent pas la même chose."
+    commentAider: "Faire un tableau : Renaissance (période et art), humanisme (idées), Réforme (division de l'Église)."
+expliquer:
+  - "Demander à l'élève de comparer la diffusion d'une idée avant et après l'imprimerie (copier un livre à la main : des mois ; imprimer : des centaines d'exemplaires)."
+  - "Relier au thème du roi : à ton avis, un roi catholique doit-il accepter des sujets protestants ? Faire lister les arguments de chaque camp, sans prendre parti."
+questions:
+  - question: "Qu'est-ce que l'humanisme ?"
+    reponseAttendue: "Un mouvement de la Renaissance qui redécouvre les textes de l'Antiquité et fait confiance à l'être humain, à l'éducation et à l'esprit critique."
+  - question: "En quelle année Luther publie-t-il ses critiques, et quelle division en résulte-t-il ?"
+    reponseAttendue: "En 1517 ; la division entre catholiques et protestants."
+  - question: "Quelle invention permet de diffuser les idées plus vite vers 1450 ?"
+    reponseAttendue: "L'imprimerie (Gutenberg)."
+  - question: "Quel texte met fin aux guerres de religion en France, et en quelle année ?"
+    reponseAttendue: "L'édit de Nantes, en 1598, signé par Henri IV."
+vocabulaire:
+  - terme: "humaniste"
+    definition: "Lettré de la Renaissance qui étudie les textes anciens et valorise l'être humain et l'éducation."
+  - terme: "protestant"
+    definition: "Chrétien appartenant à une Église née de la Réforme (luthérienne, calviniste…)."
+  - terme: "édit"
+    definition: "Décision officielle prise par le roi."
+pourAllerPlusLoin: |
+  Facultatif : Érasme publie L'Éloge de la folie en 1511 ; Rabelais écrit Pantagruel en 1532. La paix d'Augsbourg (1555) règle le conflit religieux
+  dans le Saint-Empire. Ces repères ne sont pas imposés par le programme, pas plus que les dates et noms donnés dans « Comprendre » (1450, 1517, 1536, 1562-1598, 1572, 1598) : ce sont des choix usuels.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "pourAllerPlusLoin : ajout que les dates (1450, 1517, 1536, 1572, 1598) ne sont pas imposées par le programme. Dates vérifiées ; présentation factuelle et neutre."
+  majLe: 2026-12-02

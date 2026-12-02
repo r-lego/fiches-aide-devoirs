@@ -1,0 +1,98 @@
+id: histoire-geo/union-europeenne-territoire-3e
+titre: "L'Union européenne, un nouveau territoire de référence et d'appartenance"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t3-ue-territoire-reference
+prerequis:
+  - histoire-geo/construction-europeenne-3e
+voirAussi:
+  - histoire-geo/france-europe-monde-3e
+dureeLecture: 6
+enBref: >
+  L'Union européenne est un territoire de 27 États membres, avec des politiques communes. La France y occupe une
+  position centrale et en tire un potentiel. L'étude comprend l'examen d'une région transfrontalière, où la frontière
+  devient un lieu de coopération.
+programme:
+  attendus:
+    - "Connaître les caractéristiques du territoire de l'Union européenne."
+    - "Comprendre la position du territoire français dans cette géographie européenne et le potentiel que l'UE représente pour la France."
+    - "Examiner une région transfrontalière."
+  horsProgramme:
+    - "Le détail de toutes les politiques européennes."
+    - "L'étude de plusieurs régions transfrontalières : une seule est demandée, au choix du professeur."
+comprendre: |
+  L'Union européenne (UE) compte 27 États membres depuis le départ du Royaume-Uni en 2020. Elle regroupe environ
+  450 millions d'habitants et ses institutions siègent notamment à Bruxelles, Strasbourg et Luxembourg. Son
+  territoire est varié : des plaines, des montagnes, des littoraux, des îles, des régions riches et d'autres moins développées.
+  Une zone centrale très peuplée et bien connectée, allant du sud de l'Angleterre au nord de l'Italie, concentre
+  beaucoup de richesses ; des régions plus éloignées (périphéries) sont moins développées. L'UE mène des politiques
+  territoriales : aides aux régions moins développées (fonds européens), grands réseaux de transport, politique agricole
+  commune, circulation libre des personnes dans l'espace Schengen. La France occupe une position de carrefour : elle est le
+  pays le plus étendu de l'Union, ouvert sur l'Atlantique et la Méditerranée, relié à l'Allemagne, aux Pays-Bas, à l'Italie,
+  à l'Espagne. Elle bénéficie des échanges, des financements et d'un grand marché. Une **région transfrontalière** est un
+  espace de part et d'autre d'une frontière où des habitants travaillent, étudient et se déplacent : par exemple le Rhin
+  supérieur (France, Allemagne, Suisse) ou la région de Lille et de la Belgique.
+methode:
+  etapes:
+    - "Lire la carte de l'UE : États, capitales, frontières, grands axes."
+    - "Repérer la position de la France (voisins, façades maritimes, axes)."
+    - "Pour une région transfrontalière : repérer la frontière, les flux (travailleurs, transports) et les coopérations."
+    - "Pour un croquis : fond de carte de l'UE, centre et périphéries, axes, légende, titre."
+  redaction: "Modèle : « La région de … est située à la frontière entre … et … Elle illustre … par … »"
+exemples:
+  - enonce: "Question de cours : quelle est la position de la France dans l'Union européenne ?"
+    solution: "Elle est au cœur de l'Europe occidentale, à la jonction entre l'Europe du Nord et l'Europe du Sud, avec des façades sur l'Atlantique et la Méditerranée ; c'est le pays le plus vaste de l'UE."
+    commentaire: "C'est la position de carrefour qui donne un potentiel."
+  - enonce: "Que montre une région transfrontalière au choix, par exemple autour de Strasbourg (Rhin supérieur) ?"
+    solution: "Des habitants qui franchissent la frontière pour travailler, étudier ou consommer, des transports communs (tram transfrontalier, ponts) et des projets de coopération entre régions de pays voisins."
+    commentaire: "Le choix de la région revient à l'enseignant."
+  - enonce: "Citer une action de l'UE sur le territoire."
+    solution: "Les fonds européens financent des projets de transport, de recherche ou de développement local dans les régions ; l'espace Schengen permet de circuler sans contrôle aux frontières intérieures."
+    commentaire: "Réalisations concrètes qui rendent l'UE visible dans les territoires."
+contreExemples:
+  - enonce: "« L'UE est un seul pays. »"
+    pourquoiFaux: "Elle réunit des États souverains, qui décident ensemble de politiques communes mais gardent leurs propres gouvernements."
+  - enonce: "« Une frontière sépare toujours totalement deux territoires. »"
+    pourquoiFaux: "Dans une région transfrontalière, la frontière est traversée chaque jour par des travailleurs, des étudiants, des marchandises, avec des coopérations."
+erreursFrequentes:
+  - erreur: "Confondre Union européenne, Europe et zone euro."
+    cause: "Trois ensembles qui se recouvrent."
+    commentAider: "Trois cercles : continent, UE, zone euro."
+  - erreur: "Citer une seule région transfrontalière sans la situer."
+    cause: "L'élève retient un nom."
+    commentAider: "Placer la région sur la carte, indiquer les deux pays et un flux (travail, transport)."
+expliquer:
+  - "Montrer une pièce d'euro et une carte de l'UE : certains pays l'utilisent, d'autres non."
+  - "Prendre un exemple de voyage d'un pays à l'autre sans contrôle."
+  - "Faire dessiner la France au centre de ses voisins."
+questions:
+  - question: "Combien d'États compte l'UE aujourd'hui ?"
+    reponseAttendue: "27 États membres, depuis la sortie du Royaume-Uni en 2020."
+  - question: "Pourquoi la position de la France est-elle un atout ?"
+    reponseAttendue: "Elle est au carrefour de l'Europe, avec des façades maritimes et des liens avec de nombreux voisins."
+  - question: "Qu'est-ce qu'une région transfrontalière ? Donner un exemple."
+    reponseAttendue: "Un espace de part et d'autre d'une frontière, avec des échanges quotidiens ; par exemple le Rhin supérieur."
+  - question: "Citer une politique territoriale de l'UE."
+    reponseAttendue: "Aides aux régions, politique agricole commune, transports, espace Schengen."
+vocabulaire:
+  - terme: "Union européenne"
+    definition: "Organisation de 27 États européens qui mènent des politiques communes."
+  - terme: "région transfrontalière"
+    definition: "Espace de part et d'autre d'une frontière où se développent échanges et coopérations."
+  - terme: "fonds européens"
+    definition: "Aides financières de l'UE à des projets dans les territoires."
+  - terme: "espace Schengen"
+    definition: "Espace de libre circulation des personnes entre plusieurs pays européens."
+  - terme: "périphérie"
+    definition: "Espace éloigné d'un centre, souvent moins développé."
+pourAllerPlusLoin: |
+  Facultatif : la politique agricole commune (PAC) existe depuis 1962 ; les eurorégions sont des structures de coopération transfrontalière.
+  Non exigé au programme de 3e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "27 États, environ 450 millions d'habitants, sièges et PAC 1962 vérifiés ; chiffres à actualiser si l'UE change."
+  majLe: 2026-12-02

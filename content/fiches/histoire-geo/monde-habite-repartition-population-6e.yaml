@@ -1,0 +1,90 @@
+id: histoire-geo/monde-habite-repartition-population-6e
+titre: "Le monde habité : répartition de la population et formes d'occupation"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.monde-habite
+prerequis: []
+voirAussi:
+  - histoire-geo/littoraux-portuaire-touristique-6e
+  - histoire-geo/faible-densite-contraintes-biodiversite-6e
+dureeLecture: 5
+enBref: >
+  Les humains ne sont pas répartis également sur la Terre : certains espaces sont très peuplés, d'autres presque
+  vides. On cherche à expliquer cette inégalité, à voir ce qui change dans la longue durée et à connaître quelques
+  exemples de formes d'occupation de l'espace et leurs contraintes.
+programme:
+  attendus:
+    - "Savoir où sont les femmes et les hommes sur la Terre, expliquer l'inégal peuplement et connaître les dynamiques de peuplement en cours."
+    - "Découvrir par une approche de géo-histoire les permanences des grands foyers de population et leurs évolutions dans la longue durée."
+    - "Connaître quelques exemples concrets de formes d'occupation spatiale et des contraintes spécifiques qu'elles posent aux habitants."
+  horsProgramme:
+    - "Données chiffrées détaillées par pays : on retient des ordres de grandeur."
+    - "Théories démographiques (transition démographique) : programme du lycée ou du cycle 4."
+comprendre: |
+  Plus de **8 milliards** d'êtres humains vivent aujourd'hui sur Terre. Ils sont répartis très **inégalement**. Les grands
+  **foyers de population** sont l'**Asie de l'Est** (avec la Chine), l'**Asie du Sud** (avec l'Inde), l'**Europe** et
+  la côte est de l'Amérique du Nord. À l'inverse, de grands espaces sont presque vides : déserts (Sahara), régions
+  polaires et très froides, hautes montagnes, forêts très denses.
+  Comment expliquer ces écarts ? Par des facteurs **naturels** (climat favorable, plaines fertiles, eau, fleuves, littoraux) et
+  **historiques** (ancienneté de l'agriculture, des villes, des États). Ainsi, les grandes régions de peuplement actuelles
+  sont souvent des **foyers très anciens**, ce qui montre des **permanences** dans la longue durée. Mais les
+  populations évoluent : les villes grandissent (**urbanisation**), des personnes migrent, et certaines régions
+  gagnent beaucoup d'habitants (par exemple en Afrique) tandis que d'autres en gagnent peu.
+  La façon d'occuper l'espace varie : grandes métropoles très denses, campagnes, habitat dispersé ou regroupé, espaces
+  presque inhabités. Chaque cas pose des **contraintes** aux habitants : manque de logements ou d'espace en ville dense,
+  éloignement des services dans les espaces très peu peuplés. Le programme demande seulement quelques exemples concrets.
+methode:
+  etapes:
+    - "Lire le titre, la légende et l'échelle d'une carte de la population mondiale."
+    - "Repérer les zones les plus peuplées et les moins peuplées et les nommer."
+    - "Rechercher des explications : climat, relief, eau, histoire."
+    - "Comparer avec une carte plus ancienne ou des documents : qu'est-ce qui reste, qu'est-ce qui change ?"
+    - "Présenter un exemple concret de contraintes pour les habitants d'un lieu."
+  redaction: "Modèle : « La population mondiale est inégalement répartie : elle est concentrée en … et rare en … Cela s'explique par … Les habitants de … doivent faire face à … »"
+exemples:
+  - enonce: "Question de cours : « Cite deux grands foyers de population mondiaux et un espace presque vide. »"
+    solution: "Par exemple l'Asie de l'Est et l'Asie du Sud (ou l'Europe) ; le Sahara (ou les régions polaires, ou la forêt amazonienne)."
+  - enonce: "Une carte montre que les fleuves et les littoraux sont très peuplés et que les déserts sont presque vides."
+    solution: "L'eau, les terres fertiles et les échanges favorisent le peuplement, tandis que la sécheresse ou le froid le limitent."
+  - enonce: "On compare la vie dans un quartier très dense d'une métropole et dans un village isolé de montagne."
+    solution: "Contraintes différentes : à la ville, manque de place et de logements ; en montagne isolée, éloignement des services et des transports. Les deux exemples sont concrets, au choix du professeur."
+contreExemples:
+  - enonce: "« La population se répartit à peu près également sur toute la Terre. »"
+    pourquoiFaux: "Elle est très inégalement répartie : quelques régions concentrent la majorité de la population."
+  - enonce: "« Un espace peu peuplé est un espace sans habitants. »"
+    pourquoiFaux: "Il y a des habitants, mais en petit nombre au kilomètre carré."
+erreursFrequentes:
+  - erreur: "Confondre une grande surface et une forte population."
+    cause: "On regarde la taille d'un pays sans regarder le nombre d'habitants ni la densité."
+    commentAider: "Comparer un pays très grand mais peu peuplé et un pays petit très peuplé, avec la notion de densité (habitants par km²)."
+expliquer:
+  - "Faire colorier une carte muette du monde selon les zones très peuplées et peu peuplées."
+  - "Comparer la carte de la population et celle des fleuves, des plaines et des déserts."
+questions:
+  - question: "Combien d'êtres humains y a-t-il sur Terre, environ ?"
+    reponseAttendue: "Plus de 8 milliards."
+  - question: "Quels sont les grands foyers de population du monde ?"
+    reponseAttendue: "Asie de l'Est, Asie du Sud, Europe, côte est de l'Amérique du Nord (réponse attendue : quelques-uns)."
+  - question: "Donne deux raisons qui expliquent qu'un espace soit peu peuplé."
+    reponseAttendue: "Climat difficile (désert, froid), relief, manque d'eau, forêt dense."
+  - question: "Les grands foyers de population ont-ils beaucoup changé dans la longue durée ?"
+    reponseAttendue: "Beaucoup sont anciens et restent des foyers majeurs : il y a des permanences, avec des évolutions."
+vocabulaire:
+  - terme: "densité de population"
+    definition: "Nombre d'habitants par kilomètre carré."
+  - terme: "foyer de population"
+    definition: "Région où vit une très grande partie de la population."
+  - terme: "peuplement"
+    definition: "Façon dont les habitants sont répartis et installés sur un espace."
+  - terme: "urbanisation"
+    definition: "Augmentation de la part de la population qui vit en ville."
+pourAllerPlusLoin: |
+  Facultatif : les géographes appellent parfois « écoumène » les espaces habités et « anécoumène » ceux qui ne le sont pas ; ce vocabulaire n'est pas à exiger en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

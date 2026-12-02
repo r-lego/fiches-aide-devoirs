@@ -1,0 +1,93 @@
+id: histoire-geo/cites-grecques-democratie-athenes-6e
+titre: "Le monde des cités grecques et la démocratie à Athènes"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.recits-fondateurs-mediterranee
+prerequis: []
+voirAussi:
+  - histoire-geo/rome-mythe-fondation-6e
+dureeLecture: 5
+enBref: >
+  Les Grecs vivent dans de nombreuses cités indépendantes, parfois rivales, mais partagent une même langue, des
+  dieux et des fêtes. À Athènes, au Ve siècle av. J.-C., les citoyens décident ensemble des affaires de la cité :
+  c'est la démocratie. Elle est réservée à une minorité d'habitants.
+programme:
+  attendus:
+    - "Savoir ce qui forme l'univers culturel commun des Grecs vivant dans des cités rivales."
+    - "Comprendre dans quelles conditions la démocratie naît à Athènes."
+    - "Distinguer faits historiques et croyances (mythes, dieux), en les replaçant dans leur contexte."
+  horsProgramme:
+    - "Détail des institutions athéniennes et des guerres entre cités : on garde les grandes idées."
+    - "Étude de plusieurs cités en profondeur : Athènes sert de cas central."
+comprendre: |
+  La **Grèce antique** n'est pas un seul pays, mais un ensemble de **cités** (en grec, *poleis*), c'est-à-dire de petites
+  villes avec leur territoire et leur gouvernement, comme Athènes, Sparte ou Corinthe. Elles sont souvent
+  **rivales**, mais les Grecs se sentent liés : ils parlent la même langue, honorent les mêmes dieux (Zeus, Athéna,
+  Apollon…), consultent des sanctuaires comme celui de Delphes et se réunissent pour des fêtes et des concours, comme
+  les Jeux olympiques (dont la tradition place le début en 776 av. J.-C.). Ce sont des croyances et des pratiques
+  religieuses, qu'on étudie comme des faits culturels.
+  À **Athènes**, après des réformes menées à la fin du VIe siècle av. J.-C., notamment par **Clisthène** (vers 508-507 av. J.-C.),
+  les citoyens prennent part aux décisions : c'est la **démocratie**, mot qui signifie « pouvoir du peuple ». Au
+  Ve siècle av. J.-C., sous **Périclès**, elle est bien installée. Les citoyens se réunissent en assemblée sur la colline de la Pnyx,
+  discutent et votent les lois ; beaucoup de responsables sont tirés au sort.
+  Mais la citoyenneté est réservée aux hommes adultes nés de parents athéniens : les **femmes**, les **étrangers** et les
+  **esclaves** n'y ont pas droit. La démocratie athénienne n'est donc pas celle d'aujourd'hui.
+methode:
+  etapes:
+    - "Situer la Grèce et Athènes sur une carte de la Méditerranée."
+    - "Identifier le document (texte, vase, plan, vestige) : quel est son thème, qui l'a produit, quand ?"
+    - "Distinguer ce qui relève de la croyance (dieux, mythes) de ce qui relève des faits (institutions, lieux, dates)."
+    - "Relever qui participe au pouvoir et qui en est exclu."
+    - "Rédiger quelques lignes : « À Athènes, les citoyens… mais… »"
+  redaction: "Modèle : « La démocratie athénienne est le pouvoir des … Elle naît à la fin du VIe siècle av. J.-C. Elle est réservée aux … »"
+exemples:
+  - enonce: "Question de cours : « Qu'est-ce qui rassemble les Grecs alors que leurs cités sont indépendantes et parfois en guerre ? »"
+    solution: "Leur langue, leurs dieux et leurs sanctuaires (comme Delphes), et leurs grandes fêtes (comme les Jeux olympiques)."
+  - enonce: "À Athènes, au Ve siècle av. J.-C., 6 000 citoyens environ se réunissent sur la Pnyx pour voter une décision."
+    solution: "C'est le fonctionnement de l'assemblée athénienne : les citoyens (hommes adultes) discutent et votent. Les femmes, les étrangers et les esclaves n'y participent pas."
+    commentaire: "Le nombre de participants variait ; on peut retenir l'idée d'assemblée de citoyens sans exiger de chiffre."
+  - enonce: "Le Parthénon, sur l'Acropole d'Athènes, est un temple dédié à la déesse Athéna, construit au Ve siècle av. J.-C."
+    solution: "Un vestige qui montre à la fois la religion des Athéniens et la richesse de la cité à l'époque de Périclès."
+contreExemples:
+  - enonce: "« Dans la démocratie athénienne, tout le monde votait. »"
+    pourquoiFaux: "Seuls les citoyens (hommes adultes nés de parents athéniens) votaient ; les femmes, les étrangers et les esclaves en étaient exclus."
+  - enonce: "« La Grèce antique était un pays unifié dirigé par un roi. »"
+    pourquoiFaux: "Elle était formée de cités indépendantes, souvent rivales, avec des régimes différents."
+erreursFrequentes:
+  - erreur: "Croire que la démocratie athénienne ressemble en tout point à la démocratie actuelle."
+    cause: "Le mot est le même, ce qui fait oublier les grandes différences (qui est citoyen, comment on décide)."
+    commentAider: "Faire un petit tableau « Athènes antique / aujourd'hui » : qui vote, comment on choisit les responsables."
+expliquer:
+  - "Comparer avec un conseil de classe où tous les élèves votent... sauf certains : cela fait voir ce que veut dire « citoyen » à Athènes."
+  - "Chercher des mots français venus du grec : démocratie, politique, théâtre, olympique."
+questions:
+  - question: "Qu'est-ce qu'une cité grecque ? Cite deux cités."
+    reponseAttendue: "Une ville avec son territoire et son gouvernement, indépendante ; par exemple Athènes, Sparte ou Corinthe."
+  - question: "Que partagent les Grecs malgré leurs rivalités ?"
+    reponseAttendue: "Une langue, des dieux, des sanctuaires, des fêtes et concours."
+  - question: "Que signifie « démocratie » ? Où naît-elle ?"
+    reponseAttendue: "Pouvoir du peuple ; à Athènes (fin du VIe siècle av. J.-C.)."
+  - question: "Qui est exclu de la citoyenneté à Athènes ?"
+    reponseAttendue: "Les femmes, les étrangers et les esclaves."
+vocabulaire:
+  - terme: "cité"
+    definition: "En Grèce antique, ville indépendante avec son territoire et son gouvernement."
+  - terme: "démocratie"
+    definition: "Régime où le pouvoir appartient au peuple, ou plus exactement aux citoyens."
+  - terme: "citoyen"
+    definition: "À Athènes, homme adulte né de parents athéniens qui participe aux décisions."
+  - terme: "polythéisme"
+    definition: "Croyance en plusieurs dieux."
+  - terme: "assemblée"
+    definition: "Réunion des citoyens qui discutent et votent."
+pourAllerPlusLoin: |
+  Facultatif : l'ostracisme permettait aux Athéniens de voter l'exil de dix ans d'une personne jugée dangereuse
+  pour la cité. Le théâtre est aussi une invention grecque.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

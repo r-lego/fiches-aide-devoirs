@@ -1,0 +1,94 @@
+id: histoire-geo/neolithique-revolution-6e
+titre: "La « révolution » néolithique : agriculture, élevage et sédentarisation"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.humanite-migrations
+prerequis:
+  - histoire-geo/prehistoire-debuts-humanite-6e
+voirAussi:
+  - histoire-geo/premiers-etats-ecritures-6e
+dureeLecture: 4
+enBref: >
+  Au néolithique, des groupes humains commencent à cultiver des plantes et à élever des animaux, puis à
+  s'installer durablement dans des villages. Ils transforment ainsi leur environnement. Cela ne se produit pas
+  au même moment partout dans le monde.
+programme:
+  attendus:
+    - "Comprendre que l'étude du néolithique interroge l'intervention des femmes et des hommes sur leur environnement."
+    - "Savoir que la sédentarisation et l'entrée dans l'agriculture et l'élevage se produisent à des moments différents selon les espaces géographiques observés."
+  horsProgramme:
+    - "Chronologie précise région par région : le programme insiste sur le fait que ces changements ont lieu à des moments différents, sans exiger de dates exactes."
+    - "Débats d'historiens sur le mot « révolution » : il est mis entre guillemets pour signaler que le changement est lent."
+comprendre: |
+  Pendant des centaines de milliers d'années, les humains ont vécu de chasse, de pêche et de cueillette, en se
+  déplaçant selon les saisons : on dit qu'ils étaient **nomades**. Au **néolithique**, dans plusieurs régions du monde,
+  des groupes apprennent à semer et récolter des plantes (c'est l'**agriculture**) et à garder des animaux (c'est
+  l'**élevage**). Une des plus anciennes régions concernées est le Croissant fertile, au Proche-Orient. D'autres
+  régions du monde, comme la Chine, ont connu l'agriculture indépendamment. Grâce aux récoltes et aux troupeaux, on peut
+  rester au même endroit : c'est la **sédentarisation**. Les humains construisent des villages, fabriquent des
+  poteries, polissent la pierre.
+  L'idée clé : les femmes et les hommes ne s'adaptent plus seulement à leur milieu, ils le **transforment** (défrichement
+  des terres, champs, enclos, nouvelles plantes et nouveaux animaux). On parle de « révolution » entre guillemets
+  parce que ce changement a pris de très longs siècles et ne s'est pas produit en même temps partout : l'agriculture arrive
+  plus tôt dans certaines régions que dans d'autres.
+  Pour l'adulte qui aide : veiller à ne pas présenter le néolithique comme un « progrès » sans conséquences ; on
+  peut simplement discuter ce que ce changement a modifié dans la vie des groupes.
+methode:
+  etapes:
+    - "Observer le document (carte, photo de fouille, objet) : que montre-t-il, de quel type de vie parle-t-il ?"
+    - "Chercher les traces de l'agriculture ou de l'élevage (graines, outils, ossements d'animaux domestiques, silos)."
+    - "Repérer les traces d'un habitat stable (maisons, village, poteries)."
+    - "Comparer avec la vie des chasseurs-cueilleurs nomades : qu'est-ce qui change ?"
+    - "Formuler la réponse : « Ce document prouve que… car… »"
+  redaction: "Modèle : « Avant le néolithique, les humains étaient … ; avec l'agriculture et l'élevage, ils … ce qui leur permet de … »"
+exemples:
+  - enonce: "Question de cours : « En quoi la vie d'un village néolithique est-elle différente de celle d'un groupe de chasseurs-cueilleurs ? »"
+    solution: "Le village néolithique reste au même endroit, cultive des champs et élève des animaux ; les chasseurs-cueilleurs se déplacent pour trouver leur nourriture dans la nature."
+  - enonce: "Une carte montre des zones où l'agriculture apparaît à des moments très différents (le Proche-Orient, la Chine, puis l'Europe plus tard). Que lit-on ?"
+    solution: "Que l'agriculture ne commence pas partout en même temps : elle apparaît d'abord dans certaines régions, puis se diffuse ailleurs, ou apparaît séparément."
+    commentaire: "C'est exactement le sens des « moments différents selon les espaces » du programme."
+  - enonce: "On retrouve dans une fouille des graines de céréales, une meule de pierre, des os de moutons et des poteries."
+    solution: "Ce sont des traces d'agriculture (céréales, meule), d'élevage (os de moutons) et de vie sédentaire (poteries, difficiles à transporter pour des nomades)."
+contreExemples:
+  - enonce: "« Au néolithique, tous les humains sont devenus agriculteurs en même temps. »"
+    pourquoiFaux: "Le changement s'est fait à des moments différents selon les régions, sur de longs siècles ; certains groupes sont restés chasseurs-cueilleurs."
+  - enonce: "« Le néolithique, c'est quand l'homme invente l'écriture. »"
+    pourquoiFaux: "L'écriture apparaît bien plus tard, avec les premiers États. Le néolithique est encore une période de la préhistoire."
+erreursFrequentes:
+  - erreur: "Penser qu'une « révolution » est un changement rapide, en quelques années."
+    cause: "Le mot « révolution » évoque des événements brusques (par exemple la Révolution française)."
+    commentAider: "Expliquer que les guillemets signalent un mot employé autrement : le changement dure des siècles. Faire calculer la durée sur une frise."
+expliquer:
+  - "Demander ce qu'on peut faire quand on reste un an au même endroit (planter, stocker, construire) et qu'on ne peut pas faire quand on se déplace tout le temps."
+  - "Comparer un champ cultivé et une prairie sauvage : dans quel cas l'humain a-t-il transformé le paysage ?"
+questions:
+  - question: "Quelles sont les deux grandes nouveautés du néolithique ?"
+    reponseAttendue: "L'agriculture et l'élevage (qui permettent la sédentarisation)."
+  - question: "Que veut dire « sédentarisation » ?"
+    reponseAttendue: "S'installer durablement au même endroit, par exemple dans un village, au lieu de se déplacer."
+  - question: "Pourquoi dit-on que les humains transforment leur environnement au néolithique ?"
+    reponseAttendue: "Parce qu'ils défrichent, cultivent des champs, construisent des villages et élèvent des animaux."
+  - question: "L'agriculture apparaît-elle au même moment partout ? Que montre la carte ?"
+    reponseAttendue: "Non : elle apparaît à des moments différents selon les régions."
+vocabulaire:
+  - terme: "néolithique"
+    definition: "Dernière période de la préhistoire, marquée par l'agriculture, l'élevage et la sédentarisation."
+  - terme: "nomade"
+    definition: "Qui se déplace régulièrement sans s'installer durablement."
+  - terme: "sédentarisation"
+    definition: "Passage à une vie fixée dans un lieu, dans des villages."
+  - terme: "agriculture"
+    definition: "Culture de plantes pour se nourrir."
+  - terme: "élevage"
+    definition: "Fait de garder et de faire se reproduire des animaux pour les utiliser."
+pourAllerPlusLoin: |
+  Facultatif : les premières poteries et les haches de pierre polie sont souvent citées pour reconnaître le
+  néolithique. Les conséquences de la sédentarisation (inégalités, chefs, échanges) pourront être revues avec les premiers États.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

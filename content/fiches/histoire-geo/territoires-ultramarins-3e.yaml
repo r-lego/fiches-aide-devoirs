@@ -1,0 +1,96 @@
+id: histoire-geo/territoires-ultramarins-3e
+titre: "Les territoires ultra-marins français : une problématique spécifique"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t2-territoires-ultra-marins
+prerequis:
+  - histoire-geo/amenagement-territoire-3e
+voirAussi:
+  - histoire-geo/france-europe-monde-3e
+dureeLecture: 6
+enBref: >
+  Les territoires ultra-marins français sont situés dans les océans Atlantique, Indien et Pacifique, loin de
+  la métropole. Éloignement, insularité, risques naturels, jeunesse de la population et richesses maritimes
+  créent une problématique d'aménagement spécifique. Ils donnent à la France une présence mondiale.
+programme:
+  attendus:
+    - "Connaître les territoires ultra-marins français à partir de cartes à différentes échelles."
+    - "Comprendre leur problématique spécifique à partir d'exemples concrets."
+  horsProgramme:
+    - "La liste détaillée de tous les statuts juridiques."
+    - "L'étude de tous les territoires un par un : quelques exemples suffisent, au choix du professeur."
+comprendre: |
+  Les territoires ultra-marins sont des territoires français situés hors d'Europe : dans les Caraïbes (Guadeloupe,
+  Martinique, Saint-Martin, Saint-Barthélemy), en Amérique du Sud (Guyane), dans l'océan Indien (La Réunion, Mayotte),
+  dans le Pacifique (Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna) et dans l'Atlantique Nord
+  (Saint-Pierre-et-Miquelon), ainsi que les Terres australes et antarctiques françaises. Ils ont des statuts
+  différents : par exemple la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte sont des départements
+  et régions d'outre-mer (DROM). Leur situation est spécifique : éloignement de la métropole, insularité (sauf la
+  Guyane), risques naturels (cyclones, séismes, volcans), population jeune, chômage souvent plus élevé que dans l'Hexagone,
+  économie dépendante du tourisme, de l'agriculture et des aides publiques. Ils ont aussi des atouts : biodiversité,
+  paysages, ressources de la mer, et le centre spatial de Kourou en Guyane, d'où partent des fusées européennes. Ces territoires donnent
+  à la France un vaste espace maritime, l'un des plus étendus du monde (plus de 10 millions de km²).
+methode:
+  etapes:
+    - "Situer le territoire étudié sur un planisphère (océan, hémisphère, distance à la métropole)."
+    - "Lire une carte à grande échelle : relief, habitat, activités, risques."
+    - "Repérer les contraintes (éloignement, risques, chômage) et les atouts (biodiversité, tourisme, espace)."
+    - "Rédiger une phrase de synthèse qui lie un atout et une contrainte."
+  redaction: "Modèle : « Le territoire de … se situe dans … à environ … km de la métropole. Il doit faire face à … mais il bénéficie de … »"
+exemples:
+  - enonce: "Question de cours : citer les cinq départements et régions d'outre-mer (DROM)."
+    solution: "La Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte."
+    commentaire: "Mayotte est un département depuis 2011."
+  - enonce: "Pourquoi la Guyane a-t-elle une situation spécifique ?"
+    solution: "Elle est située en Amérique du Sud, très étendue et en grande partie couverte par la forêt équatoriale, avec une population concentrée sur le littoral ; elle accueille le centre spatial de Kourou."
+    commentaire: "Un exemple parmi d'autres, au choix du professeur."
+  - enonce: "Pourquoi les territoires ultra-marins donnent-ils à la France une place particulière dans le monde ?"
+    solution: "Parce qu'ils sont répartis sur plusieurs océans et donnent à la France l'un des plus vastes espaces maritimes du monde, avec des ressources de la mer et une présence internationale."
+    commentaire: "Le lien avec la fiche « la France et l'Europe dans le monde » est direct."
+contreExemples:
+  - enonce: "« Les territoires ultra-marins sont des pays étrangers. »"
+    pourquoiFaux: "Ils font partie de la France, avec des statuts variés selon les territoires."
+  - enonce: "« Tous les territoires ultra-marins sont des îles tropicales avec les mêmes problèmes. »"
+    pourquoiFaux: "Ils sont situés dans des climats différents (Saint-Pierre-et-Miquelon, par exemple, est dans l'Atlantique Nord) et ont des situations variées."
+erreursFrequentes:
+  - erreur: "Confondre DROM et COM (collectivités d'outre-mer)."
+    cause: "Les statuts sont différents."
+    commentAider: "Apprendre les cinq DROM, puis constater que les autres territoires ont d'autres statuts."
+  - erreur: "Ne voir que les contraintes."
+    cause: "L'élève retient l'éloignement et les difficultés."
+    commentAider: "Faire une liste en deux colonnes : contraintes et atouts."
+expliquer:
+  - "Utiliser un planisphère où l'on place chaque territoire et sa distance à Paris."
+  - "Comparer l'heure et le climat de la métropole et d'un territoire ultra-marin."
+  - "Parler des risques naturels (cyclones, volcans) avec des exemples."
+questions:
+  - question: "Citer trois territoires ultra-marins français et leur océan."
+    reponseAttendue: "Par exemple La Réunion (océan Indien), la Martinique (Caraïbes, Atlantique), la Polynésie française (Pacifique)."
+  - question: "Quelles sont les cinq DROM ?"
+    reponseAttendue: "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte."
+  - question: "Citer deux difficultés propres à ces territoires."
+    reponseAttendue: "Éloignement, insularité, risques naturels, chômage, dépendance économique."
+  - question: "Citer deux atouts de ces territoires."
+    reponseAttendue: "Biodiversité, tourisme, ressources de la mer, espace spatial (Kourou), espace maritime."
+vocabulaire:
+  - terme: "outre-mer"
+    definition: "Ensemble des territoires français situés hors d'Europe."
+  - terme: "DROM"
+    definition: "Département et région d'outre-mer."
+  - terme: "insularité"
+    definition: "Situation d'un territoire qui est une île."
+  - terme: "domaine maritime"
+    definition: "Espace de mer sur lequel un État exerce des droits."
+  - terme: "biodiversité"
+    definition: "Diversité des espèces vivantes."
+pourAllerPlusLoin: |
+  Facultatif : la Nouvelle-Calédonie a un statut particulier ; les Terres australes et antarctiques françaises abritent des bases scientifiques.
+  Non exigé au programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Liste des territoires, DROM, Mayotte 2011 et ordre de grandeur de l'espace maritime (plus de 10 millions de km²) vérifiés."
+  majLe: 2026-12-02

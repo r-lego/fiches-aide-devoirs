@@ -1,0 +1,81 @@
+id: emc/majorite-numerique-6e
+titre: "Majorité numérique à 15 ans et risques des usages numériques"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.droits-vie-privee.responsabilite-pratiques-communicationnelles
+prerequis: []
+voirAussi:
+  - emc/identite-numerique-6e
+  - emc/emi-6e
+dureeLecture: 5
+enBref: >
+  Le législateur a fixé à quinze ans l'âge de la majorité numérique (loi du 7 juillet 2023). Pour comprendre
+  pourquoi, l'élève identifie les risques liés aux usages numériques : cyberharcèlement, désinformation,
+  risques pour la santé.
+programme:
+  attendus:
+    - "Identifier les risques liés aux usages numériques : cyberharcèlement, désinformation, risques pour la santé."
+    - "Comprendre pourquoi l'âge de la majorité numérique a été fixé à quinze ans par le législateur (loi du 7 juillet 2023)."
+    - "Prendre conscience de sa responsabilité dans ses pratiques communicationnelles."
+  horsProgramme:
+    - "Le détail des sanctions pénales et des procédures en cas de cyberharcèlement : ce n'est pas demandé en 6e."
+comprendre: |
+  La **majorité numérique** est l'âge à partir duquel un jeune peut décider seul de s'inscrire sur un réseau social.
+  Le législateur l'a fixé à **quinze ans** par la **loi du 7 juillet 2023** ; en dessous, l'accord d'un parent est prévu.
+  Attention : l'application concrète de cette loi dépend de conditions (notamment sa compatibilité avec le droit de
+  l'Union européenne) et la situation a pu évoluer : l'adulte peut vérifier ce qui s'applique aujourd'hui.
+  Cet âge a été choisi à cause des **risques** liés aux usages numériques :
+  - le **cyberharcèlement** : harcèlement répété par messages, photos, vidéos ou publications en ligne ;
+  - la **désinformation** : fausses informations diffusées volontairement ou non, qui peuvent tromper ;
+  - les **risques pour la santé** : fatigue, perte de sommeil, mal-être liés à un usage excessif.
+  L'élève a aussi une **responsabilité** dans ses pratiques : ce qu'il écrit, partage ou transmet a des effets sur les
+  autres. Le programme mentionne le **Safer Internet Day** (journée dédiée à un usage raisonné du numérique) comme
+  occasion de sensibilisation.
+  Pour l'adulte qui aide : en cas de cyberharcèlement, en parler à un adulte de confiance ; le 3018 est le numéro
+  national d'aide pour les violences numériques.
+methode:
+  etapes:
+    - "Décrire la situation : qui écrit, à qui, dans quel espace en ligne ?"
+    - "Identifier le risque : cyberharcèlement, désinformation, risque pour la santé."
+    - "Se demander quelle est la responsabilité de chacun (auteur, spectateur, destinataire)."
+    - "Conclure par un comportement responsable (ne pas relayer, signaler, en parler à un adulte)."
+exemples:
+  - enonce: "Un groupe de messagerie se moque chaque jour d'un élève. De quel risque s'agit-il, et que faire ?"
+    solution: "Du cyberharcèlement. La victime et les témoins doivent en parler à un adulte ; on ne relaie pas les messages."
+  - enonce: "Une fausse information circule sur un réseau social. Que peut-on faire avant de la partager ?"
+    solution: "Vérifier la source, la date et d'autres sites fiables ; ne pas partager si on doute."
+contreExemples:
+  - enonce: "« Le cyberharcèlement, ce n'est pas grave, ce n'est que du virtuel. »"
+    pourquoiFaux: "Ses effets sur la personne sont réels, et c'est un risque identifié par le programme."
+  - enonce: "« La majorité numérique, c'est l'âge de 18 ans. »"
+    pourquoiFaux: "Elle a été fixée à quinze ans par le législateur (loi du 7 juillet 2023), qui est différent de la majorité civile à 18 ans."
+erreursFrequentes:
+  - erreur: "Confondre majorité numérique et majorité civile."
+    cause: "Les deux utilisent le mot « majorité »."
+    commentAider: "Écrire les deux : 15 ans (âge fixé par la loi pour les réseaux sociaux), 18 ans (majorité civile)."
+expliquer:
+  - "Comparer avec d'autres âges légaux (aller seul à vélo, voter) pour montrer qu'un âge protège jusqu'à une certaine maturité."
+  - "Choisir un exemple de fausse information connue et la vérifier ensemble."
+questions:
+  - question: "À quel âge est fixée la majorité numérique en France, et par quelle loi ?"
+    reponseAttendue: "À quinze ans, par la loi du 7 juillet 2023."
+  - question: "Cite trois risques liés aux usages numériques."
+    reponseAttendue: "Cyberharcèlement, désinformation, risques pour la santé."
+  - question: "Que fais-tu si tu es témoin de cyberharcèlement ?"
+    reponseAttendue: "Je ne relaie pas, je soutiens la victime et j'en parle à un adulte."
+vocabulaire:
+  - terme: "majorité numérique"
+    definition: "Âge fixé par la loi du 7 juillet 2023 (15 ans) à partir duquel un jeune est prévu pouvoir s'inscrire seul sur un réseau social ; son application dépend de conditions."
+  - terme: "cyberharcèlement"
+    definition: "Harcèlement répété exercé par des moyens numériques."
+  - terme: "désinformation"
+    definition: "Diffusion d'informations fausses ou trompeuses."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Ajout (comprendre, vocabulaire, erreurs fréquentes) : l'application de la loi du 7 juillet 2023 dépend de conditions (compatibilité avec le droit de l'Union européenne) et la situation a pu évoluer ; formulation rendue prudente."
+      - "3018 (violences numériques) vérifié."
+  majLe: 2026-12-02

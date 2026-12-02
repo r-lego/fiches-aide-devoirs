@@ -1,0 +1,99 @@
+id: emc/laicite-6e
+titre: "La laïcité : un principe juridique, à l'école et dans la société"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.respecter-regles-laicite.laicite
+prerequis: []
+voirAussi:
+  - emc/liberte-de-conscience-6e
+dureeLecture: 5
+enBref: >
+  La laïcité garantit la liberté de conscience et l'égalité de tous les citoyens, quelles que soient leurs
+  croyances ou opinions. Elle repose sur la neutralité de l'État et le libre exercice des cultes (loi de 1905).
+  À l'école, elle protège chaque élève de toute pression.
+programme:
+  attendus:
+    - "Savoir que la laïcité garantit la liberté de conscience et l'égalité de tous, quelles que soient leurs croyances ou opinions ; neutralité de l'État à l'égard des religions et libre exercice des cultes (loi de 1905)."
+    - "Comprendre que la laïcité est un principe juridique et non une opinion : elle diffère de l'athéisme et de l'agnosticisme, qui sont des options philosophiques personnelles."
+    - "Comprendre que la laïcité à l'école protège la liberté de choix de chaque enfant : elle crée un espace neutre à l'abri des prosélytismes (loi du 15 mars 2004, Charte de la laïcité)."
+    - "Comprendre que la laïcité impose des règles à tous les membres de la communauté scolaire et prépare à vivre dans une communauté nationale où différentes opinions peuvent s'exprimer et être discutées dans le cadre de la loi."
+  horsProgramme:
+    - "Le détail de l'histoire du conflit entre l'Église et l'État avant 1905 : ce n'est pas exigé en 6e (les lois scolaires de 1881-1882 peuvent être mobilisées comme repère)."
+    - "Les débats d'actualité sur la laïcité : l'EMC se limite au cadre juridique."
+comprendre: |
+  La **laïcité** est un principe inscrit dans le droit français. Elle repose d'abord sur la **loi du 9 décembre
+  1905** de séparation des Églises et de l'État : l'État est **neutre** à l'égard des religions (il ne reconnaît,
+  ne salarie ni ne subventionne aucun culte, article 2) et assure la liberté de conscience et le **libre exercice
+  des cultes** (article 1). Elle garantit ainsi la **liberté de conscience** et l'**égalité** de tous les citoyens,
+  quelles que soient leurs croyances ou opinions.
+  La laïcité est **un principe juridique et non une opinion**. Elle n'oblige pas à croire ni à ne pas croire. Elle
+  diffère de l'**athéisme** (ne pas croire en Dieu) et de l'**agnosticisme** (considérer qu'on ne peut pas savoir si
+  Dieu existe ou ne pas se prononcer), qui sont des options philosophiques personnelles.
+  À l'**école**, la laïcité crée un espace neutre, à l'abri des pressions et du prosélytisme (action pour convaincre
+  autrui d'adopter sa religion ou ses opinions). La **loi du 15 mars 2004** interdit dans les écoles, collèges et
+  lycées publics le port de signes ou tenues par lesquels les élèves manifestent ostensiblement une appartenance
+  religieuse. La **Charte de la laïcité à l'École** rappelle ces principes. La laïcité impose des règles à tous les
+  membres de la communauté scolaire (élèves et personnels) ; elle prépare à vivre dans un pays où des opinions
+  différentes s'expriment et se discutent dans le cadre de la loi.
+methode:
+  etapes:
+    - "Identifier le lieu : sphère privée, espace public ou école publique."
+    - "Se demander quel principe est en jeu : liberté de conscience, égalité, neutralité de l'État."
+    - "Repérer le texte de référence : loi de 1905, loi du 15 mars 2004, Charte de la laïcité."
+    - "Conclure en distinguant ce que la règle protège (la liberté de chacun) de ce qu'elle impose."
+exemples:
+  - enonce: "Un élève demande si la laïcité interdit de croire en Dieu."
+    solution: "Non : elle garantit la liberté de croire, de ne pas croire ou de changer de croyance. C'est l'État qui est neutre, pas les personnes dans leur vie privée."
+  - enonce: "Pourquoi la loi de 1905 est-elle un texte de référence ?"
+    solution: "Elle sépare les Églises et l'État (9 décembre 1905), assure la liberté de conscience et garantit le libre exercice des cultes."
+  - enonce: "Pourquoi l'école publique a-t-elle des règles particulières ?"
+    solution: "Pour que chaque élève soit protégé de toute pression et puisse se forger son opinion librement (loi du 15 mars 2004, Charte de la laïcité)."
+contreExemples:
+  - enonce: "« La laïcité est une opinion, comme l'athéisme. »"
+    pourquoiFaux: "La laïcité est un principe juridique ; elle ne dit rien sur l'existence de Dieu, contrairement à l'athéisme ou à l'agnosticisme qui sont des positions personnelles."
+  - enonce: "« La laïcité interdit toute religion en France. »"
+    pourquoiFaux: "Elle garantit au contraire la liberté de conscience et le libre exercice des cultes ; c'est l'État qui reste neutre."
+erreursFrequentes:
+  - erreur: "Confondre laïcité et athéisme."
+    cause: "Le mot est associé à l'absence de religion."
+    commentAider: "Faire écrire deux définitions courtes : l'une pour l'athéisme (opinion), l'autre pour la laïcité (principe de l'État)."
+  - erreur: "Croire que la règle de l'école est la même partout."
+    cause: "Les élèves ne distinguent pas école, espace public et sphère privée."
+    commentAider: "Dresser un tableau à trois colonnes avec un exemple dans chaque lieu."
+expliquer:
+  - "Comparer l'école à un terrain de jeu où les règles sont les mêmes pour tous et protègent chacun."
+  - "Lire avec l'élève quelques phrases de la Charte de la laïcité à l'École, en reformulant."
+  - "Distinguer trois lieux : la maison (sphère privée), la rue (espace public), l'école publique."
+questions:
+  - question: "Que garantit la laïcité ?"
+    reponseAttendue: "La liberté de conscience et l'égalité de tous les citoyens, quelles que soient leurs croyances ou opinions."
+  - question: "En quelle année la loi de séparation des Églises et de l'État a-t-elle été adoptée, et que prévoit-elle ?"
+    reponseAttendue: "En 1905 (9 décembre) : neutralité de l'État, liberté de conscience et libre exercice des cultes."
+  - question: "En quoi la laïcité diffère-t-elle de l'athéisme ?"
+    reponseAttendue: "La laïcité est un principe juridique ; l'athéisme est une option philosophique personnelle."
+  - question: "Pourquoi dit-on que l'école laïque protège les élèves ?"
+    reponseAttendue: "Elle crée un espace neutre, à l'abri des pressions et du prosélytisme, où chacun garde sa liberté de choix."
+vocabulaire:
+  - terme: "laïcité"
+    definition: "Principe juridique garantissant la liberté de conscience, l'égalité de tous et la neutralité de l'État à l'égard des religions."
+  - terme: "neutralité"
+    definition: "Fait de ne favoriser ni défavoriser aucune religion ou opinion."
+  - terme: "culte"
+    definition: "Pratique religieuse organisée (cérémonie, prière)."
+  - terme: "prosélytisme"
+    definition: "Action visant à convaincre les autres d'adopter sa croyance ou ses opinions."
+  - terme: "athéisme"
+    definition: "Position de celui qui ne croit pas en Dieu."
+  - terme: "agnosticisme"
+    definition: "Position de celui qui estime qu'on ne peut pas savoir si Dieu existe, ou ne se prononce pas."
+pourAllerPlusLoin: |
+  Facultatif : les lois scolaires de 1881-1882 (Jules Ferry) ont rendu l'école publique gratuite, obligatoire et laïque ;
+  le programme les cite comme repères historiques. Ce n'est pas à exiger.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Textes vérifiés : loi du 9 décembre 1905 (art. 1 et 2), loi du 15 mars 2004, Charte ; contenu conforme à l'extrait et neutre."
+  majLe: 2026-12-02

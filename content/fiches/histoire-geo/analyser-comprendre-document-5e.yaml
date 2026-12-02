@@ -1,0 +1,93 @@
+id: histoire-geo/analyser-comprendre-document-5e
+titre: "Méthode : analyser et comprendre un document en histoire-géographie"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.competences.analyser-comprendre-document
+  - hg-c4-2020.histoire-geo.4e.competences.analyser-comprendre-document
+  - hg-c4-2020.histoire-geo.3e.competences.analyser-comprendre-document
+prerequis:
+  - histoire-geo/se-reperer-temps-espace-5e
+voirAussi:
+  - histoire-geo/raisonner-justifier-langages-5e
+dureeLecture: 5
+enBref: >
+  Fiche de méthode valable pour tout le cycle 4 (5e, 4e, 3e) : lire un document (texte, image, carte, graphique), l'identifier, comprendre
+  son sens général et son point de vue, en tirer des informations pour répondre à une question, puis le confronter à ses connaissances.
+programme:
+  attendus:
+    - "Comprendre le sens général d'un document."
+    - "Identifier le document et son point de vue particulier."
+    - "Extraire des informations pertinentes pour répondre à une question, les classer, les hiérarchiser."
+    - "Confronter un document à ce qu'on peut connaître par ailleurs du sujet et utiliser ses connaissances pour l'expliquer et exercer son esprit critique."
+  horsProgramme:
+    - "La critique historique avancée des sources (travail d'historien de métier) : on apprend à poser des questions simples sur l'auteur, la date et l'intention."
+comprendre: |
+  Un **document** (texte, tableau, photographie, caricature, carte, graphique) est une trace du passé ou une information sur le monde
+  d'aujourd'hui. Il ne dit pas « la vérité » toute seule : il a été produit par quelqu'un, à une date précise, avec une intention. Pour le
+  comprendre, on commence par l'**identifier** : sa nature (une lettre, un tableau, une loi, une carte), son **auteur**, sa **date**, sa
+  provenance. On cherche ensuite son **sens général** : de quoi parle-t-il ? On repère le **point de vue** de l'auteur (il soutient, critique,
+  raconte, décrit ?). On relève les informations utiles à la question posée, en les classant. Enfin on **confronte** le document à ce que l'on
+  sait déjà du sujet : confirme-t-il, complète-t-il, contredit-il ? Un document peut être exact et pourtant partial, car il montre un seul point de vue.
+methode:
+  etapes:
+    - "Identifier : nature du document, auteur, date, lieu, destinataire."
+    - "Comprendre le sens général : de quoi parle-t-il ? Résumer en une phrase."
+    - "Identifier le point de vue de l'auteur : à qui s'adresse-t-il, que veut-il montrer ou faire croire ?"
+    - "Prélever les informations utiles à la question (citer un mot, un chiffre, un détail visible) et les classer."
+    - "Confronter à ses connaissances : que sais-je de ce sujet ? Qu'est-ce que le document ajoute ou ne dit pas ?"
+    - "Conclure en répondant à la question posée avec une phrase rédigée."
+  redaction: "Modèle : « Ce document est … (nature), écrit / réalisé par … en … Il montre que … D'après moi, il faut le nuancer parce que … » Citer le document entre guillemets."
+exemples:
+  - enonce: "Un tableau montre Louis XIV en grand costume royal. Comment l'analyser ?"
+    solution: "On identifie : un portrait officiel de Louis XIV (peint en 1701 par Hyacinthe Rigaud). On décrit : le roi est debout, entouré des symboles du pouvoir (sceptre, manteau fleurdelisé, couronne posée près de lui). On en déduit le point de vue : le peintre veut montrer un roi puissant et majestueux. On confronte : on sait qu'il s'agit d'une image de propagande de la monarchie absolue."
+    commentaire: "L'élève doit distinguer ce que l'image montre (description) de ce qu'elle veut faire penser (point de vue)."
+  - enonce: "Un graphique donne l'évolution de la population mondiale de 1800 à 2022. Comment l'analyser ?"
+    solution: "On lit le titre, l'unité (milliards d'habitants) et les dates. On décrit : la courbe monte lentement puis plus vite au XXe siècle. On donne un chiffre précis (par exemple environ 1 milliard vers 1800, 8 milliards en 2022). On confronte à ce que l'on sait des progrès de la médecine."
+    commentaire: "Un graphique se lit toujours avec titre, unités et dates."
+  - enonce: "Un document est une affiche de propagande. Pourquoi faut-il se méfier de sa source ?"
+    solution: "Parce que son auteur veut convaincre : il choisit ce qu'il montre et ce qu'il cache. On identifie l'auteur, la date et l'intention, puis on compare avec d'autres sources."
+    commentaire: "Se méfier ne veut pas dire rejeter : une affiche de propagande est un document précieux pour comprendre ce que le pouvoir voulait faire croire."
+contreExemples:
+  - enonce: "« Un document ancien est forcément plus vrai qu'un récent. »"
+    pourquoiFaux: "L'âge ne garantit pas l'exactitude : un document ancien, comme un récent, a un auteur, un point de vue et une intention."
+  - enonce: "« Pour répondre à une question sur un document, il suffit de le recopier. »"
+    pourquoiFaux: "Il faut sélectionner les informations utiles, les expliquer avec ses connaissances et rédiger une réponse avec ses propres mots."
+  - enonce: "« Une photographie montre toujours la réalité telle qu'elle est. »"
+    pourquoiFaux: "Un photographe choisit le cadre, le moment et parfois retouche l'image : la photographie est un point de vue."
+erreursFrequentes:
+  - erreur: "Décrire le document sans dire ce qu'il prouve ou montre."
+    cause: "L'élève s'arrête à ce qu'il voit et ne passe pas à l'interprétation."
+    commentAider: "Poser la question : « Et donc ? Qu'est-ce que cela nous apprend sur l'époque ou le sujet ? »"
+  - erreur: "Oublier de citer l'auteur, la date ou la nature du document."
+    cause: "L'élève va directement au contenu."
+    commentAider: "Utiliser la liste de contrôle : nature, auteur, date, sujet, point de vue."
+expliquer:
+  - "S'entraîner sur un document du quotidien (une publicité, une affiche, un article) en répondant aux questions : qui parle, quand, pour qui, avec quelle intention ?"
+  - "Donner deux documents qui parlent du même sujet avec des points de vue différents (une photo officielle et un témoignage) et demander ce que chacun apporte."
+questions:
+  - question: "Quelles informations faut-il donner pour identifier un document ?"
+    reponseAttendue: "Sa nature, son auteur, sa date, son lieu, son destinataire."
+  - question: "Que signifie « point de vue de l'auteur » ?"
+    reponseAttendue: "Ce que l'auteur pense, veut montrer ou veut faire croire, selon sa situation et son intention."
+  - question: "Comment confronter un document à ses connaissances ?"
+    reponseAttendue: "Comparer ce que dit le document à ce que l'on sait déjà, pour voir s'il confirme, complète ou contredit."
+  - question: "Pourquoi un graphique doit-il être lu avec son titre et ses unités ?"
+    reponseAttendue: "Sans titre ni unités ni dates, on ne sait pas ce qui est mesuré et on risque de mal interpréter les chiffres."
+vocabulaire:
+  - terme: "document"
+    definition: "Texte, image, carte, graphique ou objet qui apporte des informations sur un sujet."
+  - terme: "point de vue"
+    definition: "Manière dont l'auteur voit et présente les faits, selon sa situation et ses intentions."
+  - terme: "propagande"
+    definition: "Diffusion d'idées pour influencer l'opinion, souvent en ne montrant qu'un côté."
+pourAllerPlusLoin: |
+  Facultatif : on peut croiser des documents de nature différente (un texte et une image) pour comparer les points de vue.
+  Les documents du programme varient d'une classe à l'autre.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Valable de la 5e à la 3e ; exemples tirés de la 5e, la démarche est générale."
+  majLe: 2026-12-02

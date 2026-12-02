@@ -1,0 +1,93 @@
+id: histoire-geo/revolution-industrielle-4e
+titre: "L'Europe de la « révolution industrielle » au XIXe siècle"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t2-revolution-industrielle
+prerequis: []
+voirAussi:
+  - histoire-geo/conditions-feminines-xixe-4e
+dureeLecture: 6
+enBref: >
+  Au XIXe siècle, l'Europe s'industrialise : usines, machines, charbon, chemins de fer, puis pétrole et électricité. Les villes grandissent,
+  une classe ouvrière apparaît et pose la « question sociale ». Certains Européens émigrent.
+programme:
+  attendus:
+    - "Comprendre l'industrialisation de l'Europe, fondée sur la révolution énergétique charbon, pétrole, électricité."
+    - "Voir comment elle transforme les paysages, les villes, les campagnes, la société et les cultures."
+    - "Présenter à grands traits l'essor du salariat, la condition ouvrière, les crises et la « question sociale »."
+    - "Connaître un exemple d'émigration européenne (irlandaise, italienne...)."
+    - "Savoir que la révolution de 1848 traverse l'Europe."
+  horsProgramme:
+    - "Chronologie détaillée des inventions et des brevets."
+    - "Doctrines politiques en détail : le programme parle d'idéologies politiques inédites, sans exiger leur étude approfondie."
+comprendre: |
+  Question : comment l'industrie change-t-elle la vie des Européens au XIXe siècle ?
+  Tout part de nouvelles sources d'**énergie** : le **charbon** fait fonctionner la machine à vapeur, qui fait marcher les usines et les locomotives.
+  À la fin du siècle, le **pétrole** et l'**électricité** s'y ajoutent. Le travail se fait désormais dans des **usines**, où des ouvriers
+  salariés travaillent sur des machines, avec de longues journées et de faibles salaires. Le chemin de fer, qui se développe à partir des années 1830,
+  accélère les échanges. Les villes industrielles grandissent très vite : les paysages changent (cheminées, mines, quartiers ouvriers), les campagnes
+  se vident. La société se transforme : la bourgeoisie industrielle s'enrichit, le monde ouvrier se développe, avec une vie souvent dure (travail des enfants,
+  insécurité, logements insalubres). Cette **question sociale** suscite des revendications, des syndicats (autorisés en France en 1884) et des idées nouvelles
+  (socialisme, libéralisme...). En 1848, des révolutions éclatent dans plusieurs pays d'Europe. L'Europe a aussi une forte croissance démographique et
+  devient un espace d'émigration : par exemple, des Irlandais partent massivement à la suite de la grande famine (à partir de 1845).
+  Pour l'adulte : ne pas réduire le thème aux inventions ; l'important est le lien entre énergie, travail, villes et société.
+methode:
+  etapes:
+    - "Identifier l'énergie utilisée et ce qu'elle permet (charbon et vapeur, puis pétrole, électricité)."
+    - "Observer un paysage ou une image (usine, mine, gare) : que voit-on, qui travaille, dans quelles conditions ?"
+    - "Pour un document (récit, loi, gravure), identifier l'auteur et son point de vue (patron, ouvrier, journaliste...)."
+    - "Relier chaque changement à ses effets sur les villes, les campagnes et les personnes."
+    - "Rédiger : j'explique le changement, je donne un exemple précis, j'en dis les conséquences."
+exemples:
+  - enonce: "Pourquoi le charbon est-il au coeur de l'industrialisation ?"
+    solution: "Le charbon alimente les machines à vapeur des usines, des locomotives et des bateaux. Il explique la naissance de bassins miniers et de régions industrielles."
+    commentaire: "Au XXe siècle, le pétrole prend la première place pour les transports."
+  - enonce: "Que dit la loi de 1884 en France ?"
+    solution: "La loi Waldeck-Rousseau (1884) autorise les syndicats professionnels : les ouvriers peuvent s'organiser légalement pour défendre leurs droits."
+    commentaire: "La question sociale entraîne ensuite d'autres lois sur le travail."
+  - enonce: "Pourquoi des Irlandais émigrent-ils au milieu du XIXe siècle ?"
+    solution: "La grande famine (à partir de 1845), causée par la maladie de la pomme de terre, pousse des centaines de milliers d'Irlandais à partir, en particulier vers les États-Unis."
+    commentaire: "L'émigration irlandaise est l'un des exemples cités par le programme ; l'émigration italienne en est un autre."
+contreExemples:
+  - enonce: "« La révolution industrielle a eu lieu en un seul jour, avec l'invention de la machine à vapeur. »"
+    pourquoiFaux: "Il s'agit d'un processus de plusieurs décennies, qui commence au XVIIIe siècle en Angleterre et se diffuse au cours du XIXe siècle dans toute l'Europe, à des rythmes différents."
+  - enonce: "« Tous les Européens travaillaient en usine au XIXe siècle. »"
+    pourquoiFaux: "Une grande partie de la population reste paysanne. L'industrie transforme surtout certaines régions et les villes ; les campagnes changent aussi, par exemple en perdant des habitants."
+erreursFrequentes:
+  - erreur: "Mélanger les trois énergies (charbon, pétrole, électricité) comme si elles arrivaient en même temps."
+    cause: "Les trois sont citées ensemble dans le programme."
+    commentAider: "Dessiner une frise : le charbon domine tout le siècle, le pétrole et l'électricité se développent surtout à la fin du XIXe siècle."
+expliquer:
+  - "Partir d'objets : un vêtement, une casserole, un billet de train, et se demander comment on les fabriquait avant et après les usines."
+  - "Comparer une image d'atelier artisanal et une image d'usine : combien de personnes, quelles machines, quel rythme ?"
+  - "Parler de l'ouvrier comme d'une personne : horaires, salaire, logement, enfants."
+questions:
+  - question: "Quelle énergie est à l'origine de la première industrialisation ? Quelle machine l'utilise ?"
+    reponseAttendue: "Le charbon, qui alimente la machine à vapeur."
+  - question: "Comment l'industrialisation transforme-t-elle les villes et les campagnes ?"
+    reponseAttendue: "Les villes industrielles grandissent (usines, quartiers ouvriers) ; des habitants des campagnes les rejoignent et les campagnes se vident par endroits."
+  - question: "Qu'est-ce que la « question sociale » ?"
+    reponseAttendue: "L'ensemble des problèmes liés à la condition ouvrière (bas salaires, longues journées, logements, travail des enfants) et des débats sur la manière d'y répondre."
+  - question: "Donne un exemple d'émigration européenne au XIXe siècle."
+    reponseAttendue: "L'émigration irlandaise après la grande famine (à partir de 1845), ou l'émigration italienne."
+vocabulaire:
+  - terme: "industrialisation"
+    definition: "Développement de l'industrie : production en usine, avec des machines."
+  - terme: "salariat"
+    definition: "Situation de ceux qui travaillent pour un patron en échange d'un salaire."
+  - terme: "condition ouvrière"
+    definition: "Conditions de vie et de travail des ouvriers."
+  - terme: "question sociale"
+    definition: "Débat sur les problèmes sociaux nés de l'industrialisation (misère, travail, logement)."
+  - terme: "syndicat"
+    definition: "Association de salariés qui défend leurs droits et leurs intérêts."
+pourAllerPlusLoin: |
+  Facultatif : le Manifeste du parti communiste de Karl Marx et Friedrich Engels date de 1848. Ces idées sont étudiées plus en détail au lycée.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Grande famine irlandaise : fin 1849 remplacée par « à partir de 1845 » (durée variable selon les sources)."
+  majLe: 2026-12-02

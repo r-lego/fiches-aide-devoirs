@@ -1,0 +1,97 @@
+id: histoire-geo/conflits-apres-1989-3e
+titre: "Enjeux et conflits dans le monde après 1989"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t2-enjeux-conflits-apres-1989
+prerequis:
+  - histoire-geo/guerre-froide-monde-bipolaire-3e
+voirAussi:
+  - histoire-geo/construction-europeenne-3e
+dureeLecture: 6
+enBref: >
+  Après la fin de la guerre froide, les conflits changent de nature : guerres entre États, guerres civiles,
+  terrorisme, rivalités pour des territoires ou des ressources. Le programme demande d'étudier un cas et un exemple
+  de grande conférence mondiale (climat ou développement durable) pour comprendre la coopération internationale.
+programme:
+  attendus:
+    - "S'interroger sur la nature des rivalités et des conflits dans le monde contemporain et sur les territoires où ils se développent."
+    - "Étudier un cas (au choix, éventuellement croisé avec la géographie)."
+    - "Illustrer par une grande conférence mondiale pour le climat ou un sommet mondial pour le développement durable les avancées et difficultés de la coopération internationale et le rôle des acteurs."
+  horsProgramme:
+    - "Tous les conflits depuis 1989 : un cas suffit, au choix du professeur."
+    - "Le détail des négociations d'une conférence internationale."
+comprendre: |
+  En 1989, le mur de Berlin tombe ; en 1991, l'URSS disparaît. Le monde n'est plus partagé entre deux blocs. Cela
+  ne signifie pas la fin des conflits. On observe plusieurs types de conflits : des guerres entre États (par exemple
+  la guerre du Golfe, 1990-1991, après l'invasion du Koweït par l'Irak), des guerres civiles ou liées à l'éclatement d'un
+  État (l'ex-Yougoslavie dans les années 1990), des génocides (le génocide des Tutsi au Rwanda en 1994) et le terrorisme
+  (par exemple les attentats du 11 septembre 2001 aux États-Unis). Les causes sont variées : rivalités pour des
+  territoires, des ressources, du pouvoir ; tensions religieuses, politiques ou ethniques ; faiblesse des États.
+  Face aux crises, des acteurs (États, ONU, organisations régionales, associations) cherchent à coopérer. La coopération
+  internationale se voit aussi pour les grands défis mondiaux : le Sommet de la Terre à Rio (1992), la conférence de
+  Kyoto (1997) et l'accord de Paris sur le climat, adopté lors de la COP21 en décembre 2015, montrent les avancées et les
+  difficultés quand les États n'ont pas les mêmes intérêts.
+methode:
+  etapes:
+    - "Choisir le cas étudié en classe, le situer sur une carte et dire à quelle date il commence."
+    - "Identifier les acteurs (États, groupes armés, organisations internationales) et leurs buts."
+    - "Distinguer les causes (territoire, ressources, pouvoir, identité) et les conséquences (victimes, réfugiés, destructions)."
+    - "Pour une conférence internationale : qui participe, que décide-t-on, quelles limites."
+  redaction: "Modèle : « Ce conflit oppose … à … depuis … Les causes sont … Les conséquences sont … La communauté internationale … »"
+exemples:
+  - enonce: "Question de cours : comment la nature des conflits change-t-elle après 1989 ?"
+    solution: "La guerre froide n'organise plus le monde ; on observe davantage de guerres civiles, de conflits liés à l'éclatement d'États, de terrorisme et de rivalités régionales, avec des acteurs non étatiques."
+    commentaire: "Il ne faut pas dire que la paix revient : les conflits prennent d'autres formes."
+  - enonce: "Qu'est-ce que l'accord de Paris sur le climat ?"
+    solution: "Un accord adopté en décembre 2015 lors de la COP21 par la quasi-totalité des États : il vise à limiter le réchauffement climatique bien en dessous de 2 °C, en poursuivant l'effort pour 1,5 °C."
+    commentaire: "Exemple de coopération internationale : chaque État fixe ses propres engagements, ce qui montre aussi les difficultés."
+  - enonce: "Quel est le rôle de l'ONU dans les conflits ?"
+    solution: "Elle cherche à prévenir et à régler les conflits (négociations, résolutions du Conseil de sécurité, missions de maintien de la paix), mais son action dépend de l'accord des États, en particulier des membres permanents du Conseil de sécurité."
+    commentaire: "Un cas précis étudié en classe permet d'illustrer ces limites."
+contreExemples:
+  - enonce: "« Depuis 1989, il n'y a plus de guerres. »"
+    pourquoiFaux: "De nombreux conflits ont lieu depuis 1989 : guerre du Golfe, guerres de Yougoslavie, Rwanda, Afghanistan, Irak, Syrie, Ukraine…"
+  - enonce: "« Une conférence mondiale sur le climat règle le problème dès qu'elle a lieu. »"
+    pourquoiFaux: "Une conférence produit un accord que les États doivent ensuite appliquer ; les engagements dépendent de chaque pays et sont souvent insuffisants."
+erreursFrequentes:
+  - erreur: "Donner une seule cause (par exemple la religion) à un conflit."
+    cause: "L'élève simplifie un phénomène complexe."
+    commentAider: "Demander de classer les causes en quatre cases : territoire, ressources, pouvoir, identité."
+  - erreur: "Confondre l'ONU, l'OTAN et l'Union européenne."
+    cause: "Trois sigles d'organisations internationales."
+    commentAider: "Tableau : ONU (mondiale, paix), OTAN (alliance militaire), UE (organisation européenne)."
+expliquer:
+  - "Partir de l'actualité de l'élève : un conflit dont il entend parler. Replacer sur la carte, avec une date de début et des acteurs."
+  - "Rester factuel et prudent : décrire, expliquer les causes, éviter les jugements simplistes."
+  - "Rapprocher le cas étudié de la géographie (ressources, frontières, migrations)."
+questions:
+  - question: "Pourquoi la fin de la guerre froide ne met-elle pas fin aux conflits ?"
+    reponseAttendue: "Parce que des rivalités (territoires, ressources, pouvoir, identités) subsistent, et que la disparition des deux blocs libère ou fait naître de nouveaux conflits."
+  - question: "Citer deux types de conflits après 1989 avec un exemple."
+    reponseAttendue: "Une guerre entre États (guerre du Golfe, 1990-1991) ; une guerre civile ou un éclatement d'État (ex-Yougoslavie) ; un génocide (Rwanda, 1994) ; un acte terroriste (11 septembre 2001)."
+  - question: "Que montre une conférence mondiale sur le climat ?"
+    reponseAttendue: "Une coopération internationale possible (accord de Paris, 2015) mais difficile, avec des engagements différents selon les États."
+  - question: "Pour le cas étudié en classe : qui s'affronte, où, et pourquoi ?"
+    reponseAttendue: "Une réponse précise appuyée sur le cours : acteurs, territoire concerné, causes, conséquences."
+vocabulaire:
+  - terme: "conflit"
+    definition: "Affrontement entre des États ou des groupes, armé ou non."
+  - terme: "guerre civile"
+    definition: "Guerre entre des groupes d'un même pays."
+  - terme: "terrorisme"
+    definition: "Usage de la violence contre des civils pour semer la peur et pour des buts politiques."
+  - terme: "ONU"
+    definition: "Organisation des Nations unies, créée en 1945, qui cherche à maintenir la paix."
+  - terme: "COP"
+    definition: "Conférence annuelle des États sur le climat."
+pourAllerPlusLoin: |
+  Facultatif : le cas peut aussi être croisé avec la géographie (enjeux liés à l'eau, à l'énergie, aux frontières).
+  Le choix du conflit étudié revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Faits vérifiés (Golfe 1990-1991, Rwanda 1994, Rio 1992, Kyoto 1997, COP21 décembre 2015). Cas et conférence au choix bien signalés."
+  majLe: 2026-12-02

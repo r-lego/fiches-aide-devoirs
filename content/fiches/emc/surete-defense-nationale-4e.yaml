@@ -1,0 +1,96 @@
+id: emc/surete-defense-nationale-4e
+titre: "Sûreté, sécurité intérieure et défense nationale"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.defendre-cadre-democratique.ordre-public-souverainete-defense
+prerequis:
+  - emc/ordre-public-4e
+voirAussi:
+  - emc/guerre-informationnelle-cyberdefense-4e
+  - emc/police-environnement-incendies-4e
+dureeLecture: 6
+enBref: >
+  La sûreté est un droit affirmé par la Déclaration de 1789 : les droits du citoyen sont protégés et il doit se trouver en
+  sécurité. Les forces de sécurité intérieure (police, gendarmerie, pompiers, douanes) y répondent ; les forces armées défendent
+  la souveraineté nationale et servent la Nation quand elle est engagée par des traités ou des organisations comme l'ONU.
+programme:
+  attendus:
+    - "Savoir que la « sûreté » fait partie des droits affirmés par la Déclaration des droits de l'homme et du citoyen (art. 2) : elle signifie à la fois que les droits du citoyen sont protégés et qu'il doit se trouver en sécurité."
+    - "Connaître les forces de sécurité intérieure (police, gendarmerie, pompiers, douanes) et leur rôle."
+    - "Comprendre que les forces armées ont vocation à défendre la souveraineté nationale et qu'elles ont aussi pour mission de servir la Nation quand elle est engagée par des traités ou comme membre d'organisations internationales comme l'ONU."
+    - "Savoir que la défense doit affronter de nouveaux enjeux (guerre informationnelle, cyberdéfense) et que la police de l'environnement protège le droit de chacun à vivre dans un environnement « sain et équilibré » (voir les fiches dédiées)."
+  horsProgramme:
+    - "Le détail de l'organisation, des effectifs et des matériels des armées : non demandés."
+    - "Les débats sur la politique de défense ou d'armement : la fiche reste strictement factuelle."
+comprendre: |
+  Dans la **Déclaration des droits de l'homme et du citoyen** de 1789 (article 2), la **sûreté** fait partie des droits naturels :
+  les droits du citoyen sont protégés et le citoyen doit se trouver en sécurité. Il revient à l'État d'assurer cette sécurité.
+  Les **forces de sécurité intérieure** protègent les personnes et les biens à l'intérieur du pays : la **police** et la **gendarmerie**
+  (ordre public, enquêtes), les **pompiers** (secours, incendies) et les **douanes** (contrôle des marchandises aux frontières).
+  Les **forces armées** (armée de Terre, armée de l'Air et de l'Espace, Marine nationale) ont vocation à défendre la **souveraineté
+  nationale**, c'est-à-dire l'indépendance et l'intégrité du pays et de ses décisions, si elle est menacée. Elles servent aussi la
+  Nation quand elle est engagée par des **traités** ou comme membre d'organisations internationales comme l'**ONU**, par exemple dans
+  des opérations internationales. Le Président de la République est le chef des armées.
+  La défense évolue : elle doit aussi affronter la **guerre informationnelle** et la **cyberdéfense**, et protéger l'environnement
+  (**police de l'environnement**). Des dispositifs concrets existent à l'école : exercices de sécurité de l'établissement ; chacun
+  peut aussi découvrir la défense avec la journée défense et citoyenneté, après le recensement à 16 ans.
+methode:
+  etapes:
+    - "Identifier la menace ou le besoin : délinquance, incendie, terrorisme, atteinte à la souveraineté, risque climatique…"
+    - "Choisir la force concernée : sécurité intérieure (police, gendarmerie, pompiers, douanes) ou forces armées."
+    - "Retrouver le droit qui fonde cette action : la sûreté (article 2 de 1789)."
+    - "Repérer le cadre : loi, traité, organisation internationale (ONU)."
+    - "Conclure : comment cette action protège-t-elle à la fois la sécurité et les droits ?"
+exemples:
+  - enonce: "Le plan Vigipirate : quel est son objet ?"
+    solution: "Il organise la vigilance et la prévention des menaces terroristes : exemple de dispositif qui protège la sécurité des personnes (sûreté) ; il combine forces de sécurité intérieure et vigilance de tous."
+    commentaire: "Le programme cite le plan Vigipirate comme exemple possible."
+  - enonce: "Lors de la crise du Covid, des mesures ont limité les déplacements pour protéger la population. Quelle idée illustre cet exemple ?"
+    solution: "Que la sécurité et la protection de la santé peuvent justifier des restrictions des libertés, qui doivent être prévues par la loi et proportionnées (ordre public, sûreté)."
+    commentaire: "Cite l'exemple du programme sans prendre parti sur les décisions prises."
+  - enonce: "Des militaires français participent à une opération de maintien de la paix sous mandat de l'ONU. À quelle mission correspond-elle ?"
+    solution: "Aux missions des forces armées au-delà de la défense du territoire : servir la Nation quand elle est engagée par des traités ou comme membre d'organisations internationales comme l'ONU."
+    commentaire: "Le programme invite à partir d'une participation à une opération internationale pour comprendre les missions des forces."
+contreExemples:
+  - enonce: "« La police et l'armée, c'est la même chose. »"
+    pourquoiFaux: "La police et la gendarmerie (forces de sécurité intérieure) assurent l'ordre public à l'intérieur du pays ; les forces armées défendent la souveraineté nationale et participent à des opérations internationales."
+  - enonce: "« Les pompiers ne font pas partie des forces de sécurité intérieure. »"
+    pourquoiFaux: "Le programme cite explicitement les pompiers (avec la police, la gendarmerie et les douanes) parmi les forces de sécurité intérieure."
+erreursFrequentes:
+  - erreur: "Croire que la sûreté signifie seulement la sécurité contre les voleurs."
+    cause: "Le mot est proche de « sûr »."
+    commentAider: "Rappeler le double sens du programme : les droits du citoyen sont protégés (contre l'arbitraire) et il doit être en sécurité."
+  - erreur: "Confondre souveraineté nationale et territoire."
+    cause: "On associe la défense à la protection des frontières uniquement."
+    commentAider: "Expliquer la souveraineté comme la capacité d'un pays à décider lui-même, en indépendance."
+expliquer:
+  - "Dresser avec l'élève un tableau à deux colonnes : « Qui protège à l'intérieur du pays ? » et « Qui défend le pays contre une menace extérieure ? »"
+  - "Faire retrouver sur les exercices de sécurité de l'établissement (incendie, confinement) qui fait quoi, et qui donne l'alerte."
+  - "Rester sur les faits (missions, textes, dispositifs) et éviter les jugements sur des conflits ou des choix politiques."
+questions:
+  - question: "Que signifie la « sûreté » dans la Déclaration de 1789 ?"
+    reponseAttendue: "Que les droits du citoyen sont protégés et qu'il doit se trouver en sécurité."
+  - question: "Cite les quatre forces de sécurité intérieure du programme."
+    reponseAttendue: "La police, la gendarmerie, les pompiers et les douanes."
+  - question: "Quelle est la mission principale des forces armées ?"
+    reponseAttendue: "Défendre la souveraineté nationale lorsqu'elle est menacée."
+  - question: "Dans quels cas les forces armées servent-elles aussi la Nation ?"
+    reponseAttendue: "Quand la Nation est engagée par des traités ou comme membre d'organisations internationales comme l'ONU."
+vocabulaire:
+  - terme: "sûreté"
+    definition: "Droit affirmé en 1789 : protection des droits du citoyen et sécurité."
+  - terme: "souveraineté nationale"
+    definition: "Capacité d'un pays à décider librement et à défendre son indépendance."
+  - terme: "forces de sécurité intérieure"
+    definition: "Police, gendarmerie, pompiers, douanes : elles protègent les personnes et les biens à l'intérieur du pays."
+  - terme: "forces armées"
+    definition: "Armée de Terre, armée de l'Air et de l'Espace, Marine nationale : elles défendent le pays."
+pourAllerPlusLoin: |
+  Facultatif : le programme mentionne la classe de défense et de sécurité globale, des interventions d'acteurs de la défense et
+  des dispositifs d'éducation à la défense ; la journée défense et citoyenneté concerne les jeunes après le recensement
+  citoyen. On peut se renseigner auprès de l'établissement.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

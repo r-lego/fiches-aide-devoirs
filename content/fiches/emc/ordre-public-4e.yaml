@@ -1,0 +1,92 @@
+id: emc/ordre-public-4e
+titre: "Les limites des libertés : l'ordre public"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.etat-de-droit-libertes.ordre-public
+prerequis:
+  - emc/libertes-individuelles-collectives-4e
+voirAussi:
+  - emc/surete-defense-nationale-4e
+  - emc/etat-de-droit-hierarchie-normes-4e
+dureeLecture: 5
+enBref: >
+  Nos libertés sont encadrées par la loi. Elles sont limitées d'abord par les libertés des autres (article 4 de la Déclaration
+  de 1789), puis par la défense de l'ordre public : sécurité, tranquillité, salubrité, respect de la dignité humaine. La lutte
+  contre les dérives sectaires en est un exemple.
+programme:
+  attendus:
+    - "Comprendre que nos libertés sont encadrées par la loi et limitées, en premier lieu par les libertés des autres (art. 4 de la Déclaration des droits de l'homme et du citoyen)."
+    - "Savoir que l'ordre public concerne non seulement la sécurité, mais aussi la tranquillité, la salubrité et le respect de la dignité de la personne humaine, qui permettent à chacun de jouir de ses droits et libertés."
+    - "À partir de la lutte contre les dérives sectaires, comprendre que la loi ne définit pas la secte (au nom de la liberté de croyance), mais permet de réprimer les dérives sectaires qui portent atteinte à l'ordre public, aux droits fondamentaux, à la sécurité ou à l'intégrité des personnes."
+  horsProgramme:
+    - "Les mécanismes juridiques fins de la police administrative : non demandés."
+    - "Le détail des lois sur les sectes : on retient le principe (la loi ne définit pas la secte mais réprime les dérives)."
+comprendre: |
+  Une liberté ne peut pas être sans limites : si chacun faisait tout ce qu'il veut, les libertés des uns écraseraient celles des
+  autres. L'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789 le dit : la liberté consiste à pouvoir faire tout
+  ce qui ne nuit pas à autrui ; la loi fixe les bornes de cette liberté. Première limite : **les libertés des autres**.
+  Deuxième limite : l'**ordre public**, c'est-à-dire les conditions qui permettent à chacun de vivre ensemble et d'exercer
+  ses droits. Il concerne la **sécurité**, la **tranquillité** (par exemple limiter le bruit), la **salubrité** (hygiène et santé publique)
+  et le respect de la **dignité de la personne humaine**.
+  Exemple du programme : les **dérives sectaires**. La liberté de croyance est protégée ; c'est pourquoi la loi ne définit pas ce
+  qu'est une « secte ». Mais elle permet de punir les **dérives sectaires**, c'est-à-dire les comportements qui portent atteinte à l'ordre
+  public, aux droits fondamentaux, à la sécurité ou à l'intégrité des personnes (par exemple exploiter la faiblesse d'une personne).
+  Ces limites doivent être fixées par la loi et proportionnées : on ne peut pas restreindre une liberté sans raison ni sans texte.
+methode:
+  etapes:
+    - "Identifier la liberté exercée (expression, réunion, croyance, circulation…)."
+    - "Se demander si elle porte atteinte à la liberté ou aux droits d'autrui (article 4)."
+    - "Se demander si elle menace l'ordre public (sécurité, tranquillité, salubrité, dignité)."
+    - "Vérifier que la limite est prévue par la loi et proportionnée."
+    - "Conclure : la limite est-elle justifiée ou non, et pourquoi ?"
+exemples:
+  - enonce: "Une fête de voisinage dure jusqu'à 3 heures du matin avec de la musique forte. Quelle liberté et quelle limite ?"
+    solution: "La liberté de se réunir et de faire la fête est limitée par la tranquillité publique (ordre public) et par le droit des voisins à dormir, donc par les libertés des autres."
+    commentaire: "Un exemple simple de limite au nom de la tranquillité."
+  - enonce: "Une association promet de guérir une maladie grave en demandant de renoncer aux soins et en isolant les adeptes de leur famille. Que dit la loi ?"
+    solution: "La loi ne définit pas la secte (liberté de croyance), mais elle permet de réprimer les dérives sectaires qui portent atteinte aux droits fondamentaux, à la sécurité ou à l'intégrité des personnes."
+    commentaire: "Illustre la distinction entre croire (libre) et nuire (puni)."
+  - enonce: "Un spectacle est interdit par l'autorité parce qu'il porte atteinte à la dignité de la personne humaine. Sur quelle idée se fonde l'interdiction ?"
+    solution: "Sur l'ordre public, dont le respect de la dignité de la personne humaine fait partie, avec la sécurité, la tranquillité et la salubrité."
+    commentaire: "Le programme cite la dignité parmi les composantes de l'ordre public."
+contreExemples:
+  - enonce: "« L'État peut interdire une croyance qu'il juge dangereuse. »"
+    pourquoiFaux: "La liberté de croyance est protégée ; la loi ne définit pas la secte. Ce qui est sanctionné, ce sont les dérives qui portent atteinte aux personnes ou à l'ordre public, pas les croyances."
+  - enonce: "« L'ordre public concerne seulement la sécurité (police). »"
+    pourquoiFaux: "Il concerne aussi la tranquillité, la salubrité et le respect de la dignité de la personne humaine."
+erreursFrequentes:
+  - erreur: "Voir toute limite comme une atteinte à la liberté."
+    cause: "L'élève pense que limiter, c'est supprimer."
+    commentAider: "Demander : « Si personne n'avait de règle, ma liberté serait-elle mieux protégée ? » Montrer que les limites protègent aussi les libertés des autres."
+  - erreur: "Confondre ordre public et ordre (obéissance)."
+    cause: "Le mot « ordre » évoque la contrainte."
+    commentAider: "Définir l'ordre public comme les conditions du vivre-ensemble : sécurité, tranquillité, salubrité, dignité."
+expliquer:
+  - "Utiliser l'image du feu rouge : il limite ma liberté de circuler, mais il me protège aussi et protège les autres. Chercher d'autres limites du quotidien et ce qu'elles protègent."
+  - "Faire une liste des règles du collège (bruit, hygiène, respect) et les classer en sécurité, tranquillité, salubrité, dignité."
+  - "Pour les dérives sectaires, rester sur le principe : on peut croire ce qu'on veut, on ne peut pas faire du mal à autrui ni profiter de sa faiblesse."
+questions:
+  - question: "Que dit l'article 4 de la Déclaration de 1789 sur les limites de la liberté ?"
+    reponseAttendue: "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ; les bornes sont fixées par la loi."
+  - question: "Quelles sont les composantes de l'ordre public selon le programme ?"
+    reponseAttendue: "La sécurité, la tranquillité, la salubrité et le respect de la dignité de la personne humaine."
+  - question: "Pourquoi la loi ne définit-elle pas la secte ?"
+    reponseAttendue: "Au nom de la liberté de croyance ; elle réprime en revanche les dérives sectaires qui portent atteinte aux personnes ou à l'ordre public."
+  - question: "Donne un exemple de liberté limitée par l'ordre public."
+    reponseAttendue: "Par exemple : organiser un rassemblement bruyant la nuit, limité par la tranquillité publique."
+vocabulaire:
+  - terme: "ordre public"
+    definition: "Conditions du vivre-ensemble garanties par l'État : sécurité, tranquillité, salubrité, dignité de la personne."
+  - terme: "dérive sectaire"
+    definition: "Comportement d'un groupe qui porte atteinte aux droits fondamentaux, à la sécurité ou à l'intégrité des personnes."
+  - terme: "dignité de la personne humaine"
+    definition: "Principe selon lequel toute personne mérite le respect, quelles que soient ses qualités ou sa situation."
+pourAllerPlusLoin: |
+  Facultatif : le Conseil d'État a jugé en 1995 que le maire d'une commune pouvait interdire le spectacle dit du « lancer de nains »
+  au nom du respect de la dignité de la personne humaine. On peut aussi chercher comment la loi du 12 juin 2001 permet de
+  réprimer les dérives sectaires.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

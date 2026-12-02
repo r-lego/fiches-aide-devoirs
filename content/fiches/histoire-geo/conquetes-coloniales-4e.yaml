@@ -1,0 +1,92 @@
+id: histoire-geo/conquetes-coloniales-4e
+titre: "Conquêtes et sociétés coloniales : l'exemple de l'empire colonial français"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t2-conquetes-societes-coloniales
+prerequis: []
+voirAussi:
+  - histoire-geo/traites-esclavage-bourgeoisies-4e
+dureeLecture: 6
+enBref: >
+  Au XIXe siècle, les puissances européennes conquièrent de vastes territoires en Afrique et en Asie. L'exemple de l'empire colonial
+  français montre les logiques de la colonisation, le fonctionnement d'une société coloniale et l'aboutissement de l'abolition de l'esclavage.
+programme:
+  attendus:
+    - "Comprendre que de nouvelles conquêtes coloniales renforcent la domination européenne sur le monde."
+    - "Observer les logiques de la colonisation à partir de l'exemple de l'empire colonial français."
+    - "Découvrir le fonctionnement d'une société coloniale."
+    - "Présenter l'aboutissement du long processus d'abolition de l'esclavage."
+  horsProgramme:
+    - "Histoire détaillée de chaque colonie : le programme demande un exemple (l'empire colonial français)."
+    - "La décolonisation, étudiée en classe de 3e."
+comprendre: |
+  Question : pourquoi et comment les Européens conquièrent-ils des colonies, et comment vit-on dans une société coloniale ?
+  À partir du XIXe siècle, la France, le Royaume-Uni et d'autres puissances européennes étendent leur domination sur l'Afrique et l'Asie.
+  Les raisons s'additionnent : intérêts économiques (matières premières, marchés), rivalités entre puissances, prestige national, et une idée alors répandue
+  de « mission civilisatrice », qui sert à justifier la domination. Pour la France, la conquête de l'Algérie commence en 1830 (prise d'Alger) ; plus tard, la France
+  s'installe en Afrique de l'Ouest, à Madagascar et en Indochine. L'empire colonial français devient l'un des plus étendus du monde. En 1884-1885, la
+  conférence de Berlin organise le partage de l'Afrique entre Européens, sans consulter les Africains.
+  Dans une **société coloniale**, les habitants sont soumis à des règles inégales : les colons européens bénéficient de droits que les populations colonisées n'ont pas.
+  En Algérie, par exemple, le code de l'indigénat (1881) soumet les « indigènes » à un régime d'exception. Les populations résistent de diverses manières (révoltes, refus).
+  En France, l'esclavage est aboli définitivement en 1848 (décret du 27 avril, sous l'impulsion de Victor Schoelcher) ; il avait été aboli en 1794 puis rétabli en 1802.
+  Pour l'adulte : présenter la colonisation comme un fait historique complexe, en donnant la parole aux différents points de vue (colons, colonisés, métropole).
+methode:
+  etapes:
+    - "Localiser les colonies sur une carte (empire colonial français vers la fin du XIXe siècle)."
+    - "Identifier les raisons de la conquête : économiques, politiques, idéologiques."
+    - "Analyser un document (affiche, discours, photographie) : qui l'a produit, pour qui, avec quel point de vue ?"
+    - "Comparer la situation des colons et celle des colonisés (droits, travail, éducation)."
+    - "Rédiger : je situe la conquête, j'explique ses raisons, je décris la société coloniale."
+exemples:
+  - enonce: "Quand et comment commence la conquête de l'Algérie par la France ?"
+    solution: "En 1830, avec le débarquement français et la prise d'Alger. La conquête se poursuit ensuite pendant des décennies, avec de nombreux combats et des résistances."
+    commentaire: "Aujourd'hui encore, ce passé est un sujet de mémoire important en France et en Algérie."
+  - enonce: "Que décide la conférence de Berlin (1884-1885) ?"
+    solution: "Les puissances européennes y fixent des règles pour se partager l'Afrique, sans que les Africains y participent."
+    commentaire: "Elle accélère la conquête de l'Afrique par les Européens."
+  - enonce: "Quand l'esclavage est-il aboli en France ?"
+    solution: "Définitivement en 1848 (décret du 27 avril, Victor Schoelcher). Il avait été aboli une première fois en 1794 puis rétabli par Napoléon Bonaparte en 1802."
+    commentaire: "Le Royaume-Uni avait aboli l'esclavage dans ses colonies en 1833."
+contreExemples:
+  - enonce: "« Les colons et les populations colonisées avaient les mêmes droits. »"
+    pourquoiFaux: "Dans les colonies, la loi distingue les colons des « indigènes », qui subissent un régime d'exception (par exemple le code de l'indigénat en Algérie)."
+  - enonce: "« La colonisation a eu une seule cause : l'économie. »"
+    pourquoiFaux: "Les raisons sont multiples : économie, rivalités entre puissances, prestige, idéologie de la « mission civilisatrice ». Ces motifs s'additionnent et il faut les distinguer."
+erreursFrequentes:
+  - erreur: "Confondre l'abolition de l'esclavage (1848) et la colonisation du XIXe siècle."
+    cause: "Les deux se déroulent en même temps et concernent les colonies."
+    commentAider: "Faire deux colonnes : la fin de l'esclavage dans les anciennes colonies (1848), et les nouvelles conquêtes en Afrique et en Asie qui créent un nouvel empire."
+expliquer:
+  - "Utiliser une carte de l'empire colonial français et colorier les régions conquises par époque."
+  - "Faire comparer deux points de vue sur un même événement : un document officiel français et un témoignage d'un colonisé."
+  - "Expliquer que l'on étudie les faits sans les approuver : comprendre n'est pas excuser."
+questions:
+  - question: "Cite trois raisons de la colonisation au XIXe siècle."
+    reponseAttendue: "Intérêts économiques (matières premières, marchés), rivalités entre puissances et prestige, idée de « mission civilisatrice »."
+  - question: "Où et quand la France commence-t-elle la conquête de l'Algérie ?"
+    reponseAttendue: "Dans la région d'Alger, en 1830."
+  - question: "Quelles inégalités caractérisent une société coloniale ?"
+    reponseAttendue: "Les colons ont des droits plus étendus que les populations colonisées, qui subissent des lois d'exception (code de l'indigénat), un accès réduit à l'école, des travaux imposés."
+  - question: "En quelle année l'esclavage est-il définitivement aboli en France ? Qui est associé à cette abolition ?"
+    reponseAttendue: "En 1848 ; Victor Schoelcher."
+vocabulaire:
+  - terme: "colonisation"
+    definition: "Conquête et domination d'un territoire par une puissance étrangère, qui y installe des colons et contrôle ses richesses."
+  - terme: "colonie"
+    definition: "Territoire dominé et administré par une puissance étrangère."
+  - terme: "colon"
+    definition: "Personne venue de la métropole pour s'installer dans une colonie."
+  - terme: "indigène"
+    definition: "Terme de l'époque coloniale pour désigner les habitants d'origine d'une colonie, souvent avec un statut inférieur."
+  - terme: "abolition"
+    definition: "Suppression officielle d'une pratique ou d'une loi (par exemple l'esclavage)."
+pourAllerPlusLoin: |
+  Facultatif : le sujet se prolonge en 3e avec la décolonisation (Indépendances et construction de nouveaux États).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

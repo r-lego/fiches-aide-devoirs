@@ -1,0 +1,92 @@
+id: histoire-geo/revolution-empire-4e
+titre: "La Révolution française et l'Empire : un nouvel ordre politique et une société transformée"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t1-revolution-francaise-empire
+prerequis:
+  - histoire-geo/lumieres-4e
+voirAussi: []
+dureeLecture: 6
+enBref: >
+  De 1789 à 1815, la France abolit les privilèges, proclame les droits de l'homme, passe de la monarchie à la République puis à l'Empire.
+  Les guerres exportent ces changements en Europe. L'élève doit connaître les grandes étapes et les apports durables.
+programme:
+  attendus:
+    - "Caractériser les apports de la Révolution française dans l'ordre politique, économique et social, en France et en Europe."
+    - "Situer ces apports dans le contexte des guerres républicaines et impériales."
+    - "Connaître l'importance des grandes réformes administratives et sociales de la Révolution puis de l'Empire."
+    - "Situer la Révolution française parmi les révolutions atlantiques (indépendance américaine)."
+  horsProgramme:
+    - "Détail des journées révolutionnaires, des assemblées et des partis."
+    - "Biographies détaillées de tous les acteurs : on retient quelques noms (Louis XVI, Bonaparte...)."
+comprendre: |
+  Question : qu'est-ce qui change en France entre 1789 et 1815 ?
+  En 1789, le roi Louis XVI, en difficulté financière, réunit les États généraux (5 mai). Le 14 juillet, le peuple de Paris prend la Bastille.
+  Dans la nuit du 4 août, les privilèges sont abolis, et le 26 août la **Déclaration des droits de l'homme et du citoyen** proclame la liberté
+  et l'égalité en droit. En 1791, une Constitution fait du roi un souverain limité par la loi (monarchie constitutionnelle). La monarchie tombe le
+  10 août 1792 ; la République est proclamée en septembre 1792, et Louis XVI est exécuté le 21 janvier 1793. La **Terreur** (1793-1794) est une
+  période de répression violente. Le 9 novembre 1799 (18 brumaire), Bonaparte prend le pouvoir, puis se fait sacrer empereur en 1804 : c'est l'**Empire**.
+  Il conserve des acquis de la Révolution (égalité devant la loi) et les organise : Code civil (1804), préfets, lycées, Banque de France. Les guerres
+  commencées en 1792 se poursuivent jusqu'à la défaite de Waterloo en 1815. Elles diffusent en Europe des idées (égalité civile, fin de la féodalité),
+  mais aussi suscitent des résistances. La Révolution française appartient aussi aux « révolutions atlantiques » : la guerre d'indépendance américaine (1776) l'avait précédée.
+  Pour l'adulte : ne retenir que quelques dates clés et quelques apports, plutôt qu'une longue liste d'événements.
+methode:
+  etapes:
+    - "Placer sur une frise : 1789, 1792, 1799, 1804, 1815 (les grandes ruptures)."
+    - "Pour chaque période, noter le régime (monarchie, République, Empire) et un fait majeur."
+    - "Analyser un document (texte de loi, gravure, tableau) : nature, auteur, date, point de vue."
+    - "Distinguer ce qui change à court terme (événements) et ce qui dure (Code civil, égalité, administration)."
+    - "Rédiger : j'annonce l'apport, je donne la date, j'explique en quoi c'est nouveau."
+exemples:
+  - enonce: "Que proclame la Déclaration des droits de l'homme et du citoyen (26 août 1789) ?"
+    solution: "Que les hommes naissent et demeurent libres et égaux en droits ; elle affirme des droits comme la liberté, la propriété, la sûreté, la résistance à l'oppression, et la souveraineté de la nation."
+    commentaire: "Texte fondateur, encore cité dans la Constitution de la Ve République. Il ne mentionne pas le vote des femmes."
+  - enonce: "Que change le Code civil de 1804 ?"
+    solution: "Il rassemble les lois civiles du pays (propriété, famille, contrats) autour de l'égalité devant la loi et de la fin des privilèges de la naissance. Il maintient cependant les femmes mariées dans une situation d'infériorité juridique."
+    commentaire: "Il est appelé aussi Code Napoléon et a été étendu dans une partie de l'Europe."
+  - enonce: "Sur une frise, comment situer le passage de la monarchie à la République ?"
+    solution: "La monarchie absolue jusqu'en 1789, puis monarchie constitutionnelle (1791), chute de la monarchie le 10 août 1792, proclamation de la République en septembre 1792."
+    commentaire: "Lien avec l'expression « Ancien Régime » pour la période d'avant 1789."
+contreExemples:
+  - enonce: "« Napoléon a mis fin à la Révolution en revenant à l'Ancien Régime. »"
+    pourquoiFaux: "Napoléon concentre le pouvoir et rétablit l'Empire, mais il conserve les principaux acquis de la Révolution (égalité civile, abolition de la féodalité) et les organise dans des lois."
+  - enonce: "« La Révolution a duré un seul jour, le 14 juillet 1789. »"
+    pourquoiFaux: "La prise de la Bastille n'est qu'un épisode. La Révolution s'étend sur plusieurs années, avec des régimes successifs (monarchie constitutionnelle, République)."
+erreursFrequentes:
+  - erreur: "Confondre 1789 (début de la Révolution) et 1792 (début de la République)."
+    cause: "Les dates se ressemblent et l'élève retient la prise de la Bastille comme fin de la monarchie."
+    commentAider: "Associer : 1789 = les droits, 1792 = la République, 1804 = l'Empire. Refaire la frise à main levée."
+expliquer:
+  - "Comparer avant/après : avant 1789, la naissance décide beaucoup du statut ; après, la loi est la même pour tous (en principe)."
+  - "Faire une frise colorée avec trois couleurs : monarchie, République, Empire."
+  - "Chercher autour de soi les héritages : le 14 juillet, la devise, la Marseillaise, les départements, les lycées."
+questions:
+  - question: "Que se passe-t-il le 14 juillet 1789 ? Et le 26 août 1789 ?"
+    reponseAttendue: "Le 14 juillet, prise de la Bastille à Paris ; le 26 août, adoption de la Déclaration des droits de l'homme et du citoyen."
+  - question: "Quelle est la différence entre une monarchie absolue, une monarchie constitutionnelle et une république ?"
+    reponseAttendue: "Absolue : le roi décide de tout ; constitutionnelle : le roi est limité par une Constitution et des lois ; république : le pouvoir n'est pas héréditaire, le chef de l'État est élu."
+  - question: "Cite deux apports de la Révolution ou de l'Empire qui existent encore."
+    reponseAttendue: "Par exemple : l'égalité devant la loi, les droits de l'homme, le Code civil, l'organisation en départements avec des préfets, les lycées."
+  - question: "Pourquoi les guerres de la Révolution et de l'Empire touchent-elles toute l'Europe ?"
+    reponseAttendue: "La France est en guerre contre d'autres monarchies européennes à partir de 1792, puis Napoléon conquiert une partie de l'Europe ; ses armées y diffusent des lois et des idées nouvelles."
+vocabulaire:
+  - terme: "Ancien Régime"
+    definition: "Organisation politique et sociale de la France avant 1789 (monarchie absolue, société d'ordres)."
+  - terme: "privilège"
+    definition: "Avantage accordé à certains groupes (noblesse, clergé) et refusé aux autres."
+  - terme: "monarchie constitutionnelle"
+    definition: "Régime où le roi est soumis à une Constitution."
+  - terme: "Terreur"
+    definition: "Période (1793-1794) de répression violente contre les opposants à la Révolution."
+  - terme: "Empire"
+    definition: "Régime dirigé par un empereur ; en France, de 1804 à 1814-1815 sous Napoléon Ier."
+pourAllerPlusLoin: |
+  Facultatif : la Révolution a aussi connu des abolitions de l'esclavage (1794) rétablies par Napoléon en 1802. Voir la fiche sur le commerce atlantique et les traites.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

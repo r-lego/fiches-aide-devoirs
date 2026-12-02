@@ -1,0 +1,91 @@
+id: emc/police-environnement-incendies-4e
+titre: "La police de l'environnement et les incendies de forêt : prévenir et traiter"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.transversaux.edd-police-environnement-incendies
+prerequis:
+  - emc/risques-environnementaux-5e
+voirAussi:
+  - emc/surete-defense-nationale-4e
+  - emc/charte-environnement-3e
+dureeLecture: 5
+enBref: >
+  La police de l'environnement assure la protection du droit de chacun à vivre dans un environnement sain et équilibré,
+  en constatant et en sanctionnant les atteintes à la nature. Les incendies de forêt illustrent la prévention (débroussaillement,
+  vigilance) et le traitement (pompiers, sécurité civile) d'un risque.
+programme:
+  attendus:
+    - "Savoir que la police de l'environnement assure la protection du droit de chacun à vivre dans un environnement « sain et équilibré »."
+    - "Aborder un exemple d'action de l'Office français de la biodiversité."
+    - "Comprendre, à partir des incendies de forêt, la prévention et le traitement d'un risque : action des pompiers et de la sécurité civile, sécurisation des habitations."
+  horsProgramme:
+    - "Les causes climatiques détaillées des incendies : traitées dans d'autres disciplines."
+    - "Les textes de loi précis sur le débroussaillement : on retient le principe et son but."
+comprendre: |
+  Chacun a le droit de vivre dans un environnement sain et équilibré (la **Charte de l'environnement**, adossée à la Constitution,
+  dit : « Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé »). Pour que ce droit soit
+  respecté, la loi interdit certaines atteintes à la nature (pollution, destruction d'espèces protégées, dépôts sauvages de déchets,
+  braconnage) et des agents spécialisés en contrôlent le respect : c'est la **police de l'environnement**. Elle est exercée par des
+  inspecteurs de l'environnement, notamment de l'**Office français de la biodiversité (OFB)**, établissement public créé en 2020,
+  qui constatent les infractions et peuvent dresser des procès-verbaux.
+  Exemple : les **incendies de forêt**. La **prévention** repose sur l'information, la vigilance en période sèche, les restrictions
+  d'usage du feu et le **débroussaillement** autour des habitations, qui réduit les risques pour les maisons. Le **traitement** repose sur
+  les **sapeurs-pompiers** et la **sécurité civile** (alerte, évacuation, extinction, secours). La responsabilité de chacun est
+  engagée : un feu, un mégot ou des travaux imprudents peuvent déclencher un incendie.
+methode:
+  etapes:
+    - "Identifier l'atteinte à l'environnement (pollution, incendie, dépôt de déchets, atteinte à une espèce protégée)."
+    - "Retrouver le droit concerné : le droit de chacun à un environnement équilibré et respectueux de la santé."
+    - "Repérer qui agit (police de l'environnement, OFB, pompiers, sécurité civile, commune) et comment."
+    - "Distinguer prévention et traitement."
+    - "Dire ce que chacun peut faire pour limiter le risque."
+exemples:
+  - enonce: "Un agent de l'OFB constate une décharge sauvage dans un bois. Quel est son rôle ?"
+    solution: "Il exerce la police de l'environnement : il constate l'infraction, peut dresser un procès-verbal et contribue à faire respecter le droit de chacun à un environnement équilibré et respectueux de la santé."
+    commentaire: "Un exemple d'action de l'OFB, comme le demande le programme."
+  - enonce: "Dans une région exposée aux feux de forêt, les habitants doivent débroussailler autour de leur maison. Pourquoi ?"
+    solution: "Pour réduire les risques de propagation du feu vers l'habitation et faciliter l'action des pompiers : c'est de la prévention et de la sécurisation des habitations."
+    commentaire: "Le programme demande de montrer la sécurisation des habitations."
+  - enonce: "Un incendie de forêt se déclare : qui intervient et pour faire quoi ?"
+    solution: "Les sapeurs-pompiers et les moyens de la sécurité civile pour éteindre et secourir ; la police et la gendarmerie pour sécuriser et évacuer ; la commune et l'État pour héberger et accompagner."
+    commentaire: "Relie cette fiche à celle sur les risques environnementaux de 5e."
+contreExemples:
+  - enonce: "« Seuls les pompiers luttent contre les incendies de forêt. »"
+    pourquoiFaux: "La prévention (information, débroussaillement, restrictions du feu) concerne aussi les habitants, les communes et l'État ; les pompiers interviennent pour le traitement."
+  - enonce: "« La police de l'environnement est la même chose que la police municipale ou la gendarmerie. »"
+    pourquoiFaux: "Ce sont des agents spécialisés dans le contrôle du droit de l'environnement, comme les inspecteurs de l'OFB ; les autres forces peuvent aussi constater certaines infractions, mais elles n'ont pas cette spécialisation."
+erreursFrequentes:
+  - erreur: "Penser que les incendies de forêt sont toujours « naturels »."
+    cause: "On associe feu de forêt à chaleur et sécheresse."
+    commentAider: "Rappeler que les conditions climatiques favorisent les incendies, mais que beaucoup sont déclenchés par des activités humaines ; d'où l'importance de la prévention."
+  - erreur: "Confondre prévention et traitement."
+    cause: "On pense surtout aux pompiers qui éteignent."
+    commentAider: "Faire un tableau : avant le feu (prévention), pendant (alerte, extinction), après (aide aux victimes, reconstruction)."
+expliquer:
+  - "Partir d'un exemple local : zone boisée proche, règles de débroussaillement, consignes de la commune. Chercher ce qu'on peut observer dans la région."
+  - "Faire jouer un enchaînement : repérer un départ de feu, alerter (18 ou 112), s'éloigner. L'adulte rappelle la règle : ne pas rester sur les lieux."
+  - "Relier au droit : si la loi garantit à chacun un environnement équilibré et respectueux de la santé, il faut des agents qui contrôlent et des citoyens qui respectent les règles."
+questions:
+  - question: "Que protège la police de l'environnement ?"
+    reponseAttendue: "Le droit de chacun à vivre dans un environnement sain et équilibré (Charte de l'environnement : équilibré et respectueux de la santé)."
+  - question: "Cite un organisme chargé de la police de l'environnement."
+    reponseAttendue: "L'Office français de la biodiversité (OFB), dont les inspecteurs constatent les infractions."
+  - question: "Donne deux mesures de prévention des incendies de forêt."
+    reponseAttendue: "Par exemple : débroussailler autour des habitations, respecter les restrictions d'usage du feu, être vigilant en période sèche."
+  - question: "Qui traite un incendie de forêt ?"
+    reponseAttendue: "Les sapeurs-pompiers et la sécurité civile, avec la police, la gendarmerie, la commune et l'État."
+vocabulaire:
+  - terme: "police de l'environnement"
+    definition: "Contrôle du respect du droit de l'environnement par des agents spécialisés, qui peuvent constater et sanctionner les infractions."
+  - terme: "OFB"
+    definition: "Office français de la biodiversité, établissement public chargé notamment de la police de l'environnement."
+  - terme: "débroussaillement"
+    definition: "Fait de supprimer la végétation sèche autour d'une habitation pour limiter la propagation d'un incendie."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque le dispositif des cadets de la sécurité civile et des exercices de sécurité dans
+  l'établissement. En 3e, la Charte de l'environnement sera étudiée comme texte de valeur constitutionnelle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

@@ -1,0 +1,96 @@
+id: histoire-geo/construction-europeenne-3e
+titre: "La construction européenne : étapes et réalisations concrètes"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t2-projet-europeen
+prerequis:
+  - histoire-geo/guerre-froide-monde-bipolaire-3e
+voirAussi:
+  - histoire-geo/union-europeenne-territoire-3e
+dureeLecture: 6
+enBref: >
+  Après la guerre, des pays européens choisissent de coopérer pour garantir la paix et la prospérité.
+  De la CECA (1951) à l'Union européenne (1992) puis à l'euro (2002), la construction européenne avance par étapes,
+  à partir de réalisations concrètes, dans le contexte de la guerre froide.
+programme:
+  attendus:
+    - "Situer les étapes et les enjeux de la construction européenne dans leur contexte international."
+    - "Aborder cette construction à partir de réalisations concrètes."
+  horsProgramme:
+    - "Le détail du fonctionnement de chaque institution et de tous les traités."
+    - "La liste de tous les élargissements : on retient quelques repères."
+comprendre: |
+  En 1945, l'Europe est ruinée par la guerre. Dans le contexte de la guerre froide, plusieurs pays d'Europe de l'Ouest
+  veulent éviter une nouvelle guerre, notamment entre la France et l'Allemagne, et se reconstruire. Le 9 mai 1950,
+  Robert Schuman, ministre français des Affaires étrangères, propose de mettre en commun la production du charbon et
+  de l'acier : cela donne la CECA (traité de Paris, 1951), avec six pays : la France, l'Allemagne de l'Ouest, l'Italie,
+  la Belgique, les Pays-Bas et le Luxembourg. Les traités de Rome (25 mars 1957) créent la Communauté économique
+  européenne (CEE) : un marché commun. Ensuite, la communauté s'élargit (Royaume-Uni, Irlande et Danemark en 1973 ;
+  Grèce en 1981 ; Espagne et Portugal en 1986) et se renforce : élection du Parlement européen au suffrage universel
+  direct (1979), traité de Maastricht (1992), qui crée l'Union européenne, et monnaie unique, l'euro, dont les pièces
+  et billets circulent depuis le 1er janvier 2002. En 2004, dix nouveaux pays entrent dans l'Union, dont beaucoup
+  d'anciens pays du bloc de l'Est. Le Royaume-Uni a quitté l'Union européenne en 2020 (Brexit).
+methode:
+  etapes:
+    - "Placer sur une frise : 1950, 1951, 1957, 1992, 2002."
+    - "Pour chaque étape, noter : l'année, le nom du traité ou de la décision, ce qui change."
+    - "Relier chaque étape à son contexte (guerre froide, fin de la guerre froide, mondialisation)."
+    - "Illustrer par une réalisation concrète : euro, Erasmus, libre circulation, aides européennes."
+  redaction: "Modèle : « En …, … propose … Cela aboutit à … en … Cette étape montre que … »"
+exemples:
+  - enonce: "Question de cours : quel est le but de la déclaration Schuman du 9 mai 1950 ?"
+    solution: "Mettre en commun la production de charbon et d'acier de la France et de l'Allemagne (et des pays qui voudraient s'y joindre) pour rendre la guerre entre eux impossible. C'est le point de départ de la construction européenne."
+    commentaire: "C'est une réalisation concrète : on commence par un domaine précis (charbon et acier) pour créer des solidarités."
+  - enonce: "Qu'est-ce que l'euro ?"
+    solution: "La monnaie unique de plusieurs pays de l'Union européenne ; les pièces et les billets sont en circulation depuis le 1er janvier 2002."
+    commentaire: "Tous les États membres de l'Union n'utilisent pas l'euro : à vérifier au moment de l'étude."
+  - enonce: "Pourquoi la construction européenne s'inscrit-elle dans le contexte de la guerre froide ?"
+    solution: "Parce que l'Europe est divisée en deux blocs ; les pays d'Europe de l'Ouest coopèrent aussi pour se reconstruire, se protéger et affirmer leur place face aux deux grandes puissances."
+    commentaire: "Les pays de l'Est ne rejoignent l'Union qu'après la fin de la guerre froide (en particulier en 2004)."
+contreExemples:
+  - enonce: "« L'Union européenne existe depuis 1957. »"
+    pourquoiFaux: "En 1957, ce sont les traités de Rome (CEE). L'Union européenne est créée par le traité de Maastricht, signé en 1992."
+  - enonce: "« Tous les pays d'Europe sont membres de l'Union européenne. »"
+    pourquoiFaux: "Certains pays européens n'en font pas partie (comme la Suisse ou la Norvège), et le Royaume-Uni l'a quittée en 2020."
+erreursFrequentes:
+  - erreur: "Confondre Union européenne, Europe et zone euro."
+    cause: "Les trois ensembles se recouvrent mais ne sont pas identiques."
+    commentAider: "Dessiner trois cercles : l'Europe (continent), l'Union européenne (États membres), la zone euro (pays qui ont adopté l'euro)."
+  - erreur: "Mélanger les dates : CECA 1951, traités de Rome 1957, Maastricht 1992."
+    cause: "Beaucoup de dates et de traités."
+    commentAider: "Écrire chaque date avec un mot-clé : 1951 charbon-acier ; 1957 marché commun ; 1992 Union ; 2002 euro."
+expliquer:
+  - "Montrer un billet d'euro, la carte européenne d'assurance maladie ou un passeport : ce sont des objets du quotidien liés à l'Europe."
+  - "Raconter l'histoire comme un projet par étapes : d'abord charbon et acier, puis marché commun, puis monnaie."
+  - "Rappeler que l'Europe est un sujet de débat : rester factuel et décrire les faits."
+questions:
+  - question: "Quels pays fondent la CECA en 1951 ?"
+    reponseAttendue: "La France, l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg."
+  - question: "Que créent les traités de Rome en 1957 ?"
+    reponseAttendue: "La Communauté économique européenne (CEE), un marché commun."
+  - question: "Quelle est la date de naissance de l'Union européenne ?"
+    reponseAttendue: "Le traité de Maastricht, signé en 1992, crée l'Union européenne."
+  - question: "Citer une réalisation concrète de la construction européenne."
+    reponseAttendue: "L'euro, la libre circulation des personnes, le programme Erasmus, les aides aux régions."
+vocabulaire:
+  - terme: "CECA"
+    definition: "Communauté européenne du charbon et de l'acier, créée en 1951."
+  - terme: "marché commun"
+    definition: "Espace où marchandises, personnes et capitaux circulent sans barrière douanière."
+  - terme: "Union européenne"
+    definition: "Organisation de pays européens créée en 1992 par le traité de Maastricht."
+  - terme: "euro"
+    definition: "Monnaie unique adoptée par une partie des États de l'Union européenne."
+  - terme: "élargissement"
+    definition: "Entrée de nouveaux États membres dans l'Union."
+pourAllerPlusLoin: |
+  Facultatif : le traité de l'Élysée (1963) scelle la réconciliation franco-allemande ; l'espace Schengen supprime les contrôles
+  aux frontières entre plusieurs pays. Non exigés dans le programme de 3e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées (Schuman 9 mai 1950, CECA 1951, Rome 1957, élargissements, Maastricht 1992, euro 2002, Brexit 2020). Aucune correction."
+  majLe: 2026-12-02

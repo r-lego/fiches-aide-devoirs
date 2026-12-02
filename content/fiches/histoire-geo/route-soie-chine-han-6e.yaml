@@ -1,0 +1,85 @@
+id: histoire-geo/route-soie-chine-han-6e
+titre: "La route de la soie : l'empire romain et la Chine des Han"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.empire-romain
+prerequis:
+  - histoire-geo/empire-romain-conquetes-romanisation-6e
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  La « route de la soie » est un réseau de routes de terre et de mer par lesquelles passaient des marchandises, des
+  techniques et des idées entre la Chine des Han et le monde méditerranéen, dont l'empire romain. Un commerce
+  régulier existe depuis le IIe siècle avant J.-C.
+programme:
+  attendus:
+    - "Savoir que la route de la soie témoigne des contacts entre l'empire romain et d'autres mondes anciens."
+    - "Connaître l'existence d'un commerce régulier entre Rome et la Chine depuis le IIe siècle avant J.-C."
+    - "Découvrir la civilisation de la Chine des Han."
+  horsProgramme:
+    - "Histoire détaillée de la dynastie Han : on la découvre à grands traits."
+    - "Routes de la soie du Moyen Âge : elles dépassent le cadre de cette fiche."
+comprendre: |
+  La **dynastie des Han** règne sur la Chine de **206 av. J.-C. à 220 ap. J.-C.** C'est un empire puissant, avec un empereur, une
+  administration et une capitale, **Chang'an**. À cette époque, la Chine produit la **soie**, un tissu très recherché
+  que les Chinois fabriquent à partir des cocons d'un ver, et dont ils gardent longtemps le secret.
+  Entre la Chine et la Méditerranée, des marchands échangent des produits sur des milliers de kilomètres. Cet ensemble de
+  chemins, à travers des déserts, des montagnes et par la mer, a reçu le nom de **route de la soie** (nom donné au XIXe siècle) ; ce
+  n'est pas une route unique mais un réseau. On y transporte de la soie, des épices, des pierres précieuses, du verre,
+  mais aussi des techniques et des idées. Presque personne ne fait le trajet en entier : les marchandises passent de main en
+  main, par des intermédiaires.
+  Un commerce régulier entre Rome et la Chine existe depuis le IIe siècle av. J.-C. À Rome, la soie est un produit de luxe.
+  Cet exemple montre que les mondes anciens, éloignés, ne s'ignorent pas : ils sont en contact par les échanges.
+methode:
+  etapes:
+    - "Situer sur une carte la Chine, Rome et le tracé de la route de la soie."
+    - "Lire la légende : quels trajets, quelles marchandises sont indiqués ?"
+    - "Repérer les obstacles (déserts, montagnes) et les étapes."
+    - "Identifier les échanges (produits, techniques, idées)."
+    - "Conclure : « La route de la soie relie… elle permet… »"
+  redaction: "Modèle : « La route de la soie relie la Chine des Han à … On y échange … Elle montre que … »"
+exemples:
+  - enonce: "Question de cours : « Qu'est-ce que la route de la soie ? »"
+    solution: "Un réseau de routes de terre et de mer qui relie la Chine à la Méditerranée, par lequel circulent des marchandises (surtout la soie), des techniques et des idées."
+  - enonce: "Une carte montre un trajet de Chang'an vers l'ouest, en passant par des déserts, jusqu'à la Méditerranée et Rome."
+    solution: "Elle illustre la longueur du trajet et la nécessité d'étapes et d'intermédiaires ; l'empire romain et la Chine des Han sont en contact indirect."
+  - enonce: "Un vêtement en soie porté par un Romain riche, au Ier siècle."
+    solution: "La soie vient de Chine ; c'est un produit de luxe, ce qui prouve que le commerce lointain atteint l'empire romain."
+contreExemples:
+  - enonce: "« La route de la soie est une grande route unique, qu'une même caravane parcourait en entier. »"
+    pourquoiFaux: "C'est un réseau de chemins, et les marchandises passaient de marchand en marchand."
+  - enonce: "« Les Romains et les Chinois se rencontraient directement. »"
+    pourquoiFaux: "Les contacts passaient surtout par des intermédiaires, entre les deux empires."
+erreursFrequentes:
+  - erreur: "Croire que la route de la soie ne transporte que de la soie."
+    cause: "Le nom évoque un seul produit."
+    commentAider: "Demander de lister d'autres produits (épices, verre, pierres précieuses) et ce qui circule en plus (techniques, idées)."
+expliquer:
+  - "Faire tracer le trajet à la main sur une carte du monde, pour sentir la distance."
+  - "Chercher des produits actuels qui viennent de loin pour comprendre que les échanges lointains existent depuis longtemps."
+questions:
+  - question: "Quel empire dirige la Chine à l'époque de la route de la soie étudiée ?"
+    reponseAttendue: "La dynastie des Han."
+  - question: "Quels produits circulent sur la route de la soie ?"
+    reponseAttendue: "Soie, épices, pierres précieuses, verre ; aussi des techniques et des idées."
+  - question: "Depuis quand existe un commerce régulier entre Rome et la Chine ?"
+    reponseAttendue: "Depuis le IIe siècle avant J.-C."
+  - question: "La route de la soie est-elle une route unique ?"
+    reponseAttendue: "Non, c'est un réseau de routes de terre et de mer."
+vocabulaire:
+  - terme: "route de la soie"
+    definition: "Réseau de routes de terre et de mer reliant la Chine à la Méditerranée."
+  - terme: "dynastie"
+    definition: "Suite de souverains d'une même famille."
+  - terme: "intermédiaire"
+    definition: "Personne qui fait passer des marchandises entre deux autres."
+pourAllerPlusLoin: |
+  Facultatif : le papier est une invention de la Chine des Han. Le nom de « route de la soie » est une expression du XIXe siècle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

@@ -1,0 +1,67 @@
+id: emc/evars-6e
+titre: "EVARS en 6e : le droit à la vie privée et l'intimité"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.enseignements-transversaux.evars
+prerequis: []
+voirAussi:
+  - emc/vie-privee-6e
+dureeLecture: 3
+enBref: >
+  En 6e, le programme relie l'éducation à la vie affective, relationnelle et sexuelle (EVARS) au droit à la vie privée :
+  l'intimité d'une personne recouvre sa vie affective, relationnelle et sexuelle, et doit être respectée.
+programme:
+  attendus:
+    - "Comprendre que l'intimité d'une personne recouvre sa vie affective, relationnelle et sexuelle."
+    - "Comprendre que cette intimité relève du droit à la vie privée."
+  horsProgramme:
+    - "Les autres thèmes d'EVARS vus dans les séances dédiées ou aux autres niveaux : l'EMC ne traite ici que le lien avec le droit à la vie privée."
+comprendre: |
+  Chaque personne a droit au respect de sa **vie privée**. Dans ce droit, l'**intimité** occupe une place particulière : elle
+  recouvre la vie **affective** (ce qu'on ressent), **relationnelle** (ses relations) et **sexuelle** de la personne.
+  Cela signifie que :
+  - personne n'est obligé de raconter ses sentiments ou ses relations ;
+  - chacun doit respecter l'intimité des autres (on ne répète pas ce qu'on nous a confié, on ne diffuse pas les photos
+    d'une personne sans son accord) ;
+  - si quelque chose met mal à l'aise, on peut en parler à un adulte de confiance (parent, enseignant, infirmier
+    scolaire). Le 119 est le numéro national de l'enfance en danger.
+  Ce point du programme relie l'EMC aux séances d'éducation à la vie affective, relationnelle et sexuelle.
+methode:
+  etapes:
+    - "Se demander : est-ce une information intime sur quelqu'un ?"
+    - "Se demander si la personne est d'accord pour qu'on la partage."
+    - "Si on ne sait pas, ne pas diffuser et demander conseil à un adulte."
+exemples:
+  - enonce: "Un camarade confie qu'il est amoureux de quelqu'un. Qu'en faire ?"
+    solution: "Garder cette information pour soi : elle relève de son intimité et de sa vie affective."
+  - enonce: "Peut-on obliger quelqu'un à dire ce qu'il ressent ou avec qui il est ami ?"
+    solution: "Non, chacun décide ce qu'il partage de sa vie affective et relationnelle."
+contreExemples:
+  - enonce: "« Si c'est vrai, on a le droit de le répéter à tout le monde. »"
+    pourquoiFaux: "Même vrai, ce qui relève de l'intimité d'une personne ne doit pas être diffusé sans son accord."
+erreursFrequentes:
+  - erreur: "Croire que l'intimité concerne seulement le corps."
+    cause: "Le mot est pris dans un sens étroit."
+    commentAider: "Rappeler que l'intimité recouvre aussi les sentiments et les relations."
+expliquer:
+  - "Rester factuel et calme ; partir d'exemples de la vie du collège (secrets, confidences)."
+questions:
+  - question: "Que recouvre l'intimité d'une personne ?"
+    reponseAttendue: "Sa vie affective, relationnelle et sexuelle."
+  - question: "Pourquoi ne faut-il pas répéter un secret confié ?"
+    reponseAttendue: "Parce que cela touche à l'intimité de la personne, qui a droit au respect de sa vie privée."
+  - question: "À qui peut-on parler si une situation met mal à l'aise ?"
+    reponseAttendue: "À un adulte de confiance : parent, enseignant, infirmier scolaire."
+vocabulaire:
+  - terme: "intimité"
+    definition: "Ce qu'il y a de plus personnel dans la vie d'une personne et qu'elle a le droit de garder pour elle."
+  - terme: "EVARS"
+    definition: "Éducation à la vie affective, relationnelle et sexuelle."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Strictement limité à l'attendu de 6e (intimité = vie affective, relationnelle et sexuelle, lien avec la vie privée) ; 119 vérifié."
+  majLe: 2026-12-02

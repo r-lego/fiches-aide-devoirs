@@ -1,0 +1,98 @@
+id: histoire-geo/guerre-froide-monde-bipolaire-3e
+titre: "Un monde bipolaire au temps de la guerre froide"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t2-monde-bipolaire-guerre-froide
+prerequis:
+  - histoire-geo/deuxieme-guerre-mondiale-3e
+voirAussi:
+  - histoire-geo/decolonisation-independances-3e
+  - histoire-geo/construction-europeenne-3e
+dureeLecture: 6
+enBref: >
+  Après 1945, le monde est dominé par deux grandes puissances, les États-Unis et l'URSS, qui s'opposent
+  sans se combattre directement : c'est la guerre froide. Deux modèles s'affrontent, avec des crises
+  (Berlin, Cuba) et une guerre d'opinion, jusqu'à la chute du mur de Berlin en 1989.
+programme:
+  attendus:
+    - "Comprendre la confrontation Est-Ouest, qui crée des modèles antagonistes et engendre des crises aux enjeux locaux et mondiaux."
+    - "Comprendre que les États-Unis et l'URSS se livrent une guerre idéologique et culturelle, une guerre d'opinion et d'information."
+    - "Savoir que les logiques bipolaires sont remises en cause par l'indépendance de nouveaux États et l'émergence du Tiers Monde."
+  horsProgramme:
+    - "Le détail de toutes les crises et de tous les traités de désarmement."
+    - "L'histoire interne de chaque pays du bloc de l'Est."
+comprendre: |
+  En 1945, deux puissances sortent renforcées de la guerre : les États-Unis et l'URSS. Elles défendent deux modèles
+  opposés. Le modèle américain : démocratie libérale, économie de marché, capitalisme. Le modèle soviétique : parti
+  unique communiste, économie dirigée par l'État. Le monde se partage en deux camps : on parle de monde bipolaire.
+  Les deux grands ne se font pas la guerre directement, car ils disposent de l'arme nucléaire : c'est pourquoi on dit
+  « guerre froide ». Mais ils s'affrontent par des alliances (l'OTAN en 1949, le pacte de Varsovie en 1955), par la
+  course aux armements, par la propagande et la culture, par la course à l'espace, et par des crises : le blocus de
+  Berlin (1948-1949), la guerre de Corée (1950-1953), la construction du mur de Berlin (13 août 1961), la crise de
+  Cuba (octobre 1962). L'Europe est coupée en deux, l'Allemagne et Berlin aussi. À partir des années 1950, l'indépendance
+  de nouveaux États remet en cause cette division. La guerre froide s'achève à la fin des années 1980 : le mur de
+  Berlin tombe le 9 novembre 1989, et l'URSS disparaît en décembre 1991.
+methode:
+  etapes:
+    - "Placer sur une frise : 1947 (début de la guerre froide), 1949 (OTAN), 1961 (mur de Berlin), 1962 (Cuba), 1989 (chute du mur), 1991 (fin de l'URSS)."
+    - "Construire un tableau comparant les deux modèles (régime politique, économie, alliances)."
+    - "Pour un document de propagande, identifier le camp qui l'a produit et ce qu'il veut faire croire de l'autre."
+    - "Expliquer une crise en trois points : cause, acteurs, issue."
+  redaction: "Modèle : « Ce document est une affiche américaine / soviétique de … Elle présente … Son but est de … »"
+exemples:
+  - enonce: "Question de cours : pourquoi parle-t-on de « guerre froide » ?"
+    solution: "Parce que les États-Unis et l'URSS s'affrontent par la menace, la propagande et des crises, sans se faire directement la guerre, notamment à cause de l'arme nucléaire."
+    commentaire: "Des guerres « chaudes » ont lieu ailleurs, par exemple en Corée, où les deux camps soutiennent des adversaires."
+  - enonce: "Que s'est-il passé à Berlin le 13 août 1961 ?"
+    solution: "Les autorités est-allemandes commencent à construire un mur pour couper Berlin-Est de Berlin-Ouest et empêcher les départs vers l'Ouest."
+    commentaire: "Le mur reste le symbole de la division de l'Europe jusqu'au 9 novembre 1989."
+  - enonce: "Une affiche américaine et une affiche soviétique des années 1950 présentent chacune l'autre camp comme une menace. Comment les comparer ?"
+    solution: "Les deux sont de la propagande : elles simplifient et grossissent le danger pour rallier l'opinion. On compare les symboles, les couleurs, ce qui est montré de son propre camp."
+    commentaire: "Type de document : l'enseignant choisit les affiches. L'important est la méthode."
+contreExemples:
+  - enonce: "« La guerre froide est une guerre directe entre les États-Unis et l'URSS. »"
+    pourquoiFaux: "Les deux puissances ne s'affrontent pas directement ; elles se menacent, s'espionnent, soutiennent des camps adverses dans des conflits (Corée, Vietnam), mais ne se font pas la guerre l'une à l'autre."
+  - enonce: "« Le mur de Berlin séparait la France de l'Allemagne. »"
+    pourquoiFaux: "Le mur séparait les deux parties de la ville de Berlin, Berlin-Est (République démocratique allemande) et Berlin-Ouest, au cœur de la RDA."
+erreursFrequentes:
+  - erreur: "Confondre le bloc de l'Est et le bloc de l'Ouest, ou associer l'OTAN à l'URSS."
+    cause: "Les sigles et les noms sont nombreux."
+    commentAider: "Un tableau à deux colonnes avec l'OTAN (Ouest, 1949) et le pacte de Varsovie (Est, 1955)."
+  - erreur: "Dater la chute du mur de Berlin de 1991, ou la confondre avec la fin de l'URSS."
+    cause: "Les deux événements sont proches dans le temps."
+    commentAider: "1989 : chute du mur ; 1991 : disparition de l'URSS. Les écrire sur la frise."
+expliquer:
+  - "Utiliser l'image de deux joueurs d'échecs qui se menacent sans se frapper, chacun avec des alliés."
+  - "Faire une carte de l'Europe en deux couleurs, avec Berlin au milieu."
+  - "Demander à l'élève de dire ce qu'une personne de l'Est et une personne de l'Ouest pouvaient dire ou lire à cette époque."
+questions:
+  - question: "Quels sont les deux grands camps de la guerre froide ?"
+    reponseAttendue: "Le camp occidental autour des États-Unis (démocraties libérales, capitalisme) et le camp soviétique autour de l'URSS (communisme)."
+  - question: "Citer deux crises de la guerre froide."
+    reponseAttendue: "Par exemple le blocus de Berlin (1948-1949), la guerre de Corée (1950-1953), le mur de Berlin (1961), la crise de Cuba (1962)."
+  - question: "Quand tombe le mur de Berlin ?"
+    reponseAttendue: "Le 9 novembre 1989."
+  - question: "Que veut dire « guerre d'opinion et d'information » ?"
+    reponseAttendue: "Chaque camp cherche à convaincre le monde de la supériorité de son modèle par la propagande, la culture, les médias."
+vocabulaire:
+  - terme: "guerre froide"
+    definition: "Affrontement sans combat direct entre les États-Unis et l'URSS après 1945."
+  - terme: "bipolaire"
+    definition: "Qualifie un monde organisé autour de deux puissances."
+  - terme: "OTAN"
+    definition: "Alliance militaire occidentale créée en 1949 autour des États-Unis."
+  - terme: "pacte de Varsovie"
+    definition: "Alliance militaire des pays communistes d'Europe de l'Est, créée en 1955."
+  - terme: "Tiers Monde"
+    definition: "Pays récemment décolonisés qui ne veulent pas dépendre des deux blocs."
+pourAllerPlusLoin: |
+  Facultatif : la course à l'espace (premier satellite Spoutnik en 1957, premiers pas sur la Lune en 1969) est une autre forme de rivalité.
+  Non exigé au programme de 3e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées (OTAN 1949, Varsovie 1955, mur 13 août 1961, Cuba 1962, 9 novembre 1989, URSS 1991). Aucune correction."
+  majLe: 2026-12-02

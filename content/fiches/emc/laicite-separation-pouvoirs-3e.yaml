@@ -1,0 +1,96 @@
+id: emc/laicite-separation-pouvoirs-3e
+titre: "Laïcité de l'État et séparation des pouvoirs"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.regles-jeu-democratique.separation-pouvoirs-laicite
+prerequis:
+  - emc/laicite-6e
+  - emc/constitution-ve-republique-3e
+voirAussi:
+  - emc/liberte-de-conscience-6e
+dureeLecture: 6
+enBref: >
+  La République est laïque : l'autorité politique est indépendante des autorités religieuses, ce qui garantit la liberté de
+  conscience. Les autorités religieuses peuvent participer au débat public dans les limites fixées par la loi. Cela s'appuie sur la
+  séparation des pouvoirs et sur la loi du 9 décembre 1905.
+programme:
+  attendus:
+    - "Savoir que la Constitution affirme que la République est laïque, ce qui signifie que l'autorité politique est indépendante des autorités religieuses."
+    - "Comprendre que les autorités religieuses peuvent toutefois participer au débat public dans les limites fixées par la loi (articles 35.1 et 36.3 de la loi de 1905 selon le programme)."
+    - "Montrer, à partir de textes constitutionnels, qu'il n'y a aucune référence religieuse dans le lien qui unit l'autorité politique à la Nation."
+  horsProgramme:
+    - "Les débats d'actualité sur l'application de la laïcité : la fiche présente le cadre juridique de façon neutre."
+    - "Le détail de l'histoire des relations entre l'État et les religions : traité en histoire."
+comprendre: |
+  L'article 1 de la Constitution de 1958 dit que la France est une République « indivisible, laïque, démocratique et sociale ». La
+  **laïcité** signifie que l'**autorité politique est indépendante des autorités religieuses** : l'État ne se met au service d'aucune
+  religion, et les religions ne dirigent pas l'État. La loi du **9 décembre 1905** de séparation des Églises et de l'État est le
+  grand texte de référence : la République assure la liberté de conscience, garantit le libre exercice des cultes, et ne reconnaît,
+  ne salarie ni ne subventionne aucun culte.
+  Cela garantit à chacun la liberté de croire, de ne pas croire, de changer de conviction. Les autorités religieuses ont leur place dans
+  le **débat public**, comme d'autres acteurs, mais dans les limites fixées par la loi (elles ne peuvent pas, par exemple, inciter à
+  désobéir à la loi). Le lien qui unit l'autorité politique à la Nation ne contient aucune référence religieuse : la souveraineté
+  nationale appartient au peuple (article 3 de la Constitution).
+  La séparation des pouvoirs (législatif, exécutif, judiciaire), elle, répartit l'autorité à l'intérieur de l'État pour éviter l'abus de
+  pouvoir : l'idée est exprimée à l'article 16 de la Déclaration de 1789 (« Toute Société dans laquelle la garantie des Droits n'est
+  pas assurée, ni la séparation des Pouvoirs déterminée, n'a point de Constitution »).
+methode:
+  etapes:
+    - "Identifier le texte étudié (Constitution, loi de 1905, Déclaration de 1789) et sa date."
+    - "Chercher ce qu'il dit sur le pouvoir politique et les religions."
+    - "Distinguer ce que l'État fait (neutralité, liberté de conscience) de ce que les religions peuvent faire (culte, participation au débat dans les limites de la loi)."
+    - "Repérer s'il y a une référence religieuse dans le lien entre pouvoir et Nation : dans les textes constitutionnels, il n'y en a pas."
+    - "Conclure en une phrase : ce que garantit la laïcité à chacun."
+exemples:
+  - enonce: "Que dit l'article 1 de la Constitution de 1958 sur la nature de la République ?"
+    solution: "La France est une République indivisible, laïque, démocratique et sociale."
+    commentaire: "Texte à citer précisément."
+  - enonce: "Que signifie « la République ne reconnaît, ne salarie ni ne subventionne aucun culte » (loi de 1905) ?"
+    solution: "L'État n'accorde de statut officiel à aucune religion et ne finance pas le fonctionnement des cultes ; il garantit pourtant la liberté de pratiquer sa religion."
+    commentaire: "La loi de 1905 garantit à la fois la neutralité de l'État et la liberté de religion."
+  - enonce: "Un responsable religieux s'exprime publiquement sur un sujet de société. Est-ce possible dans un pays laïque ?"
+    solution: "Oui : les autorités religieuses peuvent participer au débat public, dans les limites fixées par la loi, comme d'autres citoyens ou institutions."
+    commentaire: "La laïcité n'interdit pas aux religions de s'exprimer ; elle sépare l'autorité politique et l'autorité religieuse."
+contreExemples:
+  - enonce: "« La laïcité interdit de croire en une religion. »"
+    pourquoiFaux: "La laïcité garantit la liberté de conscience : croire, ne pas croire, changer de conviction. Elle impose la neutralité de l'État, pas aux personnes de ne pas croire."
+  - enonce: "« La loi de 1905 date de 1789. »"
+    pourquoiFaux: "La loi de séparation des Églises et de l'État date du 9 décembre 1905 ; la Déclaration des droits de l'homme et du citoyen date de 1789."
+  - enonce: "« La séparation des pouvoirs et la laïcité, c'est la même chose. »"
+    pourquoiFaux: "La séparation des pouvoirs répartit le pouvoir entre législatif, exécutif et judiciaire ; la laïcité sépare l'autorité politique des autorités religieuses. Ce sont deux principes différents."
+erreursFrequentes:
+  - erreur: "Penser que la laïcité est une opinion contre les religions."
+    cause: "Confusion entre neutralité de l'État et opinion personnelle."
+    commentAider: "Rappeler : l'État est neutre, c'est ce qui permet à chacun de croire ou de ne pas croire."
+  - erreur: "Confondre neutralité de l'État et obligation de discrétion pour tous les citoyens."
+    cause: "Les règles de neutralité concernent surtout les agents du service public et l'enseignement public, pas chaque personne dans l'espace public."
+    commentAider: "Distinguer l'État (neutre) et les citoyens (libres de leurs convictions, dans le cadre de la loi)."
+expliquer:
+  - "Comparer avec un arbitre de match : il ne soutient aucune équipe, ce qui permet à toutes de jouer. L'État laïque est neutre pour permettre à toutes les convictions de coexister."
+  - "Faire lire, avec l'adulte, l'article 1 de la Constitution et les premiers articles de la loi de 1905 : chercher les mots « laïque », « liberté de conscience », « libre exercice des cultes »."
+  - "Pour le brevet, l'élève doit pouvoir définir la laïcité, citer un texte et une date, et expliquer ce qu'elle garantit."
+questions:
+  - question: "Que signifie « la République est laïque » ?"
+    reponseAttendue: "Que l'autorité politique est indépendante des autorités religieuses, et que l'État garantit la liberté de conscience."
+  - question: "Quelle loi de 1905 organise la séparation entre les Églises et l'État ? Donne sa date."
+    reponseAttendue: "La loi du 9 décembre 1905 de séparation des Églises et de l'État."
+  - question: "Les autorités religieuses peuvent-elles s'exprimer dans le débat public ?"
+    reponseAttendue: "Oui, dans les limites fixées par la loi."
+  - question: "Quelle est la différence entre laïcité et séparation des pouvoirs ?"
+    reponseAttendue: "La laïcité sépare l'autorité politique des autorités religieuses ; la séparation des pouvoirs répartit le pouvoir entre législatif, exécutif et judiciaire."
+vocabulaire:
+  - terme: "laïcité"
+    definition: "Principe selon lequel l'autorité politique est indépendante des autorités religieuses et la liberté de conscience est garantie."
+  - terme: "liberté de conscience"
+    definition: "Liberté de croire, de ne pas croire ou de changer de croyance."
+  - terme: "séparation des pouvoirs"
+    definition: "Répartition de l'autorité entre pouvoir législatif, exécutif et judiciaire."
+pourAllerPlusLoin: |
+  Facultatif : le régime des cultes en Alsace et en Moselle est particulier (il vient d'une histoire différente) ; on peut aussi
+  chercher les règles applicables à l'école publique, dont la loi du 15 mars 2004 sur les signes religieux ostensibles. Montesquieu
+  a présenté l'idée de séparation des pouvoirs dans *De l'esprit des lois* (1748).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

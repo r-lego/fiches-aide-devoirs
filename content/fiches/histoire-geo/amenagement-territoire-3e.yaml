@@ -1,0 +1,97 @@
+id: histoire-geo/amenagement-territoire-3e
+titre: "Aménager le territoire pour répondre aux inégalités entre territoires français"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t2-amenager-inegalites-territoires
+prerequis:
+  - histoire-geo/aires-urbaines-france-3e
+voirAussi:
+  - histoire-geo/territoires-ultramarins-3e
+  - histoire-geo/union-europeenne-territoire-3e
+dureeLecture: 6
+enBref: >
+  L'aménagement du territoire est une tentative des pouvoirs publics de compenser les inégalités entre territoires :
+  économiques, sociales, d'accès aux équipements publics. Il mobilise des acteurs et des outils à plusieurs échelles
+  (commune, région, État, Union européenne), à étudier à partir d'une étude de cas.
+programme:
+  attendus:
+    - "Comprendre l'aménagement du territoire comme une tentative des pouvoirs publics de compenser les inégalités économiques, sociales et d'accès aux équipements publics."
+    - "Connaître les outils et acteurs de l'aménagement français et européen."
+    - "Mettre en œuvre une étude de cas d'un aménagement local ou régional, mise en perspective aux échelles nationale et européenne ; le croquis de l'organisation du territoire national est possible."
+  horsProgramme:
+    - "Le détail des lois et des institutions d'aménagement."
+    - "Tous les projets d'aménagement : une étude de cas suffit, au choix du professeur."
+comprendre: |
+  Tous les territoires ne sont pas égaux : certains sont riches et bien équipés, d'autres ont moins d'emplois, moins de
+  services de santé ou d'éducation, des transports moins efficaces. **Aménager le territoire**, c'est agir pour organiser
+  l'espace et réduire ces inégalités : construire des routes, des lignes ferroviaires, des écoles, des hôpitaux, développer
+  l'accès au numérique, soutenir des activités. Les **acteurs** sont nombreux : l'État, les régions (13 en France
+  métropolitaine depuis 2016), les départements, les communes et leurs regroupements, les entreprises, les associations, et
+  l'Union européenne, qui finance des projets avec des fonds européens. Les actions se font à plusieurs **échelles** : locale,
+  régionale, nationale, européenne. Un aménagement fait souvent l'objet de débats : il peut avoir des avantages (emplois,
+  transports) et des inconvénients (coût, effets sur l'environnement, bruit). Les approches de prospective (imaginer
+  l'avenir d'un territoire) aident à comprendre la portée de l'aménagement.
+methode:
+  etapes:
+    - "Identifier l'inégalité qui motive l'aménagement (économique, sociale, d'accès aux services)."
+    - "Repérer les acteurs et leur échelle d'action."
+    - "Lister les effets attendus et les débats (avantages, inconvénients)."
+    - "Pour un croquis du territoire national : fond de carte, légende (grandes villes, axes, espaces à aménager), titre."
+  redaction: "Modèle : « Pour réduire …, l'État / la région a décidé de … Cela permet de … mais soulève …»"
+exemples:
+  - enonce: "Question de cours : qu'est-ce que l'aménagement du territoire ?"
+    solution: "L'action des pouvoirs publics pour organiser l'espace et réduire les inégalités entre territoires (économiques, sociales, d'accès aux équipements publics)."
+    commentaire: "C'est une définition proche de celle du programme."
+  - enonce: "Étude de cas au choix : une ligne ferroviaire à grande vitesse ou un projet urbain local. Que faut-il analyser ?"
+    solution: "Le but du projet, ceux qui le décident et le financent (État, région, ville, Europe), les territoires concernés, les avantages et les inconvénients, les débats."
+    commentaire: "Le choix de l'étude de cas revient à l'enseignant."
+  - enonce: "Quels acteurs interviennent dans un aménagement à l'échelle d'une région ?"
+    solution: "L'État, la région, les départements, les communes ou intercommunalités, parfois l'Union européenne, avec les entreprises et les associations."
+    commentaire: "Plusieurs échelles se combinent."
+contreExemples:
+  - enonce: "« L'aménagement du territoire est décidé uniquement par l'État. »"
+    pourquoiFaux: "De nombreux acteurs interviennent : collectivités locales, régions, Union européenne, entreprises, associations."
+  - enonce: "« Aménager signifie toujours construire de nouvelles routes. »"
+    pourquoiFaux: "Aménager peut aussi consister à développer le numérique, les services publics, les logements, la protection de l'environnement."
+erreursFrequentes:
+  - erreur: "Voir l'aménagement seulement comme un avantage."
+    cause: "L'élève retient l'idée de progrès."
+    commentAider: "Faire un tableau « pour/contre » sur l'étude de cas : qui gagne, qui est gêné, quel coût, quel effet sur l'environnement."
+  - erreur: "Confondre les échelles (locale, régionale, nationale, européenne)."
+    cause: "Les acteurs interviennent parfois à plusieurs niveaux."
+    commentAider: "Faire un schéma emboîté avec la commune, la région, la France, l'UE."
+expliquer:
+  - "Partir d'un équipement proche (gare, hôpital, médiathèque) : qui l'a décidé, qui l'a financé, qui l'utilise ?"
+  - "Faire un tableau acteurs/échelles."
+  - "Montrer un projet local avec une carte : où est-il, que change-t-il ?"
+questions:
+  - question: "Pourquoi les pouvoirs publics aménagent-ils le territoire ?"
+    reponseAttendue: "Pour réduire les inégalités entre territoires (économiques, sociales, d'accès aux services)."
+  - question: "Citer trois acteurs de l'aménagement."
+    reponseAttendue: "L'État, la région, la commune, l'Union européenne, des entreprises."
+  - question: "Pour l'étude de cas faite en classe, quels sont les avantages et les inconvénients de l'aménagement ?"
+    reponseAttendue: "Une réponse appuyée sur le cours : avantages (emplois, transports…) et inconvénients (coût, environnement…)."
+  - question: "Pourquoi dit-on qu'il faut raisonner à plusieurs échelles ?"
+    reponseAttendue: "Parce qu'un projet local s'inscrit dans des politiques régionales, nationales et européennes."
+vocabulaire:
+  - terme: "aménagement du territoire"
+    definition: "Action des pouvoirs publics pour organiser l'espace et réduire les inégalités entre territoires."
+  - terme: "inégalités territoriales"
+    definition: "Différences entre territoires en richesse, emplois, services, transports."
+  - terme: "acteur"
+    definition: "Personne, collectivité ou organisation qui agit sur un territoire."
+  - terme: "échelle"
+    definition: "Niveau d'étude : local, régional, national, européen, mondial."
+  - terme: "prospective"
+    definition: "Démarche qui imagine l'avenir possible d'un territoire."
+pourAllerPlusLoin: |
+  Facultatif : le TGV, le Grand Paris Express ou les pôles de compétitivité sont des exemples d'aménagement possibles.
+  Le choix de l'étude de cas revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "« Un aménagement fait toujours l'objet de débats » corrigé en « souvent » ; 13 régions métropolitaines depuis 2016 exact."
+  majLe: 2026-12-02

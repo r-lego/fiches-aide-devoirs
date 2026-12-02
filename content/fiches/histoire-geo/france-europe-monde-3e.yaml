@@ -1,0 +1,96 @@
+id: histoire-geo/france-europe-monde-3e
+titre: "La France et l'Europe dans le monde : influence culturelle, géopolitique et économique"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t3-france-europe-monde
+prerequis:
+  - histoire-geo/union-europeenne-territoire-3e
+voirAussi:
+  - histoire-geo/territoires-ultramarins-3e
+dureeLecture: 6
+enBref: >
+  La France et l'Europe exercent une influence dans le monde : culturelle (langue, tourisme, création), géopolitique
+  (diplomatie, défense) et économique (entreprises, échanges). Elles sont aussi concurrencées. On l'étudie
+  à partir d'exemples concrets.
+programme:
+  attendus:
+    - "Poser la question de la place et de l'influence culturelle, géopolitique et économique de la France et de l'Europe dans le monde."
+    - "L'examiner à partir d'exemples concrets."
+  horsProgramme:
+    - "Les classements et statistiques détaillés."
+    - "L'étude exhaustive de tous les domaines d'influence : quelques exemples suffisent, au choix du professeur."
+comprendre: |
+  La France et l'Europe pèsent dans le monde de plusieurs façons. **Culturellement** : la langue française est parlée
+  sur plusieurs continents (Francophonie), la France attire de nombreux touristes, la culture, la gastronomie, la mode et
+  les sciences rayonnent. **Géopolitiquement** : la France est membre permanent du Conseil de sécurité de l'ONU, elle
+  dispose de l'arme nucléaire et d'un réseau diplomatique, et grâce à l'outre-mer d'un vaste espace maritime ; l'Union
+  européenne agit comme un ensemble dans les négociations internationales. **Économiquement** : de grandes entreprises
+  (comme Airbus, entreprise européenne qui construit des avions, avec des sites à Toulouse) et des échanges commerciaux
+  importants ; l'UE est l'une des grandes puissances économiques mondiales avec les États-Unis et la Chine. Ces influences
+  sont concurrencées par d'autres puissances, et l'Europe doit aussi répondre à des défis : énergie, environnement,
+  sécurité, migrations. On examine cette place à partir d'exemples concrets : un produit, une entreprise, un événement,
+  une organisation.
+methode:
+  etapes:
+    - "Choisir un exemple concret (entreprise, langue, événement, organisation internationale)."
+    - "Classer son influence : culturelle, géopolitique, économique."
+    - "Repérer les limites ou la concurrence (autres puissances)."
+    - "Rédiger une phrase de synthèse sur la place de la France ou de l'Europe."
+  redaction: "Modèle : « L'exemple de … montre que la France / l'Europe exerce une influence … car … Mais elle est concurrencée par … »"
+exemples:
+  - enonce: "Question de cours : citer trois formes d'influence de la France dans le monde."
+    solution: "Influence culturelle (langue française, tourisme, culture), géopolitique (siège permanent au Conseil de sécurité de l'ONU, diplomatie) et économique (grandes entreprises, exportations)."
+    commentaire: "Chaque forme doit être illustrée par un exemple concret."
+  - enonce: "Pourquoi Airbus est-il un exemple d'influence européenne ?"
+    solution: "C'est une entreprise née de la coopération de plusieurs pays européens ; elle construit des avions vendus dans le monde entier, avec des sites dont Toulouse en France."
+    commentaire: "Exemple d'influence économique de l'Europe."
+  - enonce: "Que montre la Francophonie ?"
+    solution: "Que la langue française est utilisée dans de nombreux pays sur plusieurs continents, ce qui donne à la France une influence culturelle et diplomatique."
+    commentaire: "On évite de donner des chiffres précis sans les vérifier."
+contreExemples:
+  - enonce: "« L'Europe est la première puissance du monde dans tous les domaines. »"
+    pourquoiFaux: "L'Europe pèse dans l'économie et la culture, mais elle est concurrencée par d'autres puissances (États-Unis, Chine…), et elle dépend d'autres régions pour certaines ressources."
+  - enonce: "« Seule la puissance militaire donne de l'influence. »"
+    pourquoiFaux: "L'influence peut être aussi culturelle (langue, création), économique (entreprises) et diplomatique."
+erreursFrequentes:
+  - erreur: "Citer des exemples sans dire quelle influence ils illustrent."
+    cause: "Confusion entre exemple et argument."
+    commentAider: "Pour chaque exemple, compléter : « Cela montre une influence … parce que … »"
+  - erreur: "Confondre la France, l'Europe et l'UE."
+    cause: "Les échelles se mélangent."
+    commentAider: "Rappeler les trois niveaux : la France, l'Union européenne, le continent."
+expliquer:
+  - "Chercher dans la maison des produits de marques ou de pays européens et français : ils montrent la place de l'Europe."
+  - "Faire un tableau culture/géopolitique/économie."
+  - "Parler de l'actualité (sommet, événement sportif) comme exemple de rayonnement."
+questions:
+  - question: "Citer une influence culturelle de la France dans le monde."
+    reponseAttendue: "Francophonie, tourisme, culture, gastronomie, mode, sciences."
+  - question: "Pourquoi la France compte-t-elle sur la scène internationale ?"
+    reponseAttendue: "Membre permanent du Conseil de sécurité de l'ONU, puissance nucléaire, diplomatie, vaste espace maritime."
+  - question: "Citer un exemple concret d'influence économique européenne."
+    reponseAttendue: "Par exemple Airbus ou un grand port ; l'euro."
+  - question: "Quelles limites à cette influence ?"
+    reponseAttendue: "La concurrence d'autres puissances, les dépendances en énergie ou en matières premières."
+vocabulaire:
+  - terme: "influence"
+    definition: "Capacité d'un pays ou d'un ensemble de pays à peser sur les autres."
+  - terme: "Francophonie"
+    definition: "Ensemble des pays et populations qui utilisent la langue française."
+  - terme: "géopolitique"
+    definition: "Étude des rapports de force entre pays et territoires."
+  - terme: "Conseil de sécurité"
+    definition: "Organe de l'ONU responsable du maintien de la paix, dont la France est membre permanent."
+  - terme: "puissance"
+    definition: "État ou ensemble d'États capable d'influencer les autres."
+pourAllerPlusLoin: |
+  Facultatif : le choix des exemples (une entreprise, un événement culturel, une mission internationale) revient à l'enseignant.
+  Les chiffres de classement changent chaque année et ne sont pas à mémoriser.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune anomalie ; pas de classement chiffré ; exemples au choix signalés."
+  majLe: 2026-12-02

@@ -1,0 +1,95 @@
+id: emc/risques-sociaux-securite-sociale-5e
+titre: "Risques sociaux et Sécurité sociale : prévention et santé publique"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.solidarite-echelles.risques-sociaux-securite-sociale
+  - emc-c4-2024.emc.5e.transversaux.edd-solidarite-odd3
+prerequis:
+  - emc/solidarite-fraternite-impot-5e
+voirAussi:
+  - emc/risques-environnementaux-5e
+dureeLecture: 6
+enBref: >
+  Les risques sociaux (maladie, accident, invalidité, perte d'emploi, perte d'autonomie…) sont des événements auxquels
+  on ne peut pas toujours faire face seul. La Sécurité sociale et le système public de santé participent de la solidarité
+  nationale. L'État mène aussi des politiques de prévention en santé publique (objectif de développement durable n° 3).
+programme:
+  attendus:
+    - "Savoir que les risques sociaux (maladie, accident, invalidité, grossesse non désirée, perte d'emploi, perte d'autonomie liée à l'âge) sont tous les événements auxquels les individus risquent de ne pouvoir faire face avec leurs seules ressources."
+    - "Savoir que la Sécurité sociale et le système public de santé participent de la solidarité nationale, et que le droit international garantit aux enfants le droit à la santé et à la sécurité sociale (art. 24 à 26 de la Convention internationale des droits de l'enfant)."
+    - "Comprendre, à partir de l'objectif de développement durable n° 3 « Bonne santé et bien-être », une politique de prévention en santé publique (campagnes de vaccination, programme national nutrition santé) et la responsabilité à la fois de l'État et de chacun."
+    - "Connaître des exemples de dispositifs nationaux : accès aux soins, prise en charge du grand âge, lutte contre les déserts médicaux, don de sang."
+  horsProgramme:
+    - "Les montants des prestations, le fonctionnement comptable de la Sécurité sociale : non demandés."
+    - "Débats sur le financement ou la réforme du système de santé : la fiche reste factuelle."
+comprendre: |
+  Un **risque social** est un événement de la vie auquel une personne risque de ne pas pouvoir faire face avec ses seules ressources :
+  maladie, accident, invalidité, grossesse non désirée, perte d'emploi, perte d'autonomie liée à l'âge. Pour y répondre, la
+  Nation s'appuie sur la **Sécurité sociale**, créée en 1945, et sur le système public de santé : c'est de la solidarité nationale,
+  financée par les cotisations et les impôts.
+  Le droit protège aussi les enfants : la **Convention internationale des droits de l'enfant** (adoptée par l'ONU en 1989)
+  garantit le droit à la santé et à la sécurité sociale (articles 24 à 26). Le préambule de la Constitution de 1946 garantit à tous
+  la protection de la santé.
+  L'État ne fait pas que soigner : il fait de la **prévention**. L'objectif de développement durable n° 3, « Bonne santé et bien-être »,
+  en est un point d'entrée : campagnes de vaccination (grippe, papillomavirus humain), programme national nutrition santé. On parle
+  de **santé publique**. La responsabilité est partagée : celle de l'État (protéger et prévenir) et celle de chacun (se faire vacciner,
+  bien manger, être attentif à sa santé). Le **don de sang** est un exemple d'acte de solidarité et de citoyenneté.
+methode:
+  etapes:
+    - "Nommer le risque social en jeu (maladie, perte d'emploi, perte d'autonomie…)."
+    - "Dire qui protège : Sécurité sociale, hôpital public, collectivité, association."
+    - "Distinguer soigner (après le risque) et prévenir (avant le risque)."
+    - "Repérer la responsabilité de l'État et celle de chacun dans l'exemple étudié."
+    - "Citer le texte de référence : Convention internationale des droits de l'enfant (art. 24 à 26) ou préambule de 1946."
+exemples:
+  - enonce: "Une personne perd son emploi. De quel type d'événement s'agit-il, et comment la solidarité nationale intervient-elle ?"
+    solution: "D'un risque social : perte d'emploi. La solidarité nationale prévoit des protections et des aides pour faire face à ce type de situation."
+    commentaire: "Le programme liste plusieurs risques sociaux : maladie, accident, invalidité, grossesse non désirée, perte d'emploi, perte d'autonomie."
+  - enonce: "Les campagnes de vaccination contre la grippe ou contre le papillomavirus humain : quelle est leur logique ?"
+    solution: "La prévention en santé publique : on agit avant la maladie pour protéger les personnes et la population. L'État organise la campagne, chacun est responsable de se faire vacciner."
+    commentaire: "Illustre la responsabilité de l'État et la responsabilité individuelle, deux idées demandées par le programme."
+  - enonce: "Un enfant malade peut-il être soigné quelle que soit la situation de sa famille ? Que dit le droit international ?"
+    solution: "La Convention internationale des droits de l'enfant garantit aux enfants le droit à la santé et à la sécurité sociale (art. 24 à 26) ; en France, la Sécurité sociale et le système public de santé permettent d'y répondre."
+    commentaire: "Relie un texte international à une politique nationale."
+contreExemples:
+  - enonce: "« La Sécurité sociale, c'est seulement l'assurance maladie. »"
+    pourquoiFaux: "Elle protège contre plusieurs risques sociaux : maladie, accidents, invalidité, perte d'autonomie liée à l'âge, etc."
+  - enonce: "« La santé, c'est uniquement l'affaire de l'hôpital et des médecins. »"
+    pourquoiFaux: "La santé publique repose aussi sur la prévention (vaccination, nutrition) et sur la responsabilité individuelle ; l'État informe et protège, chacun agit pour sa propre santé."
+erreursFrequentes:
+  - erreur: "Confondre soins et prévention."
+    cause: "L'élève ne voit la santé que quand on est malade."
+    commentAider: "Demander : « Qu'est-ce qu'on fait avant d'être malade ? » (se vacciner, bien manger, bouger). Classer des exemples en deux colonnes."
+  - erreur: "Croire que les prestations tombent du ciel."
+    cause: "Le lien entre cotisations, impôts et solidarité n'est pas visible."
+    commentAider: "Relier avec la fiche solidarité : les impôts et les cotisations financent la protection que chacun peut recevoir un jour."
+expliquer:
+  - "Partir d'une expérience : la dernière fois que l'élève a été malade ou vacciné. Qui a payé ? Qui a organisé ? Qu'est-ce qui a été fait avant la maladie ?"
+  - "Dresser une liste de risques sociaux de la vie (maladie, perte d'emploi, vieillesse) et chercher qui peut aider quand on y est confronté seul ou ensemble."
+  - "Comparer deux messages : « Soignez-vous » et « Vaccinez-vous avant l'hiver » pour faire sentir la différence entre soigner et prévenir."
+questions:
+  - question: "Qu'est-ce qu'un risque social ? Donne trois exemples."
+    reponseAttendue: "Un événement auquel on risque de ne pas pouvoir faire face avec ses seules ressources ; par exemple maladie, accident, invalidité, perte d'emploi, perte d'autonomie liée à l'âge."
+  - question: "Quel rôle joue la Sécurité sociale dans la solidarité nationale ?"
+    reponseAttendue: "Elle protège les personnes contre des risques sociaux grâce à des moyens mis en commun."
+  - question: "Que garantit la Convention internationale des droits de l'enfant (articles 24 à 26) ?"
+    reponseAttendue: "Le droit des enfants à la santé et à la sécurité sociale."
+  - question: "Donne un exemple de prévention en santé publique et dis qui est responsable."
+    reponseAttendue: "Par exemple une campagne de vaccination : l'État organise et informe, chacun est responsable de sa santé."
+vocabulaire:
+  - terme: "risque social"
+    definition: "Événement (maladie, perte d'emploi, perte d'autonomie…) auquel on risque de ne pouvoir faire face seul."
+  - terme: "Sécurité sociale"
+    definition: "Système de protection collective, créé en 1945, qui aide à faire face aux risques sociaux."
+  - terme: "santé publique"
+    definition: "Ensemble des actions qui protègent la santé de toute la population, notamment la prévention."
+  - terme: "ODD3"
+    definition: "Troisième objectif de développement durable de l'ONU : « Bonne santé et bien-être »."
+pourAllerPlusLoin: |
+  Facultatif : les déserts médicaux (zones où il est difficile de trouver un médecin) et la prise en charge du grand âge sont
+  des sujets d'actualité cités par le programme. On peut chercher quels dispositifs existent dans la région.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

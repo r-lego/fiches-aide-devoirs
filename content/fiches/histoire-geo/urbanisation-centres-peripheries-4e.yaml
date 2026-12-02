@@ -1,0 +1,93 @@
+id: histoire-geo/urbanisation-centres-peripheries-4e
+titre: "L'urbanisation du monde : espaces et paysages, centres et périphéries"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t1-espaces-paysages-urbanisation
+prerequis: []
+voirAussi:
+  - histoire-geo/villes-connectees-mondialisation-4e
+dureeLecture: 5
+enBref: >
+  Depuis 1945, le monde s'urbanise à grande vitesse : plus de la moitié des humains vivent en ville depuis 2007. L'élève apprend le
+  vocabulaire de base de la géographie urbaine et à décrire les paysages du centre et des périphéries à partir de deux études de cas.
+programme:
+  attendus:
+    - "Comprendre que le monde s'urbanise à grande vitesse depuis 1945, et que plus de la moitié de l'humanité vit en ville depuis 2007 (probablement les deux tiers à l'horizon 2050)."
+    - "Connaître les principaux types d'espaces et de paysages que l'urbanisation met en place."
+    - "Maîtriser le vocabulaire de base de la géographie urbaine."
+    - "Mener deux études de cas de grandes villes, au choix du professeur."
+  horsProgramme:
+    - "Statistiques détaillées par pays ou par ville."
+    - "Choix des deux villes étudiées : il revient à l'enseignant (le programme ne l'impose pas)."
+comprendre: |
+  Question : comment l'urbanisation transforme-t-elle les espaces et les paysages ?
+  L'**urbanisation**, c'est la croissance des villes et de la part des habitants qui y vivent. Depuis 1945, elle est très rapide : depuis 2007, plus de la moitié des humains
+  habitent en ville, et probablement les deux tiers en 2050. La croissance est surtout forte dans les pays d'Asie, d'Afrique et d'Amérique latine.
+  Une grande ville s'organise en espaces différents. Le **centre** concentre les commerces, les services, les bureaux (parfois un quartier d'affaires, comme La Défense près de Paris)
+  et les bâtiments anciens ou les gratte-ciel. Autour, la **périphérie** comprend des quartiers résidentiels, des banlieues, des zones industrielles et commerciales, et plus loin le **périurbain**,
+  où l'habitat s'étale (**étalement urbain**). Selon les villes, les paysages sont très différents : quartiers d'immeubles, lotissements de maisons individuelles, quartiers fermés, mais aussi
+  **bidonvilles** (habitat précaire, comme Dharavi à Mumbai) ou grands ensembles. On appelle **métropole** une grande ville qui concentre pouvoirs, activités et population, et **mégapole**
+  une ville de plus de dix millions d'habitants. Les centres sont souvent plus riches et mieux équipés, les périphéries plus variées, certaines très précaires.
+  Pour l'adulte : le programme demande deux études de cas de grandes villes ; les exemples de cette fiche ne sont que des pistes.
+methode:
+  etapes:
+    - "Lire le titre, la légende et l'échelle d'un plan ou d'une photographie aérienne de ville."
+    - "Repérer le centre (bâti dense, hauts bâtiments, commerces) puis les périphéries (maisons, zones industrielles, espaces agricoles)."
+    - "Décrire un paysage : ce que l'on voit, comment il est organisé, qui y habite."
+    - "Réaliser un croquis simple : le centre, les quartiers, les axes de transport, la limite de la ville."
+    - "Rédiger : je situe la ville, je décris ses espaces, j'explique pourquoi ils diffèrent."
+exemples:
+  - enonce: "Que veut dire « plus de la moitié de l'humanité vit en ville depuis 2007 » ?"
+    solution: "Que, depuis 2007, la population urbaine du monde dépasse la population rurale. Cette part devrait atteindre environ les deux tiers vers 2050."
+    commentaire: "Chiffres du programme officiel."
+  - enonce: "Quartier d'affaires et bidonville : quelles différences ?"
+    solution: "Le quartier d'affaires (par exemple La Défense, près de Paris) est dense, équipé, avec des tours de bureaux ; le bidonville (par exemple Dharavi à Mumbai) est un habitat précaire, souvent sans équipements complets."
+    commentaire: "Ces deux espaces montrent la diversité des paysages urbains, y compris au sein d'une même ville."
+  - enonce: "Qu'est-ce que l'étalement urbain ?"
+    solution: "L'extension de la ville vers la campagne, avec des lotissements, des zones commerciales et des routes qui consomment de l'espace."
+    commentaire: "Souvent lié à la voiture et au désir de logements plus grands."
+contreExemples:
+  - enonce: "« Les périphéries des villes sont toujours pauvres. »"
+    pourquoiFaux: "Selon les villes, la périphérie peut être très pauvre (bidonvilles) ou très aisée (quartiers résidentiels, lotissements). Il faut regarder chaque cas."
+  - enonce: "« Les villes grandissent surtout en Europe. »"
+    pourquoiFaux: "La croissance urbaine est surtout très forte dans les pays d'Asie, d'Afrique et d'Amérique latine."
+erreursFrequentes:
+  - erreur: "Confondre ville, agglomération et métropole."
+    cause: "Les mots sont utilisés dans le langage courant sans distinction."
+    commentAider: "Ville : un ensemble bâti avec ses habitants ; métropole : grande ville qui domine un territoire par ses activités et ses fonctions. Les définir avec un exemple local."
+expliquer:
+  - "Partir de la ville ou du village où l'on habite : où est le centre, où sont les nouveaux lotissements ?"
+  - "Comparer deux photographies aériennes : une ville dense et un lotissement étalé."
+  - "Faire un croquis d'une ville connue avec trois zones : centre, banlieue, périurbain."
+questions:
+  - question: "Depuis quand plus de la moitié de la population mondiale vit-elle en ville ?"
+    reponseAttendue: "Depuis 2007."
+  - question: "Quelle est la différence entre le centre et la périphérie ?"
+    reponseAttendue: "Le centre concentre commerces, services, bureaux et monuments ; la périphérie rassemble des quartiers d'habitat, des zones d'activités et l'étalement urbain."
+  - question: "Qu'est-ce qu'un bidonville ?"
+    reponseAttendue: "Un quartier d'habitat précaire, souvent sans équipements complets, qui se développe à la périphérie ou dans les villes des pays pauvres."
+  - question: "Pourquoi décrire un paysage urbain avec précision avant de l'expliquer ?"
+    reponseAttendue: "Pour partir de ce que l'on voit (formes, densité, habitat) et en tirer des raisons (fonctions, richesse, histoire de la ville)."
+vocabulaire:
+  - terme: "urbanisation"
+    definition: "Croissance des villes et de la part de la population qui y vit."
+  - terme: "centre"
+    definition: "Partie d'une ville qui concentre commerces, services, pouvoirs et activités."
+  - terme: "périphérie"
+    definition: "Espace situé autour du centre d'une ville."
+  - terme: "étalement urbain"
+    definition: "Extension d'une ville sur ses campagnes voisines, avec une faible densité."
+  - terme: "métropole"
+    definition: "Grande ville qui concentre population, pouvoirs et activités, et rayonne sur un vaste territoire."
+  - terme: "mégapole"
+    definition: "Ville de plus de dix millions d'habitants."
+pourAllerPlusLoin: |
+  Facultatif : en classe de 6e, les élèves ont abordé la ville avec la notion d'« habiter ». En 3e, la géographie de la France traite des aires urbaines.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

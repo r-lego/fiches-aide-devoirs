@@ -1,0 +1,90 @@
+id: histoire-geo/raisonner-langages-croquis-recit-6e
+titre: "Raisonner et pratiquer différents langages : récit, croquis, lexique"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.competences.raisonner-justifier
+  - hg-c3-2020.histoire-geo.6e.competences.pratiquer-differents-langages
+prerequis:
+  - histoire-geo/se-reperer-temps-espace-6e
+voirAussi:
+  - histoire-geo/comprendre-un-document-6e
+dureeLecture: 5
+enBref: >
+  En histoire et en géographie, on apprend à se poser des questions, à faire des hypothèses, à vérifier et à
+  justifier. On apprend aussi à s'exprimer de plusieurs manières : écrire un récit ou un paragraphe, s'exprimer
+  à l'oral, réaliser un croquis, utiliser des cartes et un vocabulaire précis.
+programme:
+  attendus:
+    - "Poser des questions, se poser des questions ; formuler des hypothèses ; vérifier ; justifier."
+    - "Écrire pour structurer sa pensée et son savoir, pour argumenter, et pour communiquer ; reconnaître un récit historique ; s'exprimer à l'oral."
+    - "S'approprier un lexique historique et géographique approprié ; réaliser ou compléter des productions graphiques ; utiliser des cartes analogiques et numériques à différentes échelles et des photographies de paysages ou de lieux."
+  horsProgramme:
+    - "Règles détaillées de cartographie : on apprend à réaliser un croquis simple avec légende."
+comprendre: |
+  **Raisonner**, c'est ne pas se contenter de recopier : on **pose une question** (« pourquoi la démocratie naît-elle à
+  Athènes ? »), on propose une **hypothèse** (une réponse possible), on **vérifie** avec les documents et la leçon, puis on
+  **justifie** sa réponse en s'appuyant sur des faits (« car le document montre que… »).
+  Pour exprimer ce que l'on a compris, on utilise plusieurs **langages**. À l'**écrit**, on rédige un paragraphe construit (une idée,
+  une preuve, une explication) ou un **récit historique** : un texte qui raconte des faits dans l'ordre, avec des dates, des
+  lieux, des personnages et des mots qui marquent le temps (« d'abord », « en 27 av. J.-C. », « plus tard »). À l'**oral**, on
+  explique clairement. Avec un **croquis**, on représente un espace de façon simplifiée : un fond de carte, quelques éléments
+  choisis, une **légende** (liste des signes et de leurs couleurs), un **titre** et, si possible, l'orientation (nord) et une
+  échelle. On lit aussi des cartes (papier ou numériques, à plusieurs échelles) et des photographies de paysages.
+  Enfin, on utilise le **lexique** précis du cours (par exemple métropole, littoral, empire, citoyen) au lieu de mots vagues.
+methode:
+  etapes:
+    - "Lire la consigne et la reformuler : qu'attend-on ? (décrire, expliquer, raconter, localiser)."
+    - "Formuler une hypothèse ou une première réponse, puis la vérifier dans les documents."
+    - "Pour un récit : placer les faits dans l'ordre avec des dates et des mots de liaison."
+    - "Pour un croquis : titre, fond de carte, éléments choisis, légende organisée, couleurs lisibles, orientation et échelle si possible."
+    - "Relire en vérifiant le vocabulaire, la justification (« car… ») et l'orthographe."
+  redaction: "Modèle de paragraphe : « Je réponds que … Dans le document, on voit que … Cela s'explique par … » Modèle de récit : « D'abord, … Puis, en … , … Enfin, … »"
+exemples:
+  - enonce: "Question : « Pourquoi la fondation de Rome est-elle racontée par une légende ? » Propose une hypothèse puis vérifie."
+    solution: "Hypothèse : pour donner à la ville des origines prestigieuses. Vérification : le récit de Romulus et Remus est un mythe, que les Romains mettaient en scène pour justifier leur puissance."
+  - enonce: "Écris un court récit en trois phrases sur la conquête de la Gaule."
+    solution: "« Entre 58 et 51 av. J.-C., Jules César conquiert la Gaule. En 52 av. J.-C., il remporte la bataille d'Alésia. La Gaule devient peu à peu romaine. »"
+    commentaire: "Un récit historique suit l'ordre des faits, avec dates et connecteurs."
+  - enonce: "Réalise un croquis simple d'un littoral touristique : que faut-il y mettre ?"
+    solution: "Un titre, un fond de carte, la mer et la côte, quelques éléments choisis (plages, hôtels, port de plaisance), une légende claire, l'orientation et l'échelle si possible."
+contreExemples:
+  - enonce: "« Pour faire un croquis, il faut tout dessiner : plus il y a de détails, mieux c'est. »"
+    pourquoiFaux: "Un croquis est une simplification : on choisit quelques éléments et on organise la légende."
+  - enonce: "« Raisonner, c'est donner son opinion. »"
+    pourquoiFaux: "En histoire-géographie, on justifie ses réponses avec des faits tirés de documents, pas avec une simple opinion."
+erreursFrequentes:
+  - erreur: "Écrire une réponse sans justification (« car… », « on le voit dans le document… »)."
+    cause: "On croit que la réponse seule suffit."
+    commentAider: "Demander systématiquement « Comment le sais-tu ? » et faire rédiger la preuve."
+  - erreur: "Un croquis sans titre, sans légende ou dont la légende ne correspond pas aux couleurs."
+    cause: "On colorie avant d'avoir préparé la légende."
+    commentAider: "Préparer d'abord la légende (liste des éléments et couleurs), puis tracer."
+expliquer:
+  - "Faire raconter oralement une leçon en trois phrases avec dates et lieux, puis la faire écrire."
+  - "Faire dessiner le trajet de l'école à la maison sous forme de croquis avec titre et légende."
+questions:
+  - question: "Quelles sont les quatre étapes d'un raisonnement ?"
+    reponseAttendue: "Poser une question, formuler une hypothèse, vérifier, justifier."
+  - question: "Qu'est-ce qui distingue un récit historique d'une simple liste de faits ?"
+    reponseAttendue: "Il raconte les faits dans l'ordre, avec des dates, des lieux, des personnages et des mots de liaison."
+  - question: "Quels éléments doit contenir un croquis ?"
+    reponseAttendue: "Un titre, un fond de carte, une légende, des éléments choisis, si possible l'orientation et l'échelle."
+  - question: "Pourquoi utiliser un vocabulaire précis ?"
+    reponseAttendue: "Pour être clair et exact, par exemple « métropole » plutôt que « grande ville »."
+vocabulaire:
+  - terme: "hypothèse"
+    definition: "Réponse possible à une question, que l'on vérifie ensuite."
+  - terme: "récit historique"
+    definition: "Texte qui raconte des faits du passé dans l'ordre, avec dates et lieux."
+  - terme: "croquis"
+    definition: "Schéma simplifié d'un espace, avec titre et légende."
+  - terme: "légende"
+    definition: "Liste des signes et des couleurs utilisés sur une carte ou un croquis."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

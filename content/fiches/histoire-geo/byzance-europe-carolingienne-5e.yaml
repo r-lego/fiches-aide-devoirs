@@ -1,0 +1,94 @@
+id: histoire-geo/byzance-europe-carolingienne-5e
+titre: "Byzance et l'Europe carolingienne : deux empires héritiers de Rome"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t1-byzance-europe-carolingienne
+prerequis: []
+voirAussi:
+  - histoire-geo/islam-pouvoirs-societes-cultures-5e
+dureeLecture: 5
+enBref: >
+  Du VIe au IXe siècle, deux empires chrétiens dominent l'espace méditerranéen et européen : l'Empire byzantin, qui prolonge
+  l'Empire romain d'Orient autour de Constantinople, et l'empire de Charlemagne, en Occident. L'élève découvre comment un empire
+  se forme, ce qui le tient uni (un chef, une administration, la religion) et ce qui le fait se morceler.
+programme:
+  attendus:
+    - "Comprendre comment naissent et évoluent des empires, et en souligner les facteurs d'unité ou de morcellement (la religion est un facteur explicatif important)."
+    - "Connaître l'empire byzantin de Justinien (VIe siècle) et l'empire carolingien de Charlemagne."
+    - "Définir les fonctions de basileus et d'empereur, et les relations entre pouvoirs politiques, militaires et religieux."
+  horsProgramme:
+    - "Le détail des querelles théologiques (iconoclasme, schisme de 1054) : on peut les évoquer, ce n'est pas un attendu."
+    - "L'histoire événementielle complète des règnes (guerres, successions) : le programme demande de comprendre le fonctionnement des empires, pas de tout mémoriser."
+comprendre: |
+  Au VIe siècle, l'Empire romain d'Occident a disparu depuis longtemps, mais l'Empire romain d'**Orient** survit autour de sa capitale,
+  **Constantinople**. On l'appelle plus tard l'**Empire byzantin**, du nom de l'ancienne ville de Byzance. Son empereur, le **basileus**
+  (mot grec qui signifie « roi, empereur »), gouverne à la fois l'État et l'armée, et il est le protecteur de l'Église chrétienne.
+  **Justinien** (empereur de 527 à 565) tente de reconquérir des terres de l'ancien Empire romain d'Occident, fait rassembler les lois
+  romaines et fait reconstruire la basilique Sainte-Sophie à Constantinople (achevée en 537).
+  En Occident, les rois francs deviennent puissants. **Charlemagne**, roi des Francs depuis 768, étend son royaume par la guerre,
+  puis est couronné **empereur** à Rome par le pape Léon III, le jour de Noël de l'an 800. Il gouverne avec des comtes dans les
+  provinces, des envoyés qui contrôlent (les *missi dominici*) et il encourage les écoles, ce qu'on appelle la renaissance carolingienne.
+  Après sa mort (814), l'empire est partagé entre ses petits-fils au traité de **Verdun** (843).
+  Pour l'adulte qui aide : retenir que ces empires tiennent par un chef, une administration, une armée et une religion commune, et se
+  morcellent quand le chef est affaibli ou quand l'héritage est partagé.
+methode:
+  etapes:
+    - "Situer l'empire dans l'espace (quel territoire ? quelle capitale ?) et dans le temps (quel siècle ? quel empereur ?)."
+    - "Repérer qui dirige : titre du chef (basileus, empereur), qui le choisit ou le couronne, et son rapport à l'Église."
+    - "Chercher ce qui tient l'empire uni : armée, administration, lois, religion, langue ou culture commune."
+    - "Chercher ce qui menace son unité : distance, ennemis, partage de l'héritage, concurrence d'autres pouvoirs."
+    - "Faire une phrase de conclusion : cet empire tient grâce à … mais se fragilise parce que …"
+  redaction: "Modèle : « Au VIe siècle, l'empereur byzantin Justinien … Cet empire est uni par … mais … » Toujours donner la date ou le siècle et le nom du lieu."
+exemples:
+  - enonce: "Qui est Justinien et pourquoi est-il important ?"
+    solution: "Justinien est l'empereur byzantin (basileus) de 527 à 565. Il fait reconquérir une partie des terres de l'ancien Empire romain d'Occident, fait rassembler le droit romain et fait reconstruire Sainte-Sophie à Constantinople (537)."
+    commentaire: "Le programme fait de Justinien le point de départ de la période étudiée au thème 1 (de Justinien à la prise de Bagdad par les Mongols, en 1258)."
+  - enonce: "Que s'est-il passé à Rome à Noël de l'an 800 ?"
+    solution: "Le pape Léon III couronne Charlemagne empereur. Le roi des Francs devient empereur d'Occident, ce qui lui donne un prestige comparable à celui du basileus de Constantinople."
+    commentaire: "Un repère à situer sur une frise : 768 (Charlemagne roi des Francs), 800 (couronnement), 814 (mort), 843 (traité de Verdun)."
+  - enonce: "Comparer en trois lignes le basileus et Charlemagne."
+    solution: "Le basileus règne depuis Constantinople sur un empire de tradition romaine, avec une administration ancienne et une capitale très riche. Charlemagne règne depuis Aix-la-Chapelle sur un empire plus récent, qu'il gouverne avec des comtes et des envoyés. Tous deux sont chrétiens et protègent l'Église, mais ne sont pas soumis aux mêmes traditions."
+    commentaire: "Une comparaison réussie donne des ressemblances et des différences, avec au moins un fait précis de chaque côté."
+contreExemples:
+  - enonce: "« L'Empire byzantin est un autre nom de l'Empire romain d'Occident. »"
+    pourquoiFaux: "L'Empire byzantin est la partie orientale de l'Empire romain, qui a survécu après la disparition de l'Empire d'Occident. Sa capitale est Constantinople."
+  - enonce: "« Charlemagne a hérité de l'Empire romain. »"
+    pourquoiFaux: "Charlemagne est un roi des Francs qui s'est fait couronner empereur en 800. Il se place dans la tradition de l'Empire romain, mais son empire est une création nouvelle, avec ses propres institutions."
+  - enonce: "« L'empire de Charlemagne a duré des siècles sans changer. »"
+    pourquoiFaux: "Il est partagé dès 843, une trentaine d'années après sa mort, au traité de Verdun."
+erreursFrequentes:
+  - erreur: "Confondre Byzance, Constantinople et l'Empire romain."
+    cause: "Les noms sont nombreux : Byzance (ancienne ville), Constantinople (la ville devenue capitale), Empire romain d'Orient ou byzantin (l'État)."
+    commentAider: "Faire un petit tableau à trois lignes : la ville, la capitale, l'empire. Puis le situer sur une carte de la Méditerranée."
+expliquer:
+  - "Comparer un empire à un grand bâtiment : il tient grâce à des piliers (armée, administration, religion) et se fissure quand l'un faiblit. Demander à l'élève quels sont les piliers de l'empire de Charlemagne."
+  - "Faire une frise avec deux rangées (Orient et Occident) du VIe au IXe siècle : 527 Justinien, 768 Charlemagne roi, 800 empereur, 843 Verdun. On voit que les deux mondes évoluent en même temps."
+questions:
+  - question: "Quelle est la capitale de l'Empire byzantin ? Quel est le titre de son chef ?"
+    reponseAttendue: "Constantinople ; le basileus (l'empereur)."
+  - question: "Quand et où Charlemagne est-il couronné empereur, et par qui ?"
+    reponseAttendue: "Le jour de Noël de l'an 800, à Rome, par le pape Léon III."
+  - question: "Cite deux facteurs qui permettent de maintenir l'unité d'un empire."
+    reponseAttendue: "Par exemple : un chef puissant, une administration (comtes, envoyés), une armée, une religion commune."
+  - question: "Pourquoi l'empire de Charlemagne est-il partagé en 843 ?"
+    reponseAttendue: "Après la mort de Charlemagne et de son fils, l'empire est partagé entre ses petits-fils selon la coutume franque de l'héritage : c'est le traité de Verdun."
+vocabulaire:
+  - terme: "basileus"
+    definition: "Titre de l'empereur byzantin (mot grec pour « roi, empereur »)."
+  - terme: "empereur"
+    definition: "Chef d'un empire, c'est-à-dire d'un très grand territoire formé de plusieurs peuples ou royaumes."
+  - terme: "renaissance carolingienne"
+    definition: "Développement des écoles et de la culture écrite voulu par Charlemagne et son entourage."
+  - terme: "missi dominici"
+    definition: "Envoyés de l'empereur chargés de contrôler les comtes dans les provinces."
+pourAllerPlusLoin: |
+  Facultatif : les deux Églises chrétiennes, d'Orient et d'Occident, s'éloignent progressivement et se séparent en 1054 (schisme).
+  Les repères de dates donnés ici (768, 800, 814, 843) sont des choix usuels et non une liste imposée par le programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

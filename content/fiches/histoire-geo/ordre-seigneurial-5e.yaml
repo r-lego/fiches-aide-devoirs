@@ -1,0 +1,95 @@
+id: histoire-geo/ordre-seigneurial-5e
+titre: "L'ordre seigneurial : seigneurs, paysans et Église dans les campagnes"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t2-ordre-seigneurial
+prerequis:
+  - histoire-geo/neolithique-revolution-6e
+voirAussi:
+  - histoire-geo/societe-urbaine-5e
+dureeLecture: 5
+enBref: >
+  Du XIe au XVe siècle, la société occidentale repose sur les campagnes et sur la domination des seigneurs, laïques et ecclésiastiques,
+  qui tirent leurs ressources du travail des paysans. L'élève comprend comment fonctionne la seigneurie, qui a quelle place dans
+  cette société marquée par le christianisme, et comment la conquête de nouvelles terres change les paysages.
+programme:
+  attendus:
+    - "Comprendre que la société féodale, marquée par les valeurs religieuses du christianisme, est dominée conjointement par des seigneurs laïques et ecclésiastiques."
+    - "Comprendre que les campagnes et leur exploitation sont les ressources principales de ces pouvoirs."
+    - "Envisager, avec la conquête des terres, le lien entre êtres humains et environnement."
+  horsProgramme:
+    - "Le vocabulaire juridique très détaillé de la féodalité (types précis de fiefs, hiérarchie complète des titres de noblesse)."
+    - "Les débats d'historiens sur le terme « féodalité »."
+comprendre: |
+  Dans l'Occident médiéval, presque tout le monde vit à la campagne. La terre est la principale richesse, et elle appartient à des
+  **seigneurs** : des nobles (laïques) ou des évêques et des abbés (ecclésiastiques). Un seigneur possède une **seigneurie**, avec
+  un château, des terres, des moulins, et il protège et juge les habitants. Les paysans, **libres** ou **serfs**, cultivent les
+  terres et paient : des **redevances** (une part de la récolte, de l'argent), les **banalités** (pour utiliser le moulin ou le four
+  du seigneur), des journées de travail gratuit (**corvées**). L'Église prélève aussi la **dîme**, une part de la récolte.
+  Les seigneurs sont eux-mêmes liés entre eux : un **vassal** promet fidélité à un seigneur plus puissant (son **suzerain**) par
+  l'**hommage** et reçoit de lui un **fief**. Vers l'an 1025, certains clercs décrivent la société comme formée de trois groupes :
+  ceux qui prient, ceux qui combattent, ceux qui travaillent.
+  Entre le XIe et le XIIIe siècle, les **défrichements** gagnent des terres sur les forêts et les marais ; de nouvelles techniques
+  (charrue plus lourde, attelage de chevaux, moulins) augmentent les récoltes. L'être humain transforme donc son environnement.
+methode:
+  etapes:
+    - "Placer la seigneurie sur un plan simple : château, village, église, terres du seigneur (la réserve), terres cultivées par les paysans, forêt, moulin."
+    - "Pour chaque groupe (seigneurs, clercs, paysans), noter ce qu'il fait, ce qu'il reçoit et ce qu'il doit."
+    - "Distinguer seigneur laïque (noble) et seigneur ecclésiastique (évêque, abbé) : tous deux dominent des paysans."
+    - "Repérer les changements dans les campagnes (défrichements, nouvelles techniques) et leurs effets sur le paysage."
+  redaction: "Modèle : « Dans la seigneurie, le paysan doit … au seigneur, et en échange celui-ci … » Employer les mots précis (redevance, corvée, banalité, dîme)."
+exemples:
+  - enonce: "Que doit un paysan à son seigneur, et que reçoit-il en échange ?"
+    solution: "Il doit des redevances, des corvées et des banalités. En échange, le seigneur le protège et rend la justice."
+    commentaire: "Toujours montrer la relation dans les deux sens, même si elle est très inégale."
+  - enonce: "Qui sont le vassal et le suzerain ?"
+    solution: "Le vassal est un homme qui promet fidélité et aide militaire à un seigneur plus puissant, son suzerain. En échange, le suzerain lui donne un fief (une terre) et sa protection."
+    commentaire: "Cette relation concerne les seigneurs entre eux ; elle ne s'applique pas aux paysans."
+  - enonce: "Pourquoi dit-on que les défrichements transforment les paysages entre le XIe et le XIIIe siècle ?"
+    solution: "Les paysans abattent des forêts et assèchent des marais pour cultiver de nouvelles terres : il y a plus de champs, de villages et de récoltes, donc plus de paysans. L'environnement est transformé par l'être humain."
+    commentaire: "Le programme invite à faire le lien avec le néolithique étudié en 6e : déjà alors, l'être humain transforme son milieu pour se nourrir."
+contreExemples:
+  - enonce: "« Tous les paysans du Moyen Âge sont des esclaves. »"
+    pourquoiFaux: "Il y a des paysans libres et des serfs. Le serf dépend du seigneur et n'est pas libre de quitter la terre, mais il n'est pas un esclave que l'on vend comme une marchandise."
+  - enonce: "« Seuls les nobles sont seigneurs. »"
+    pourquoiFaux: "Des évêques et des abbés, qui appartiennent à l'Église, sont aussi des seigneurs : ils dirigent des seigneuries avec des paysans."
+  - enonce: "« Le seigneur est un roi dans sa seigneurie. »"
+    pourquoiFaux: "Le seigneur est puissant chez lui, mais il est le vassal d'un seigneur plus puissant, et ultimement lié au roi."
+erreursFrequentes:
+  - erreur: "Confondre vassal et paysan, ou serf et vassal."
+    cause: "Les mots sont nouveaux et les relations de dépendance se ressemblent."
+    commentAider: "Dessiner une pyramide à deux niveaux : relation des seigneurs entre eux (suzerain, vassal) ; relation des paysans avec le seigneur (redevances, corvées)."
+expliquer:
+  - "Faire jouer la scène : l'élève est le seigneur, un adulte le paysan ; lister ce que chacun doit et reçoit. L'inégalité de la relation apparaît d'elle-même."
+  - "Regarder une carte actuelle de sa région et chercher les noms de villages (par exemple « Les Essarts », « Villeneuve », « Le Plessis ») qui rappellent les défrichements du Moyen Âge."
+questions:
+  - question: "Qui domine les campagnes à l'époque féodale ?"
+    reponseAttendue: "Des seigneurs laïques (nobles) et ecclésiastiques (évêques, abbés), conjointement."
+  - question: "Cite deux obligations d'un paysan envers le seigneur."
+    reponseAttendue: "Par exemple : verser des redevances, faire des corvées, payer les banalités."
+  - question: "Pourquoi les campagnes sont-elles la principale ressource des seigneurs ?"
+    reponseAttendue: "La terre fournit la nourriture et les revenus, et les seigneurs vivent des redevances versées par les paysans."
+  - question: "Quel lien le programme invite-t-il à faire entre les défrichements et l'environnement ?"
+    reponseAttendue: "L'être humain transforme son environnement (forêts, marais) pour gagner des terres cultivables."
+vocabulaire:
+  - terme: "seigneurie"
+    definition: "Ensemble des terres et des habitants dépendant d'un seigneur."
+  - terme: "serf"
+    definition: "Paysan non libre, attaché à une terre et dépendant de son seigneur, mais pas esclave."
+  - terme: "dîme"
+    definition: "Part de la récolte versée à l'Église."
+  - terme: "vassal"
+    definition: "Homme qui promet fidélité à un seigneur plus puissant (son suzerain) et reçoit de lui un fief."
+  - terme: "fief"
+    definition: "Terre donnée par un seigneur à son vassal en échange de sa fidélité."
+pourAllerPlusLoin: |
+  Facultatif : la division de la société en trois groupes (ceux qui prient, ceux qui combattent, ceux qui travaillent) est décrite vers 1025
+  par Adalbéron de Laon. Les abbayes comme Cluny (fondée en 910) ou Cîteaux (1098) jouent un grand rôle dans les défrichements.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

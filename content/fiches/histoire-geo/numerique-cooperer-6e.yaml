@@ -1,0 +1,83 @@
+id: histoire-geo/numerique-cooperer-6e
+titre: "S'informer dans le monde du numérique et coopérer"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.competences.s-informer-numerique
+  - hg-c3-2020.histoire-geo.6e.competences.cooperer-mutualiser
+prerequis: []
+voirAussi:
+  - histoire-geo/comprendre-un-document-6e
+dureeLecture: 4
+enBref: >
+  Pour s'informer avec le numérique, on cherche, on identifie la ressource, on sélectionne des informations et on
+  les exploite. Pour coopérer, on organise le travail en groupe, chacun apportant ses connaissances, pour une
+  production commune, y compris avec des outils numériques.
+programme:
+  attendus:
+    - "Connaître différents systèmes d'information et les utiliser ; trouver, sélectionner et exploiter des informations dans une ressource numérique ; identifier la ressource numérique utilisée."
+    - "Organiser son travail dans le cadre d'un groupe pour élaborer une tâche commune et/ou une production collective et mettre à la disposition des autres ses compétences et connaissances."
+    - "Travailler en commun pour faciliter les apprentissages individuels ; apprendre à utiliser les outils numériques qui peuvent conduire à des réalisations collectives."
+  horsProgramme:
+    - "Outils numériques précis : le programme ne fixe pas de logiciel ou de site particulier."
+comprendre: |
+  **S'informer avec le numérique.** Internet donne accès à des encyclopédies, des cartes en ligne, des archives, des vidéos, des
+  moteurs de recherche. Mais toutes les ressources ne se valent pas. Avant d'utiliser une ressource, on l'**identifie** : quel est
+  le site, qui l'a produit (institution, musée, particulier), à quelle date, avec quel but ? On **trouve** l'information avec des mots
+  clés précis, on **sélectionne** ce qui répond à la question, on **croise** plusieurs sources quand c'est possible et on
+  **cite** la source utilisée. Les cartes numériques permettent de zoomer et de changer d'échelle ; les images doivent
+  être regardées avec les mêmes questions que n'importe quel document.
+  **Coopérer et mutualiser.** Dans un travail de groupe, on se répartit les tâches, on partage ses recherches, on s'écoute et on fait
+  un bilan commun. Chacun apporte ses compétences (rechercher, écrire, dessiner, présenter). Les outils numériques (document
+  partagé, traitement de texte, diaporama, carte en ligne) aident à construire une production collective. Travailler ensemble
+  doit aussi faciliter les apprentissages de chacun.
+methode:
+  etapes:
+    - "Formuler précisément la question et choisir deux ou trois mots clés."
+    - "Chercher, puis ouvrir plusieurs résultats et identifier chaque ressource (site, auteur, date)."
+    - "Sélectionner les informations utiles et les reformuler ; noter la source."
+    - "En groupe : répartir les rôles, fixer un temps, partager les trouvailles."
+    - "Assembler la production commune, relire ensemble et présenter."
+  redaction: "Modèle de source : « Informations trouvées sur le site de … consulté le … , sous la responsabilité de … »"
+exemples:
+  - enonce: "Tu cherches des informations sur le pont du Gard. Que fais-tu avec les résultats ?"
+    solution: "J'identifie les sites (musée, institution, blog), je choisis ceux dont l'auteur est clair, je relève les informations utiles, je les compare et je note la source."
+  - enonce: "Un groupe prépare un exposé sur les littoraux : comment se répartir le travail ?"
+    solution: "Un élève cherche des informations sur le port, un autre sur le tourisme, un troisième réalise le croquis, un quatrième prépare la présentation ; ils mettent tout en commun et relisent ensemble."
+  - enonce: "Une carte en ligne permet de zoomer d'un continent à un quartier."
+    solution: "C'est utile pour changer d'échelle et situer un lieu à plusieurs niveaux, à condition de lire la légende."
+contreExemples:
+  - enonce: "« Si c'est sur Internet, c'est forcément vrai. »"
+    pourquoiFaux: "N'importe qui peut publier. Il faut identifier la source et croiser les informations."
+  - enonce: "« Travailler en groupe, c'est laisser un seul élève faire le travail. »"
+    pourquoiFaux: "Chacun apporte une partie et la mutualise : le groupe doit répartir les tâches."
+erreursFrequentes:
+  - erreur: "Copier-coller un texte trouvé en ligne sans le comprendre ni citer la source."
+    cause: "Aller vite et ne pas se demander d'où vient l'information."
+    commentAider: "Demander de reformuler avec ses mots, de dire la source et de justifier pourquoi elle est fiable."
+expliquer:
+  - "Faire chercher la même information sur deux sites différents, puis comparer les réponses."
+  - "Proposer un rôle précis par élève (cherche, écrit, dessine, présente) pour un travail commun."
+questions:
+  - question: "Que faut-il faire avant d'utiliser une ressource trouvée sur Internet ?"
+    reponseAttendue: "L'identifier : qui l'a produite, quand, dans quel but, et la comparer à d'autres."
+  - question: "Pourquoi noter la source ?"
+    reponseAttendue: "Pour que l'on puisse vérifier l'information et reconnaître le travail des autres."
+  - question: "Donne un avantage du travail en groupe."
+    reponseAttendue: "On partage les tâches, on met en commun les connaissances, on progresse en s'entraidant."
+  - question: "Cite un outil numérique qui permet de travailler à plusieurs."
+    reponseAttendue: "Par exemple : un document partagé, un diaporama collectif, une carte en ligne."
+vocabulaire:
+  - terme: "ressource numérique"
+    definition: "Contenu consulté sur un support numérique (site, vidéo, carte en ligne)."
+  - terme: "source"
+    definition: "Origine d'une information."
+  - terme: "mutualiser"
+    definition: "Mettre en commun ses connaissances ou ses moyens."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

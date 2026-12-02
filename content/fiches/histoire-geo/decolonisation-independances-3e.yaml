@@ -1,0 +1,99 @@
+id: histoire-geo/decolonisation-independances-3e
+titre: "Décolonisation : indépendances et construction de nouveaux États"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t2-independances-nouveaux-etats
+prerequis:
+  - histoire-geo/deuxieme-guerre-mondiale-3e
+voirAussi:
+  - histoire-geo/guerre-froide-monde-bipolaire-3e
+dureeLecture: 6
+enBref: >
+  Après 1945, les empires coloniaux s'effondrent en quelques décennies : c'est la décolonisation.
+  Des peuples deviennent indépendants, par la négociation ou par la guerre, et doivent construire de nouveaux États.
+  Le programme demande d'étudier les modalités d'un exemple au choix, comme l'Inde ou l'Algérie.
+programme:
+  attendus:
+    - "Comprendre que l'effondrement rapide des empires coloniaux est un fait majeur du second XXe siècle."
+    - "Étudier les modalités d'accès à l'indépendance à travers un exemple au choix."
+    - "Connaître l'émergence du Tiers Monde, qui remet en cause les logiques bipolaires."
+  horsProgramme:
+    - "Tous les pays décolonisés étudiés un par un : un seul exemple est demandé, au choix du professeur."
+    - "Le détail des conférences et traités : on retient quelques repères."
+comprendre: |
+  Avant 1945, une grande partie de l'Asie et de l'Afrique est dominée par des puissances européennes comme le
+  Royaume-Uni et la France : ce sont des empires coloniaux. Après la Deuxième Guerre mondiale, des mouvements
+  d'indépendance se renforcent : les peuples colonisés demandent la liberté et le droit de décider pour eux-mêmes.
+  En quelques décennies, la plupart des colonies deviennent des États indépendants. L'indépendance peut s'obtenir de
+  façon pacifique, par la négociation, ou après une guerre. L'Inde obtient son indépendance du Royaume-Uni en 1947,
+  avec la partition en deux États, l'Inde et le Pakistan ; Gandhi y a défendu la non-violence. Pour la France,
+  l'Indochine (accords de Genève, 1954) et l'Algérie sont des exemples de guerres de décolonisation. En Algérie, la
+  guerre commence le 1er novembre 1954 et prend fin avec les accords d'Évian (18 mars 1962) ; l'indépendance est
+  proclamée le 5 juillet 1962. En 1960, de nombreux États d'Afrique, anciennement colonies françaises, deviennent
+  indépendants. Ces nouveaux États doivent construire un pays : institutions, économie, unité nationale. On parle
+  de « Tiers Monde » pour désigner ces pays, qui se rapprochent lors de la conférence de Bandung en 1955 et refusent
+  d'être entraînés dans l'affrontement entre les deux grands.
+methode:
+  etapes:
+    - "Choisir l'exemple étudié en classe (Inde, Algérie ou autre) et le situer sur une carte du monde."
+    - "Repérer trois moments : la domination coloniale, la lutte pour l'indépendance, la construction du nouvel État."
+    - "Pour un texte ou une affiche, identifier l'auteur (colonisateur ou colonisé) : son point de vue change le récit."
+    - "Rédiger un paragraphe qui explique comment on passe de la colonie à l'État indépendant."
+  redaction: "Modèle : « Ce document, écrit par … en …, présente le point de vue de … Il montre que l'indépendance de … s'est faite par … »"
+exemples:
+  - enonce: "Question de cours : comment l'Inde accède-t-elle à l'indépendance ?"
+    solution: "Par un long mouvement mené notamment par Gandhi et le Congrès, qui s'appuie sur la non-violence, et par un accord avec le Royaume-Uni : l'indépendance est proclamée en 1947 avec la naissance de deux États, l'Inde et le Pakistan."
+    commentaire: "La partition s'accompagne de très violentes migrations et de massacres : à mentionner sobrement."
+  - enonce: "Comment l'Algérie obtient-elle son indépendance ?"
+    solution: "Après une guerre commencée le 1er novembre 1954, qui oppose le Front de libération nationale (FLN) à la France, les accords d'Évian (18 mars 1962) fixent le cessez-le-feu ; l'indépendance est proclamée le 5 juillet 1962."
+    commentaire: "Sujet sensible en France et en Algérie : rester factuel et distinguer les points de vue."
+  - enonce: "Pourquoi 1960 est-elle appelée « l'année de l'Afrique » ?"
+    solution: "Parce qu'un grand nombre de colonies africaines, notamment françaises, deviennent indépendantes cette année-là."
+    commentaire: "Repère à retenir pour la frise de la décolonisation."
+contreExemples:
+  - enonce: "« Toutes les colonies sont devenues indépendantes de la même façon. »"
+    pourquoiFaux: "L'indépendance s'obtient par des voies différentes : négociation (par exemple Inde), guerre longue (Algérie), ou transition plus rapide : il faut préciser chaque cas."
+  - enonce: "« Le Tiers Monde, c'est le troisième monde en guerre. »"
+    pourquoiFaux: "L'expression désigne les pays qui sortent de la colonisation et ne veulent pas choisir entre les deux blocs de la guerre froide. Elle ne parle pas de guerre."
+erreursFrequentes:
+  - erreur: "Confondre colonisation et décolonisation, ou les dater de la même période."
+    cause: "Les deux mots se ressemblent et les dates se chevauchent."
+    commentAider: "Faire une frise en deux segments : colonisation (XIXe siècle surtout) et décolonisation (surtout de 1945 aux années 1960)."
+  - erreur: "Présenter un seul point de vue sur la guerre d'Algérie."
+    cause: "L'élève reprend le récit d'un seul camp."
+    commentAider: "Demander : « Qui a écrit ce texte ? Comment le raconterait-on de l'autre côté ? »"
+expliquer:
+  - "Utiliser un planisphère avec les empires en 1939 et les États indépendants en 1970 pour voir le changement."
+  - "Poser la question : « Qu'est-ce qu'un pays doit construire pour devenir un État ? » (frontières, gouvernement, école, monnaie, armée)."
+  - "Pour l'adulte : le sujet est sensible, il suffit de rester sobre et factuel."
+questions:
+  - question: "Qu'est-ce que la décolonisation ?"
+    reponseAttendue: "Le processus par lequel des colonies deviennent des États indépendants, surtout après 1945."
+  - question: "Dans l'exemple étudié en classe, comment l'indépendance a-t-elle été obtenue, et en quelle année ?"
+    reponseAttendue: "Une réponse claire : par exemple l'Inde, 1947, par un mouvement non violent et un accord ; ou l'Algérie, 1962, après une guerre et les accords d'Évian."
+  - question: "Pourquoi la conférence de Bandung (1955) est-elle importante ?"
+    reponseAttendue: "Elle réunit des États d'Asie et d'Afrique récemment indépendants ou en lutte pour l'être, qui affirment leur voix face aux deux grandes puissances."
+  - question: "Quels défis rencontrent les nouveaux États ?"
+    reponseAttendue: "Construire des institutions, développer l'économie, assurer l'unité du pays, accéder à l'éducation et à la santé."
+vocabulaire:
+  - terme: "colonie"
+    definition: "Territoire dominé et administré par un autre pays."
+  - terme: "décolonisation"
+    definition: "Accès des colonies à l'indépendance."
+  - terme: "indépendance"
+    definition: "Situation d'un peuple qui décide lui-même de ses affaires dans un État souverain."
+  - terme: "Tiers Monde"
+    definition: "Expression désignant les pays pauvres et récemment décolonisés, qui ne s'alignent pas sur les deux blocs."
+  - terme: "partition"
+    definition: "Division d'un territoire en plusieurs États."
+pourAllerPlusLoin: |
+  Facultatif : la guerre d'Indochine, le conflit au Vietnam ou d'autres indépendances africaines peuvent servir d'autres exemples.
+  Le programme demande un seul exemple, au choix du professeur.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates vérifiées (1947, Genève 1954, 1er nov. 1954, Évian 18 mars 1962, 5 juillet 1962, Bandung 1955, 1960). Exemple au choix bien signalé."
+  majLe: 2026-12-02

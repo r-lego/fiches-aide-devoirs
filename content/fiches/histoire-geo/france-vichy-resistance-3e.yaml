@@ -1,0 +1,98 @@
+id: histoire-geo/france-vichy-resistance-3e
+titre: "La France défaite et occupée : régime de Vichy, collaboration, Résistance"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t1-france-defaite-occupee-vichy-resistance
+prerequis:
+  - histoire-geo/deuxieme-guerre-mondiale-3e
+voirAussi:
+  - histoire-geo/refonder-republique-1944-1947-3e
+dureeLecture: 6
+enBref: >
+  En 1940, la France est battue et occupée. Le régime de Vichy du maréchal Pétain abandonne la République
+  et collabore avec l'Allemagne nazie. Face à lui, des résistants, civils et militaires, de l'intérieur
+  et de l'extérieur, continuent le combat pour la liberté jusqu'à la Libération en 1944.
+programme:
+  attendus:
+    - "Comprendre le contexte du choc de la défaite de 1940."
+    - "Caractériser le régime de Vichy, négateur des valeurs républicaines, et la collaboration."
+    - "Connaître la Résistance militaire et civile, à l'échelle française et européenne, qui s'oppose à l'occupation nazie et à la collaboration."
+  horsProgramme:
+    - "La liste complète des mouvements et réseaux de la Résistance."
+    - "Le détail des querelles entre résistants : on retient les principaux repères."
+comprendre: |
+  En mai-juin 1940, l'armée allemande bat rapidement l'armée française : c'est la défaite. Paris est occupée le
+  14 juin. Le maréchal Pétain, devenu chef du gouvernement, demande l'armistice, signé le 22 juin 1940. La France est
+  alors coupée en zones. Le 10 juillet 1940, l'Assemblée nationale réunie à Vichy donne les pleins pouvoirs à Pétain :
+  la République laisse la place à l'« État français », dont la devise est « Travail, Famille, Patrie ». C'est un régime
+  autoritaire, qui supprime des libertés républicaines et mène une politique d'exclusion : dès octobre 1940, le statut
+  des Juifs les exclut de nombreuses professions. Le régime pratique la **collaboration** avec l'Allemagne (rencontre
+  de Montoire, octobre 1940) et participe à la déportation des Juifs de France, par exemple lors de la rafle du
+  Vél' d'Hiv à Paris (16-17 juillet 1942). Dès le 18 juin 1940, le général de Gaulle appelle depuis Londres à continuer
+  le combat : c'est le début de la France libre. À l'intérieur, la **Résistance** se développe : réseaux de renseignement,
+  journaux clandestins, sabotages, maquis, aide aux persécutés ; des résistances existent aussi dans d'autres pays européens occupés. Jean Moulin unifie les mouvements dans le Conseil
+  national de la Résistance (1943). La Libération de Paris a lieu le 25 août 1944.
+methode:
+  etapes:
+    - "Replacer les événements sur une frise : juin 1940 (défaite, appel du 18 juin, armistice), juillet 1940 (Vichy), 1942, 1943, 1944."
+    - "Distinguer l'État français de Vichy (qui collabore) de la Résistance et de la France libre (qui combattent)."
+    - "Face à une affiche ou un tract, repérer son auteur (Vichy, résistance, occupant) et son but."
+    - "Utiliser des exemples précis de résistants (noms, lieux, actions) pour appuyer le propos."
+  redaction: "Modèle : « Ce document, produit par …, date de … Il présente … Il montre que le régime de Vichy / la Résistance … »"
+exemples:
+  - enonce: "Question de cours : pourquoi dit-on que le régime de Vichy est « négateur des valeurs républicaines » ?"
+    solution: "Parce qu'il supprime la République, concentre le pouvoir dans les mains de Pétain, remplace « Liberté, Égalité, Fraternité » par « Travail, Famille, Patrie » et mène une politique d'exclusion, dont le statut des Juifs de 1940."
+    commentaire: "Le mot « négateur » est celui du programme : il faut l'expliquer avec des exemples."
+  - enonce: "Que signifie l'appel du 18 juin 1940 ?"
+    solution: "Depuis Londres, le général de Gaulle refuse l'armistice et appelle les Français à poursuivre la lutte contre l'Allemagne. C'est l'origine de la France libre."
+    commentaire: "Dire que l'appel n'a d'abord été entendu que par peu de personnes montre la difficulté des débuts."
+  - enonce: "Que fait la Résistance intérieure ?"
+    solution: "Elle recueille et transmet des renseignements, imprime des journaux clandestins, aide des personnes persécutées, sabote et, dans les maquis, combat l'occupant."
+    commentaire: "Il y a une Résistance militaire (armes) et une Résistance civile (aide, information) : le programme demande les deux."
+contreExemples:
+  - enonce: "« Tous les Français ont été résistants. »"
+    pourquoiFaux: "Une minorité a résisté activement ; beaucoup ont subi l'Occupation en attendant, certains ont collaboré. La Résistance est un engagement courageux, mais pas général."
+  - enonce: "« Pétain et de Gaulle ont fait la même chose en 1940. »"
+    pourquoiFaux: "Pétain demande l'armistice et dirige un régime qui collabore ; de Gaulle refuse l'armistice et appelle, le 18 juin, à continuer le combat."
+erreursFrequentes:
+  - erreur: "Confondre l'appel du 18 juin 1940 (de Gaulle) et le discours du 17 juin (Pétain demande l'armistice)."
+    cause: "Les deux événements se suivent à un jour d'intervalle."
+    commentAider: "Écrire la chronologie du 14 au 22 juin 1940 en cinq lignes, avec le nom de chaque acteur."
+  - erreur: "Parler de Vichy comme du gouvernement de la France entière."
+    cause: "Vichy se dit gouvernement de la France, mais l'occupant contrôle une grande partie du territoire."
+    commentAider: "Demander : « Qui commande dans la zone occupée ? Que décide Vichy ? »"
+expliquer:
+  - "Chercher dans la commune ou le département une plaque, une rue ou un monument de la Résistance : on parle de personnes réelles."
+  - "Construire un tableau à trois colonnes : Vichy, collaboration, Résistance, avec une phrase et un exemple pour chacune."
+  - "Rappeler que collaborer, résister et attendre sont trois attitudes différentes, et en donner des exemples sobres."
+questions:
+  - question: "Que se passe-t-il en France en juin 1940 ?"
+    reponseAttendue: "La défaite militaire, l'occupation de Paris (14 juin), la demande d'armistice de Pétain et l'armistice du 22 juin, l'appel de de Gaulle le 18 juin."
+  - question: "Quand et par qui Pétain reçoit-il les pleins pouvoirs ?"
+    reponseAttendue: "Le 10 juillet 1940, par l'Assemblée nationale réunie à Vichy."
+  - question: "Qu'est-ce que la collaboration ?"
+    reponseAttendue: "La politique du régime de Vichy qui coopère avec l'Allemagne nazie ; certains individus collaborent aussi par choix personnel."
+  - question: "Donner deux formes de résistance."
+    reponseAttendue: "Journaux clandestins, renseignement, sabotages, maquis, aide aux personnes persécutées."
+vocabulaire:
+  - terme: "armistice"
+    definition: "Accord qui arrête les combats ; ici, celui du 22 juin 1940 entre la France et l'Allemagne."
+  - terme: "collaboration"
+    definition: "Coopération avec l'occupant allemand, voulue par le régime de Vichy."
+  - terme: "Résistance"
+    definition: "Ensemble des actions menées contre l'occupant et contre Vichy, sur le sol français ou à l'extérieur."
+  - terme: "France libre"
+    definition: "Mouvement formé autour du général de Gaulle, à Londres, pour poursuivre le combat."
+  - terme: "maquis"
+    definition: "Groupe de résistants armés qui se cachent dans des zones isolées."
+pourAllerPlusLoin: |
+  Facultatif : le Conseil national de la Résistance, créé en 1943 sous la direction de Jean Moulin, prépare le programme
+  dont il sera question dans la fiche sur 1944-1947. Le choix des résistants étudiés revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Ajout dans comprendre d'une mention de la dimension européenne de la Résistance (attendu officiel). Dates vérifiées (18 juin, 22 juin, 10 juillet 1940, Montoire, Vél' d'Hiv 16-17 juillet 1942, 25 août 1944)."
+  majLe: 2026-12-02

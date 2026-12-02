@@ -1,0 +1,91 @@
+id: histoire-geo/monotheisme-juif-6e
+titre: "La naissance du monothéisme juif dans un monde polythéiste"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.recits-fondateurs-mediterranee
+prerequis: []
+voirAussi:
+  - histoire-geo/chretiens-empire-romain-6e
+dureeLecture: 5
+enBref: >
+  Au Ier millénaire av. J.-C., les Hébreux affirment qu'il n'existe qu'un seul Dieu, dans un monde où les peuples
+  voisins honorent plusieurs dieux. Leurs récits sont réunis dans la Bible hébraïque. On les confronte aux
+  découvertes archéologiques sans mélanger croyance et histoire.
+programme:
+  attendus:
+    - "Situer dans quels contextes et à quel moment a lieu la naissance du monothéisme juif."
+    - "Replacer ce fait religieux dans son contexte culturel et géopolitique : un monde polythéiste."
+    - "Confronter récits bibliques et découvertes archéologiques, en distinguant histoire et croyance."
+  horsProgramme:
+    - "Étude détaillée de la pratique religieuse (rites, fêtes) : le programme étudie les faits religieux dans leur contexte historique."
+    - "Débat entre historiens sur la date précise de naissance du monothéisme."
+comprendre: |
+  Dans le monde antique, presque tous les peuples sont **polythéistes** : ils honorent plusieurs dieux (Égyptiens, Mésopotamiens,
+  Grecs, Romains…). Le **monothéisme** est la croyance en un seul Dieu. Un des premiers monothéismes est celui des
+  **Hébreux**, ancêtres des Juifs, un peuple qui vit dans une région appelée aujourd'hui le Proche-Orient. Le **judaïsme**
+  se précise au cours du Ier millénaire av. J.-C., dans le contexte de royaumes voisins puissants. Les historiens
+  discutent encore de la date exacte de cette naissance, qui s'est faite progressivement.
+  Les croyances et l'histoire du peuple sont rassemblées dans la **Bible hébraïque**, dont la première partie est la **Torah**.
+  Elle raconte notamment **Abraham**, **Moïse** et la sortie d'Égypte, et la royauté en Israël, avec **Jérusalem** pour
+  ville sainte et son Temple. Au VIe siècle av. J.-C. (587 ou 586 av. J.-C.), le roi de Babylone, Nabuchodonosor, prend
+  Jérusalem et détruit le Temple, et une partie de la population est déportée à Babylone : c'est une période importante
+  pour la mise par écrit des textes.
+  Pour l'historien, la Bible est à la fois un texte religieux et une source qu'on compare avec l'archéologie : certains
+  récits sont confirmés par des découvertes, d'autres ne le sont pas. On distingue ainsi ce qui est établi par
+  des preuves et ce qui relève de la foi.
+methode:
+  etapes:
+    - "Situer sur une carte le Proche-Orient, Jérusalem et Babylone."
+    - "Identifier le document : un texte biblique ? un vestige archéologique ? Qui l'a écrit, pour qui ?"
+    - "Distinguer ce que dit le texte (croyance) de ce que montrent les traces (faits)."
+    - "Replacer le texte dans son contexte : un monde de nombreux dieux."
+    - "Conclure en une phrase nuancée : « Ce texte exprime… ; l'archéologie permet de savoir que… »"
+  redaction: "Modèle : « Les Hébreux croient en … alors que leurs voisins … La Bible raconte … ; les archéologues ont trouvé… »"
+exemples:
+  - enonce: "Question de cours : « Qu'est-ce qui distingue la religion des Hébreux de celles des peuples voisins ? »"
+    solution: "Les Hébreux croient en un seul Dieu (monothéisme), alors que les peuples voisins honorent plusieurs dieux (polythéisme)."
+  - enonce: "Extrait de la Bible sur la sortie d'Égypte, mis en regard de ce que l'on sait des relations entre l'Égypte et le Proche-Orient."
+    solution: "Le texte est un récit religieux fondateur. Pour l'historien, on cherche s'il correspond à des traces ; on ne peut pas toujours en prouver les détails."
+    commentaire: "Le choix des extraits est laissé à l'enseignant. L'important est de ne pas présenter le récit comme un fait prouvé, ni de le rejeter."
+  - enonce: "Une carte du Proche-Orient montre Jérusalem et Babylone."
+    solution: "Elle permet de situer la prise de Jérusalem et la déportation vers Babylone, au VIe siècle av. J.-C., par le roi Nabuchodonosor."
+contreExemples:
+  - enonce: "« Tous les peuples de l'Antiquité croyaient en un seul Dieu. »"
+    pourquoiFaux: "Presque tous étaient polythéistes ; les Hébreux sont parmi les premiers à affirmer un seul Dieu."
+  - enonce: "« La Bible prouve que tout ce qu'elle raconte est arrivé. »"
+    pourquoiFaux: "La Bible est un texte religieux. L'historien le confronte à l'archéologie : certains faits sont confirmés, d'autres non."
+erreursFrequentes:
+  - erreur: "Confondre Hébreux, Juifs, chrétiens ou musulmans."
+    cause: "Ces mots sont proches et les religions sont liées dans l'histoire."
+    commentAider: "Faire une frise simple : les Hébreux et le judaïsme viennent avant le christianisme, qui en est issu."
+expliquer:
+  - "Expliquer qu'étudier un fait religieux en histoire ne revient pas à croire ou ne pas croire : on décrit ce que des gens croyaient et comment cela s'est passé."
+  - "Faire comparer deux affirmations : « Il y a un seul Dieu » et « Il y a plusieurs dieux », et dire à quelles sociétés elles correspondent."
+questions:
+  - question: "Que veulent dire « polythéisme » et « monothéisme » ?"
+    reponseAttendue: "Croyance en plusieurs dieux ; croyance en un seul Dieu."
+  - question: "Dans quel livre sont rassemblés les textes sacrés des Hébreux ?"
+    reponseAttendue: "La Bible hébraïque (dont la Torah)."
+  - question: "Que se passe-t-il à Jérusalem au VIe siècle av. J.-C. ?"
+    reponseAttendue: "Le roi de Babylone prend la ville et détruit le Temple ; une partie de la population est déportée à Babylone."
+  - question: "Pourquoi l'historien compare-t-il la Bible aux découvertes archéologiques ?"
+    reponseAttendue: "Pour distinguer ce qui est confirmé par des preuves de ce qui relève de la croyance."
+vocabulaire:
+  - terme: "monothéisme"
+    definition: "Croyance en un seul Dieu."
+  - terme: "polythéisme"
+    definition: "Croyance en plusieurs dieux."
+  - terme: "Bible hébraïque"
+    definition: "Ensemble de textes sacrés des Juifs, dont la Torah."
+  - terme: "Torah"
+    definition: "Premiers livres de la Bible hébraïque."
+pourAllerPlusLoin: |
+  Facultatif : le judaïsme est à l'origine du christianisme, étudié dans la fiche « Des chrétiens dans l'empire romain ».
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Corrigé : « le premier monothéisme » et « premiers à affirmer un seul Dieu » (comprendre, contre-exemple) remplacés par « un des premiers » / « parmi les premiers », la primauté étant débattue. Dates 587/586 et ton neutre vérifiés."
+  majLe: 2026-12-02

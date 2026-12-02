@@ -1,0 +1,91 @@
+id: histoire-geo/vote-1815-1870-4e
+titre: "Voter de 1815 à 1870 : une difficile conquête du suffrage universel"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t3-voter-1815-1870
+prerequis: []
+voirAussi:
+  - histoire-geo/troisieme-republique-4e
+dureeLecture: 5
+enBref: >
+  De 1815 à 1870, des Français votent, mais pas tous : le droit de vote dépend longtemps de la richesse. En 1848, le suffrage universel
+  masculin est instauré, mais les femmes en restent exclues. L'élève doit savoir qui vote, pour élire qui, et comment.
+programme:
+  attendus:
+    - "Savoir qui vote de 1815 à 1870, pour élire qui, et comment on vote."
+    - "Comprendre que la question du vote est un objet de débat politique."
+    - "Comprendre l'apprentissage d'un « suffrage universel » à partir de 1848."
+  horsProgramme:
+    - "Résultats détaillés de chaque élection."
+    - "Détail des régimes politiques : on s'appuie sur le vote pour les situer."
+comprendre: |
+  Question : qui a le droit de voter en France entre 1815 et 1870 ?
+  Après la chute de Napoléon, la monarchie revient (Restauration, 1815-1830, puis monarchie de Juillet, 1830-1848). Le vote est alors **censitaire** :
+  seuls les hommes qui paient un certain montant d'impôt peuvent voter, donc seulement une petite minorité de Français, les plus riches. En février 1848,
+  une révolution renverse la monarchie et proclame la Deuxième République. Un décret de mars 1848 instaure le **suffrage universel masculin** :
+  tous les hommes de plus de 21 ans votent. Les femmes en restent exclues. Le 10 décembre 1848, les Français élisent pour la première fois
+  leur président de la République au suffrage universel : c'est Louis-Napoléon Bonaparte. Il prend le pouvoir par un coup d'État le 2 décembre 1851,
+  puis devient empereur (Second Empire, 1852-1870). Le suffrage universel masculin est conservé, mais le régime contrôle les élections, et il organise des plébiscites
+  (votes par oui ou par non sur une décision qu'il propose). L'apprentissage du vote est lent : il faut apprendre à choisir des représentants, à utiliser un bulletin,
+  à voter dans un bureau. Ces années montrent que le droit de vote est une conquête, pas un acquis immédiat.
+  Pour l'adulte : on peut relier ce thème à l'enseignement moral et civique (voter, élire, souveraineté).
+methode:
+  etapes:
+    - "Pour chaque période (1815-1848, 1848-1851, 1852-1870), noter le régime et qui vote."
+    - "Identifier ce que l'on élit : députés, président, ou rien (plébiscite) ?"
+    - "Analyser un document (affiche électorale, tableau de vote) : auteur, date, point de vue."
+    - "Comparer le nombre d'électeurs avant et après 1848."
+    - "Rédiger : je dis qui vote, pour élire quoi, avec quelles limites."
+exemples:
+  - enonce: "Qui peut voter sous la monarchie de Juillet (1830-1848) ?"
+    solution: "Seulement les hommes assez riches pour payer un impôt élevé (vote censitaire) : une très petite minorité des Français."
+    commentaire: "Les femmes et la grande majorité des hommes en sont exclus."
+  - enonce: "Qu'est-ce qui change en 1848 ?"
+    solution: "Le suffrage universel masculin est instauré : tous les hommes de plus de 21 ans peuvent voter. Le nombre d'électeurs passe de quelques centaines de milliers à environ neuf millions."
+    commentaire: "Les femmes ne votent toujours pas. Elles obtiendront le droit de vote en 1944 (voir le thème de 3e)."
+  - enonce: "Qu'est-ce qu'un plébiscite sous le Second Empire ?"
+    solution: "Un vote où l'on répond par oui ou par non à une décision proposée par le pouvoir, comme l'établissement de l'Empire. Il sert à légitimer le régime plus qu'à choisir librement."
+    commentaire: "Les opposants avaient peu de moyens de s'exprimer librement."
+contreExemples:
+  - enonce: "« Depuis la Révolution française, tous les Français votent. »"
+    pourquoiFaux: "Le vote est restreint (censitaire) jusqu'en 1848, et même après, les femmes en sont exclues jusqu'en 1944."
+  - enonce: "« Sous le Second Empire, il n'y avait plus aucun vote. »"
+    pourquoiFaux: "Le suffrage universel masculin est maintenu, mais les élections sont contrôlées par le pouvoir et les plébiscites servent à le soutenir."
+erreursFrequentes:
+  - erreur: "Confondre suffrage universel et suffrage censitaire."
+    cause: "Les deux mots se ressemblent et l'élève ne distingue pas ce qui limite le droit de vote."
+    commentAider: "Censitaire : le cens (l'impôt payé) décide. Universel : tous les citoyens de la catégorie fixée, ici les hommes adultes. Faire expliquer à l'oral avec un exemple."
+expliquer:
+  - "Faire un petit vote en famille (choisir le menu du week-end) et se demander : qui vote, qui est exclu ? Cela fait comprendre ce qu'est un électeur."
+  - "Faire une frise : 1815, 1830, 1848, 1851, 1870, avec le régime et le type de vote."
+  - "Montrer une affiche ou une image d'époque et se demander à qui elle s'adresse."
+questions:
+  - question: "Qu'est-ce que le suffrage censitaire ?"
+    reponseAttendue: "Un système où seuls ceux qui paient un certain impôt, le cens, ont le droit de voter ; donc surtout des hommes riches."
+  - question: "Que change l'année 1848 pour le droit de vote ?"
+    reponseAttendue: "L'instauration du suffrage universel masculin : tous les hommes de plus de 21 ans peuvent voter."
+  - question: "Les femmes votent-elles à cette époque ? Pourquoi est-ce important ?"
+    reponseAttendue: "Non, elles restent exclues du vote ; ce thème montre que le suffrage dit « universel » n'était pas encore pour tous."
+  - question: "Qui est élu président de la République en décembre 1848 ?"
+    reponseAttendue: "Louis-Napoléon Bonaparte, au suffrage universel masculin."
+vocabulaire:
+  - terme: "suffrage"
+    definition: "Vote, action de voter."
+  - terme: "suffrage censitaire"
+    definition: "Vote réservé à ceux qui paient un certain impôt (le cens)."
+  - terme: "suffrage universel masculin"
+    definition: "Droit de vote accordé à tous les hommes adultes (ici de plus de 21 ans)."
+  - terme: "plébiscite"
+    definition: "Vote par oui ou non sur une question posée par le pouvoir."
+  - terme: "coup d'État"
+    definition: "Prise du pouvoir par la force ou en dehors des règles légales."
+pourAllerPlusLoin: |
+  Facultatif : le vote secret avec isoloir et enveloppe est généralisé en France en 1913 ; ce n'est pas un attendu de 4e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

@@ -1,0 +1,97 @@
+id: histoire-geo/se-reperer-temps-espace-5e
+titre: "Méthode : se repérer dans le temps et dans l'espace (frise, carte, échelles)"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.competences.se-reperer-temps
+  - hg-c4-2020.histoire-geo.5e.competences.se-reperer-espace
+  - hg-c4-2020.histoire-geo.4e.competences.se-reperer-temps
+  - hg-c4-2020.histoire-geo.4e.competences.se-reperer-espace
+  - hg-c4-2020.histoire-geo.3e.competences.se-reperer-temps
+  - hg-c4-2020.histoire-geo.3e.competences.se-reperer-espace
+prerequis: []
+voirAussi:
+  - histoire-geo/analyser-comprendre-document-5e
+dureeLecture: 5
+enBref: >
+  Fiche de méthode valable pour tout le cycle 4 (5e, 4e, 3e) : situer un fait sur une frise chronologique, repérer les périodes,
+  les continuités et les ruptures, et localiser un lieu sur une carte à différentes échelles. Les exemples changent d'une année à l'autre,
+  la démarche reste la même.
+programme:
+  attendus:
+    - "Situer un fait dans une époque ou une période, ordonner des faits, les mettre en relation, identifier des continuités et des ruptures chronologiques."
+    - "Nommer et localiser les grands repères géographiques, caractériser un lieu ou un espace plus complexe, situer des lieux les uns par rapport aux autres."
+    - "Utiliser des représentations des espaces à différentes échelles et avec différents modes de projection (cartes, globes, images numériques)."
+  horsProgramme:
+    - "Les calculs de coordonnées géographiques et de projections : on apprend à lire une carte, pas à la construire mathématiquement."
+comprendre: |
+  Se repérer dans le **temps**, c'est savoir placer un événement sur une **frise chronologique** : une ligne graduée avec une échelle
+  régulière (par exemple 1 cm pour 100 ans). On repère le **siècle** (le XVIe siècle va de 1501 à 1600), la **période**
+  (Moyen Âge, Temps modernes, époque contemporaine) et on ordonne les faits : ce qui vient avant, après, en même temps. On cherche aussi
+  les **continuités** (ce qui ne change pas) et les **ruptures** (ce qui change nettement).
+  Se repérer dans l'**espace**, c'est localiser un lieu avec une carte : on lit le titre, la **légende**, l'**échelle** (le rapport entre
+  la distance sur la carte et la distance réelle), l'orientation (le nord). On passe d'une échelle à l'autre : local (un quartier),
+  régional, national, mondial. On utilise différents supports : planisphère, globe, carte du pays, cartes en ligne et systèmes d'information
+  géographique. Les repères de base à connaître : continents, océans, grands pays, grandes villes, fleuves et reliefs.
+methode:
+  etapes:
+    - "Frise : tracer une ligne, choisir une échelle régulière, placer les dates en respectant les écarts, colorer les périodes."
+    - "Date : convertir en siècle (1789 est au XVIIIe siècle, 1914 au XXe, 800 au VIIIe) et la situer dans la période concernée."
+    - "Carte : lire d'abord le titre, la légende, l'échelle et l'orientation, puis repérer le lieu avec des points de repère connus (mer, fleuve, grande ville)."
+    - "Localiser avec précision : continent, pays, région, ville, puis position relative (« au nord de », « à l'est de »)."
+    - "Changer d'échelle : replacer un lieu local dans sa région, son pays, le monde."
+  redaction: "Modèle : « Cet événement a lieu en … (siècle, période) ; il se situe à … (ville), en … (pays), sur le continent … » Donner toujours la date et le lieu."
+exemples:
+  - enonce: "Dans quel siècle se situent 1492, 1789 et 1914 ?"
+    solution: "1492 : XVe siècle ; 1789 : XVIIIe siècle ; 1914 : XXe siècle. On ajoute 1 au nombre des centaines (1492 devient 15, soit XVe)."
+    commentaire: "Le siècle commence à l'année 01 : le XVe siècle va de 1401 à 1500."
+  - enonce: "Construire une frise de 800 à 1000 avec trois événements : 800 (couronnement de Charlemagne), 843 (traité de Verdun), 987 (Hugues Capet)."
+    solution: "On choisit 1 cm pour 20 ans : la frise mesure 10 cm. 800 est à 0 cm, 843 à environ 2,2 cm, 987 à environ 9,4 cm. On colore la période carolingienne puis le début des Capétiens."
+    commentaire: "Une bonne frise respecte les écarts : deux dates proches sont proches sur la frise."
+  - enonce: "Une carte porte l'échelle 1/1 000 000. Deux villes sont à 6 cm sur la carte : quelle distance réelle ?"
+    solution: "6 cm sur la carte correspondent à 6 × 1 000 000 cm = 6 000 000 cm, soit 60 km."
+    commentaire: "À noter : 100 000 cm = 1 km. Une échelle plus petite (1/10 000 000) montre un espace plus grand avec moins de détails."
+contreExemples:
+  - enonce: "« 1789 est au XIXe siècle. »"
+    pourquoiFaux: "1789 est au XVIIIe siècle (de 1701 à 1800). Le siècle ne correspond pas aux deux premiers chiffres de l'année."
+  - enonce: "« Plus une échelle a un grand nombre (1/10 000 000), plus la carte est détaillée. »"
+    pourquoiFaux: "C'est l'inverse : l'échelle 1/10 000 000 est petite, et la carte montre un grand territoire avec moins de détails."
+  - enonce: "« Sur une frise, on peut espacer les dates comme on veut. »"
+    pourquoiFaux: "L'échelle doit être régulière : la distance sur la frise est proportionnelle au temps écoulé."
+erreursFrequentes:
+  - erreur: "Se tromper de siècle (par exemple placer 1515 au XVe siècle)."
+    cause: "L'élève se fie aux premiers chiffres de l'année au lieu d'ajouter 1 aux centaines."
+    commentAider: "Faire écrire la règle : « siècle = centaines + 1 » (1515 : 15 + 1 = XVIe) et s'entraîner avec quelques dates connues."
+  - erreur: "Ne pas lire la légende ni l'échelle avant de décrire une carte."
+    cause: "L'élève se fie aux couleurs et à l'aspect général."
+    commentAider: "Imposer l'ordre : titre, légende, échelle, puis description."
+expliquer:
+  - "Faire la frise de la famille (grands-parents, parents, enfants) avec une échelle régulière, puis l'élève y ajoute trois événements de l'histoire qu'il connaît."
+  - "Prendre la carte d'un trajet connu (maison, collège) à trois échelles (plan du quartier, ville, région) et noter ce que chaque carte montre ou cache."
+questions:
+  - question: "Dans quel siècle se situe l'année 1515 ? Et l'année 800 ?"
+    reponseAttendue: "1515 : XVIe siècle ; 800 : VIIIe siècle."
+  - question: "Quelles informations lire en premier sur une carte ?"
+    reponseAttendue: "Le titre, la légende, l'échelle et l'orientation."
+  - question: "Que signifie une rupture ? Donne un exemple."
+    reponseAttendue: "Un changement net par rapport à ce qui précède, par exemple la Révolution française de 1789 qui met fin à la monarchie absolue."
+  - question: "Sur une carte à l'échelle 1/500 000, 4 cm représentent quelle distance réelle ?"
+    reponseAttendue: "4 × 500 000 = 2 000 000 cm, soit 20 km."
+vocabulaire:
+  - terme: "frise chronologique"
+    definition: "Ligne graduée sur laquelle on place des événements dans l'ordre et avec des écarts proportionnels."
+  - terme: "échelle"
+    definition: "Rapport entre une distance sur la carte et la distance réelle."
+  - terme: "légende"
+    definition: "Explication des signes, des couleurs et des symboles d'une carte."
+  - terme: "continuité et rupture"
+    definition: "Ce qui reste identique ou ce qui change nettement d'une période à l'autre."
+pourAllerPlusLoin: |
+  Facultatif : différents modes de projection (par exemple celle de Mercator) déforment les surfaces et les distances ; un globe est la représentation la plus fidèle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Calculs (siècles, frise, échelle 1/1 000 000) recalculés, justes. Valable de la 5e à la 3e."
+  majLe: 2026-12-02

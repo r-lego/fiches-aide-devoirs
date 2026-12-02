@@ -1,0 +1,100 @@
+id: histoire-geo/prehistoire-debuts-humanite-6e
+titre: "Les débuts de l'humanité et les premières grandes migrations"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.humanite-migrations
+prerequis: []
+voirAussi:
+  - histoire-geo/neolithique-revolution-6e
+  - histoire-geo/monde-habite-repartition-population-6e
+dureeLecture: 5
+enBref: >
+  La préhistoire est la très longue période qui précède l'écriture. On la connaît grâce aux fouilles des
+  archéologues et aux sciences. En 6e, l'élève voit comment les premiers humains ont migré à partir de l'Afrique,
+  se sont adaptés aux changements de climat et ont peuplé peu à peu la Terre.
+programme:
+  attendus:
+    - "Comprendre que la préhistoire permet d'établir des faits scientifiques, en s'appuyant sur plusieurs disciplines (archéologie, sciences), avant les mythes et les récits sur les origines."
+    - "Savoir que les débuts de l'humanité ont connu de fortes oscillations climatiques qui ont amené les groupes humains à adapter leurs modes de vie."
+    - "Lire des cartes des premières grandes migrations et connaître quelques sites de fouilles : une première réflexion sur le peuplement du monde."
+  horsProgramme:
+    - "Classification détaillée des espèces humaines et débats entre spécialistes : le programme demande une histoire des migrations conduite rapidement, avec quelques sites."
+    - "Liste imposée de sites : le programme parle de « quelques sites de fouilles », le choix revient à l'enseignant."
+comprendre: |
+  La **préhistoire** est la période qui commence avec l'apparition des premiers humains et s'achève avec l'invention
+  de l'écriture. Comme il n'y a pas de textes, on la connaît par les **traces** : ossements, outils de pierre,
+  foyers, peintures dans les grottes. Les archéologues fouillent des **sites** et travaillent avec d'autres
+  scientifiques (par exemple pour dater les objets). Ainsi, l'histoire des origines s'appuie sur des faits
+  scientifiques, qu'il ne faut pas confondre avec les mythes ou les récits religieux sur l'origine du monde.
+  Cette période est immense : elle dépasse considérablement tout ce qui vient ensuite dans l'histoire. Les
+  premiers humains ont vécu pendant des centaines de milliers d'années de chasse et de cueillette, en petits
+  groupes qui se déplaçaient. Le climat a beaucoup changé (périodes très froides, périodes plus douces) et a
+  transformé les paysages : les groupes ont dû adapter leur manière de vivre (abris, vêtements, feu, outils, chasse).
+  Les humains ont peu à peu quitté l'Afrique, où ils sont apparus, et ont peuplé les autres continents : ce sont les
+  **premières grandes migrations**. Les cartes de cette histoire montrent les routes possibles du peuplement du
+  monde, établies à partir de sites de fouilles.
+  Pour l'adulte qui aide : on cherche à fixer l'idée de longue durée et le fait que ces connaissances reposent sur des preuves.
+methode:
+  etapes:
+    - "Lire le titre et la légende de la carte : que montrent les flèches, quelles régions sont concernées ?"
+    - "Repérer le point de départ des migrations (l'Afrique) et les continents atteints ensuite."
+    - "Identifier la nature de la trace présentée (os, outil, peinture, foyer) et ce qu'elle prouve."
+    - "Placer les repères sur une frise en respectant l'échelle (la préhistoire est beaucoup plus longue que l'histoire écrite)."
+    - "Rédiger deux phrases : « Les archéologues ont trouvé… Cela montre que… »"
+  redaction: "Modèle : « Sur la carte, les flèches partent d'Afrique et se dirigent vers … Les archéologues le savent grâce à … découverts sur le site de … »"
+exemples:
+  - enonce: "Question de cours : « Comment sait-on des choses sur la préhistoire alors qu'il n'y avait pas d'écriture ? »"
+    solution: "On l'apprend grâce aux traces laissées par les humains (ossements, outils, restes de feux, peintures) que les archéologues fouillent, étudient et datent avec l'aide d'autres sciences."
+    commentaire: "Réponse type : un fait (la trace), puis ce qu'elle permet de savoir."
+  - enonce: "Une carte montre des flèches qui partent d'Afrique vers l'Europe, l'Asie, puis d'autres continents, avec quelques sites de fouilles marqués."
+    solution: "La carte raconte que les humains sont apparus en Afrique puis ont migré, très lentement, sur des milliers d'années. Les points sont des lieux où des fouilles ont retrouvé des traces de leur présence."
+    commentaire: "Les sites étudiés sont au choix de l'enseignant ; ce qui compte est de savoir lire la carte."
+  - enonce: "Une grotte ornée de peintures (comme la grotte de Lascaux, en Dordogne, ou la grotte Chauvet, en Ardèche) : que peut-on en dire ?"
+    solution: "Des humains de la préhistoire ont laissé ces images. Elles prouvent qu'ils savaient représenter des animaux et qu'ils fréquentaient ces lieux. On ne sait pas avec certitude ce qu'elles signifiaient."
+    commentaire: "Bon exemple pour distinguer ce que l'on sait (les traces) de ce que l'on suppose (le sens)."
+contreExemples:
+  - enonce: "« Les hommes de la préhistoire vivaient en même temps que les dinosaures. »"
+    pourquoiFaux: "Les dinosaures avaient disparu depuis très longtemps (des dizaines de millions d'années) quand les premiers humains sont apparus."
+  - enonce: "« La préhistoire, c'est la même chose que l'Antiquité. »"
+    pourquoiFaux: "La préhistoire précède l'écriture ; l'Antiquité, qui vient bien après, est une période où l'on dispose de textes."
+  - enonce: "« Les premiers humains ont migré en quelques années. »"
+    pourquoiFaux: "Les migrations se sont étalées sur des milliers d'années, par petits groupes qui se déplaçaient lentement."
+erreursFrequentes:
+  - erreur: "Imaginer la préhistoire comme une période courte, avec des « hommes des cavernes » qui vivent tous de la même façon."
+    cause: "Les images de dessins animés ou de films mélangent les époques et résument des centaines de milliers d'années."
+    commentAider: "Dessiner une frise très longue : la préhistoire occupe presque toute la ligne, l'histoire écrite n'en est qu'un petit bout. Rappeler que le climat et les modes de vie ont changé."
+expliquer:
+  - "Comparer l'archéologue à un enquêteur : il n'a pas de témoin écrit, il a des indices (traces) et il en tire des conclusions prudentes."
+  - "Sur une frise très longue (par exemple un rouleau de papier), montrer la place minuscule de l'histoire écrite par rapport à la préhistoire."
+  - "Faire suivre du doigt sur une carte les flèches des migrations en nommant les continents."
+questions:
+  - question: "Qu'est-ce que la préhistoire ? Quelle invention marque sa fin ?"
+    reponseAttendue: "La période qui va de l'apparition des premiers humains à l'invention de l'écriture."
+  - question: "Comment les archéologues savent-ils comment vivaient les premiers humains ?"
+    reponseAttendue: "Grâce aux traces retrouvées en fouille (ossements, outils, foyers, peintures), étudiées avec l'aide d'autres sciences."
+  - question: "D'où sont partis les premiers humains pour peupler la Terre ?"
+    reponseAttendue: "D'Afrique, où ils sont apparus."
+  - question: "Pourquoi les groupes humains ont-ils dû changer leur façon de vivre ?"
+    reponseAttendue: "Parce que le climat a beaucoup changé (périodes de froid, de réchauffement), ce qui transformait l'environnement, la faune et la végétation."
+vocabulaire:
+  - terme: "préhistoire"
+    definition: "Période de l'histoire de l'humanité qui précède l'invention de l'écriture."
+  - terme: "archéologue"
+    definition: "Scientifique qui fouille le sol et étudie les traces laissées par les humains du passé."
+  - terme: "migration"
+    definition: "Déplacement de personnes qui quittent un lieu pour aller s'installer ailleurs."
+  - terme: "site de fouilles"
+    definition: "Lieu où des archéologues cherchent et étudient des traces du passé."
+  - terme: "peuplement"
+    definition: "Installation progressive des humains sur un territoire."
+pourAllerPlusLoin: |
+  Facultatif : on distingue le Paléolithique (« âge de la pierre taillée ») du Néolithique (« âge de la pierre
+  polie »), étudié dans une autre fiche. Les noms des espèces humaines successives ne sont pas à exiger en 6e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Corrigé : exemple grotte ornée, « vivaient là » retiré (les grottes ornées n'étaient en général pas des habitats). Lascaux/Chauvet vérifiés."
+  majLe: 2026-12-02

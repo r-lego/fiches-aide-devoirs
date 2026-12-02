@@ -1,0 +1,89 @@
+id: histoire-geo/conditions-feminines-xixe-4e
+titre: "Conditions féminines au XIXe siècle : statut, place et revendications des femmes"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t3-conditions-feminines
+prerequis: []
+voirAussi:
+  - histoire-geo/vote-1815-1870-4e
+  - histoire-geo/troisieme-republique-4e
+dureeLecture: 5
+enBref: >
+  Au XIXe siècle, les femmes sont exclues de la vie politique et ont un statut juridique inférieur. Bourgeoises, paysannes ou ouvrières,
+  elles ont des conditions de vie très différentes, et leurs revendications (instruction, droits, vote) commencent à s'exprimer.
+programme:
+  attendus:
+    - "Comprendre le statut, la place et le rôle des femmes dans une société qui les exclut de la politique."
+    - "Découvrir les conditions de vie de différentes femmes : actives et ménagères, bourgeoises, paysannes ou ouvrières."
+    - "Connaître leurs revendications."
+  horsProgramme:
+    - "Histoire détaillée des mouvements féministes de tous les pays : on s'en tient à la France avec quelques exemples."
+    - "Le droit de vote des femmes (1944) est abordé en 3e."
+comprendre: |
+  Question : quelle place les femmes ont-elles dans la société du XIXe siècle ?
+  Au XIXe siècle, les femmes n'ont pas le droit de vote, ne peuvent pas être élues, et les femmes mariées dépendent juridiquement de leur mari
+  (Code civil de 1804). Leur vie dépend beaucoup du milieu social. Dans la **bourgeoisie**, la femme est souvent « femme au foyer » : elle gère la maison, élève les enfants,
+  et reçoit. Dans les **campagnes**, les paysannes travaillent aux champs et à la ferme, en plus des tâches de la maison. Dans les villes industrielles, de nombreuses
+  **ouvrières** travaillent à l'usine (textile en particulier) ou comme domestiques, pour un salaire inférieur à celui des hommes, et assurent aussi le travail domestique.
+  Peu à peu, les femmes obtiennent de nouveaux droits, surtout dans l'**instruction** : les lycées de jeunes filles sont créés en 1880 (loi Camille Sée), l'école primaire est ouverte aux filles
+  (lois Ferry) ; Julie-Victoire Daubié est en 1861 la première Française bachelière. La loi de 1907 permet aux femmes mariées de disposer librement de leur salaire.
+  Des femmes réclament l'égalité des droits, notamment le droit de vote (par exemple Hubertine Auclert), mais elles ne l'obtiennent qu'au XXe siècle.
+  Pour l'adulte : éviter de présenter « la » condition féminine comme unique : elle varie selon la classe sociale et le lieu.
+methode:
+  etapes:
+    - "Identifier de quelle femme on parle : milieu social, métier, lieu."
+    - "Noter ce qu'elle peut faire ou non (travailler, voter, gérer ses biens, étudier)."
+    - "Analyser un document (affiche, photographie, tableau, témoignage) : auteur, date, point de vue."
+    - "Comparer deux situations (une bourgeoise, une ouvrière) pour montrer la diversité."
+    - "Rédiger : je décris la condition, je cite un droit refusé et une revendication ou un progrès."
+exemples:
+  - enonce: "Comment vit une ouvrière dans une ville industrielle au XIXe siècle ?"
+    solution: "Elle travaille de longues heures en usine (par exemple dans le textile) ou comme domestique, pour un salaire inférieur à celui des hommes, et s'occupe en plus de la maison et des enfants."
+    commentaire: "Illustre la place des femmes dans le salariat, vue dans la fiche sur la révolution industrielle."
+  - enonce: "Quelles sont les évolutions de l'instruction des filles ?"
+    solution: "Les lois Ferry (1881-1882) ouvrent l'école primaire à toutes les filles ; la loi Camille Sée (1880) crée les lycées de jeunes filles. En 1861, Julie-Victoire Daubié est la première Française bachelière."
+    commentaire: "Ces progrès ne donnent pas encore l'égalité des droits."
+  - enonce: "Les femmes ont-elles le droit de vote au XIXe siècle ?"
+    solution: "Non. Elles en sont exclues, même après l'instauration du suffrage universel masculin en 1848. Des militantes comme Hubertine Auclert réclament ce droit."
+    commentaire: "En France, les femmes votent à partir de 1944 (ordonnance du 21 avril 1944), vu en classe de 3e."
+contreExemples:
+  - enonce: "« Au XIXe siècle, les femmes ne travaillaient pas. »"
+    pourquoiFaux: "Beaucoup de femmes travaillent : paysannes, ouvrières, domestiques, commerçantes. Seul un modèle de bourgeoise « au foyer » est répandu dans les classes aisées."
+  - enonce: "« Toutes les femmes avaient la même vie au XIXe siècle. »"
+    pourquoiFaux: "Leur vie dépend de leur milieu : bourgeoises, paysannes et ouvrières ont des conditions très différentes."
+erreursFrequentes:
+  - erreur: "Croire que le suffrage universel de 1848 incluait les femmes."
+    cause: "Le mot « universel » laisse penser qu'il s'adresse à tous."
+    commentAider: "Dire : « universel masculin ». Les femmes votent en France à partir de 1944, voir la fiche sur le vote de 1815 à 1870."
+expliquer:
+  - "Comparer trois portraits fictifs : une bourgeoise, une paysanne, une ouvrière, sur leurs journées et leurs droits."
+  - "Demander ce qu'une fille de leur âge pouvait faire à l'époque (école, métier) par rapport à aujourd'hui."
+  - "Rappeler que changer les lois prend du temps, et que les revendications précèdent souvent les droits."
+questions:
+  - question: "Quels droits les femmes n'ont-elles pas au XIXe siècle ?"
+    reponseAttendue: "Le droit de vote, d'être élues, et pour les femmes mariées, la pleine capacité juridique (elles dépendent de leur mari)."
+  - question: "Compare la vie d'une bourgeoise et d'une ouvrière."
+    reponseAttendue: "La bourgeoise s'occupe du foyer et des enfants, avec parfois des domestiques ; l'ouvrière travaille en usine ou comme domestique pour un petit salaire, en plus des tâches de la maison."
+  - question: "Quels progrès concernent l'instruction des filles à la fin du siècle ?"
+    reponseAttendue: "Les lois Ferry (école primaire pour tous) et la création des lycées de jeunes filles en 1880."
+  - question: "Que réclament des militantes comme Hubertine Auclert ?"
+    reponseAttendue: "L'égalité des droits, en particulier le droit de vote."
+vocabulaire:
+  - terme: "condition féminine"
+    definition: "Situation, droits et conditions de vie des femmes dans une société."
+  - terme: "bourgeoise"
+    definition: "Femme appartenant à la bourgeoisie, groupe aisé de la société urbaine."
+  - terme: "suffragiste"
+    definition: "Personne qui réclame le droit de vote pour les femmes."
+  - terme: "revendication"
+    definition: "Demande d'un droit ou d'un changement, souvent exprimée collectivement."
+pourAllerPlusLoin: |
+  Facultatif : en 1791, Olympe de Gouges avait rédigé une Déclaration des droits de la femme et de la citoyenne, bien avant ces évolutions.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

@@ -1,0 +1,88 @@
+id: histoire-geo/croissance-demographique-5e
+titre: "La croissance démographique et ses effets"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t1-croissance-demographique
+prerequis: []
+voirAussi:
+  - histoire-geo/richesse-pauvrete-5e
+dureeLecture: 5
+enBref: >
+  La population mondiale a beaucoup augmenté depuis deux siècles et continue de croître, surtout dans les pays en développement et
+  émergents. L'élève comprend les causes de cette croissance et ses effets sur l'accès aux biens et services de base, à partir de deux
+  études de cas (une puissance émergente et un pays d'Afrique), sans catastrophisme.
+programme:
+  attendus:
+    - "Aborder la problématique posée par la croissance démographique, notamment dans les pays en développement et en émergence, où elle rend difficile un développement durable et équitable et l'accès de tous aux biens et services de base."
+    - "Étudier deux cas : une puissance émergente (la Chine ou l'Inde) et un pays d'Afrique au choix, mis en perspective avec les États-Unis et l'Europe (dont le vieillissement)."
+    - "Prendre en compte la vulnérabilité des espaces humains, sans verser dans le catastrophisme ; ODD mobilisés : lutte contre la faim (ODD 2) et accès à la santé (ODD 3)."
+  horsProgramme:
+    - "Les calculs démographiques détaillés (taux de natalité, de mortalité, indice de fécondité) : on peut les lire sur un graphique, sans les calculer."
+    - "Les prévisions démographiques détaillées par pays."
+comprendre: |
+  La population mondiale compte environ **1 milliard** d'habitants vers 1800 ; elle atteint **8 milliards** en novembre 2022 (estimation
+  de l'ONU). Cette croissance s'explique par la baisse de la mortalité (progrès de la médecine, de l'hygiène, de l'alimentation)
+  avant la baisse de la natalité : on parle de **transition démographique**. Elle est inégale : très forte aujourd'hui dans
+  de nombreux pays d'Afrique, plus faible, voire négative, en Europe. Dans certains pays émergents, la population est très nombreuse :
+  la **Chine** et l'**Inde** comptent chacune plus d'un milliard d'habitants.
+  Une forte croissance rend difficile l'accès de tous à la nourriture, à l'eau, à l'école, à la santé, au logement et à l'emploi.
+  En Chine, la politique de l'enfant unique (de 1979 à 2015) a ralenti la croissance et accéléré le vieillissement. Dans un pays d'Afrique,
+  la population jeune est très nombreuse et il faut créer des écoles, des hôpitaux et des emplois. En Europe et aux États-Unis, la question est
+  différente : la population vieillit. Il s'agit de comprendre, pas de s'alarmer : les sociétés trouvent aussi des solutions.
+methode:
+  etapes:
+    - "Lire un graphique d'évolution de la population mondiale : repérer l'échelle, les dates, la courbe (accélération puis ralentissement)."
+    - "Localiser les pays étudiés sur une carte du monde (Chine ou Inde ; un pays d'Afrique ; États-Unis ; Europe)."
+    - "Pour chaque pays : dire si la population augmente vite, lentement, ou vieillit, et quels besoins en découlent."
+    - "Relier à un ODD (faim, santé) et dire une solution possible."
+  redaction: "Modèle : « La population de … augmente / vieillit parce que … Cela pose le problème de … ; une solution est … » Citer un chiffre avec son unité et sa date."
+exemples:
+  - enonce: "Comment la population mondiale a-t-elle évolué depuis 1800 ?"
+    solution: "Elle passe d'environ 1 milliard d'habitants vers 1800 à 8 milliards en 2022 : la croissance s'est accélérée au XXe siècle, surtout dans les pays en développement."
+    commentaire: "Source : estimations de l'ONU. Un graphique en courbe est l'outil à utiliser."
+  - enonce: "Étude de cas au choix : pourquoi la Chine a-t-elle connu une politique de l'enfant unique ?"
+    solution: "Pour limiter la croissance de sa population, la Chine a limité les naissances entre 1979 et 2015. Cela a ralenti la croissance mais accéléré le vieillissement ; depuis 2016, les couples peuvent avoir deux enfants."
+    commentaire: "Le programme propose la Chine ou l'Inde : l'étude de cas est au choix de l'enseignant."
+  - enonce: "Pourquoi la question démographique se pose-t-elle différemment en Europe et en Afrique ?"
+    solution: "En Europe, la natalité est faible et la population vieillit. Dans de nombreux pays d'Afrique, la population est jeune et augmente vite : il faut répondre aux besoins en écoles, santé, emplois."
+    commentaire: "Un point commun reste : le vieillissement, déjà commencé dans de nombreux pays (programme)."
+contreExemples:
+  - enonce: "« La croissance démographique concerne tous les pays de la même façon. »"
+    pourquoiFaux: "Elle est très forte dans certains pays d'Afrique, plus faible en Asie et en Amérique, et la population vieillit ou diminue dans plusieurs pays d'Europe et d'Asie."
+  - enonce: "« Plus il y a d'habitants, plus un pays est forcément pauvre. »"
+    pourquoiFaux: "Richesse et nombre d'habitants ne sont pas liés de façon simple : la Chine est très peuplée et est devenue une puissance émergente."
+  - enonce: "« La Terre ne pourra jamais nourrir ses habitants. »"
+    pourquoiFaux: "Il y a assez de nourriture produite dans le monde ; le problème est surtout sa répartition et son accès. Il faut éviter le catastrophisme."
+erreursFrequentes:
+  - erreur: "Confondre « population » et « croissance de la population »."
+    cause: "Un pays très peuplé n'a pas forcément une forte croissance."
+    commentAider: "Comparer deux chiffres : le nombre d'habitants (stock) et l'augmentation par an (rythme), en les plaçant sur une carte."
+expliquer:
+  - "Comparer la population mondiale à un bain qui se remplit : le robinet (naissances) et la fuite (décès). Quand la fuite diminue avant le robinet, le niveau monte."
+  - "Demander à l'élève de lire une pyramide des âges d'un pays jeune et d'un pays vieillissant, et de dire quels services publics sont les plus demandés."
+questions:
+  - question: "Combien d'habitants la Terre compte-t-elle environ depuis 2022 ?"
+    reponseAttendue: "Environ 8 milliards."
+  - question: "Pourquoi la population mondiale augmente-t-elle depuis deux siècles ?"
+    reponseAttendue: "La mortalité baisse (médecine, hygiène, alimentation) alors que la natalité reste longtemps élevée."
+  - question: "Quel problème démographique est commun à l'Europe, à la Chine et aux États-Unis ?"
+    reponseAttendue: "Le vieillissement de la population."
+  - question: "Quels besoins doivent être satisfaits quand la population augmente vite ?"
+    reponseAttendue: "Nourriture, eau, santé, éducation, logement, emploi (accès aux biens et services de base)."
+vocabulaire:
+  - terme: "transition démographique"
+    definition: "Passage d'une situation de forte mortalité et forte natalité à une situation de faible mortalité et faible natalité."
+  - terme: "vieillissement"
+    definition: "Augmentation de la part des personnes âgées dans la population."
+  - terme: "ODD"
+    definition: "Objectifs de développement durable fixés par l'ONU (17 objectifs adoptés en 2015)."
+pourAllerPlusLoin: |
+  Facultatif : l'Inde a dépassé la Chine comme pays le plus peuplé en 2023, selon l'ONU. Les chiffres de population sont des estimations qui évoluent.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

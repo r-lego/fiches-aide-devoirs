@@ -1,0 +1,96 @@
+id: emc/discrimination-inclusion-5e
+titre: "Discrimination et inclusion : ce que la loi interdit"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.egalite-discriminations.discrimination-inclusion
+  - emc-c4-2024.emc.5e.transversaux.evars-discriminations-sexe-orientation-genre
+prerequis:
+  - emc/egalite-femmes-hommes-5e
+voirAussi:
+  - emc/racisme-stereotypes-prejuges-5e
+  - emc/harcelement-discours-haine-5e
+dureeLecture: 6
+enBref: >
+  Une discrimination est une distinction illégitime entre des personnes, fondée sur un critère interdit par la loi
+  (origine, sexe, orientation sexuelle, identité de genre, handicap, religion, apparence physique, etc.). C'est un délit
+  qui contrevient au principe d'égalité. L'inclusion, notamment scolaire, vise à accueillir tous les enfants sans distinction.
+programme:
+  attendus:
+    - "Savoir que la discrimination est un délit qui contrevient au principe d'égalité, et que le Code pénal la définit (article 225-1) comme toute distinction opérée entre les personnes physiques selon des critères liés notamment à l'origine, au sexe, à l'orientation sexuelle et à l'identité de genre, à la nationalité, à la religion, à l'apparence physique, au handicap, à la situation de grossesse, à la santé ou à l'activité syndicale."
+    - "Comprendre que la discrimination est punie dans certaines situations constituant un traitement défavorable (article 225-2)."
+    - "Comprendre l'inclusion scolaire des enfants en situation de handicap et comment l'État corrige des situations d'inégalité par la loi (loi du 11 février 2005, loi du 8 juillet 2013)."
+    - "Savoir qu'il existe des discriminations liées au sexe, à l'orientation sexuelle et à l'identité de genre, et que le droit les interdit."
+  horsProgramme:
+    - "Connaître le détail des peines prévues par le Code pénal : le programme demande de savoir que c'est un délit puni, pas de retenir des chiffres."
+    - "Débats d'opinion sur des sujets de société : la fiche se limite au cadre légal et aux faits."
+comprendre: |
+  **Discriminer**, c'est traiter une personne moins bien qu'une autre à cause d'un critère que la loi interdit d'utiliser :
+  l'origine, le sexe, l'orientation sexuelle, l'identité de genre, la nationalité, la religion, l'apparence physique, le handicap,
+  l'état de santé, la grossesse, l'activité syndicale, etc. (article 225-1 du Code pénal). La discrimination est un **délit** :
+  elle contrevient au principe d'égalité. Elle est punie dans certaines situations où elle crée un traitement défavorable
+  (article 225-2), par exemple pour un refus d'embauche ou un refus de fournir un bien ou un service.
+  Toute différence de traitement n'est pas une discrimination : un règlement qui s'applique à tous de la même façon n'en est pas une.
+  Le **Défenseur des droits**, autorité indépendante, peut être saisi par toute personne qui s'estime discriminée.
+  L'**inclusion** consiste à faire en sorte que tous les enfants, y compris ceux en situation de handicap, soient scolarisés
+  ensemble, sans distinction. L'État agit par la loi : loi du 11 février 2005 sur l'égalité des droits et des chances des
+  personnes handicapées, loi du 8 juillet 2013 sur la refondation de l'école, et loi du 27 mai 2008 qui punit les discriminations.
+methode:
+  etapes:
+    - "Décrire la situation : qui a été traité différemment, par qui, dans quel cadre (embauche, logement, école…) ?"
+    - "Chercher le critère : la différence de traitement repose-t-elle sur un critère interdit (origine, handicap, sexe, orientation sexuelle…) ?"
+    - "Vérifier s'il y a un traitement défavorable (refus, exclusion, moins bonnes conditions)."
+    - "Citer le texte : le principe d'égalité, le Code pénal (articles 225-1 et 225-2) ou la loi concernée."
+    - "Indiquer les recours : Défenseur des droits, justice."
+exemples:
+  - enonce: "Un employeur refuse un candidat qualifié uniquement parce qu'il a un handicap. Est-ce une discrimination ?"
+    solution: "Oui : le handicap est un critère interdit (article 225-1) et le refus d'embauche est un traitement défavorable puni (article 225-2). Le candidat peut saisir le Défenseur des droits ou la justice."
+    commentaire: "Le programme propose d'étudier le cas d'une condamnation judiciaire dans le monde du travail, en se référant à la loi du 27 mai 2008."
+  - enonce: "Un collège accueille un élève en fauteuil roulant : classes accessibles, aide humaine, matériel adapté. De quel principe s'agit-il ?"
+    solution: "De l'inclusion scolaire : l'État s'efforce, par la loi de 2005 notamment, d'améliorer progressivement l'accueil et la prise en charge des enfants en situation de handicap, comme le prévoit aussi la Convention internationale des droits de l'enfant (art. 23)."
+    commentaire: "Un exemple concret de la façon dont la loi corrige une situation d'inégalité."
+  - enonce: "Un règlement de la piscine interdit à tous les élèves de plonger dans le petit bassin. Est-ce une discrimination ?"
+    solution: "Non : la règle s'applique à tous de la même manière pour des raisons de sécurité ; elle ne repose pas sur un critère interdit et ne vise personne en particulier."
+    commentaire: "Montre que traiter différemment sans critère interdit ni traitement défavorable n'est pas forcément une discrimination."
+contreExemples:
+  - enonce: "« Une discrimination est seulement une insulte. »"
+    pourquoiFaux: "Une discrimination est une distinction qui conduit à un traitement défavorable (refus d'embauche, de logement, de service…). Une insulte relève d'autres infractions (injure)."
+  - enonce: "« Seuls le racisme et le sexisme sont des discriminations punies par la loi. »"
+    pourquoiFaux: "La loi liste de nombreux critères : origine, sexe, orientation sexuelle, identité de genre, nationalité, religion, apparence physique, handicap, grossesse, santé, activité syndicale, etc. (liste donnée « etc. » par le programme)."
+erreursFrequentes:
+  - erreur: "Penser qu'une discrimination n'existe que s'il y a de la violence."
+    cause: "L'élève associe discrimination à agression physique ou verbale."
+    commentAider: "Donner des exemples calmes : un refus de location, un refus d'embauche. Demander : « Quelle est la différence de traitement ? Sur quel critère ? »"
+  - erreur: "Confondre égalité et traitement identique de tous dans toutes les situations."
+    cause: "Confusion entre ne pas discriminer et ne pas adapter. Adapter l'école pour un élève handicapé n'est pas un privilège : c'est ce qui permet l'égalité d'accès."
+    commentAider: "Comparer avec des lunettes : elles ne donnent pas un avantage, elles permettent de voir comme les autres."
+expliquer:
+  - "Faire un petit tableau à trois colonnes : situation, critère utilisé, traitement défavorable ? Remplir avec trois cas inventés ensemble, dont un qui n'est pas une discrimination."
+  - "Partir de l'école : qu'est-ce qui permet à tous les élèves d'entrer en classe, de voir le tableau, de comprendre la consigne ? Chercher les aménagements existants (rampes, temps supplémentaire, matériel adapté)."
+  - "Pour la liste de critères, la faire retrouver par l'élève à partir d'un document officiel plutôt que de l'apprendre par cœur : l'important est de comprendre la logique."
+questions:
+  - question: "Qu'est-ce qu'une discrimination ? Est-ce un délit ?"
+    reponseAttendue: "Une distinction entre personnes selon un critère interdit (origine, sexe, orientation sexuelle, handicap…) ; oui, c'est un délit puni par le Code pénal dans certaines situations (art. 225-1 et 225-2)."
+  - question: "Cite quatre critères de discrimination interdits par la loi."
+    reponseAttendue: "Par exemple : l'origine, le sexe, l'orientation sexuelle, l'identité de genre, la nationalité, la religion, l'apparence physique, le handicap, la santé, la grossesse."
+  - question: "Qu'est-ce que l'inclusion scolaire ? Quelle loi de 2005 y contribue ?"
+    reponseAttendue: "Scolariser tous les enfants sans aucune distinction, y compris en situation de handicap ; loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées."
+  - question: "Qui peut-on saisir si l'on pense être victime d'une discrimination ?"
+    reponseAttendue: "Le Défenseur des droits (autorité indépendante) ; on peut aussi s'adresser à la justice."
+vocabulaire:
+  - terme: "discrimination"
+    definition: "Distinction opérée entre des personnes selon un critère interdit par la loi, qui aboutit à un traitement défavorable."
+  - terme: "inclusion"
+    definition: "Fait d'accueillir et de scolariser ensemble tous les enfants, sans distinction, en adaptant l'école aux besoins de chacun."
+  - terme: "Défenseur des droits"
+    definition: "Autorité indépendante que toute personne peut saisir, notamment en cas de discrimination."
+  - terme: "délit"
+    definition: "Infraction punie par la loi de peines moins lourdes qu'un crime et plus lourdes qu'une contravention."
+pourAllerPlusLoin: |
+  Facultatif : les critères de discrimination ont été allongés au fil des lois ; l'« identité de genre » figure parmi les critères
+  du Code pénal. On peut aussi rechercher le rôle des Maisons départementales des personnes handicapées (MDPH) dans
+  l'accompagnement des élèves.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

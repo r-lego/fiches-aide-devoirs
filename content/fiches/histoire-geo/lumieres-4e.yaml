@@ -1,0 +1,92 @@
+id: histoire-geo/lumieres-4e
+titre: "L'Europe des Lumières : idées, despotisme éclairé et contestation de l'absolutisme"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t1-europe-des-lumieres
+prerequis: []
+voirAussi:
+  - histoire-geo/revolution-empire-4e
+dureeLecture: 5
+enBref: >
+  Au XVIIIe siècle, des écrivains et des savants (les philosophes) remettent en question l'absolutisme, l'intolérance et
+  les inégalités. Leurs idées circulent par les livres, les salons et les journaux, et une opinion publique naît.
+programme:
+  attendus:
+    - "Comprendre comment des gens de lettres et de sciences questionnent les fondements politiques, sociaux et religieux de leur époque."
+    - "Étudier les modes de diffusion des nouvelles idées."
+    - "Comprendre comment différents groupes sociaux s'emparent de ces idées."
+    - "Comprendre la place nouvelle accordée à l'opinion publique."
+  horsProgramme:
+    - "Analyse détaillée des oeuvres : on retient les idées principales de quelques auteurs."
+comprendre: |
+  Question : comment les idées des Lumières ont-elles changé la façon de penser le pouvoir et la société ?
+  Les **philosophes** des Lumières (Voltaire, Montesquieu, Rousseau, Diderot...) veulent faire progresser la société grâce à la
+  raison, à la science et à la liberté de pensée. Ils critiquent l'**absolutisme** (le roi décide seul), l'intolérance religieuse,
+  l'esclavage ou les privilèges. Montesquieu, dans *De l'esprit des lois* (1748), propose la séparation des pouvoirs ; Rousseau,
+  dans *Du contrat social* (1762), affirme que la souveraineté appartient au peuple ; Voltaire défend la tolérance (*Traité sur la
+  tolérance*, 1763) ; Diderot et d'Alembert dirigent l'*Encyclopédie* (1751-1772), qui rassemble les savoirs.
+  Ces idées circulent par les livres, les journaux, les académies, les **salons** (réunions chez des particuliers), les cafés.
+  Elles touchent surtout la noblesse, la bourgeoisie et les gens de lettres, et créent une **opinion publique** : les gens discutent
+  de politique et jugent l'action du roi. Certains souverains s'inspirent de ces idées pour réformer : c'est le **despotisme éclairé**
+  (Frédéric II de Prusse, Catherine II de Russie, Joseph II d'Autriche), qui garde pourtant tout le pouvoir.
+  Pour l'adulte : l'enjeu est de comprendre que ces idées préparent la Révolution, sans la provoquer à elles seules.
+methode:
+  etapes:
+    - "Identifier le texte : auteur, date, type (livre, lettre, article de l'Encyclopédie)."
+    - "Repérer ce que l'auteur critique et ce qu'il propose à la place."
+    - "Résumer son idée en une phrase simple, avec les mots du texte."
+    - "Se demander à qui s'adresse le texte et comment il a pu circuler."
+    - "Rédiger : j'identifie le document, je donne l'idée, je la relie à l'absolutisme ou à une idée des Lumières."
+exemples:
+  - enonce: "Que propose Montesquieu dans *De l'esprit des lois* (1748) ?"
+    solution: "Pour éviter l'abus de pouvoir, il propose de séparer les pouvoirs (législatif, exécutif, judiciaire), qui doivent se limiter les uns les autres."
+    commentaire: "Idée reprise dans de nombreuses constitutions, dont celle de la Révolution française."
+  - enonce: "Qu'est-ce que l'*Encyclopédie* ?"
+    solution: "Un grand ouvrage collectif dirigé par Diderot et d'Alembert (1751-1772), qui rassemble des connaissances sur les sciences, les techniques et les idées, pour diffuser le savoir."
+    commentaire: "L'Encyclopédie a été critiquée et parfois interdite par le pouvoir et l'Église."
+  - enonce: "Frédéric II de Prusse et Catherine II de Russie sont-ils des souverains « démocratiques » ?"
+    solution: "Non : ce sont des despotes éclairés. Ils font des réformes inspirées des Lumières (justice, tolérance, éducation) mais gardent un pouvoir absolu."
+    commentaire: "Le despotisme éclairé n'est donc pas la contestation de l'absolutisme, mais une version réformatrice de celui-ci."
+contreExemples:
+  - enonce: "« Les philosophes des Lumières ont fait la Révolution française. »"
+    pourquoiFaux: "Leurs idées ont préparé les esprits, mais la Révolution a aussi des causes économiques, sociales et politiques (crise financière, inégalités). Beaucoup de philosophes sont morts avant 1789."
+  - enonce: "« Tout le peuple lisait les livres des philosophes. »"
+    pourquoiFaux: "Les idées touchent surtout les lettrés des villes (noblesse, bourgeoisie, gens de lettres). Elles se diffusent plus largement par les journaux, les conversations et les salons, mais pas partout dans la société."
+erreursFrequentes:
+  - erreur: "Confondre les Lumières (siècle des idées) avec le siècle de Louis XIV."
+    cause: "Louis XIV est vu comme « le roi de l'Ancien Régime » et on mélange les deux époques."
+    commentAider: "Placer sur une frise : Louis XIV (mort en 1715), puis le XVIIIe siècle des Lumières (Voltaire, Montesquieu, Rousseau), puis 1789."
+expliquer:
+  - "Comparer avec la vie d'aujourd'hui : un livre, un journal, un réseau social permettent de diffuser des idées ; au XVIIIe siècle, ce sont les livres, les salons, les journaux."
+  - "Faire jouer un débat : qui doit décider, un seul homme ou plusieurs pouvoirs séparés ? C'est la question de Montesquieu."
+  - "Demander ce que veut dire « opinion publique » et pourquoi un roi doit en tenir compte."
+questions:
+  - question: "Qu'est-ce qu'un philosophe des Lumières ? Cite deux exemples."
+    reponseAttendue: "Un écrivain ou un savant qui, au XVIIIe siècle, veut faire progresser la société par la raison et la liberté. Exemples : Voltaire, Montesquieu, Rousseau, Diderot."
+  - question: "Qu'est-ce que l'absolutisme ? Pourquoi est-il contesté ?"
+    reponseAttendue: "Un régime où le roi concentre tous les pouvoirs ; contesté parce qu'il peut abuser de son pouvoir et ne reconnaît pas la liberté de pensée ni l'égalité."
+  - question: "Comment les idées des Lumières circulent-elles ?"
+    reponseAttendue: "Par les livres, l'Encyclopédie, les journaux, les académies, les salons et les cafés."
+  - question: "Qu'est-ce que le despotisme éclairé ? Donne un exemple de souverain."
+    reponseAttendue: "Un souverain qui garde tout le pouvoir mais mène des réformes inspirées des Lumières. Exemples : Frédéric II de Prusse, Catherine II de Russie, Joseph II d'Autriche."
+vocabulaire:
+  - terme: "Lumières"
+    definition: "Mouvement intellectuel du XVIIIe siècle qui défend la raison, la science, la liberté et la tolérance."
+  - terme: "absolutisme"
+    definition: "Régime où le souverain détient tous les pouvoirs."
+  - terme: "despotisme éclairé"
+    definition: "Pouvoir absolu d'un souverain qui applique des réformes inspirées des Lumières."
+  - terme: "opinion publique"
+    definition: "Ensemble des jugements que les gens se font sur les affaires publiques et expriment par la discussion et la presse."
+  - terme: "salon"
+    definition: "Réunion régulière organisée chez un particulier, où l'on discute de littérature, de sciences et d'idées."
+pourAllerPlusLoin: |
+  Facultatif : Rousseau, Montesquieu et Voltaire ne sont pas d'accord sur tout (par exemple sur la meilleure forme de gouvernement). Comparer deux textes montre que les Lumières forment un ensemble de débats, pas une doctrine unique.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

@@ -1,0 +1,97 @@
+id: histoire-geo/espaces-productifs-france-3e
+titre: "Les espaces productifs et leurs évolutions : industrie, agriculture, tourisme, affaires"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t1-espaces-productifs
+prerequis:
+  - histoire-geo/aires-urbaines-france-3e
+voirAussi:
+  - histoire-geo/espaces-faible-densite-3e
+dureeLecture: 6
+enBref: >
+  La France compte des espaces productifs variés (industriels, agricoles, touristiques, d'affaires) dont la géographie
+  change avec l'urbanisation et la mondialisation : désindustrialisation de certaines régions, nouvelles implantations,
+  spécialisation des campagnes, développement du tourisme et des quartiers d'affaires.
+programme:
+  attendus:
+    - "Connaître les mutations des espaces productifs à dominante industrielle, agricole, touristique ou d'affaires."
+    - "Les relier à l'urbanisation et à la mondialisation, qui en redessinent la géographie."
+    - "Réaliser éventuellement un croquis ou un schéma à partir d'un exemple concret choisi par le professeur."
+  horsProgramme:
+    - "Les statistiques économiques précises par secteur."
+    - "L'étude de tous les secteurs d'activité : un exemple par type d'espace suffit, au choix du professeur."
+comprendre: |
+  Un espace productif est un espace où l'on produit des richesses : biens, services, aliments. En France, il y a
+  des espaces à dominante **industrielle** (par exemple autour de Toulouse pour l'aéronautique, ou sur les littoraux
+  comme Dunkerque et Fos-sur-Mer), **agricole** (céréales en Beauce, élevage en Bretagne, vignobles de Bordeaux ou de Champagne),
+  **touristique** (littoraux, montagnes, grandes villes comme Paris) et **d'affaires** (quartiers comme La Défense).
+  Ces espaces changent. L'industrie a reculé dans des régions comme le Nord et la Lorraine (désindustrialisation), alors
+  que de nouveaux pôles se développent : zones d'activités, technopôles, plateformes logistiques près des grands axes
+  et des ports. L'agriculture se modernise et se spécialise ; la France est l'une des premières puissances agricoles de l'Union
+  européenne. Le tourisme est une activité majeure, la France étant l'une des premières destinations touristiques mondiales (la première par le nombre de visiteurs étrangers avant 2020).
+  Ces évolutions sont liées à l'urbanisation (les activités se concentrent près des villes et des axes) et à la
+  mondialisation (concurrence, exportations, entreprises qui s'installent ou qui délocalisent).
+methode:
+  etapes:
+    - "Identifier le type d'espace productif sur la carte ou la photographie : industriel, agricole, touristique, d'affaires."
+    - "Repérer ce qui a changé (disparition d'usines, nouvelles zones, spécialisation)."
+    - "Relier le changement à l'urbanisation ou à la mondialisation."
+    - "Pour un croquis : fond de carte de France, légende en 3 parties (activités, axes et ports, villes), titre."
+  redaction: "Modèle : « L'espace de … est à dominante … Il a changé car … Cela redessine la géographie de … »"
+exemples:
+  - enonce: "Question de cours : quels sont les quatre grands types d'espaces productifs cités au programme ?"
+    solution: "Les espaces à dominante industrielle, agricole, touristique ou d'affaires."
+    commentaire: "Un même territoire peut cumuler plusieurs fonctions."
+  - enonce: "Pourquoi certaines régions industrielles ont-elles connu un déclin ?"
+    solution: "Parce que des industries anciennes (textile, sidérurgie, mines) ont fermé face à la concurrence mondiale et aux changements techniques, ce qui a causé des fermetures d'usines et du chômage, par exemple dans le Nord et en Lorraine."
+    commentaire: "Le choix de l'étude de cas appartient à l'enseignant."
+  - enonce: "Décrire un espace d'affaires comme La Défense."
+    solution: "Un quartier d'affaires proche de Paris où sont concentrés des sièges d'entreprises et des bureaux, très bien desservi par les transports ; il est lié à la métropole parisienne et à la mondialisation."
+    commentaire: "Illustre l'espace d'affaires lié à la métropole."
+contreExemples:
+  - enonce: "« L'industrie a disparu en France. »"
+    pourquoiFaux: "Elle a reculé dans certaines régions et secteurs, mais elle existe encore (aéronautique, automobile, chimie, industrie agroalimentaire) et se réorganise."
+  - enonce: "« L'agriculture ne concerne que la campagne isolée. »"
+    pourquoiFaux: "L'agriculture est liée à la ville et à l'industrie agroalimentaire, et elle exporte ; elle s'insère dans l'urbanisation et la mondialisation."
+erreursFrequentes:
+  - erreur: "Confondre un espace touristique avec un espace de faible densité."
+    cause: "Beaucoup d'espaces touristiques sont peu peuplés."
+    commentAider: "Demander : « Qu'est-ce qui y rapporte de l'argent ? » Le tourisme est une activité, la faible densité une caractéristique de peuplement."
+  - erreur: "Citer des exemples sans les situer."
+    cause: "L'élève retient des noms sans carte."
+    commentAider: "Placer chaque exemple sur un fond de carte de France."
+expliquer:
+  - "Chercher l'origine de produits du quotidien (une voiture, un fromage, un avion) pour voir les espaces productifs."
+  - "Prendre un exemple près de chez soi : une zone d'activités, une ferme, un site touristique."
+  - "Faire une carte simple de France avec un symbole par type d'espace."
+questions:
+  - question: "Qu'est-ce qu'un espace productif ?"
+    reponseAttendue: "Un espace où l'on produit des richesses (biens, services, aliments)."
+  - question: "Citer un exemple d'espace industriel et un exemple d'espace agricole en France."
+    reponseAttendue: "Par exemple Toulouse ou Fos-sur-Mer pour l'industrie ; la Beauce ou la Bretagne pour l'agriculture."
+  - question: "Pourquoi la mondialisation change-t-elle la géographie des espaces productifs ?"
+    reponseAttendue: "Parce que la concurrence mondiale pousse des industries à fermer ou à déménager et favorise des sites bien connectés (ports, grandes villes)."
+  - question: "Quel lien entre urbanisation et espaces productifs ?"
+    reponseAttendue: "Les activités se concentrent près des villes et des grands axes ; la ville change l'usage des terres et attire les services et les entreprises."
+vocabulaire:
+  - terme: "espace productif"
+    definition: "Espace où se concentrent des activités qui produisent des richesses."
+  - terme: "désindustrialisation"
+    definition: "Recul de l'industrie dans l'économie et l'emploi d'un territoire."
+  - terme: "mondialisation"
+    definition: "Intensification des échanges entre les pays du monde."
+  - terme: "technopôle"
+    definition: "Zone qui regroupe entreprises, universités et laboratoires de haute technologie."
+  - terme: "spécialisation"
+    definition: "Concentration d'un territoire sur un type de production."
+pourAllerPlusLoin: |
+  Facultatif : le port du Havre ou de Marseille-Fos, ou un exemple de pôle de compétitivité, peut servir d'étude de cas.
+  Le choix revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "« Première puissance agricole de l'UE » nuancé en « l'une des premières » ; « première destination touristique mondiale » nuancé (première en visiteurs étrangers avant 2020)."
+  majLe: 2026-12-02

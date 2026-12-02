@@ -1,0 +1,93 @@
+id: histoire-geo/metropoles-habitants-6e
+titre: "Les métropoles et leurs habitants"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.habiter-metropole
+prerequis: []
+voirAussi:
+  - histoire-geo/ville-de-demain-6e
+dureeLecture: 5
+enBref: >
+  Une métropole est une très grande ville qui concentre des habitants, des activités et des pouvoirs, et qui est
+  reliée au monde. On l'étudie à travers deux cas : une métropole d'un pays développé et une d'un pays émergent ou
+  en développement. Chaque habitant la pratique à sa manière.
+programme:
+  attendus:
+    - "Caractériser ce qu'est une métropole, en insistant sur ses fonctions économiques, sociales, politiques et culturelles, la variété des espaces qui la composent et les flux qui la parcourent."
+    - "Comprendre la diversité de ses habitants (résidents, migrants pendulaires, touristes, usagers occasionnels) qui la pratiquent différemment."
+    - "Comparer une métropole d'un pays développé et une métropole d'un pays émergent ou en développement (deux cas étudiés)."
+  horsProgramme:
+    - "Les deux métropoles étudiées sont au choix du professeur : cette fiche donne Paris et Lagos comme exemples possibles seulement."
+    - "Statistiques précises et classements mondiaux des métropoles."
+comprendre: |
+  Une **métropole** est une très grande ville, qui rassemble beaucoup d'habitants et joue un rôle important bien au-delà de
+  son territoire. La **métropolisation** est ce mouvement de concentration des hommes et des activités dans les métropoles : c'est une
+  caractéristique majeure du monde actuel. La métropole a plusieurs **fonctions** : **économiques** (entreprises, sièges
+  sociaux, emplois), **politiques** (souvent la capitale ou le siège de pouvoirs), **sociales** (logements, écoles,
+  hôpitaux) et **culturelles** (musées, universités, spectacles). Elle est composée d'espaces variés (centre,
+  quartiers d'affaires, quartiers résidentiels, banlieues, zones industrielles, quartiers précaires) et traversée
+  de **flux** : personnes, marchandises, informations, par des transports (métro, trains, aéroports, ports).
+  Ses **habitants** sont divers : les résidents y vivent ; les migrants pendulaires y viennent travailler chaque jour en
+  habitant ailleurs ; les touristes et les usagers occasionnels la pratiquent pour un temps. Chacun la fait vivre
+  et la transforme.
+  Le programme demande d'étudier deux cas : par exemple **Paris** (pays développé) et **Lagos**, au Nigeria (pays en
+  développement, ou émergent selon les classements). Dans les deux cas, on retrouve des fonctions et des flux, mais aussi
+  des différences : par exemple l'ampleur des quartiers informels et des problèmes de transport. Les problèmes (pollution,
+  logement, embouteillages, inégalités) et les réponses apportées sont à comparer.
+methode:
+  etapes:
+    - "Situer la métropole sur une carte du monde, puis à plus grande échelle."
+    - "Lister ses fonctions (économique, politique, sociale, culturelle) à partir des documents."
+    - "Repérer les flux (transports, aéroports, ports) et les différents quartiers."
+    - "Identifier les types d'habitants et leurs pratiques (résident, pendulaire, touriste)."
+    - "Comparer deux métropoles : ressemblances, différences, problèmes, solutions."
+  redaction: "Modèle : « Une métropole est … Elle a des fonctions … Ses habitants sont … Les deux métropoles étudiées se ressemblent par … mais diffèrent par … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi Paris est-elle une métropole ? »"
+    solution: "Parce qu'elle est très peuplée (l'Île-de-France compte plus de 12 millions d'habitants), qu'elle est la capitale politique, qu'elle accueille de nombreuses entreprises, universités, musées, et qu'elle est reliée au monde par ses aéroports et ses gares."
+    commentaire: "Les métropoles étudiées dépendent du choix du professeur."
+  - enonce: "Une personne habite à 40 km de Paris et y travaille chaque jour ; une autre visite la ville trois jours."
+    solution: "La première est une migrante pendulaire (elle fait des allers-retours quotidiens) ; la seconde est une touriste. Elles pratiquent la métropole différemment."
+  - enonce: "Compare une métropole d'un pays développé et Lagos, au Nigeria : qu'est-ce qui se ressemble, qu'est-ce qui diffère ?"
+    solution: "Ressemblances : fonctions économiques, flux, grande diversité d'habitants. Différences : place des quartiers informels et des moyens de transport. Les conditions de vie varient fortement d'un quartier à l'autre."
+    commentaire: "Cas laissé au choix du professeur ; la comparaison reste à nuancer et à fonder sur les documents étudiés."
+contreExemples:
+  - enonce: "« Une métropole, c'est simplement une grande ville. »"
+    pourquoiFaux: "Une métropole concentre aussi des fonctions importantes (économiques, politiques, culturelles) et a un rôle à grande échelle, avec des flux vers d'autres lieux."
+  - enonce: "« Tous les habitants d'une métropole la vivent de la même façon. »"
+    pourquoiFaux: "Résidents, pendulaires, touristes et usagers occasionnels la pratiquent différemment."
+erreursFrequentes:
+  - erreur: "Confondre métropole et capitale."
+    cause: "Beaucoup de capitales sont des métropoles, mais pas toutes les métropoles sont des capitales."
+    commentAider: "Citer des métropoles qui ne sont pas capitales (par exemple Lagos, qui n'est pas la capitale du Nigeria) et le critère des fonctions."
+expliquer:
+  - "Faire dessiner le trajet d'une journée de quelqu'un qui habite en banlieue et travaille dans le centre : cela fait comprendre les flux."
+  - "Faire lister les services qu'on ne trouve que dans une grande ville (grand hôpital, université, grand musée)."
+questions:
+  - question: "Qu'est-ce qu'une métropole ? Quelles sont ses fonctions ?"
+    reponseAttendue: "Une très grande ville aux fonctions importantes : économiques, politiques, sociales, culturelles."
+  - question: "Que veut dire « migrant pendulaire » ?"
+    reponseAttendue: "Une personne qui fait chaque jour l'aller-retour entre son domicile et son lieu de travail dans la métropole."
+  - question: "Cite deux flux qui traversent une métropole."
+    reponseAttendue: "Personnes (transports), marchandises, informations."
+  - question: "Compare deux problèmes que rencontrent les métropoles."
+    reponseAttendue: "Par exemple pollution, embouteillages, logement, inégalités ; avec des degrés qui varient selon les métropoles."
+vocabulaire:
+  - terme: "métropole"
+    definition: "Très grande ville qui concentre habitants, activités et pouvoirs et joue un rôle au-delà de son territoire."
+  - terme: "métropolisation"
+    definition: "Concentration croissante de la population et des activités dans les métropoles."
+  - terme: "flux"
+    definition: "Circulation de personnes, de marchandises ou d'informations."
+  - terme: "migrant pendulaire"
+    definition: "Personne qui fait chaque jour l'aller-retour entre son domicile et son travail."
+pourAllerPlusLoin: |
+  Facultatif : ce thème sera repris en 4e avec les métropoles et la mondialisation.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

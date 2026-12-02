@@ -1,0 +1,101 @@
+id: emc/justice-institutions-judiciaires-4e
+titre: "La justice : indépendance, organisation et justice des mineurs"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.etat-de-droit-libertes.justice-institutions-judiciaires
+prerequis:
+  - emc/etat-de-droit-hierarchie-normes-4e
+voirAussi:
+  - emc/ordre-public-4e
+dureeLecture: 7
+enBref: >
+  L'indépendance de la justice est une condition de l'État de droit ; son organisation garantit un traitement équitable
+  des justiciables. On distingue l'ordre judiciaire et l'ordre administratif, la première instance, l'appel et la cassation, et
+  les jurys populaires. La justice des mineurs protège les enfants. Des cours supranationales contrôlent le respect des traités.
+programme:
+  attendus:
+    - "Comprendre que l'indépendance de la justice est une condition de l'État de droit et que son organisation garantit le traitement équitable des justiciables."
+    - "Connaître les grands principes d'organisation de la justice : dualité des ordres de juridiction (judiciaire et administratif) ; distinction première instance, appel et cassation ; rôle des cours suprêmes (Conseil d'État et Cour de cassation) ; rôle et fonctionnement des jurys populaires ; justice des mineurs et droit à la protection."
+    - "Savoir que les droits et libertés sont aussi garantis par des traités internationaux dont le respect est contrôlé par des cours supranationales (Cour européenne des droits de l'homme notamment)."
+  horsProgramme:
+    - "Les règles précises de procédure pénale ou civile, les peines détaillées : non demandées."
+    - "Les réformes en cours de la justice ou les polémiques sur son fonctionnement : la fiche reste factuelle."
+comprendre: |
+  La **justice** applique la loi et tranche les conflits. Pour qu'elle soit équitable, elle doit être **indépendante** : les juges
+  ne reçoivent d'ordres de personne, et l'État est lui-même soumis à la justice (État de droit). En France, la Constitution fait
+  du Président de la République le garant de l'indépendance de l'autorité judiciaire.
+  Il existe deux ordres de juridiction (**dualité**) : l'**ordre judiciaire** (litiges entre personnes, infractions : sa juridiction
+  suprême est la **Cour de cassation**) et l'**ordre administratif** (litiges avec l'administration : sa juridiction suprême est
+  le **Conseil d'État**). Dans chaque ordre, on distingue la **première instance** (le premier procès), l'**appel** (nouveau jugement de
+  l'affaire par une cour d'appel) et la **cassation** (la Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien
+  appliquée). Pour les crimes les plus graves, des **jurés**, citoyens tirés au sort, participent au jugement avec des magistrats professionnels.
+  La **justice des mineurs** repose sur le principe que des enfants et des adolescents ne sont pas jugés comme des adultes : on
+  recherche d'abord leur protection et leur éducation. Enfin, la **Cour européenne des droits de l'homme** (Strasbourg), rattachée
+  au Conseil de l'Europe, contrôle le respect de la Convention européenne des droits de l'homme (1950) par les États.
+methode:
+  etapes:
+    - "Identifier la nature de l'affaire : une infraction pénale, un conflit entre personnes, un litige avec l'administration."
+    - "En déduire l'ordre de juridiction : judiciaire ou administratif."
+    - "Situer l'étape : première instance, appel ou cassation (avec la juridiction suprême concernée)."
+    - "Repérer les garanties d'équité : indépendance des juges, droits de la défense, jurés, protection du mineur."
+    - "Conclure : en quoi cette organisation protège-t-elle les droits de chacun ?"
+exemples:
+  - enonce: "Un habitant conteste devant un juge un refus de permis de construire de sa commune. De quel ordre de juridiction relève-t-il ?"
+    solution: "De l'ordre administratif (litige avec l'administration) ; en dernier recours, le Conseil d'État."
+    commentaire: "Le critère : qui est en face ? une personne ou l'administration."
+  - enonce: "Une personne condamnée en première instance fait appel. Que se passe-t-il ?"
+    solution: "L'affaire est jugée à nouveau (faits et droit) par une cour d'appel. Ensuite, un pourvoi en cassation est possible : la Cour de cassation vérifie seulement que le droit a été correctement appliqué."
+    commentaire: "Appel et cassation n'ont pas le même rôle."
+  - enonce: "Un adolescent de 15 ans est mis en cause pour un vol. Est-il jugé comme un adulte ?"
+    solution: "Non : la justice des mineurs privilégie la protection et l'éducation ; les affaires sont suivies par des juges spécialisés (juge des enfants) et les mesures éducatives sont recherchées en priorité."
+    commentaire: "Illustre le droit à la protection des mineurs, demandé par le programme."
+  - enonce: "Que fait la Cour européenne des droits de l'homme ?"
+    solution: "Elle peut être saisie par une personne qui estime que ses droits garantis par la Convention européenne des droits de l'homme n'ont pas été respectés par un État, après avoir épuisé les recours dans son pays."
+    commentaire: "Une cour supranationale : au-dessus des États pour le respect de ces droits."
+contreExemples:
+  - enonce: "« La Cour de cassation juge de nouveau les faits. »"
+    pourquoiFaux: "La Cour de cassation ne rejuge pas les faits : elle vérifie que les règles de droit ont été correctement appliquées."
+  - enonce: "« Le Conseil d'État et la Cour de cassation sont deux noms pour la même juridiction. »"
+    pourquoiFaux: "Ce sont deux cours suprêmes de deux ordres différents : administratif pour le Conseil d'État, judiciaire pour la Cour de cassation."
+  - enonce: "« La Cour européenne des droits de l'homme est une institution de l'Union européenne. »"
+    pourquoiFaux: "Elle dépend du Conseil de l'Europe, pas de l'Union européenne. La Cour de justice de l'Union européenne est une autre juridiction (Luxembourg)."
+erreursFrequentes:
+  - erreur: "Penser qu'un procès se joue toujours devant des jurés."
+    cause: "Les séries télévisées montrent des jurys."
+    commentAider: "Préciser que les jurés populaires participent aux jugements des crimes (cour d'assises, notamment) ; la plupart des affaires sont jugées par des magistrats professionnels."
+  - erreur: "Confondre première instance, appel et cassation."
+    cause: "Les mots sont techniques."
+    commentAider: "Faire un schéma en trois marches : premier jugement, nouveau jugement (appel), contrôle de la loi (cassation)."
+expliquer:
+  - "Dessiner un arbre à deux branches (ordre judiciaire, ordre administratif), avec en haut la Cour de cassation et le Conseil d'État, et en bas les juridictions de première instance."
+  - "Faire jouer une audience : juge, procureur, avocat de la défense, personne jugée, greffier. Chacun a un rôle qui garantit l'équité."
+  - "Pour l'indépendance : comparer avec l'arbitre d'un match, qui ne doit dépendre d'aucune des deux équipes."
+questions:
+  - question: "Pourquoi l'indépendance de la justice est-elle une condition de l'État de droit ?"
+    reponseAttendue: "Parce que seuls des juges indépendants peuvent contrôler l'action de l'État et garantir un traitement équitable des justiciables."
+  - question: "Quels sont les deux ordres de juridiction et leur cour suprême ?"
+    reponseAttendue: "L'ordre judiciaire (Cour de cassation) et l'ordre administratif (Conseil d'État)."
+  - question: "Quelle différence entre appel et cassation ?"
+    reponseAttendue: "L'appel rejuge l'affaire ; la cassation vérifie seulement que le droit a été bien appliqué."
+  - question: "Comment est jugé un mineur ? Quel principe guide la justice des mineurs ?"
+    reponseAttendue: "Par des juges spécialisés ; on recherche d'abord la protection et l'éducation du mineur."
+  - question: "Quel est le rôle d'un jury populaire ?"
+    reponseAttendue: "Des citoyens tirés au sort participent au jugement de certains crimes avec des magistrats professionnels."
+vocabulaire:
+  - terme: "justiciable"
+    definition: "Personne qui peut être jugée par un tribunal ou qui peut s'adresser à lui."
+  - terme: "première instance, appel, cassation"
+    definition: "Les trois étapes possibles d'une affaire : premier jugement, nouveau jugement, contrôle de l'application du droit."
+  - terme: "juré"
+    definition: "Citoyen tiré au sort qui participe au jugement de certains crimes."
+  - terme: "supranational"
+    definition: "Qui est au-dessus des États, comme une cour internationale."
+pourAllerPlusLoin: |
+  Facultatif : le programme propose d'étudier un cas précis à partir d'une audience correctionnelle (tribunal correctionnel, qui juge les
+  délits). Une visite de tribunal ou le Passeport Educdroit peuvent aider. La justice des mineurs est aujourd'hui organisée par le
+  code de la justice pénale des mineurs (en vigueur depuis septembre 2021).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

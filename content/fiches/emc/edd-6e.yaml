@@ -1,0 +1,72 @@
+id: emc/edd-6e
+titre: "EDD en 6e : écodélégués, ODD et intérêt général durable"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.enseignements-transversaux.edd
+prerequis: []
+voirAussi:
+  - emc/interet-general-6e
+  - emc/representation-vote-6e
+dureeLecture: 4
+enBref: >
+  L'éducation au développement durable (EDD) en 6e explique le rôle de représentation et d'impulsion des
+  écodélégués, commence à faire référence aux objectifs de développement durable (ODD), et définit l'intérêt
+  général dans une perspective durable.
+programme:
+  attendus:
+    - "Expliquer le rôle de représentation et d'impulsion des écodélégués."
+    - "Commencer à faire référence aux objectifs de développement durable (ODD)."
+    - "Comprendre l'intérêt général dans une perspective durable."
+  horsProgramme:
+    - "La liste complète et le détail des 17 ODD : le programme en fait un fil poursuivi dans la suite de la scolarité (ODD 12, 13 et 14 en exemple en 6e)."
+comprendre: |
+  L'**EDD** apprend à agir pour un avenir durable. En 6e, le programme en retient trois points.
+  1. Le **rôle des écodélégués** : élus par leurs camarades, ils les **représentent** et **donnent l'impulsion** (ils
+     proposent des actions pour le développement durable, comme le tri ou les économies d'énergie).
+  2. Les **objectifs de développement durable (ODD)** : 17 objectifs fixés par l'ONU en 2015 pour 2030. Le programme
+     propose de s'appuyer sur les ODD 12 (consommation et production responsables), 13 (lutte contre le changement
+     climatique) et 14 (vie aquatique).
+  3. L'**intérêt général dans une perspective durable** : il prend en compte les générations futures et fait
+     passer du geste individuel à l'action publique.
+methode:
+  etapes:
+    - "Identifier un problème (déchets, énergie…) dans le collège."
+    - "Repérer l'ODD concerné."
+    - "Proposer une action et dire qui peut la décider (écodélégués, collège, collectivité)."
+    - "Évaluer l'effet pour les générations futures."
+exemples:
+  - enonce: "Les écodélégués proposent de réduire le gaspillage alimentaire à la cantine. Quel rôle remplissent-ils ?"
+    solution: "Un rôle de représentation (ils portent la parole des élèves) et d'impulsion (ils proposent une action)."
+  - enonce: "À quel ODD rattacher la réduction des déchets ?"
+    solution: "À l'ODD 12 (consommation et production responsables)."
+contreExemples:
+  - enonce: "« Les écodélégués décident seuls des règles du collège. »"
+    pourquoiFaux: "Ils représentent leurs camarades et proposent des actions ; les décisions se prennent dans les instances du collège."
+erreursFrequentes:
+  - erreur: "Penser que le développement durable ne dépend que des gestes individuels."
+    cause: "L'élève sous-estime l'action collective."
+    commentAider: "Montrer comment une décision de la commune ou du collège multiplie l'effet d'un geste."
+expliquer:
+  - "Faire dresser la liste des gestes individuels, puis des décisions collectives possibles."
+questions:
+  - question: "Quel est le rôle des écodélégués ?"
+    reponseAttendue: "Représenter leurs camarades et donner l'impulsion à des actions de développement durable."
+  - question: "Que signifie ODD ?"
+    reponseAttendue: "Objectifs de développement durable, fixés par l'ONU en 2015."
+  - question: "Pourquoi l'intérêt général doit-il tenir compte des générations futures ?"
+    reponseAttendue: "Parce que les choix d'aujourd'hui ont des effets sur ceux qui vivront après nous."
+vocabulaire:
+  - terme: "EDD"
+    definition: "Éducation au développement durable."
+  - terme: "écodélégué"
+    definition: "Élève élu pour représenter ses camarades sur les questions de développement durable."
+  - terme: "ODD"
+    definition: "Objectifs de développement durable fixés par l'ONU pour 2030."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "ODD (ONU, 2015, agenda 2030 ; ODD 12, 13, 14) conformes au programme."
+  majLe: 2026-12-02

@@ -1,0 +1,66 @@
+id: emc/responsabilite-des-elus-6e
+titre: "La responsabilité des représentants élus"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.representer-interet-general.responsabilite-representants
+prerequis: []
+voirAussi:
+  - emc/representation-vote-6e
+dureeLecture: 3
+enBref: >
+  Les représentants élus sont responsables : ils expriment la parole de ceux qui les ont élus et ils
+  suivent les règles des assemblées et des conseils dans lesquels ils siègent.
+programme:
+  attendus:
+    - "Comprendre que les représentants élus sont responsables."
+    - "Savoir qu'ils expriment la parole des électeurs."
+    - "Savoir qu'ils suivent les règles des assemblées et des conseils dans lesquels ils sont élus."
+  horsProgramme:
+    - "Les statuts juridiques précis des élus et les régimes de responsabilité pénale ou politique : ce n'est pas demandé en 6e."
+comprendre: |
+  Être élu, ce n'est pas seulement un honneur : c'est une **responsabilité**. Un représentant élu doit répondre
+  de ce qu'il fait. Il a deux grandes obligations. D'abord, **exprimer la parole des électeurs** : il parle pour
+  ceux qui l'ont choisi et non pour lui seul. Ensuite, **suivre les règles** de l'assemblée ou du conseil
+  où il siège : prendre la parole à son tour, écouter, respecter le temps et le vote.
+  Au collège, le délégué de classe prépare le conseil de classe en recueillant ce que pensent ses camarades,
+  porte leurs remarques et rend compte ensuite à la classe.
+  Pour l'adulte qui aide : demander « qu'est-ce que tes camarades t'ont demandé de dire ? »
+methode:
+  etapes:
+    - "Avant la réunion : recueillir la parole de ceux que l'on représente."
+    - "Pendant : respecter les règles (tour de parole, écoute, vote)."
+    - "Après : rendre compte à ceux que l'on représente."
+exemples:
+  - enonce: "Avant un conseil de classe, la déléguée demande à ses camarades ce qui va bien et ce qui pose problème. Pourquoi ?"
+    solution: "Elle remplit sa responsabilité : exprimer la parole de la classe et non ses seules opinions."
+  - enonce: "Dans un conseil, un élu coupe sans cesse la parole. Quelle règle n'est pas suivie ?"
+    solution: "Les règles du conseil (tour de parole, respect des autres) ; un représentant responsable les suit."
+contreExemples:
+  - enonce: "« Un élu peut dire ce qu'il veut, puisqu'il a été élu. »"
+    pourquoiFaux: "Un élu exprime la parole de ses électeurs et doit suivre les règles de l'assemblée où il siège."
+erreursFrequentes:
+  - erreur: "Croire qu'être délégué, c'est juste avoir un titre."
+    cause: "Le rôle est perçu comme un statut et non comme une mission."
+    commentAider: "Lister avec l'élève trois actions concrètes d'un délégué avant, pendant et après un conseil."
+expliquer:
+  - "Comparer le délégué à un porte-parole : il est le messager de ses camarades."
+  - "Relire le règlement d'un conseil (conseil de classe) pour repérer les règles que suit un élu."
+questions:
+  - question: "Pourquoi dit-on que les représentants élus sont responsables ?"
+    reponseAttendue: "Parce qu'ils expriment la parole des électeurs et doivent suivre les règles des assemblées où ils sont élus."
+  - question: "Cite deux choses que doit faire un délégué de classe."
+    reponseAttendue: "Recueillir et porter la parole de ses camarades ; respecter les règles du conseil ; rendre compte."
+  - question: "Pourquoi les assemblées ont-elles des règles ?"
+    reponseAttendue: "Pour que chacun puisse s'exprimer et que les décisions se prennent dans le calme et le respect."
+vocabulaire:
+  - terme: "responsabilité"
+    definition: "Fait de devoir répondre de ses actes et de ses engagements."
+  - terme: "électeur"
+    definition: "Personne qui participe à un vote."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-12-02

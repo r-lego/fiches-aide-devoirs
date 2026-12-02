@@ -1,0 +1,88 @@
+id: histoire-geo/tourisme-espaces-4e
+titre: "Le tourisme et ses espaces"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t2-tourisme-espaces
+prerequis: []
+voirAussi:
+  - histoire-geo/migrants-monde-4e
+dureeLecture: 5
+enBref: >
+  Le tourisme international est le mouvement de population le plus massif que le monde ait connu. Il crée des lieux touristiques variés
+  (littoraux, montagnes, villes, parcs) et a des effets économiques, sociaux, territoriaux et environnementaux importants.
+programme:
+  attendus:
+    - "Comprendre que le tourisme international est désormais le mouvement de population le plus massif que le monde ait jamais connu."
+    - "Connaître ses effets économiques, sociaux, territoriaux et environnementaux."
+    - "Mener une étude de cas locale ou régionale, au choix du professeur, mise en perspective à l'échelle mondiale."
+  horsProgramme:
+    - "Statistiques détaillées par pays, qui varient chaque année."
+    - "Choix de l'étude de cas : il revient à l'enseignant."
+comprendre: |
+  Question : où vont les touristes, et quelles sont les conséquences de leur venue ?
+  Un **touriste** est une personne qui se déplace hors de son lieu de vie habituel pour ses loisirs, au moins une nuit. Le **tourisme international**, c'est-à-dire entre pays différents,
+  a fortement augmenté depuis la seconde moitié du XXe siècle : avant la crise sanitaire de 2020, on comptait environ 1,5 milliard d'arrivées internationales par an. La France fait partie des
+  premières destinations mondiales. Les touristes se rendent dans des **espaces** variés : littoraux (Méditerranée, Caraïbes), montagnes (ski, randonnée), grandes villes (patrimoine, culture),
+  campagnes, parcs de loisirs (par exemple Disneyland Paris, ouvert en 1992), et sites naturels ou historiques.
+  Le tourisme a des effets : **économiques** (emplois, revenus, mais dépendance à une activité saisonnière), **sociaux** (rencontres, mais parfois tensions avec les habitants),
+  **territoriaux** (aménagements, hôtels, routes, transformation du paysage), **environnementaux** (pollution, consommation d'eau, dégradation des milieux, mais aussi protection de sites
+  grâce aux revenus touristiques). Certains lieux subissent un excès de visiteurs (surtourisme, par exemple à Venise).
+  Pour l'adulte : le cours demande une étude de cas locale ou régionale choisie par l'enseignant ; les exemples ci-dessus ne sont que des pistes.
+methode:
+  etapes:
+    - "Identifier le type d'espace touristique (littoral, montagne, ville, parc) et sa localisation."
+    - "Repérer les aménagements et les activités (hôtels, transports, loisirs) sur une photographie ou une carte."
+    - "Lister les effets : économiques, sociaux, territoriaux, environnementaux."
+    - "Distinguer avantages et inconvénients, pour les habitants et pour le milieu."
+    - "Rédiger : je présente le lieu, ses activités et ses effets, avec un exemple précis."
+exemples:
+  - enonce: "Quels types d'espaces attirent les touristes ?"
+    solution: "Les littoraux, les montagnes, les villes riches en patrimoine, les parcs de loisirs et les sites naturels ou historiques."
+    commentaire: "Un même lieu peut combiner plusieurs formes de tourisme."
+  - enonce: "Cite un effet économique et un effet environnemental du tourisme."
+    solution: "Économique : des emplois et des revenus pour la région (mais saisonniers). Environnemental : pollution, pression sur l'eau et dégradation des paysages."
+    commentaire: "Chaque effet a aussi un côté positif ou négatif selon les cas."
+  - enonce: "Qu'est-ce que le surtourisme ?"
+    solution: "Un nombre de visiteurs trop élevé pour un lieu, qui gêne les habitants, use le patrimoine et sature les services. Venise en est un exemple souvent cité."
+    commentaire: "Certaines villes limitent l'accès ou organisent les flux de visiteurs."
+contreExemples:
+  - enonce: "« Le tourisme n'a que des effets positifs pour les habitants. »"
+    pourquoiFaux: "Il apporte emplois et revenus, mais peut aussi faire monter les prix, saturer les lieux et dégrader l'environnement."
+  - enonce: "« Le tourisme international ne concerne que les pays riches. »"
+    pourquoiFaux: "De nombreuses destinations sont dans des pays en développement (par exemple des littoraux tropicaux), et des touristes viennent aussi de pays émergents."
+erreursFrequentes:
+  - erreur: "Confondre touriste, voyageur et migrant."
+    cause: "Tous se déplacent, ce qui entretient la confusion."
+    commentAider: "Le touriste voyage pour ses loisirs et revient chez lui ; le migrant s'installe ailleurs pour une durée longue. Demander : « Où dort-il ? Pour combien de temps ? Pourquoi ? »"
+expliquer:
+  - "Partir des dernières vacances : où est-on allé, qu'a-t-on fait, quels aménagements a-t-on vus (hôtels, plages, parkings) ?"
+  - "Comparer deux photos d'un même littoral, avant et après les aménagements."
+  - "Faire lister avantages et inconvénients du point de vue d'un habitant, d'un hôtelier, d'un touriste."
+questions:
+  - question: "Pourquoi dit-on que le tourisme international est un mouvement de population massif ?"
+    reponseAttendue: "Parce qu'il concerne environ 1,5 milliard d'arrivées internationales par an avant 2020 : c'est le plus grand mouvement de population du monde."
+  - question: "Cite trois types d'espaces touristiques."
+    reponseAttendue: "Par exemple : littoral, montagne, grande ville, parc de loisirs."
+  - question: "Quels sont les effets du tourisme sur un territoire ?"
+    reponseAttendue: "Économiques (emplois, revenus), sociaux, territoriaux (aménagements) et environnementaux (pollution, pression sur les milieux)."
+  - question: "Pourquoi le tourisme peut-il poser problème dans un lieu très visité ?"
+    reponseAttendue: "Trop de visiteurs usent le patrimoine, saturent les services et gênent la vie des habitants (surtourisme)."
+vocabulaire:
+  - terme: "tourisme"
+    definition: "Déplacement hors du lieu de vie habituel pour les loisirs, avec au moins une nuit sur place."
+  - terme: "tourisme international"
+    definition: "Tourisme qui implique de passer d'un pays à un autre."
+  - terme: "espace touristique"
+    definition: "Lieu aménagé ou fréquenté pour accueillir des touristes."
+  - terme: "surtourisme"
+    definition: "Excès de visiteurs dans un lieu, qui dépasse ses capacités d'accueil."
+pourAllerPlusLoin: |
+  Facultatif : en 2020, la crise sanitaire a provoqué une chute très forte du tourisme international, ce qui a montré la dépendance de certaines régions à cette activité.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

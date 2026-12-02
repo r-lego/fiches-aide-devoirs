@@ -1,0 +1,92 @@
+id: emc/guerre-informationnelle-cyberdefense-4e
+titre: "Guerre informationnelle et cyberdéfense : ingérences et protection"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.transversaux.emi-guerre-informationnelle-cyberdefense
+prerequis:
+  - emc/surete-defense-nationale-4e
+  - emc/emi-6e
+voirAussi:
+  - emc/information-desinformation-complotisme-3e
+dureeLecture: 5
+enBref: >
+  La guerre informationnelle consiste à utiliser l'information (fausses nouvelles, manipulations, faux comptes) pour influencer
+  ou affaiblir un pays ou sa population. La cyberdéfense protège les systèmes informatiques. En France, un service comme VIGINUM
+  repère les tentatives d'ingérence étrangère en ligne.
+programme:
+  attendus:
+    - "Comprendre les mécanismes et les enjeux de la guerre informationnelle à partir de l'étude de tentatives d'ingérences étrangères repérées par VIGINUM."
+    - "Savoir que la défense doit affronter de nouveaux enjeux comme la guerre informationnelle et la cyberdéfense."
+  horsProgramme:
+    - "Les détails techniques des attaques informatiques : non demandés."
+    - "Désigner des responsables dans l'actualité internationale : la fiche reste factuelle et ne prend pas parti."
+comprendre: |
+  La **guerre informationnelle** est l'usage de l'information comme arme : diffuser de fausses nouvelles, manipuler des images,
+  créer de faux comptes et de faux sites qui imitent des médias, amplifier des rumeurs, afin d'influencer l'opinion, semer le
+  doute et diviser une société. Quand cela vient d'un acteur étranger, on parle d'**ingérence étrangère**.
+  La **cyberdéfense** désigne la protection des systèmes informatiques (réseaux, hôpitaux, administrations, entreprises) contre
+  les attaques. En France, l'ANSSI (Agence nationale de la sécurité des systèmes d'information) y contribue.
+  **VIGINUM** est le service de l'État, créé en 2021 et rattaché au Secrétariat général de la défense et de la sécurité nationale,
+  chargé de détecter et d'analyser les opérations numériques étrangères de manipulation de l'information visant le débat public.
+  Ces opérations utilisent des techniques simples (faux comptes, répétition d'un même message) et visent à tromper.
+  Pour l'adulte qui aide : apprendre à se demander qui parle, pourquoi, et si l'information est confirmée par d'autres sources.
+methode:
+  etapes:
+    - "Observer le contenu : qui l'a publié, quand, avec quelle source ?"
+    - "Repérer les signes de manipulation : compte récent ou anonyme, même message répété par de nombreux comptes, contenu qui cherche à provoquer la colère ou la peur."
+    - "Recouper avec d'autres sources fiables (médias reconnus, sites officiels, vérificateurs de faits)."
+    - "Chercher l'objectif possible : influencer l'opinion, diviser, discréditer."
+    - "Décider : ne pas partager si l'information n'est pas vérifiée."
+exemples:
+  - enonce: "Un faux site reprend la présentation d'un grand journal pour publier une fausse information. Quelle technique de guerre informationnelle est utilisée ?"
+    solution: "L'usurpation de l'identité d'un média pour donner de la crédibilité à une fausse information : une manipulation de l'information."
+    commentaire: "Un exemple concret des mécanismes que VIGINUM repère."
+  - enonce: "Des centaines de comptes récents publient presque le même message. Que peut-on soupçonner ?"
+    solution: "Une opération coordonnée pour donner l'impression qu'une opinion est très répandue ; on vérifie l'ancienneté des comptes et si d'autres sources confirment."
+    commentaire: "Apprend à voir que la répétition ne prouve pas la vérité."
+  - enonce: "Que protège la cyberdéfense ?"
+    solution: "Les systèmes informatiques : réseaux, administrations, hôpitaux, entreprises. Elle vise à empêcher des attaques qui paralyseraient ou espionneraient ces systèmes."
+    commentaire: "À distinguer de la guerre informationnelle, qui vise l'opinion."
+contreExemples:
+  - enonce: "« La guerre informationnelle, c'est seulement des attaques de pirates informatiques. »"
+    pourquoiFaux: "Elle vise l'opinion et le débat public par la manipulation de l'information. Les attaques informatiques relèvent de la cyberdéfense, avec laquelle elle peut se combiner."
+  - enonce: "« Si beaucoup de gens partagent une information, elle est forcément vraie. »"
+    pourquoiFaux: "Le nombre de partages ne prouve rien : des opérations coordonnées peuvent créer l'impression d'un grand nombre de personnes."
+erreursFrequentes:
+  - erreur: "Partager un contenu sans vérifier parce qu'il paraît choquant ou utile."
+    cause: "L'émotion pousse à réagir vite."
+    commentAider: "Instituer la règle des trois questions : qui l'a écrit ? quelle preuve ? l'a-t-on vu ailleurs ? Attendre avant de partager."
+  - erreur: "Penser que toute désinformation vient de l'étranger."
+    cause: "Confusion entre désinformation en général et ingérence étrangère."
+    commentAider: "Préciser que la désinformation peut venir de nombreux acteurs ; l'ingérence est le cas où un acteur étranger cherche à influencer."
+expliquer:
+  - "Faire un exercice de recherche à deux : prendre une rumeur ou un faux compte connu, chercher d'où il vient et qui l'a démenti."
+  - "Comparer avec une rumeur de cour de récréation : plus elle est répétée, plus elle semble vraie ; la guerre informationnelle utilise le même mécanisme, avec des moyens numériques."
+  - "Rappeler la règle du programme d'EMI : vérifier, recouper, ne pas partager sans preuve."
+questions:
+  - question: "Qu'est-ce que la guerre informationnelle ?"
+    reponseAttendue: "L'usage de l'information (fausses nouvelles, manipulations, faux comptes) pour influencer ou affaiblir une société ou un pays."
+  - question: "Quelle différence entre guerre informationnelle et cyberdéfense ?"
+    reponseAttendue: "La guerre informationnelle cible l'opinion par l'information ; la cyberdéfense protège les systèmes informatiques contre les attaques."
+  - question: "Que fait VIGINUM ?"
+    reponseAttendue: "Ce service de l'État détecte et analyse les opérations numériques étrangères de manipulation de l'information visant le débat public."
+  - question: "Quels réflexes avoir avant de partager une information ?"
+    reponseAttendue: "Vérifier la source, recouper avec d'autres sources fiables, se méfier d'un contenu qui provoque une forte émotion."
+vocabulaire:
+  - terme: "guerre informationnelle"
+    definition: "Usage de l'information comme arme pour influencer ou affaiblir un adversaire ou une société."
+  - terme: "ingérence"
+    definition: "Intervention d'un acteur extérieur dans les affaires d'un autre pays, ici par l'information."
+  - terme: "cyberdéfense"
+    definition: "Protection des systèmes informatiques contre les attaques."
+  - terme: "VIGINUM"
+    definition: "Service de l'État chargé de détecter les opérations numériques étrangères de manipulation de l'information."
+pourAllerPlusLoin: |
+  Facultatif : on peut consulter des publications publiques de VIGINUM sur les tentatives d'ingérence qu'il a identifiées, et
+  discuter avec l'élève des méthodes utilisées plutôt que des acteurs. On retrouvera ces sujets en 3e avec la désinformation
+  et l'intelligence artificielle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

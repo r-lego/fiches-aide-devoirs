@@ -1,0 +1,106 @@
+id: emc/libertes-individuelles-collectives-4e
+titre: "Libertés individuelles et collectives : expression, presse, réunion, association"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.etat-de-droit-libertes.libertes-droits-fondamentaux
+  - emc-c4-2024.emc.4e.transversaux.emi-liberte-expression-en-ligne
+  - emc-c4-2024.emc.4e.transversaux.emi-liberte-presse
+prerequis:
+  - emc/liberte-de-conscience-6e
+voirAussi:
+  - emc/ordre-public-4e
+  - emc/etat-de-droit-hierarchie-normes-4e
+dureeLecture: 7
+enBref: >
+  Les libertés individuelles (circuler, se marier, penser, croire, s'exprimer, y compris en ligne) et les libertés collectives
+  (se réunir, s'associer, manifester, syndicat, presse) sont des libertés fondamentales associées à la dignité humaine. Elles
+  s'appuient sur des textes (Déclaration de 1789, Déclaration universelle de 1948, Convention des droits de l'enfant de 1989).
+programme:
+  attendus:
+    - "Distinguer les libertés individuelles (liberté de circulation, de mariage, d'opinion, de conscience, d'expression, y compris en ligne) et les libertés collectives (droit de réunion, d'association, de manifestation, droit syndical, liberté de la presse)."
+    - "Savoir que ce sont des libertés fondamentales et des droits inconditionnels associés à l'idée de dignité humaine."
+    - "À partir de la Déclaration des droits de l'homme et du citoyen, de la Déclaration universelle des droits de l'homme et de la Convention internationale des droits de l'enfant, comprendre que ces textes garantissent des droits et libertés au quotidien : intérêt supérieur de l'enfant (art. 3 CIDE), liberté d'expression (art. 13), liberté d'association et de réunion (art. 15), liberté d'information (art. 17)."
+    - "Étudier à partir d'un exemple la liberté d'expression et la liberté de la presse (définition, fondement en droit, enjeux, menaces, limites), et travailler sur la liberté d'expression en ligne, ses atouts, ses abus et ses limites."
+  horsProgramme:
+    - "Connaître le détail de la loi du 29 juillet 1881 sur la presse : on retient le principe de liberté et ses limites."
+    - "Prendre parti sur des affaires ou des polémiques d'actualité : on analyse un exemple avec des critères juridiques, sans opinion personnelle."
+comprendre: |
+  Les **libertés individuelles** permettent à chacun d'être maître de ses mouvements et de ses choix (circuler, se marier) et de ses
+  opinions et croyances (liberté d'opinion, de conscience), ainsi que de les exprimer (**liberté d'expression**), y compris en ligne.
+  Les **libertés collectives** permettent de s'associer et de s'engager dans la société : droit de réunion, d'association, de
+  manifestation, droit syndical, **liberté de la presse**. Ce sont des libertés fondamentales, des droits inconditionnels liés à
+  la dignité humaine.
+  Ces libertés sont garanties par des textes : la **Déclaration des droits de l'homme et du citoyen de 1789** (par exemple l'article 11 :
+  la libre communication des pensées et des opinions est un des droits les plus précieux, chacun peut parler, écrire, imprimer
+  librement, sauf à répondre des abus de cette liberté dans les cas déterminés par la loi), la **Déclaration universelle des droits
+  de l'homme de 1948** et la **Convention internationale des droits de l'enfant de 1989**.
+  Liberté ne veut pas dire absence de règles : l'injure, la diffamation, la provocation à la haine ou à la discrimination sont des
+  abus punis par la loi, en ligne comme hors ligne. Une presse libre est une condition du débat démocratique, mais peut être
+  menacée (pressions, censure, violences contre des journalistes).
+methode:
+  etapes:
+    - "Identifier la liberté en jeu : individuelle ou collective ? expression, presse, réunion, association, manifestation ?"
+    - "Retrouver son fondement dans un texte (article de la Déclaration de 1789, de la Déclaration universelle, de la Convention de 1989)."
+    - "Repérer ses atouts (débat, information, engagement) et ses menaces (censure, pressions, désinformation, haine)."
+    - "Chercher ses limites fixées par la loi (injure, diffamation, provocation à la haine…) et se demander si l'exemple étudié les dépasse."
+    - "Conclure par une phrase nuancée : ce qui est permis, ce qui est interdit, pourquoi."
+exemples:
+  - enonce: "Un élève publie en ligne un message pour critiquer une décision du collège, sans insulter personne. Est-ce permis ?"
+    solution: "Oui : c'est de la liberté d'expression, dans les limites de la loi (pas d'injure, de diffamation ni de harcèlement). Critiquer des décisions est permis."
+    commentaire: "Dans la liberté d'expression, la forme compte autant que le contenu : une critique n'est pas une injure."
+  - enonce: "Un journal publie une enquête qui met en cause un élu. De quelle liberté s'agit-il ? Quelles sont ses limites ?"
+    solution: "De la liberté de la presse, liberté collective. Elle permet d'informer ; elle a pour limites la diffamation (fait précis qui porte atteinte à l'honneur sans preuve), l'injure, la provocation à la haine."
+    commentaire: "Le programme demande d'étudier à partir d'un exemple la définition, le fondement, les enjeux, les menaces et les limites."
+  - enonce: "Des habitants se réunissent en association pour défendre un parc. De quelle liberté s'agit-il ?"
+    solution: "Du droit d'association, liberté collective (garanti aussi par l'article 15 de la Convention des droits de l'enfant, pour les enfants)."
+    commentaire: "Relier une situation du quotidien à un texte précis."
+  - enonce: "Quelle liberté de l'enfant garantit l'article 13 de la Convention internationale des droits de l'enfant ?"
+    solution: "La liberté d'expression ; les articles 15 et 17 garantissent la liberté d'association et de réunion, et la liberté d'information."
+    commentaire: "À mettre en lien avec l'intérêt supérieur de l'enfant (art. 3)."
+contreExemples:
+  - enonce: "« La liberté d'expression permet de dire absolument tout ce qu'on veut. »"
+    pourquoiFaux: "Elle est encadrée par la loi : injure, diffamation, provocation à la haine ou à la discrimination sont punies, y compris en ligne."
+  - enonce: "« Sur Internet, il n'y a pas de règles : ce qu'on écrit n'engage à rien. »"
+    pourquoiFaux: "Les mêmes limites s'appliquent en ligne et hors ligne ; ce qui est publié peut être diffusé largement et sanctionné."
+  - enonce: "« Les libertés collectives, c'est seulement manifester. »"
+    pourquoiFaux: "Elles regroupent plusieurs libertés : réunion, association, manifestation, droit syndical, liberté de la presse."
+erreursFrequentes:
+  - erreur: "Confondre liberté d'expression et droit d'avoir raison ou d'être approuvé."
+    cause: "L'élève croit que s'exprimer librement protège contre toute critique."
+    commentAider: "Faire écrire : « J'ai le droit de dire … / les autres ont le droit de me répondre ». La liberté est la même pour tous."
+  - erreur: "Mélanger liberté individuelle et liberté collective."
+    cause: "Les deux notions semblent proches, car on s'exprime parfois à plusieurs."
+    commentAider: "Demander : « Est-ce que je peux l'exercer seul ? » (liberté individuelle) ou « faut-il se regrouper ? » (liberté collective : réunion, association, syndicat)."
+expliquer:
+  - "Partir de la cour du collège : quelles règles permettent à chacun de s'exprimer sans empêcher les autres ? Cela fait comprendre qu'une liberté existe avec des règles."
+  - "Classer des situations (écrire un blog, rejoindre un club, se syndiquer, lire un journal) en libertés individuelles et collectives, puis retrouver l'article qui les garantit."
+  - "Étudier un exemple de journal scolaire ou local : qui décide ce qui est publié ? À quelles conditions peut-on critiquer ?"
+questions:
+  - question: "Donne deux exemples de libertés individuelles et deux de libertés collectives."
+    reponseAttendue: "Individuelles : circulation, mariage, opinion, conscience, expression. Collectives : réunion, association, manifestation, droit syndical, presse."
+  - question: "Quel texte de 1789 garantit la libre communication des pensées et des opinions ?"
+    reponseAttendue: "La Déclaration des droits de l'homme et du citoyen (article 11)."
+  - question: "Quelles libertés de l'enfant garantissent les articles 13, 15 et 17 de la Convention internationale des droits de l'enfant ?"
+    reponseAttendue: "Liberté d'expression (13), liberté d'association et de réunion (15), liberté d'information (17)."
+  - question: "Cite deux limites de la liberté d'expression."
+    reponseAttendue: "Par exemple : l'injure, la diffamation, la provocation à la haine ou à la discrimination, le harcèlement."
+  - question: "Pourquoi la liberté de la presse est-elle importante pour la démocratie ?"
+    reponseAttendue: "Parce qu'elle permet d'informer les citoyens et de contrôler le pouvoir ; elle peut être menacée par des pressions ou la censure."
+vocabulaire:
+  - terme: "liberté d'expression"
+    definition: "Droit de communiquer ses pensées et ses opinions, dans le respect de la loi."
+  - terme: "diffamation"
+    definition: "Fait d'accuser quelqu'un d'un fait précis qui porte atteinte à son honneur ou à sa considération."
+  - terme: "injure"
+    definition: "Expression outrageante ou méprisante qui ne s'appuie sur aucun fait précis."
+  - terme: "liberté de la presse"
+    definition: "Liberté de publier des informations et des opinions sans censure préalable, dans le cadre de la loi."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque des exemples comme la Semaine de la presse et des médias dans l'école et le concours
+  « Découvrons notre Constitution ». On peut aussi lire les premiers articles de la Déclaration universelle des droits de
+  l'homme (1948), qui affirment que tous les êtres humains naissent libres et égaux en dignité et en droits.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

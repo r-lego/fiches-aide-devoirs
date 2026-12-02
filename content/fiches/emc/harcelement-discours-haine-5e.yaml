@@ -1,0 +1,98 @@
+id: emc/harcelement-discours-haine-5e
+titre: "Harcèlement et discours de haine en ligne : ce que dit la loi"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.egalite-discriminations.harcelement
+  - emc-c4-2024.emc.5e.transversaux.emi-discours-haine-en-ligne
+prerequis:
+  - emc/racisme-stereotypes-prejuges-5e
+  - emc/emi-6e
+voirAussi:
+  - emc/discrimination-inclusion-5e
+dureeLecture: 6
+enBref: >
+  Le harcèlement, y compris en ligne, repose souvent sur les mêmes mécanismes que les discriminations : stéréotypes et
+  préjugés. Depuis 2022, le harcèlement scolaire est un délit. Les discours de haine en ligne sont aussi encadrés par la loi,
+  qui s'adapte pour mieux lutter contre eux.
+programme:
+  attendus:
+    - "Savoir que les agissements discriminatoires sont à la racine du harcèlement, y compris du harcèlement en ligne, et que depuis 2022 le harcèlement scolaire est reconnu comme un délit."
+    - "Comprendre, en abordant des discours haineux en ligne (oraux ou écrits), les mécanismes d'exclusion et de harcèlement qui s'appuient sur des stéréotypes et des préjugés posés sur une identité."
+    - "Savoir que le droit s'adapte pour lutter contre les discours de haine : loi du 24 juin 2020 (Observatoire de la haine en ligne, rattaché à l'Arcom) et règlement européen sur les services numériques (Digital Services Act)."
+  horsProgramme:
+    - "Connaître les peines exactes ou les articles du Code pénal : on retient que le harcèlement et la haine en ligne sont punis."
+    - "Régler une situation de harcèlement soi-même : la fiche indique à qui en parler, la prise en charge appartient aux adultes et aux professionnels."
+comprendre: |
+  Le **harcèlement** est un ensemble de comportements hostiles répétés (moqueries, insultes, mise à l'écart, humiliations,
+  menaces) qui visent une personne. Il s'appuie souvent sur des stéréotypes et des préjugés posés sur une identité (origine,
+  apparence, orientation, handicap…), comme les agissements discriminatoires. Quand il se passe par messages, réseaux sociaux
+  ou jeux en ligne, on parle de **cyberharcèlement** : il peut continuer à toute heure et être vu de beaucoup de monde.
+  Depuis 2022, le **harcèlement scolaire est un délit** : la loi du 2 mars 2022 a créé cette infraction.
+  Les **discours de haine** sont des propos, écrits ou oraux, qui attaquent des personnes à cause de leur appartenance à un groupe.
+  En ligne, ils sont visibles et peuvent se diffuser vite. Le droit s'adapte : la loi du 24 juin 2020 a créé l'Observatoire de
+  la haine en ligne, rattaché à l'Arcom (le régulateur de la communication audiovisuelle et numérique), et le règlement européen
+  sur les services numériques (Digital Services Act) impose des obligations aux grandes plateformes.
+  Pour l'adulte qui aide : si l'enfant parle d'une situation, l'écouter, ne pas minimiser, conserver les preuves (captures
+  d'écran) et prévenir l'établissement ; en cas de difficulté, le 3020 (harcèlement scolaire) et le 3018 (violences numériques) existent.
+methode:
+  etapes:
+    - "Décrire les faits : qui a dit ou fait quoi, où (en classe, en ligne), et depuis quand (répétition ?)."
+    - "Repérer sur quoi s'appuie l'attaque : une identité, une apparence, un stéréotype, un préjugé."
+    - "Évaluer les effets sur la personne visée et sur ceux qui regardent."
+    - "Rappeler le cadre : le harcèlement scolaire est un délit ; les discours de haine en ligne sont punis."
+    - "Agir : ne pas répondre à la haine par la haine, conserver des preuves, signaler à un adulte et à la plateforme."
+exemples:
+  - enonce: "Un élève reçoit chaque soir des messages moqueurs sur son apparence dans un groupe de messagerie de la classe. De quoi s'agit-il ?"
+    solution: "De cyberharcèlement : les comportements sont répétés, hostiles, et visent une personne. Depuis 2022, le harcèlement scolaire est un délit."
+    commentaire: "Ce qui caractérise le harcèlement, c'est la répétition et l'intention de nuire à une personne, pas la gravité d'un seul message."
+  - enonce: "Sous une vidéo, des commentaires moquent un groupe en raison de son origine. Quels mécanismes retrouve-t-on ?"
+    solution: "Des stéréotypes et des préjugés posés sur une identité : on réduit des personnes à leur appartenance à un groupe que l'on stigmatise. C'est un discours de haine, encadré par la loi."
+    commentaire: "Le programme demande de faire émerger ces mécanismes à partir de discours haineux en ligne."
+  - enonce: "Un message haineux est publié en ligne. Que peut-on faire ?"
+    solution: "Ne pas l'amplifier en le partageant ; conserver une capture ; le signaler à la plateforme, qui a des obligations en Europe (règlement sur les services numériques) ; prévenir un adulte ; en cas de gravité, un signalement officiel est possible."
+    commentaire: "Une démarche concrète en plusieurs étapes plutôt qu'une réponse d'impulsion."
+contreExemples:
+  - enonce: "« Ce qu'on écrit en ligne n'est pas puni par la loi, ce n'est pas la vraie vie. »"
+    pourquoiFaux: "Le harcèlement en ligne est reconnu par la loi, et les discours de haine en ligne sont encadrés. Les écrits restent, se diffusent et sont des preuves."
+  - enonce: "« Le harcèlement scolaire est seulement du chahut entre élèves. »"
+    pourquoiFaux: "Depuis 2022, le harcèlement scolaire est reconnu comme un délit. Il se distingue d'un conflit isolé par la répétition et par la souffrance de la personne visée."
+erreursFrequentes:
+  - erreur: "Penser que regarder sans rien dire, ce n'est pas participer."
+    cause: "L'élève se sent spectateur et pense n'avoir aucun rôle."
+    commentAider: "Montrer les gestes simples du témoin : ne pas rire, ne pas partager, apporter du soutien à la personne visée, prévenir un adulte."
+  - erreur: "Confondre conflit ponctuel, moquerie isolée et harcèlement."
+    cause: "Les mots se ressemblent ; la répétition et le déséquilibre ne sont pas toujours perçus."
+    commentAider: "Demander : « Est-ce arrivé une fois ou régulièrement ? La personne peut-elle se défendre ? » La répétition est un critère clé."
+expliquer:
+  - "Comparer avec un cri dans la cour : un cri est entendu sur le moment ; en ligne, un message reste, peut être copié, partagé, vu par beaucoup. C'est pour cela que le cyberharcèlement fait des dégâts."
+  - "Faire jouer des rôles à l'oral (la personne visée, l'auteur, le témoin) pour comprendre ce que chacun peut ressentir et faire. Terminer en cherchant la bonne réaction du témoin."
+  - "Faire relier chaque cas à la même racine : un stéréotype ou un préjugé posé sur une identité, qui sert d'excuse à l'attaque."
+questions:
+  - question: "Depuis quand le harcèlement scolaire est-il un délit ?"
+    reponseAttendue: "Depuis 2022 (loi du 2 mars 2022)."
+  - question: "Qu'est-ce qui permet de distinguer un harcèlement d'une dispute ponctuelle ?"
+    reponseAttendue: "La répétition des comportements hostiles et le fait qu'ils visent une personne qui souffre et qui ne peut pas se défendre facilement."
+  - question: "Sur quoi s'appuient souvent les discours de haine en ligne ?"
+    reponseAttendue: "Sur des stéréotypes et des préjugés posés sur une identité : on réduit une personne à son appartenance à un groupe que l'on stigmatise."
+  - question: "Cite deux façons dont le droit s'adapte pour lutter contre les discours de haine en ligne."
+    reponseAttendue: "La loi du 24 juin 2020 (création de l'Observatoire de la haine en ligne, rattaché à l'Arcom) et le règlement européen sur les services numériques (Digital Services Act)."
+  - question: "Que faire si l'on est témoin ou victime de cyberharcèlement ?"
+    reponseAttendue: "Ne pas répondre par la haine, garder des preuves, signaler à un adulte de confiance, à l'établissement et à la plateforme ; des numéros d'aide existent (3020, 3018)."
+vocabulaire:
+  - terme: "harcèlement"
+    definition: "Comportements hostiles répétés visant une personne ; à l'école, c'est un délit depuis 2022."
+  - terme: "cyberharcèlement"
+    definition: "Harcèlement qui se passe par le numérique : messages, réseaux sociaux, jeux en ligne."
+  - terme: "discours de haine"
+    definition: "Propos, écrits ou oraux, qui attaquent des personnes à cause de leur appartenance à un groupe."
+  - terme: "Arcom"
+    definition: "Autorité de régulation de la communication audiovisuelle et numérique."
+pourAllerPlusLoin: |
+  Facultatif : le programme cite des dispositifs scolaires de lutte contre le harcèlement (dispositif pHARe, concours
+  « Non au harcèlement ») et des projets d'éducation aux médias et à l'information. On peut se renseigner sur ceux de
+  l'établissement.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

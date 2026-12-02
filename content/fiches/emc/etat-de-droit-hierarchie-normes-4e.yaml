@@ -1,0 +1,95 @@
+id: emc/etat-de-droit-hierarchie-normes-4e
+titre: "L'État de droit et la hiérarchie des normes"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.etat-de-droit-libertes.etat-de-droit-hierarchie-normes
+prerequis:
+  - emc/libertes-individuelles-collectives-4e
+voirAussi:
+  - emc/justice-institutions-judiciaires-4e
+  - emc/constitution-ve-republique-3e
+dureeLecture: 6
+enBref: >
+  Dans un État de droit, l'État lui-même est soumis au droit : son action ne peut pas violer les droits du citoyen. Les
+  libertés sont garanties par le droit, notamment par le bloc de constitutionnalité reconnu par le Conseil constitutionnel,
+  au sommet d'une hiérarchie des normes (Constitution, traités, lois, règlements).
+programme:
+  attendus:
+    - "Comprendre que les libertés sont garanties par le droit : elles figurent dans le bloc de constitutionnalité reconnu par le Conseil constitutionnel."
+    - "Comprendre que l'action de l'État est elle-même soumise à la justice : elle ne peut pas violer les droits du citoyen (État de droit)."
+    - "À partir de décisions du Conseil constitutionnel ou du Défenseur des droits, étudier les lieux de privation de liberté, leur diversité et les contrôles auxquels ils sont assujettis."
+  horsProgramme:
+    - "Le détail du contrôle de constitutionnalité (QPC) : traité en 3e."
+    - "Les débats politiques sur l'équilibre entre sécurité et libertés : la fiche reste factuelle."
+comprendre: |
+  Un **État de droit** est un État dans lequel les gouvernants eux-mêmes sont soumis au droit : le pouvoir ne peut pas faire ce
+  qu'il veut, son action ne peut pas violer les droits des citoyens, et chacun peut s'adresser à un juge indépendant.
+  Pour cela, les règles sont rangées dans une **hiérarchie des normes** : au sommet, la **Constitution** et les textes auxquels elle
+  renvoie, qu'on appelle le **bloc de constitutionnalité** (la Constitution de 1958, la Déclaration des droits de l'homme et du
+  citoyen de 1789, le préambule de la Constitution de 1946 et la Charte de l'environnement) ; en dessous, les traités internationaux
+  régulièrement ratifiés, puis les lois votées par le Parlement, puis les règlements (décrets, arrêtés). Une règle inférieure ne
+  peut pas contredire une règle supérieure.
+  Le **Conseil constitutionnel** vérifie qu'une loi respecte la Constitution et les droits qu'elle garantit ; il a reconnu la valeur
+  constitutionnelle de la Déclaration de 1789 et du préambule de 1946 par une décision du 16 juillet 1971. Le **Défenseur des droits**,
+  autorité indépendante, veille au respect des droits et des libertés.
+  Exemple du programme : les **lieux de privation de liberté** (prison, centre de rétention, hôpital psychiatrique, locaux de garde à vue)
+  sont soumis à des contrôles, parce que priver quelqu'un de sa liberté ne doit se faire que dans le cadre de la loi, dans le respect de sa dignité.
+methode:
+  etapes:
+    - "Identifier la règle en cause (une loi, un décret, une décision administrative)."
+    - "La situer dans la hiérarchie : Constitution et bloc de constitutionnalité, traités, loi, règlement."
+    - "Vérifier si elle respecte la règle supérieure (droits et libertés garantis)."
+    - "Repérer qui contrôle (Conseil constitutionnel, juges, Défenseur des droits) et ce qu'il peut décider."
+    - "Conclure : l'action de l'État est-elle conforme au droit ?"
+exemples:
+  - enonce: "Range par ordre, du plus élevé au moins élevé : un arrêté du maire, la Constitution, une loi."
+    solution: "La Constitution, la loi, l'arrêté du maire."
+    commentaire: "Les traités internationaux ratifiés se placent entre la Constitution et la loi."
+  - enonce: "Un décret prévoit une règle contraire à une loi. Que peut-il arriver ?"
+    solution: "Le décret est un règlement, inférieur à la loi : un juge peut l'annuler, parce qu'une règle ne peut pas contredire une règle supérieure."
+    commentaire: "Illustre la hiérarchie des normes."
+  - enonce: "Une prison est contrôlée par une autorité indépendante qui visite les cellules et rend un rapport. Pourquoi ?"
+    solution: "Parce que l'État de droit impose que l'action de l'État, y compris dans les lieux de privation de liberté, respecte les droits fondamentaux ; des contrôles (autorités indépendantes, juges) le vérifient."
+    commentaire: "Le programme invite à étudier la diversité de ces lieux et leurs contrôles."
+contreExemples:
+  - enonce: "« Dans un État de droit, les dirigeants peuvent décider tout ce qu'ils veulent s'ils sont élus. »"
+    pourquoiFaux: "Même élus, ils sont soumis au droit : leur action ne peut pas violer les droits des citoyens et peut être contrôlée par des juges."
+  - enonce: "« Un décret est plus important qu'une loi, parce qu'il vient du gouvernement. »"
+    pourquoiFaux: "La loi est supérieure au décret dans la hiérarchie des normes ; le décret est un règlement qui doit respecter la loi."
+erreursFrequentes:
+  - erreur: "Confondre Constitution et loi."
+    cause: "Les deux sont des textes de droit."
+    commentAider: "Retenir : la Constitution est au sommet ; la loi doit la respecter. Imaginer une pyramide à quatre étages."
+  - erreur: "Croire que le Conseil constitutionnel est un tribunal ordinaire."
+    cause: "Le mot « conseil » ne dit pas son rôle."
+    commentAider: "Il ne juge pas des personnes : il vérifie que les lois respectent la Constitution."
+expliquer:
+  - "Dessiner une pyramide à quatre étages (Constitution et bloc de constitutionnalité, traités, lois, règlements) et placer des exemples connus à chaque étage."
+  - "Comparer avec les règles d'un jeu : même l'arbitre doit respecter le règlement ; c'est ce qu'on appelle un État de droit."
+  - "Faire chercher quels contrôles existent dans un lieu connu de l'élève (établissement scolaire, hôpital) pour comprendre l'idée de contrôle de l'action publique."
+questions:
+  - question: "Qu'est-ce qu'un État de droit ?"
+    reponseAttendue: "Un État où l'État lui-même est soumis au droit : son action ne peut pas violer les droits des citoyens et peut être contrôlée par la justice."
+  - question: "Que contient le bloc de constitutionnalité ?"
+    reponseAttendue: "La Constitution de 1958, la Déclaration des droits de l'homme et du citoyen de 1789, le préambule de la Constitution de 1946 et la Charte de l'environnement."
+  - question: "Quel est le rôle du Conseil constitutionnel ?"
+    reponseAttendue: "Vérifier que les lois respectent la Constitution et les droits et libertés qu'elle garantit."
+  - question: "Pourquoi contrôle-t-on les lieux de privation de liberté ?"
+    reponseAttendue: "Pour vérifier que la dignité et les droits des personnes y sont respectés, car l'action de l'État ne peut pas violer ces droits."
+vocabulaire:
+  - terme: "État de droit"
+    definition: "État dont les pouvoirs sont eux-mêmes soumis au droit et contrôlés par des juges indépendants."
+  - terme: "hiérarchie des normes"
+    definition: "Classement des règles de droit : une règle ne peut pas contredire une règle supérieure."
+  - terme: "bloc de constitutionnalité"
+    definition: "Ensemble des textes de valeur constitutionnelle : Constitution, Déclaration de 1789, préambule de 1946, Charte de l'environnement."
+  - terme: "Défenseur des droits"
+    definition: "Autorité indépendante qui veille au respect des droits et des libertés."
+pourAllerPlusLoin: |
+  Facultatif : la Convention européenne des droits de l'homme et la Cour européenne des droits de l'homme (Strasbourg) complètent
+  la protection des droits (voir la fiche sur la justice). La question prioritaire de constitutionnalité (QPC) sera étudiée en 3e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

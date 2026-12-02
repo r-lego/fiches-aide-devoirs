@@ -1,0 +1,91 @@
+id: histoire-geo/littoraux-portuaire-touristique-6e
+titre: "Habiter les littoraux : espaces industrialo-portuaires et touristiques"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.habiter-littoraux
+prerequis: []
+voirAussi:
+  - histoire-geo/monde-habite-repartition-population-6e
+dureeLecture: 5
+enBref: >
+  Les littoraux, à la rencontre de la terre et de la mer, concentrent une part accrue de la population mondiale et
+  sont très aménagés. On étudie deux types : le littoral industrialo-portuaire et le littoral touristique, avec
+  leurs activités, leurs aménagements, leur fragilité et leur protection.
+programme:
+  attendus:
+    - "Comprendre que les littoraux concentrent une part accrue de la population mondiale et sont aménagés pour des usages et des pratiques variés."
+    - "Caractériser et différencier les façons d'habiter les littoraux industrialo-portuaires et/ou touristiques : activités, choix et capacités d'aménagement, conditions naturelles, vulnérabilité."
+    - "Être sensibilisé à la richesse de la faune et de la flore des littoraux et à leur protection."
+  horsProgramme:
+    - "Les littoraux étudiés sont au choix du professeur ; Rotterdam ou la Côte d'Azur ne sont donnés ici que comme exemples."
+    - "Étude détaillée de la mondialisation maritime (programme du cycle 4)."
+comprendre: |
+  Le **littoral** est la zone de contact entre la terre et la mer. Une part importante et croissante de la population mondiale y vit,
+  car on y trouve des ports, des activités de pêche, du commerce, du tourisme, des terres souvent fertiles. Ces espaces sont donc
+  très **aménagés**.
+  Le **littoral industrialo-portuaire** accueille un grand **port** (arrivée et départ de marchandises par bateaux), des
+  usines et des entrepôts proches de la mer, ainsi que des routes, des voies ferrées et des canaux. Exemple possible : Rotterdam,
+  aux Pays-Bas, grand port européen. Le **littoral touristique** accueille des hôtels, des plages aménagées, des ports de plaisance,
+  des activités de loisirs. Exemple possible : la Côte d'Azur, en France.
+  Ces espaces sont **vulnérables** : érosion, tempêtes, submersion, pollutions (marée noire, déchets), pression sur les
+  paysages. Ils abritent pourtant une faune et une flore riches (oiseaux, poissons, dunes, marais). On cherche donc à les
+  **protéger** (réserves, règles d'aménagement), et chaque société aménage selon ses moyens.
+  Les cas étudiés sont choisis par le professeur ; l'important est de savoir caractériser et différencier ces deux types de littoraux.
+methode:
+  etapes:
+    - "Situer le littoral étudié sur une carte à plusieurs échelles."
+    - "Observer la photographie ou le plan : port, usines, plages, hôtels, digues."
+    - "Classer les activités (industrie, transport, tourisme, pêche)."
+    - "Repérer les risques et les protections (digues, réserves, règles)."
+    - "Comparer deux littoraux : activités, aménagements, vulnérabilité."
+  redaction: "Modèle : « Ce littoral est … car on y trouve … Les habitants y … Il est fragile à cause de … Pour le protéger, on … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi beaucoup de personnes vivent-elles près des côtes ? »"
+    solution: "Parce que les littoraux offrent des ports, des échanges, des emplois (pêche, industrie, tourisme), et souvent des terres favorables."
+  - enonce: "Une photographie aérienne d'un grand port avec des terminaux à conteneurs, des raffineries et des voies ferrées."
+    solution: "C'est un littoral industrialo-portuaire : les marchandises arrivent par la mer et alimentent les usines et les routes proches."
+    commentaire: "Port au choix du professeur (par exemple Rotterdam ou Dunkerque)."
+  - enonce: "Une station balnéaire a bâti des hôtels et des plages aménagées ; une tempête érode la plage."
+    solution: "C'est un littoral touristique. Il est vulnérable : les aménagements et la fréquentation fragilisent le milieu, et la mer peut endommager les plages."
+contreExemples:
+  - enonce: "« Un littoral est toujours un lieu de vacances. »"
+    pourquoiFaux: "Beaucoup de littoraux sont des ports et des zones industrielles, ou des lieux de pêche."
+  - enonce: "« Les littoraux ne sont pas fragiles puisque la mer est immense. »"
+    pourquoiFaux: "Pollutions, érosion, submersion et fréquentation menacent ces espaces."
+erreursFrequentes:
+  - erreur: "Confondre port et littoral touristique, ou croire qu'un littoral n'a qu'une fonction."
+    cause: "Les images de plages dominent."
+    commentAider: "Faire un tableau : activités, aménagements, risques pour chaque type de littoral."
+expliquer:
+  - "Chercher sur une carte des grandes villes côtières et regarder si elles ont un grand port."
+  - "Faire lister ce que l'on voit sur la plage d'une carte postale et ce qui a été aménagé par l'humain."
+questions:
+  - question: "Qu'est-ce qu'un littoral ?"
+    reponseAttendue: "La zone de contact entre la terre et la mer."
+  - question: "Quelles sont les caractéristiques d'un littoral industrialo-portuaire ?"
+    reponseAttendue: "Un grand port, des usines, des entrepôts et des infrastructures de transport."
+  - question: "Pourquoi les littoraux touristiques sont-ils fragiles ?"
+    reponseAttendue: "À cause des aménagements, de la fréquentation, des pollutions et des risques naturels (érosion, tempêtes)."
+  - question: "Pourquoi faut-il protéger la faune et la flore des littoraux ?"
+    reponseAttendue: "Parce que ces milieux sont riches et fragiles."
+vocabulaire:
+  - terme: "littoral"
+    definition: "Zone de contact entre la terre et la mer."
+  - terme: "port"
+    definition: "Lieu aménagé où des bateaux chargent et déchargent des marchandises ou des passagers."
+  - terme: "industrialo-portuaire"
+    definition: "Qui associe un port et des industries."
+  - terme: "érosion"
+    definition: "Usure progressive des côtes par la mer et le vent."
+  - terme: "vulnérabilité"
+    definition: "Fragilité face à des risques."
+pourAllerPlusLoin: |
+  Facultatif : un même littoral peut associer plusieurs fonctions (port, industrie, tourisme), ce qui crée des conflits d'usage.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

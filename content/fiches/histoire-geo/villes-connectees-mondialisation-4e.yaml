@@ -1,0 +1,89 @@
+id: histoire-geo/villes-connectees-mondialisation-4e
+titre: "Des villes inégalement connectées aux réseaux de la mondialisation"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t1-villes-connectees-mondialisation
+prerequis:
+  - histoire-geo/urbanisation-centres-peripheries-4e
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Certaines villes sont très connectées aux grands réseaux de la mondialisation (ports, aéroports, internet, sièges d'entreprises) et en
+  profitent ; d'autres restent à l'écart ou perdent des habitants, comme Detroit. L'élève découvre ces inégalités à partir d'exemples.
+programme:
+  attendus:
+    - "Comprendre la connexion des villes aux grands réseaux de la mondialisation."
+    - "Comprendre les différences entre villes connectées et bien intégrées, et villes plus à l'écart."
+    - "Connaître le phénomène de « rétrécissement » des villes (Shrinking Cities, comme Detroit)."
+    - "S'appuyer sur deux études de cas de grandes villes, au choix du professeur."
+  horsProgramme:
+    - "Classements précis de villes mondiales : ils varient selon les sources."
+    - "Choix des villes étudiées : il revient à l'enseignant."
+comprendre: |
+  Question : pourquoi des villes sont-elles plus connectées que d'autres à la mondialisation ?
+  La **mondialisation** est l'intensification des échanges de marchandises, de capitaux, d'informations et de personnes entre les régions du monde. Elle passe par des **réseaux** : ports, aéroports,
+  lignes maritimes, câbles et réseaux internet, mais aussi réseaux d'entreprises. Les villes qui sont reliées à ces réseaux, les « villes mondiales » ou grandes **métropoles**
+  (par exemple New York, Londres, Tokyo, Shanghai), concentrent les sièges d'entreprises, les banques, les universités et les grands équipements. Elles attirent habitants,
+  touristes et investissements : elles sont bien intégrées à la mondialisation, qu'elles entraînent. D'autres villes sont plus à l'écart : peu reliées, moins attractives,
+  parfois confrontées au « rétrécissement » (**Shrinking Cities**), c'est-à-dire à la perte d'habitants et d'activités. Detroit, aux États-Unis, en est l'exemple cité dans le programme :
+  ville de l'industrie automobile, elle a perdu une grande partie de sa population (près de 2 millions d'habitants en 1950, moins de 700 000 dans les années 2020) après le déclin de cette industrie,
+  et s'est déclarée en faillite en 2013. Une même ville peut aussi être connectée dans ses quartiers d'affaires, mais exclure d'autres quartiers.
+  Pour l'adulte : on s'appuie sur deux études de cas choisies par l'enseignant ; les exemples ci-dessus sont des pistes.
+methode:
+  etapes:
+    - "Localiser la ville sur un planisphère puis à l'échelle de son pays."
+    - "Lister ses connexions : port, aéroport, gares, réseaux numériques, entreprises."
+    - "Lire un document (carte, graphique de population) pour repérer si la ville gagne ou perd des habitants."
+    - "Comparer deux villes : une très connectée et une plus à l'écart."
+    - "Rédiger : je présente la ville, je cite ses connexions, je dis si elle profite ou non de la mondialisation."
+exemples:
+  - enonce: "Pourquoi Shanghai est-elle une ville très connectée à la mondialisation ?"
+    solution: "C'est un grand port (l'un des plus actifs du monde pour les conteneurs), avec un aéroport international, des sièges d'entreprises et une forte activité financière, qui l'inscrivent dans les réseaux mondiaux."
+    commentaire: "Exemple possible parmi d'autres : le choix revient à l'enseignant."
+  - enonce: "Pourquoi Detroit est-elle une ville en rétrécissement ?"
+    solution: "L'industrie automobile, qui faisait sa richesse, a décliné face à la concurrence mondiale : la ville a perdu des emplois et une grande partie de ses habitants."
+    commentaire: "Cas cité par le programme. Des projets de rénovation existent, il faut éviter une vision uniquement négative."
+  - enonce: "Une ville petite peut-elle être bien connectée ?"
+    solution: "Oui, si elle a des fonctions spécialisées (un port, une université, un site touristique) qui la relient à des réseaux mondiaux, même avec peu d'habitants."
+    commentaire: "La taille ne suffit pas à mesurer la connexion."
+contreExemples:
+  - enonce: "« Toutes les grandes villes du monde profitent de la mondialisation. »"
+    pourquoiFaux: "Certaines grandes villes sont à l'écart des réseaux, d'autres perdent des habitants (Shrinking Cities comme Detroit) ; et dans une ville connectée, certains quartiers restent exclus."
+  - enonce: "« Une ville en déclin disparaît. »"
+    pourquoiFaux: "Elle perd des habitants et des emplois, mais elle existe encore et peut se transformer (reconversion, nouveaux projets)."
+erreursFrequentes:
+  - erreur: "Confondre taille d'une ville et connexion à la mondialisation."
+    cause: "On pense que la plus grande ville est forcément la plus connectée."
+    commentAider: "Demander : « Quels réseaux (port, aéroport, internet, entreprises) la relient au monde ? » La connexion se mesure aux liens, pas seulement au nombre d'habitants."
+expliquer:
+  - "Faire dessiner la ville comme un point relié par des lignes (avions, bateaux, internet) à d'autres villes : plus il y a de lignes, plus elle est connectée."
+  - "Comparer deux photographies : un grand port à conteneurs et un quartier industriel abandonné."
+  - "Demander ce que veut dire « mondialisation » avec un objet du quotidien fabriqué dans plusieurs pays."
+questions:
+  - question: "Qu'est-ce qu'une ville bien connectée à la mondialisation ?"
+    reponseAttendue: "Une ville reliée aux grands réseaux (ports, aéroports, internet, entreprises) qui attire population, activités et investissements."
+  - question: "Cite deux réseaux qui relient les villes au monde."
+    reponseAttendue: "Par exemple les réseaux maritimes, aériens, internet et les réseaux d'entreprises."
+  - question: "Qu'est-ce qu'une « Shrinking City » ? Donne un exemple."
+    reponseAttendue: "Une ville qui perd des habitants et des activités. Exemple du programme : Detroit."
+  - question: "Pourquoi une métropole attire-t-elle les habitants et les entreprises ?"
+    reponseAttendue: "Elle concentre emplois, services, universités et équipements, et elle est bien reliée au reste du monde."
+vocabulaire:
+  - terme: "mondialisation"
+    definition: "Intensification des échanges de marchandises, d'informations, de capitaux et de personnes à l'échelle du monde."
+  - terme: "réseau"
+    definition: "Ensemble de liens (routes maritimes, lignes aériennes, internet) qui relient des lieux."
+  - terme: "métropole"
+    definition: "Grande ville qui concentre pouvoirs et activités et qui est bien reliée aux autres grandes villes."
+  - terme: "Shrinking City (ville en rétrécissement)"
+    definition: "Ville qui perd des habitants et des activités."
+pourAllerPlusLoin: |
+  Facultatif : le programme précise de sensibiliser les élèves aux différences entre cette mondialisation contemporaine et la « première mondialisation » des XVe-XVIe siècles, vue en histoire en 5e.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Population de Detroit datée (moins de 700 000 dans les années 2020). Études de cas au choix signalées."
+  majLe: 2026-12-02

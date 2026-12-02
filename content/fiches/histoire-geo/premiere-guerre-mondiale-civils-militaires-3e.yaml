@@ -1,0 +1,98 @@
+id: histoire-geo/premiere-guerre-mondiale-civils-militaires-3e
+titre: "La Première Guerre mondiale : civils et militaires dans la Grande Guerre"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t1-civils-militaires-premiere-guerre-mondiale
+prerequis: []
+voirAussi:
+  - histoire-geo/totalitarismes-entre-deux-guerres-3e
+dureeLecture: 5
+enBref: >
+  De 1914 à 1918, la Grande Guerre mobilise les soldats au front comme les civils à l'arrière.
+  Elle impose des violences extrêmes (tranchées, génocide des Arméniens en 1915), épuise les sociétés
+  et fait vaciller des régimes : en Russie, elle prépare la révolution bolchevique de 1917.
+programme:
+  attendus:
+    - "Comprendre que la Grande Guerre mobilise les civils aussi bien que les militaires et met à l'épreuve la cohésion des sociétés."
+    - "Connaître les violences extrêmes subies par combattants et civils, dont le génocide des Arméniens en 1915."
+    - "Comprendre que la guerre fragilise durablement des régimes en place, notamment en Russie avec la révolution bolchevique."
+  horsProgramme:
+    - "Le détail des opérations militaires, bataille par bataille : on retient quelques exemples, comme Verdun en 1916."
+    - "Les causes diplomatiques détaillées de la guerre (système d'alliances, crises des Balkans) : ce n'est pas l'objet de l'item."
+comprendre: |
+  La Première Guerre mondiale (1914-1918) est appelée « Grande Guerre » par ceux qui l'ont vécue. Elle commence
+  à l'été 1914 et se termine par l'armistice du 11 novembre 1918. Les soldats vivent dans les tranchées, sous les
+  obus, dans la boue : c'est la violence de la guerre industrielle. Mais la guerre touche aussi les civils : on
+  parle de « guerre totale », car tout le pays est mobilisé. À l'arrière, les usines fabriquent des armes (avec
+  beaucoup de femmes), la presse et la propagande entretiennent le moral, les familles sont dans le deuil ou
+  l'attente, et dans les régions occupées ou proches du front, les civils subissent privations et violences.
+  Au printemps 1915, l'Empire ottoman commence à déporter et à massacrer les Arméniens : c'est le génocide des
+  Arméniens. La guerre épuise aussi des régimes : en Russie, elle prépare la révolution de 1917, qui amène les
+  bolcheviks au pouvoir. Les empires allemand, austro-hongrois, ottoman et russe disparaissent à la fin de la guerre
+  ou peu après. Repères : 1914 (début), 1915 (génocide des Arméniens), 1916 (Verdun), 1917 (révolution
+  bolchevique en Russie), 11 novembre 1918 (armistice).
+methode:
+  etapes:
+    - "Placer la guerre sur une frise : 1914, 1916, 1917, 1918."
+    - "Distinguer ce que vivent les militaires (front, tranchées) et ce que vivent les civils (arrière, travail, deuil, propagande, occupation)."
+    - "Pour un document, donner sa nature (photographie, affiche, lettre, témoignage), son auteur, sa date et son point de vue : un témoignage est un point de vue, pas toute la vérité."
+    - "Dans un développement construit, annoncer l'idée (la guerre mobilise tout le monde), donner deux ou trois exemples précis datés, conclure sur les conséquences."
+  redaction: "Modèle d'introduction : « La Première Guerre mondiale (1914-1918) mobilise les soldats comme les civils. Nous verrons d'abord ce que vivent les combattants, puis la place des civils, enfin les conséquences de cette guerre. »"
+exemples:
+  - enonce: "Question de cours : pourquoi dit-on que la Grande Guerre est une « guerre totale » ?"
+    solution: "Parce qu'elle mobilise toute la société : les hommes au front, mais aussi les civils à l'arrière (usines, travail des femmes, propagande, rationnement), et que les civils en sont aussi victimes."
+    commentaire: "Réponse à compléter par un exemple daté, par exemple le génocide des Arméniens en 1915."
+  - enonce: "Une affiche de 1915-1916 appelle les Français à souscrire à un emprunt pour financer la guerre. Que montre-t-elle ?"
+    solution: "Nature : une affiche de propagande, dont l'auteur est l'État ou un organisme officiel et dont le but est de convaincre. Idée principale : les civils sont appelés à participer à l'effort de guerre par leur argent. Intérêt : elle montre la mobilisation de l'arrière."
+    commentaire: "Exemple de méthode : il s'agit d'un type de document, non d'une affiche précise ; l'enseignant choisit les documents."
+  - enonce: "Quelle est la différence entre la situation d'un soldat dans la tranchée et celle d'un civil dans une usine d'armement en 1916 ?"
+    solution: "Le soldat vit sous les bombardements et l'attente de l'attaque, avec un risque de mort permanent. Le civil est à l'abri des combats mais travaille de longues heures, souvent des femmes, pour fournir le front, et peut être dans le deuil d'un proche."
+    commentaire: "Les deux vivent la guerre, de façons différentes : c'est le sens de « civils et militaires »."
+contreExemples:
+  - enonce: "« La Première Guerre mondiale n'a concerné que les soldats. »"
+    pourquoiFaux: "Les civils sont mobilisés (travail, économie de guerre, propagande), subissent des privations, le deuil, et dans certaines régions occupées ou dans l'Empire ottoman (Arméniens), des violences directes."
+  - enonce: "« Le génocide des Arméniens a eu lieu pendant la Seconde Guerre mondiale. »"
+    pourquoiFaux: "Il a été commis en 1915, pendant la Première Guerre mondiale, par l'Empire ottoman. Il ne faut pas le confondre avec la Shoah (1941-1945)."
+erreursFrequentes:
+  - erreur: "Confondre 1914-1918 et 1939-1945, ou l'armistice de 1918 avec la capitulation allemande de 1945."
+    cause: "Les deux guerres ont des traits communs (guerres mondiales) et les dates se ressemblent."
+    commentAider: "Faire une frise à deux guerres avec un événement clé pour chacune (1914 et le 11 novembre 1918 ; 1939 et le 8 mai 1945) et la recopier de mémoire."
+  - erreur: "Citer des chiffres de mémoire sans les rattacher à un fait."
+    cause: "L'élève retient des nombres pour les « placer » sans savoir ce qu'ils mesurent."
+    commentAider: "Demander : « Ce chiffre compte quoi, et pour quel pays ? » et ne le noter que si la réponse est sûre."
+expliquer:
+  - "Partir d'un objet de famille ou d'un monument aux morts du village : presque toutes les communes de France en ont un, preuve que la guerre a touché toutes les familles."
+  - "Faire deux colonnes, « au front » et « à l'arrière », et les remplir avec l'élève à partir du cours."
+  - "Rappeler que raconter ces violences se fait avec des mots exacts et sobres : génocide, déportation, massacre."
+questions:
+  - question: "Quelles sont les dates de début et de fin de la Première Guerre mondiale ?"
+    reponseAttendue: "1914 (été 1914) et le 11 novembre 1918 (armistice)."
+  - question: "Citer deux façons dont les civils participent à la guerre à l'arrière."
+    reponseAttendue: "Par exemple le travail dans les usines d'armement (souvent des femmes), l'emprunt de guerre, les champs, la vie sous le rationnement, le soutien aux soldats."
+  - question: "Qu'est-ce que le génocide des Arméniens, et quand a-t-il eu lieu ?"
+    reponseAttendue: "L'extermination organisée d'une grande partie des Arméniens de l'Empire ottoman, à partir de 1915, pendant la guerre."
+  - question: "Pourquoi la guerre fragilise-t-elle des régimes ? Donner un exemple."
+    reponseAttendue: "La guerre épuise les sociétés ; en Russie, elle conduit à la révolution de 1917 et à la prise du pouvoir par les bolcheviks."
+vocabulaire:
+  - terme: "guerre totale"
+    definition: "Guerre qui mobilise toutes les forces d'un pays, militaires et civils, et dont les civils sont aussi des cibles ou des victimes."
+  - terme: "armistice"
+    definition: "Accord qui arrête les combats ; il ne règle pas la paix, qui est fixée ensuite par un traité."
+  - terme: "génocide"
+    definition: "Destruction volontaire et organisée de tout ou partie d'un groupe humain, en raison de ce qu'il est."
+  - terme: "propagande"
+    definition: "Diffusion d'idées, souvent déformées, pour influencer l'opinion et soutenir la guerre."
+  - terme: "bolcheviks"
+    definition: "Les révolutionnaires communistes russes qui prennent le pouvoir en 1917."
+pourAllerPlusLoin: |
+  Facultatif : le monument aux morts de la commune, les lettres de poilus, les « gueules cassées » ou le rôle de colonies et
+  de soldats venus d'Afrique et d'Asie permettent de prolonger l'étude. Le choix des exemples revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Erreur fréquente : « armistice de 1945 » corrigé en capitulation allemande de 1945 (il n'y a pas d'armistice en 1945)."
+      - "Contre-exemple : « en Arménie » précisé en « Empire ottoman (Arméniens) ». Dates et repères vérifiés."
+  majLe: 2026-12-02

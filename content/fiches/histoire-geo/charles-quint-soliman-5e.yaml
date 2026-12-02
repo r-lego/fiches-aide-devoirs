@@ -1,0 +1,90 @@
+id: histoire-geo/charles-quint-soliman-5e
+titre: "Le monde au temps de Charles Quint et Soliman le Magnifique"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t3-charles-quint-soliman
+prerequis:
+  - histoire-geo/islam-pouvoirs-societes-cultures-5e
+voirAussi:
+  - histoire-geo/humanisme-reformes-conflits-religieux-5e
+dureeLecture: 6
+enBref: >
+  Aux XVe et XVIe siècles, les Européens, surtout les Ibériques, explorent et conquièrent de nouvelles terres : c'est une première
+  mondialisation. En même temps, les Ottomans s'imposent en Méditerranée. L'élève situe deux puissances rivales, l'empire de
+  Charles Quint et l'Empire ottoman de Soliman le Magnifique, et comprend les grandes découvertes.
+programme:
+  attendus:
+    - "Réfléchir à l'expansion européenne dans le cadre des grandes découvertes."
+    - "Comprendre les recompositions de l'espace méditerranéen."
+    - "Tenir compte du rôle des Ottomans et des Ibériques dans ces deux processus."
+  horsProgramme:
+    - "Le détail de chaque expédition et de chaque conquête."
+    - "Les guerres entre Charles Quint et François Ier dans le détail."
+comprendre: |
+  Au **XVe siècle**, des marins portugais, puis espagnols, cherchent de nouvelles routes maritimes vers l'Asie, riche en épices.
+  En **1492**, Christophe Colomb, au service des souverains espagnols, atteint les Antilles (l'Amérique). En **1498**, le Portugais
+  Vasco de Gama atteint l'Inde en contournant l'Afrique. Le **traité de Tordesillas** (1494) partage entre le Portugal et l'Espagne
+  les terres à découvrir. Les Espagnols conquièrent les empires aztèque (1519-1521) et inca (à partir de 1532) et transportent en
+  Europe l'or et l'argent. Entre 1519 et 1522, l'expédition lancée par Magellan réalise le premier tour du monde.
+  **Charles Quint** (1500-1558) hérite de l'Espagne et de ses colonies, des Pays-Bas et des terres des Habsbourg ; il est élu
+  empereur du Saint-Empire en 1519. De son côté, **Soliman le Magnifique**, sultan de 1520 à 1566, gouverne l'**Empire ottoman**,
+  qui a pris Constantinople en 1453 : il s'étend en Orient, en Afrique du Nord et dans les Balkans, et menace Vienne (1529).
+  La Méditerranée est donc un espace disputé et recomposé, et le monde commence à être relié : c'est une première mondialisation.
+methode:
+  etapes:
+    - "Placer sur une frise : 1453, 1492, 1494, 1498, 1519, 1520, 1529, 1566."
+    - "Sur un planisphère, tracer les routes de Colomb, Vasco de Gama et Magellan, et situer les empires de Charles Quint et de Soliman."
+    - "Pour une puissance, identifier : qui la dirige, quels territoires, quelles ressources, quels rivaux."
+    - "Expliquer une conséquence d'une découverte : ce qui circule (or, argent, épices, plantes, maladies) entre quels continents."
+  redaction: "Modèle : « Au XVIe siècle, l'Espagne … grâce à … Face à elle, l'Empire ottoman … » Toujours préciser le lieu et la date."
+exemples:
+  - enonce: "Que s'est-il passé en 1492 et en 1498 ?"
+    solution: "1492 : Christophe Colomb, parti d'Espagne, atteint les Antilles (l'Amérique) sans le savoir. 1498 : Vasco de Gama, un Portugais, arrive en Inde par la mer, en contournant l'Afrique."
+    commentaire: "Colomb pensait avoir atteint l'Asie par l'ouest. Deux routes maritimes, deux puissances ibériques."
+  - enonce: "Qui sont Charles Quint et Soliman le Magnifique ?"
+    solution: "Charles Quint est roi d'Espagne et empereur du Saint-Empire ; il règne sur des terres en Europe et en Amérique. Soliman le Magnifique est le sultan de l'Empire ottoman (de 1520 à 1566), maître d'un empire en Orient, en Afrique du Nord et dans les Balkans."
+    commentaire: "Ils sont contemporains et rivaux, en particulier en Méditerranée et en Europe centrale."
+  - enonce: "Pourquoi parle-t-on de « première mondialisation » aux XVe et XVIe siècles ?"
+    solution: "Pour la première fois, des échanges réguliers relient l'Europe, l'Amérique, l'Afrique et l'Asie : l'or et l'argent d'Amérique, les épices d'Asie, de nouvelles plantes, mais aussi des maladies et la traite des Africains."
+    commentaire: "Une conséquence est aussi dramatique : la conquête provoque la mort de très nombreux Amérindiens."
+contreExemples:
+  - enonce: "« Christophe Colomb a découvert un territoire vide. »"
+    pourquoiFaux: "L'Amérique est peuplée depuis longtemps par des peuples comme les Aztèques et les Incas, qui ont de grands empires."
+  - enonce: "« Les Ottomans sont arrivés en Méditerranée au XXe siècle. »"
+    pourquoiFaux: "Les Ottomans prennent Constantinople en 1453 et dominent une grande partie de la Méditerranée orientale au XVIe siècle."
+  - enonce: "« Charles Quint et Soliman le Magnifique sont deux rois de France. »"
+    pourquoiFaux: "Charles Quint est roi d'Espagne et empereur ; Soliman est sultan ottoman. Le roi de France à cette époque est François Ier (1515-1547)."
+erreursFrequentes:
+  - erreur: "Mélanger Espagne et Portugal, ou les explorateurs et leurs routes."
+    cause: "Les noms et les dates sont nombreux et rapprochés."
+    commentAider: "Faire un tableau : explorateur, pays, date, lieu atteint. Puis tracer les routes sur un planisphère muet."
+expliquer:
+  - "Montrer un globe ou une carte du monde et faire retrouver à l'élève, avec une couleur par pays, les terres contrôlées par l'Espagne, le Portugal et l'Empire ottoman vers 1550."
+  - "Faire chercher dans sa cuisine des aliments venus d'Amérique (tomate, pomme de terre, maïs, chocolat) pour comprendre l'effet des découvertes sur la vie quotidienne."
+questions:
+  - question: "Quelles sont les deux puissances ibériques qui explorent le monde aux XVe et XVIe siècles ?"
+    reponseAttendue: "L'Espagne et le Portugal."
+  - question: "Quelle est la capitale de l'Empire ottoman après 1453 ? Qui est son sultan en 1520 ?"
+    reponseAttendue: "Constantinople (aujourd'hui Istanbul) ; Soliman le Magnifique."
+  - question: "Cite un effet de l'arrivée des Européens en Amérique."
+    reponseAttendue: "Par exemple : conquête des empires aztèque et inca, arrivée de l'or et de l'argent en Europe, mort de nombreux Amérindiens, début de la traite des Africains."
+  - question: "Pourquoi la Méditerranée est-elle « recomposée » au XVIe siècle ?"
+    reponseAttendue: "Les Ottomans y étendent leur pouvoir, tandis que les Ibériques regardent vers l'Atlantique : les rapports de force changent."
+vocabulaire:
+  - terme: "grandes découvertes"
+    definition: "Voyages d'exploration des XVe et XVIe siècles qui relient l'Europe à d'autres continents."
+  - terme: "sultan"
+    definition: "Titre du souverain de l'Empire ottoman."
+  - terme: "mondialisation"
+    definition: "Mise en relation, par les échanges, de régions éloignées du monde."
+pourAllerPlusLoin: |
+  Facultatif : l'alliance entre François Ier et Soliman est souvent citée, ainsi que la bataille de Lépante (1571), où une flotte chrétienne
+  bat la flotte ottomane. Ces repères ne sont pas imposés par le programme, pas plus que les dates et noms donnés dans « Comprendre » (1453, 1492, 1494, 1498, 1519, 1529, explorateurs) : ce sont des choix usuels.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "pourAllerPlusLoin : ajout que les dates et explorateurs cités ne sont pas imposés par le programme ; 1556 retiré de la frise (non traité dans la fiche). Dates vérifiées."
+  majLe: 2026-12-02

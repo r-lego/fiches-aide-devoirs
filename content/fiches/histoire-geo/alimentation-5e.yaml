@@ -1,0 +1,93 @@
+id: histoire-geo/alimentation-5e
+titre: "L'alimentation : nourrir une humanité en croissance"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t2-alimentation
+prerequis:
+  - histoire-geo/croissance-demographique-5e
+voirAussi:
+  - histoire-geo/energie-eau-5e
+dureeLecture: 6
+enBref: >
+  Comment nourrir plus de 8 milliards d'habitants ? L'élève découvre la répartition de la faim et de la malnutrition, les types
+  d'agriculture et des pistes pour une alimentation durable, à partir d'une étude de cas au choix de l'enseignant, en lien avec les
+  ODD (faim, consommation durable, santé).
+programme:
+  attendus:
+    - "Comprendre les enjeux de l'alimentation d'une humanité en croissance démographique et aux besoins alimentaires accrus."
+    - "Montrer l'importance des espaces ruraux et agricoles dans la fourniture des ressources alimentaires, alors qu'une partie de l'humanité est sous-alimentée ou mal alimentée."
+    - "Étudier le sous-thème à partir d'une étude de cas au choix du professeur ; ODD : lutte contre la faim (ODD 2), consommation et production durables (ODD 12), santé (ODD 3)."
+  horsProgramme:
+    - "Les techniques agricoles détaillées (agronomie)."
+    - "Les politiques agricoles (par exemple la PAC) dans le détail."
+comprendre: |
+  Plus de **700 millions** de personnes souffrent de la faim dans le monde (estimation de la FAO, l'organisation de l'ONU pour l'alimentation
+  et l'agriculture). D'autres mangent mal : on parle de **malnutrition** (manque de certains nutriments, ou excès et obésité). Pourtant, le
+  monde produit en moyenne assez de nourriture : le problème vient de sa **répartition**, des revenus, des guerres, des catastrophes
+  climatiques et des pertes et gaspillages (environ un tiers de la nourriture produite, selon la FAO).
+  L'agriculture est donc essentielle : les espaces ruraux fournissent l'alimentation. Il existe des agricultures très différentes :
+  agriculture **intensive** et mécanisée (grandes exploitations, beaucoup d'engrais) et agriculture **vivrière** (pour nourrir la famille).
+  Depuis les années 1960, la **révolution verte** (variétés plus productives, engrais) a augmenté les rendements, mais elle a aussi
+  des effets sur l'eau et les sols. Pour nourrir plus d'habitants durablement (ODD 2), il faut produire autrement (agroécologie),
+  réduire le gaspillage, mieux répartir et consommer plus durablement (ODD 12). Le programme invite aussi à une approche de géo-histoire :
+  comprendre comment l'agriculture a évolué.
+methode:
+  etapes:
+    - "Localiser l'étude de cas (pays ou région) sur une carte et décrire son agriculture (cultures, taille des exploitations, climat)."
+    - "Relever le problème alimentaire : faim, malnutrition, dépendance aux importations, pertes."
+    - "Relever les solutions et les acteurs (paysans, États, entreprises, ONG)."
+    - "Évaluer la durabilité : la solution protège-t-elle l'eau, les sols, les paysans ? Relier à l'ODD 2, 3 ou 12."
+  redaction: "Modèle : « Dans …, l'alimentation pose problème parce que … La solution … est durable si … » Citer un chiffre avec sa source (FAO, ONU)."
+exemples:
+  - enonce: "Pourquoi y a-t-il encore des personnes qui souffrent de la faim alors que le monde produit assez de nourriture ?"
+    solution: "Parce que la nourriture est inégalement répartie, que les pauvres n'ont pas les moyens de l'acheter, que des guerres ou des catastrophes climatiques détruisent les récoltes et qu'une partie de la nourriture est perdue ou gaspillée."
+    commentaire: "Le point à retenir : la faim est autant un problème d'accès que de production."
+  - enonce: "Étude de cas au choix : en quoi la révolution verte a-t-elle transformé l'agriculture en Inde ?"
+    solution: "À partir des années 1960, de nouvelles variétés de blé et de riz, l'irrigation et les engrais ont augmenté fortement les rendements et réduit les famines. En contrepartie, la pression sur l'eau et sur les sols a augmenté."
+    commentaire: "L'enseignant peut choisir un autre cas ; l'exemple illustre la démarche : avantages et limites."
+  - enonce: "Quelles pistes pour manger plus durablement ?"
+    solution: "Réduire le gaspillage, privilégier des produits locaux et de saison, développer l'agroécologie, mieux partager les ressources entre pays (ODD 2 et 12)."
+    commentaire: "Relier aux gestes quotidiens : courses, repas, restes."
+contreExemples:
+  - enonce: "« La faim est due au manque de terres cultivables sur la planète. »"
+    pourquoiFaux: "Elle vient surtout de la pauvreté, de la répartition inégale, des conflits, du climat et du gaspillage."
+  - enonce: "« Malnutrition veut dire ne pas manger assez. »"
+    pourquoiFaux: "La malnutrition peut aussi être due à une alimentation déséquilibrée, parfois trop riche : obésité, carences en vitamines."
+  - enonce: "« L'agriculture ne concerne que les pays pauvres. »"
+    pourquoiFaux: "Tous les pays ont une agriculture, mais ses formes diffèrent : intensive et mécanisée dans certains pays riches, vivrière dans de nombreuses régions pauvres."
+erreursFrequentes:
+  - erreur: "Confondre sous-alimentation (pas assez à manger) et malnutrition (alimentation déséquilibrée)."
+    cause: "Les mots sont proches et les deux sont liés à l'alimentation."
+    commentAider: "Faire deux colonnes avec un exemple pour chacune, puis demander à l'élève de classer des situations."
+expliquer:
+  - "Faire le tour du frigo : d'où viennent les produits ? Avec une carte, tracer leur trajet (local, lointain). Faire repérer ceux qui sont jetés."
+  - "Comparer une photo d'une exploitation agricole mécanisée et d'une petite ferme vivrière : qui nourrit qui, avec quels moyens ?"
+questions:
+  - question: "Combien de personnes souffrent de la faim dans le monde, environ ?"
+    reponseAttendue: "Plus de 700 millions, selon les estimations de la FAO."
+  - question: "Pourquoi la faim existe-t-elle alors que le monde produit assez de nourriture ?"
+    reponseAttendue: "Inégalités d'accès et de revenus, conflits, catastrophes climatiques, pertes et gaspillage."
+  - question: "Que fut la révolution verte ?"
+    reponseAttendue: "Depuis les années 1960, l'usage de variétés plus productives, d'engrais et d'irrigation qui a augmenté les rendements, avec des effets sur l'environnement."
+  - question: "Quel ODD concerne la lutte contre la faim ? la consommation durable ?"
+    reponseAttendue: "L'ODD 2 pour la faim ; l'ODD 12 pour la consommation et la production durables."
+vocabulaire:
+  - terme: "sous-alimentation"
+    definition: "Situation d'une personne qui ne mange pas assez pour vivre normalement."
+  - terme: "malnutrition"
+    definition: "Alimentation déséquilibrée ou insuffisante en qualité."
+  - terme: "agriculture vivrière"
+    definition: "Agriculture destinée d'abord à nourrir la famille ou le village."
+  - terme: "agroécologie"
+    definition: "Façon de cultiver qui s'appuie sur les équilibres naturels et limite les produits chimiques."
+pourAllerPlusLoin: |
+  Facultatif : le programme suggère une présentation de géo-histoire : on peut remonter à la révolution néolithique étudiée en 6e
+  pour voir comment l'agriculture a évolué jusqu'à aujourd'hui.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

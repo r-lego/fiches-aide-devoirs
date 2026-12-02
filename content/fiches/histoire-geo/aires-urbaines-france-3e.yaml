@@ -1,0 +1,97 @@
+id: histoire-geo/aires-urbaines-france-3e
+titre: "Les aires urbaines : une nouvelle géographie d'une France mondialisée"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t1-aires-urbaines
+prerequis: []
+voirAussi:
+  - histoire-geo/espaces-productifs-france-3e
+  - histoire-geo/espaces-faible-densite-3e
+dureeLecture: 6
+enBref: >
+  La France s'est urbanisée : la grande majorité des habitants vit en ville. Une ville s'étend en aire urbaine,
+  avec un centre, des espaces péricentraux, des banlieues (suburbains) et des espaces périurbains, reliés par les
+  déplacements domicile-travail. Les grandes villes, ou métropoles, sont les mieux connectées à la mondialisation.
+programme:
+  attendus:
+    - "Connaître la diversité des espaces concernés par l'urbanisation : centraux, péricentraux, suburbains, périurbains."
+    - "Comprendre les relations entre les aires d'influence urbaines."
+    - "Situer le territoire français en lien avec la mondialisation (métropoles)."
+  horsProgramme:
+    - "Les définitions statistiques détaillées (seuils d'emplois et de population) de l'Insee."
+    - "Toutes les villes françaises : un ou deux exemples suffisent, au choix du professeur."
+comprendre: |
+  Depuis 50 ans, la France s'est fortement urbanisée : une grande majorité des Français vit dans une ville ou dans son
+  agglomération. Une ville ne s'arrête pas à ses limites administratives. On parle d'**aire urbaine** : un ensemble
+  formé d'un **pôle urbain** (la ville et ses banlieues) et d'une couronne périurbaine, dont beaucoup d'habitants
+  travaillent dans le pôle. Dans l'espace urbain, on distingue le centre (commerces, services, patrimoine), les espaces
+  péricentraux (quartiers proches du centre), les espaces suburbains (banlieues) et les espaces périurbains (lotissements,
+  maisons individuelles, plus loin du centre). L'étalement urbain consomme des terres agricoles et multiplie les
+  déplacements en voiture ou en transports en commun. Les plus grandes villes, les **métropoles** (Paris, Lyon,
+  Marseille, Toulouse, Lille, Bordeaux…), concentrent population, emplois, universités et fonctions de commandement ; elles sont
+  reliées entre elles et au reste du monde (aéroports, gares, ports, réseaux numériques). On dit qu'elles sont connectées à
+  la mondialisation. Les aires d'influence des villes se superposent : une petite ville dépend d'une plus grande.
+methode:
+  etapes:
+    - "Lire le titre, l'échelle et la légende de la carte ou du schéma."
+    - "Repérer le centre et les couronnes (péricentral, suburbain, périurbain) et en dire un trait pour chacune."
+    - "Relever les flux (routes, trains) et en déduire les liens avec les villes voisines."
+    - "Pour un croquis : un fond de carte, une légende organisée (centre, couronnes, axes), un titre, des figurés simples."
+  redaction: "Modèle : « La ville de … est organisée en … Elle est reliée à … par … Elle exerce une influence sur … »"
+exemples:
+  - enonce: "Question de cours : qu'est-ce qu'une aire urbaine ?"
+    solution: "Un espace formé d'une ville (pôle urbain) et de la couronne périurbaine dont les habitants travaillent en grande partie dans ce pôle. Elle dépasse donc les limites de la ville."
+    commentaire: "Depuis 2020, l'Insee utilise plutôt « aire d'attraction d'une ville » ; l'idée reste proche."
+  - enonce: "Décrire les espaces d'une grande ville au choix (par exemple Lyon ou Toulouse) à partir d'une carte."
+    solution: "Le centre, dense, concentre commerces, services et monuments ; les quartiers péricentraux l'entourent ; les banlieues (suburbains) et le périurbain, avec des maisons individuelles, s'étendent plus loin ; des axes de transport relient les espaces."
+    commentaire: "Le choix de la ville revient à l'enseignant : la méthode compte plus que l'exemple."
+  - enonce: "Pourquoi dit-on que les métropoles sont des villes « mondialisées » ?"
+    solution: "Parce qu'elles concentrent des fonctions importantes (entreprises, universités, sièges) et sont reliées au monde par des aéroports, des gares, des ports et des réseaux."
+    commentaire: "Exemple : Paris, de loin la plus connectée en France."
+contreExemples:
+  - enonce: "« Une ville, c'est seulement la commune avec son maire. »"
+    pourquoiFaux: "La ville réelle dépasse la commune : son agglomération et son aire urbaine incluent des communes voisines liées par les déplacements."
+  - enonce: "« Le périurbain, c'est la campagne. »"
+    pourquoiFaux: "Le périurbain est sous l'influence de la ville : ses habitants y travaillent souvent. Il mélange maisons individuelles, activités et champs."
+erreursFrequentes:
+  - erreur: "Confondre banlieue (suburbain) et périurbain."
+    cause: "Les deux mots désignent des espaces autour du centre."
+    commentAider: "La banlieue est urbanisée, dense et continue avec la ville ; le périurbain est plus éloigné, moins dense, avec des espaces agricoles."
+  - erreur: "Réaliser un croquis sans légende organisée ni titre."
+    cause: "L'élève dessine sans plan de légende."
+    commentAider: "Écrire d'abord la légende en 3 parties (espaces, axes, éléments importants) puis colorier."
+expliquer:
+  - "Partir du trajet de l'élève ou d'un parent entre son domicile et le lieu de travail : il illustre les liens entre espaces d'une aire urbaine."
+  - "Dessiner trois cercles concentriques : centre, banlieue, périurbain, puis y placer des exemples de lieux."
+  - "Observer une carte de France des villes : on voit que les métropoles sont aussi sur les grands axes."
+questions:
+  - question: "Quelles sont les composantes d'une aire urbaine ?"
+    reponseAttendue: "Un pôle urbain (ville et banlieues) et une couronne périurbaine dont les habitants travaillent en grande partie dans le pôle."
+  - question: "Quelle différence entre un espace péricentral et un espace périurbain ?"
+    reponseAttendue: "Le péricentral est proche du centre, dense ; le périurbain est plus éloigné, moins dense, avec des maisons et des espaces agricoles."
+  - question: "Citer deux exemples de métropoles françaises."
+    reponseAttendue: "Par exemple Paris, Lyon, Marseille, Toulouse, Lille."
+  - question: "Pourquoi les métropoles sont-elles bien connectées à la mondialisation ?"
+    reponseAttendue: "Parce qu'elles disposent d'aéroports, de gares, de ports, d'entreprises et d'universités, et sont reliées entre elles."
+vocabulaire:
+  - terme: "aire urbaine"
+    definition: "Ensemble formé d'un pôle urbain et de sa couronne périurbaine."
+  - terme: "métropole"
+    definition: "Très grande ville qui concentre des fonctions importantes et rayonne sur un vaste territoire."
+  - terme: "périurbain"
+    definition: "Espace autour de la ville, moins dense, dont les habitants travaillent souvent en ville."
+  - terme: "étalement urbain"
+    definition: "Extension de la ville sur les espaces autour, souvent agricoles."
+  - terme: "mobilité pendulaire"
+    definition: "Déplacement quotidien entre le domicile et le lieu de travail."
+pourAllerPlusLoin: |
+  Facultatif : l'Insee a remplacé en 2020 le zonage en aires urbaines par les aires d'attraction des villes ; la notion de gentrification
+  et d'étude de quartier peut être abordée en cas d'étude de cas. Le choix de l'exemple revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune anomalie ; mention de l'Insee (aires d'attraction depuis 2020) exacte."
+  majLe: 2026-12-02

@@ -1,0 +1,87 @@
+id: histoire-geo/faible-densite-agricole-6e
+titre: "Habiter un espace de faible densité à vocation agricole"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.habiter-faible-densite
+prerequis: []
+voirAussi:
+  - histoire-geo/faible-densite-contraintes-biodiversite-6e
+dureeLecture: 4
+enBref: >
+  Les espaces de faible densité agricoles comprennent aussi bien des campagnes riches, liées aux villes, que
+  des campagnes en déprise, qui se vident de leurs habitants. Les cas étudiés sont choisis par le professeur et
+  peuvent être comparés entre « Nords » et « Suds ».
+programme:
+  attendus:
+    - "Comprendre que les espaces de faible densité à vocation agricole recouvrent des espaces riches intégrés aux dynamiques urbaines et des espaces ruraux en déprise et en voie de désertification."
+    - "Étudier des cas laissés au choix du professeur, éventuellement en comparant « Nords » et « Suds »."
+  horsProgramme:
+    - "Techniques agricoles détaillées et statistiques économiques."
+    - "Cas imposé : le programme laisse le choix au professeur."
+comprendre: |
+  Dans certains espaces, il y a **peu d'habitants** mais on y pratique une **agriculture** importante : champs, élevage, vignes,
+  vergers. On les appelle des espaces de faible densité **à vocation agricole**.
+  Ils sont très divers. Certains sont **riches** et **intégrés aux dynamiques urbaines** : ils produisent pour les
+  villes, utilisent des machines modernes, sont bien reliés par des routes et des marchés, et leurs habitants dépendent
+  de la ville proche (pour le travail, les commerces, les services). D'autres sont des **espaces ruraux en déprise** : les
+  jeunes partent vers les villes, les exploitations ferment, les services (écoles, commerces, médecins)
+  disparaissent, les terres peuvent être abandonnées. Quand la population baisse beaucoup, on parle de **désertification**
+  (au sens de « se vider de ses habitants », à ne pas confondre avec l'avancée du désert).
+  Les cas étudiés sont laissés au choix du professeur ; on peut comparer un espace d'un pays développé (« Nord ») et d'un pays
+  en développement (« Sud »). Les adaptations et les problèmes diffèrent : mécanisation, accès à l'eau, aux routes, aux services.
+methode:
+  etapes:
+    - "Localiser l'espace étudié, repérer la ville la plus proche."
+    - "Observer le paysage (champs, élevage, habitat) sur la photographie ou le document."
+    - "Repérer ce qui montre la richesse (machines, routes, marchés) ou la déprise (maisons fermées, terres en friche)."
+    - "Identifier le lien avec la ville (travail, vente, services)."
+    - "Conclure : « Cet espace est … car … »"
+  redaction: "Modèle : « Cet espace est peu peuplé mais … On le voit à … Il est relié à la ville par … / Il perd des habitants car … »"
+exemples:
+  - enonce: "Question de cours : « Tous les espaces agricoles de faible densité sont-ils en difficulté ? »"
+    solution: "Non : certains sont riches et liés aux villes (productions pour les marchés urbains), d'autres sont en déprise et perdent des habitants."
+  - enonce: "Dans une région agricole proche d'une grande ville, des exploitations vendent leur production sur les marchés urbains et les habitants travaillent parfois en ville."
+    solution: "C'est un espace agricole riche, intégré aux dynamiques urbaines."
+    commentaire: "Cas au choix du professeur (par exemple une grande région céréalière)."
+  - enonce: "Dans une zone rurale isolée, l'école a fermé, les jeunes partent à la ville, des fermes sont abandonnées."
+    solution: "C'est un espace rural en déprise, qui se désertifie : il perd ses habitants et ses services."
+contreExemples:
+  - enonce: "« Faible densité veut dire espace pauvre et abandonné. »"
+    pourquoiFaux: "Certains espaces agricoles de faible densité sont riches et intégrés aux villes."
+  - enonce: "« Désertification veut toujours dire que le désert avance. »"
+    pourquoiFaux: "Ici, le mot désigne un espace qui se vide de ses habitants. L'avancée du désert est un autre phénomène."
+erreursFrequentes:
+  - erreur: "Penser que la campagne est toujours isolée de la ville."
+    cause: "On oppose souvent ville et campagne sans voir leurs liens."
+    commentAider: "Faire repérer sur un document les flux entre campagne et ville (produits, travailleurs, services)."
+expliquer:
+  - "Demander d'où vient le contenu de l'assiette et de combien de kilomètres, pour relier campagne et ville."
+  - "Comparer deux photos de campagne (une dynamique, une en déprise) et lister les différences."
+questions:
+  - question: "Que veut dire « vocation agricole » ?"
+    reponseAttendue: "Que l'espace est surtout utilisé pour l'agriculture."
+  - question: "Donne un signe qu'un espace rural est en déprise."
+    reponseAttendue: "Fermeture d'écoles ou de commerces, départ des jeunes, terres abandonnées."
+  - question: "Pourquoi certains espaces agricoles sont-ils riches ?"
+    reponseAttendue: "Ils produisent pour les marchés urbains, sont bien équipés et reliés aux villes."
+  - question: "Les cas étudiés sont-ils imposés par le programme ?"
+    reponseAttendue: "Non, ils sont au choix du professeur."
+vocabulaire:
+  - terme: "espace rural"
+    definition: "Espace de campagne peu densément peuplé, où l'agriculture est importante."
+  - terme: "déprise"
+    definition: "Abandon progressif d'activités et de terres, accompagné d'un départ des habitants."
+  - terme: "désertification (humaine)"
+    definition: "Ici, fait pour un espace de se vider de ses habitants."
+  - terme: "vocation agricole"
+    definition: "Orientation d'un espace vers l'agriculture."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque des comparaisons entre les « Nords » et les « Suds ».
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

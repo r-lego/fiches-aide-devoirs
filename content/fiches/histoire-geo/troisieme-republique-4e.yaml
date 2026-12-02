@@ -1,0 +1,91 @@
+id: histoire-geo/troisieme-republique-4e
+titre: "La Troisième République : unité nationale et culture républicaine, progressiste et laïque"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.histoire.t3-troisieme-republique
+prerequis:
+  - histoire-geo/vote-1815-1870-4e
+voirAussi: []
+dureeLecture: 6
+enBref: >
+  Après la défaite de 1870 et la Commune de 1871, la Troisième République s'installe. Elle construit une culture républicaine, progressiste
+  et laïque, à l'école, à la mairie, à la caserne, mais reste discutée et contestée jusqu'à la loi de séparation des Églises et de l'État (1905).
+programme:
+  attendus:
+    - "Comprendre l'enjeu de réaliser l'unité nationale autour de la République après 1870 et 1871."
+    - "Voir comment l'école, la municipalité et la caserne deviennent des lieux d'une culture républicaine progressiste et laïque."
+    - "Comprendre que de son installation à la loi de Séparation des Églises et de l'État, la République est encore discutée et contestée."
+  horsProgramme:
+    - "Détail des gouvernements successifs et des lois constitutionnelles."
+    - "Débats juridiques détaillés sur la laïcité : ils sont repris en enseignement moral et civique."
+comprendre: |
+  Question : comment la République s'installe-t-elle durablement en France après 1870 ?
+  En 1870, l'empereur Napoléon III est vaincu par la Prusse. Le 4 septembre 1870, la République est proclamée. En 1871, la guerre se termine par la perte de l'Alsace
+  et d'une partie de la Lorraine, et Paris connaît la Commune (mars-mai 1871), un soulèvement durement réprimé. Les lois constitutionnelles de 1875 installent
+  la **Troisième République**. L'enjeu est alors de construire l'**unité nationale** autour de la République. Les républicains agissent dans plusieurs lieux :
+  l'**école** (les lois de Jules Ferry rendent l'école primaire gratuite en 1881, obligatoire et laïque en 1882), la **mairie** (les maires sont élus par les conseils
+  municipaux depuis la loi de 1884), la **caserne** (le service militaire fait mélanger les jeunes de toute la France). Les symboles se diffusent : la Marseillaise,
+  le 14 juillet (fête nationale depuis 1880), le drapeau tricolore. Cette culture est **progressiste** (confiance dans la science et le progrès) et **laïque**
+  (séparation entre les affaires de l'État et celles des religions). Mais la République est discutée : des monarchistes et une partie des catholiques s'y opposent,
+  et l'affaire Dreyfus (à partir de 1894) divise le pays. La loi du 9 décembre 1905 sépare les Églises et l'État.
+  Pour l'adulte : le mot « laïque » veut dire que l'État est neutre ; ce n'est pas être contre la religion.
+methode:
+  etapes:
+    - "Placer sur une frise : 1870, 1875, 1881-1882, 1884, 1905."
+    - "Pour chaque lieu (école, mairie, caserne), noter ce qu'on y apprend ou pratique de républicain."
+    - "Analyser un document (photographie de classe, affiche, loi) : auteur, date, point de vue."
+    - "Se demander qui soutient la République et qui la conteste."
+    - "Rédiger : j'explique comment la République s'installe, avec un lieu et une date précis."
+exemples:
+  - enonce: "Que décident les lois scolaires de Jules Ferry (1881-1882) ?"
+    solution: "L'école primaire devient gratuite (1881), puis obligatoire et laïque (1882) : les enfants de 6 à 13 ans y apprennent à lire, écrire, compter, ainsi que l'histoire et la morale civique."
+    commentaire: "L'école est le lieu principal où se construit la culture républicaine."
+  - enonce: "Pourquoi la caserne est-elle un lieu républicain ?"
+    solution: "Grâce au service militaire, des jeunes hommes de toutes les régions et de tous les milieux se côtoient, parlent français et partagent des symboles communs."
+    commentaire: "Le service militaire s'impose peu à peu à tous les hommes valides."
+  - enonce: "Que change la loi du 9 décembre 1905 ?"
+    solution: "Elle sépare les Églises et l'État : la République ne reconnaît ni ne subventionne aucun culte et garantit la liberté de conscience et le libre exercice des cultes."
+    commentaire: "Elle fait suite à de longs conflits entre républicains et catholiques."
+contreExemples:
+  - enonce: "« La Troisième République est acceptée par tous les Français dès 1870. »"
+    pourquoiFaux: "Les monarchistes et une partie des catholiques la contestent, et des crises (affaire Dreyfus) la secouent jusque dans les années 1900."
+  - enonce: "« Laïque veut dire contre la religion. »"
+    pourquoiFaux: "La laïcité sépare l'État des religions : l'État est neutre, chacun est libre de croire ou de ne pas croire."
+erreursFrequentes:
+  - erreur: "Confondre 1871 (Commune) et 1870 (début de la République)."
+    cause: "Les deux événements se suivent et l'élève les mélange."
+    commentAider: "Associer : 4 septembre 1870 = proclamation de la République ; 1871 = défaite finale et Commune ; 1875 = lois constitutionnelles."
+expliquer:
+  - "Observer la mairie de sa commune : que voit-on au fronton, quels symboles (drapeau, devise, buste de Marianne) ?"
+  - "Comparer l'école d'avant et d'après les lois Ferry : qui y allait, à quel âge, pour apprendre quoi ?"
+  - "Faire expliquer à l'oral ce que veut dire « l'école est gratuite, obligatoire et laïque »."
+questions:
+  - question: "Qu'est-ce que l'enjeu de l'unité nationale après 1870 ?"
+    reponseAttendue: "Réunir les Français autour de la République après la défaite, malgré les divisions politiques et religieuses."
+  - question: "Cite trois lieux où se construit la culture républicaine."
+    reponseAttendue: "L'école, la mairie (municipalité) et la caserne."
+  - question: "Que dit la loi de 1905 ?"
+    reponseAttendue: "La séparation des Églises et de l'État, avec la liberté de conscience."
+  - question: "Pourquoi la République est-elle encore discutée à ses débuts ?"
+    reponseAttendue: "Parce que des monarchistes et des catholiques s'y opposent et que des crises, comme l'affaire Dreyfus, divisent les Français."
+vocabulaire:
+  - terme: "laïcité"
+    definition: "Principe de séparation entre l'État et les religions : l'État est neutre et garantit la liberté de conscience."
+  - terme: "République"
+    definition: "Régime où le chef de l'État n'est pas héréditaire et où le pouvoir s'exerce au nom du peuple."
+  - terme: "unité nationale"
+    definition: "Sentiment d'appartenir à une même nation, malgré les différences."
+  - terme: "service militaire"
+    definition: "Obligation pour les hommes de servir un temps dans l'armée."
+  - terme: "municipalité"
+    definition: "Administration d'une commune, dirigée par le maire."
+pourAllerPlusLoin: |
+  Facultatif : l'affaire Dreyfus (condamnation d'un officier en 1894, réhabilité en 1906) a montré les tensions de la société. La Troisième République dure jusqu'en 1940 (étudiée en 3e).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

@@ -1,0 +1,80 @@
+id: emc/interet-general-6e
+titre: "L'intérêt général : l'intérêt commun de tous"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.representer-interet-general.interet-general
+prerequis: []
+voirAussi:
+  - emc/representation-vote-6e
+  - emc/edd-6e
+dureeLecture: 4
+enBref: >
+  L'intérêt général est l'intérêt commun de tous les membres de la société. Il n'est pas toujours compatible
+  avec l'intérêt de chacun. Dans une perspective de développement durable, il tient aussi compte des
+  générations futures.
+programme:
+  attendus:
+    - "Définir l'intérêt général comme l'intérêt commun de tous les membres de la société."
+    - "Comprendre qu'il n'est pas toujours compatible avec les intérêts de chacun."
+    - "Comprendre que, dans une perspective de développement durable, la définition de l'intérêt général prend en compte les générations futures."
+  horsProgramme:
+    - "Les théories philosophiques de l'intérêt général (volonté générale, utilitarisme…) : ce n'est pas demandé en 6e."
+comprendre: |
+  Chacun a des intérêts personnels : jouer plus longtemps, avoir un trajet plus court, avoir plus de place. La
+  société a aussi des besoins communs : des écoles, des hôpitaux, des routes, un environnement sain. L'**intérêt
+  général** est l'intérêt commun de tous les membres de la société. Il n'est pas la somme des envies de chacun
+  et il n'est pas toujours compatible avec elles : par exemple, une route ou une école nouvelle peut déranger
+  les voisins tout en servant tout le monde.
+  Dans une perspective de **développement durable**, on ne pense pas seulement aux gens d'aujourd'hui : la
+  définition de l'intérêt général prend en compte les **générations futures**, c'est-à-dire ceux qui vivront
+  après nous. Le programme propose de passer du geste individuel (éteindre la lumière) à l'action publique
+  (décision d'un conseil, d'une collectivité, de l'État).
+  Pour l'adulte qui aide : demander « qui est concerné par cette décision, et qui sera concerné plus tard ? »
+methode:
+  etapes:
+    - "Décrire la situation et les personnes concernées."
+    - "Distinguer les intérêts particuliers (ce que veut chacun) du besoin commun."
+    - "Se demander si la décision sert tous les membres de la société, y compris ceux de demain."
+    - "Conclure : quelle décision sert l'intérêt général, et à qui impose-t-elle une contrainte ?"
+exemples:
+  - enonce: "Le collège décide de trier les déchets à la cantine, ce qui demande un effort à chaque élève. Est-ce un choix d'intérêt général ?"
+    solution: "Oui : il répond à un besoin commun (réduire les déchets, protéger l'environnement) et profite aussi aux générations futures, même s'il demande un effort individuel."
+    commentaire: "Les éco-délégués peuvent être à l'origine de ce type de décision."
+  - enonce: "Une commune veut construire une école ; certains riverains préfèrent garder le terrain libre. Quel est le conflit ?"
+    solution: "Intérêt général (accueillir les enfants) contre intérêt particulier des riverains. La décision est prise par les élus, après discussion."
+    commentaire: "Montrer qu'un intérêt particulier est légitime mais n'est pas forcément prioritaire."
+contreExemples:
+  - enonce: "« L'intérêt général, c'est ce que veut la majorité des gens à un moment donné. »"
+    pourquoiFaux: "L'intérêt général est l'intérêt commun de tous les membres de la société ; il tient aussi compte des générations futures, qui ne votent pas encore."
+  - enonce: "« Ce qui est bon pour moi est forcément bon pour tous. »"
+    pourquoiFaux: "L'intérêt de chacun n'est pas toujours compatible avec celui des autres, et c'est pourquoi il faut décider ensemble."
+erreursFrequentes:
+  - erreur: "Confondre intérêt général et intérêt personnel."
+    cause: "Les élèves raisonnent d'abord à partir de leur propre situation."
+    commentAider: "Demander : « Qui d'autre est concerné ? Qui le sera dans dix ans ? »"
+expliquer:
+  - "Utiliser l'exemple du dernier jouet à partager à plusieurs : chacun veut le garder, la règle commune permet à tous d'en profiter."
+  - "Prendre une décision du collège (tri, économies d'énergie) et la décrire de deux points de vue : élève et collectivité."
+questions:
+  - question: "Donne une définition de l'intérêt général."
+    reponseAttendue: "C'est l'intérêt commun de tous les membres de la société."
+  - question: "Pourquoi l'intérêt général n'est-il pas toujours compatible avec l'intérêt de chacun ?"
+    reponseAttendue: "Parce qu'une décision utile à tous peut gêner certaines personnes ; il faut alors arbitrer collectivement."
+  - question: "Que veut dire « prendre en compte les générations futures » ?"
+    reponseAttendue: "Choisir en pensant aussi à ceux qui vivront plus tard, par exemple en protégeant l'environnement."
+vocabulaire:
+  - terme: "intérêt général"
+    definition: "Intérêt commun de tous les membres de la société."
+  - terme: "intérêt particulier"
+    definition: "Intérêt d'une personne ou d'un petit groupe."
+  - terme: "générations futures"
+    definition: "Personnes qui vivront après nous."
+  - terme: "développement durable"
+    definition: "Manière de répondre aux besoins d'aujourd'hui sans compromettre ceux de demain."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-12-02

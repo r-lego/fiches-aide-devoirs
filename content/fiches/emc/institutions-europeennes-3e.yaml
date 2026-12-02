@@ -1,0 +1,95 @@
+id: emc/institutions-europeennes-3e
+titre: "Les institutions européennes et la citoyenneté européenne"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.regles-jeu-democratique.institutions-europeennes
+prerequis:
+  - emc/constitution-ve-republique-3e
+voirAussi:
+  - emc/justice-institutions-judiciaires-4e
+dureeLecture: 7
+enBref: >
+  Depuis l'après-guerre, la démocratie française s'inscrit dans les institutions du Conseil de l'Europe et de l'Union
+  européenne. Elles élargissent le champ du débat et définissent une citoyenneté européenne. Au sein de l'UE, les États membres
+  appliquent le droit communautaire ; un citoyen européen peut faire valoir ses droits devant une juridiction européenne.
+programme:
+  attendus:
+    - "Savoir que la démocratie française s'inscrit, depuis l'après-guerre, dans les institutions du Conseil de l'Europe et de l'Union européenne."
+    - "Comprendre qu'au sein de l'UE les États membres sont tenus d'appliquer le droit communautaire (traités, règlements, directives, décisions de la Cour de justice de l'UE)."
+    - "Comprendre l'idée de citoyenneté européenne : un citoyen européen peut faire valoir ses droits devant une juridiction européenne (Cour de justice de l'Union européenne ou Cour européenne des droits de l'homme)."
+    - "Présenter les institutions européennes à partir d'un exemple de question débattue au niveau européen, en distinguant ce qui relève de la souveraineté des États et ce qui relève d'une logique supranationale."
+  horsProgramme:
+    - "L'histoire détaillée de la construction européenne : relève de l'histoire."
+    - "Les débats politiques sur l'avenir de l'Union : la fiche reste factuelle."
+comprendre: |
+  Plusieurs organisations européennes existent et il ne faut pas les confondre. Le **Conseil de l'Europe** (créé en 1949, siège à
+  Strasbourg) défend les droits de l'homme et la démocratie ; il a adopté la **Convention européenne des droits de l'homme** (1950), dont
+  le respect est contrôlé par la **Cour européenne des droits de l'homme**. L'**Union européenne (UE)**, qui compte 27 États membres,
+  a des institutions propres : le **Parlement européen** (élu au suffrage universel direct), le **Conseil européen** (chefs d'État
+  ou de gouvernement), le **Conseil de l'Union européenne** (ministres des États), la **Commission européenne** (propose les textes et veille
+  à leur application) et la **Cour de justice de l'Union européenne** (Luxembourg).
+  Les États membres de l'UE doivent appliquer le **droit communautaire** : traités, **règlements** (applicables directement), **directives**
+  (objectifs à atteindre, que chaque État transpose dans son droit) et décisions de la Cour de justice. Certaines compétences relèvent
+  de la souveraineté des États, d'autres d'une logique **supranationale**.
+  La **citoyenneté européenne**, créée par le traité de Maastricht (1992), s'ajoute à la citoyenneté nationale : liberté de circuler et
+  de s'installer dans l'Union, vote aux élections européennes et municipales dans le pays de résidence, droits garantis par la
+  Charte des droits fondamentaux de l'Union européenne.
+methode:
+  etapes:
+    - "Choisir une question débattue au niveau européen (environnement, numérique, droits des consommateurs…)."
+    - "Repérer qui propose, qui décide, qui contrôle l'application, qui juge."
+    - "Distinguer ce qui relève de chaque État (souveraineté) et ce qui est décidé en commun (logique supranationale)."
+    - "Identifier le type de texte : règlement, directive, décision."
+    - "Dire comment un citoyen peut faire valoir ses droits (juridiction nationale, juridiction européenne)."
+exemples:
+  - enonce: "La Cour européenne des droits de l'homme et la Cour de justice de l'Union européenne : même institution ?"
+    solution: "Non. La Cour européenne des droits de l'homme (Strasbourg) dépend du Conseil de l'Europe et contrôle la Convention européenne des droits de l'homme ; la Cour de justice de l'Union européenne (Luxembourg) dépend de l'UE et veille au respect du droit de l'Union."
+    commentaire: "Confusion fréquente : bien associer chaque cour à son organisation."
+  - enonce: "Une directive européenne fixe un objectif à atteindre. Que doit faire la France ?"
+    solution: "Transposer la directive dans son droit national, c'est-à-dire adopter les règles nécessaires pour atteindre l'objectif fixé."
+    commentaire: "Le règlement s'applique directement ; la directive demande une transposition."
+  - enonce: "Une Française installée dans un autre État de l'UE peut-elle voter aux élections municipales de sa commune de résidence ?"
+    solution: "Oui, en tant que citoyenne européenne, dans les conditions fixées par la loi (inscription sur les listes électorales)."
+    commentaire: "Un exemple de droit lié à la citoyenneté européenne."
+contreExemples:
+  - enonce: "« Le Conseil de l'Europe et l'Union européenne, c'est la même chose. »"
+    pourquoiFaux: "Ce sont deux organisations différentes : le Conseil de l'Europe (1949) défend les droits de l'homme et la démocratie ; l'Union européenne a des institutions propres et crée un droit appliqué par ses États membres."
+  - enonce: "« Le Parlement européen et le Conseil européen sont la même institution. »"
+    pourquoiFaux: "Le Parlement européen est élu par les citoyens ; le Conseil européen réunit les chefs d'État ou de gouvernement. Il ne faut pas non plus les confondre avec le Conseil de l'Union européenne ni avec le Conseil de l'Europe."
+erreursFrequentes:
+  - erreur: "Confondre les différents « Conseils » et « Cours »."
+    cause: "Noms très proches : Conseil européen, Conseil de l'UE, Conseil de l'Europe."
+    commentAider: "Faire un tableau : organisation (UE ou Conseil de l'Europe), institution, rôle, ville."
+  - erreur: "Croire que l'UE remplace les États."
+    cause: "On entend que « Bruxelles décide »."
+    commentAider: "Distinguer les domaines décidés en commun et ceux qui restent de la compétence des États ; les États membres participent aux décisions."
+expliquer:
+  - "Partir d'un exemple concret et local (financement d'un projet européen, passeport, euro, règle de sécurité d'un produit) pour voir l'effet de l'Europe dans la vie quotidienne."
+  - "Faire un tableau des institutions (Parlement européen, Conseil européen, Conseil de l'UE, Commission, Cour de justice) avec une phrase de rôle chacune."
+  - "Pour le brevet, savoir situer ces institutions, citer deux droits liés à la citoyenneté européenne et donner un exemple de droit communautaire."
+questions:
+  - question: "Quelle différence entre Conseil de l'Europe et Union européenne ?"
+    reponseAttendue: "Le Conseil de l'Europe (1949) défend droits de l'homme et démocratie (Cour européenne des droits de l'homme) ; l'UE a des institutions propres et un droit commun appliqué par ses membres."
+  - question: "Que sont un règlement et une directive européens ?"
+    reponseAttendue: "Un règlement s'applique directement dans les États ; une directive fixe un objectif que chaque État doit transposer dans son droit."
+  - question: "Quels droits un citoyen européen possède-t-il ?"
+    reponseAttendue: "Par exemple : circuler et s'installer dans l'Union, voter aux élections européennes et municipales dans le pays de résidence, faire valoir ses droits devant une juridiction européenne."
+  - question: "Donne deux institutions de l'Union européenne et leur rôle."
+    reponseAttendue: "Par exemple : Parlement européen (élu, vote les textes) ; Commission européenne (propose les textes, veille à leur application) ; Cour de justice de l'UE (veille au respect du droit)."
+vocabulaire:
+  - terme: "droit communautaire"
+    definition: "Droit de l'Union européenne (traités, règlements, directives, décisions) que les États membres doivent appliquer."
+  - terme: "supranational"
+    definition: "Qui est au-dessus des États, dans les domaines où ils ont décidé de mettre leurs compétences en commun."
+  - terme: "citoyenneté européenne"
+    definition: "Statut de toute personne ayant la nationalité d'un État membre de l'UE, qui lui donne des droits européens."
+  - terme: "directive"
+    definition: "Texte européen qui fixe un objectif à atteindre, que chaque État transpose dans son droit."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque la visite d'institutions européennes ou la rencontre avec un élu. On peut aussi
+  chercher comment un citoyen peut s'adresser au Parlement européen (pétition) ou participer à une initiative citoyenne européenne.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

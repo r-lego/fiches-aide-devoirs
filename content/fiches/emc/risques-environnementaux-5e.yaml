@@ -1,0 +1,95 @@
+id: emc/risques-environnementaux-5e
+titre: "Risques environnementaux : prévention, secours et solidarité"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.solidarite-echelles.risques-environnementaux
+prerequis:
+  - emc/solidarite-fraternite-impot-5e
+  - emc/edd-6e
+voirAussi:
+  - emc/risques-sociaux-securite-sociale-5e
+  - emc/police-environnement-incendies-4e
+dureeLecture: 5
+enBref: >
+  Pollutions, incendies, catastrophes naturelles liées ou non au changement climatique : les risques environnementaux
+  demandent des moyens à toutes les échelles, pour la prévention, la mise en sécurité des personnes, l'aide aux victimes
+  et la reconstruction. La loi du 13 août 2004 affirme que la sécurité civile est l'affaire de tous.
+programme:
+  attendus:
+    - "Connaître les risques environnementaux (pollutions, incendies, catastrophes naturelles liées ou non au changement climatique)."
+    - "Comprendre qu'ils nécessitent la mobilisation de moyens à toutes les échelles, pour la prévention, la mise en sécurité des personnes, l'aide aux victimes et la reconstruction (loi du 13 août 2004)."
+    - "Étudier à partir d'un territoire touché par une catastrophe comment se déploie la solidarité nationale (forces de sécurité intérieure, services de l'État, prise en charge des victimes, reconstruction)."
+    - "Comprendre que la sécurité civile est l'affaire de tous et que la prévention est importante."
+  horsProgramme:
+    - "Les causes scientifiques détaillées du changement climatique : traitées dans d'autres disciplines."
+    - "Les polémiques sur la politique environnementale : la fiche reste factuelle."
+comprendre: |
+  Un **risque environnemental** est un danger lié à l'environnement qui peut toucher les personnes : pollution (de l'air, de l'eau,
+  des sols), incendie, inondation, tempête, séisme et autres catastrophes naturelles, qu'elles soient liées ou non au changement
+  climatique. Il y a aussi des pollutions « lentes et invisibles », liées aux activités humaines, dont les effets sur la santé
+  apparaissent avec le temps.
+  Face à ces risques, il faut agir à toutes les échelles (commune, département, région, État) et à plusieurs moments : la
+  **prévention** (limiter les risques, informer, préparer), la **mise en sécurité** des personnes (alerte, évacuation, secours),
+  l'**aide aux victimes** et la **reconstruction**. Les sapeurs-pompiers, la sécurité civile, la police et la gendarmerie
+  interviennent, ainsi que les services de l'État et les collectivités.
+  La **loi du 13 août 2004** (modernisation de la sécurité civile) pose le principe : la sécurité civile est l'affaire de tous.
+  Chacun peut y contribuer : connaître les consignes, respecter les alertes, apprendre les gestes qui sauvent, ou s'engager (par exemple
+  avec les cadets de la sécurité civile).
+methode:
+  etapes:
+    - "Nommer le risque (pollution, incendie, inondation…) et le territoire concerné."
+    - "Distinguer les moments : prévention, alerte et mise en sécurité, secours, aide aux victimes, reconstruction."
+    - "Repérer les acteurs à chaque moment et leur échelle (commune, département, région, État)."
+    - "Dire ce que chacun peut faire (connaître les consignes, respecter l'alerte)."
+    - "Conclure : en quoi la solidarité nationale se manifeste-t-elle dans ce cas ?"
+exemples:
+  - enonce: "Une commune est touchée par une inondation. Place dans l'ordre : reconstruction, alerte et évacuation, secours, préparation du plan de la commune."
+    solution: "Préparation (prévention) ; alerte et évacuation (mise en sécurité) ; secours ; puis aide aux victimes et reconstruction."
+    commentaire: "Les quatre temps du programme : prévention, mise en sécurité, aide aux victimes, reconstruction."
+  - enonce: "Un feu de forêt menace des habitations. Qui intervient ?"
+    solution: "Les sapeurs-pompiers et la sécurité civile pour éteindre et secourir ; la police et la gendarmerie pour sécuriser et évacuer ; la commune et l'État pour héberger et accompagner les victimes."
+    commentaire: "Illustre la complémentarité entre les forces de sécurité intérieure et les services de l'État."
+  - enonce: "Une rivière est polluée par une activité industrielle depuis des années, sans que cela se voie. De quel type de risque s'agit-il ?"
+    solution: "D'un risque environnemental de type pollution lente et invisible, lié aux activités humaines, qui peut avoir des répercussions sur la santé publique et appelle des politiques de gestion des risques (par exemple sur la qualité des eaux)."
+    commentaire: "Le programme demande d'envisager aussi ces pollutions lentes, pas seulement les catastrophes spectaculaires."
+contreExemples:
+  - enonce: "« Les risques environnementaux concernent seulement les catastrophes naturelles. »"
+    pourquoiFaux: "Ils comprennent aussi les pollutions (parfois lentes et invisibles) et les incendies ; certains sont liés aux activités humaines."
+  - enonce: "« Quand il y a une catastrophe, il n'y a rien à faire avant ; la prévention ne sert à rien. »"
+    pourquoiFaux: "La prévention fait partie des quatre temps de l'action publique (prévention, mise en sécurité, aide aux victimes, reconstruction) ; la loi de 2004 en souligne l'importance."
+erreursFrequentes:
+  - erreur: "Penser que seuls les secours professionnels agissent."
+    cause: "L'élève voit les pompiers à la télévision et pas son propre rôle."
+    commentAider: "Demander : « Que peut faire un citoyen avant, pendant, après ? » (connaître les consignes, respecter l'alerte, aider les voisins)."
+  - erreur: "Oublier la reconstruction et l'aide aux victimes."
+    cause: "Les médias montrent surtout le moment de la catastrophe."
+    commentAider: "Chercher ce qui se passe quelques semaines après une catastrophe : hébergement, indemnisation, réparation des bâtiments."
+expliquer:
+  - "Partir d'un exercice d'évacuation de l'établissement : quels étaient les gestes, qui donnait l'alerte, qui guidait ? C'est la sécurité civile à l'échelle de l'école."
+  - "Dessiner une frise en quatre temps (avant, pendant, juste après, longtemps après) et y placer les acteurs d'une catastrophe réelle étudiée en classe."
+  - "Pour la pollution lente, comparer avec une fuite d'eau cachée : on ne la voit pas tout de suite, mais ses effets s'accumulent."
+questions:
+  - question: "Cite trois exemples de risques environnementaux."
+    reponseAttendue: "Par exemple : pollutions, incendies, inondations ou autres catastrophes naturelles."
+  - question: "Quels sont les quatre temps de l'action face à un risque environnemental ?"
+    reponseAttendue: "La prévention, la mise en sécurité des personnes, l'aide aux victimes et la reconstruction."
+  - question: "Que dit la loi du 13 août 2004 ?"
+    reponseAttendue: "Elle porte sur la modernisation de la sécurité civile et affirme que la sécurité civile est l'affaire de tous."
+  - question: "Quels acteurs interviennent lors d'une catastrophe ?"
+    reponseAttendue: "Sapeurs-pompiers et sécurité civile, police et gendarmerie, services de l'État, collectivités, associations."
+vocabulaire:
+  - terme: "risque environnemental"
+    definition: "Danger lié à l'environnement (pollution, incendie, catastrophe naturelle…) qui peut toucher les personnes."
+  - terme: "sécurité civile"
+    definition: "Ensemble des moyens et des actions qui protègent les personnes, les biens et l'environnement face aux risques et aux catastrophes."
+  - terme: "prévention"
+    definition: "Ensemble des actions menées avant un risque pour le limiter et préparer la réponse."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque le dispositif des cadets de la sécurité civile et l'étude de pollutions lentes
+  (expositions à des polluants, qualité des eaux). On peut aussi rechercher les risques majeurs de sa commune (document
+  d'information communal) et le numéro d'urgence européen, le 112.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

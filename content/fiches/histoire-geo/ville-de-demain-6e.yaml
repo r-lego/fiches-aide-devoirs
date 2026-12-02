@@ -1,0 +1,87 @@
+id: histoire-geo/ville-de-demain-6e
+titre: "La ville de demain : imaginer une ville durable"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.habiter-metropole
+prerequis:
+  - histoire-geo/metropoles-habitants-6e
+voirAussi: []
+dureeLecture: 4
+enBref: >
+  Dans le cadre d'une initiation à la prospective, les élèves imaginent la ville du futur : se déplacer, se
+  nourrir, construire, vivre ensemble et respecter l'environnement. Il s'agit de proposer des solutions possibles
+  en réfléchissant au développement durable.
+programme:
+  attendus:
+    - "S'initier à la prospective territoriale en imaginant la ville du futur."
+    - "Réfléchir à : comment s'y déplacer, comment repenser son approvisionnement, quelles architectures inventer, comment ménager la cohabitation pour mieux vivre ensemble, comment améliorer le développement durable."
+  horsProgramme:
+    - "Plans d'urbanisme précis : on attend des idées justifiées, pas des plans techniques."
+    - "Le sujet peut se prêter à une approche pluridisciplinaire (le programme le dit) : le cadre exact du projet est laissé à l'enseignant."
+comprendre: |
+  La **prospective** consiste à réfléchir aux **futurs possibles** d'un territoire pour mieux préparer les choix d'aujourd'hui.
+  Ce n'est pas deviner l'avenir : on imagine des scénarios à partir de problèmes actuels (pollution, embouteillages, bruit,
+  logement, énergie, chaleur en ville).
+  Pour imaginer la **ville de demain**, le programme invite à se poser cinq questions. **Se déplacer** : plus de transports en
+  commun, de vélos, de marche, moins de voitures. **S'approvisionner** : produire plus près (jardins, toits cultivés), limiter les
+  transports de marchandises, mieux gérer les déchets. **Construire** : des bâtiments qui consomment moins d'énergie, plus
+  d'espaces verts. **Vivre ensemble** : des lieux de rencontre, du logement pour tous, des quartiers accessibles. **Améliorer le
+  développement durable** : un développement qui répond aux besoins d'aujourd'hui sans empêcher les générations futures de répondre aux leurs, en
+  tenant compte de l'économie, de la société et de l'environnement.
+  Il n'y a pas une seule bonne ville du futur : on compare les propositions, on les justifie et on regarde leurs avantages et leurs limites.
+methode:
+  etapes:
+    - "Partir d'un problème réel de la ville étudiée (transports, pollution, logement)."
+    - "Choisir un ou deux axes (se déplacer, se nourrir, construire, vivre ensemble)."
+    - "Proposer une solution et dire en quoi elle aide l'environnement et les habitants."
+    - "Se demander quelles sont ses limites (coût, place, accueil par les habitants)."
+    - "Présenter le projet (croquis, schéma, texte court) à l'oral ou à l'écrit."
+  redaction: "Modèle : « Dans la ville de demain, pour se déplacer, on … Cela permet de … Mais il faudra aussi … »"
+exemples:
+  - enonce: "Question de cours : « Que veut dire développement durable pour une ville ? »"
+    solution: "Répondre aux besoins des habitants aujourd'hui sans abîmer l'environnement ni priver les générations futures de leurs propres besoins : transports propres, énergie économe, espaces verts, logements pour tous."
+  - enonce: "Proposer une idée pour que les habitants d'un quartier se déplacent moins en voiture."
+    solution: "Créer des pistes cyclables et des lignes de bus fréquentes, rapprocher les commerces et les écoles des logements. Limites : coût, habitudes à changer."
+    commentaire: "Plusieurs réponses sont possibles ; l'important est de justifier."
+  - enonce: "Imaginer comment nourrir les habitants en réduisant les transports de marchandises."
+    solution: "Développer des jardins partagés, des toits cultivés, des marchés de producteurs proches. Limite : la surface disponible est faible en ville."
+contreExemples:
+  - enonce: "« La ville du futur sera forcément pleine de voitures volantes. »"
+    pourquoiFaux: "La prospective ne prédit pas : elle propose des scénarios réalistes à partir des problèmes actuels, en pensant aux effets sur la société et l'environnement."
+  - enonce: "« Une ville durable, c'est une ville avec seulement des arbres. »"
+    pourquoiFaux: "Le développement durable tient compte de l'environnement, mais aussi de l'économie et de la vie sociale."
+erreursFrequentes:
+  - erreur: "Proposer des idées spectaculaires sans les justifier."
+    cause: "On confond imagination et raisonnement géographique."
+    commentAider: "Demander à chaque fois : « À quel problème cela répond-il ? Qui en profite ? Quelles limites ? »"
+expliquer:
+  - "Faire partir de la rue de l'élève : qu'est-ce qui le gêne, qu'est-ce qu'il changerait, et pourquoi ?"
+  - "Faire comparer deux affiches ou croquis de ville du futur et dire laquelle répond le mieux aux cinq questions du programme."
+questions:
+  - question: "Qu'est-ce que la prospective ?"
+    reponseAttendue: "Réfléchir à plusieurs futurs possibles d'un territoire pour mieux préparer les choix d'aujourd'hui."
+  - question: "Propose deux idées pour se déplacer dans la ville de demain."
+    reponseAttendue: "Par exemple : développer les transports en commun, les pistes cyclables, la marche."
+  - question: "Pourquoi réfléchir à la façon de nourrir les habitants ?"
+    reponseAttendue: "Parce que l'approvisionnement entraîne des transports et des déchets ; on peut le repenser avec des productions proches."
+  - question: "Donne un exemple de solution pour mieux vivre ensemble en ville."
+    reponseAttendue: "Par exemple : des espaces de rencontre, du logement accessible à tous, des services de proximité."
+vocabulaire:
+  - terme: "prospective"
+    definition: "Réflexion sur les futurs possibles pour éclairer les décisions du présent."
+  - terme: "développement durable"
+    definition: "Développement qui répond aux besoins actuels sans compromettre ceux des générations futures."
+  - terme: "mobilité"
+    definition: "Façon de se déplacer."
+  - terme: "approvisionnement"
+    definition: "Fait de fournir à une ville ce dont elle a besoin (nourriture, énergie, eau)."
+pourAllerPlusLoin: |
+  Facultatif : un écoquartier est un quartier conçu pour limiter son impact sur l'environnement. Cette notion peut servir de cas d'étude au choix du professeur.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

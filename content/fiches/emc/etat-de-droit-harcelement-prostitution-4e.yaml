@@ -1,0 +1,91 @@
+id: emc/etat-de-droit-harcelement-prostitution-4e
+titre: "État de droit et libertés : harcèlement, cyberharcèlement et lutte contre la prostitution"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.4e.transversaux.evars-etat-de-droit-libertes
+prerequis:
+  - emc/harcelement-discours-haine-5e
+  - emc/etat-de-droit-hierarchie-normes-4e
+voirAussi:
+  - emc/libertes-individuelles-collectives-4e
+dureeLecture: 5
+enBref: >
+  Dans un État de droit, la liberté de chacun s'arrête là où commencent les droits des autres. Le harcèlement et le
+  cyberharcèlement portent atteinte à la dignité et sont punis par la loi. La lutte contre la prostitution montre comment le droit
+  protège des personnes vulnérables, en particulier les mineurs.
+programme:
+  attendus:
+    - "Relier l'État de droit et les libertés à des questions d'éducation à la vie affective, relationnelle et sexuelle : harcèlement, cyberharcèlement, lutte contre la prostitution."
+    - "Comprendre que la liberté de chacun est limitée par le respect des droits d'autrui, que la loi protège la dignité de la personne et que l'État agit pour protéger les personnes vulnérables."
+  horsProgramme:
+    - "Les peines précises et les articles du Code pénal : on retient que ces faits sont punis par la loi."
+    - "Toute description détaillée : la fiche reste centrée sur les principes, la loi et la protection."
+comprendre: |
+  Dans un **État de droit**, les libertés de chacun sont garanties, mais elles sont limitées par les droits des autres et par la loi.
+  Le **harcèlement** (comportements hostiles répétés visant une personne) est un délit ; depuis 2022, le harcèlement scolaire est
+  reconnu comme tel. Quand il a lieu par le numérique, on parle de **cyberharcèlement** : l'utilisation d'un service en ligne
+  est considérée comme une circonstance aggravante, car les propos peuvent être vus par beaucoup et rester longtemps visibles.
+  Chacun reste libre de ses opinions et de s'exprimer, mais pas de porter atteinte à la dignité d'autrui.
+  Le même principe de **protection de la dignité de la personne** explique la **lutte contre la prostitution**. En France, la loi du
+  13 avril 2016 vise à renforcer cette lutte : elle sanctionne l'achat d'actes sexuels et accompagne les personnes prostituées pour
+  qu'elles puissent sortir de cette situation. La prostitution de mineurs est interdite : les mineurs sont considérés comme des
+  victimes à protéger et les personnes qui y ont recours sont poursuivies.
+  Dans ces domaines, le rôle de l'État est de protéger les personnes vulnérables, de punir les auteurs et d'aider les victimes. En cas
+  de besoin, il faut en parler à un adulte de confiance (3020 pour le harcèlement scolaire, 3018 pour les violences numériques, 119 pour l'enfance en danger).
+methode:
+  etapes:
+    - "Identifier la liberté invoquée (s'exprimer, s'amuser, circuler en ligne…)."
+    - "Se demander si elle porte atteinte à la dignité ou aux droits d'une autre personne."
+    - "Repérer le texte ou le principe qui l'interdit (loi, dignité de la personne humaine)."
+    - "Repérer qui protège (école, justice, police, associations) et vers qui se tourner."
+    - "Conclure : en quoi cette limite protège-t-elle la liberté de tous ?"
+exemples:
+  - enonce: "Des élèves créent un groupe en ligne pour se moquer d'un camarade chaque jour. Qu'en dit le droit ?"
+    solution: "C'est du cyberharcèlement : des comportements répétés qui visent une personne. Le harcèlement scolaire est un délit depuis 2022 et le fait que ce soit en ligne est une circonstance aggravante."
+    commentaire: "L'argument « c'est pour rire » ne change rien au caractère interdit du comportement."
+  - enonce: "Un élève dit : « J'ai le droit de dire ce que je veux, c'est la liberté d'expression. » Pour lui répondre, quel principe faut-il rappeler ?"
+    solution: "La liberté s'arrête là où commencent les droits des autres (article 4 de la Déclaration de 1789) ; la liberté d'expression a des limites, notamment l'injure, le harcèlement et la provocation à la haine."
+    commentaire: "Revient sur la fiche « Libertés individuelles et collectives »."
+  - enonce: "Pourquoi la loi considère-t-elle les mineurs comme des victimes dans les situations de prostitution ?"
+    solution: "Parce que l'État a le devoir de protéger les mineurs, personnes vulnérables, et que leur dignité et leur intégrité doivent être protégées ; ce sont les personnes qui y ont recours qui sont poursuivies."
+    commentaire: "Illustre le droit à la protection de l'enfant."
+contreExemples:
+  - enonce: "« Ce qui se passe sur Internet n'est pas puni comme dans la vraie vie. »"
+    pourquoiFaux: "Le cyberharcèlement est un délit et l'usage d'un service en ligne est une circonstance aggravante."
+  - enonce: "« Chacun peut faire ce qu'il veut de son corps et de sa vie, l'État n'a pas à intervenir pour protéger. »"
+    pourquoiFaux: "L'État a le devoir de protéger la dignité et la sécurité des personnes, en particulier les mineurs et les personnes vulnérables ; la loi fixe des limites et des protections."
+erreursFrequentes:
+  - erreur: "Croire qu'on peut échapper à la loi derrière un pseudonyme."
+    cause: "L'anonymat apparent fait croire à l'impunité."
+    commentAider: "Rappeler que les traces en ligne permettent d'identifier les auteurs, et que les messages peuvent être conservés comme preuves."
+  - erreur: "Confondre protéger et punir la personne qui subit."
+    cause: "Culpabilisation de la victime."
+    commentAider: "Répéter que l'auteur est responsable, que la victime n'a pas à se justifier, et qu'on peut demander de l'aide."
+expliquer:
+  - "Partir du principe simple : ma liberté s'arrête quand elle blesse l'autre. Faire trouver trois exemples en ligne et hors ligne."
+  - "Faire lister avec l'élève les adultes et dispositifs à qui s'adresser (famille, infirmière, enseignant, numéros 3020, 3018, 119)."
+  - "Pour la prostitution, rester sur les principes : dignité, protection, aide, interdiction pour les mineurs ; ne pas entrer dans le détail."
+questions:
+  - question: "Pourquoi le harcèlement n'est-il pas une liberté ?"
+    reponseAttendue: "Parce que la liberté de chacun s'arrête là où commencent les droits des autres ; le harcèlement porte atteinte à la dignité d'une personne et il est puni."
+  - question: "Depuis quand le harcèlement scolaire est-il un délit, et qu'est-ce qui aggrave la situation en ligne ?"
+    reponseAttendue: "Depuis 2022 ; l'utilisation d'un service en ligne est une circonstance aggravante."
+  - question: "Comment la loi traite-t-elle la prostitution des mineurs ?"
+    reponseAttendue: "Elle est interdite ; le mineur est considéré comme une victime à protéger, et les personnes qui y ont recours sont poursuivies."
+  - question: "Vers qui se tourner en cas de harcèlement ou de danger ?"
+    reponseAttendue: "Un adulte de confiance, l'établissement ; les numéros 3020 (harcèlement scolaire), 3018 (violences numériques), 119 (enfance en danger)."
+vocabulaire:
+  - terme: "cyberharcèlement"
+    definition: "Harcèlement qui utilise le numérique ; c'est une circonstance aggravante."
+  - terme: "dignité de la personne humaine"
+    definition: "Principe selon lequel toute personne doit être respectée et ne peut être traitée comme un objet."
+  - terme: "circonstance aggravante"
+    definition: "Élément qui rend une infraction plus gravement punie."
+pourAllerPlusLoin: |
+  Facultatif : le programme propose de relier ces sujets au dispositif de lutte contre le harcèlement de l'établissement. On peut aussi
+  étudier comment la loi du 2 mars 2022 a créé le délit de harcèlement scolaire.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

@@ -1,0 +1,90 @@
+id: histoire-geo/etats-unis-mondialisation-4e
+titre: "L'adaptation du territoire des États-Unis aux nouvelles conditions de la mondialisation"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t3-etats-unis-mondialisation
+prerequis: []
+voirAussi:
+  - histoire-geo/villes-connectees-mondialisation-4e
+dureeLecture: 5
+enBref: >
+  Les États-Unis sont une grande puissance attractive qui accueille d'importants flux migratoires. Leur territoire s'adapte à la mondialisation :
+  certaines régions prospèrent, d'autres ont décliné. L'élève l'étudie à grands traits, surtout à partir de cartes.
+programme:
+  attendus:
+    - "Comprendre que le territoire des États-Unis est un exemple d'adaptation d'une grande puissance attractive aux nouvelles conditions économiques et sociales issues de la mondialisation."
+    - "Savoir que les États-Unis accueillent des flux migratoires importants."
+    - "Poser les problèmes principaux à partir de bases de connaissance géographique, en privilégiant l'analyse cartographique."
+  horsProgramme:
+    - "Étude détaillée de chaque État ou de la politique américaine."
+    - "Débats politiques actuels sur l'immigration : on reste factuel."
+comprendre: |
+  Question : comment le territoire des États-Unis évolue-t-il avec la mondialisation ?
+  Les États-Unis sont un pays très vaste (50 États, environ 330 millions d'habitants en 2020) et la première puissance économique du monde. Leur puissance repose sur l'économie (entreprises mondiales,
+  innovation, dollar), les universités, la culture et l'influence politique et militaire. C'est une puissance **attractive** : elle accueille de nombreux migrants, venus notamment d'Amérique latine
+  (en particulier du Mexique) et d'Asie. Près d'un habitant sur cinq est d'origine hispanique.
+  Le territoire est organisé de façon inégale. La **façade atlantique** du Nord-Est (de Boston à Washington) forme une grande **mégalopole**, aux fonctions financières et politiques importantes. La
+  **façade pacifique** (Californie, avec Los Angeles et la Silicon Valley) est tournée vers l'Asie et les technologies. Le **Sud et l'Ouest**, régions de soleil (**Sun Belt**), attirent habitants et entreprises.
+  À l'inverse, des régions industrielles du Nord-Est et des Grands Lacs (la **Rust Belt**, dont Detroit) ont souffert du déclin de leurs industries face à la concurrence mondiale. Les États-Unis sont aussi reliés au monde
+  par de grands ports, aéroports et réseaux numériques. Les inégalités entre régions et entre habitants restent importantes.
+  Pour l'adulte : le programme demande de poser les problèmes principaux et de privilégier les cartes, sans entrer dans les détails.
+methode:
+  etapes:
+    - "Localiser les États-Unis et leurs grandes régions sur une carte (façades, Sud, Nord-Est, centre)."
+    - "Repérer les villes et les ports principaux, et les flux de population (migrations, déplacements vers le Sud et l'Ouest)."
+    - "Distinguer les régions qui gagnent (Californie, Sud) et celles qui déclinent (Rust Belt)."
+    - "Réaliser un croquis simple : façades maritimes, mégalopole, régions attractives, régions en déclin."
+    - "Rédiger : je présente la puissance, je décris l'organisation du territoire, je donne un exemple d'adaptation."
+exemples:
+  - enonce: "Qu'est-ce que la mégalopole du Nord-Est des États-Unis ?"
+    solution: "Un vaste ensemble urbain continu entre Boston et Washington (avec New York et Philadelphie), qui concentre population, finance, universités et pouvoirs."
+    commentaire: "On l'appelle parfois BosWash."
+  - enonce: "Pourquoi la Californie est-elle importante dans la mondialisation ?"
+    solution: "Elle est tournée vers l'Asie par sa façade pacifique, abrite des ports, des universités et des entreprises de haute technologie (Silicon Valley)."
+    commentaire: "Illustre une région qui profite de la mondialisation."
+  - enonce: "Pourquoi la Rust Belt a-t-elle décliné ?"
+    solution: "Ses industries traditionnelles (acier, automobile) ont perdu des emplois face à la concurrence mondiale et à des délocalisations ; des villes comme Detroit ont perdu des habitants."
+    commentaire: "Des reconversions existent, il faut éviter une vision uniquement négative."
+contreExemples:
+  - enonce: "« Tous les États américains profitent de la même manière de la mondialisation. »"
+    pourquoiFaux: "Certaines régions (Californie, Sun Belt, façade atlantique) profitent de la mondialisation, tandis que d'autres (Rust Belt) ont subi le déclin de leurs industries."
+  - enonce: "« Les États-Unis accueillent des migrants seulement depuis quelques années. »"
+    pourquoiFaux: "Le pays s'est construit en grande partie par l'immigration, et il reste l'une des principales destinations des migrants du monde."
+erreursFrequentes:
+  - erreur: "Voir les États-Unis comme un bloc homogène."
+    cause: "On les présente souvent comme un seul pays puissant."
+    commentAider: "Demander : « Quelles régions sont tournées vers l'Asie, quelles régions déclinent ? » et colorier la carte en conséquence."
+expliquer:
+  - "Faire lister les marques ou produits américains connus (téléphones, films, boissons) pour voir la puissance économique et culturelle."
+  - "Comparer sur une carte la façade pacifique et la façade atlantique."
+  - "Faire un croquis avec cinq grands repères : mégalopole, Californie, Sun Belt, Rust Belt, frontières."
+questions:
+  - question: "Pourquoi dit-on que les États-Unis sont une puissance attractive ?"
+    reponseAttendue: "Parce qu'ils accueillent de nombreux migrants et attirent entreprises, étudiants et capitaux."
+  - question: "Où se trouve la grande mégalopole des États-Unis ?"
+    reponseAttendue: "Sur la façade atlantique du Nord-Est, entre Boston et Washington."
+  - question: "Donne un exemple de région qui profite de la mondialisation et une région qui en souffre."
+    reponseAttendue: "Profite : la Californie ou le Sun Belt ; en difficulté : la Rust Belt, par exemple Detroit."
+  - question: "Pourquoi l'analyse de cartes est-elle utile pour étudier ce territoire ?"
+    reponseAttendue: "Elle montre l'organisation spatiale : façades, villes, flux, régions gagnantes et perdantes."
+vocabulaire:
+  - terme: "puissance"
+    definition: "Capacité d'un État à influencer le monde par son économie, sa culture, sa politique et sa force."
+  - terme: "mégalopole"
+    definition: "Très vaste ensemble urbain formé de plusieurs grandes villes proches."
+  - terme: "Sun Belt"
+    definition: "Régions du Sud et de l'Ouest des États-Unis, ensoleillées et attractives."
+  - terme: "Rust Belt"
+    definition: "Régions industrielles du Nord-Est des États-Unis, touchées par le déclin d'industries traditionnelles."
+  - terme: "façade maritime"
+    definition: "Espace côtier tourné vers un océan, avec des ports et des échanges."
+pourAllerPlusLoin: |
+  Facultatif : le thème est lié à celui des villes en rétrécissement (Detroit) et à celui des migrations.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Population datée (environ 330 millions en 2020) pour la présenter comme ordre de grandeur."
+  majLe: 2026-12-02

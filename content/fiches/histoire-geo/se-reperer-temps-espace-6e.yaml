@@ -1,0 +1,93 @@
+id: histoire-geo/se-reperer-temps-espace-6e
+titre: "Se repérer dans le temps et dans l'espace"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.competences.se-reperer-dans-le-temps
+  - hg-c3-2020.histoire-geo.6e.competences.se-reperer-dans-l-espace
+prerequis: []
+voirAussi:
+  - histoire-geo/comprendre-un-document-6e
+  - histoire-geo/raisonner-langages-croquis-recit-6e
+dureeLecture: 5
+enBref: >
+  Se repérer dans le temps, c'est situer des événements sur une frise et les ordonner. Se repérer dans l'espace,
+  c'est nommer et localiser des lieux sur une carte, à différentes échelles. Ces deux savoir-faire servent dans
+  toutes les leçons d'histoire et de géographie.
+programme:
+  attendus:
+    - "Situer chronologiquement de grandes périodes historiques, ordonner des faits et les situer dans une époque ; utiliser des frises chronologiques et le lexique du découpage du temps."
+    - "Nommer et localiser les grands repères géographiques, un lieu dans un espace, situer des lieux les uns par rapport aux autres et comprendre la notion d'échelle géographique."
+    - "Mémoriser les repères historiques et géographiques du programme et savoir les mobiliser."
+  horsProgramme:
+    - "Les repères à connaître sont ceux du programme de l'année : cette fiche ne fixe pas de liste supplémentaire."
+comprendre: |
+  **Dans le temps.** On compte les années à partir d'un repère : la naissance de Jésus de Nazareth, pour le calendrier utilisé en
+  France. Avant : « avant J.-C. », et les années comptent à rebours (753 av. J.-C. est plus ancien que 27 av. J.-C.). Après :
+  « après J.-C. ». Un **siècle** dure 100 ans : le Ier siècle va de l'an 1 à l'an 100, le IIe de 101 à 200, et ainsi
+  de suite ; 2026 est dans le XXIe siècle. Un **millénaire** dure 1 000 ans. On place les événements sur une **frise** en
+  respectant une échelle régulière : une même longueur représente toujours la même durée. Les grandes **périodes** (préhistoire,
+  Antiquité…) servent à organiser le temps.
+  **Dans l'espace.** Pour localiser un lieu, on le nomme, on le place sur une carte et on le situe par rapport à d'autres lieux
+  (au nord de, près de, au bord de). On connaît les grands repères : continents (Afrique, Amérique, Antarctique, Asie, Europe, Océanie),
+  océans (Pacifique, Atlantique, Indien, Arctique, Austral), principaux pays, fleuves et mers. L'**échelle** dit comment se
+  rapportent la carte et la réalité : une carte à grande échelle montre un petit espace avec beaucoup de détails ; à petite échelle, un
+  grand espace avec peu de détails. On change d'échelle : le quartier, la ville, la région, le pays, le monde.
+methode:
+  etapes:
+    - "Pour une date : repérer si elle est avant ou après J.-C., puis calculer le siècle."
+    - "Pour une frise : tracer une ligne, choisir une échelle (par exemple 1 cm pour 100 ans) et placer les dates dans l'ordre."
+    - "Pour une carte : lire le titre, la légende et l'échelle avant de chercher un lieu."
+    - "Localiser : donner le continent, puis le pays, puis la ville, ou un repère proche."
+    - "Mémoriser : répéter régulièrement et relier chaque repère à une image ou à une carte."
+  redaction: "Modèle : « Cet événement a eu lieu en … , c'est-à-dire au … siècle … Ce lieu se trouve en … , au … de … »"
+exemples:
+  - enonce: "Question : « En quel siècle se situe l'année 753 av. J.-C. ? Et l'année 27 av. J.-C. ? »"
+    solution: "753 av. J.-C. est dans le VIIIe siècle av. J.-C. (de 800 à 701) ; 27 av. J.-C. est dans le Ier siècle av. J.-C. (de 100 à 1). 753 av. J.-C. est plus ancien."
+    commentaire: "Avant J.-C., les chiffres diminuent en se rapprochant de notre ère."
+  - enonce: "Place sur une frise : 753 av. J.-C. (fondation légendaire de Rome), 27 av. J.-C. (Auguste empereur), 313 (édit de Milan)."
+    solution: "Sur une frise régulière, de gauche à droite : 753 av. J.-C., puis 27 av. J.-C., puis 313 ap. J.-C. Plus de trois siècles séparent le deuxième repère du troisième."
+  - enonce: "Localise Rome : « Rome est une ville d'Italie, en Europe, près de la mer Méditerranée »."
+    solution: "On va du plus grand au plus petit : continent, pays, ville, avec un repère proche (la Méditerranée)."
+contreExemples:
+  - enonce: "« 100 av. J.-C. est plus récent que 50 av. J.-C. »"
+    pourquoiFaux: "Avant J.-C., les années se comptent à rebours : 100 av. J.-C. est plus ancien que 50 av. J.-C."
+  - enonce: "« L'année 1789 est au XVIIIe siècle, donc l'année 1801 aussi. »"
+    pourquoiFaux: "1789 est au XVIIIe siècle (1701-1800) ; 1801 est déjà au XIXe siècle (1801-1900)."
+erreursFrequentes:
+  - erreur: "Se tromper de siècle : dire que 1789 est au XIXe siècle."
+    cause: "On confond le chiffre du siècle et celui des centaines de l'année."
+    commentAider: "Rappeler la règle : l'année 1789 a pour centaines 17 ; donc XVIIIe (on ajoute 1)."
+  - erreur: "Ne pas respecter l'échelle d'une frise."
+    cause: "On répartit les dates à égale distance au lieu de respecter les durées."
+    commentAider: "Calculer avant de placer : si 1 cm = 100 ans, 300 ans se placent à 3 cm."
+expliquer:
+  - "Utiliser la frise de la vie de l'élève (naissance, entrée à l'école, entrée au collège) pour s'entraîner à ordonner."
+  - "Faire situer le domicile sur trois cartes à échelles différentes (quartier, pays, monde)."
+questions:
+  - question: "Quel siècle correspond à l'année 313 ?"
+    reponseAttendue: "Le IVe siècle (301-400)."
+  - question: "Quelle date est la plus ancienne : 100 av. J.-C. ou 50 av. J.-C. ?"
+    reponseAttendue: "100 av. J.-C."
+  - question: "Nomme les six continents."
+    reponseAttendue: "Afrique, Amérique, Antarctique, Asie, Europe, Océanie."
+  - question: "À quoi sert l'échelle d'une carte ?"
+    reponseAttendue: "À savoir comment les distances sur la carte correspondent à la réalité, et quel espace est représenté avec quel niveau de détail."
+vocabulaire:
+  - terme: "frise chronologique"
+    definition: "Ligne sur laquelle on place des événements dans l'ordre et à la bonne échelle."
+  - terme: "siècle"
+    definition: "Période de cent ans."
+  - terme: "échelle"
+    definition: "Rapport entre une distance sur la carte et la distance réelle ; ou niveau d'observation (local, régional, mondial)."
+  - terme: "repère"
+    definition: "Date, lieu ou fait important qu'il faut connaître pour se situer."
+pourAllerPlusLoin: |
+  Facultatif : on peut aussi parler de millénaire (1 000 ans) et de décennie (10 ans). On utilise aussi des cartes numériques pour zoomer et changer d'échelle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

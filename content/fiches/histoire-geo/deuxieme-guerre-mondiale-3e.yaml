@@ -1,0 +1,97 @@
+id: histoire-geo/deuxieme-guerre-mondiale-3e
+titre: "La Deuxième Guerre mondiale, une guerre d'anéantissement : Shoah et autres persécutions"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t1-deuxieme-guerre-mondiale-aneantissement
+prerequis:
+  - histoire-geo/totalitarismes-entre-deux-guerres-3e
+voirAussi:
+  - histoire-geo/france-vichy-resistance-3e
+dureeLecture: 6
+enBref: >
+  De 1939 à 1945, la Deuxième Guerre mondiale se déroule sur tous les continents et frappe massivement les civils.
+  Le régime nazi organise le génocide des Juifs (la Shoah) et celui des Tziganes, et persécute d'autres minorités.
+  Cette fiche donne les repères, avec des mots exacts et sobres.
+programme:
+  attendus:
+    - "Comprendre que la Deuxième Guerre mondiale est un conflit aux dimensions planétaires, caractérisé par la violence de masse et l'anéantissement."
+    - "Étudier les génocides des Juifs et des Tziganes ainsi que la persécution d'autres minorités."
+  horsProgramme:
+    - "Le détail de toutes les opérations militaires : on retient des repères (1939, 1941, 1944, 1945) et quelques batailles."
+    - "Les chiffres précis de chaque massacre : on retient des ordres de grandeur sûrs."
+comprendre: |
+  La Deuxième Guerre mondiale commence le 1er septembre 1939 avec l'invasion de la Pologne par l'Allemagne nazie ;
+  la France et le Royaume-Uni déclarent la guerre à l'Allemagne le 3 septembre. En 1941, la guerre devient mondiale :
+  l'Allemagne attaque l'URSS (22 juin) et le Japon attaque Pearl Harbor (7 décembre), ce qui fait entrer les États-Unis
+  dans la guerre. Elle se termine en Europe le 8 mai 1945 par la capitulation de l'Allemagne, et en Asie en
+  août-septembre 1945, après les bombes atomiques américaines sur Hiroshima (6 août) et Nagasaki (9 août).
+  C'est une guerre d'anéantissement : la majorité des victimes sont des civils, et l'objectif de certains belligérants
+  est de détruire des populations entières. Le régime nazi organise le **génocide des Juifs d'Europe**, appelé Shoah :
+  environ six millions de Juifs sont assassinés, par des fusillades de masse puis dans des centres de mise à mort
+  comme Auschwitz-Birkenau, après la conférence de Wannsee (20 janvier 1942). Les Tziganes (Roms et Sintis) sont aussi
+  victimes d'un génocide. D'autres groupes sont persécutés : opposants politiques, handicapés, homosexuels, Témoins
+  de Jéhovah. Le camp d'Auschwitz est libéré par l'armée soviétique le 27 janvier 1945.
+methode:
+  etapes:
+    - "Placer sur une frise : 1939, 1941, 1944 (débarquement en Normandie le 6 juin), 1945."
+    - "Distinguer guerre et génocide : la guerre oppose des armées, le génocide vise à détruire un groupe de civils en raison de ce qu'il est."
+    - "Analyser un témoignage : qui parle, quand, ce qu'il a vu, ce qu'il ne peut pas savoir."
+    - "Employer les mots justes : persécution, déportation, génocide, centre de mise à mort."
+  redaction: "Modèle : « Ce document est le témoignage de … écrit en … Il montre que … Il faut le replacer dans le contexte de … »"
+exemples:
+  - enonce: "Question de cours : qu'est-ce que la Shoah ?"
+    solution: "Le génocide des Juifs d'Europe par l'Allemagne nazie et ses collaborateurs, de 1941 à 1945 : environ six millions de personnes assassinées."
+    commentaire: "Les persécutions antisémites commencent avant la guerre (lois de Nuremberg, 1935) ; le génocide à grande échelle date de la guerre."
+  - enonce: "Pourquoi dit-on que la Deuxième Guerre mondiale est « mondiale » ?"
+    solution: "Parce qu'elle concerne l'Europe, l'Asie, l'Afrique, l'Océanie et l'Atlantique, avec des combats sur terre, sur mer et dans les airs, et que de nombreux pays y participent, dont les États-Unis et l'URSS à partir de 1941."
+    commentaire: "Les repères de 1941 expliquent l'entrée dans la dimension planétaire."
+  - enonce: "Qui sont les victimes du régime nazi, en dehors des Juifs ?"
+    solution: "Les Tziganes (Roms et Sintis), également victimes d'un génocide, ainsi que des opposants politiques, des handicapés, des homosexuels et les Témoins de Jéhovah, persécutés."
+    commentaire: "Le programme demande d'étudier le génocide des Tziganes et la persécution d'autres minorités."
+contreExemples:
+  - enonce: "« La Shoah est un événement de la Première Guerre mondiale. »"
+    pourquoiFaux: "La Shoah est menée par l'Allemagne nazie pendant la Deuxième Guerre mondiale. Le génocide des Arméniens (1915) relève de la Première."
+  - enonce: "« Les camps nazis étaient tous des camps d'extermination. »"
+    pourquoiFaux: "Il existe des camps de concentration (travail forcé, détention, où meurent beaucoup de détenus) et des centres de mise à mort, créés pour assassiner : ce ne sont pas les mêmes."
+erreursFrequentes:
+  - erreur: "Confondre la fin de la guerre en Europe (8 mai 1945) et la fin de la guerre mondiale (septembre 1945)."
+    cause: "La guerre continue en Asie après la capitulation de l'Allemagne."
+    commentAider: "Faire deux flèches : Europe, 8 mai 1945 ; Asie, capitulation du Japon début septembre 1945."
+  - erreur: "Mélanger les mots génocide, crime de guerre, massacre."
+    cause: "Le vocabulaire est abstrait et chargé."
+    commentAider: "Faire écrire une définition sobre pour chaque mot avec un exemple précis, sans généraliser."
+expliquer:
+  - "Aborder le sujet avec calme, sans images choquantes : les récits de témoins et les lieux de mémoire suffisent à comprendre."
+  - "Rappeler que la mémoire de ces événements s'appuie sur des preuves (documents, procès, témoignages) : c'est un fait historique établi."
+  - "Faire une carte simple de l'Europe avec la Pologne, l'Allemagne, la France et l'URSS pour situer les événements."
+questions:
+  - question: "Quand et comment commence la Deuxième Guerre mondiale ?"
+    reponseAttendue: "Le 1er septembre 1939, avec l'invasion de la Pologne par l'Allemagne ; la France et le Royaume-Uni déclarent la guerre le 3 septembre."
+  - question: "Citer deux événements de 1941 qui rendent la guerre mondiale."
+    reponseAttendue: "L'attaque allemande contre l'URSS (22 juin 1941) et l'attaque japonaise contre Pearl Harbor (7 décembre 1941)."
+  - question: "Qu'est-ce qu'un génocide ? Quels groupes sont visés par les nazis ?"
+    reponseAttendue: "Un génocide est la destruction organisée d'un groupe humain ; les nazis visent les Juifs (Shoah) et les Tziganes."
+  - question: "Quand la guerre se termine-t-elle en Europe ?"
+    reponseAttendue: "Le 8 mai 1945."
+vocabulaire:
+  - terme: "génocide"
+    definition: "Destruction volontaire et organisée d'un groupe humain en raison de ce qu'il est."
+  - terme: "Shoah"
+    definition: "Mot hébreu désignant le génocide des Juifs d'Europe pendant la Deuxième Guerre mondiale."
+  - terme: "camp de concentration"
+    definition: "Camp où des personnes sont enfermées, soumises au travail forcé et à la violence."
+  - terme: "centre de mise à mort"
+    definition: "Camp créé par les nazis pour assassiner en masse, comme Auschwitz-Birkenau."
+  - terme: "Tziganes"
+    definition: "Terme utilisé par le programme pour désigner les Roms et les Sintis, victimes d'un génocide ; il est ancien et parfois jugé péjoratif."
+pourAllerPlusLoin: |
+  Facultatif : le procès de Nuremberg (1945-1946) juge des dirigeants nazis ; il est à l'origine de la notion de crime contre l'humanité.
+  Le choix des études de cas revient à l'enseignant.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Vocabulaire « Tziganes » : retrait de « nom donné par les nazis » (inexact), remplacé par une définition sobre. Dates et ordre de grandeur (six millions) vérifiés."
+  majLe: 2026-12-02

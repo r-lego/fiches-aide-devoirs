@@ -1,0 +1,89 @@
+id: histoire-geo/afrique-ensemble-4e
+titre: "Les dynamiques d'un grand ensemble géographique africain"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t3-ensemble-africain
+prerequis: []
+voirAussi:
+  - histoire-geo/mers-oceans-4e
+dureeLecture: 5
+enBref: >
+  L'Afrique est le continent où la mondialisation a les effets les plus importants : potentiels de développement et fragilités y sont manifestes.
+  On étudie, au choix du professeur, l'Afrique de l'Ouest, l'Afrique orientale ou l'Afrique australe, à grands traits et à partir de cartes.
+programme:
+  attendus:
+    - "Comprendre que le continent africain est celui où la mondialisation produit les effets les plus importants, avec des potentiels de développement et des fragilités manifestes."
+    - "Étudier un grand ensemble au choix : Afrique de l'Ouest, Afrique orientale ou Afrique australe."
+    - "Présenter à grands traits les dynamiques spatiales que la mondialisation impulse, en privilégiant l'analyse cartographique."
+  horsProgramme:
+    - "Étude de plusieurs ensembles : le programme demande un ensemble au choix."
+    - "Histoire détaillée de chaque pays."
+    - "Choix de l'ensemble étudié : il revient à l'enseignant."
+comprendre: |
+  Question : comment la mondialisation transforme-t-elle un grand ensemble africain, avec quelles chances et quelles fragilités ?
+  L'Afrique compte environ 1,4 milliard d'habitants (vers 2022), et c'est le continent dont la population est la plus jeune et croît le plus vite. Elle est reliée à la mondialisation par l'exportation de matières premières
+  (pétrole, minerais, produits agricoles comme le cacao, le café ou le thé), par des ports, par l'arrivée d'investissements étrangers (par exemple de Chine) et par les téléphones mobiles et internet.
+  Le programme demande d'étudier **un** grand ensemble, au choix de l'enseignant. En **Afrique de l'Ouest**, le Nigeria est le pays le plus peuplé du continent (Lagos est une très grande ville), et la Côte d'Ivoire est
+  le premier producteur mondial de cacao ; les États se sont regroupés dans la CEDEAO (créée en 1975). En **Afrique orientale**, le Kenya (Nairobi, port de Mombasa), l'Éthiopie (siège de l'Union africaine à Addis-Abeba) et la Tanzanie
+  s'ouvrent sur l'océan Indien et vivent notamment du tourisme (parcs et safaris), de l'agriculture et des services. En **Afrique australe**, l'Afrique du Sud (Johannesburg) est la principale puissance économique de la région,
+  riche en minerais (or, platine), et la Communauté de développement de l'Afrique australe (SADC, 1992) réunit les États voisins.
+  Dans chaque cas, on observe des dynamiques d'**urbanisation**, des **potentiels** (jeunesse, ressources, marchés) et des **fragilités** (pauvreté, inégalités, dépendance aux matières premières, conflits, services de base insuffisants).
+  Pour l'adulte : suivre l'ensemble choisi par l'enseignant ; les exemples ci-dessus sont donnés dans les trois cas possibles.
+methode:
+  etapes:
+    - "Localiser l'ensemble étudié sur une carte de l'Afrique (pays, villes, ports, fleuves)."
+    - "Repérer les activités (agriculture, mines, tourisme, services) et les ressources."
+    - "Lire un document (carte, tableau, photographie) pour repérer les points forts et les points faibles."
+    - "Distinguer potentiels de développement et fragilités."
+    - "Réaliser un croquis : villes principales, ports, axes de transport, ressources, zones de difficulté."
+exemples:
+  - enonce: "Cite une ressource et un pays de l'Afrique de l'Ouest."
+    solution: "Par exemple le cacao en Côte d'Ivoire (premier producteur mondial), ou le pétrole au Nigeria."
+    commentaire: "Un exemple possible si l'enseignant choisit l'Afrique de l'Ouest."
+  - enonce: "Pourquoi Addis-Abeba est-elle importante en Afrique orientale ?"
+    solution: "C'est la capitale de l'Éthiopie et le siège de l'Union africaine, organisation qui réunit les États du continent."
+    commentaire: "Un exemple possible si l'enseignant choisit l'Afrique orientale."
+  - enonce: "Quelle est la place de l'Afrique du Sud en Afrique australe ?"
+    solution: "C'est la principale puissance économique de la région, avec une industrie et des mines (or, platine), des ports et des grandes villes comme Johannesburg."
+    commentaire: "Un exemple possible si l'enseignant choisit l'Afrique australe."
+contreExemples:
+  - enonce: "« L'Afrique est un pays où tout est pareil. »"
+    pourquoiFaux: "L'Afrique est un continent de plus de cinquante États, avec des régions, des économies et des paysages très différents."
+  - enonce: "« L'Afrique n'a aucun potentiel de développement, elle n'a que des problèmes. »"
+    pourquoiFaux: "Le programme insiste sur les deux : potentiels de développement (jeunesse, ressources, croissance urbaine) et fragilités (pauvreté, inégalités, conflits)."
+erreursFrequentes:
+  - erreur: "Parler de « l'Afrique » comme d'un ensemble homogène."
+    cause: "Le programme étudie un ensemble, mais l'élève généralise à tout le continent."
+    commentAider: "Toujours préciser : « En Afrique de l'Ouest (ou orientale, ou australe)... ». Localiser chaque exemple sur une carte."
+expliquer:
+  - "Regarder sur une carte où se situe l'ensemble étudié et avec quelles régions il est voisin."
+  - "Chercher chez soi un produit venu d'Afrique (cacao, café, thé, téléphone avec des minerais) pour voir le lien avec la mondialisation."
+  - "Faire deux colonnes : atouts et fragilités."
+questions:
+  - question: "Pourquoi dit-on que l'Afrique est un continent de potentiels et de fragilités ?"
+    reponseAttendue: "Potentiels : population jeune, ressources, croissance urbaine ; fragilités : pauvreté, inégalités, dépendance aux matières premières, conflits."
+  - question: "Quel grand ensemble africain étudies-tu ? Cite deux caractéristiques de cet ensemble."
+    reponseAttendue: "Une réponse cohérente avec l'ensemble choisi par l'enseignant (Ouest, Orientale ou australe), par exemple pays principaux, villes, ressources, activités."
+  - question: "Comment l'Afrique est-elle reliée à la mondialisation ?"
+    reponseAttendue: "Par l'exportation de matières premières, par ses ports, par les investissements étrangers et par les réseaux numériques et téléphoniques."
+  - question: "Pourquoi est-il important de préciser de quelle région d'Afrique on parle ?"
+    reponseAttendue: "Parce que l'Afrique compte plus de cinquante États et des situations très différentes."
+vocabulaire:
+  - terme: "matière première"
+    definition: "Produit brut non transformé (pétrole, minerai, produit agricole) qui est exporté ou transformé."
+  - terme: "urbanisation"
+    definition: "Croissance des villes et de la part des habitants qui y vivent."
+  - terme: "développement"
+    definition: "Amélioration des conditions de vie d'une population (santé, éducation, revenus)."
+  - terme: "fragilité"
+    definition: "Point faible d'un territoire (pauvreté, dépendance économique, conflits)."
+pourAllerPlusLoin: |
+  Facultatif : le programme précise que l'étude de ce thème est à esquisser avec les élèves, à partir de bases de connaissances géographiques et de cartes.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Population datée (environ 1,4 milliard vers 2022). Ensemble au choix de l'enseignant bien signalé."
+  majLe: 2026-12-02

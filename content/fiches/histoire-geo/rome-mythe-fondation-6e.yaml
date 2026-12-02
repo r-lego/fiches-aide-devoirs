@@ -1,0 +1,91 @@
+id: histoire-geo/rome-mythe-fondation-6e
+titre: "Rome, du mythe à l'histoire : le récit de la fondation"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.recits-fondateurs-mediterranee
+prerequis: []
+voirAussi:
+  - histoire-geo/empire-romain-conquetes-romanisation-6e
+dureeLecture: 4
+enBref: >
+  Les Romains racontaient que leur ville avait été fondée par Romulus en 753 av. J.-C. C'est un mythe : un récit
+  merveilleux. Les archéologues, eux, étudient les traces matérielles des premiers temps de Rome. L'élève apprend
+  à distinguer histoire et légende.
+programme:
+  attendus:
+    - "Comprendre comment le mythe de sa fondation permet à Rome d'asseoir sa domination et comment il est mis en scène."
+    - "Distinguer histoire et fiction, en confrontant le récit mythique aux découvertes archéologiques."
+  horsProgramme:
+    - "Histoire détaillée des rois de Rome et de la République : le programme se concentre sur le mythe de fondation."
+    - "Textes latins en entier : on lit des extraits traduits."
+comprendre: |
+  Selon la légende, Rome a été fondée par **Romulus**. Les jumeaux **Romulus et Remus**, abandonnés bébés, auraient
+  été recueillis et allaités par une louve, puis élevés par un berger. Devenus grands, ils fondent une ville, mais
+  Romulus tue son frère et donne son nom à la cité. La tradition romaine place cette fondation en **753 av. J.-C.**
+  Une autre légende rattache les Romains au Troyen **Énée**, qui aurait fui Troie en flammes : le poète **Virgile**
+  la raconte dans l'*Énéide*, à la fin du Ier siècle av. J.-C.
+  Ces récits sont des **mythes** : ce ne sont pas des faits prouvés. Mais ils ont une fonction : ils donnent à Rome des
+  origines prestigieuses (des dieux, des héros), ils expliquent pourquoi les Romains seraient faits pour dominer
+  et justifient leur puissance. Ils sont mis en scène dans des textes, des sculptures, des monnaies, des monuments,
+  des fêtes.
+  Les archéologues, eux, fouillent le site de Rome, notamment la colline du **Palatin**, et ont trouvé des traces
+  d'habitations très anciennes (environ VIIIe siècle av. J.-C.). La ville s'est donc développée progressivement à
+  partir de petits villages, ce qui ne correspond pas exactement au récit légendaire. C'est la différence entre la
+  **légende** et l'**histoire**.
+methode:
+  etapes:
+    - "Lire le document (texte, image, monnaie) : est-ce un récit mythique ou la description d'un fait vérifiable ?"
+    - "Relever les éléments merveilleux (louve qui allaite, dieux, héros)."
+    - "Identifier qui a écrit ou fait représenter ce récit et pourquoi (valoriser Rome)."
+    - "Confronter avec les traces archéologiques (fouilles du Palatin)."
+    - "Conclure : « Ce récit est une légende parce que… ; l'archéologie montre que… »"
+  redaction: "Modèle : « Selon la légende, Rome a été fondée en … par … L'archéologie montre que… Le mythe sert à … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi dit-on que la fondation de Rome par Romulus est une légende ? »"
+    solution: "Parce que le récit contient des éléments merveilleux (une louve qui allaite des jumeaux) et qu'aucune trace ne prouve l'existence de Romulus ; il s'agit d'un récit transmis par la tradition romaine."
+  - enonce: "Une monnaie ou une sculpture représente une louve allaitant deux enfants. Pourquoi les Romains aimaient-ils cette image ?"
+    solution: "Elle rappelle l'origine légendaire de la cité et montre que Rome est protégée par les dieux. C'est une mise en scène du mythe."
+    commentaire: "Image très fréquente ; la louve est un symbole de Rome."
+  - enonce: "Les fouilles du Palatin ont révélé des traces d'habitations très anciennes."
+    solution: "L'archéologie confirme qu'un habitat existait sur le Palatin aux premiers temps de Rome, mais ne confirme pas les épisodes merveilleux du mythe."
+contreExemples:
+  - enonce: "« Romulus a existé et a fondé Rome en 753 av. J.-C., c'est prouvé. »"
+    pourquoiFaux: "753 av. J.-C. est une date de la tradition romaine ; rien ne prouve que Romulus a existé. Les archéologues observent plutôt un développement progressif de la ville."
+  - enonce: "« Un mythe, c'est un mensonge sans aucune utilité. »"
+    pourquoiFaux: "Un mythe est un récit qui exprime des croyances et une identité ; il a une utilité (ici, justifier le pouvoir de Rome), même s'il n'est pas un fait historique."
+erreursFrequentes:
+  - erreur: "Présenter la légende de Romulus comme un événement historique."
+    cause: "Le récit est donné avec une date précise, ce qui lui donne l'air d'un fait."
+    commentAider: "Faire écrire deux colonnes : « ce que raconte la légende » et « ce que montrent les fouilles »."
+expliquer:
+  - "Comparer avec les histoires de famille qui s'embellissent à force d'être racontées : on garde un fond, mais on ne peut pas tout vérifier."
+  - "Faire chercher où l'on voit la louve de Rome aujourd'hui (monnaies, statues, logos de clubs sportifs)."
+questions:
+  - question: "Quel est le nom du fondateur légendaire de Rome ? Quelle date donne la tradition ?"
+    reponseAttendue: "Romulus ; 753 av. J.-C."
+  - question: "Quelle est la différence entre un mythe et un fait historique ?"
+    reponseAttendue: "Le fait historique est prouvé par des traces ; le mythe est un récit de croyance, souvent merveilleux."
+  - question: "À quoi servait le mythe de la fondation pour les Romains ?"
+    reponseAttendue: "À donner à Rome des origines prestigieuses et à justifier sa domination."
+  - question: "Que montrent les fouilles archéologiques à Rome ?"
+    reponseAttendue: "Des traces d'habitat très anciennes (comme sur le Palatin) : la ville s'est développée progressivement."
+vocabulaire:
+  - terme: "mythe"
+    definition: "Récit légendaire qui explique des origines, mettant souvent en scène des dieux et des héros."
+  - terme: "légende"
+    definition: "Récit transmis de génération en génération, mêlant faits et imagination."
+  - terme: "archéologie"
+    definition: "Science qui étudie les traces matérielles du passé."
+  - terme: "fondation"
+    definition: "Création d'une ville ou d'un État."
+pourAllerPlusLoin: |
+  Facultatif : après les rois, Rome devient une république (dont la tradition place le début en 509 av. J.-C.),
+  avant l'empire. Cela sera repris avec la fiche sur l'empire romain.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

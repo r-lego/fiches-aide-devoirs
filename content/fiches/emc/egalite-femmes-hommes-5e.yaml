@@ -1,0 +1,97 @@
+id: emc/egalite-femmes-hommes-5e
+titre: "Égalité femmes-hommes : égalité en droits, parité et inégalités qui demeurent"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.egalite-discriminations.egalite-femmes-hommes
+prerequis: []
+voirAussi:
+  - emc/violences-sexistes-sexuelles-5e
+  - emc/discrimination-inclusion-5e
+dureeLecture: 6
+enBref: >
+  En 5e, l'élève comprend que l'égalité entre les femmes et les hommes est un principe fondamental de la République,
+  garanti par la Constitution, qui est le résultat de combats et de lois successives. Il voit aussi que des inégalités
+  demeurent (métiers, salaires, stéréotypes) et que les pouvoirs publics et la société civile agissent pour les réduire.
+programme:
+  attendus:
+    - "Savoir que l'égalité entre les femmes et les hommes est un principe fondamental de la République, garanti par la Constitution (préambule de 1946 : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme. »)."
+    - "Comprendre que l'égalité en droits est le résultat de combats, à partir de textes de loi (droit de vote des femmes en 1944, droit d'exercer une profession sans autorisation du mari en 1965, loi sur l'interruption volontaire de grossesse en 1975, autorité parentale conjointe en 1987, loi sur la parité en 2000)."
+    - "Distinguer l'égalité en droits de l'égalité réelle : dans la vie professionnelle et quotidienne, de nombreuses inégalités demeurent."
+    - "Connaître l'objectif de développement durable n° 5 (ODD5) et l'idée de parité."
+  horsProgramme:
+    - "Débats sur les politiques ou les lois précises à adopter pour réduire les inégalités : la fiche présente les faits et les dispositifs, sans prendre parti."
+    - "Théories sociologiques ou philosophiques sur le genre : ce n'est pas demandé en 5e."
+comprendre: |
+  L'**égalité** entre les femmes et les hommes signifie que les deux ont les mêmes droits. Ce principe est inscrit dans le
+  préambule de la Constitution de 1946 : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme. »
+  Cette égalité n'est pas tombée du ciel : elle est le résultat de combats et de lois, par exemple le droit de vote des femmes
+  (1944), le droit d'exercer un métier sans l'autorisation du mari (1965), la loi sur l'IVG (1975), l'autorité parentale
+  conjointe (1987) et la loi sur la **parité** (2000), qui vise un égal accès des femmes et des hommes aux mandats politiques.
+  Avoir les mêmes droits ne veut pas dire que l'égalité est réalisée dans les faits : certains métiers sont très majoritairement
+  féminins ou masculins, des écarts de salaire existent, et des stéréotypes (« les maths, c'est pour les garçons ») influencent
+  l'orientation. L'État agit (lois, contrôles, actions à l'école) et les associations aussi ; c'est aussi un objectif de
+  développement durable (**ODD5**, « Égalité entre les sexes »).
+  Pour l'adulte qui aide : distinguer toujours deux questions, « que dit le droit ? » et « que constate-t-on dans la réalité ? ».
+methode:
+  etapes:
+    - "Repérer le texte ou la donnée étudiée : une loi (avec sa date), un tableau de chiffres, un témoignage."
+    - "Dire ce qui change en droit (qui obtient quel droit, à quelle date) ou ce que montrent les chiffres (qui est plus ou moins présent, payé, représenté)."
+    - "Distinguer le droit (ce que la loi permet ou interdit) de la réalité (ce qu'on observe)."
+    - "Citer un acteur qui agit (État, collectivité, association, école) et une action précise."
+    - "Conclure en une phrase : l'égalité en droits est acquise sur ce point, ou il reste un écart à expliquer."
+exemples:
+  - enonce: "Frise : place dans l'ordre chronologique le droit de vote des femmes, la loi Veil, la loi sur la parité."
+    solution: "Droit de vote des femmes (1944) ; loi sur l'interruption volontaire de grossesse, dite loi Veil (1975) ; loi sur la parité (2000)."
+    commentaire: "Une frise aide à voir que l'égalité en droits s'est construite par étapes sur plusieurs décennies."
+  - enonce: "Avant 1965, une femme mariée avait besoin de l'autorisation de son mari pour exercer une profession. Quel principe la loi de 1965 met-elle en œuvre ?"
+    solution: "Le principe d'égalité : la femme mariée peut exercer une profession sans autorisation du mari, comme le demande le préambule de 1946 (« des droits égaux à ceux de l'homme »)."
+    commentaire: "Montre qu'un principe inscrit dans la Constitution peut avoir besoin de lois précises pour devenir effectif."
+  - enonce: "La loi sur la parité (2000) prévoit un égal accès des femmes et des hommes aux mandats électoraux. Cela signifie-t-il qu'il y a exactement autant de femmes que d'hommes élus partout ?"
+    solution: "Non : la loi organise l'égal accès aux mandats (par exemple en imposant l'alternance de candidats de chaque sexe sur certaines listes), mais son application connaît des limites selon les élections."
+    commentaire: "Le programme demande de souligner les limites de l'application de la loi : on passe de l'égalité en droits à l'égal accès, sans que le résultat soit automatique."
+  - enonce: "À l'école, on observe que, dans une même classe, filles et garçons ne choisissent pas les mêmes orientations. Comment le comprendre ?"
+    solution: "Les lois sont les mêmes pour toutes et tous ; mais des stéréotypes de genre (idées toutes faites sur ce que fait une fille ou un garçon) peuvent influencer les choix. D'où des actions de sensibilisation à l'orientation et aux métiers."
+    commentaire: "Le programme demande de travailler sur les stéréotypes à partir de données sur l'orientation et les carrières."
+contreExemples:
+  - enonce: "« Depuis que l'égalité est dans la Constitution, il n'y a plus aucune inégalité entre femmes et hommes. »"
+    pourquoiFaux: "Le droit garantit l'égalité, mais dans la vie professionnelle et quotidienne de nombreuses inégalités demeurent (représentation dans les métiers, inégalités salariales). Le programme le dit explicitement."
+  - enonce: "« Le droit de vote des femmes date de 1789 avec la Déclaration des droits de l'homme et du citoyen. »"
+    pourquoiFaux: "Le droit de vote des femmes date de 1944 en France (il a été exercé pour la première fois en 1945). La Déclaration de 1789 proclame l'égalité des droits mais n'a pas donné le droit de vote aux femmes à cette époque."
+erreursFrequentes:
+  - erreur: "Confondre égalité en droits et égalité dans les faits."
+    cause: "L'élève retient « la loi garantit l'égalité » et en conclut que tout est égal, ou, à l'inverse, croit que la loi est inutile puisque des inégalités existent."
+    commentAider: "Demander : « Que dit la loi ? » puis « Qu'observe-t-on sur les chiffres ? ». Faire écrire les deux réponses sur deux colonnes."
+  - erreur: "Penser que l'égalité signifie que tout le monde doit faire la même chose."
+    cause: "Confusion entre égalité (mêmes droits, mêmes possibilités) et uniformité (mêmes choix)."
+    commentAider: "Prendre l'exemple d'un métier : l'égalité veut dire que chacun puisse l'exercer et être payé de la même façon pour un travail de même valeur, pas que tous choisissent les mêmes métiers."
+expliquer:
+  - "Partir d'une expérience concrète : demander à l'élève de lister les métiers qu'il associe spontanément à un homme ou à une femme, puis de chercher dans l'entourage des exemples inverses. Cela montre ce qu'est un stéréotype."
+  - "Dessiner une frise avec les dates du programme (1944, 1965, 1975, 1987, 2000) : chaque date est une étape. L'image d'un escalier aide à comprendre que l'égalité en droits se construit marche par marche."
+  - "Comparer une règle de jeu : tous les joueurs ont les mêmes règles (égalité en droits), mais si certains partent plus loin de la ligne d'arrivée, le résultat n'est pas égal (égalité dans les faits)."
+questions:
+  - question: "Quelle phrase du préambule de 1946 garantit l'égalité entre les femmes et les hommes ?"
+    reponseAttendue: "« La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme. »"
+  - question: "Cite trois lois qui ont fait progresser l'égalité en droits entre femmes et hommes, avec leur date."
+    reponseAttendue: "Par exemple : droit de vote des femmes (1944), droit d'exercer une profession sans l'autorisation du mari (1965), loi sur l'interruption volontaire de grossesse (1975), autorité parentale conjointe (1987), loi sur la parité (2000)."
+  - question: "Que veut dire « parité » ? Cette loi garantit-elle le résultat ?"
+    reponseAttendue: "Un égal accès des femmes et des hommes aux mandats politiques ; elle organise l'accès, mais son application a des limites, le résultat n'est pas garanti partout."
+  - question: "Donne un exemple d'inégalité qui demeure malgré l'égalité en droits, et une action pour la réduire."
+    reponseAttendue: "Par exemple l'écart de salaires ou la faible mixité de certains métiers ; actions : lois et contrôles de l'État, sensibilisation à l'orientation à l'école, actions d'associations."
+vocabulaire:
+  - terme: "égalité en droits"
+    definition: "Principe selon lequel la loi est la même pour toutes et tous, sans distinction de sexe."
+  - terme: "parité"
+    definition: "Égal accès des femmes et des hommes aux mandats électoraux et aux responsabilités."
+  - terme: "stéréotype de genre"
+    definition: "Idée toute faite et simplifiée sur ce que sont ou doivent faire les filles et les garçons, les femmes et les hommes."
+  - terme: "ODD5"
+    definition: "Cinquième objectif de développement durable fixé par l'ONU : parvenir à l'égalité des sexes."
+pourAllerPlusLoin: |
+  Facultatif : l'article 6 de la Déclaration des droits de l'homme et du citoyen de 1789 affirme que tous les citoyens sont égaux
+  aux yeux de la loi ; le programme invite à s'y référer pour comprendre l'action de l'État contre les inégalités salariales.
+  On peut aussi chercher, dans sa commune, quelles associations ou actions travaillent pour l'égalité filles-garçons.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

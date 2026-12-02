@@ -1,0 +1,105 @@
+id: emc/constitution-ve-republique-3e
+titre: "La Constitution de la Ve République : droits, séparation des pouvoirs et évolutions"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.regles-jeu-democratique.constitution
+prerequis:
+  - emc/etat-de-droit-hierarchie-normes-4e
+  - emc/representation-vote-6e
+voirAussi:
+  - emc/charte-environnement-3e
+  - emc/laicite-separation-pouvoirs-3e
+dureeLecture: 8
+enBref: >
+  La Constitution est la norme juridique fondamentale : elle garantit les droits et libertés, détermine la séparation des
+  pouvoirs et organise le contrôle du gouvernement par le Parlement. Celle de la Ve République (1958) renvoie à d'autres textes
+  de valeur constitutionnelle (Déclaration de 1789, préambule de 1946, Charte de l'environnement) et a été modifiée plusieurs fois.
+programme:
+  attendus:
+    - "Comprendre que la Constitution, norme juridique fondamentale, garantit les droits et libertés, détermine la séparation des pouvoirs et le contrôle de l'action du gouvernement par le Parlement."
+    - "Savoir que la Constitution de la Ve République fait référence à d'autres textes qui ont une valeur constitutionnelle : Déclaration des droits de l'homme et du citoyen, préambule de la Constitution de 1946, Charte de l'environnement."
+    - "Connaître les modifications de la Constitution depuis 1958 portant sur l'organisation des pouvoirs publics : élection du président de la République au suffrage universel direct (1962), importance accrue du Conseil constitutionnel (1971, amplifiée par la réforme de 2008), introduction de la parité (1999), quinquennat (2000), décentralisation (2003), Charte de l'environnement, réforme de 2008."
+    - "Comprendre, à partir d'un exemple concret, le trajet d'élaboration d'une loi et les rôles respectifs de chaque institution ; comprendre à partir d'une question prioritaire de constitutionnalité (QPC) l'indépendance de l'autorité judiciaire et la garantie des droits et libertés."
+  horsProgramme:
+    - "Les articles de la Constitution à connaître par cœur : on retient les principes et les institutions."
+    - "Les débats sur les réformes institutionnelles possibles : la fiche reste factuelle."
+comprendre: |
+  Une **Constitution** est le texte juridique placé au sommet de la hiérarchie des normes. Elle fixe l'organisation des pouvoirs publics,
+  garantit les droits et libertés et détermine la **séparation des pouvoirs** : le pouvoir **législatif** (le Parlement, composé
+  de l'Assemblée nationale et du Sénat, qui vote les lois et contrôle le gouvernement), le pouvoir **exécutif** (le Président de la République
+  et le gouvernement, dirigé par le Premier ministre, qui conduit la politique de la Nation) et l'**autorité judiciaire** (les juges).
+  Le Parlement contrôle l'action du gouvernement (questions, commissions d'enquête, possibilité de le renverser par une motion de censure).
+  La Constitution actuelle, celle de la **Ve République**, date de **1958**. Elle renvoie à d'autres textes qui ont aussi une valeur
+  constitutionnelle : la **Déclaration des droits de l'homme et du citoyen de 1789**, le **préambule de la Constitution de 1946** et la
+  **Charte de l'environnement**. Le **Conseil constitutionnel** veille à ce que les lois les respectent.
+  Elle a été modifiée plusieurs fois, ce qui montre le caractère évolutif de la République : élection du Président au suffrage
+  universel direct (1962), parité (1999), quinquennat (2000), décentralisation (2003), Charte de l'environnement, réforme de 2008.
+methode:
+  etapes:
+    - "Identifier l'institution étudiée (Parlement, gouvernement, Président, Conseil constitutionnel, juges) et son rôle."
+    - "La relier à l'un des trois pouvoirs : législatif, exécutif, judiciaire."
+    - "Suivre le trajet d'une loi : initiative, examen et vote par les deux assemblées, éventuel contrôle du Conseil constitutionnel, promulgation, publication."
+    - "Repérer le texte constitutionnel concerné (Constitution de 1958, Déclaration de 1789, préambule de 1946, Charte de l'environnement)."
+    - "Dater les évolutions de la Constitution sur une frise (1958, 1962, 1971, 1999, 2000, 2003, Charte de l'environnement, 2008)."
+exemples:
+  - enonce: "Qui vote la loi, qui l'applique, qui juge ? Associe chaque réponse à un pouvoir."
+    solution: "Le Parlement vote la loi (pouvoir législatif) ; le gouvernement l'applique avec l'administration (pouvoir exécutif) ; les juges jugent (autorité judiciaire)."
+    commentaire: "La séparation des pouvoirs évite que tous les pouvoirs soient concentrés entre les mêmes mains."
+  - enonce: "Le trajet d'une loi : place dans l'ordre le vote par les deux assemblées, la promulgation, la proposition ou le projet de loi, la publication au Journal officiel."
+    solution: "Projet de loi (gouvernement) ou proposition de loi (parlementaires), examen et vote par les deux assemblées, promulgation par le Président de la République, publication au Journal officiel."
+    commentaire: "Le Conseil constitutionnel peut être saisi avant la promulgation."
+  - enonce: "En 1962, qu'est-ce qui change dans l'élection du président de la République ?"
+    solution: "Il est élu au suffrage universel direct, c'est-à-dire directement par les citoyens (révision adoptée par référendum le 28 octobre 1962)."
+    commentaire: "Une des évolutions du programme."
+  - enonce: "Une personne conteste une loi devant le juge en disant qu'elle porte atteinte à ses droits garantis par la Constitution. Quelle procédure existe ?"
+    solution: "La question prioritaire de constitutionnalité (QPC) : le juge peut transmettre la question au Conseil constitutionnel, qui vérifie si la loi respecte les droits et libertés garantis par la Constitution."
+    commentaire: "Procédure introduite par la réforme de 2008 ; illustre la garantie des droits et libertés."
+contreExemples:
+  - enonce: "« Le Président de la République vote les lois. »"
+    pourquoiFaux: "Les lois sont votées par le Parlement ; le Président promulgue les lois et dispose d'autres pouvoirs définis par la Constitution."
+  - enonce: "« La Constitution de 1958 n'a jamais changé. »"
+    pourquoiFaux: "Elle a été modifiée à plusieurs reprises (1962, 1999, 2000, 2003, Charte de l'environnement, 2008…)."
+  - enonce: "« Le Conseil constitutionnel est un tribunal qui juge les crimes. »"
+    pourquoiFaux: "Il ne juge pas des personnes : il contrôle que les lois respectent la Constitution."
+erreursFrequentes:
+  - erreur: "Confondre Parlement et gouvernement."
+    cause: "Les deux « font » les lois dans l'esprit des élèves."
+    commentAider: "Retenir : le Parlement vote la loi et contrôle ; le gouvernement dirige l'administration et applique la loi."
+  - erreur: "Confondre séparation des pouvoirs et pouvoirs qui ne se parlent pas."
+    cause: "Le mot « séparation » laisse croire qu'il n'y a aucun lien."
+    commentAider: "Expliquer que les pouvoirs sont distincts mais s'équilibrent : le Parlement contrôle le gouvernement, les juges contrôlent le respect du droit."
+expliquer:
+  - "Dessiner un schéma des trois pouvoirs avec les institutions de chaque, et ajouter des flèches pour les contrôles (le Parlement contrôle le gouvernement, le Conseil constitutionnel contrôle la loi)."
+  - "Suivre le parcours d'une loi réelle (une loi récente connue de l'élève) : à quelle étape chaque institution intervient."
+  - "Pour le brevet, savoir présenter ces institutions et leurs rôles de façon claire et datée ; l'EMC fait partie de l'épreuve d'histoire-géographie-EMC (se renseigner auprès de l'enseignant pour les consignes)."
+questions:
+  - question: "Quels sont les trois pouvoirs et qui les exerce ?"
+    reponseAttendue: "Législatif : le Parlement ; exécutif : le Président de la République et le gouvernement ; judiciaire : les juges."
+  - question: "Quels textes ont valeur constitutionnelle en plus de la Constitution de 1958 ?"
+    reponseAttendue: "La Déclaration des droits de l'homme et du citoyen de 1789, le préambule de 1946 et la Charte de l'environnement."
+  - question: "Comment le Parlement contrôle-t-il le gouvernement ?"
+    reponseAttendue: "Par exemple : questions au gouvernement, commissions d'enquête, motion de censure."
+  - question: "Cite trois modifications de la Constitution depuis 1958 avec leur date."
+    reponseAttendue: "Par exemple : élection du Président au suffrage universel direct (1962), parité (1999), quinquennat (2000)."
+  - question: "À quoi sert la QPC ?"
+    reponseAttendue: "À contester devant le juge une loi qui porterait atteinte aux droits et libertés garantis par la Constitution ; le Conseil constitutionnel peut être saisi."
+vocabulaire:
+  - terme: "Constitution"
+    definition: "Norme juridique fondamentale : elle organise les pouvoirs publics et garantit les droits et libertés."
+  - terme: "séparation des pouvoirs"
+    definition: "Répartition de l'autorité entre pouvoir législatif, exécutif et judiciaire, pour éviter l'abus de pouvoir."
+  - terme: "Parlement"
+    definition: "Assemblée nationale et Sénat : ils votent la loi et contrôlent le gouvernement."
+  - terme: "Conseil constitutionnel"
+    definition: "Institution qui vérifie que les lois respectent la Constitution."
+  - terme: "QPC"
+    definition: "Question prioritaire de constitutionnalité : procédure pour contester une loi à l'occasion d'un procès."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque l'étude d'une commission d'enquête parlementaire et, en histoire, le contexte de la naissance
+  de la Ve République. La Charte de l'environnement a été ajoutée à la Constitution par la loi constitutionnelle du 1er mars 2005 ;
+  le programme date ce chantier de 2004.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

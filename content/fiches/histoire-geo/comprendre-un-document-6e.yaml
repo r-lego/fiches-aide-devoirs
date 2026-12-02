@@ -1,0 +1,91 @@
+id: histoire-geo/comprendre-un-document-6e
+titre: "Comprendre un document en histoire et en géographie"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.competences.comprendre-un-document
+prerequis: []
+voirAussi:
+  - histoire-geo/se-reperer-temps-espace-6e
+  - histoire-geo/numerique-cooperer-6e
+dureeLecture: 5
+enBref: >
+  Un document (texte, image, carte, photographie, plan, graphique) ne « parle » pas tout seul. Il faut l'identifier
+  (nature, auteur, date, lieu), comprendre son sens général, y chercher les informations qui répondent à la
+  question et se demander quel point de vue il exprime.
+programme:
+  attendus:
+    - "Comprendre le sens général d'un document."
+    - "Identifier le document et savoir pourquoi il doit être identifié."
+    - "Extraire des informations pertinentes pour répondre à une question."
+    - "Savoir que le document exprime un point de vue, identifier et questionner le sens implicite d'un document."
+  horsProgramme:
+    - "Critique approfondie de sources (croisement, fiabilité) : on commence simplement à questionner le point de vue."
+comprendre: |
+  Pour comprendre un document, on suit un chemin simple. D'abord, on l'**identifie** : quelle est sa **nature** (texte, tableau,
+  photographie, carte, schéma, monnaie, monument), qui est son **auteur**, quelle est sa **date**, d'où il vient, et quel est
+  son **sujet**. Il faut l'identifier parce que l'on ne lit pas de la même façon un texte écrit par un empereur, un témoin ou un
+  historien d'aujourd'hui, ni une photo de 1900 et une photo de 2020.
+  Ensuite, on cherche le **sens général** : de quoi parle-t-il en une phrase ? Puis on **extrait** les informations utiles pour
+  répondre à la question posée, en citant ou en décrivant précisément (mots, chiffres, détails de l'image).
+  Enfin, on se demande si le document a un **point de vue** : l'auteur veut-il informer, convaincre, vanter, critiquer ? Que
+  ne dit-il pas ? Le **sens implicite** est ce qui n'est pas dit clairement mais que l'on comprend : par exemple une statue d'empereur
+  qui le montre très grand veut dire qu'il est puissant. Un document n'est pas « faux » parce qu'il a un point de vue,
+  mais il faut le savoir pour bien l'utiliser.
+methode:
+  etapes:
+    - "Identifier : nature, auteur, date, lieu, source."
+    - "Lire la question posée avant de lire le document."
+    - "Dire le sens général en une phrase."
+    - "Relever dans le document deux ou trois informations qui répondent à la question (en citant)."
+    - "Se demander quel est le point de vue de l'auteur et ce qui est sous-entendu."
+    - "Rédiger la réponse en une ou deux phrases, en s'appuyant sur le document."
+  redaction: "Modèle : « Ce document est un(e) … écrit/réalisé par … en … Il montre/explique que … On le voit grâce à … Mais l'auteur cherche à … »"
+exemples:
+  - enonce: "Une photographie d'un port, sans légende ni date. Que faut-il faire d'abord ?"
+    solution: "L'identifier : chercher la source, la date et le lieu (légende, crédit, site). Sans cela, on ne peut pas savoir si elle montre un port industriel d'aujourd'hui ou un port ancien."
+  - enonce: "Un texte d'un auteur romain décrit la richesse de Rome. Pourquoi faut-il regarder son point de vue ?"
+    solution: "Parce que l'auteur est un Romain qui peut vouloir vanter sa ville : le texte donne des informations mais aussi un regard orienté."
+    commentaire: "Il ne s'agit pas de rejeter le document, mais de savoir d'où il parle."
+  - enonce: "Une affiche montre une ville du futur avec beaucoup d'arbres et de vélos. Que veut-elle faire comprendre ?"
+    solution: "Elle donne une image positive d'une ville durable ; le message implicite est que cette ville est préférable à une ville de voitures."
+contreExemples:
+  - enonce: "« Un document est toujours vrai parce qu'il est ancien. »"
+    pourquoiFaux: "L'ancienneté ne garantit pas l'exactitude ; tout document exprime un point de vue ou peut se tromper."
+  - enonce: "« Pour répondre, il suffit de recopier le document. »"
+    pourquoiFaux: "Il faut sélectionner les informations utiles et les reformuler pour répondre à la question."
+erreursFrequentes:
+  - erreur: "Ne pas identifier le document (auteur, date) avant de l'utiliser."
+    cause: "On se concentre sur le contenu sans regarder la source."
+    commentAider: "Faire remplir systématiquement une petite fiche : nature, auteur, date, lieu, sujet."
+  - erreur: "Recopier le document sans répondre à la question."
+    cause: "On n'a pas relu la question."
+    commentAider: "Souligner dans la question les mots clés et chercher les mêmes mots dans le document."
+expliquer:
+  - "Faire analyser un document du quotidien (une publicité, un message, une affiche) avec les mêmes questions : qui, quand, pour qui, pourquoi ?"
+  - "Faire comparer deux documents sur un même sujet et dire ce qui change selon l'auteur."
+questions:
+  - question: "Quelles informations donne-t-on pour identifier un document ?"
+    reponseAttendue: "Sa nature, son auteur, sa date, son lieu et son sujet."
+  - question: "Pourquoi faut-il connaître l'auteur et la date d'un document ?"
+    reponseAttendue: "Pour savoir d'où il parle, à quel moment, et donc comment l'interpréter."
+  - question: "Que veut dire « point de vue » d'un document ?"
+    reponseAttendue: "Ce que l'auteur pense ou veut montrer ; son regard sur le sujet."
+  - question: "Que doit-on faire avant de lire un document pour répondre à une question ?"
+    reponseAttendue: "Lire la question pour savoir ce que l'on cherche."
+vocabulaire:
+  - terme: "document"
+    definition: "Texte, image, carte, objet ou donnée qui apporte des informations sur un sujet."
+  - terme: "source"
+    definition: "Origine d'un document (qui l'a produit, où et quand)."
+  - terme: "point de vue"
+    definition: "Manière dont l'auteur voit et présente les choses."
+  - terme: "sens implicite"
+    definition: "Ce que le document suggère sans le dire clairement."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

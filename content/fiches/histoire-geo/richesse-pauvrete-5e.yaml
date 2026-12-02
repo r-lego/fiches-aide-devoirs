@@ -1,0 +1,91 @@
+id: histoire-geo/richesse-pauvrete-5e
+titre: "Répartition de la richesse et de la pauvreté dans le monde"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t1-richesse-pauvrete
+prerequis:
+  - histoire-geo/croissance-demographique-5e
+voirAussi:
+  - histoire-geo/alimentation-5e
+dureeLecture: 5
+enBref: >
+  Les richesses sont très inégalement réparties dans le monde, et des inégalités existent aussi à l'intérieur de chaque pays. L'élève
+  apprend à lire une carte de la richesse et de la pauvreté, à utiliser quelques indicateurs et à situer les grands ensembles de pays,
+  en lien avec les objectifs de développement durable.
+programme:
+  attendus:
+    - "Découvrir, à grands traits, la géographie de la richesse et de la pauvreté à l'échelle du monde."
+    - "Prendre conscience de l'inégale répartition des richesses, et du fait que richesse et pauvreté s'observent dans tous les pays."
+    - "Utiliser l'outil cartographique ; ODD mobilisés : éradication de la pauvreté (ODD 1), éducation de qualité (ODD 4), égalité entre les sexes (ODD 5), réduction des inégalités (ODD 10)."
+  horsProgramme:
+    - "Le calcul détaillé des indicateurs de développement."
+    - "Les théories économiques du développement."
+comprendre: |
+  La richesse se mesure souvent par le **PIB par habitant** (la richesse produite en un an dans un pays, divisée par le nombre d'habitants).
+  Le **développement** se mesure aussi avec l'**IDH** (indice de développement humain), qui combine revenu, santé et éducation. Sur une carte
+  du monde, on distingue des pays très riches (Amérique du Nord, Europe, Japon, Australie), des pays **émergents** (Chine, Inde, Brésil…),
+  qui s'enrichissent vite, et des pays très pauvres, dont beaucoup en Afrique : les **pays les moins avancés** (PMA).
+  Mais les inégalités ne s'arrêtent pas aux frontières : dans tous les pays, il y a des riches et des pauvres, des villes riches et des
+  quartiers pauvres, et des différences entre les femmes et les hommes (ODD 5). La pauvreté se manifeste par un manque d'argent,
+  de nourriture, d'eau, de soins, d'école ou de logement. Les objectifs de développement durable de l'ONU (2015) visent à réduire la pauvreté
+  et les inégalités d'ici 2030. L'outil clé pour étudier ce thème est la carte : le choix des couleurs et des seuils compte.
+methode:
+  etapes:
+    - "Lire le titre, la légende et l'échelle de la carte : qu'est-ce qui est mesuré (PIB, IDH…), quelle année, quels seuils."
+    - "Repérer les zones de même couleur : où sont les pays les plus riches, les plus pauvres, les émergents ?"
+    - "Nommer et localiser quelques pays ou ensembles de chaque catégorie."
+    - "Rappeler qu'une moyenne nationale cache des inégalités à l'intérieur du pays."
+  redaction: "Modèle : « La carte montre que … (zones riches) alors que … (zones pauvres). Toutefois, dans chaque pays … » Citer l'indicateur utilisé."
+exemples:
+  - enonce: "Que mesure l'IDH et pourquoi est-il utile en plus du PIB par habitant ?"
+    solution: "L'IDH (indice de développement humain) combine le revenu, la santé (espérance de vie) et l'éducation. Il montre le niveau de vie des habitants, pas seulement la richesse produite."
+    commentaire: "Le PIB par habitant est une moyenne : il ne dit rien de la répartition entre habitants."
+  - enonce: "Décris la répartition mondiale de la richesse à partir d'une carte du PIB par habitant."
+    solution: "Les pays les plus riches sont en Amérique du Nord, en Europe, au Japon et en Australie. Les pays les plus pauvres sont surtout en Afrique et dans une partie de l'Asie. Les pays émergents (Chine, Inde, Brésil) se situent entre les deux."
+    commentaire: "Vérifier la légende et l'année de la carte avant de conclure."
+  - enonce: "Peut-on trouver de la pauvreté dans un pays riche ?"
+    solution: "Oui : dans tous les pays, il existe des habitants pauvres, des quartiers défavorisés, des inégalités entre régions. Les inégalités sociales s'observent partout."
+    commentaire: "C'est un point souligné par le programme."
+contreExemples:
+  - enonce: "« Tous les habitants d'un pays riche sont riches. »"
+    pourquoiFaux: "Un chiffre moyen cache de fortes inégalités à l'intérieur du pays."
+  - enonce: "« Pays pauvre » et « pays émergent » veulent dire la même chose."
+    pourquoiFaux: "Un pays émergent s'enrichit rapidement et s'industrialise (Chine, Inde, Brésil) ; un pays pauvre, comme les PMA, a une économie plus faible et croît plus lentement."
+  - enonce: "« Toute l'Afrique est pauvre et tout l'Occident est riche. »"
+    pourquoiFaux: "Les situations sont très variées à l'intérieur d'un continent et d'un pays. Il y a des régions riches en Afrique et de la pauvreté en Europe."
+erreursFrequentes:
+  - erreur: "Lire une carte sans regarder la légende (couleurs, seuils, année)."
+    cause: "L'élève se fie aux couleurs et suppose qu'elles ont toujours le même sens."
+    commentAider: "Faire expliquer à voix haute la légende avant toute description de la carte : « une couleur foncée signifie … »."
+expliquer:
+  - "Comparer le monde à un gâteau de dix parts partagé de façon très inégale : faire dessiner à l'élève une répartition possible et la comparer à une carte réelle."
+  - "Chercher dans un journal ou en ligne deux cartes du même indicateur à deux dates, et décrire ce qui a changé (par exemple la place de la Chine)."
+questions:
+  - question: "Que mesure le PIB par habitant ?"
+    reponseAttendue: "La richesse produite dans un pays en un an, divisée par le nombre d'habitants."
+  - question: "Cite trois ensembles de pays et situe-les sur une carte (riches, émergents, pauvres)."
+    reponseAttendue: "Par exemple : riches (Amérique du Nord, Europe) ; émergents (Chine, Inde, Brésil) ; pauvres (nombreux pays d'Afrique)."
+  - question: "Pourquoi une moyenne nationale peut-elle être trompeuse ?"
+    reponseAttendue: "Elle masque les inégalités entre habitants et entre régions à l'intérieur du pays."
+  - question: "Quels ODD concernent la pauvreté et les inégalités ?"
+    reponseAttendue: "L'ODD 1 (éradication de la pauvreté), l'ODD 10 (réduction des inégalités), mais aussi l'ODD 4 (éducation) et l'ODD 5 (égalité entre les sexes)."
+vocabulaire:
+  - terme: "PIB"
+    definition: "Produit intérieur brut : richesse produite par un pays en une année."
+  - terme: "IDH"
+    definition: "Indice de développement humain, qui combine revenu, santé et éducation."
+  - terme: "pays émergent"
+    definition: "Pays dont l'économie se développe vite (par exemple Chine, Inde, Brésil)."
+  - terme: "PMA"
+    definition: "Pays les moins avancés : pays les plus pauvres selon l'ONU."
+pourAllerPlusLoin: |
+  Facultatif : l'IDH est calculé par le PNUD (programme des Nations unies pour le développement) depuis 1990. Les seuils de pauvreté sont fixés
+  par la Banque mondiale et évoluent : il faut toujours préciser la date.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

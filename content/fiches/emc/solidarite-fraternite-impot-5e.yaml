@@ -1,0 +1,100 @@
+id: emc/solidarite-fraternite-impot-5e
+titre: "Solidarité et fraternité : qui agit, avec quel argent, à quelle échelle ?"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.5e.solidarite-echelles.solidarite-fraternite
+prerequis:
+  - emc/interet-general-6e
+voirAussi:
+  - emc/risques-sociaux-securite-sociale-5e
+  - emc/risques-environnementaux-5e
+dureeLecture: 6
+enBref: >
+  Le principe de solidarité signifie que la Nation assure aux individus libres et égaux en droit une protection. Lié à
+  l'idéal de fraternité, il mobilise l'État, les collectivités territoriales et les associations. L'impôt, payé par les
+  citoyens, finance la solidarité nationale ; la solidarité existe aussi à l'échelle de l'Union européenne et du monde.
+programme:
+  attendus:
+    - "Comprendre que le principe de solidarité, lié à l'idéal de fraternité, unit l'État, les collectivités territoriales et la société civile (associations) pour réduire les inégalités et protéger les citoyens contre les risques sociaux et environnementaux."
+    - "Savoir que l'impôt (impôts directs et indirects) traduit la participation des citoyens à la solidarité nationale."
+    - "Savoir que la solidarité s'exerce aussi à l'échelle de l'Union européenne et, par l'aide au développement (y compris durable), à l'échelle mondiale (institutions internationales et ONG)."
+    - "Donner des exemples de missions des communes, des départements et des régions, et de la contribution des associations."
+  horsProgramme:
+    - "Calculer un impôt ou connaître les taux et les tranches : on explique à quoi sert l'impôt, pas comment il se calcule."
+    - "Débats sur le niveau des impôts ou des aides : la fiche reste factuelle."
+comprendre: |
+  La **solidarité** est le principe selon lequel la Nation protège chaque personne, libre et égale en droit, quand elle a
+  des difficultés. Elle est liée à la **fraternité**, troisième terme de la devise « Liberté, Égalité, Fraternité » : considérer
+  l'autre comme son égal et penser qu'il est du devoir de chacun de l'aider en cas de besoin.
+  Plusieurs acteurs agissent ensemble : l'**État** (par exemple l'Éducation nationale, financée par le budget de l'État), les
+  **collectivités territoriales** (les communes pour les écoles primaires, les départements pour les collèges et l'action sociale,
+  les régions pour les lycées), et la **société civile**, notamment les **associations**, dont l'action peut être reconnue
+  d'intérêt public.
+  Tout cela a un coût : l'**impôt** est la contribution des citoyens à la solidarité nationale. Il y a des impôts **directs**
+  (par exemple l'impôt sur le revenu, payé directement par la personne) et **indirects** (par exemple la TVA, comprise dans le
+  prix des achats).
+  La solidarité dépasse la nation : l'Union européenne a des fonds de solidarité entre ses régions ; l'aide au développement,
+  portée par des institutions internationales et des ONG, soutient des pays en développement.
+methode:
+  etapes:
+    - "Identifier le besoin ou le risque auquel la solidarité répond (se soigner, apprendre, se loger, être secouru…)."
+    - "Repérer qui agit : État, commune, département, région, association, Union européenne, institution internationale, ONG."
+    - "Trouver comment l'action est financée (impôts directs ou indirects, dons, subventions)."
+    - "Identifier l'échelle : locale, nationale, européenne, mondiale."
+    - "Écrire une phrase qui relie les trois : besoin, acteur, financement."
+exemples:
+  - enonce: "L'Éducation nationale : à quel principe répond-elle et qui la finance ?"
+    solution: "Au principe de solidarité : elle vise à réduire les inégalités en donnant à tous accès à la connaissance. Elle est financée par le budget de l'État, auquel les citoyens contribuent par l'impôt, avec la contribution des communes (écoles), des départements (collèges) et des régions (lycées)."
+    commentaire: "Le programme propose d'étudier l'Éducation nationale comme exemple de mise en œuvre du principe de solidarité."
+  - enonce: "L'impôt sur le revenu et la TVA : lequel est direct, lequel est indirect ?"
+    solution: "L'impôt sur le revenu est un impôt direct (payé par la personne sur ses revenus) ; la TVA est un impôt indirect (payée dans le prix des produits et services que l'on achète)."
+    commentaire: "Deux exemples simples pour distinguer direct et indirect."
+  - enonce: "Une association d'aide alimentaire distribue des repas grâce à des bénévoles et à des dons. Quelle est sa place dans la solidarité nationale ?"
+    solution: "Elle fait partie de la société civile ; son action peut être reconnue d'intérêt public par l'État, avec des avantages fiscaux pour les dons, et elle complète l'action de l'État et des collectivités."
+    commentaire: "Illustre la complémentarité des acteurs que souligne le programme."
+  - enonce: "Après une catastrophe dans un pays lointain, une ONG et une organisation internationale envoient de l'aide. À quelle échelle la solidarité s'exerce-t-elle ?"
+    solution: "À l'échelle mondiale, dans le cadre de l'aide au développement et de l'aide humanitaire, portée par des institutions internationales et des ONG."
+    commentaire: "À rapprocher de la solidarité européenne, qui concerne les États de l'Union."
+contreExemples:
+  - enonce: "« Seul l'État fait de la solidarité. »"
+    pourquoiFaux: "L'État, les collectivités territoriales et les associations unissent leurs forces ; l'Union européenne et les institutions internationales jouent aussi un rôle."
+  - enonce: "« L'impôt, c'est seulement l'argent que paient les riches. »"
+    pourquoiFaux: "Tout le monde contribue : la TVA, impôt indirect, est incluse dans le prix de nombreux achats que fait chaque citoyen. L'impôt traduit la participation de tous à la solidarité nationale."
+erreursFrequentes:
+  - erreur: "Confondre impôt direct et indirect."
+    cause: "Le mot « indirect » fait penser qu'on ne le paie pas."
+    commentAider: "Regarder un ticket de caisse : la TVA y figure ; on la paie sans l'avoir déclarée, à travers le prix."
+  - erreur: "Confondre solidarité, charité et fraternité."
+    cause: "Les trois mots parlent d'aider, mais la solidarité est organisée par la loi et financée collectivement."
+    commentAider: "Demander : « Qui décide ? Qui paie ? » La solidarité nationale est un devoir collectif organisé ; la fraternité est l'idéal qui la motive."
+expliquer:
+  - "Partir d'un bien public que l'élève connaît (l'école, la bibliothèque, le bus scolaire) et lui demander : qui l'a payé ? qui le gère ? Cela fait voir le lien entre impôt, collectivités et service rendu."
+  - "Utiliser l'image d'une cagnotte commune : chacun met un peu, et on peut aider celui qui en a besoin. La cagnotte, c'est l'impôt ; les règles pour la répartir, c'est la loi."
+  - "Faire rechercher les missions de la commune, du département et de la région à partir du site de la mairie ou d'un document de l'établissement."
+questions:
+  - question: "Que signifie le principe de solidarité ?"
+    reponseAttendue: "La Nation assure aux individus libres et égaux en droit une protection ; l'État, les collectivités et la société civile unissent leurs forces pour réduire les inégalités et protéger contre les risques."
+  - question: "Donne une mission d'une commune, d'un département et d'une région."
+    reponseAttendue: "Par exemple : écoles primaires pour la commune ; collèges et action sociale pour le département ; lycées et transports régionaux pour la région."
+  - question: "Quelle est la différence entre un impôt direct et un impôt indirect ? Un exemple de chaque."
+    reponseAttendue: "Direct : payé directement par la personne (impôt sur le revenu) ; indirect : compris dans le prix d'un achat (TVA)."
+  - question: "À quelles échelles la solidarité s'exerce-t-elle ?"
+    reponseAttendue: "Locale, nationale, européenne (Union européenne) et mondiale (aide au développement : institutions internationales et ONG)."
+vocabulaire:
+  - terme: "solidarité"
+    definition: "Principe selon lequel la Nation protège les personnes qui ont des difficultés, en s'appuyant sur des moyens communs."
+  - terme: "fraternité"
+    definition: "Idéal de la devise républicaine : considérer l'autre comme son égal et lui venir en aide."
+  - terme: "collectivités territoriales"
+    definition: "Communes, départements et régions (entre autres), qui gèrent des services à l'échelle locale."
+  - terme: "ONG"
+    definition: "Organisation non gouvernementale : association qui agit au niveau international, par exemple pour l'aide humanitaire."
+pourAllerPlusLoin: |
+  Facultatif : le programme cite l'accord de Paris sur le climat (2015) comme exemple de solidarité internationale : il prévoit
+  une aide des pays développés aux pays en développement pour lutter contre les effets du changement climatique. On peut aussi
+  chercher quelles associations de sa commune ont une reconnaissance d'intérêt public.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture: null
+  majLe: 2026-12-02

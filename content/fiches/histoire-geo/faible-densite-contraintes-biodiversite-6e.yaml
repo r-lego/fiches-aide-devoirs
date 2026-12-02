@@ -1,0 +1,89 @@
+id: histoire-geo/faible-densite-contraintes-biodiversite-6e
+titre: "Habiter un espace à fortes contraintes naturelles ou de grande biodiversité"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.geographie.habiter-faible-densite
+prerequis: []
+voirAussi:
+  - histoire-geo/faible-densite-agricole-6e
+  - histoire-geo/monde-habite-repartition-population-6e
+dureeLecture: 4
+enBref: >
+  Certains espaces, comme les déserts, les hautes montagnes, les régions très froides ou les grandes forêts, ont
+  des contraintes naturelles fortes et peu d'habitants. Les sociétés s'y adaptent de manière différente. Ces
+  espaces sont aussi souvent riches en biodiversité et font l'objet de représentations.
+programme:
+  attendus:
+    - "Comprendre que certains espaces présentent des contraintes particulières pour l'occupation humaine et que les sociétés s'y adaptent différemment, selon leurs traditions culturelles et leurs moyens."
+    - "Mettre en évidence les représentations dont ces espaces sont parfois l'objet et les dynamiques qui leur sont propres, notamment en matière de biodiversité."
+  horsProgramme:
+    - "Les cas étudiés sont laissés au choix du professeur : désert chaud ou froid, montagne, forêt, etc."
+    - "Description scientifique détaillée des climats et des écosystèmes."
+comprendre: |
+  Un espace de **faible densité** est un espace où il y a peu d'habitants au kilomètre carré. C'est souvent le cas des espaces qui
+  imposent de fortes **contraintes naturelles** : chaleur ou froid extrêmes, manque d'eau, altitude, relief, forêt dense.
+  Exemples possibles : un désert chaud comme le Sahara, une région polaire ou subpolaire, une haute montagne, une forêt
+  équatoriale comme l'Amazonie. Les cas étudiés sont choisis par le professeur.
+  Les habitants **s'adaptent** : maisons, vêtements, déplacements, activités (élevage nomade, agriculture sur terrasses,
+  chasse, pêche, tourisme, exploitation de ressources). Les adaptations dépendent des **traditions culturelles** et des
+  **moyens** dont disposent les sociétés (technologies, argent, transports).
+  Ces espaces sont aussi l'objet de **représentations** : on les imagine vides, sauvages, hostiles, ou au contraire
+  paradisiaques. La réalité est plus nuancée : ils sont habités, utilisés et parfois menacés. Beaucoup abritent une
+  grande **biodiversité** (variété des espèces animales et végétales) qu'il faut protéger : on peut créer des parcs
+  et des réserves, tout en tenant compte des habitants.
+methode:
+  etapes:
+    - "Localiser l'espace étudié sur une carte du monde (continent, climat, relief)."
+    - "Repérer les contraintes naturelles à partir des documents (photos, climatogramme, texte)."
+    - "Relever comment les habitants s'adaptent (logement, activités, déplacements)."
+    - "Comparer avec les images toutes faites que l'on a de ce lieu (représentations)."
+    - "Conclure : « Ici, la contrainte est … ; les habitants … ; la biodiversité est … »"
+  redaction: "Modèle : « Dans cet espace, la contrainte principale est … Les habitants s'adaptent en … Cet espace est riche en … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi y a-t-il peu d'habitants au Sahara ? »"
+    solution: "Parce que le désert est très sec et très chaud : l'eau et les terres cultivables sont rares. Les habitants vivent surtout près des oasis ou se déplacent (élevage nomade)."
+    commentaire: "Cas au choix du professeur ; le Sahara est un exemple parmi d'autres."
+  - enonce: "En montagne, des villages construisent des terrasses cultivées sur les pentes et développent le tourisme."
+    solution: "C'est une adaptation à la pente (terrasses) et un moyen de tirer des revenus des paysages (tourisme)."
+  - enonce: "Quelqu'un dit que l'Amazonie est « une forêt vide, sans habitants »."
+    solution: "C'est une représentation fausse : des populations y vivent. La forêt est aussi un espace de grande biodiversité qu'on cherche à protéger."
+contreExemples:
+  - enonce: "« Un espace de faible densité est un espace où personne n'habite. »"
+    pourquoiFaux: "Faible densité signifie peu d'habitants au km², pas aucun habitant."
+  - enonce: "« Toutes les sociétés s'adaptent de la même façon à ces contraintes. »"
+    pourquoiFaux: "Selon leurs traditions et leurs moyens, les sociétés ont des solutions différentes."
+erreursFrequentes:
+  - erreur: "Confondre faible densité et absence de vie ou d'activité."
+    cause: "Les images de déserts ou de glaces montrent des paysages vides."
+    commentAider: "Chercher dans un document qui habite là, de quoi il vit, et comment il se déplace."
+expliquer:
+  - "Demander ce dont on aurait besoin pour vivre dans un désert, une montagne enneigée ou une forêt : cela fait réfléchir aux adaptations."
+  - "Comparer une photo « carte postale » et un document sur la vie quotidienne des habitants pour parler de représentations."
+questions:
+  - question: "Que signifie « espace de faible densité » ?"
+    reponseAttendue: "Un espace où il y a peu d'habitants au kilomètre carré."
+  - question: "Donne deux exemples de contraintes naturelles."
+    reponseAttendue: "Par exemple : manque d'eau, froid ou chaleur extrêmes, pente, altitude, forêt dense."
+  - question: "Comment des habitants peuvent-ils s'adapter à ces contraintes ?"
+    reponseAttendue: "Par des logements, des activités et des déplacements adaptés (élevage nomade, terrasses, tourisme…)."
+  - question: "Qu'est-ce que la biodiversité ?"
+    reponseAttendue: "La variété des espèces animales et végétales d'un lieu."
+vocabulaire:
+  - terme: "densité de population"
+    definition: "Nombre d'habitants par kilomètre carré."
+  - terme: "contrainte naturelle"
+    definition: "Caractéristique du milieu (climat, relief, manque d'eau) qui rend l'occupation humaine plus difficile."
+  - terme: "biodiversité"
+    definition: "Variété des espèces vivantes d'un milieu."
+  - terme: "représentation"
+    definition: "Image que l'on se fait d'un lieu, qui peut être éloignée de la réalité."
+pourAllerPlusLoin: |
+  Facultatif : le thème peut donner lieu à des comparaisons entre les « Nords » et les « Suds », au choix du professeur.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

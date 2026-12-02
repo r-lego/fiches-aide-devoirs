@@ -1,0 +1,78 @@
+id: emc/liberte-de-conscience-6e
+titre: "La liberté de conscience : croire, ne pas croire, changer"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.respecter-regles-laicite.liberte-de-conscience
+prerequis: []
+voirAussi:
+  - emc/laicite-6e
+dureeLecture: 4
+enBref: >
+  La liberté de conscience est celle de croire, celle de ne pas croire, celle aussi de changer de croyance ou
+  de religion. C'est un droit, reconnu notamment aux enfants par la Convention internationale des droits de
+  l'enfant de 1989. Des devoirs en découlent.
+programme:
+  attendus:
+    - "Définir la liberté de conscience : croire, ne pas croire, changer de croyance ou de religion."
+    - "À partir de la Convention internationale des droits de l'enfant de 1989 (art. 2, 12 à 14 et 28), comprendre ce qu'est un droit et que des devoirs découlent de ces droits."
+    - "Comparer la loi du 15 mars 2004 avec les articles 4 et 10 de la DDHC et la Charte de la laïcité pour comprendre pourquoi l'école est un espace protégé."
+  horsProgramme:
+    - "L'étude détaillée de chaque religion ou courant philosophique : l'EMC ne porte pas sur le contenu des croyances."
+comprendre: |
+  Chacun a le droit de penser librement. La **liberté de conscience** est celle de **croire**, celle de **ne pas
+  croire** et celle aussi de **changer** de croyance ou de religion. Elle ne protège pas une croyance en
+  particulier : elle protège le choix de chacun.
+  Cette liberté est un **droit**. La **Convention internationale des droits de l'enfant** (adoptée par l'ONU le
+  20 novembre 1989) reconnaît à l'enfant des droits : non-discrimination (article 2), expression de son opinion
+  (article 12), liberté d'expression (article 13), liberté de pensée, de conscience et de religion (article 14),
+  droit à l'éducation (article 28). La **Déclaration des droits de l'homme et du citoyen** (26 août 1789) affirme
+  dans l'article 10 que nul ne doit être inquiété pour ses opinions, même religieuses, pourvu que leur
+  manifestation ne trouble pas l'ordre public établi par la loi, et dans l'article 4 que la liberté consiste à
+  pouvoir faire tout ce qui ne nuit pas à autrui.
+  De ces droits **découlent des devoirs** : respecter la liberté des autres, ne pas imposer ses croyances ou ses
+  convictions, ne pas se moquer de celles d'autrui.
+methode:
+  etapes:
+    - "Nommer le droit en jeu (liberté de conscience, d'expression…) et le texte qui le garantit."
+    - "Se demander ce que ce droit permet à la personne."
+    - "Se demander quel devoir en découle envers les autres."
+    - "Vérifier la limite : la loi et le respect d'autrui."
+exemples:
+  - enonce: "Deux camarades n'ont pas les mêmes croyances. L'un se moque de l'autre. Quel droit et quel devoir sont en jeu ?"
+    solution: "Droit : chacun peut croire ou ne pas croire. Devoir : respecter la liberté de l'autre et ne pas lui imposer sa façon de penser."
+  - enonce: "Une personne change de religion à l'âge adulte. A-t-elle le droit de le faire ?"
+    solution: "Oui, la liberté de conscience comprend le droit de changer de croyance ou de religion."
+contreExemples:
+  - enonce: "« Liberté de conscience veut dire qu'on est obligé de croire en quelque chose. »"
+    pourquoiFaux: "Elle garantit aussi la liberté de ne pas croire."
+  - enonce: "« Avoir la liberté de conscience, c'est pouvoir imposer ses idées aux autres. »"
+    pourquoiFaux: "Nul n'a le droit d'imposer ses croyances ou ses convictions aux autres ; la liberté de chacun s'arrête là où commence celle des autres."
+erreursFrequentes:
+  - erreur: "Confondre droit et permission de tout faire."
+    cause: "L'élève ignore que les droits s'accompagnent de devoirs."
+    commentAider: "Faire un tableau « droit / devoir qui en découle »."
+expliquer:
+  - "Partir de situations vécues : choisir ses activités, ses amis, ses idées."
+  - "Lire en classe un article de la CIDE et le reformuler avec ses mots."
+questions:
+  - question: "Que comprend la liberté de conscience ?"
+    reponseAttendue: "Croire, ne pas croire, et changer de croyance ou de religion."
+  - question: "Qu'est-ce que la Convention internationale des droits de l'enfant ?"
+    reponseAttendue: "Un traité adopté par l'ONU en 1989 qui reconnaît des droits aux enfants."
+  - question: "Quel devoir découle de la liberté de conscience ?"
+    reponseAttendue: "Respecter la liberté des autres et ne pas leur imposer ses croyances."
+vocabulaire:
+  - terme: "liberté de conscience"
+    definition: "Liberté de croire, de ne pas croire ou de changer de croyance ou de religion."
+  - terme: "droit"
+    definition: "Ce que la loi reconnaît à une personne et que les autres doivent respecter."
+  - terme: "devoir"
+    definition: "Obligation envers les autres ou envers la société."
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "DDHC (art. 4 et 10, 26 août 1789) et CIDE (20 novembre 1989, art. 2, 12-14, 28) vérifiées."
+  majLe: 2026-12-02

@@ -1,0 +1,89 @@
+id: histoire-geo/prince-renaissance-roi-absolu-5e
+titre: "Du Prince de la Renaissance au roi absolu : François Ier, Henri IV, Louis XIV"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t3-prince-renaissance-roi-absolu
+prerequis:
+  - histoire-geo/etat-monarchique-5e
+voirAussi:
+  - histoire-geo/humanisme-reformes-conflits-religieux-5e
+dureeLecture: 6
+enBref: >
+  Du XVIe au XVIIe siècle, la figure du roi de France évolue. François Ier est un prince de la Renaissance, Henri IV rétablit la paix
+  après les guerres de religion, et Louis XIV incarne la monarchie absolue. L'élève compare ces trois rois et comprend comment le
+  pouvoir royal se renforce.
+programme:
+  attendus:
+    - "Approfondir l'évolution de la figure royale du XVIe au XVIIe siècle à travers l'exemple français (déjà abordée au cycle 3)."
+    - "Connaître François Ier, Henri IV et Louis XIV."
+  horsProgramme:
+    - "Le détail des guerres et des alliances de chaque règne."
+    - "Les institutions détaillées de la monarchie absolue (conseils, intendants)."
+comprendre: |
+  Au début du XVIe siècle, **François Ier** (roi de 1515 à 1547) est un **prince de la Renaissance** : il gagne la bataille de Marignan
+  (1515), protège les artistes (Léonard de Vinci s'installe en France et y meurt en 1519), fait construire des châteaux (Chambord) et,
+  par l'ordonnance de Villers-Cotterêts (1539), impose le français pour les actes officiels. **Henri IV** (roi de 1589 à 1610), d'abord
+  protestant, se convertit au catholicisme en 1593 ; en 1598, il signe l'édit de Nantes qui met fin aux guerres de religion. Il est
+  assassiné en 1610. **Louis XIV** (roi de 1643 à 1715) gouverne seul à partir de 1661, à la mort de Mazarin. Il s'installe à
+  Versailles (la cour y réside à partir de 1682), s'appuie sur des ministres comme Colbert et se dit roi de droit divin : c'est la
+  **monarchie absolue**. En 1685, il révoque l'édit de Nantes.
+  Le roi devient donc de plus en plus puissant : le prince cultivé de la Renaissance, le roi pacificateur, puis le roi qui concentre tous
+  les pouvoirs.
+methode:
+  etapes:
+    - "Placer sur une frise les trois règnes : 1515-1547, 1589-1610, 1643-1715."
+    - "Pour chaque roi, noter un fait important, un lieu (château), un geste politique."
+    - "Comparer comment chacun montre son pouvoir (architecture, cérémonies, lois, armée)."
+    - "Conclure : en quoi le pouvoir du roi change-t-il entre François Ier et Louis XIV ?"
+  redaction: "Modèle : « François Ier …, Henri IV …, Louis XIV … Le pouvoir du roi est de plus en plus … » Citer chaque roi avec sa date de règne."
+exemples:
+  - enonce: "Qu'est-ce qui fait de François Ier un « prince de la Renaissance » ?"
+    solution: "Il protège des artistes (Léonard de Vinci), fait bâtir des châteaux (Chambord), soutient les lettrés (collège des lecteurs royaux, 1530) et gagne la bataille de Marignan (1515). Il impose en 1539 le français pour les actes de justice et d'administration."
+    commentaire: "Un prince de la Renaissance est un roi qui se veut protecteur des arts et des lettres."
+  - enonce: "Quel rôle joue Henri IV après les guerres de religion ?"
+    solution: "Il se convertit au catholicisme (1593), reçoit le sacre (1594) et signe l'édit de Nantes (1598) : il rétablit la paix et l'autorité du roi. Il meurt assassiné en 1610."
+    commentaire: "Ne pas laisser croire qu'il fait disparaître tous les conflits : il établit un compromis."
+  - enonce: "Qu'est-ce que la monarchie absolue sous Louis XIV ?"
+    solution: "Le roi concentre tous les pouvoirs (lois, justice, armée, impôts) et se dit roi de droit divin. Il gouverne seul à partir de 1661, avec des ministres qu'il choisit, et s'installe à Versailles avec la cour."
+    commentaire: "« Absolu » ne veut pas dire sans limite : le roi doit respecter certaines lois du royaume."
+contreExemples:
+  - enonce: "« Louis XIV a régné de 1643 à 1661. »"
+    pourquoiFaux: "Il est roi de 1643 à 1715. Il gouverne seul à partir de 1661, car avant, son ministre Mazarin gouverne pour lui."
+  - enonce: "« Henri IV est mort de maladie. »"
+    pourquoiFaux: "Henri IV est assassiné par Ravaillac en 1610."
+  - enonce: "« Versailles est le château de François Ier. »"
+    pourquoiFaux: "Chambord est un château de François Ier. Versailles est lié à Louis XIV."
+erreursFrequentes:
+  - erreur: "Confondre les trois rois ou leurs siècles."
+    cause: "Trois rois, trois siècles, plusieurs châteaux : les repères se mélangent."
+    commentAider: "Faire un tableau : roi, siècle, un lieu, un événement (François Ier : Chambord, Marignan ; Henri IV : édit de Nantes ; Louis XIV : Versailles)."
+expliquer:
+  - "Comparer trois portraits de rois (François Ier, Henri IV, Louis XIV) : poses, vêtements, décors. Que montre chaque image du pouvoir ?"
+  - "Visiter virtuellement Chambord puis Versailles et comparer : à qui sert chaque château, qui y vit ?"
+questions:
+  - question: "Donne les dates de règne de François Ier, Henri IV et Louis XIV."
+    reponseAttendue: "François Ier : 1515-1547 ; Henri IV : 1589-1610 ; Louis XIV : 1643-1715."
+  - question: "Quel acte d'Henri IV met fin aux guerres de religion ?"
+    reponseAttendue: "L'édit de Nantes, en 1598."
+  - question: "Où Louis XIV installe-t-il la cour ?"
+    reponseAttendue: "À Versailles."
+  - question: "Que veut dire « monarchie absolue » ?"
+    reponseAttendue: "Le roi concentre les pouvoirs et gouverne sans partager, en se disant roi de droit divin."
+vocabulaire:
+  - terme: "monarchie absolue"
+    definition: "Régime où le roi détient tous les pouvoirs et ne les partage pas."
+  - terme: "droit divin"
+    definition: "Idée que le roi tient son pouvoir de Dieu."
+  - terme: "ordonnance"
+    definition: "Texte de loi pris par le roi."
+pourAllerPlusLoin: |
+  Facultatif : Louis XIV monte sur le trône à 4 ans (en 1643). La Fronde (1648-1653) est une révolte contre le pouvoir royal.
+  Ces repères ne sont pas imposés par le programme (seuls les trois rois sont cités) : les dates de règne et les faits donnés ici sont des choix usuels.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "pourAllerPlusLoin : précisé que seuls les trois rois sont imposés, les dates et faits étant des choix usuels. Dates vérifiées."
+  majLe: 2026-12-02

@@ -1,0 +1,92 @@
+id: histoire-geo/prevenir-adapter-risques-5e
+titre: "Prévenir et s'adapter aux risques : industriels, technologiques, sanitaires, climatiques"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t3-prevenir-adapter-risques
+prerequis:
+  - histoire-geo/changement-climatique-5e
+voirAussi: []
+dureeLecture: 6
+enBref: >
+  Un risque naît de la rencontre entre un danger (aléa) et des personnes ou des biens exposés. L'élève apprend à distinguer aléa, enjeux
+  et vulnérabilité, et à étudier comment une société prévient un risque et s'y adapte, à partir d'une étude de cas au choix de
+  l'enseignant (risque industriel et technologique, sanitaire ou lié au climat).
+programme:
+  attendus:
+    - "Comprendre quelques questions élémentaires de vulnérabilité et de résilience des sociétés face aux risques industriels, technologiques, sanitaires ou liés au changement climatique."
+    - "Étudier un risque à partir d'une étude de cas au choix du professeur (risque industriel et technologique, risque ou crise sanitaire, ou risque lié au changement climatique)."
+    - "Être sensibilisé au principe de précaution ou de prévention ; ODD 9 (infrastructures résilientes, industrialisation durable, innovation)."
+  horsProgramme:
+    - "Les textes de loi détaillés sur la gestion des risques."
+    - "La gestion technique détaillée de crise par les services de secours."
+comprendre: |
+  Un **risque** est la possibilité qu'un événement dangereux cause des dommages. Il combine un **aléa** (l'événement dangereux : explosion,
+  fuite de produits toxiques, épidémie, inondation) et des **enjeux** (les personnes et biens exposés). La **vulnérabilité** mesure la
+  fragilité des habitants face au danger ; la **résilience** est leur capacité à se relever et à s'adapter.
+  Les risques peuvent être **industriels** (usine, produits chimiques), **technologiques** (centrales, transports de matières dangereuses),
+  **sanitaires** (épidémie, pandémie) ou **liés au changement climatique** (inondations, sécheresses). Exemples historiques : l'usine AZF
+  à Toulouse (explosion le 21 septembre 2001), l'incendie de l'usine Lubrizol à Rouen (26 septembre 2019), la pandémie de Covid-19
+  (déclarée pandémie par l'OMS le 11 mars 2020).
+  On peut **prévenir** (réduire l'aléa : règles de sécurité, contrôles) et **s'adapter** (réduire la vulnérabilité : plans d'évacuation,
+  information, entraînement). Le **principe de précaution** dit qu'en cas de doute sérieux sur un danger grave, on prend des mesures sans
+  attendre la preuve complète.
+methode:
+  etapes:
+    - "Localiser le lieu étudié et décrire le risque (quel danger ? pour qui ?)."
+    - "Séparer l'aléa (le danger) et les enjeux (qui ou quoi est exposé), puis évaluer la vulnérabilité."
+    - "Lister les moyens de prévention (règles, contrôles) et d'adaptation (alerte, évacuation, éducation)."
+    - "Évaluer la résilience : la société se relève-t-elle ? Relier à l'ODD 9 et dire si le principe de précaution s'applique."
+  redaction: "Modèle : « Le risque … résulte de la rencontre entre … (aléa) et … (enjeux). Pour prévenir …, on … Pour s'adapter, … » Utiliser les mots aléa, enjeux, vulnérabilité, résilience."
+exemples:
+  - enonce: "Distingue aléa, enjeux et risque dans le cas d'une usine chimique près d'un quartier."
+    solution: "L'aléa est l'accident possible (explosion, fuite). Les enjeux sont les habitants, les écoles et les bâtiments proches. Le risque est la possibilité que l'accident cause des dommages à ces enjeux."
+    commentaire: "Sans habitants à proximité, l'aléa existe mais le risque est très faible."
+  - enonce: "Étude de cas au choix : comment une ville gère-t-elle un risque industriel (par exemple Toulouse après AZF, 2001) ?"
+    solution: "Après l'explosion de 2001, la loi impose des plans de prévention des risques autour des sites dangereux, des contrôles et l'information des habitants ; on éloigne les logements de certains sites."
+    commentaire: "Le cas est au choix de l'enseignant ; les dates et lieux doivent être vérifiés avant de les écrire."
+  - enonce: "Qu'est-ce que le principe de précaution ?"
+    solution: "En cas de doute sérieux sur un danger grave pour la santé ou l'environnement, on prend des mesures de protection sans attendre une certitude scientifique complète."
+    commentaire: "Le programme demande une simple sensibilisation à ce principe ou à celui de prévention."
+contreExemples:
+  - enonce: "« Aléa et risque, c'est la même chose. »"
+    pourquoiFaux: "L'aléa est l'événement dangereux. Le risque tient compte aussi des personnes et des biens exposés."
+  - enonce: "« Un pays riche est à l'abri de tous les risques. »"
+    pourquoiFaux: "Il est moins vulnérable, car mieux équipé, mais pas à l'abri : accidents industriels, épidémies et inondations touchent aussi les pays riches."
+  - enonce: "« On peut supprimer tout risque grâce à la technique. »"
+    pourquoiFaux: "On peut réduire les risques et la vulnérabilité, mais le risque zéro n'existe pas."
+erreursFrequentes:
+  - erreur: "Confondre prévention (avant) et adaptation ou gestion de crise (pendant, après)."
+    cause: "Les mots se ressemblent et l'élève mélange les actions."
+    commentAider: "Placer les mesures sur une ligne de temps : avant (prévention), pendant (alerte, secours), après (reconstruction, résilience)."
+expliquer:
+  - "Prendre un risque familier, par exemple traverser la rue : l'aléa (la voiture), l'enjeu (le piéton), la vulnérabilité (un enfant distrait), la prévention (passage piéton, feu)."
+  - "Chercher sur un site officiel (mairie, préfecture) le document d'information sur les risques de sa commune et en lister les risques et les consignes."
+questions:
+  - question: "Définis aléa, enjeux et risque."
+    reponseAttendue: "L'aléa est l'événement dangereux ; les enjeux sont ce qui est exposé (personnes, biens) ; le risque est la possibilité d'un dommage, à leur rencontre."
+  - question: "Cite deux types de risques étudiés au programme."
+    reponseAttendue: "Industriels et technologiques ; sanitaires ; liés au changement climatique."
+  - question: "Quelle différence entre prévenir un risque et s'adapter à un risque ?"
+    reponseAttendue: "Prévenir, c'est réduire la probabilité ou l'ampleur du danger ; s'adapter, c'est réduire la vulnérabilité des personnes (alerte, évacuation, information)."
+  - question: "Que veut dire résilience ?"
+    reponseAttendue: "La capacité d'une société à se relever après une catastrophe et à s'adapter."
+vocabulaire:
+  - terme: "aléa"
+    definition: "Événement dangereux possible (explosion, inondation, épidémie…)."
+  - terme: "vulnérabilité"
+    definition: "Degré de fragilité d'une population face à un danger."
+  - terme: "résilience"
+    definition: "Capacité à se relever d'une catastrophe et à s'adapter."
+  - terme: "principe de précaution"
+    definition: "Principe selon lequel, en cas de doute sérieux sur un danger grave, on agit sans attendre la preuve complète."
+pourAllerPlusLoin: |
+  Facultatif : d'autres exemples fréquemment cités sont Tchernobyl (26 avril 1986) et Fukushima (11 mars 2011). Le principe de précaution figure dans la
+  Charte de l'environnement (2004). Ces repères ne sont pas imposés par le programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

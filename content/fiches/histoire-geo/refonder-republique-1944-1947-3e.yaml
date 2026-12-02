@@ -1,0 +1,96 @@
+id: histoire-geo/refonder-republique-1944-1947-3e
+titre: "1944-1947 : refonder la République, redéfinir la démocratie"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.histoire.t3-1944-1947-refonder-republique
+prerequis:
+  - histoire-geo/france-vichy-resistance-3e
+voirAussi:
+  - histoire-geo/ve-republique-3e
+dureeLecture: 5
+enBref: >
+  À la Libération, la République est rétablie et refondée. Les femmes obtiennent le droit de vote (1944,
+  exercé en 1945), le programme du Conseil national de la Résistance élargit la démocratie dans un sens social
+  (Sécurité sociale), et la IVe République naît en 1946.
+programme:
+  attendus:
+    - "Comprendre que la Libération autorise la restauration de la légalité républicaine dans une dynamique de refondation."
+    - "Savoir que la République intègre politiquement les femmes."
+    - "Connaître le programme de réformes du Conseil national de la Résistance, qui prolonge et complète celui du Front populaire et élargit la démocratie dans un sens social."
+  horsProgramme:
+    - "Le détail des institutions de la IVe République et de leurs crises."
+    - "Tous les textes et ordonnances de la période."
+comprendre: |
+  En 1944, la France est libérée progressivement (débarquement du 6 juin, libération de Paris le 25 août). Le
+  régime de Vichy disparaît. Un Gouvernement provisoire de la République française, dirigé par le général de Gaulle,
+  rétablit la légalité républicaine. Le programme du **Conseil national de la Résistance** (CNR), adopté en mars 1944
+  (« Les jours heureux »), prévoit des réformes sociales : il prolonge et complète le Front populaire. Ces réformes
+  élargissent la démocratie dans un sens social : Sécurité sociale (créée en octobre 1945), comités d'entreprise,
+  nationalisations de grandes entreprises, retraites. Les femmes obtiennent le droit de vote et d'éligibilité
+  par une ordonnance du 21 avril 1944 ; elles votent pour la première fois lors des élections municipales d'avril-mai 1945.
+  Les Français choisissent par référendum (octobre 1945) de mettre fin à la IIIe République et d'élaborer une nouvelle
+  constitution. Un premier projet est rejeté en mai 1946, un second est adopté en octobre 1946 : c'est la IVe République.
+methode:
+  etapes:
+    - "Placer sur une frise : 1944 (Libération, droit de vote des femmes), 1945 (Sécurité sociale, premier vote des femmes), 1946 (IVe République)."
+    - "Distinguer ce qui rétablit la République (légalité, libertés) et ce qui la refonde (réformes sociales, droit de vote des femmes)."
+    - "Relier chaque mesure à un problème : pourquoi une Sécurité sociale ? Pourquoi le vote des femmes ?"
+    - "Dans un développement construit, ordonner les idées : rétablir, réformer, constituer."
+  redaction: "Modèle : « En 1944-1946, la France … d'abord …, ensuite …, enfin … »"
+exemples:
+  - enonce: "Question de cours : quel changement politique majeur concerne les femmes à la Libération ?"
+    solution: "Elles obtiennent le droit de vote et d'éligibilité (ordonnance du 21 avril 1944). Elles votent pour la première fois en 1945."
+    commentaire: "Beaucoup de pays ont accordé ce droit plus tôt ; en France, c'est l'ordonnance de 1944."
+  - enonce: "Qu'est-ce que la Sécurité sociale créée en 1945 ?"
+    solution: "Un système qui protège les habitants contre certains risques (maladie, vieillesse, famille), financé par des cotisations. Il fait partie des réformes du programme du CNR."
+    commentaire: "Exemple concret qui permet de comprendre une « démocratie sociale »."
+  - enonce: "Pourquoi dit-on que le programme du CNR prolonge celui du Front populaire ?"
+    solution: "Parce qu'il reprend et développe l'idée de protection sociale et de droits pour les travailleurs déjà engagée en 1936, en les étendant."
+    commentaire: "Rapprocher avec la fiche sur le Front populaire de 1936."
+contreExemples:
+  - enonce: "« Les femmes votent en France depuis 1789. »"
+    pourquoiFaux: "En 1789, le droit de vote n'est pas accordé aux femmes. Elles l'obtiennent en 1944 ; elles votent en 1945."
+  - enonce: "« De Gaulle fonde la Ve République en 1946. »"
+    pourquoiFaux: "En 1946, c'est la IVe République. La Ve République naît en 1958."
+erreursFrequentes:
+  - erreur: "Confondre IIIe, IVe et Ve Républiques."
+    cause: "Les numéros et les dates se ressemblent."
+    commentAider: "Faire une frise : IIIe (1870-1940), IVe (1946-1958), Ve (depuis 1958), avec Vichy entre 1940 et 1944."
+  - erreur: "Dire que la Résistance et le CNR sont la même chose que de Gaulle."
+    cause: "De Gaulle est une figure majeure, mais le CNR est une instance qui réunit des mouvements, syndicats et partis."
+    commentAider: "Demander : « Qui réunit le CNR ? Qui dirige le gouvernement provisoire ? »"
+expliquer:
+  - "Chercher la carte Vitale ou le remboursement d'une visite médicale : ils sont issus de la Sécurité sociale de 1945."
+  - "Demander à l'élève comment s'est passée la première élection où sa grand-mère ou arrière-grand-mère a pu voter."
+  - "Utiliser une frise politique avec les trois Républiques."
+questions:
+  - question: "Quand les femmes obtiennent-elles le droit de vote en France, et quand l'exercent-elles ?"
+    reponseAttendue: "Ordonnance du 21 avril 1944 ; premier vote lors des élections municipales d'avril-mai 1945."
+  - question: "Citer deux réformes du programme du CNR."
+    reponseAttendue: "La Sécurité sociale, les nationalisations, les comités d'entreprise, les retraites."
+  - question: "Quel régime naît en 1946 ?"
+    reponseAttendue: "La IVe République, après le rejet d'un premier projet de constitution en mai 1946 et l'adoption du second en octobre 1946."
+  - question: "Pourquoi parle-t-on de refondation de la République ?"
+    reponseAttendue: "Parce qu'on ne se contente pas de rétablir la République d'avant 1940 : on la change (droit de vote des femmes, réformes sociales, nouvelle constitution)."
+vocabulaire:
+  - terme: "Libération"
+    definition: "Période où la France est libérée de l'occupation et du régime de Vichy, en 1944."
+  - terme: "CNR"
+    definition: "Conseil national de la Résistance, qui réunit des mouvements, partis et syndicats de la Résistance."
+  - terme: "Sécurité sociale"
+    definition: "Système public de protection contre la maladie, la vieillesse et les charges de famille."
+  - terme: "suffrage"
+    definition: "Droit de vote."
+  - terme: "nationalisation"
+    definition: "Passage d'une entreprise sous le contrôle de l'État."
+pourAllerPlusLoin: |
+  Facultatif : le préambule de la Constitution de 1946 affirme l'égalité des droits entre les femmes et les hommes ;
+  ce texte est encore cité aujourd'hui. Le détail est étudié en EMC.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "« Allocations familiales » retiré des réformes du programme du CNR (attribution douteuse), remplacé par « retraites » dans comprendre et questions ; programme du CNR daté de mars 1944. Ordonnance du 21 avril 1944 et dates 1945-1946 vérifiées."
+  majLe: 2026-12-02

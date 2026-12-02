@@ -1,0 +1,93 @@
+id: emc/representation-vote-6e
+titre: "Représentation et vote : choisir ceux qui portent notre parole"
+matiere: emc
+rattachements:
+  - emc-c3-2024.emc.6e.representer-interet-general.representation-vote
+prerequis: []
+voirAussi:
+  - emc/interet-general-6e
+  - emc/responsabilite-des-elus-6e
+dureeLecture: 4
+enBref: >
+  Dans une démocratie représentative, on choisit par un vote des représentants qui parlent au nom des
+  autres, délibèrent et prennent des décisions. Cela existe à toutes les échelles : la classe, le collège,
+  la commune, le département, la région, le pays et l'Union européenne.
+programme:
+  attendus:
+    - "Comprendre que des représentants, choisis par un vote, portent la parole des autres, participent à des délibérations collectives et à la prise de décision."
+    - "Connaître les différentes échelles de représentation : classe, collège, commune, département, région, pays, Union européenne."
+    - "Comprendre que les représentants répondent à des besoins collectifs : éducation, santé, secours, transport, enjeux du développement durable et de la transition écologique."
+  horsProgramme:
+    - "Le détail des modes de scrutin et le fonctionnement précis des institutions : ce n'est pas demandé en 6e."
+    - "Les débats partisans sur les choix politiques : l'EMC présente le fonctionnement, pas des opinions."
+comprendre: |
+  Dans une classe, un collège ou un pays, tout le monde ne peut pas décider de tout en même temps. On choisit
+  donc des **représentants** : des personnes qui parlent à la place des autres, discutent avec d'autres
+  représentants (c'est la **délibération**) et participent aux décisions. C'est la **démocratie représentative**.
+  Ce choix se fait par un **vote** : chaque électeur exprime son choix et le résultat désigne les représentants.
+  En France, pour les élections politiques, le vote est universel et secret (Constitution de 1958).
+  Il existe des représentants à toutes les échelles. Au collège : le délégué de classe, l'éco-délégué, les
+  représentants au conseil de la vie collégienne. Au-delà : le conseil municipal pour la commune, le conseil
+  départemental, le conseil régional, l'Assemblée nationale et le Parlement pour le pays, le Parlement européen
+  pour l'Union européenne. À chaque échelle, les représentants répondent à des besoins collectifs : l'éducation,
+  la santé, les secours, les transports, la protection de l'environnement.
+  Pour l'adulte qui aide : l'idée à faire comprendre est que voter est un moyen de contribuer, à sa place, aux
+  décisions qui concernent tout le monde.
+methode:
+  etapes:
+    - "Nommer l'échelle : de quel groupe parle-t-on (classe, collège, commune, pays, Europe) ?"
+    - "Identifier qui représente ce groupe et comment ces personnes ont été choisies (par un vote)."
+    - "Dire ce que les représentants font : porter la parole, délibérer, participer à la décision."
+    - "Repérer le besoin collectif auquel la décision répond (éducation, santé, transport, environnement…)."
+  redaction: "Modèle de phrase : « À l'échelle de …, les représentants sont …, choisis par …, ils décident de … pour répondre au besoin de … »"
+exemples:
+  - enonce: "Dans une classe de 6e, les élèves élisent leur délégué. À quoi sert ce vote ?"
+    solution: "Il permet à la classe de choisir quelqu'un qui portera sa parole, par exemple au conseil de classe, et pas seulement la sienne."
+    commentaire: "C'est la première expérience concrète de démocratie représentative pour l'élève."
+  - enonce: "La commune décide de créer une ligne de bus supplémentaire. Qui décide, et à quel besoin collectif cela répond-il ?"
+    solution: "Les élus de la commune ou de la collectivité compétente (conseillers choisis par un vote) décident ; cela répond à un besoin de transport."
+    commentaire: "Selon le territoire, les compétences en matière de transport peuvent relever de collectivités différentes : on s'en tient à l'idée générale."
+  - enonce: "Citer des représentants à plusieurs échelles, de la plus proche à la plus large."
+    solution: "Délégué de classe (classe), représentants au conseil de la vie collégienne (collège), conseil municipal (commune), conseil départemental (département), conseil régional (région), députés à l'Assemblée nationale (pays), députés européens au Parlement européen (Union européenne)."
+contreExemples:
+  - enonce: "« Le délégué de classe décide tout seul à la place des autres. »"
+    pourquoiFaux: "Le délégué porte la parole de la classe et participe à des discussions collectives ; il ne décide pas seul et doit tenir compte de ceux qu'il représente."
+  - enonce: "« Il n'y a des représentants qu'au niveau du pays. »"
+    pourquoiFaux: "Il en existe à toutes les échelles : classe, collège, commune, département, région, pays et Union européenne."
+erreursFrequentes:
+  - erreur: "Penser que voter ne sert à rien parce qu'une seule voix ne change pas le résultat."
+    cause: "L'élève regarde sa voix isolée et non l'ensemble des voix qui forment la décision collective."
+    commentAider: "Faire un vote à main levée en famille, puis le refaire en retirant une voix : montrer que le résultat est la somme de toutes les voix."
+  - erreur: "Confondre représentant et chef qui impose."
+    cause: "L'élève associe pouvoir et autorité sans distinguer le mandat reçu par le vote."
+    commentAider: "Demander : « Qui l'a choisi ? Au nom de qui parle-t-il ? »"
+expliquer:
+  - "Partir de l'élection du délégué de classe et lister ce qu'il fait réellement au cours de l'année."
+  - "Dessiner une échelle à sept barreaux (classe, collège, commune, département, région, pays, Europe) et placer un exemple de représentant sur chacun."
+  - "Faire simuler un petit vote familial (choix d'un film, d'un menu) pour expliquer vote, résultat et décision."
+questions:
+  - question: "Pourquoi élit-on un délégué de classe ?"
+    reponseAttendue: "Pour qu'il porte la parole de la classe et participe aux discussions et décisions collectives, comme le conseil de classe."
+  - question: "Que signifie « démocratie représentative » ?"
+    reponseAttendue: "Les citoyens choisissent par un vote des représentants qui parlent, délibèrent et décident en leur nom."
+  - question: "Cite trois échelles auxquelles existent des représentants et un besoin collectif auquel ils répondent."
+    reponseAttendue: "Par exemple la commune, le pays, l'Union européenne ; besoins : éducation, santé, secours, transport, environnement."
+vocabulaire:
+  - terme: "représentant"
+    definition: "Personne choisie pour parler et agir au nom d'un groupe."
+  - terme: "vote"
+    definition: "Manière de choisir ou de décider en exprimant chacun son choix, puis en comptant les voix."
+  - terme: "délibération"
+    definition: "Discussion collective qui précède une décision."
+  - terme: "démocratie représentative"
+    definition: "Régime où les citoyens exercent leur pouvoir en élisant des représentants."
+pourAllerPlusLoin: |
+  Facultatif : le Parlement des enfants et les conseillers départementaux jeunes sont des exemples où des jeunes
+  expérimentent la représentation. Ce n'est pas à exiger.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques: []
+  majLe: 2026-12-02

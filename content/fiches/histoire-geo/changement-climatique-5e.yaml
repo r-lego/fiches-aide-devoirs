@@ -1,0 +1,90 @@
+id: histoire-geo/changement-climatique-5e
+titre: "Le changement climatique et ses effets géographiques régionaux"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t3-changement-climatique
+prerequis: []
+voirAussi:
+  - histoire-geo/prevenir-adapter-risques-5e
+dureeLecture: 6
+enBref: >
+  Le climat de la Terre se réchauffe à cause des activités humaines, avec des effets différents selon les régions. L'élève comprend
+  les causes et les principaux effets, et étudie une politique locale, régionale ou nationale pour éviter, modérer ou s'adapter, à partir
+  d'une étude de cas simple au choix de l'enseignant.
+programme:
+  attendus:
+    - "Comprendre le changement climatique et ses principaux effets géographiques régionaux."
+    - "Étudier, à partir d'une étude de cas simple au choix du professeur, les effets observés ou potentiels d'un changement climatique et une politique locale, régionale ou nationale pour les éviter, les modérer ou s'y adapter."
+    - "S'appuyer sur les ODD : mesures contre le changement climatique (ODD 13) et préservation des écosystèmes terrestres (ODD 15)."
+  horsProgramme:
+    - "Les modèles climatiques et les calculs de températures."
+    - "Le détail des négociations internationales (COP)."
+comprendre: |
+  Le **climat** est l'ensemble des conditions météorologiques moyennes d'un lieu sur une longue période (au moins trente ans), tandis que la
+  **météo** décrit le temps qu'il fait à un moment donné. Depuis la fin du XIXe siècle, la température moyenne de la Terre a augmenté d'environ
+  1,1 °C (GIEC). La cause principale : les **gaz à effet de serre** (dioxyde de carbone, méthane) émis par les activités humaines
+  (énergies fossiles, élevage, déforestation) qui retiennent la chaleur dans l'atmosphère.
+  Les effets varient selon les régions : fonte des glaciers et des glaces polaires, montée du niveau des mers (menaçant des littoraux et
+  des îles), sécheresses, canicules, tempêtes ou pluies plus intenses. Les sociétés peuvent **atténuer** (réduire les émissions) et
+  **s'adapter** (digues, cultures adaptées, mesures de protection). Les États se sont engagés dans l'**accord de Paris** (2015) pour limiter le
+  réchauffement. Le programme demande une étude de cas simple au choix : un effet observé et une politique locale, régionale ou nationale.
+methode:
+  etapes:
+    - "Localiser l'étude de cas (région, pays, île, ville) sur une carte."
+    - "Décrire l'effet du changement climatique : lequel, depuis quand, sur quels habitants ou milieux."
+    - "Décrire la politique mise en œuvre : qui agit, quel moyen, pour éviter, modérer ou s'adapter."
+    - "Évaluer : cette réponse est-elle suffisante ? Relier à l'ODD 13 ou 15."
+  redaction: "Modèle : « Dans …, le changement climatique se traduit par … Pour y faire face, … a décidé de … » Séparer causes, effets et réponses."
+exemples:
+  - enonce: "Quelle différence entre météo et climat ?"
+    solution: "La météo est le temps qu'il fait à un moment donné (une journée de pluie). Le climat est la moyenne des conditions sur au moins trente ans."
+    commentaire: "Un hiver froid ne contredit pas le réchauffement : une seule saison est de la météo."
+  - enonce: "Comment les gaz à effet de serre réchauffent-ils la planète ?"
+    solution: "Ils retiennent une partie de la chaleur renvoyée par la Terre vers l'espace. Plus il y en a dans l'atmosphère, plus la température moyenne augmente. Ils proviennent des énergies fossiles, de l'élevage, de la déforestation."
+    commentaire: "L'effet de serre naturel est utile : sans lui, la Terre serait beaucoup plus froide. C'est son renforcement qui pose problème."
+  - enonce: "Étude de cas au choix : un littoral menacé par la montée de la mer. Que peut faire une société ?"
+    solution: "Éviter : réduire les émissions ; modérer : planter des mangroves ou des dunes qui protègent la côte ; s'adapter : construire des digues, déplacer des habitations, changer les cultures."
+    commentaire: "L'enseignant choisit le cas (par exemple un pays de delta, une île, un littoral français) ; la démarche reste la même."
+contreExemples:
+  - enonce: "« Il a fait froid cet hiver, donc il n'y a pas de réchauffement climatique. »"
+    pourquoiFaux: "Un hiver froid relève de la météo. Le climat se mesure sur des décennies, et la température moyenne mondiale augmente."
+  - enonce: "« Le changement climatique a les mêmes effets partout. »"
+    pourquoiFaux: "Les effets varient selon les régions : sécheresses ici, inondations ou montée de la mer ailleurs, fonte des glaces aux pôles."
+  - enonce: "« Le trou de la couche d'ozone est la cause du changement climatique. »"
+    pourquoiFaux: "Ce sont deux problèmes distincts. Le réchauffement vient surtout des gaz à effet de serre."
+erreursFrequentes:
+  - erreur: "Confondre changement climatique et trou dans la couche d'ozone, ou climat et météo."
+    cause: "Les médias parlent de plusieurs problèmes d'environnement en même temps, avec des mots proches."
+    commentAider: "Faire un tableau : problème, cause, effet, exemple, pour chaque notion (climat, météo, ozone)."
+expliquer:
+  - "Expliquer l'effet de serre avec une voiture au soleil : la vitre laisse entrer la lumière et garde la chaleur. Plus la vitre est « épaisse » (plus de gaz), plus il fait chaud."
+  - "Chercher la météo d'aujourd'hui et la moyenne des températures de ce mois depuis trente ans : l'écart se discute, c'est la différence entre météo et climat."
+questions:
+  - question: "Quelle différence y a-t-il entre météo et climat ?"
+    reponseAttendue: "La météo décrit le temps à un moment donné ; le climat est la moyenne sur au moins trente ans."
+  - question: "Cite deux causes humaines du changement climatique."
+    reponseAttendue: "Par exemple : usage des énergies fossiles (pétrole, charbon, gaz), déforestation, élevage."
+  - question: "Cite deux effets du réchauffement dans des régions différentes."
+    reponseAttendue: "Par exemple : fonte des glaciers en montagne, montée de la mer sur les littoraux, sécheresses en zones sèches."
+  - question: "Quelle différence entre atténuer et s'adapter ?"
+    reponseAttendue: "Atténuer, c'est réduire les émissions de gaz à effet de serre ; s'adapter, c'est se protéger des effets (digues, nouvelles cultures)."
+vocabulaire:
+  - terme: "climat"
+    definition: "Conditions météorologiques moyennes d'un lieu sur une longue période."
+  - terme: "gaz à effet de serre"
+    definition: "Gaz (dioxyde de carbone, méthane…) qui retiennent la chaleur dans l'atmosphère."
+  - terme: "GIEC"
+    definition: "Groupe d'experts intergouvernemental sur l'évolution du climat, créé en 1988."
+  - terme: "adaptation"
+    definition: "Ensemble des mesures prises pour se protéger des effets du changement climatique."
+pourAllerPlusLoin: |
+  Facultatif : l'accord de Paris est adopté lors de la COP21 en décembre 2015 ; ses signataires visent à limiter le réchauffement bien
+  en dessous de 2 °C. Les chiffres du climat sont mis à jour régulièrement : toujours vérifier la source et la date.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

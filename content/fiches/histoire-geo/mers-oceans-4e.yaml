@@ -1,0 +1,93 @@
+id: histoire-geo/mers-oceans-4e
+titre: "Mers et océans : un monde maritimisé"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.4e.geographie.t3-mers-oceans-maritimisation
+prerequis: []
+voirAussi:
+  - histoire-geo/villes-connectees-mondialisation-4e
+dureeLecture: 5
+enBref: >
+  Les mers et les océans sont parcourus par les lignes de transport maritime, bordés par des littoraux très peuplés, source de ressources
+  et régulateurs du climat. Ce sont aussi des milieux fragiles, au centre de conflits d'intérêts, que les sociétés doivent protéger.
+programme:
+  attendus:
+    - "Comprendre que les mers et océans sont parcourus par des lignes de transport maritime essentielles au fonctionnement économique du monde."
+    - "Connaître les littoraux, qui concentrent populations et activités."
+    - "Savoir que les mers et océans sont des régulateurs climatiques, des zones exploitées (pêche, autres ressources) et le lieu de conflits d'intérêts."
+    - "Comprendre que ce sont des milieux fragiles dont la conservation est un problème majeur."
+    - "Privilégier l'analyse cartographique."
+  horsProgramme:
+    - "Statistiques détaillées de trafic par port."
+    - "Droit de la mer en détail : on retient quelques notions de base."
+comprendre: |
+  Question : pourquoi parle-t-on d'un monde « maritimisé » ?
+  Les océans couvrent environ 71 % de la surface du globe. Les **mers** et **océans** sont devenus essentiels à la mondialisation : la grande majorité du commerce mondial
+  en volume (environ 80 %) est transportée par bateau, surtout par des **porte-conteneurs**. Ces navires suivent des **routes maritimes** qui relient les grandes régions économiques
+  (Asie, Europe, Amérique du Nord) et passent par des lieux de passage obligés, les **détroits** et les canaux : Malacca, Gibraltar, Suez (ouvert en 1869), Panama (1914). Les **ports**
+  (Shanghai, Singapour, Rotterdam...) sont les points d'entrée de ces échanges.
+  Les **littoraux**, c'est-à-dire les espaces à la rencontre de la terre et de la mer, concentrent une part importante des populations, des villes, de l'industrie et du tourisme.
+  Les mers fournissent aussi des ressources (pêche, pétrole et gaz en mer, énergies marines) et jouent un rôle de **régulateur climatique** (elles stockent chaleur et gaz carbonique).
+  Chaque État a une **zone économique exclusive** (ZEE) jusqu'à 200 milles marins (environ 370 km) de ses côtes, selon la convention de Montego Bay (1982) : la France a le deuxième
+  domaine maritime du monde. Les conflits d'intérêts sont nombreux (pêche, frontières maritimes, pollution, piraterie). Ces milieux sont fragiles : pollutions (plastiques, hydrocarbures), surpêche, réchauffement.
+  Pour l'adulte : privilégier la lecture de cartes de routes maritimes et de ports, comme le demande le programme.
+methode:
+  etapes:
+    - "Lire la légende d'une carte des routes maritimes : épaisseur des flux, principaux ports, détroits."
+    - "Repérer les grandes régions reliées (Asie, Europe, Amérique du Nord)."
+    - "Localiser les points de passage stratégiques : Malacca, Suez, Panama, Gibraltar."
+    - "Identifier les usages de la mer : transport, pêche, ressources énergétiques, tourisme, protection."
+    - "Réaliser un croquis : routes principales, ports majeurs, littoraux très peuplés."
+exemples:
+  - enonce: "Pourquoi le canal de Suez est-il important ?"
+    solution: "Il relie la Méditerranée à la mer Rouge (ouvert en 1869) et raccourcit la route maritime entre l'Europe et l'Asie : beaucoup de porte-conteneurs l'empruntent."
+    commentaire: "Un blocage du canal perturbe fortement le commerce mondial."
+  - enonce: "Cite trois grands ports mondiaux."
+    solution: "Par exemple Shanghai, Singapour (en Asie) et Rotterdam (en Europe)."
+    commentaire: "Les classements évoluent : le programme ne demande pas de les apprendre par coeur."
+  - enonce: "Quels risques menacent les mers et océans ?"
+    solution: "La pollution (plastiques, marées noires), la surpêche, la dégradation des littoraux et les effets du changement climatique."
+    commentaire: "La conservation de ces milieux est un enjeu majeur."
+contreExemples:
+  - enonce: "« Les océans sont des espaces vides, sans règles ni enjeux. »"
+    pourquoiFaux: "Ils sont parcourus par des routes très fréquentées, exploités, convoités, et soumis à des règles (ZEE) et à des conflits d'intérêts."
+  - enonce: "« Le commerce mondial passe surtout par avion. »"
+    pourquoiFaux: "La grande majorité du commerce mondial en volume est transportée par bateau (environ 80 %). L'avion sert surtout aux produits légers ou urgents."
+erreursFrequentes:
+  - erreur: "Confondre mer, océan et littoral."
+    cause: "Les mots sont proches dans le langage courant."
+    commentAider: "Océan : très grande étendue d'eau salée (Atlantique, Pacifique, Indien...). Mer : étendue plus petite, souvent bordée de terres (Méditerranée). Littoral : bande de terre au contact de la mer."
+expliquer:
+  - "Chercher sur des objets de la maison (vêtement, jouet, téléphone) où ils ont été fabriqués : ils sont souvent arrivés par bateau."
+  - "Regarder sur une carte la route d'un porte-conteneurs entre la Chine et la France : par quels détroits passe-t-il ?"
+  - "Faire un croquis du monde avec ports, routes et littoraux peuplés."
+questions:
+  - question: "Pourquoi les mers et océans sont-ils essentiels à la mondialisation ?"
+    reponseAttendue: "Parce que la plupart des marchandises du monde voyagent par bateau sur des routes maritimes qui relient les grands ports."
+  - question: "Nomme deux détroits ou canaux stratégiques."
+    reponseAttendue: "Par exemple : Malacca, Suez, Panama, Gibraltar."
+  - question: "Pourquoi les littoraux sont-ils des espaces particulièrement importants ?"
+    reponseAttendue: "Ils concentrent une grande part de la population, des villes, des ports, de l'industrie et du tourisme."
+  - question: "Pourquoi dit-on que les mers sont des milieux fragiles ?"
+    reponseAttendue: "Elles subissent pollutions, surpêche et réchauffement, qui menacent la vie marine et les littoraux."
+vocabulaire:
+  - terme: "maritimisation"
+    definition: "Importance croissante de la mer dans les échanges et les activités du monde."
+  - terme: "littoral"
+    definition: "Espace de contact entre la terre et la mer."
+  - terme: "porte-conteneurs"
+    definition: "Navire de grande taille qui transporte des marchandises dans des conteneurs standardisés."
+  - terme: "détroit"
+    definition: "Passage étroit entre deux terres qui relie deux mers ou océans."
+  - terme: "zone économique exclusive (ZEE)"
+    definition: "Espace maritime s'étendant jusqu'à 200 milles marins des côtes, où un État dispose de droits sur les ressources."
+pourAllerPlusLoin: |
+  Facultatif : la convention des Nations unies sur le droit de la mer, signée à Montego Bay en 1982, définit la ZEE et d'autres règles du droit de la mer.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
+  majLe: 2026-12-02

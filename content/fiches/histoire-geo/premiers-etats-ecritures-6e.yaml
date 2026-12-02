@@ -1,0 +1,93 @@
+id: histoire-geo/premiers-etats-ecritures-6e
+titre: "Premiers États, premières écritures : l'Égypte et la Mésopotamie"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.humanite-migrations
+prerequis:
+  - histoire-geo/neolithique-revolution-6e
+voirAussi:
+  - histoire-geo/se-reperer-temps-espace-6e
+dureeLecture: 5
+enBref: >
+  Dans l'Orient ancien, le long de grands fleuves, les villages grandissent et deviennent des royaumes : ce sont
+  les premiers États. Les pouvoirs ont besoin de compter et de garder la mémoire : l'écriture apparaît.
+  Le programme demande de s'appuyer sur l'Égypte ou la Mésopotamie, au choix du professeur.
+programme:
+  attendus:
+    - "Situer les premiers États et les premières écritures dans le cadre de l'Orient ancien."
+    - "Étudier l'Égypte ou la Mésopotamie (au choix du professeur) : le programme dit que l'étude « peut concerner l'Égypte ou la Mésopotamie »."
+  horsProgramme:
+    - "Les deux civilisations à la fois et leur histoire détaillée (dynasties, guerres) : le programme n'impose pas de tout traiter."
+    - "Déchiffrement détaillé des écritures : on montre simplement leur existence et leur utilité."
+comprendre: |
+  Un **État** est une organisation qui rassemble un territoire et ses habitants sous l'autorité d'un chef (roi, pharaon)
+  avec des règles, des impôts, une administration et souvent une armée. Les premiers États naissent dans l'**Orient
+  ancien**, dans des régions où de grands fleuves rendent les terres très fertiles : le **Nil** en Égypte, le **Tigre
+  et l'Euphrate** en Mésopotamie (région de l'actuel Irak). Les récoltes abondantes nourrissent beaucoup de monde, des
+  villes apparaissent, et il faut organiser le travail, stocker les récoltes, lever des impôts.
+  Pour cela, on invente l'**écriture**. En Mésopotamie, les scribes écrivent en **cunéiforme** (signes en forme de coins
+  gravés avec un roseau taillé sur des tablettes d'argile). En Égypte, on utilise les **hiéroglyphes**, écrits sur des
+  murs, des pierres ou du papyrus. L'écriture sert à compter, à noter des lois, à raconter l'histoire et à écrire des textes
+  religieux. Elle marque la fin de la préhistoire : on peut maintenant s'appuyer sur des textes en plus des fouilles.
+  En Égypte, le roi s'appelle le **pharaon** ; en Mésopotamie, on rencontre des cités rivales puis des royaumes, dont
+  celui de Babylone, avec le roi Hammurabi (XVIIIe siècle av. J.-C.), connu pour un ensemble de lois gravées sur une stèle.
+  Ce programme se concentre sur un seul de ces mondes : à confirmer avec le choix de l'enseignant.
+methode:
+  etapes:
+    - "Situer sur une carte l'Orient ancien et le fleuve concerné (Nil, ou Tigre et Euphrate)."
+    - "Identifier le document : un objet, un texte, une image ? Quelle écriture porte-t-il ?"
+    - "Chercher à quoi servait l'écriture dans ce document (compter, loi, religion, récit)."
+    - "Relever ce que le document dit du pouvoir (qui commande, qui obéit)."
+    - "Rédiger deux phrases pour répondre à la question posée."
+  redaction: "Modèle : « Ce document est … Il date de … Il montre que le pouvoir … et que l'écriture sert à … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi les premiers États naissent-ils près de grands fleuves ? »"
+    solution: "Le fleuve apporte l'eau et rend la terre fertile ; les récoltes nourrissent beaucoup de monde, ce qui permet de construire des villes et d'organiser un pouvoir."
+  - enonce: "Une tablette d'argile couverte de signes en forme de coins, trouvée en Mésopotamie."
+    solution: "Une tablette écrite en cunéiforme. Les tablettes servaient à noter des comptes, des lois, des contrats ou des récits ; elles prouvent que cette société utilisait l'écriture."
+  - enonce: "La pierre de Rosette, découverte en 1799 en Égypte, porte le même texte en plusieurs écritures. Champollion a déchiffré les hiéroglyphes en 1822."
+    solution: "Grâce à la comparaison des écritures, on a pu lire les hiéroglyphes, et donc comprendre des textes égyptiens anciens."
+    commentaire: "Exemple d'étude possible si l'enseignant choisit l'Égypte ; sinon, on étudie la Mésopotamie."
+contreExemples:
+  - enonce: "« Les hiéroglyphes sont l'écriture des Mésopotamiens. »"
+    pourquoiFaux: "Les hiéroglyphes sont égyptiens ; les Mésopotamiens écrivaient en cunéiforme."
+  - enonce: "« L'écriture a été inventée pour écrire des romans. »"
+    pourquoiFaux: "Les premières écritures servent surtout à compter, à gérer les récoltes et à noter des règles et des ordres."
+erreursFrequentes:
+  - erreur: "Confondre Égypte et Mésopotamie, ou leurs écritures."
+    cause: "Les deux sont très anciennes, situées au Proche-Orient et le long de fleuves."
+    commentAider: "Construire un petit tableau à deux colonnes : lieu, fleuve, écriture, matériau (papyrus, argile)."
+expliquer:
+  - "Imaginer un grenier à blé : à partir de combien de sacs faut-il noter qui apporte quoi ? C'est ainsi qu'on comprend le besoin de compter et d'écrire."
+  - "Montrer deux photos (hiéroglyphes, cunéiforme) et demander de décrire ce qui les distingue."
+questions:
+  - question: "Qu'est-ce qu'un État ? Donne un exemple de chef d'État de l'Orient ancien."
+    reponseAttendue: "Une organisation qui gouverne un territoire avec des règles et une administration ; le pharaon (Égypte) ou un roi (Mésopotamie)."
+  - question: "Près de quels fleuves naissent les premiers États étudiés ?"
+    reponseAttendue: "Le Nil (Égypte) ; le Tigre et l'Euphrate (Mésopotamie)."
+  - question: "Comment s'appellent les écritures égyptienne et mésopotamienne ?"
+    reponseAttendue: "Les hiéroglyphes et le cunéiforme."
+  - question: "À quoi sert l'écriture à cette époque ?"
+    reponseAttendue: "À compter, noter des lois et des contrats, garder la mémoire, écrire des textes religieux."
+vocabulaire:
+  - terme: "État"
+    definition: "Organisation politique qui gouverne un territoire et ses habitants."
+  - terme: "pharaon"
+    definition: "Roi de l'Égypte ancienne."
+  - terme: "cunéiforme"
+    definition: "Écriture mésopotamienne en signes en forme de coins, gravés sur l'argile."
+  - terme: "hiéroglyphes"
+    definition: "Écriture de l'Égypte ancienne, composée de signes dessinés."
+  - terme: "scribe"
+    definition: "Personne qui savait écrire et notait les comptes, les lois et les textes."
+pourAllerPlusLoin: |
+  Facultatif : le code de Hammurabi, gravé sur une stèle conservée au musée du Louvre, est l'un des plus anciens
+  recueils de lois connus. La découverte de la pierre de Rosette a permis le déchiffrement des hiéroglyphes.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

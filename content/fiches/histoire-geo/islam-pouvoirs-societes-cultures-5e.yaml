@@ -1,0 +1,90 @@
+id: histoire-geo/islam-pouvoirs-societes-cultures-5e
+titre: "De la naissance de l'islam à la prise de Bagdad (1258) : pouvoirs, sociétés, cultures"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.histoire.t1-islam-pouvoirs-societes-cultures
+prerequis:
+  - histoire-geo/byzance-europe-carolingienne-5e
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Au VIIe siècle naît l'islam en Arabie. En un siècle, un vaste empire se forme, dirigé par des califes, qui s'étend de l'Espagne
+  à l'Asie centrale. L'élève apprend ce qu'est un calife, comment l'empire évolue jusqu'à la prise de Bagdad par les Mongols
+  (1258), et comment la Méditerranée est un lieu d'échanges de marchandises, de savoirs et d'arts.
+programme:
+  attendus:
+    - "Comprendre comment naît et évolue un empire (ici l'empire des califes) et en souligner les facteurs d'unité ou de morcellement, dont la religion."
+    - "Définir la fonction de calife en la comparant à celles de basileus et d'empereur."
+    - "Situer les contacts entre puissances dans l'espace méditerranéen : la Méditerranée comme lieu d'échanges commerciaux, scientifiques, culturels et artistiques."
+  horsProgramme:
+    - "Le détail de la doctrine religieuse et des courants de l'islam : on présente les faits historiques et le rôle de la religion comme facteur d'unité, sans exposé théologique."
+    - "L'histoire détaillée de chaque dynastie et de chaque conquête."
+comprendre: |
+  L'**islam** naît dans la péninsule arabique au début du VIIe siècle, avec le prophète **Mahomet** (Muhammad). Son départ de La Mecque
+  vers Médine en **622**, l'**Hégire**, marque le début du calendrier musulman. À sa mort (632), ses successeurs, les **califes**,
+  dirigent la communauté : le calife est à la fois chef politique, militaire et religieux. En un siècle, les armées arabes conquièrent
+  la Syrie, la Perse, l'Égypte, l'Afrique du Nord, puis l'Espagne (711).
+  Les califes **omeyyades** gouvernent depuis Damas (661-750), puis les **abbassides** depuis **Bagdad**, fondée en 762. L'empire
+  est uni par la religion, la langue arabe et le commerce, mais il est vaste et se divise peu à peu en plusieurs pouvoirs. En **1258**,
+  les Mongols prennent Bagdad et mettent fin au califat abbasside.
+  La Méditerranée est traversée par des marins, des guerriers et des marchands ; on y échange épices, étoffes, savoirs (médecine,
+  mathématiques, astronomie) et styles artistiques. Le calife se distingue du basileus (empereur chrétien de Constantinople) et de
+  l'empereur d'Occident (Charlemagne) par son rôle de successeur du Prophète, chef de la communauté des croyants.
+methode:
+  etapes:
+    - "Placer sur une frise : 622 (Hégire), 632 (mort de Mahomet), 661 (omeyyades), 750 (abbassides), 762 (fondation de Bagdad), 1258 (prise de Bagdad)."
+    - "Localiser sur une carte l'extension de l'empire (de l'Espagne à l'Asie centrale) et ses grandes villes (La Mecque, Médine, Damas, Bagdad)."
+    - "Pour un pouvoir (calife, basileus, empereur) : noter qui il est, ce qu'il dirige, quel rôle il joue dans la religion."
+    - "Pour un échange en Méditerranée : dire ce qui circule (marchandises, idées, techniques), qui le transporte, entre quels lieux."
+  redaction: "Modèle : « Le calife est … Il se distingue du basileus parce que … » Utiliser les dates et les lieux précis plutôt que « à cette époque »."
+exemples:
+  - enonce: "Que signifie l'Hégire et pourquoi la date 622 est-elle importante ?"
+    solution: "L'Hégire est le départ de Mahomet et de ses fidèles de La Mecque vers Médine, en 622. Cette date est le point de départ du calendrier musulman."
+    commentaire: "Le mot ne désigne pas la naissance de Mahomet, mais son installation à Médine."
+  - enonce: "Compare les fonctions de calife et de basileus."
+    solution: "Le calife est le successeur du Prophète : il dirige la communauté des croyants musulmans et gouverne un vaste empire. Le basileus est l'empereur chrétien de Constantinople : il gouverne l'Empire byzantin et protège l'Église. Dans les deux cas, le pouvoir politique et militaire est lié au pouvoir religieux."
+    commentaire: "À comparer aussi avec Charlemagne, empereur couronné par le pape en 800."
+  - enonce: "Cite deux exemples d'échanges entre le monde musulman et l'Europe en Méditerranée."
+    solution: "Exemples possibles : les marchands qui transportent épices, soie et papier ; les savants dont les ouvrages (médecine, mathématiques, astronomie) sont traduits de l'arabe vers le latin."
+    commentaire: "Plusieurs exemples sont possibles : ce qui compte est de montrer que la Méditerranée est un lieu de contacts, pas seulement de guerres."
+contreExemples:
+  - enonce: "« Les musulmans, les Arabes et les Turcs, c'est la même chose. »"
+    pourquoiFaux: "Musulman désigne une religion. Arabe désigne une langue et une culture, et beaucoup d'Arabes ne sont pas musulmans, comme beaucoup de musulmans ne sont pas arabes."
+  - enonce: "« La Méditerranée est uniquement un lieu de guerre entre chrétiens et musulmans. »"
+    pourquoiFaux: "Elle est aussi un espace de commerce, d'échanges de savoirs et d'arts entre ces mondes."
+  - enonce: "« La prise de Bagdad en 1258 est une victoire des chrétiens. »"
+    pourquoiFaux: "Bagdad est prise par les Mongols, qui mettent fin au califat abbasside."
+erreursFrequentes:
+  - erreur: "Mélanger les dates et les lieux des califats (Damas, Bagdad)."
+    cause: "Les dynasties omeyyade et abbasside se ressemblent et les noms sont nouveaux."
+    commentAider: "Faire un tableau à deux colonnes : omeyyades (Damas, de 661 à 750) et abbassides (Bagdad, de 750 à 1258)."
+expliquer:
+  - "Dessiner une carte de la Méditerranée et tracer des flèches de couleur : routes de marchands, de savants, de guerriers. Demander ce que chaque flèche transporte."
+  - "Comparer le calife, le basileus et l'empereur avec un tableau à trois colonnes : titre, territoire, lien avec la religion, afin que l'élève voie les ressemblances et les différences."
+questions:
+  - question: "Que désigne le mot « calife » ?"
+    reponseAttendue: "Le successeur du Prophète, chef de la communauté musulmane, qui a un pouvoir politique, militaire et religieux."
+  - question: "Quelle ville devient la capitale des califes abbassides ? Quand est-elle prise par les Mongols ?"
+    reponseAttendue: "Bagdad, fondée en 762 ; elle est prise en 1258."
+  - question: "Pourquoi la religion est-elle un facteur d'unité de l'empire ? Et pourquoi cet empire se morcelle-t-il ?"
+    reponseAttendue: "La religion, la langue arabe et le commerce relient des peuples différents ; mais l'empire est immense et des pouvoirs régionaux deviennent indépendants."
+  - question: "Que s'échange-t-on en Méditerranée ?"
+    reponseAttendue: "Des marchandises (épices, étoffes), des savoirs (médecine, mathématiques, astronomie) et des formes artistiques."
+vocabulaire:
+  - terme: "calife"
+    definition: "Successeur du prophète Mahomet à la tête de la communauté musulmane."
+  - terme: "Hégire"
+    definition: "Départ de Mahomet de La Mecque vers Médine en 622, début du calendrier musulman."
+  - terme: "abbassides"
+    definition: "Dynastie de califes qui règne depuis Bagdad de 750 à 1258."
+pourAllerPlusLoin: |
+  Facultatif : l'expansion arabe est arrêtée en 732 à la bataille de Poitiers, face aux Francs. Les savants Al-Khwarizmi (IXe siècle),
+  Avicenne (vers 980-1037) et Averroès (1126-1198) illustrent le rôle des savoirs. Ces repères ne sont pas imposés par le programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02

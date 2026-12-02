@@ -1,0 +1,95 @@
+id: histoire-geo/espaces-faible-densite-3e
+titre: "Les espaces de faible densité et leurs atouts : espaces ruraux, montagnes, secteurs touristiques"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.3e.geographie.t1-espaces-faible-densite
+prerequis:
+  - histoire-geo/aires-urbaines-france-3e
+voirAussi:
+  - histoire-geo/espaces-productifs-france-3e
+dureeLecture: 5
+enBref: >
+  Les espaces de faible densité (campagnes, montagnes, secteurs touristiques peu urbanisés) ne sont pas
+  seulement des marges délaissées. Ils ont des atouts : agriculture, tourisme, accueil de nouveaux habitants.
+  Leurs dynamiques sont diverses.
+programme:
+  attendus:
+    - "Aborder les espaces de faible densité sous l'angle de la diversité de leurs dynamiques et de leurs atouts."
+    - "Comprendre que ce ne sont pas seulement des marges délaissées sans ressources productives."
+    - "Étudier un exemple concret, éventuellement avec un croquis ou un schéma."
+  horsProgramme:
+    - "Les seuils statistiques de densité."
+    - "L'étude de toutes les régions rurales ou de montagne : un exemple suffit, au choix du professeur."
+comprendre: |
+  Un espace de faible densité compte peu d'habitants par kilomètre carré : certains espaces ruraux, des montagnes (Alpes,
+  Pyrénées, Massif central) et des secteurs touristiques peu urbanisés. On les imagine souvent en déclin. Or leurs situations
+  sont variées. Certains perdent des habitants, d'autres en gagnent : de nouveaux habitants s'y installent (retraités,
+  familles, personnes qui télétravaillent). Ces espaces ont des atouts : l'**agriculture** et les produits de qualité
+  (fromages, vins, produits sous label), le **tourisme** (randonnée, sports d'hiver, patrimoine), les paysages, les énergies
+  renouvelables, les services d'accueil. Ils font face à des difficultés : éloignement des services, des commerces, des
+  médecins, distances, accès aux transports et au numérique. Ces espaces sont liés aux villes voisines : les habitants s'y
+  rendent pour travailler, consommer, se soigner, et les citadins y vont pour les loisirs.
+methode:
+  etapes:
+    - "Identifier le type d'espace (rural, montagne, touristique) sur la carte ou la photographie."
+    - "Relever ses atouts (activités, paysages, accueil) et ses difficultés (services, distances)."
+    - "Repérer les liens avec une ville (axes, flux de personnes)."
+    - "Pour un schéma : trois zones (atouts, difficultés, liens), des flèches, un titre."
+  redaction: "Modèle : « L'espace de … est de faible densité car … Il a pour atouts … mais il fait face à … »"
+exemples:
+  - enonce: "Question de cours : pourquoi dit-on que les espaces de faible densité ne sont pas « sans ressources » ?"
+    solution: "Parce qu'ils ont des activités productives (agriculture, tourisme) et attirent de nouveaux habitants, grâce à leurs paysages, leur patrimoine et leurs produits."
+    commentaire: "C'est la formulation du programme : « pas seulement des marges délaissées »."
+  - enonce: "Décrire une station de sports d'hiver dans les Alpes (ou un autre exemple)."
+    solution: "Un espace de montagne dont l'économie repose sur le tourisme hivernal et estival, avec des hébergements, des remontées mécaniques, des emplois saisonniers ; les atouts sont les paysages et l'altitude, les contraintes les risques naturels et la dépendance à la neige."
+    commentaire: "Le choix de l'exemple revient à l'enseignant."
+  - enonce: "Quel lien entre une commune rurale et la ville voisine ?"
+    solution: "Les habitants se rendent en ville pour travailler, faire des achats, se soigner ; la ville dépend aussi du monde rural pour l'alimentation et les loisirs."
+    commentaire: "Illustre la relation entre aires d'influence."
+contreExemples:
+  - enonce: "« Les campagnes se vident partout. »"
+    pourquoiFaux: "Certaines campagnes perdent des habitants, d'autres en gagnent, surtout près des villes ou dans des régions attractives. Les dynamiques sont variées."
+  - enonce: "« Les montagnes ne servent qu'au tourisme. »"
+    pourquoiFaux: "Elles ont aussi l'élevage, les produits locaux, l'énergie (hydroélectricité) et la vie de leurs habitants à l'année."
+erreursFrequentes:
+  - erreur: "Penser que faible densité signifie absence d'activité."
+    cause: "Confusion entre peu d'habitants et peu d'activités."
+    commentAider: "Lister les activités du lieu étudié et les comparer à sa population."
+  - erreur: "Confondre espace rural et espace agricole."
+    cause: "On associe campagne et champs."
+    commentAider: "Rappeler qu'un espace rural abrite aussi des habitants qui travaillent ailleurs, du tourisme, de l'artisanat."
+expliquer:
+  - "Partir d'un séjour à la campagne ou à la montagne : qu'est-ce qui attire les gens ?"
+  - "Faire un tableau atouts/difficultés pour un espace rural."
+  - "Comparer deux photographies de paysages : espace urbain et espace de faible densité."
+questions:
+  - question: "Qu'est-ce qu'un espace de faible densité ?"
+    reponseAttendue: "Un espace qui compte peu d'habitants par kilomètre carré : certains espaces ruraux, montagnes, secteurs peu urbanisés."
+  - question: "Citer deux atouts de ces espaces."
+    reponseAttendue: "L'agriculture et les produits de qualité, le tourisme, les paysages, l'accueil de nouveaux habitants."
+  - question: "Quelles difficultés rencontrent-ils ?"
+    reponseAttendue: "L'éloignement des services (santé, école, commerces) et des transports, l'accès au numérique."
+  - question: "Pourquoi dit-on que ces espaces ne sont pas seulement des marges délaissées ?"
+    reponseAttendue: "Parce qu'ils ont des activités productives, attirent des habitants et sont liés aux villes."
+vocabulaire:
+  - terme: "faible densité"
+    definition: "Peu d'habitants par kilomètre carré."
+  - terme: "espace rural"
+    definition: "Espace de campagne, moins urbanisé, avec des activités agricoles et d'autres activités."
+  - terme: "atout"
+    definition: "Avantage dont un territoire peut tirer parti pour se développer."
+  - terme: "néorural"
+    definition: "Personne qui s'installe à la campagne après avoir vécu en ville."
+  - terme: "tourisme vert"
+    definition: "Tourisme tourné vers la nature et les activités de plein air."
+pourAllerPlusLoin: |
+  Facultatif : l'expression « diagonale du vide » est souvent utilisée pour désigner une bande de faible densité du Sud-Ouest au Nord-Est de la France ;
+  elle est discutée par les géographes car ces espaces ne sont pas vides. Non exigée au programme.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Aucune anomalie factuelle ; exemples au choix signalés."
+  majLe: 2026-12-02

@@ -1,0 +1,89 @@
+id: histoire-geo/chretiens-empire-romain-6e
+titre: "Des chrétiens dans l'empire romain"
+matiere: histoire-geo
+rattachements:
+  - hg-c3-2020.histoire-geo.6e.histoire.empire-romain
+prerequis:
+  - histoire-geo/monotheisme-juif-6e
+  - histoire-geo/empire-romain-conquetes-romanisation-6e
+voirAussi: []
+dureeLecture: 5
+enBref: >
+  Le christianisme, issu du judaïsme, naît en Judée avec Jésus et se répand dans le monde grec et romain.
+  Les chrétiens sont d'abord parfois persécutés. Au IVe siècle, l'empereur Constantin met fin aux persécutions,
+  puis le christianisme devient la religion officielle de l'empire.
+programme:
+  attendus:
+    - "Savoir que le christianisme est issu du judaïsme et se développe dans le monde grec et romain."
+    - "Connaître les fondements de ce monothéisme qui se réclame de Jésus."
+    - "Comprendre les relations entre les chrétiens et l'empire romain jusqu'à la mise en place d'un christianisme impérial."
+  horsProgramme:
+    - "Théologie détaillée et histoire des conciles : le programme étudie un fait religieux dans son contexte historique."
+    - "Histoire de l'Église après l'Antiquité."
+comprendre: |
+  Le **christianisme** naît en **Judée**, province de l'empire romain, autour de **Jésus de Nazareth**, un Juif qui prêche et
+  est mis à mort par le pouvoir romain sous le préfet Ponce Pilate, vers 30 ap. J.-C. Ses disciples affirment qu'il
+  est le **Christ** (« l'oint », le messie) et que Dieu l'a ressuscité. Cette foi est racontée dans les **Évangiles**,
+  réunis dans le **Nouveau Testament** ; les chrétiens gardent aussi les textes de la Bible hébraïque. C'est pourquoi l'on dit que
+  le christianisme est issu du judaïsme : c'est aussi un monothéisme.
+  Les apôtres, dont **Paul de Tarse**, diffusent cette religion hors de Judée, dans des villes de l'empire (en Grèce, en
+  Asie Mineure, à Rome), en profitant des routes et de la langue grecque. Les chrétiens se réunissent en communautés. Ils refusent
+  d'honorer l'empereur comme un dieu, ce qui les rend suspects : ils subissent des **persécutions**, parfois locales, parfois
+  générales (par exemple sous **Dioclétien**, à partir de 303).
+  En **313**, l'édit de Milan, pris par les empereurs **Constantin** et Licinius, accorde la liberté de culte. En **380**, sous
+  **Théodose Ier**, le christianisme devient la religion officielle de l'empire : c'est le **christianisme impérial**.
+methode:
+  etapes:
+    - "Situer la Judée et les villes de l'empire concernées sur la carte."
+    - "Identifier le document : texte chrétien, texte romain, monument ? Qui parle, quand ?"
+    - "Repérer le point de vue de l'auteur : un chrétien, un Romain, un empereur ?"
+    - "Placer les dates clés sur une frise : vers 30, 303, 313, 380."
+    - "Rédiger : « Au début, les chrétiens sont … ; en 313 … ; en 380 … »"
+  redaction: "Modèle : « Le christianisme naît en … Les chrétiens sont persécutés parce que … En 313, … En 380, … »"
+exemples:
+  - enonce: "Question de cours : « Pourquoi les chrétiens sont-ils parfois persécutés dans l'empire romain ? »"
+    solution: "Parce qu'ils refusent d'honorer les dieux de Rome et l'empereur comme un dieu, ce qui est vu comme un danger pour l'unité et l'ordre de l'empire."
+  - enonce: "Frise : vers 30 ; 303 ; 313 ; 380."
+    solution: "Vers 30 : mort de Jésus sous Ponce Pilate ; 303 : grande persécution sous Dioclétien ; 313 : édit de Milan (liberté de culte) ; 380 : le christianisme devient religion officielle sous Théodose Ier."
+  - enonce: "Les voyages de l'apôtre Paul sont représentés sur une carte de la Méditerranée."
+    solution: "Elle montre comment le christianisme se diffuse dans le monde grec et romain, le long des routes et des mers de l'empire."
+contreExemples:
+  - enonce: "« Les chrétiens ont été persécutés pendant toute la durée de l'empire romain. »"
+    pourquoiFaux: "Les persécutions ont été épisodiques ; en 313 les chrétiens obtiennent la liberté de culte, puis leur religion devient officielle en 380."
+  - enonce: "« Le christianisme est né à Rome. »"
+    pourquoiFaux: "Il naît en Judée, puis se diffuse dans l'empire, y compris à Rome."
+erreursFrequentes:
+  - erreur: "Confondre l'édit de Milan (313, liberté de culte) et l'officialisation du christianisme (380)."
+    cause: "Les deux dates correspondent à des étapes proches de la reconnaissance du christianisme."
+    commentAider: "Faire un petit tableau : 313 = on peut pratiquer librement ; 380 = c'est la religion officielle."
+expliquer:
+  - "Rappeler que l'on étudie ce fait religieux comme un fait d'histoire (qui, où, quand), sans demander à l'élève d'adhérer à une croyance."
+  - "Placer sur la frise les dates en reliant monothéisme juif, Jésus et empire romain."
+questions:
+  - question: "Où naît le christianisme ? Autour de qui ?"
+    reponseAttendue: "En Judée, autour de Jésus de Nazareth."
+  - question: "Pourquoi dit-on que le christianisme est issu du judaïsme ?"
+    reponseAttendue: "Jésus et ses premiers disciples sont juifs ; les chrétiens gardent la Bible hébraïque ; les deux religions sont monothéistes."
+  - question: "Que se passe-t-il en 313 ? Et en 380 ?"
+    reponseAttendue: "313 : l'édit de Milan accorde la liberté de culte ; 380 : le christianisme devient religion officielle de l'empire."
+  - question: "Qui est Constantin ?"
+    reponseAttendue: "Un empereur romain (IVe siècle) qui met fin aux persécutions avec l'édit de Milan."
+vocabulaire:
+  - terme: "christianisme"
+    definition: "Religion monothéiste née en Judée autour de Jésus, qui se réclame de lui."
+  - terme: "Évangiles"
+    definition: "Textes chrétiens qui racontent la vie et l'enseignement de Jésus."
+  - terme: "persécution"
+    definition: "Violences et mesures de répression organisées contre un groupe."
+  - terme: "édit"
+    definition: "Décision officielle prise par un empereur ou un roi."
+pourAllerPlusLoin: |
+  Facultatif : en 325, Constantin réunit le concile de Nicée pour définir des points de la foi chrétienne.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
+  majLe: 2026-12-02

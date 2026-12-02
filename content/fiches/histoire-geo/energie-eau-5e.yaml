@@ -1,0 +1,92 @@
+id: histoire-geo/energie-eau-5e
+titre: "L'énergie et l'eau : des ressources à ménager et à mieux utiliser"
+matiere: histoire-geo
+rattachements:
+  - hg-c4-2020.histoire-geo.5e.geographie.t2-energie-eau
+prerequis:
+  - histoire-geo/croissance-demographique-5e
+voirAussi:
+  - histoire-geo/alimentation-5e
+dureeLecture: 6
+enBref: >
+  L'énergie et l'eau sont des ressources essentielles, mais limitées et inégalement réparties. L'élève découvre comment les consommer
+  autrement (énergies renouvelables, économies d'eau) à partir d'une étude de cas au choix de l'enseignant, en lien avec les objectifs
+  de développement durable (eau salubre, énergies renouvelables, océans).
+programme:
+  attendus:
+    - "Comprendre que l'énergie et l'eau sont des ressources essentielles, à ménager et à mieux utiliser."
+    - "Étudier chaque sous-thème à partir d'une étude de cas au choix du professeur, contextualisée à l'échelle mondiale."
+    - "Aborder les ODD : accès à l'eau salubre et à l'assainissement (ODD 6), énergies renouvelables (ODD 7), océans et ressources marines (ODD 14)."
+  horsProgramme:
+    - "Les aspects techniques détaillés de la production d'énergie."
+    - "Les négociations internationales sur l'eau ou l'énergie dans le détail."
+comprendre: |
+  L'**énergie** sert à se chauffer, se déplacer, produire. Aujourd'hui, elle vient surtout des **énergies fossiles** (pétrole, charbon, gaz),
+  qui s'épuisent et émettent du dioxyde de carbone. Les **énergies renouvelables** (solaire, éolien, hydraulique, biomasse, géothermie)
+  se renouvellent naturellement. L'énergie est inégalement répartie : certains pays produisent beaucoup, d'autres dépendent des importations,
+  et beaucoup d'habitants n'ont pas encore l'électricité.
+  L'**eau** est indispensable à la vie. L'eau douce ne représente qu'une petite partie de l'eau de la planète, et elle est inégalement répartie.
+  Des centaines de millions de personnes n'ont pas accès à l'eau potable de base, et beaucoup n'ont pas de toilettes ni d'assainissement :
+  c'est l'ODD 6. L'agriculture utilise environ 70 % de l'eau douce prélevée dans le monde. Les mers et océans, eux aussi, sont une
+  ressource à protéger (ODD 14).
+  Ménager ces ressources, c'est économiser (isolation, réparation des fuites, goutte à goutte), développer les énergies renouvelables
+  et partager. Le programme demande de partir d'une étude de cas au choix (par exemple une région, une ville, un barrage, un parc éolien).
+methode:
+  etapes:
+    - "Présenter l'étude de cas choisie : où est-elle (la localiser sur une carte), de quelle ressource parle-t-on (eau ou énergie) ?"
+    - "Relever le problème : manque, mauvais usage, pollution, inégalité d'accès."
+    - "Relever les solutions mises en œuvre et par qui (État, entreprise, habitants, associations)."
+    - "Relier à un ODD (6, 7 ou 14) et dire si la solution est durable (pour aujourd'hui et pour demain)."
+  redaction: "Modèle : « Dans …, l'accès à … pose problème parce que … Pour y répondre, … Cette solution est durable si … » Citer l'ODD concerné."
+exemples:
+  - enonce: "Quelle différence entre énergie fossile et énergie renouvelable ?"
+    solution: "Les énergies fossiles (pétrole, charbon, gaz) viennent de ressources qui se sont formées en millions d'années, s'épuisent et émettent du CO2. Les énergies renouvelables (soleil, vent, eau, biomasse, chaleur de la Terre) se renouvellent naturellement."
+    commentaire: "L'énergie nucléaire n'est ni fossile ni renouvelable : à signaler si l'élève la mentionne."
+  - enonce: "Étude de cas au choix : comment un pays peut-il développer l'énergie solaire ?"
+    solution: "Il installe des panneaux solaires ou des centrales solaires dans les régions ensoleillées, ce qui réduit l'usage des énergies fossiles et peut apporter l'électricité à des villages isolés (ODD 7). Il faut des investissements et de l'entretien."
+    commentaire: "L'enseignant choisit le cas (pays, projet) ; l'important est de suivre la démarche : lieu, problème, solutions, ODD."
+  - enonce: "Quelles actions permettent d'économiser l'eau ?"
+    solution: "Réparer les fuites des réseaux, irriguer au goutte à goutte, réutiliser les eaux usées, adopter des gestes quotidiens (douche courte, robinet fermé). L'accès à l'eau et à l'assainissement pour tous est l'ODD 6."
+    commentaire: "À relier à l'agriculture, qui utilise la plus grande part de l'eau douce prélevée."
+contreExemples:
+  - enonce: "« L'eau est une ressource infinie, car la Terre est couverte d'océans. »"
+    pourquoiFaux: "L'eau salée des océans n'est pas utilisable directement ; l'eau douce, utilisable, est une petite partie de l'eau de la Terre et inégalement répartie."
+  - enonce: "« Énergie renouvelable veut dire énergie sans aucun impact. »"
+    pourquoiFaux: "Les énergies renouvelables ont aussi des impacts (fabrication des panneaux, barrages, espace occupé) ; elles sont plus durables, mais pas sans effet."
+  - enonce: "« Tout le monde dans le monde a accès à l'électricité et à l'eau potable. »"
+    pourquoiFaux: "Des centaines de millions de personnes n'ont pas accès à l'eau potable de base, et un grand nombre n'a pas l'électricité."
+erreursFrequentes:
+  - erreur: "Confondre « renouvelable » et « propre »."
+    cause: "L'élève retient « bon pour la nature » sans distinguer renouvelable (se renouvelle) et impact (pollution, espace)."
+    commentAider: "Demander : « Que veut dire renouvelable ? Cette énergie a-t-elle des effets sur l'environnement ? » et faire un tableau avantages et limites."
+expliquer:
+  - "Faire le bilan eau de la maison : relever les compteurs sur une semaine, repérer les usages les plus consommateurs et imaginer des économies réalistes."
+  - "Comparer une facture d'énergie (électricité, gaz) à une carte des sources d'énergie d'un pays, pour passer du geste quotidien à l'échelle du monde."
+questions:
+  - question: "Donne trois énergies renouvelables."
+    reponseAttendue: "Par exemple : solaire, éolien, hydraulique, biomasse, géothermie."
+  - question: "Pourquoi dit-on que l'énergie et l'eau sont des ressources à ménager ?"
+    reponseAttendue: "Elles sont limitées, inégalement réparties, et leur exploitation a des effets sur l'environnement ; il faut les économiser et mieux les utiliser."
+  - question: "Quel ODD concerne l'accès à l'eau salubre ? Quel ODD concerne les énergies renouvelables ?"
+    reponseAttendue: "L'ODD 6 pour l'eau salubre et l'assainissement ; l'ODD 7 pour les énergies renouvelables."
+  - question: "Décris les étapes pour présenter une étude de cas sur l'eau."
+    reponseAttendue: "Localiser le lieu, décrire le problème, présenter les solutions et les acteurs, évaluer si elles sont durables."
+vocabulaire:
+  - terme: "énergie fossile"
+    definition: "Énergie issue du pétrole, du charbon ou du gaz naturel, ressources limitées."
+  - terme: "énergie renouvelable"
+    definition: "Énergie issue d'une source qui se renouvelle naturellement (soleil, vent, eau…)."
+  - terme: "assainissement"
+    definition: "Ensemble des moyens qui évacuent et traitent les eaux usées."
+  - terme: "développement durable"
+    definition: "Développement qui répond aux besoins d'aujourd'hui sans compromettre ceux des générations futures."
+pourAllerPlusLoin: |
+  Facultatif : l'étude peut s'ouvrir sur la géo-histoire, par exemple l'histoire de l'irrigation ou de la maîtrise du fleuve d'une région.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
+  majLe: 2026-12-02
