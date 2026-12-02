@@ -40,6 +40,20 @@ methode:
     - "Pour un texte ou une affiche, identifier l'auteur (colonisateur ou colonisé) : son point de vue change le récit."
     - "Rédiger un paragraphe qui explique comment on passe de la colonie à l'État indépendant."
   redaction: "Modèle : « Ce document, écrit par … en …, présente le point de vue de … Il montre que l'indépendance de … s'est faite par … »"
+  figure:
+    type: frise
+    debut: 1945
+    fin: 1970
+    pas: 5
+    reperes:
+      - { date: "1947", titre: "Indépendance de l'Inde", details: ["Partition : Inde et Pakistan"] }
+      - { date: "1954", titre: "Accords de Genève (Indochine)" }
+      - { date: "1954-11-01", titre: "Début de la guerre d'Algérie" }
+      - { date: "1955", titre: "Conférence de Bandung" }
+      - { date: "1960", titre: "Indépendance d'États d'Afrique", details: ["Anciennes colonies françaises"] }
+      - { date: "1962-07-05", titre: "Indépendance de l'Algérie", details: ["Accords d'Évian (18 mars)"] }
+    alt: "Frise chronologique de 1945 à 1970. 1947 : indépendance de l'Inde, avec la partition en deux États, l'Inde et le Pakistan ; 1954 : accords de Genève sur l'Indochine ; 1er novembre 1954 : début de la guerre d'Algérie ; 1955 : conférence de Bandung ; 1960 : indépendance de nombreux États d'Afrique, anciennes colonies françaises ; 5 juillet 1962 : indépendance de l'Algérie, après les accords d'Évian du 18 mars."
+    legende: "Quelques repères de la décolonisation, 1947-1962."
 exemples:
   - enonce: "Question de cours : comment l'Inde accède-t-elle à l'indépendance ?"
     solution: "Par un long mouvement mené notamment par Gandhi et le Congrès, qui s'appuie sur la non-violence, et par un accord avec le Royaume-Uni : l'indépendance est proclamée en 1947 avec la naissance de deux États, l'Inde et le Pakistan."

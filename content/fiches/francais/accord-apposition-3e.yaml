@@ -27,6 +27,24 @@ comprendre: |
   La difficulté vient de la place. L'apposition peut être en début de phrase, loin du nom (« **Épuisées** par la
   longue montée, les randonneuses se sont arrêtées »), ou après un autre nom qui peut tromper : « La voisine de mes
   cousins, **inquiète**, a appelé ».
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "La voisine de mes cousins, inquiète, a appelé."
+    mots:
+      - { texte: "La" }
+      - { texte: "voisine", note: "féminin|singulier" }
+      - { texte: "de" }
+      - { texte: "mes" }
+      - { texte: "cousins," }
+      - { texte: "inquièt", terminaison: "e,", note: "apposition" }
+      - { texte: "a" }
+      - { texte: "appelé." }
+    fleches:
+      - { de: 1, vers: 5, etiquette: "féminin singulier" }
+    retours: [6]
+    alt: "Dans « La voisine de mes cousins, inquiète, a appelé. », l'adjectif « inquiète » est en apposition. Une flèche va de « voisine », féminin singulier, à « inquiète », dont la terminaison « e » est mise en évidence, en passant au-dessus de « cousins », qui ne commande pas l'accord."
+    legende: "L'apposition s'accorde avec « voisine », pas avec « cousins »."
 methode:
   etapes:
     - "Repérer l'adjectif ou le participe passé détaché par une virgule, sans auxiliaire."
@@ -87,4 +105,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples et accords vérifiés : justes ; aucune correction nécessaire."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

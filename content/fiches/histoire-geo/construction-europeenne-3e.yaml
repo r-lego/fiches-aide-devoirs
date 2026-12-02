@@ -37,6 +37,21 @@ methode:
     - "Relier chaque étape à son contexte (guerre froide, fin de la guerre froide, mondialisation)."
     - "Illustrer par une réalisation concrète : euro, Erasmus, libre circulation, aides européennes."
   redaction: "Modèle : « En …, … propose … Cela aboutit à … en … Cette étape montre que … »"
+  figure:
+    type: frise
+    debut: 1945
+    fin: 2025
+    pas: 10
+    reperes:
+      - { date: "1950-05-09", titre: "Proposition de Robert Schuman", details: ["CECA (traité de Paris, 1951)"] }
+      - { date: "1957-03-25", titre: "Traités de Rome : CEE" }
+      - { date: "1973", titre: "Premier élargissement" }
+      - { date: "1992", titre: "Traité de Maastricht : Union européenne" }
+      - { date: "2002-01-01", titre: "L'euro en circulation" }
+      - { date: "2004", titre: "Dix nouveaux pays" }
+      - { date: "2020", titre: "Brexit" }
+    alt: "Frise chronologique de 1945 à 2025. 9 mai 1950 : proposition de Robert Schuman, qui mène à la CECA (traité de Paris, 1951) ; 25 mars 1957 : traités de Rome, création de la CEE ; 1973 : le Royaume-Uni, l'Irlande et le Danemark rejoignent la communauté ; 1992 : traité de Maastricht, qui crée l'Union européenne ; 1er janvier 2002 : l'euro en circulation ; 2004 : dix nouveaux pays entrent dans l'Union ; 2020 : le Royaume-Uni quitte l'Union européenne (Brexit)."
+    legende: "Étapes de la construction européenne."
 exemples:
   - enonce: "Question de cours : quel est le but de la déclaration Schuman du 9 mai 1950 ?"
     solution: "Mettre en commun la production de charbon et d'acier de la France et de l'Allemagne (et des pays qui voudraient s'y joindre) pour rendre la guerre entre eux impossible. C'est le point de départ de la construction européenne."

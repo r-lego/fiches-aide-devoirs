@@ -24,6 +24,17 @@ comprendre: |
   ou un groupe nominal.
   On peut vérifier avec une glose : « Je trouve que ce film est magnifique ». Comme avec l'attribut du sujet (« Ce film **est** magnifique »), le lien se fait avec un verbe d'attribution implicite.
   À distinguer de l'**épithète**, qu'on peut supprimer sans changer le sens du verbe : « J'ai vu un film magnifique ».
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Je trouve ce film magnifique."
+    groupes:
+      - { texte: "Je", etiquette: "sujet" }
+      - { texte: "trouve", etiquette: "verbe", accent: true }
+      - { texte: "ce film", etiquette: "COD" }
+      - { texte: "magnifique.", etiquette: "attribut du COD" }
+    alt: "Analyse de la phrase « Je trouve ce film magnifique. » : « je » est le sujet ; « trouve » est le verbe ; « ce film » est le COD ; « magnifique » est l'attribut du COD : il se rapporte au COD « ce film » et non au sujet."
+    legende: "L'attribut du COD dit comment le sujet juge le COD."
 methode:
   etapes:
     - "Repérer le verbe et son COD (« quoi ? » ou « qui ? » après le verbe)."
@@ -83,4 +94,4 @@ meta:
     verdict: ok
     remarques:
       - "exemples : exemple ambigu « Je crois cet homme aveugle » (seconde lecture douteuse) remplacé par « Les juges ont déclaré l'accusé coupable »."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -32,6 +32,20 @@ comprendre: |
   « Les maisons sont blanches ».
   Pour l'adulte : le piège est de s'accorder avec le mot le plus proche plutôt qu'avec le noyau (« des chaussures de sport
   blanches » : « blanches » s'accorde avec « chaussures », pas avec « sport »).
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "les grandes maisons blanches"
+    mots:
+      - { texte: "le", terminaison: "s" }
+      - { texte: "grand", terminaison: "es" }
+      - { texte: "maison", terminaison: "s", note: "nom noyau|féminin pluriel" }
+      - { texte: "blanch", terminaison: "es" }
+    fleches:
+      - { de: 2, vers: 1, etiquette: "accord" }
+      - { de: 2, vers: 3, etiquette: "accord" }
+    alt: "Dans le groupe nominal « les grandes maisons blanches », le nom noyau « maisons », féminin pluriel, commande l'accord. Deux flèches partent de « maisons » vers « grandes » et « blanches ». Les terminaisons de « les », « grandes », « maisons » et « blanches » sont mises en évidence."
+    legende: "Le nom noyau commande le déterminant et les adjectifs."
 methode:
   etapes:
     - "Repérer le nom noyau du groupe nominal."
@@ -97,4 +111,4 @@ meta:
       - "Tous les exemples d'accords vérifiés (vieux/vieille, beau/beaux avec « de » devant adjectif pluriel, etc.)."
       - "voirAussi cite marques-du-feminin-6e et pluriels-irreguliers-6e : fiches à vérifier (avertissement possible, non bloquant)."
       - "Pas de correction factuelle."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

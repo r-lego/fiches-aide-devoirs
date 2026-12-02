@@ -20,6 +20,25 @@ comprendre: |
   et l'ancien sujet devient **complément d'agent**, introduit par « par » (parfois « de »). Seuls les verbes qui ont un COD peuvent se mettre au passif.
   Au temps composé, le passif contient deux participes : « a été taillé ». Le complément d'agent est facultatif : « Les rosiers ont été taillés. » Cela permet de **cacher qui agit** ou de ne pas le dire.
   Le passif change donc le sens du message : il met en avant ce qui subit l'action (« Une vitre a été brisée »), ou rend l'agent anonyme.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Le jardinier a taillé les rosiers."
+    groupes:
+      - { texte: "Le jardinier", etiquette: "sujet" }
+      - { texte: "a taillé", etiquette: "verbe", accent: true }
+      - { texte: "les rosiers.", etiquette: "COD" }
+    alt: "Voix active : dans « Le jardinier a taillé les rosiers. », « le jardinier » est le sujet, qui fait l'action ; « a taillé » est le verbe ; « les rosiers » est le COD."
+    legende: "Voix active : le sujet fait l'action."
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Les rosiers ont été taillés par le jardinier."
+    groupes:
+      - { texte: "Les rosiers", etiquette: "sujet" }
+      - { texte: "ont été taillés", etiquette: "verbe", accent: true }
+      - { texte: "par le jardinier.", etiquette: "complément d'agent" }
+    alt: "Voix passive : dans « Les rosiers ont été taillés par le jardinier. », « les rosiers » est le sujet, qui subit l'action ; « ont été taillés » est le verbe (être au passé composé + participe passé) ; « par le jardinier » est le complément d'agent. Le COD de la phrase active est devenu sujet, et l'ancien sujet est devenu complément d'agent."
+    legende: "Voix passive : le COD devient sujet, l'ancien sujet devient complément d'agent."
 methode:
   etapes:
     - "Repérer le sujet, le verbe et le COD de la phrase active."
@@ -72,4 +91,4 @@ meta:
     verdict: ok
     remarques:
       - "Transformations et accords vérifiés ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

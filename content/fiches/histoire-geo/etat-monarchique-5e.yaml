@@ -36,6 +36,19 @@ methode:
     - "Pour un roi, relever ce qu'il fait pour renforcer son pouvoir (conquête, justice, impôt, administration)."
     - "Conclure : le roi devient plus puissant parce que … et ses adversaires (seigneurs, roi d'Angleterre) …"
   redaction: "Modèle : « Sous le règne de …, le roi renforce son pouvoir en … Cela lui permet de … » Citer la date et le nom du roi."
+  figure:
+    type: frise
+    debut: 950
+    fin: 1500
+    pas: 50
+    reperes:
+      - { date: "987", titre: "Hugues Capet devient roi" }
+      - { date: "1214", titre: "Bataille de Bouvines" }
+      - { date: "1302", titre: "Premiers États généraux", details: ["Philippe le Bel (1285-1314)"] }
+      - { date: "1328", titre: "Début des Valois" }
+    regimes: [{ de: "1337", a: "1453", libelle: "Guerre de Cent Ans" }]
+    alt: "Frise chronologique de 950 à 1500. 987 : Hugues Capet devient roi ; 1214 : bataille de Bouvines ; 1302 : premiers États généraux, sous Philippe le Bel (1285-1314) ; 1328 : début de la dynastie des Valois ; guerre de Cent Ans de 1337 à 1453."
+    legende: "Du premier Capétien à la fin de la guerre de Cent Ans. Bande : guerre de Cent Ans."
 exemples:
   - enonce: "Comment les Capétiens agrandissent-ils le domaine royal ?"
     solution: "Par la guerre (Normandie prise par Philippe Auguste en 1204, victoire de Bouvines en 1214), mais aussi par des mariages, des héritages et des achats de terres."

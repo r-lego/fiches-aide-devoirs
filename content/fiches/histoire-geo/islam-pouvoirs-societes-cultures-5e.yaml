@@ -37,6 +37,22 @@ methode:
     - "Pour un pouvoir (calife, basileus, empereur) : noter qui il est, ce qu'il dirige, quel rôle il joue dans la religion."
     - "Pour un échange en Méditerranée : dire ce qui circule (marchandises, idées, techniques), qui le transporte, entre quels lieux."
   redaction: "Modèle : « Le calife est … Il se distingue du basileus parce que … » Utiliser les dates et les lieux précis plutôt que « à cette époque »."
+  figure:
+    type: frise
+    debut: 600
+    fin: 1300
+    pas: 100
+    reperes:
+      - { date: "622", titre: "L'Hégire", details: ["Mort de Mahomet (632)"] }
+      - { date: "661", titre: "Début des omeyyades (Damas)" }
+      - { date: "711", titre: "Conquête de l'Espagne" }
+      - { date: "750", titre: "Début des abbassides", details: ["Bagdad fondée (762)"] }
+      - { date: "1258", titre: "Les Mongols prennent Bagdad" }
+    regimes:
+      - { de: "661", a: "750", libelle: "Omeyyades" }
+      - { de: "750", a: "1258", libelle: "Abbassides" }
+    alt: "Frise chronologique de 600 à 1300. 622 : l'Hégire, début du calendrier musulman, Mahomet meurt en 632 ; 661 : début des califes omeyyades, qui gouvernent depuis Damas jusqu'en 750 ; 711 : conquête de l'Espagne ; 750 : début des abbassides, Bagdad est fondée en 762 ; 1258 : les Mongols prennent Bagdad, fin du califat abbasside."
+    legende: "L'empire musulman, 600-1300. Bandes : les deux califats."
 exemples:
   - enonce: "Que signifie l'Hégire et pourquoi la date 622 est-elle importante ?"
     solution: "L'Hégire est le départ de Mahomet et de ses fidèles de La Mecque vers Médine, en 622. Cette date est le point de départ du calendrier musulman."

@@ -36,6 +36,23 @@ methode:
     - "Comparer comment chacun montre son pouvoir (architecture, cérémonies, lois, armée)."
     - "Conclure : en quoi le pouvoir du roi change-t-il entre François Ier et Louis XIV ?"
   redaction: "Modèle : « François Ier …, Henri IV …, Louis XIV … Le pouvoir du roi est de plus en plus … » Citer chaque roi avec sa date de règne."
+  figure:
+    type: frise
+    debut: 1500
+    fin: 1720
+    pas: 20
+    reperes:
+      - { date: "1515", titre: "Marignan" }
+      - { date: "1539", titre: "Villers-Cotterêts" }
+      - { date: "1598", titre: "Édit de Nantes" }
+      - { date: "1661", titre: "Louis XIV gouverne seul" }
+      - { date: "1685", titre: "Révocation de l'édit de Nantes" }
+    regimes:
+      - { de: "1515", a: "1547", libelle: "François Ier" }
+      - { de: "1589", a: "1610", libelle: "Henri IV" }
+      - { de: "1643", a: "1715", libelle: "Louis XIV" }
+    alt: "Frise chronologique de 1500 à 1720. Règne de François Ier de 1515 à 1547 : bataille de Marignan en 1515, ordonnance de Villers-Cotterêts en 1539 ; règne d'Henri IV de 1589 à 1610 : édit de Nantes en 1598 ; règne de Louis XIV de 1643 à 1715 : il gouverne seul à partir de 1661, il révoque l'édit de Nantes en 1685."
+    legende: "Trois règnes, 1500-1720. Bandes : durée de chaque règne."
 exemples:
   - enonce: "Qu'est-ce qui fait de François Ier un « prince de la Renaissance » ?"
     solution: "Il protège des artistes (Léonard de Vinci), fait bâtir des châteaux (Chambord), soutient les lettrés (collège des lecteurs royaux, 1530) et gagne la bataille de Marignan (1515). Il impose en 1539 le français pour les actes de justice et d'administration."

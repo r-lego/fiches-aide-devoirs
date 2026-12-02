@@ -37,6 +37,19 @@ methode:
     - "Résumer son idée en une phrase simple, avec les mots du texte."
     - "Se demander à qui s'adresse le texte et comment il a pu circuler."
     - "Rédiger : j'identifie le document, je donne l'idée, je la relie à l'absolutisme ou à une idée des Lumières."
+figures:
+  - type: frise
+    debut: 1710
+    fin: 1795
+    pas: 10
+    reperes:
+      - { date: "1715", titre: "Mort de Louis XIV" }
+      - { date: "1748", titre: "De l'esprit des lois (Montesquieu)" }
+      - { date: "1762", titre: "Du contrat social (Rousseau)", details: ["Traité sur la tolérance (Voltaire, 1763)"] }
+      - { date: "1789", titre: "Révolution" }
+    periodes: [{ de: "1751", a: "1772", inclusive: true, libelle: "Encyclopédie" }]
+    alt: "Frise chronologique de 1710 à 1795. 1715 : mort de Louis XIV ; 1748 : Montesquieu publie De l'esprit des lois ; l'Encyclopédie de Diderot et d'Alembert paraît de 1751 à 1772 ; 1762 : Rousseau publie Du contrat social, et Voltaire son Traité sur la tolérance en 1763 ; 1789 : la Révolution."
+    legende: "Du siècle de Louis XIV à 1789. Zone hachurée : publication de l'Encyclopédie."
 exemples:
   - enonce: "Que propose Montesquieu dans *De l'esprit des lois* (1748) ?"
     solution: "Pour éviter l'abus de pouvoir, il propose de séparer les pouvoirs (législatif, exécutif, judiciaire), qui doivent se limiter les uns les autres."

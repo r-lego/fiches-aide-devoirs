@@ -27,6 +27,20 @@ comprendre: |
   **Collectif** (foule, groupe…) : accord avec le collectif (« La foule applaudit »), parfois avec le complément pluriel
   (« Un groupe d'élèves attend » ou « attendent »). **Quantité** (beaucoup de, la plupart de…) : accord avec le complément
   (« Beaucoup d'élèves sont absents »). **Distributif** (chacun, chaque…) : singulier.
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Toi et moi partons demain."
+    mots:
+      - { texte: "Toi" }
+      - { texte: "et" }
+      - { texte: "moi" }
+      - { texte: "part", terminaison: "ons", note: "= nous" }
+      - { texte: "demain." }
+    fleches:
+      - { de: 2, vers: 3, etiquette: "1re personne du pluriel" }
+    alt: "Dans « Toi et moi partons demain. », « toi » est à la 2e personne et « moi » à la 1re personne. Une flèche va de « moi » au verbe « partons », dont la terminaison « ons » est mise en évidence : la 1re personne l'emporte, « toi et moi » équivaut à « nous »."
+    legende: "La 1re personne l'emporte sur la 2e : « toi et moi » = « nous »."
 methode:
   etapes:
     - "Repérer le verbe conjugué, puis chercher son sujet (« Qui est-ce qui ? », « c'est… qui »)."
@@ -79,4 +93,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples, accords et analyses vérifiés ; aucune anomalie."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

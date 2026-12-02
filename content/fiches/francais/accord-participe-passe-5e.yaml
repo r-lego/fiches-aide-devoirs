@@ -31,6 +31,19 @@ comprendre: |
   « J'ai trouvé les clés. »
   Un **COI** (introduit par « à » ou « de ») ne provoque pas d'accord, même placé avant : « Ces voisines, je **leur** ai parlé. »
   Pour trouver le COD, on pose « quoi ? » ou « qui ? » après le verbe.
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Mes sœurs sont restées calmes."
+    mots:
+      - { texte: "Mes" }
+      - { texte: "sœurs", note: "sujet" }
+      - { texte: "sont" }
+      - { texte: "rest", terminaison: "ées", note: "participe passé" }
+      - { texte: "calmes.", note: "attribut|du sujet" }
+    fleches: [{ de: 1, vers: 3, etiquette: "féminin pluriel" }]
+    alt: "Dans « Mes sœurs sont restées calmes. », le sujet est « mes sœurs », féminin pluriel. Une flèche va de « sœurs » au participe passé « restées », employé avec être, dont la terminaison « ées » est mise en évidence. « Calmes » est l'attribut du sujet."
+    legende: "Avec être, le participe passé s'accorde avec le sujet."
 methode:
   etapes:
     - "Repérer le participe passé et son auxiliaire : être ou avoir. Attention : « elles ont été » a l'auxiliaire avoir, « été » est invariable."
@@ -99,4 +112,4 @@ meta:
     remarques:
       - "Vérifié : exemples, contre-exemples et accords justes ; pronoms COD listés complets ; verbes attributifs et emploi occasionnellement attributif traités ; horsProgramme (pronominaux, participes suivis d'un infinitif) non exigé par l'item."
       - "Mineur : le COD antéposé non pronominal (« Quelles clés as-tu trouvées ? ») et le relatif « que » ne sont qu'évoqués (pourAllerPlusLoin) ; non bloquant, l'item met l'accent sur le pronom personnel COD."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -31,6 +31,16 @@ comprendre: |
   avoir plusieurs, ou aucun.
   Le plus sûr est de commencer par le **verbe conjugué**, puis de chercher le sujet (« c'est… qui »), puis ce qui peut être déplacé
   ou supprimé.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Hier soir, mon frère a cuisiné."
+    groupes:
+      - { texte: "Hier soir,", etiquette: "groupe circonstanciel", pointille: true }
+      - { texte: "mon frère", etiquette: "groupe sujet" }
+      - { texte: "a cuisiné.", etiquette: "groupe verbal" }
+    alt: "Découpage de la phrase « Hier soir, mon frère a cuisiné. » : « Hier soir » est le groupe circonstanciel (cadre pointillé, car il se supprime et se déplace) ; « mon frère » est le groupe sujet ; « a cuisiné » est le groupe verbal."
+    legende: "Cadre pointillé : groupe qui se supprime et se déplace (groupe circonstanciel)."
 methode:
   etapes:
     - "Repérer le verbe conjugué."
@@ -97,4 +107,4 @@ meta:
     remarques:
       - "Correction (questions) : « c'est mes cousins qui arrivent » corrigé en « ce sont mes cousins qui arrivent » (accord de la tournure d'encadrement au pluriel)."
       - "Exemples et découpages vérifiés ; horsProgramme (fonctions du groupe verbal) cohérent avec la fiche voisine."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

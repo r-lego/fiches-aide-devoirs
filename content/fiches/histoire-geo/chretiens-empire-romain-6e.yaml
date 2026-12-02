@@ -40,6 +40,20 @@ methode:
     - "Placer les dates clés sur une frise : vers 30, 303, 313, 380."
     - "Rédiger : « Au début, les chrétiens sont … ; en 313 … ; en 380 … »"
   redaction: "Modèle : « Le christianisme naît en … Les chrétiens sont persécutés parce que … En 313, … En 380, … »"
+  figure:
+    type: frise
+    debut: 300
+    fin: 420
+    pas: 20
+    reperes:
+      - date: "0303"
+        titre: "Persécution sous Dioclétien"
+      - date: "0313"
+        titre: "Édit de Milan"
+      - date: "0380"
+        titre: "Religion officielle"
+    alt: "Frise de 300 à 420 après J.-C. : en 303, début de la persécution générale sous Dioclétien ; en 313, l'édit de Milan accorde la liberté de culte ; en 380, sous Théodose Ier, le christianisme devient la religion officielle de l'empire."
+    legende: "Trois dates clés du IVe siècle : 303, 313, 380."
 exemples:
   - enonce: "Question de cours : « Pourquoi les chrétiens sont-ils parfois persécutés dans l'empire romain ? »"
     solution: "Parce qu'ils refusent d'honorer les dieux de Rome et l'empereur comme un dieu, ce qui est vu comme un danger pour l'unité et l'ordre de l'empire."

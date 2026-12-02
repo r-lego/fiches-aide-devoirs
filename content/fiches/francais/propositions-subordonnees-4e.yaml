@@ -25,6 +25,16 @@ comprendre: |
     est passionnant. » Ici « que » reprend « le livre ».
   Pour ne pas confondre les deux « que » : le pronom relatif reprend un nom et on peut le remplacer par le nom qu'il reprend (« Je lis le livre ») ; la conjonction
   introduit seulement la proposition.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Je pense que tu as raison."
+    groupes:
+      - { texte: "Je", etiquette: "sujet" }
+      - { texte: "pense", etiquette: "verbe", accent: true }
+      - { texte: "que tu as raison.", etiquette: "subordonnée conjonctive, COD" }
+    alt: "Analyse de la phrase « Je pense que tu as raison. » : « je » est le sujet ; « pense » est le verbe ; « que tu as raison » est une proposition subordonnée conjonctive, complément du verbe (COD), placée après lui."
+    legende: "La subordonnée « que tu as raison » occupe la fonction de COD de « pense »."
 methode:
   etapes:
     - "Délimiter la proposition subordonnée (organisée autour d'un verbe conjugué)."
@@ -71,4 +81,4 @@ meta:
     remarques:
       - "Infinitives et participiales (identifiées en 3e d'après les repères Eduscol) retirées du cœur et du titre, signalées en horsProgramme et pourAllerPlusLoin."
       - "Test « que → lequel » faux pour le relatif COD (« le livre lequel je lis ») : remplacé par la recherche du nom repris."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -36,6 +36,23 @@ methode:
     - "Analyser un document (affiche électorale, tableau de vote) : auteur, date, point de vue."
     - "Comparer le nombre d'électeurs avant et après 1848."
     - "Rédiger : je dis qui vote, pour élire quoi, avec quelles limites."
+figures:
+  - type: frise
+    debut: 1810
+    fin: 1875
+    pas: 10
+    reperes:
+      - { date: "1815", titre: "Retour de la monarchie" }
+      - { date: "1848-03", titre: "Suffrage universel masculin", details: ["Président élu le 10 décembre 1848"] }
+      - { date: "1851-12-02", titre: "Coup d'État" }
+      - { date: "1870", titre: "Fin du Second Empire" }
+    regimes:
+      - { de: "1815", a: "1830", libelle: "Restauration" }
+      - { de: "1830", a: "1848-02", libelle: "Monarchie de Juillet" }
+      - { de: "1848-02", a: "1851-12-02", libelle: "IIe République" }
+      - { de: "1852", a: "1870", libelle: "Second Empire" }
+    alt: "Frise chronologique de 1810 à 1875. Restauration de 1815 à 1830 puis monarchie de Juillet de 1830 à février 1848, avec un vote censitaire ; en février 1848, la Deuxième République ; en mars 1848, suffrage universel masculin, et le 10 décembre 1848 élection du président de la République ; le 2 décembre 1851, coup d'État de Louis-Napoléon Bonaparte ; Second Empire de 1852 à 1870."
+    legende: "Les régimes de 1815 à 1870 et le suffrage universel masculin."
 exemples:
   - enonce: "Qui peut voter sous la monarchie de Juillet (1830-1848) ?"
     solution: "Seulement les hommes assez riches pour payer un impôt élevé (vote censitaire) : une très petite minorité des Français."

@@ -33,11 +33,12 @@ Avantages : figures exactes par construction, style homogène, thème clair/somb
 
 | Type | Données de la spec | Validation |
 |---|---|---|
-| `geometrie` (triangle, quadrilatère, cercle, figure libre) | points nommés ou longueurs et angles, segments, codages (angle droit, longueurs égales, parallèles), libellés | angles codés droits, codes d'égalité respectés, longueurs affichées proportionnelles au dessin |
-| `solide` (pavé, cube, prisme, cylindre, pyramide, cône, boule) | dimensions, arêtes cachées | dimensions positives, cohérence des arêtes affichées |
-| `droite-graduee` | origine, unité, subdivisions, points et abscisses (décimaux, fractions, relatifs) | points dans l'intervalle, abscisses sur une graduation |
+| `geometrie` (figure plane libre) ; `geometrie-triangle` (triangle défini par ses longueurs) | points nommés par coordonnées, segments, droites, cercles, arcs, polygones, codages (angle droit, longueurs et angles égaux, mesure d'angle, parallèles), libellés de longueur, quadrillage | angles codés droits, segments et angles codés égaux, mesure d'angle affichée, longueurs affichées proportionnelles au dessin, points sur un cercle ou une droite |
+| `solide` (cube, pavé, prisme droit à base triangulaire, cylindre, cône, pyramide, boule ; `solide-pave` conservé) | forme, dimensions, patron (cube et pavé), cotes affichées ou masquées ; arêtes cachées calculées | dimensions positives, paramètres cohérents par forme |
+| `droite-graduee` | début (négatif possible), fin, subdivisions, libellés tous les k, points (fraction ou décimal) | points dans l'intervalle, abscisses sur une graduation |
 | `fraction-parts` | forme (disque, rectangle, barre), nombre de parts, parts coloriées | numérateur ≤ parts (ou plusieurs unités) |
-| `repere` | fenêtre, quadrillage, fonctions affines ou linéaires (coefficients), points, segments | points sur la droite annoncée, fenêtre cohérente |
+| `repere` (généralise `repere-fonction`, conservé) | fenêtre, axes nommés, droites y = ax + b, points, lignes brisées, segments de lecture | points et lectures sur la droite ou la ligne annoncée, fenêtre cohérente |
+| `tableau` | lignes et valeurs, cases « ? », flèches de coefficient | colonnes proportionnelles, coefficient des flèches exact |
 | `diagramme` (barres, circulaire, histogramme) | catégories et effectifs | somme des pourcentages, angles du diagramme circulaire |
 | `frise` | bornes, événements datés, périodes | dates triées, dans les bornes, conformes aux repères de la fiche |
 | `schema-phrase` | phrase, groupes et fonctions, flèches d'accord | les mots recomposent la phrase, étiquettes issues de la terminologie officielle |

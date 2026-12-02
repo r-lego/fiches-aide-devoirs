@@ -22,6 +22,17 @@ comprendre: |
   Comment la reconnaître ? Elle est détachée par la ponctuation, elle se supprime sans casser la phrase, et elle peut souvent
   changer de place (en tête de phrase). Elle se rapporte à un nom ou à un pronom (ici, « Mon voisin », « les randonneurs »).
   Si elle est un adjectif ou un participe passé, elle s'accorde avec le nom qu'elle précise.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Lyon, ville de gastronomie, accueille de nombreux visiteurs."
+    groupes:
+      - { texte: "Lyon,", etiquette: "sujet" }
+      - { texte: "ville de gastronomie,", etiquette: "apposition", pointille: true }
+      - { texte: "accueille", etiquette: "verbe", accent: true }
+      - { texte: "de nombreux visiteurs.", etiquette: "COD" }
+    alt: "Analyse de la phrase « Lyon, ville de gastronomie, accueille de nombreux visiteurs. » : « Lyon » est le sujet ; « ville de gastronomie » est une apposition, détachée par des virgules ; « accueille » est le verbe ; « de nombreux visiteurs » est le COD."
+    legende: "L'apposition (cadre pointillé) est détachée par des virgules et se supprime sans casser la phrase."
 methode:
   etapes:
     - "Repérer le nom (ou le pronom) sur lequel porte la précision."
@@ -67,4 +78,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples, accords et analyses vérifiés ; aucune anomalie."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

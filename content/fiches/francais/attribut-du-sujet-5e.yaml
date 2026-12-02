@@ -32,6 +32,18 @@ comprendre: |
   Il peut être un adjectif, un nom ou un groupe nominal (« Mon frère est devenu cuisinier »).
   Quand il varie, il **s'accorde avec le sujet**, en genre et en nombre : le sujet « commande » l'attribut, même si d'autres mots sont placés entre
   eux. Si le sujet comprend un nom masculin et un nom féminin, l'attribut se met au masculin pluriel.
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Les élèves sont contents."
+    mots:
+      - { texte: "Les" }
+      - { texte: "élèves", note: "sujet" }
+      - { texte: "sont", note: "verbe|attributif" }
+      - { texte: "content", terminaison: "s.", note: "attribut|du sujet" }
+    fleches: [{ de: 1, vers: 3, etiquette: "masculin pluriel" }]
+    alt: "Dans « Les élèves sont contents. », « sont » est le verbe attributif et « contents » est l'attribut du sujet. Une flèche va du sujet « élèves », masculin pluriel, à « contents », dont la terminaison « s » est mise en évidence."
+    legende: "L'attribut s'accorde avec le sujet."
 methode:
   etapes:
     - "Repérer le verbe conjugué et vérifier s'il est attributif : peut-on le remplacer par « être » ?"
@@ -98,4 +110,4 @@ meta:
       - "Les deux rattachements (attribut-du-sujet-caracteristiques, chaines-d-accord-attribut-du-sujet) sont couverts : verbes attributifs, emploi occasionnel, caractéristiques, accord."
       - "Mineur : programme.attendus mentionne l'attribut pronom ; comprendre et exemples ne l'illustrent pas (adjectif et nom seulement)."
       - "Exemples accordés vérifiés (devenue, tombées, contents, fatigués) ; orthographe rectifiée (paraitre) signalée dans le vocabulaire."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

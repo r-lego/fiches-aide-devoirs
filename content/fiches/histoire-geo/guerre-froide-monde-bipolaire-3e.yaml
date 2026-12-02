@@ -39,6 +39,23 @@ methode:
     - "Pour un document de propagande, identifier le camp qui l'a produit et ce qu'il veut faire croire de l'autre."
     - "Expliquer une crise en trois points : cause, acteurs, issue."
   redaction: "Modèle : « Ce document est une affiche américaine / soviétique de … Elle présente … Son but est de … »"
+  figure:
+    type: frise
+    debut: 1945
+    fin: 2000
+    pas: 10
+    reperes:
+      - { date: "1947", titre: "Début de la guerre froide" }
+      - { date: "1949", titre: "OTAN" }
+      - { date: "1955", titre: "Pacte de Varsovie" }
+      - { date: "1961-08-13", titre: "Construction du mur de Berlin" }
+      - { date: "1962-10", titre: "Crise de Cuba" }
+      - { date: "1989-11-09", titre: "Chute du mur de Berlin" }
+      - { date: "1991-12", titre: "Disparition de l'URSS" }
+    regimes:
+      - { de: "1947", a: "1991-12", libelle: "Guerre froide" }
+    alt: "Frise chronologique de 1945 à 2000, avec une bande pour la guerre froide de 1947 à décembre 1991. 1947 : début de la guerre froide ; 1949 : création de l'OTAN ; 1955 : pacte de Varsovie ; 13 août 1961 : construction du mur de Berlin ; octobre 1962 : crise de Cuba ; 9 novembre 1989 : chute du mur de Berlin ; décembre 1991 : disparition de l'URSS."
+    legende: "La guerre froide, 1947-1991."
 exemples:
   - enonce: "Question de cours : pourquoi parle-t-on de « guerre froide » ?"
     solution: "Parce que les États-Unis et l'URSS s'affrontent par la menace, la propagande et des crises, sans se faire directement la guerre, notamment à cause de l'arme nucléaire."

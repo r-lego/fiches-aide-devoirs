@@ -37,6 +37,20 @@ methode:
     - "Distinguer les causes religieuses et politiques d'un conflit (qui veut quoi : fidèles, rois, grandes familles)."
     - "Conclure sur la relation entre le roi et la religion : tolérance, interdiction, compromis."
   redaction: "Modèle : « L'imprimerie permet … donc les idées de Luther … Le roi de France … » Toujours dater les événements."
+  figure:
+    type: frise
+    debut: 1440
+    fin: 1610
+    pas: 20
+    reperes:
+      - { date: "1450", titre: "Imprimerie (vers 1450)" }
+      - { date: "1517", titre: "Luther à Wittenberg" }
+      - { date: "1536", titre: "Calvin à Genève" }
+      - { date: "1572", titre: "Saint-Barthélemy" }
+      - { date: "1598", titre: "Édit de Nantes" }
+    regimes: [{ de: "1562", a: "1598", libelle: "Guerres de religion" }]
+    alt: "Frise chronologique de 1440 à 1610. Vers 1450 : imprimerie de Gutenberg ; 1517 : Martin Luther publie ses critiques à Wittenberg, début de la Réforme ; 1536 : Calvin diffuse ses idées depuis Genève ; guerres de religion en France de 1562 à 1598 ; août 1572 : massacre de la Saint-Barthélemy ; 1598 : édit de Nantes."
+    legende: "De l'imprimerie à l'édit de Nantes. Bande : guerres de religion (1562-1598)."
 exemples:
   - enonce: "En quoi l'imprimerie change-t-elle l'Europe ?"
     solution: "Elle permet de fabriquer beaucoup de livres à moindre coût, ce qui diffuse rapidement les idées (humanistes, scientifiques, religieuses). Les écrits de Luther, par exemple, sont imprimés et lus dans toute l'Europe."

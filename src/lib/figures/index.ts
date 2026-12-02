@@ -10,6 +10,12 @@ import { renderPave } from './pave';
 import { renderRepere } from './repere';
 import { renderFrise } from './frise';
 import { renderSchemaPhrase } from './schema-phrase';
+import { renderGeometrie } from './geometrie';
+import { renderSolide } from './solide';
+import { renderFractionParts } from './fraction-parts';
+import { renderDiagramme } from './diagramme';
+import { renderRepereGeneral } from './repere-general';
+import { renderTableau } from './tableau';
 
 export type { FigureSpec } from './types';
 export { validateFigure } from './validate';
@@ -32,5 +38,17 @@ export function renderFigure(spec: FigureSpec): string {
       return renderFrise(spec);
     case 'schema-phrase':
       return renderSchemaPhrase(spec);
+    case 'geometrie':
+      return renderGeometrie(spec);
+    case 'solide':
+      return renderSolide(spec);
+    case 'fraction-parts':
+      return renderFractionParts(spec);
+    case 'diagramme':
+      return renderDiagramme(spec);
+    case 'repere':
+      return renderRepereGeneral(spec);
+    case 'tableau':
+      return renderTableau(spec);
   }
 }

@@ -38,6 +38,18 @@ methode:
     - "Pour un document, donner sa nature (photographie, affiche, lettre, témoignage), son auteur, sa date et son point de vue : un témoignage est un point de vue, pas toute la vérité."
     - "Dans un développement construit, annoncer l'idée (la guerre mobilise tout le monde), donner deux ou trois exemples précis datés, conclure sur les conséquences."
   redaction: "Modèle d'introduction : « La Première Guerre mondiale (1914-1918) mobilise les soldats comme les civils. Nous verrons d'abord ce que vivent les combattants, puis la place des civils, enfin les conséquences de cette guerre. »"
+  figure:
+    type: frise
+    debut: 1913
+    fin: 1920
+    reperes:
+      - { date: "1914", titre: "Début de la guerre (été)" }
+      - { date: "1915", titre: "Génocide des Arméniens (printemps)" }
+      - { date: "1916", titre: "Verdun" }
+      - { date: "1917", titre: "Révolution bolchevique en Russie" }
+      - { date: "1918-11-11", titre: "Armistice" }
+    alt: "Frise chronologique de 1913 à 1919. Été 1914 : début de la guerre ; printemps 1915 : génocide des Arméniens ; 1916 : Verdun ; 1917 : révolution bolchevique en Russie ; 11 novembre 1918 : armistice."
+    legende: "La Première Guerre mondiale, 1914-1918."
 exemples:
   - enonce: "Question de cours : pourquoi dit-on que la Grande Guerre est une « guerre totale » ?"
     solution: "Parce qu'elle mobilise toute la société : les hommes au front, mais aussi les civils à l'arrière (usines, travail des femmes, propagande, rationnement), et que les civils en sont aussi victimes."

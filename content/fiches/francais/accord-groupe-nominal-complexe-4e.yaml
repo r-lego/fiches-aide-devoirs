@@ -24,6 +24,21 @@ comprendre: |
   parle »), il est invariable.
   **Relative** : le verbe de la relative s'accorde avec l'antécédent de « qui » : « Les enfants qui jouent dans le parc sont heureux. »
   Pour contrôler, on remonte la chaîne : quel est le nom noyau, et quels mots dépendent de lui ?
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "un garçon et une fille attentifs"
+    mots:
+      - { texte: "un" }
+      - { texte: "garçon" }
+      - { texte: "et" }
+      - { texte: "une" }
+      - { texte: "fille" }
+      - { texte: "attentif", terminaison: "s", note: "masculin|pluriel" }
+    fleches:
+      - { de: 1, vers: 5, etiquette: "genres différents" }
+    alt: "Dans « un garçon et une fille attentifs », « garçon » est masculin et « fille » est féminin. L'adjectif « attentifs » se rapporte aux deux noms : une flèche va de « garçon » à « attentifs », dont la terminaison « s » est mise en évidence ; l'adjectif est au masculin pluriel."
+    legende: "Deux noms de genres différents : l'adjectif est au masculin pluriel."
 methode:
   etapes:
     - "Repérer le nom (ou les noms) noyau du groupe nominal."
@@ -70,4 +85,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-02

@@ -38,6 +38,19 @@ methode:
     - "Pour une loi : dire l'année, ce qu'elle change, la raison de ce changement et le débat qu'elle suscite."
     - "Dans un développement, relier une évolution de la société à une réponse politique."
   redaction: "Modèle : « La loi de … (année) répond à … Elle permet … Elle a été débattue parce que … »"
+  figure:
+    type: frise
+    debut: 1960
+    fin: 1980
+    pas: 5
+    reperes:
+      - { date: "1965", titre: "Femme mariée : travail sans autorisation du mari" }
+      - { date: "1967", titre: "Loi Neuwirth : contraception" }
+      - { date: "1968-05", titre: "Mai 1968" }
+      - { date: "1974", titre: "Immigration de travail suspendue" }
+      - { date: "1975", titre: "Loi Veil : IVG", details: ["Divorce par consentement mutuel"] }
+    alt: "Frise chronologique de 1960 à 1980. 1965 : la femme mariée peut travailler sans l'autorisation de son mari ; 1967 : loi Neuwirth autorisant la contraception ; mai 1968 ; 1974 : suspension de l'immigration de travail ; 1975 : loi Veil sur l'interruption volontaire de grossesse et loi sur le divorce par consentement mutuel."
+    legende: "Changements de la société française, 1965-1975."
 exemples:
   - enonce: "Question de cours : citer deux lois qui changent la vie des femmes entre 1965 et 1975."
     solution: "La loi de 1965 (la femme mariée peut travailler et gérer ses biens sans l'accord de son mari), la loi Neuwirth de 1967 (contraception), la loi Veil de 1975 (IVG)."

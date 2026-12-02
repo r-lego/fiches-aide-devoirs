@@ -38,6 +38,18 @@ methode:
     - "Analyser un témoignage : qui parle, quand, ce qu'il a vu, ce qu'il ne peut pas savoir."
     - "Employer les mots justes : persécution, déportation, génocide, centre de mise à mort."
   redaction: "Modèle : « Ce document est le témoignage de … écrit en … Il montre que … Il faut le replacer dans le contexte de … »"
+  figure:
+    type: frise
+    debut: 1938
+    fin: 1947
+    reperes:
+      - { date: "1939-09-01", titre: "Invasion de la Pologne", details: ["Début de la guerre"] }
+      - { date: "1941", titre: "La guerre devient mondiale", details: ["Attaque de l'URSS (22 juin)", "Pearl Harbor (7 décembre)"] }
+      - { date: "1942-01-20", titre: "Conférence de Wannsee" }
+      - { date: "1945-05-08", titre: "Capitulation de l'Allemagne" }
+      - { date: "1945-08", titre: "Fin de la guerre en Asie", details: ["Hiroshima (6 août)", "Nagasaki (9 août)"] }
+    alt: "Frise chronologique de 1938 à 1947. 1er septembre 1939 : invasion de la Pologne, début de la guerre ; 1941 : la guerre devient mondiale, attaque de l'URSS (22 juin) et Pearl Harbor (7 décembre) ; 20 janvier 1942 : conférence de Wannsee ; 8 mai 1945 : capitulation de l'Allemagne ; août 1945 : fin de la guerre en Asie après Hiroshima (6 août) et Nagasaki (9 août)."
+    legende: "La Deuxième Guerre mondiale, 1939-1945."
 exemples:
   - enonce: "Question de cours : qu'est-ce que la Shoah ?"
     solution: "Le génocide des Juifs d'Europe par l'Allemagne nazie et ses collaborateurs, de 1941 à 1945 : environ six millions de personnes assassinées."

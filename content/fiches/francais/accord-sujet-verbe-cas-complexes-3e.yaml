@@ -26,6 +26,20 @@ comprendre: |
   **Collectif** (un groupe, la foule) : le verbe s'accorde avec le nom au singulier (« La foule **attend** »). Avec une **quantité** suivie d'un complément pluriel
   (« la plupart des élèves », « beaucoup de gens », « une dizaine de personnes »), le verbe se met en général au pluriel (« La plupart des élèves **ont** fini »).
   **Distributif** (chacun, chaque, aucun) : singulier (« Chacun de nous **a** son avis »).
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Ce sont eux qui parlent."
+    mots:
+      - { texte: "Ce" }
+      - { texte: "sont" }
+      - { texte: "eux", note: "antécédent" }
+      - { texte: "qui" }
+      - { texte: "parl", terminaison: "ent." }
+    fleches:
+      - { de: 2, vers: 4, etiquette: "3e personne du pluriel" }
+    alt: "Dans « Ce sont eux qui parlent. », « qui » a pour antécédent « eux », à la 3e personne du pluriel. Une flèche va de « eux » au verbe « parlent », dont la terminaison « ent » est mise en évidence."
+    legende: "Le verbe de la relative s'accorde avec l'antécédent de « qui » : « eux »."
 methode:
   etapes:
     - "Repérer le verbe conjugué, puis poser « qui est-ce qui… ? » pour trouver le sujet."
@@ -91,4 +105,4 @@ meta:
     verdict: ok
     remarques:
       - "Accords et exemples vérifiés ; aucune correction nécessaire."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

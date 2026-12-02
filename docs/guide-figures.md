@@ -45,18 +45,23 @@ Validations : trois sommets distincts, trois longueurs > 0, inégalité triangul
 Quand : Pythagore, Thalès, périmètre/aire, construction. Pas pour : quadrilatères, cercles (non disponibles).
 
 ### `droite-graduee`
-Demi-droite graduée d'origine 0.
+Droite graduée (demi-droite d'origine 0 par défaut ; relatifs avec `debut` négatif).
 
 ```yaml
 figure:
   type: droite-graduee
+  debut: -3                # facultatif (défaut 0) : première graduation entière, négative pour les relatifs
   fin: 2                   # dernière graduation entière affichée
   subdivisions: 4          # parts égales par unité
-  points: [{ nom: A, num: 3, den: 4 }, { nom: B, num: 7, den: 4 }]   # den : 1 par défaut ; liste vide permise
-  alt: "Demi-droite graduée de 0 à 2, unité partagée en quatre ; A d'abscisse 3/4, B d'abscisse 7/4."
+  libellesTous: 5          # facultatif : un libellé toutes les k graduations (défaut : une par unité)
+  points:                  # fraction (num, den) OU décimal (valeur) ; liste vide permise
+    - { nom: A, num: 3, den: 4 }
+    - { nom: B, valeur: -1.5 }
+    - { nom: C, valeur: 2, etiquette: "?" }   # etiquette : texte affiché à la place de la valeur
+  alt: "Droite graduée de −3 à 2, unité partagée en quatre ; A d'abscisse 3/4, B d'abscisse −1,5."
 ```
-Validations : `fin` et `subdivisions` entiers ≥ 1 (au plus 24 graduations), points dans [0 ; fin] et **sur une graduation**, noms distincts.
-Quand : fractions, décimaux, repérage. Pas pour : nombres relatifs (origine 0 seulement), droite non graduée.
+Validations : `fin` > `debut` (entiers), `subdivisions` ≥ 1 (au plus 40 graduations), chaque point donne une fraction **ou** une valeur, est dans [debut ; fin] et **sur une graduation**, noms distincts. Les anciennes figures (sans `debut`, avec `num`/`den`) restent valides.
+Quand : fractions, décimaux (« 2,3 entre 2 et 3 »), repérage, nombres relatifs, comparaison et rangement. Pas pour : droite non graduée.
 
 ### `solide-pave`
 Pavé droit (ou cube) en perspective cavalière, arêtes cachées en pointillés.
@@ -109,6 +114,7 @@ figure:
     - { de: "1804", a: "1815", libelle: "Empire" }
   alt: "Frise de 1785 à 1820 : …"      # liste TOUS les repères et bandes, dans l'ordre
 ```
+Années **avant J.-C.** : écrire l'année négative, entre guillemets pour les dates (`"-753"`, `debut: -800`) ; affichage « 753 av. J.-C. », sans année 0 (1 av. J.-C. précède 1). Les années inférieures à 1000 s'écrivent avec ou sans zéros initiaux (`"303"` ou `"0303"`). La version étroite a une hauteur bornée (≈ 1 000) : sur de longues durées, seules les graduations principales sont numérotées.
 Validations : `debut` < `fin`, dates valides, triées, dans les bornes ; périodes et régimes cohérents. Les dates doivent être celles du texte de la fiche. Quand : un chapitre d'histoire (5 à 8 repères). Pas pour : une seule date, une comparaison de durées trop fines, des événements que la fiche ne cite pas.
 
 ### `schema-phrase` (variante `constituants`)
@@ -155,10 +161,143 @@ figure:
 ```
 Validations : les mots recomposent la phrase, indices de flèches valides, flèche vers un mot avec terminaison, notes sans chevauchement, flèches sur une même ligne en version étroite (régler `retours`). Quand : accords (participe passé, sujet-verbe, groupe nominal). Pas pour : conjugaison, analyse de fonctions (utiliser `constituants`).
 
+## 3 bis. Types pour les maths
+
+Tous suivent la charte du §2 : les données de la figure sont celles d'un exemple de la fiche, `?` pour une réponse à chercher, `alt` complet. Une démonstration de chaque type est dans `src/pages/dev/figures/_demos.ts` (galerie `/dev/figures/#exemples-de-types`, ou `pnpm content:figures --demo --png`).
+
+### `geometrie`
+Figure plane générale. Les points sont donnés par des **coordonnées abstraites** (repère caché orthonormé, y vers le haut) ; le dessin est à l'échelle, donc les longueurs et angles de la figure sont ceux des coordonnées. Les noms des points sont placés automatiquement à l'extérieur de la figure.
+
+```yaml
+figure:
+  type: geometrie
+  points: { A: [0, 0], B: [4, 0], C: [4, 3] }
+  polygones: [{ sommets: [A, B, C], remplir: true }]
+  anglesDroits: [{ en: B, entre: [A, C] }]
+  longueurs:
+    - { de: A, a: B, texte: "4 cm" }
+    - { de: B, a: C, texte: "3 cm" }
+    - { de: A, a: C, texte: "?" }
+  alt: "Triangle ABC rectangle en B, AB = 4 cm, BC = 3 cm ; AC est inconnue."
+```
+Éléments (tous facultatifs, `style: plein | pointille | accent`) :
+`segments: [{ de, a }]` · `droites: [{ par: [A, B], nom: "(d)", contient: [C] }]` (prolongées jusqu'au cadre) · `demiDroites: [{ origine, par }]` · `polygones: [{ sommets, remplir }]` · `cercles: [{ centre, rayon | par, contient: [..], nom: "(C)" }]` · `arcs: [{ centre, de, a, sens }]`.
+Codages : `anglesDroits: [{ en, entre: [A, C] }]` · `segmentsEgaux: [{ marque: 1, segments: [[A, B], [C, D]] }]` (1, 2 ou 3 traits) · `anglesEgaux: [{ marque: 1, angles: [{ en, entre }, …] }]` · `angles: [{ en, entre, mesure: 40 | "?", nom: "α" }]` (arc + mesure affichée) · `parallelismes: [{ marque: 1, segments: [[A, B], [D, C]] }]` (chevrons) · `longueurs: [{ de, a, texte, cote: gauche | droite }]` (« 4 cm », « ? », « x »).
+Options : `nomsCaches: [P, Q]` (points sans nom, ex. pour définir un axe) · `afficherGrille: true` (quadrillage de pas 1 = une unité de coordonnées ; le cadre est arrondi aux entiers).
+Validations : références existantes, points confondus refusés ; angle droit codé réellement droit (±0,5°) ; segments codés égaux réellement égaux (±1 %) ; angles codés égaux (±1°) ; mesure affichée = angle calculé (±1°) ; flèches de parallélisme : segments réellement parallèles (±0,5°) ; longueurs numériques affichées proportionnelles aux longueurs dessinées (±2 %, les « ? » et les inconnues « x » sont ignorées ; une même unité est supposée) ; point annoncé sur un cercle (`contient`, ±1 %) ou sur une droite réellement dessus.
+Quand : triangles, quadrilatères usuels, cercles, médiatrice et bissectrice (construction), Pythagore, Thalès, trigonométrie, angles (somme, alternes-internes), symétries axiale et centrale, translation et rotation sur quadrillage, parallélisme et perpendicularité. Pas pour : courbes de fonctions (`repere`), solides (`solide`), figures qui exigent des constructions dont les coordonnées ne sont pas exactes (les calculer).
+`geometrie-triangle` reste disponible pour un triangle défini par ses seules longueurs.
+
+### `solide`
+Solide en perspective cavalière (angle 45°, coefficient 0,5 par défaut) : cube, pavé, prisme droit à base triangulaire, cylindre, cône, pyramide, boule. Les arêtes cachées sont calculées (visibilité des faces), donc toujours justes.
+
+```yaml
+figure:
+  type: solide
+  forme: cylindre          # cube | pave | prisme | cylindre | cone | pyramide | boule
+  rayon: 3
+  hauteur: 5
+  unite: cm                # facultatif (défaut cm)
+  alt: "Cylindre de rayon 3 cm et de hauteur 5 cm."
+```
+Paramètres par forme : `cube` : `cote` · `pave` : `longueur`, `largeur`, `hauteur` · `prisme` : `base`, `hauteurBase` (hauteur du triangle de base), `profondeur`, `decalage` facultatif (position du sommet, défaut isocèle ; 0 = triangle rectangle) · `cylindre`, `cone` : `rayon`, `hauteur` · `pyramide` : `hauteur` et `cote` (base carrée) ou `longueur` + `largeur` · `boule` : `rayon`.
+Options : `cotes: false` (aucune dimension) · `masquer: [hauteur]` (dimension affichée « ? ») · `angle`, `coefficient` · `patron: true` (cube et pavé : patron en croix, faces nommées avec leurs dimensions, au lieu de la perspective).
+Validations : dimensions > 0, paramètres obligatoires présents, paramètres d'une autre forme refusés, `patron` réservé au cube et au pavé, angle dans ]0 ; 90[, coefficient dans ]0 ; 1].
+Quand : vocabulaire des solides, volumes et aires (pavé, prisme, cylindre, pyramide, cône, boule), agrandissement-réduction, patrons. `solide-pave` reste disponible. Cylindre, cône et boule sont dessinés avec une base elliptique de rapport fixe (0,32).
+
+### `fraction-parts`
+Disque, rectangle ou barre partagés en parts égales, avec parts coloriées (couleur **et** hachures).
+
+```yaml
+figure:
+  type: fraction-parts
+  forme: disque            # disque | rectangle | barre
+  parts: 3                 # parts égales par unité
+  coloriees: 4             # parts coloriées au total (peut dépasser `parts` s'il y a plusieurs unités)
+  unites: 2                # facultatif (défaut 1) : nombre d'unités dessinées, de 1 à 6
+  afficherFraction: true   # facultatif (défaut oui) : « 4/3 » sous la figure
+  alt: "Deux disques partagés en 3 parts égales ; 4 parts sont coloriées : 4/3."
+```
+Validations : `parts` entier de 1 à 24, `unites` de 1 à 6, `coloriees` ≥ 0 et ≤ `parts` × `unites`.
+Quand : sens de la fraction (6e), fractions supérieures à 1, fractions égales, comparaison, fraction d'une quantité (barre). Mettre `afficherFraction: false` si la fraction est à trouver.
+
+### `diagramme`
+Trois variantes (`variante`).
+
+```yaml
+figure:                    # barres
+  type: diagramme
+  variante: barres
+  categories: [{ nom: Football, valeur: 12 }, { nom: Basket, valeur: 8 }]
+  axeVertical: { titre: "Nombre d'élèves", pas: 2, max: 12 }   # tout facultatif ; pas et max automatiques
+  axeHorizontal: { titre: "Sport pratiqué" }
+  afficherValeurs: true    # facultatif (défaut oui)
+  alt: "…"
+```
+```yaml
+figure:                    # circulaire : chaque secteur donne UNE mesure, la même pour tous
+  type: diagramme
+  variante: circulaire
+  secteurs: [{ nom: Maths, pourcentage: 40 }, { nom: Français, pourcentage: 60 }]   # ou angle: 150, ou valeur: 12
+  afficher: pourcentage    # facultatif : pourcentage | angle | valeur | aucun (diagramme à compléter)
+  unite: élèves            # facultatif, ajoutée aux valeurs
+  alt: "…"
+```
+```yaml
+figure:                    # histogramme : classes [de ; a[ contiguës et de même amplitude
+  type: diagramme
+  variante: histogramme
+  classes: [{ de: 150, a: 160, valeur: 4 }, { de: 160, a: 170, valeur: 9 }]
+  axeVertical: { titre: "Effectif" }
+  axeHorizontal: { titre: "Taille (cm)" }
+  alt: "…"
+```
+Le diagramme circulaire a une légende avec **motifs** (hachures différentes par secteur : lisible en noir et blanc), 2 à 8 secteurs.
+Validations : valeurs ≥ 0 ; `axeVertical.max` ≥ plus grande valeur, `pas` > 0, au plus 20 graduations ; circulaire : même sorte de mesure partout, somme des pourcentages = 100 (±0,01), des angles = 360° (±0,1°), `afficher: valeur` seulement avec des `valeur` ; histogramme : classes contiguës, même amplitude, début < fin.
+Quand : statistiques (lecture, construction, effectifs, fréquences), proportions (pourcentages, angles). Pas pour : courbes (`repere` avec `lignes`).
+
+### `repere`
+Repère général (généralise `repere-fonction`, qui reste disponible) : droites `y = ax + b`, points nommés, ligne brisée, segments de lecture.
+
+```yaml
+figure:
+  type: repere
+  fenetre: { x: [0, 60], y: [0, 12] }
+  orthonorme: false        # facultatif (défaut oui) : non = échelles indépendantes (grandeurs)
+  axes: { x: { nom: "temps (min)", graduation: 10 }, y: { nom: "distance (km)", graduation: 2 } }   # facultatif
+  grille: true             # facultatif (défaut oui)
+  droites: [{ a: 2, b: 1, nom: d, forme: droite }]        # « (d) : y = 2x + 1 » ; forme: fonction → « d(x) = … »
+  points: [{ nom: A, x: 1, y: 3, sur: d, coordonnees: true }]   # sur : droite ou ligne nommée (vérifié)
+  lignes: [{ nom: trajet, points: [[0, 0], [20, 6], [30, 6], [60, 12]], marqueurs: true }]
+  lectures: [{ x: 20, y: 6, sur: trajet, depuis: x, etiquettes: { y: "?" } }]   # pointillés + flèches
+  alt: "…"
+```
+Les axes se croisent en (0 ; 0) si l'origine est dans la fenêtre, sinon au bord (origine non nulle : fenêtre `x: [10, 50]`). Graduations automatiques ou `axes.x.graduation`. `lectures.depuis: x` lit une image (on part de l'axe des abscisses), `depuis: y` lit un antécédent ; `etiquettes` remplace la valeur lue (« ? »).
+Validations : fenêtre valide, droites visibles dans la fenêtre, points et lignes dans la fenêtre, `sur` (point ou lecture) vérifié (sur la droite, ou sur la ligne brisée, interpolation entre points), noms de droites et lignes distincts, au plus 4 droites, 3 lignes, 20 points, 4 lectures, 24 graduations par axe.
+Quand : fonctions linéaires et affines, proportionnalité (droite passant par l'origine), lecture d'image et d'antécédent, graphiques de grandeurs (distance-temps, prix-quantité), repérage et nuages de points. Pas pour : courbes non affines tracées avec peu de points (utiliser `lignes` avec des points exacts).
+
+### `tableau`
+Tableau de valeurs ou de proportionnalité, avec flèches de coefficient.
+
+```yaml
+figure:
+  type: tableau
+  proportionnel: true      # facultatif : vérifie que les colonnes complètes sont proportionnelles
+  lignes:
+    - { entete: "Farine (g)", valeurs: [200, 400, 600, "?"] }
+    - { entete: "Œufs", valeurs: [1, 2, 3, 5] }
+  flechesColonnes: [{ de: 0, vers: 1, coefficient: 2 }]   # au-dessus : « × 2 » ; operation: diviser → « ÷ 2 »
+  flechesLignes: [{ de: 0, vers: 1, coefficient: 0.005 }]  # à droite : coefficient de proportionnalité
+  alt: "…"
+```
+Une case est un nombre, un texte numérique (`"1,5"`) ou un texte libre (`"?"`, affiché en accent et gras). Validations : 1 à 4 lignes, 2 à 8 colonnes, lignes de même longueur ; si `proportionnel`, chaque ligne est proportionnelle à la première sur les colonnes complètes (0 ↔ 0) ; chaque flèche (même sans `proportionnel`) indique le bon coefficient sur toutes les cases connues.
+Quand : proportionnalité (coefficient, passage à l'unité, quatrième proportionnelle, pourcentages), tableaux de valeurs d'une fonction, conversions. Pas pour : tableaux de données statistiques riches (utiliser `diagramme`).
+
 ## 4. Vérifier
 
 ```bash
 pnpm content:check --fiche <id>                      # cohérence (erreur) ; avertissement au-delà de 4 figures
 pnpm content:figures --fiche <id> --png --out <dossier-hors-depot>   # SVG autonomes + PNG (macOS)
+pnpm content:figures --demo [préfixe] --png --out <dossier-hors-depot>   # démonstrations de types (_demos.ts)
 ```
 Regarder chaque PNG : libellés qui se chevauchent ou sortent du cadre, texte illisible, figure fausse ou trompeuse. Les fichiers sont nommés `<matiere>__<slug>__<emplacement>.png` (`__large` / `__etroite` pour les frises et schémas de phrase). Les PNG sont rendus avec une police de remplacement, donc légèrement plus étroits que sur le site : un léger écart est normal, un chevauchement ne l'est pas.

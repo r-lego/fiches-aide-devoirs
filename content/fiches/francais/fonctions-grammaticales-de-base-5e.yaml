@@ -30,6 +30,27 @@ comprendre: |
   devenu **cuisinier**. »
   Les **compléments circonstanciels** (lieu, temps, manière, cause) sont facultatifs et déplaçables : on les supprime, on les déplace, on pose
   « où ? », « quand ? », « comment ? », « pourquoi ? ». Les compléments d'objet et l'attribut, eux, ne se déplacent pas librement.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Tom lit un roman."
+    groupes:
+      - { texte: "Tom", etiquette: "sujet" }
+      - { texte: "lit", etiquette: "verbe", accent: true }
+      - { texte: "un roman.", etiquette: "COD" }
+    englobants: [{ de: 1, a: 2, etiquette: "groupe verbal" }]
+    alt: "Analyse de la phrase « Tom lit un roman. » : « Tom » est le sujet ; « lit » est le verbe ; « un roman » est le COD ; « lit un roman » forme le groupe verbal."
+    legende: "Le COD suit directement le verbe, sans préposition."
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Mon frère est devenu cuisinier."
+    groupes:
+      - { texte: "Mon frère", etiquette: "sujet" }
+      - { texte: "est devenu", etiquette: "verbe attributif", accent: true }
+      - { texte: "cuisinier.", etiquette: "attribut du sujet" }
+    englobants: [{ de: 1, a: 2, etiquette: "groupe verbal" }]
+    alt: "Analyse de la phrase « Mon frère est devenu cuisinier. » : « Mon frère » est le sujet ; « est devenu » est le verbe attributif ; « cuisinier » est l'attribut du sujet ; « est devenu cuisinier » forme le groupe verbal."
+    legende: "L'attribut du sujet dit ce qu'est le sujet."
 methode:
   etapes:
     - "Repérer le verbe conjugué, puis le sujet avec « c'est… qui »."
@@ -100,4 +121,4 @@ meta:
       - "Correction mineure (questions) : « quels sont leur sens ? » remplacé par « Quel est le sens de chacun ? »."
       - "Correction (comprendre) : COI « relié par une préposition (« à », « de ») » présenté comme liste fermée ; reformulé en « le plus souvent « à » ou « de » » (cohérent avec vocabulaire)."
       - "Les quatre fonctions de l'item et les quatre sortes de compléments circonstanciels sont couvertes dans le cœur ; exemples vérifiés."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

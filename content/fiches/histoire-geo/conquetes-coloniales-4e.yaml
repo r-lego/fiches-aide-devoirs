@@ -37,6 +37,18 @@ methode:
     - "Analyser un document (affiche, discours, photographie) : qui l'a produit, pour qui, avec quel point de vue ?"
     - "Comparer la situation des colons et celle des colonisés (droits, travail, éducation)."
     - "Rédiger : je situe la conquête, j'explique ses raisons, je décris la société coloniale."
+figures:
+  - type: frise
+    debut: 1820
+    fin: 1890
+    pas: 10
+    reperes:
+      - { date: "1830", titre: "Prise d'Alger" }
+      - { date: "1848", titre: "Abolition définitive de l'esclavage" }
+      - { date: "1881", titre: "Code de l'indigénat" }
+      - { date: "1884", titre: "Conférence de Berlin (1884-1885)" }
+    alt: "Frise chronologique de 1820 à 1890. 1830 : prise d'Alger, début de la conquête de l'Algérie ; 1848 : abolition définitive de l'esclavage en France ; 1881 : code de l'indigénat en Algérie ; 1884-1885 : conférence de Berlin, partage de l'Afrique entre Européens."
+    legende: "Conquêtes coloniales et esclavage, 1820-1890."
 exemples:
   - enonce: "Quand et comment commence la conquête de l'Algérie par la France ?"
     solution: "En 1830, avec le débarquement français et la prise d'Alger. La conquête se poursuit ensuite pendant des décennies, avec de nombreux combats et des résistances."

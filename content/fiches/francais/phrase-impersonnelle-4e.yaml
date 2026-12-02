@@ -23,6 +23,16 @@ comprendre: |
   Pour distinguer, on essaie de remplacer « il » par un nom : « Il produit une farine de qualité » (la minoterie la produit) est
   personnelle ; « Il se produit un événement incroyable » est impersonnelle. Cette forme sert à présenter un fait sans insister sur
   celui qui agit.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Il manque deux boutons."
+    groupes:
+      - { texte: "Il", etiquette: "sujet impersonnel" }
+      - { texte: "manque", etiquette: "verbe", accent: true }
+      - { texte: "deux boutons.", etiquette: "complément du verbe impersonnel" }
+    alt: "Analyse de la phrase « Il manque deux boutons. » : « il » est le sujet impersonnel ; « manque » est le verbe, au singulier ; « deux boutons » est le complément du verbe impersonnel, qui ne commande pas l'accord du verbe."
+    legende: "« Deux boutons » est pluriel, mais le verbe s'accorde avec « il »."
 methode:
   etapes:
     - "Repérer le « il » sujet."
@@ -67,4 +77,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples, accords et analyses vérifiés ; aucune anomalie."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

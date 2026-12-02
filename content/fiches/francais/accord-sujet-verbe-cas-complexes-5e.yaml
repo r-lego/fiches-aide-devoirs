@@ -27,6 +27,19 @@ comprendre: |
   **Second cas : le sujet comporte plusieurs noms.** Des noms reliés par « et » ou juxtaposés par une virgule forment un sujet au **pluriel** : « Léa et Tom chantent. »
   On peut les remplacer par « ils » ou « elles ». Si les noms sont reliés par « et », le verbe est à la troisième personne du pluriel.
   Une phrase peut combiner les deux difficultés : « Le vent, la pluie et le froid de cette nuit ont retardé la marche ».
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Léa et Tom chantent."
+    mots:
+      - { texte: "Léa", note: "sujet" }
+      - { texte: "et" }
+      - { texte: "Tom", note: "sujet" }
+      - { texte: "chant", terminaison: "ent." }
+    fleches:
+      - { de: 0, vers: 3, etiquette: "3e personne du pluriel" }
+    alt: "Dans « Léa et Tom chantent. », le sujet réunit deux noms reliés par « et » : « Léa » et « Tom ». Une flèche va du sujet au verbe « chantent », dont la terminaison « ent » est mise en évidence : 3e personne du pluriel, comme dans « ils chantent »."
+    legende: "Deux noms reliés par « et » forment un sujet pluriel (« ils chantent »)."
 methode:
   etapes:
     - "Repérer le verbe conjugué et l'infinitif correspondant."
@@ -94,4 +107,4 @@ meta:
       - "Correction : ponctuation finale manquante dans comprendre, « …ont retardé la marche » complété par un point (« …la marche ».)."
       - "Les deux sous-items (sujet séparé du verbe ; sujet à plusieurs noms) sont couverts ; accords des exemples et questions vérifiés ; sujets collectifs, « ou/ni », personnes différentes écartés (4e)."
       - "La manipulation « c'est… qui » est donnée avec le noyau seul (« ce sont les enfants qui jouent ») ; pour être rigoureux elle encadre tout le groupe sujet (« les enfants de ma voisine ») : nuance mineure."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

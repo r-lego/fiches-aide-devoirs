@@ -37,6 +37,20 @@ methode:
     - "Distinguer élection du président (suffrage universel direct) et élection des députés (scrutin majoritaire)."
     - "Rester factuel : décrire les institutions, sans donner d'opinion partisane."
   redaction: "Modèle : « En …, … Cela renforce … / Cela montre que … »"
+  figure:
+    type: frise
+    debut: 1955
+    fin: 2005
+    pas: 10
+    reperes:
+      - { date: "1958-09-28", titre: "Constitution de la Ve République" }
+      - { date: "1962-10-28", titre: "Président élu au suffrage universel direct" }
+      - { date: "1969", titre: "De Gaulle quitte le pouvoir" }
+      - { date: "1981-05-10", titre: "Alternance" }
+      - { date: "1986", titre: "Cohabitation", details: ["1986-1988"] }
+      - { date: "2000", titre: "Référendum sur le quinquennat" }
+    alt: "Frise chronologique de 1955 à 2005. 28 septembre 1958 : constitution de la Ve République ; 28 octobre 1962 : référendum sur l'élection du président au suffrage universel direct ; 1969 : de Gaulle quitte le pouvoir ; 10 mai 1981 : alternance, avec l'élection de François Mitterrand ; 1986 : début de la première cohabitation (1986-1988) ; 2000 : référendum sur le quinquennat."
+    legende: "La Ve République, de 1958 à 2000."
 exemples:
   - enonce: "Question de cours : comment le pouvoir exécutif est-il renforcé dans la Constitution de 1958 ?"
     solution: "Le président de la République dispose de pouvoirs étendus (il nomme le Premier ministre, peut dissoudre l'Assemblée nationale, soumettre certains textes à référendum) et, depuis 1962, il est élu directement par les citoyens."

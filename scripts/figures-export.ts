@@ -3,6 +3,7 @@
  * Écrit chaque figure du contenu en fichier .svg autonome (thème clair, couleurs et police résolues en dur),
  * nommé `<matiere>__<slug>__<emplacement>.svg` (`__large` / `__etroite` pour les figures à deux variantes).
  * Avec `--png` : convertit en PNG via `qlmanage` (macOS) pour la relecture visuelle ; sinon prévient sans échouer.
+ * `--demo [préfixe-d-id]` : exporte les démonstrations de types (src/pages/dev/figures/_demos.ts, accent des maths) au lieu des fiches.
  * Défaut de `--out` : `.figures-export/` à la racine du dépôt.
  */
 import { spawnSync } from 'node:child_process';
@@ -11,6 +12,7 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { collectFigures } from '../src/lib/figures/collect';
 import { renderFigure } from '../src/lib/figures';
+import { DEMOS } from '../src/pages/dev/figures/_demos';
 import { REPO_ROOT, loadContent, wantsFixtures } from './lib/load';
 
 const INK = '#1c2230';
@@ -65,26 +67,28 @@ function slotName(path: string): string {
   return path.replace(/\[(\d+)\]/g, '-$1').replace(/\.figure$/, '').replace(/\./g, '-');
 }
 
-const { values } = parseArgs({
+const { values, positionals } = parseArgs({
   options: {
     fiche: { type: 'string' },
     out: { type: 'string' },
     png: { type: 'boolean', default: false },
     fixtures: { type: 'boolean', default: false },
+    demo: { type: 'boolean', default: false },
   },
-  allowPositionals: false,
+  allowPositionals: true,
 });
 
 const out = values.out ? resolve(values.out) : join(REPO_ROOT, '.figures-export');
 const data = loadContent({ fixtures: wantsFixtures(values.fixtures) });
-const loadErrors = data.issues.filter((i) => i.severity === 'error');
+const loadErrors = values.demo ? [] : data.issues.filter((i) => i.severity === 'error');
 if (loadErrors.length) {
   for (const i of loadErrors) console.error(`${i.file}${i.path ? ' ' + i.path : ''} : ${i.message}`);
   console.error('Contenu invalide : corrigez d’abord (pnpm content:check).');
   process.exit(1);
 }
-const fiches = values.fiche ? data.fiches.filter((f) => f.data.id === values.fiche) : data.fiches;
-if (values.fiche && fiches.length === 0) {
+const demoFilter = positionals[0];
+const fiches = values.demo ? [] : values.fiche ? data.fiches.filter((f) => f.data.id === values.fiche) : data.fiches;
+if (!values.demo && values.fiche && fiches.length === 0) {
   console.error(`Fiche introuvable : ${values.fiche}`);
   process.exit(2);
 }
@@ -102,6 +106,19 @@ for (const f of fiches) {
     svgs.forEach((svg) => {
       const suffix = svgs.length > 1 ? (/class="[^"]*fig-h/.test(svg) ? '__large' : '__etroite') : '';
       const file = join(out, `${base}${suffix}.svg`);
+      writeFileSync(file, standalone(svg, accent));
+      written.push(file);
+    });
+  }
+}
+
+if (values.demo) {
+  const accent = couleurs.get('maths') ?? '#1f5fbf';
+  for (const d of DEMOS.filter((x) => !demoFilter || x.id.startsWith(demoFilter))) {
+    const svgs = renderFigure(d.spec).match(/<svg [\s\S]*?<\/svg>/g) ?? [];
+    svgs.forEach((svg) => {
+      const suffix = svgs.length > 1 ? (/class="[^"]*fig-h/.test(svg) ? '__large' : '__etroite') : '';
+      const file = join(out, `demo__${d.id}${suffix}.svg`);
       writeFileSync(file, standalone(svg, accent));
       written.push(file);
     });

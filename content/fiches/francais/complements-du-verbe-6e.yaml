@@ -31,6 +31,25 @@ comprendre: |
   personne ou chose que le sujet, et il s'accorde avec lui.
   Pour distinguer COD et attribut : « Léa aime **sa sœur** » (sa sœur n'est pas Léa : COD) ; « Léa est **ma sœur** » (ma
   sœur, c'est Léa : attribut).
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Léa aime sa sœur."
+    groupes:
+      - { texte: "Léa", etiquette: "sujet" }
+      - { texte: "aime", etiquette: "verbe", accent: true }
+      - { texte: "sa sœur.", etiquette: "COD" }
+    alt: "Analyse de la phrase « Léa aime sa sœur. » : « Léa » est le sujet ; « aime » est le verbe ; « sa sœur » est le COD, une autre personne que Léa."
+    legende: "« Sa sœur » n'est pas Léa : COD."
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Léa est ma sœur."
+    groupes:
+      - { texte: "Léa", etiquette: "sujet" }
+      - { texte: "est", etiquette: "verbe attributif", accent: true }
+      - { texte: "ma sœur.", etiquette: "attribut du sujet" }
+    alt: "Analyse de la phrase « Léa est ma sœur. » : « Léa » est le sujet ; « est » est le verbe attributif ; « ma sœur » est l'attribut du sujet, car ma sœur, c'est Léa."
+    legende: "« Ma sœur » désigne Léa : attribut du sujet."
 methode:
   etapes:
     - "Repérer le verbe conjugué, puis le sujet (« qui est-ce qui… ? » ou « c'est… qui »)."
@@ -96,4 +115,4 @@ meta:
       - "Terminologie conforme (verbe attributif) ; horsProgramme (COD pronom relatif, impersonnels) non exigé par les items rattachés."
       - "Exemples et analyses vérifiés."
       - "Mineur : enBref cite « à » ou « de » pour le COI, tandis que comprendre dit « le plus souvent » ; acceptable."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

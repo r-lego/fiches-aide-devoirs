@@ -108,3 +108,18 @@ export function svgWrap(o: SvgOpts): string {
 export function dist(a: [number, number], b: [number, number]): number {
   return Math.hypot(a[0] - b[0], a[1] - b[1]);
 }
+
+/** Rectangle [x0, y0, x1, y1] en px (boîtes de libellés, obstacles). */
+export type Rect = [number, number, number, number];
+export const overlap = (a: Rect, b: Rect): boolean => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+
+/** Motif de hachures (diagonale) d'identifiant `id`, à placer dans le corps du SVG (utilisé via `fill="url(#id)"`). */
+export function hachurePattern(id: string, angle = 45, pas = 6, width = 2): string {
+  return `<pattern id="${id}" width="${pas}" height="${pas}" patternUnits="userSpaceOnUse" patternTransform="rotate(${angle})"><line class="f-trait" x1="0" y1="0" x2="0" y2="${pas}" stroke-width="${width}"/></pattern>`;
+}
+
+/** Nombre sans bruit de flottants (évite 0,30000000000000004), notation française. */
+export function frNumRond(x: number, decimales = 6): string {
+  const p = 10 ** decimales;
+  return frNum(Math.round(x * p) / p);
+}

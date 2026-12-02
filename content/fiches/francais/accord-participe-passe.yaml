@@ -33,6 +33,21 @@ comprendre: |
   Ce COD placé avant est souvent un pronom personnel (le, la, l', les, me, te, nous, vous) :
   « Les pommes, je **les** ai mangées » (« les » = les pommes, féminin pluriel). « Léa, je l'ai vue » (« l' » = Léa, féminin singulier).
   Pour trouver le COD, on pose la question « quoi ? » ou « qui ? » juste après le verbe conjugué.
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Les pommes, je les ai mangées."
+    mots:
+      - { texte: "Les" }
+      - { texte: "pommes," }
+      - { texte: "je" }
+      - { texte: "les", note: "COD =|les pommes" }
+      - { texte: "ai" }
+      - { texte: "mangé", terminaison: "es.", note: "participe passé" }
+    fleches:
+      - { de: 3, vers: 5, etiquette: "féminin pluriel" }
+    alt: "Dans « Les pommes, je les ai mangées. », le pronom « les » est le COD, placé avant le verbe, et remplace « les pommes », féminin pluriel. Une flèche va de « les » au participe passé « mangées », dont la terminaison « es » est mise en évidence."
+    legende: "Avec avoir, le participe passé s'accorde avec le COD placé avant : « les » = les pommes."
 methode:
   etapes:
     - "Repérer le participe passé et l'auxiliaire qui le précède : être ou avoir."
@@ -109,4 +124,4 @@ meta:
       - "expliquer, 2e puce : la formule « qui ou quoi a ete [verbe] ? » peut preter a confusion avec le verbe « a ete » (etre) ; une formulation du type « est-ce que je sais deja ce qui est mange, vu, pris ? » serait plus claire (point mineur, non bloquant)."
       - "Prerequis francais/complement-objet-direct et francais/temps-composes-participe-passe : fiches non encore presentes dans content/fiches ; a creer ou verifier la coherence du graphe."
       - "Terminologie conforme (COD, auxiliaire, pronom personnel, pronom relatif, antecedent) ; aucun terme de la liste a eviter. comprendre ~238 mots, enBref < 400 caracteres, 4 exemples, 3 contre-exemples, 3 erreurs, 4 questions."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

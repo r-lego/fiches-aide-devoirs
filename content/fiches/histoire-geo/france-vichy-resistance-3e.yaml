@@ -39,6 +39,19 @@ methode:
     - "Face à une affiche ou un tract, repérer son auteur (Vichy, résistance, occupant) et son but."
     - "Utiliser des exemples précis de résistants (noms, lieux, actions) pour appuyer le propos."
   redaction: "Modèle : « Ce document, produit par …, date de … Il présente … Il montre que le régime de Vichy / la Résistance … »"
+  figure:
+    type: frise
+    debut: 1940
+    fin: 1945
+    reperes:
+      - { date: "1940-06", titre: "Défaite, appel du 18 juin, armistice", details: ["Appel de de Gaulle (18 juin)", "Armistice (22 juin)"] }
+      - { date: "1940-07-10", titre: "Pleins pouvoirs à Pétain : État français" }
+      - { date: "1940-10", titre: "Statut des Juifs ; Montoire" }
+      - { date: "1942-07-16", titre: "Rafle du Vél' d'Hiv" }
+      - { date: "1943", titre: "Conseil national de la Résistance" }
+      - { date: "1944-08-25", titre: "Libération de Paris" }
+    alt: "Frise chronologique de 1940 à 1945. Juin 1940 : défaite, appel du général de Gaulle le 18 juin, armistice le 22 juin ; 10 juillet 1940 : l'Assemblée nationale donne les pleins pouvoirs à Pétain, c'est l'État français ; octobre 1940 : statut des Juifs et rencontre de Montoire ; 16-17 juillet 1942 : rafle du Vél' d'Hiv ; 1943 : Conseil national de la Résistance ; 25 août 1944 : Libération de Paris."
+    legende: "La France de 1940 à 1944."
 exemples:
   - enonce: "Question de cours : pourquoi dit-on que le régime de Vichy est « négateur des valeurs républicaines » ?"
     solution: "Parce qu'il supprime la République, concentre le pouvoir dans les mains de Pétain, remplace « Liberté, Égalité, Fraternité » par « Travail, Famille, Patrie » et mène une politique d'exclusion, dont le statut des Juifs de 1940."

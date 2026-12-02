@@ -209,3 +209,193 @@ describe('schéma des figures (figureSchema)', () => {
     expect(ficheSchema.safeParse({ ...f, figures: [un, un, un] }).success).toBe(false);
   });
 });
+
+// ------------------------------------------------------------------------------------------ types pour les maths
+
+import { DEMOS as DEMOS_TYPES } from '../src/pages/dev/figures/_demos';
+import { angleAt, longueurNumerique } from '../src/lib/figures/geometrie';
+import { visibilite } from '../src/lib/figures/solide';
+import { mesuresSecteurs } from '../src/lib/figures/diagramme';
+import { valeurCase } from '../src/lib/figures/tableau';
+import type { FigureSpec } from '../src/lib/figures/types';
+
+const demoType = (id: string): FigureSpec => structuredClone(DEMOS_TYPES.find((d) => d.id === id)!.spec);
+const erreurs = (s: unknown) => validateFigure(s as FigureSpec).join(' | ');
+
+describe('démonstrations des types', () => {
+  it('sont toutes valides et produisent du SVG accessible', () => {
+    expect(DEMOS_TYPES.length).toBeGreaterThan(25);
+    for (const d of DEMOS_TYPES) {
+      expect(validateFigure(d.spec), d.id).toEqual([]);
+      const svg = renderFigure(d.spec);
+      expect(svg, d.id).toContain('role="img"');
+      expect(svg, d.id).toContain('<desc');
+      expect(figureSchema.safeParse(d.spec).success, d.id).toBe(true);
+    }
+  });
+});
+
+describe('geometrie', () => {
+  it('un angle droit codé est vérifié à ±0,5° et la mesure affichée à ±1°', () => {
+    const s = demoType('geometrie-triangle-rectangle') as any;
+    expect(angleAt(s, s.anglesDroits[0])).toBeCloseTo(90, 9);
+    s.points.C = [4.1, 3]; // B n'est plus droit
+    expect(erreurs(s)).toMatch(/pas droit/);
+    const c = demoType('geometrie-cercle-angles') as any;
+    c.angles[0].mesure = 50;
+    expect(erreurs(c)).toMatch(/figure montre 45°/);
+  });
+  it('segments égaux, longueurs proportionnelles, point sur un cercle', () => {
+    const l = demoType('geometrie-losange') as any;
+    l.points.C = [7, 2];
+    expect(erreurs(l)).toMatch(/égaux/);
+    const t = demoType('geometrie-triangle-rectangle') as any;
+    t.longueurs[1].texte = '5 cm'; // 4 cm et 5 cm sur des segments de 4 et 3 unités
+    expect(erreurs(t)).toMatch(/proportionnelles/);
+    t.longueurs[1].texte = '?';
+    expect(erreurs(t)).toBe('');
+    const c = demoType('geometrie-cercle-angles') as any;
+    c.points.M = [-1.5, 1.5];
+    expect(erreurs(c)).toMatch(/pas sur le cercle/);
+  });
+  it('références inconnues et lecture des libellés de longueur', () => {
+    const s = demoType('geometrie-triangle-rectangle') as any;
+    s.segments = [{ de: 'A', a: 'Z' }];
+    expect(erreurs(s)).toMatch(/« Z » inconnu/);
+    expect(longueurNumerique('2,5 cm')).toBe(2.5);
+    expect(longueurNumerique('AB = 4 cm')).toBe(4);
+    expect(longueurNumerique('?')).toBeNull();
+    expect(longueurNumerique('x')).toBeNull();
+  });
+  it('la droite est prolongée jusqu\'au cadre et la grille est dessinée', () => {
+    const svg = renderFigure(demoType('geometrie-symetrie-grille'));
+    expect((svg.match(/class="f-grille"/g) ?? []).length).toBeGreaterThan(10);
+  });
+});
+
+describe('solide', () => {
+  it('cube : 12 arêtes dont 3 cachées ; pyramide : 8 arêtes dont 4 cachées ou moins', () => {
+    const cube = demoType('solide-cube');
+    expect((renderFigure(cube).match(/stroke-dasharray="5 4"/g) ?? []).length).toBe(3);
+    const poly = {
+      verts: [[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 1, 0], [1, 1, 1], [0, 1, 1]] as [number, number, number][],
+      faces: [[0, 1, 2, 3], [1, 5, 6, 2], [3, 2, 6, 7], [4, 5, 6, 7], [0, 4, 7, 3], [0, 1, 5, 4]],
+    };
+    const v = visibilite(poly, 45, 0.5);
+    expect(v.visibles.filter(Boolean)).toHaveLength(3);
+    expect(v.aretes).toHaveLength(12);
+    expect(v.aretes.filter((a) => a.cachee)).toHaveLength(3);
+  });
+  it('refuse des paramètres incohérents par forme', () => {
+    expect(erreurs({ ...demoType('solide-cylindre'), rayon: 0 })).toMatch(/rayon/);
+    expect(erreurs({ ...demoType('solide-cylindre'), longueur: 3 })).toMatch(/pas un paramètre/);
+    expect(erreurs({ ...demoType('solide-cone'), hauteur: undefined })).toMatch(/obligatoire/);
+    expect(erreurs({ ...demoType('solide-pyramide'), cote: 3 })).toMatch(/Pyramide/);
+    expect(erreurs({ ...demoType('solide-cylindre'), patron: true })).toMatch(/patron/);
+  });
+});
+
+describe('fraction-parts', () => {
+  it('colorie k parts sur n × unités', () => {
+    const s = demoType('fraction-barre-unites');
+    expect((renderFigure(s).match(/fill-opacity="0.35"/g) ?? []).length).toBe(7);
+    expect(erreurs({ ...s, coloriees: 9 })).toMatch(/dépasse/);
+    expect(erreurs({ ...s, parts: 0 })).toMatch(/parts/);
+  });
+});
+
+describe('diagramme', () => {
+  it('secteurs proportionnels : angles = 360 et pourcentages = 100', () => {
+    const c = demoType('diagramme-circulaire') as any;
+    const m = mesuresSecteurs(c);
+    expect(m.reduce((t, x) => t + x.angle, 0)).toBeCloseTo(360, 9);
+    expect(m[0]!.angle).toBeCloseTo(144, 9);
+    c.secteurs[0].pourcentage = 45;
+    expect(erreurs(c)).toMatch(/pourcentages/);
+    const a = demoType('diagramme-circulaire-angles') as any;
+    a.secteurs[0].angle = 100;
+    expect(erreurs(a)).toMatch(/angles/);
+  });
+  it('histogramme : classes contiguës de même amplitude ; barres : valeurs ≥ 0', () => {
+    const h = demoType('diagramme-histogramme') as any;
+    h.classes[2].de = 171;
+    expect(erreurs(h)).toMatch(/contiguës/);
+    const h2 = demoType('diagramme-histogramme') as any;
+    h2.classes[3].a = 195;
+    expect(erreurs(h2)).toMatch(/amplitude/);
+    const b = demoType('diagramme-barres') as any;
+    b.categories[0].valeur = -1;
+    expect(erreurs(b)).toMatch(/≥ 0/);
+  });
+});
+
+describe('repere', () => {
+  it('vérifie les points annoncés sur une droite et les lectures', () => {
+    const s = demoType('repere-droites') as any;
+    s.points[0].y = 4;
+    expect(erreurs(s)).toMatch(/n'est pas sur « d »/);
+    const g = demoType('repere-grandeurs') as any;
+    g.lectures[0].y = 7;
+    expect(erreurs(g)).toMatch(/Lecture 1/);
+    g.lectures[0] = { x: 45, y: 9, sur: 'trajet' }; // milieu du segment (30,6)-(60,12)
+    expect(erreurs(g)).toBe('');
+  });
+  it('refuse un point hors de la fenêtre', () => {
+    const s = demoType('repere-nuage') as any;
+    s.points[0].x = 9;
+    expect(erreurs(s)).toMatch(/hors de la fenêtre/);
+  });
+});
+
+describe('droite-graduee étendue', () => {
+  it('relatifs, décimaux et rétrocompatibilité', () => {
+    expect(erreurs(demoType('droite-relatifs'))).toBe('');
+    const d = demoType('droite-decimaux') as any;
+    d.points[0].valeur = 2.35;
+    expect(erreurs(d)).toMatch(/graduation/);
+    const r = demoType('droite-relatifs') as any;
+    r.points[0].valeur = -4;
+    expect(erreurs(r)).toMatch(/hors de l'intervalle/);
+    // ancien format : fraction, sans « debut »
+    expect(erreurs({ type: 'droite-graduee', fin: 2, subdivisions: 4, points: [{ nom: 'A', num: 3, den: 4 }], alt: 'x' })).toBe('');
+  });
+});
+
+describe('tableau', () => {
+  it('lit les cases numériques et vérifie proportionnalité et coefficients', () => {
+    expect(valeurCase('1,5')).toBe(1.5);
+    expect(valeurCase('?')).toBeNull();
+    const t = demoType('tableau-proportionnalite') as any;
+    expect(erreurs(t)).toBe('');
+    t.lignes[1].valeurs[2] = 4;
+    expect(erreurs(t)).toMatch(/pas proportionnel/);
+    const u = demoType('tableau-proportionnalite') as any;
+    u.flechesColonnes[0].coefficient = 3;
+    expect(erreurs(u)).toMatch(/ne donne pas/);
+    const v = demoType('tableau-proportionnalite') as any;
+    v.lignes[1].valeurs = [1, 2, 3];
+    expect(erreurs(v)).toMatch(/valeur\(s\)/);
+  });
+});
+
+describe('frise : années avant J.-C.', () => {
+  it('formate « 753 av. J.-C. », sans année 0, et accepte les années < 1000 sans zéros initiaux', () => {
+    expect(formatDate('-753')).toBe('753 av. J.-C.');
+    expect(formatDate('0303')).toBe('303');
+    expect(formatDate('303')).toBe('303');
+    expect(dateToYear('1')).toBeCloseTo(dateToYear('-1') + 1, 9); // 1 av. J.-C. précède immédiatement 1
+    expect(dateToYear('0')).toBeNaN();
+    const f = demoType('frise-av-jc');
+    const svg = renderFigure(f);
+    expect(svg).toContain('753 av. J.-C.');
+    expect(svg).toContain('600 av. J.-C.');
+    expect(svg).not.toMatch(/>0</);
+    expect(erreurs({ ...(f as any), debut: 0 })).toMatch(/année 0/);
+  });
+  it('la variante étroite reste de hauteur bornée, quelle que soit la durée', () => {
+    const longue = { type: 'frise', debut: 900, fin: 1300, pas: 50, reperes: [{ date: '987', titre: 'Hugues Capet' }, { date: '1214', titre: 'Bouvines' }], alt: 'x' } as FigureSpec;
+    const svg = renderFigure(longue);
+    const hs = [...svg.matchAll(/viewBox="0 0 [\d.]+ ([\d.]+)"/g)].map((m) => Number(m[1]));
+    expect(Math.max(...hs)).toBeLessThan(1400);
+  });
+});

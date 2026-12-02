@@ -6,6 +6,12 @@ import { validatePave } from './pave';
 import { validateRepere } from './repere';
 import { validateFrise } from './frise';
 import { validateSchemaPhrase } from './schema-phrase';
+import { validateGeometrie } from './geometrie';
+import { validateSolide } from './solide';
+import { validateFractionParts } from './fraction-parts';
+import { validateDiagramme } from './diagramme';
+import { validateRepereGeneral } from './repere-general';
+import { validateTableau } from './tableau';
 
 export function validateFigure(spec: FigureSpec): string[] {
   const e: string[] = [];
@@ -23,6 +29,18 @@ export function validateFigure(spec: FigureSpec): string[] {
       return [...e, ...validateFrise(spec)];
     case 'schema-phrase':
       return [...e, ...validateSchemaPhrase(spec)];
+    case 'geometrie':
+      return [...e, ...validateGeometrie(spec)];
+    case 'solide':
+      return [...e, ...validateSolide(spec)];
+    case 'fraction-parts':
+      return [...e, ...validateFractionParts(spec)];
+    case 'diagramme':
+      return [...e, ...validateDiagramme(spec)];
+    case 'repere':
+      return [...e, ...validateRepereGeneral(spec)];
+    case 'tableau':
+      return [...e, ...validateTableau(spec)];
   }
 }
 

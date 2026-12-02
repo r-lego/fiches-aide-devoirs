@@ -24,6 +24,17 @@ comprendre: |
   ou effacer : « Le chat de ma voisine dort. »
   Les groupes introduits par une préposition (« de ma voisine », « malgré le bruit ») ne sont pas le sujet à eux seuls :
   « de ma voisine » complète le nom « chat » et fait partie du groupe sujet.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Le chat de ma voisine, malgré le bruit de la rue, dort sur le muret."
+    groupes:
+      - { texte: "Le chat de ma voisine,", etiquette: "sujet" }
+      - { texte: "malgré le bruit de la rue,", etiquette: "complément circonstanciel", pointille: true }
+      - { texte: "dort", etiquette: "verbe", accent: true }
+      - { texte: "sur le muret.", etiquette: "complément circonstanciel", pointille: true }
+    alt: "Analyse de la phrase « Le chat de ma voisine, malgré le bruit de la rue, dort sur le muret. » : « Le chat de ma voisine » est le sujet ; « malgré le bruit de la rue » est un complément circonstanciel, qui se glisse entre le sujet et le verbe ; « dort » est le verbe ; « sur le muret » est un complément circonstanciel."
+    legende: "Le complément circonstanciel (cadre pointillé) se supprime : le sujet retrouve alors le verbe."
 methode:
   etapes:
     - "Trouver le verbe conjugué (et ses éventuels auxiliaires)."
@@ -67,4 +78,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples, accords et analyses vérifiés ; aucune anomalie."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

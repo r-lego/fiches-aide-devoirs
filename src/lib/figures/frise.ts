@@ -3,17 +3,30 @@ import { r, svgWrap, textWidth, txt } from './util';
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
+/** Année historique → position sur l'échelle continue : il n'y a pas d'année 0 (1 av. J.-C. précède 1). */
+export function lin(y: number): number {
+  return y < 0 ? y + 1 : y;
+}
+
+/** Année pour l'affichage : « 753 av. J.-C. » pour une année négative. */
+export function formatYear(y: number): string {
+  return y < 0 ? `${-y} av. J.-C.` : String(y);
+}
+
+const joursMois = (y: number, m: number): number => {
+  const bissextile = (a: number) => (a % 4 === 0 && a % 100 !== 0) || a % 400 === 0;
+  return [31, bissextile(lin(y)) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]!;
+};
+
 export function parseDate(d: DatePartielle): { y: number; m?: number; d?: number } | null {
-  const m = /^(\d{3,4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(d);
+  const m = /^(-?\d{1,4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(d);
   if (!m) return null;
   const y = Number(m[1]);
+  if (y === 0) return null; // pas d'année 0
   const mo = m[2] ? Number(m[2]) : undefined;
   const da = m[3] ? Number(m[3]) : undefined;
   if (mo !== undefined && (mo < 1 || mo > 12)) return null;
-  if (da !== undefined) {
-    const t = new Date(Date.UTC(y, (mo ?? 1) - 1, da));
-    if (t.getUTCMonth() !== (mo ?? 1) - 1 || t.getUTCDate() !== da) return null;
-  }
+  if (da !== undefined && (da < 1 || da > joursMois(y, mo ?? 1))) return null;
   return { y, m: mo, d: da };
 }
 
@@ -21,17 +34,20 @@ export function parseDate(d: DatePartielle): { y: number; m?: number; d?: number
 export function dateToYear(d: DatePartielle): number {
   const p = parseDate(d);
   if (!p) return NaN;
-  const t0 = Date.UTC(p.y, 0, 1);
-  const t1 = Date.UTC(p.y + 1, 0, 1);
-  return p.y + (Date.UTC(p.y, (p.m ?? 1) - 1, p.d ?? 1) - t0) / (t1 - t0);
+  let jours = 0;
+  for (let k = 1; k < (p.m ?? 1); k++) jours += joursMois(p.y, k);
+  jours += (p.d ?? 1) - 1;
+  const total = [1,2,3,4,5,6,7,8,9,10,11,12].reduce((n, k) => n + joursMois(p.y, k), 0);
+  return lin(p.y) + jours / total;
 }
 
 export function formatDate(d: DatePartielle): string {
   const p = parseDate(d);
   if (!p) return d;
-  if (p.m === undefined) return String(p.y);
-  if (p.d === undefined) return `${MOIS[p.m - 1]} ${p.y}`;
-  return `${p.d === 1 ? '1er' : p.d} ${MOIS[p.m - 1]} ${p.y}`;
+  const an = formatYear(p.y);
+  if (p.m === undefined) return an;
+  if (p.d === undefined) return `${MOIS[p.m - 1]} ${an}`;
+  return `${p.d === 1 ? '1er' : p.d} ${MOIS[p.m - 1]} ${an}`;
 }
 
 interface Intervalle {
@@ -51,9 +67,10 @@ function periodes(spec: FriseSpec): Intervalle[] {
 export function validateFrise(spec: FriseSpec): string[] {
   const e: string[] = [];
   if (!(spec.debut < spec.fin)) e.push('« debut » doit être < « fin ».');
+  if (spec.debut === 0 || spec.fin === 0) e.push('Il n\'y a pas d\'année 0 : après 1 av. J.-C. vient 1 (écrire -1 ou 1).');
   if ((spec.pas ?? 5) <= 0) e.push('« pas » doit être > 0.');
   const inB = (v: number, what: string) => {
-    if (!(v >= spec.debut && v <= spec.fin)) e.push(`${what} hors des bornes ${spec.debut}–${spec.fin}.`);
+    if (!(v >= lin(spec.debut) && v <= lin(spec.fin) + 1e-9)) e.push(`${what} hors des bornes ${formatYear(spec.debut)}–${formatYear(spec.fin)}.`);
   };
   let prev = -Infinity;
   for (const rp of spec.reperes) {
@@ -156,10 +173,14 @@ export function renderFriseLarge(spec: FriseSpec): string {
   const W = 900;
   const L = 44;
   const R = 852;
-  const px = (R - L) / (spec.fin - spec.debut);
-  const X = (y: number) => L + (y - spec.debut) * px;
+  const D0 = lin(spec.debut);
+  const px = (R - L) / (lin(spec.fin) - D0);
+  const X = (y: number) => L + (y - D0) * px;
   const fs = 13;
-  const pas = spec.pas ?? 5;
+  let pas = spec.pas ?? 5;
+  // libellés de graduation (« 500 av. J.-C. ») : assez d'espace entre deux libellés
+  const largeurLib = textWidth(formatYear(spec.debut < 0 ? -888 : 8888), 14) + 14;
+  if (pas * px < largeurLib) pas = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000].find((k) => k * px >= largeurLib && k % pas === 0) ?? pas;
 
   const fl: Drapeau[] = spec.reperes.map((rp, idx) => {
     const lignes = lignesRepere(rp, 25);
@@ -206,9 +227,12 @@ export function renderFriseLarge(spec: FriseSpec): string {
   // axe
   body += `<line class="f-trait" x1="${L - 10}" y1="${A}" x2="${R + 10}" y2="${A}" stroke-width="2.2"/>`;
   for (let y = Math.ceil(spec.debut); y <= spec.fin; y++) {
+    if (y === 0) continue;
     const major = (y - spec.debut) % pas === 0;
-    body += `<line class="f-trait" x1="${r(X(y))}" y1="${A - (major ? 6 : 3)}" x2="${r(X(y))}" y2="${A + (major ? 8 : 4)}" stroke-width="${major ? 2 : 1.2}"/>`;
-    if (major) body += txt(X(y), A + 25, String(y), { size: 14, anchor: 'middle' });
+    if (!major && px < 4) continue; // graduations annuelles trop serrées : on ne garde que les principales
+    const xt = X(lin(y));
+    body += `<line class="f-trait" x1="${r(xt)}" y1="${A - (major ? 6 : 3)}" x2="${r(xt)}" y2="${A + (major ? 8 : 4)}" stroke-width="${major ? 2 : 1.2}"/>`;
+    if (major) body += txt(xt, A + 25, formatYear(y), { size: 14, anchor: 'middle' });
   }
   // drapeaux
   for (const f of fl) {
@@ -276,15 +300,17 @@ export function renderFriseLarge(spec: FriseSpec): string {
   body += externes;
   const usedRows = Math.max(0, ...ext.map((e) => e.row)) + 1;
   const H = yRow(usedRows - 1) + 16;
-  return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${spec.debut}–${spec.fin}`, type: 'frise', cls: 'fig-h', body, maxWidth: 980, agrandissement: 1.1 });
+  return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-h', body, maxWidth: 980, agrandissement: 1.1 });
 }
 
 // -------------------------------------------------------------- version étroite
 
 export function renderFriseEtroite(spec: FriseSpec): string {
-  const W = 320;
+  const DX = spec.debut < 0 ? 22 : 0; // marge gauche pour « av. J.-C. » en deux lignes
+  const W = 320 + DX;
   const top = 18;
-  const pxy = 34;
+  const span = lin(spec.fin) - lin(spec.debut);
+  const pxy = Math.min(34, 1000 / span); // hauteur de l'axe bornée (~1000), quelle que soit la durée
   const AX = 48; // axe
   const B0 = 58; // bandes de régimes
   const BW = 22;
@@ -292,17 +318,25 @@ export function renderFriseEtroite(spec: FriseSpec): string {
   const PW = 9;
   const colX = 128;
   const wrapMax = 21;
-  const Y = (y: number) => top + (y - spec.debut) * pxy;
-  const pas = spec.pas ?? 5;
+  const Y = (y: number) => top + (y - lin(spec.debut)) * pxy;
+  // pas des graduations numérotées : au moins ~20 unités entre deux libellés
+  let pas = spec.pas ?? 5;
+  if (pas * pxy < 20) pas = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000].find((k) => k * pxy >= 20 && k % pas === 0) ?? [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000].find((k) => k * pxy >= 20)!;
   const fs = 14;
   let body = '';
   const pid = patternId(spec) + 'v';
   body += hachure(pid);
-  body += `<line class="f-trait" x1="${AX}" y1="${top - 8}" x2="${AX}" y2="${Y(spec.fin) + 8}" stroke-width="2.2"/>`;
+  body += `<line class="f-trait" x1="${AX}" y1="${top - 8}" x2="${AX}" y2="${Y(lin(spec.fin)) + 8}" stroke-width="2.2"/>`;
   for (let y = Math.ceil(spec.debut); y <= spec.fin; y++) {
+    if (y === 0) continue;
     const major = (y - spec.debut) % pas === 0;
-    body += `<line class="f-trait" x1="${AX - (major ? 8 : 4)}" y1="${r(Y(y))}" x2="${AX + (major ? 6 : 3)}" y2="${r(Y(y))}" stroke-width="${major ? 2 : 1.2}"/>`;
-    if (major) body += txt(AX - 12, Y(y) + 5, String(y), { size: 14, anchor: 'end' });
+    if (!major && pxy < 6) continue;
+    const yt = Y(lin(y));
+    body += `<line class="f-trait" x1="${AX - (major ? 8 : 4)}" y1="${r(yt)}" x2="${AX + (major ? 6 : 3)}" y2="${r(yt)}" stroke-width="${major ? 2 : 1.2}"/>`;
+    if (major && y < 0) {
+      body += txt(AX - 12, yt + 1, String(-y), { size: 14, anchor: 'end' });
+      body += txt(AX - 12, yt + 14, 'av. J.-C.', { size: 11, anchor: 'end' });
+    } else if (major) body += txt(AX - 12, yt + 5, String(y), { size: 14, anchor: 'end' });
   }
 
   interface Etiq {
@@ -326,7 +360,7 @@ export function renderFriseEtroite(spec: FriseSpec): string {
       bandes.push(`<text x="${r(cx)}" y="${r(cy)}" text-anchor="middle" font-size="13" font-weight="700" class="f-txt" transform="rotate(-90 ${r(cx)} ${r(cy)})">${g.libelle.replace(/&/g, '&amp;')}</text>`);
     } else {
       const lignes: Ligne[] = wrap(g.libelle, wrapMax).map((t) => ({ t, b: true }));
-      lignes.push({ t: g.de_ <= spec.debut ? `jusqu'en ${formatDate(g.a)}` : `${formatDate(g.de)} \u2013 ${formatDate(g.a)}`, small: true });
+      lignes.push({ t: g.de_ <= lin(spec.debut) ? `jusqu'en ${formatDate(g.a)}` : `${formatDate(g.de)} \u2013 ${formatDate(g.a)}`, small: true });
       etiqs.push({ ay: y0 + hb / 2, ax: B0 + BW, lignes, h: lignes.length * LH + 4, pt: false });
     }
   });
@@ -356,7 +390,7 @@ export function renderFriseEtroite(spec: FriseSpec): string {
   }
   // connecteurs en équerre ; couloirs verticaux décroissants pour éviter les croisements
   const deplaces = etiqs.filter((e) => Math.abs(e.y! + 9 - e.ay) > 3);
-  let H2 = Y(spec.fin) + 30;
+  let H2 = Y(lin(spec.fin)) + 30;
   for (const e of etiqs) {
     const y = e.y!;
     const ly = y + 9;
@@ -368,7 +402,8 @@ export function renderFriseEtroite(spec: FriseSpec): string {
     H2 = Math.max(H2, y + e.h + 10);
   }
   for (const rp of spec.reperes) body += `<circle class="f-pt" cx="${AX}" cy="${r(Y(dateToYear(rp.date)))}" r="5.5" stroke-width="2"/>`;
-  return svgWrap({ w: W, h: H2, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${spec.debut}–${spec.fin}`, type: 'frise', cls: 'fig-v', body, maxWidth: 440 });
+  if (DX) body = `<g transform="translate(${DX} 0)">${body}</g>`;
+  return svgWrap({ w: W, h: H2, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-v', body, maxWidth: 440 });
 }
 
 export function renderFrise(spec: FriseSpec): string {

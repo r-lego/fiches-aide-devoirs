@@ -26,6 +26,16 @@ comprendre: |
   - **Infinitive** : verbe à l'infinitif avec son propre sujet, sans mot introducteur : « J'entends **les oiseaux chanter** » (COD).
   - **Participiale** : participe avec son propre sujet : « **Le soleil étant couché**, nous avons allumé un feu » (complément circonstanciel).
   Pour trouver la **fonction**, on remplace la subordonnée par un mot simple : « Je sais **cela** » (COD) ; « Nous sommes rentrés **hier** » (complément circonstanciel).
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Nous sommes rentrés parce qu'il pleuvait."
+    groupes:
+      - { texte: "Nous", etiquette: "sujet" }
+      - { texte: "sommes rentrés", etiquette: "verbe", accent: true }
+      - { texte: "parce qu'il pleuvait.", etiquette: "subordonnée conjonctive, complément circonstanciel de cause", pointille: true }
+    alt: "Analyse de la phrase « Nous sommes rentrés parce qu'il pleuvait. » : « nous » est le sujet ; « sommes rentrés » est le verbe de la principale ; « parce qu'il pleuvait » est une proposition subordonnée conjonctive, complément circonstanciel de cause."
+    legende: "La subordonnée (cadre pointillé) joue le rôle d'un complément circonstanciel : on peut la supprimer."
 methode:
   etapes:
     - "Repérer les verbes conjugués (ou à l'infinitif ou au participe avec leur sujet) pour compter les propositions."
@@ -89,4 +99,4 @@ meta:
     verdict: ok
     remarques:
       - "Subordonnées infinitive et participiale conformes au programme (repères 3e et annexe) ; exemples vérifiés ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

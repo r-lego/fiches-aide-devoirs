@@ -33,6 +33,20 @@ comprendre: |
   Pour trouver le COD, on pose la question « qui ? » ou « quoi ? » après le verbe conjugué, puis on regarde s'il est placé
   avant lui.
   La raison est simple : au moment d'écrire le participe, il faut déjà « connaître » le COD pour pouvoir l'accorder.
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Les pommes, je les ai mangées."
+    mots:
+      - { texte: "Les" }
+      - { texte: "pommes," }
+      - { texte: "je" }
+      - { texte: "les", note: "COD =|les pommes" }
+      - { texte: "ai" }
+      - { texte: "mang", terminaison: "ées.", note: "participe passé" }
+    fleches: [{ de: 3, vers: 5, etiquette: "féminin pluriel" }]
+    alt: "Dans « Les pommes, je les ai mangées. », le pronom « les » est le COD, placé avant le verbe, et reprend « les pommes », féminin pluriel. Une flèche va de « les » au participe passé « mangées », dont la terminaison « ées » est mise en évidence."
+    legende: "Avec avoir, le participe passé s'accorde avec le COD placé avant le verbe."
 methode:
   etapes:
     - "Repérer le participe passé et l'auxiliaire : être ou avoir ?"
@@ -101,4 +115,4 @@ meta:
       - "Correction : liste fermée des pronoms COD incomplète dans programme.attendus et comprendre (« m' » et « t' » absents) ; complétée en « me ou m' », « te ou t' »."
       - "Tous les exemples, contre-exemples et questions vérifiés (venues, chanté, trouvées, vue, prises, oublié)."
       - "prerequis cite complements-du-verbe-6e et pronoms-personnels-6e, voirAussi francais/accord-participe-passe : fiches à vérifier (non bloquant)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

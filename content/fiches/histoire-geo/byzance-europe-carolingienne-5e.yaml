@@ -39,6 +39,18 @@ methode:
     - "Chercher ce qui menace son unité : distance, ennemis, partage de l'héritage, concurrence d'autres pouvoirs."
     - "Faire une phrase de conclusion : cet empire tient grâce à … mais se fragilise parce que …"
   redaction: "Modèle : « Au VIe siècle, l'empereur byzantin Justinien … Cet empire est uni par … mais … » Toujours donner la date ou le siècle et le nom du lieu."
+figures:
+  - type: frise
+    debut: 500
+    fin: 850
+    pas: 50
+    reperes:
+      - { date: "537", titre: "Sainte-Sophie achevée à Constantinople" }
+      - { date: "800", titre: "Charlemagne couronné empereur à Rome", details: ["Roi des Francs depuis 768", "Mort en 814"] }
+      - { date: "843", titre: "Traité de Verdun" }
+    periodes: [{ de: "527", a: "565", inclusive: true, libelle: "Justinien" }]
+    alt: "Frise chronologique de 500 à 850. Justinien est empereur byzantin de 527 à 565 ; en 537, la basilique Sainte-Sophie est achevée à Constantinople ; en 800, Charlemagne, roi des Francs depuis 768, est couronné empereur à Rome (il meurt en 814) ; en 843, le traité de Verdun partage l'empire entre ses petits-fils."
+    legende: "De Justinien à Verdun, 500-850. Zone hachurée : règne de Justinien."
 exemples:
   - enonce: "Qui est Justinien et pourquoi est-il important ?"
     solution: "Justinien est l'empereur byzantin (basileus) de 527 à 565. Il fait reconquérir une partie des terres de l'ancien Empire romain d'Occident, fait rassembler le droit romain et fait reconstruire Sainte-Sophie à Constantinople (537)."

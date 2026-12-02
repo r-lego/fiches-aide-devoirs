@@ -36,6 +36,20 @@ methode:
     - "Analyser un document (photographie de classe, affiche, loi) : auteur, date, point de vue."
     - "Se demander qui soutient la République et qui la conteste."
     - "Rédiger : j'explique comment la République s'installe, avec un lieu et une date précis."
+  figure:
+    type: frise
+    debut: 1865
+    fin: 1910
+    pas: 5
+    reperes:
+      - { date: "1870-09-04", titre: "République proclamée", details: ["Commune (1871)"] }
+      - { date: "1875", titre: "Lois constitutionnelles" }
+      - { date: "1881", titre: "Lois Ferry", details: ["École gratuite (1881), obligatoire et laïque (1882)"] }
+      - { date: "1884", titre: "Maires élus par les conseils municipaux" }
+      - { date: "1894", titre: "Affaire Dreyfus" }
+      - { date: "1905", titre: "Séparation des Églises et de l'État" }
+    alt: "Frise chronologique de 1865 à 1910. 4 septembre 1870 : la République est proclamée, la Commune a lieu en 1871 ; 1875 : lois constitutionnelles ; 1881 : école primaire gratuite, puis obligatoire et laïque en 1882 (lois Jules Ferry) ; 1884 : loi sur l'élection des maires par les conseils municipaux ; 1894 : début de l'affaire Dreyfus ; 1905 : loi de séparation des Églises et de l'État."
+    legende: "Installation de la Troisième République, 1870-1905."
 exemples:
   - enonce: "Que décident les lois scolaires de Jules Ferry (1881-1882) ?"
     solution: "L'école primaire devient gratuite (1881), puis obligatoire et laïque (1882) : les enfants de 6 à 13 ans y apprennent à lire, écrire, compter, ainsi que l'histoire et la morale civique."

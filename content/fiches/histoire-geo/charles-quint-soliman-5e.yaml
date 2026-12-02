@@ -37,6 +37,20 @@ methode:
     - "Pour une puissance, identifier : qui la dirige, quels territoires, quelles ressources, quels rivaux."
     - "Expliquer une conséquence d'une découverte : ce qui circule (or, argent, épices, plantes, maladies) entre quels continents."
   redaction: "Modèle : « Au XVIe siècle, l'Espagne … grâce à … Face à elle, l'Empire ottoman … » Toujours préciser le lieu et la date."
+  figure:
+    type: frise
+    debut: 1450
+    fin: 1570
+    pas: 10
+    reperes:
+      - { date: "1453", titre: "Les Ottomans prennent Constantinople" }
+      - { date: "1492", titre: "Colomb atteint les Antilles", details: ["Tordesillas (1494)"] }
+      - { date: "1498", titre: "Vasco de Gama atteint l'Inde" }
+      - { date: "1519", titre: "Charles Quint élu empereur", details: ["Début du tour du monde de Magellan"] }
+      - { date: "1529", titre: "Vienne menacée par Soliman" }
+    regimes: [{ de: "1520", a: "1566", libelle: "Soliman, sultan" }]
+    alt: "Frise chronologique de 1450 à 1570. 1453 : les Ottomans prennent Constantinople ; 1492 : Christophe Colomb atteint les Antilles, traité de Tordesillas en 1494 ; 1498 : Vasco de Gama atteint l'Inde ; 1519 : Charles Quint est élu empereur et l'expédition de Magellan commence son tour du monde ; Soliman est sultan de 1520 à 1566 ; 1529 : Vienne est menacée."
+    legende: "Découvertes et empires, 1450-1570. Bande : Soliman sultan (1520-1566)."
 exemples:
   - enonce: "Que s'est-il passé en 1492 et en 1498 ?"
     solution: "1492 : Christophe Colomb, parti d'Espagne, atteint les Antilles (l'Amérique) sans le savoir. 1498 : Vasco de Gama, un Portugais, arrive en Inde par la mer, en contournant l'Afrique."

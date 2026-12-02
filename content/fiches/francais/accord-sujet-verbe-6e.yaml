@@ -31,6 +31,20 @@ comprendre: |
   méthode : « Ce sont les enfants qui jouent », donc le verbe est au pluriel.
   Pour l'adulte : l'erreur la plus courante est de s'accorder avec le mot qui précède le verbe. Elle se corrige en
   retrouvant le sujet avec « c'est… qui ».
+figures:
+  - type: schema-phrase
+    variante: accord
+    phrase: "Les enfants de mon voisin jouent."
+    mots:
+      - { texte: "Les" }
+      - { texte: "enfants", note: "sujet" }
+      - { texte: "de" }
+      - { texte: "mon" }
+      - { texte: "voisin", note: "ne commande|pas le verbe" }
+      - { texte: "jou", terminaison: "ent." }
+    fleches: [{ de: 1, vers: 5, etiquette: "3e personne du pluriel" }]
+    alt: "Dans « Les enfants de mon voisin jouent. », le sujet est « les enfants ». Une flèche va de « enfants » au verbe « jouent », dont la terminaison « ent » est mise en évidence : 3e personne du pluriel. Le mot « voisin », placé juste avant le verbe, ne commande pas l'accord."
+    legende: "Le verbe s'accorde avec le sujet, pas avec le mot qui le précède."
 methode:
   etapes:
     - "Repérer le verbe conjugué."
@@ -98,4 +112,4 @@ meta:
       - "Vérifié : exemples, contre-exemples et questions justes (chantent, jouent, arrivent, viennent, prends, se trouvent) ; enBref 300 caractères, comprendre 203 mots ; terminologie officielle."
       - "Le sujet inversé figure dans attendus, comprendre, exemples et questions : le programme le situe en CM2 (« dans des cas simples », puis cas plus complexes), la fiche le traite en consolidation en 6e, conformément à la consigne ; aucune contradiction avec horsProgramme (participe passé, item distinct non rattaché)."
       - "Mineur : « ou un circonstanciel » dans comprendre serait plus précis en « complément circonstanciel » (non modifié)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

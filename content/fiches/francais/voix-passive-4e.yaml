@@ -23,6 +23,25 @@ comprendre: |
   passif : ont été + participe).
   En général, seuls les verbes qui ont un COD se mettent au passif. Le complément d'agent peut être supprimé : « Un pont sera construit. » Le passif
   permet ainsi de mettre en valeur ce qui subit l'action ou de ne pas nommer celui qui agit.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Le chat mange la souris."
+    groupes:
+      - { texte: "Le chat", etiquette: "sujet" }
+      - { texte: "mange", etiquette: "verbe", accent: true }
+      - { texte: "la souris.", etiquette: "COD" }
+    alt: "Voix active : dans « Le chat mange la souris. », « le chat » est le sujet, qui fait l'action ; « mange » est le verbe ; « la souris » est le COD."
+    legende: "Voix active : le sujet fait l'action."
+  - type: schema-phrase
+    variante: constituants
+    phrase: "La souris est mangée par le chat."
+    groupes:
+      - { texte: "La souris", etiquette: "sujet" }
+      - { texte: "est mangée", etiquette: "verbe", accent: true }
+      - { texte: "par le chat.", etiquette: "complément d'agent" }
+    alt: "Voix passive : dans « La souris est mangée par le chat. », « la souris » est le sujet, qui subit l'action ; « est mangée » est le verbe (être + participe passé) ; « par le chat » est le complément d'agent. Le COD de la phrase active est devenu sujet, et l'ancien sujet est devenu complément d'agent."
+    legende: "Voix passive : le COD devient sujet, l'ancien sujet devient complément d'agent."
 methode:
   etapes:
     - "Repérer dans la phrase active le sujet, le verbe (et son temps) et le COD."
@@ -74,4 +93,4 @@ meta:
     verdict: ok
     remarques:
       - "comprendre : « seuls les verbes qui ont un COD » nuancé par « en général » (quelques verbes à COI se mettent au passif)."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

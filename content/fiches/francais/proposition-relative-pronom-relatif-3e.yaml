@@ -27,6 +27,18 @@ comprendre: |
   - **dont** remplace « de qui », « de quoi », « duquel… » : « je t'ai parlé de ce garçon » → « le garçon dont je t'ai parlé » ;
   - **où** est complément circonstanciel de lieu (ou de temps) : « nous sommes nés dans cette ville » → « la ville où nous sommes nés ».
   Le verbe de la relative s'accorde avec l'antécédent quand le pronom est « qui » sujet : « les chats qui dorment ».
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Le chat qui dort sur le canapé est à moi."
+    groupes:
+      - { texte: "Le chat", etiquette: "antécédent" }
+      - { texte: "qui dort sur le canapé", etiquette: "subordonnée relative" }
+      - { texte: "est", etiquette: "verbe", accent: true }
+      - { texte: "à moi.", etiquette: "attribut du sujet" }
+    englobants: [{ de: 0, a: 1, etiquette: "groupe sujet" }]
+    alt: "Analyse de la phrase « Le chat qui dort sur le canapé est à moi. » : « le chat » est l'antécédent ; « qui dort sur le canapé » est la proposition subordonnée relative, qui complète l'antécédent ; les deux forment ensemble le groupe sujet ; « est » est le verbe ; « à moi » est l'attribut du sujet."
+    legende: "La relative complète l'antécédent « le chat »."
 methode:
   etapes:
     - "Repérer le verbe conjugué et le pronom relatif qui introduit la proposition (qui, que, dont, où par exemple)."
@@ -90,4 +102,4 @@ meta:
     verdict: ok
     remarques:
       - "Analyses (que COD, dont, où, qui) vérifiées ; contre-exemple « qui toujours sujet » réellement faux ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

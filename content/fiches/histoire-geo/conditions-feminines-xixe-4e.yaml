@@ -36,6 +36,19 @@ methode:
     - "Analyser un document (affiche, photographie, tableau, témoignage) : auteur, date, point de vue."
     - "Comparer deux situations (une bourgeoise, une ouvrière) pour montrer la diversité."
     - "Rédiger : je décris la condition, je cite un droit refusé et une revendication ou un progrès."
+figures:
+  - type: frise
+    debut: 1800
+    fin: 1950
+    pas: 25
+    reperes:
+      - { date: "1804", titre: "Code civil", details: ["Femmes mariées dépendantes"] }
+      - { date: "1861", titre: "Première bachelière (Daubié)" }
+      - { date: "1880", titre: "Lycées de jeunes filles" }
+      - { date: "1907", titre: "Salaire des femmes mariées" }
+      - { date: "1944", titre: "Les femmes votent" }
+    alt: "Frise chronologique de 1800 à 1950. 1804 : Code civil, les femmes mariées dépendent de leur mari ; 1861 : Julie-Victoire Daubié, première Française bachelière ; 1880 : création des lycées de jeunes filles ; 1907 : les femmes mariées disposent librement de leur salaire ; 1944 : les femmes votent en France."
+    legende: "Des droits conquis lentement, 1800-1950."
 exemples:
   - enonce: "Comment vit une ouvrière dans une ville industrielle au XIXe siècle ?"
     solution: "Elle travaille de longues heures en usine (par exemple dans le textile) ou comme domestique, pour un salaire inférieur à celui des hommes, et s'occupe en plus de la maison et des enfants."

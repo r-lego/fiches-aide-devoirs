@@ -37,6 +37,19 @@ methode:
     - "Relier chaque mesure à un problème : pourquoi une Sécurité sociale ? Pourquoi le vote des femmes ?"
     - "Dans un développement construit, ordonner les idées : rétablir, réformer, constituer."
   redaction: "Modèle : « En 1944-1946, la France … d'abord …, ensuite …, enfin … »"
+  figure:
+    type: frise
+    debut: 1944
+    fin: 1947
+    reperes:
+      - { date: "1944-03", titre: "Programme du CNR" }
+      - { date: "1944-04-21", titre: "Droit de vote des femmes (ordonnance)" }
+      - { date: "1944-08-25", titre: "Libération de Paris" }
+      - { date: "1945-04", titre: "Premier vote des femmes", details: ["Élections municipales (avril-mai)"] }
+      - { date: "1945-10", titre: "Sécurité sociale", details: ["Référendum : fin de la IIIe République"] }
+      - { date: "1946-10", titre: "IVe République", details: ["Nouvelle constitution adoptée"] }
+    alt: "Frise chronologique de 1944 à 1947. Mars 1944 : programme du Conseil national de la Résistance ; 21 avril 1944 : ordonnance donnant le droit de vote aux femmes ; 25 août 1944 : Libération de Paris ; avril 1945 : premier vote des femmes, aux élections municipales d'avril-mai ; octobre 1945 : création de la Sécurité sociale et référendum mettant fin à la IIIe République ; octobre 1946 : adoption de la nouvelle constitution, IVe République."
+    legende: "De la Libération à la IVe République."
 exemples:
   - enonce: "Question de cours : quel changement politique majeur concerne les femmes à la Libération ?"
     solution: "Elles obtiennent le droit de vote et d'éligibilité (ordonnance du 21 avril 1944). Elles votent pour la première fois en 1945."

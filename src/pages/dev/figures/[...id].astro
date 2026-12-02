@@ -12,6 +12,7 @@ import Figure from '../../../components/ui/Figure.astro';
 import MatiereVars from '../../../components/ui/MatiereVars.astro';
 import { loadFiches, loadMatieres } from '../../../lib/data';
 import { collectFigures } from '../../../lib/figures/collect';
+import { DEMOS } from './_demos';
 
 export const getStaticPaths = (() => {
   const actif = ['1', 'true'].some((v) => process.env.FIXTURES === v || process.env.PUBLIER_TOUT === v);
@@ -47,6 +48,7 @@ const total = groupes.reduce((n, g) => n + g.figures.length, 0);
     {total} figure(s) dans le contenu, générées au build depuis les fiches (<code>src/lib/figures/</code>). Redimensionnez la
     fenêtre, passez en thème sombre ou imprimez pour juger les variantes. Hors ligne : <code>pnpm content:figures --png</code>.
   </p>
+  <p><a href="#exemples-de-types">Exemples de types de figures</a> (démonstrations, hors contenu)</p>
   {total === 0 && <p>Aucune figure pour l'instant.</p>}
   {
     groupes.map((g) => (
@@ -73,6 +75,28 @@ const total = groupes.reduce((n, g) => n + g.figures.length, 0);
       </section>
     ))
   }
+  <section id="exemples-de-types" data-matiere="maths">
+    <h2>Exemples de types ({DEMOS.length})</h2>
+    <p>
+      Une spécification de démonstration par type et par variante (<code>src/pages/dev/figures/_demos.ts</code>), rendue avec les
+      couleurs des maths. Hors ligne : <code>pnpm content:figures --demo --png</code>.
+    </p>
+    {
+      DEMOS.map((d) => (
+        <article class="galerie-figure" id={d.id}>
+          <h3>{d.titre}</h3>
+          <p class="galerie-lieu">
+            <code>{d.id}</code> · {d.spec.type}
+          </p>
+          <Figure spec={d.spec} />
+          <details class="no-print">
+            <summary>Spécification (YAML) et texte alternatif</summary>
+            <pre><code>{stringify(d.spec)}</code></pre>
+          </details>
+        </article>
+      ))
+    }
+  </section>
 </Base>
 
 <style>

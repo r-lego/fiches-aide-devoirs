@@ -38,6 +38,21 @@ methode:
     - "Distinguer les causes (territoire, ressources, pouvoir, identité) et les conséquences (victimes, réfugiés, destructions)."
     - "Pour une conférence internationale : qui participe, que décide-t-on, quelles limites."
   redaction: "Modèle : « Ce conflit oppose … à … depuis … Les causes sont … Les conséquences sont … La communauté internationale … »"
+  figure:
+    type: frise
+    debut: 1985
+    fin: 2020
+    pas: 5
+    reperes:
+      - { date: "1989-11-09", titre: "Chute du mur de Berlin" }
+      - { date: "1990", titre: "Guerre du Golfe (1990-1991)" }
+      - { date: "1992", titre: "Sommet de la Terre à Rio" }
+      - { date: "1994", titre: "Génocide des Tutsi au Rwanda" }
+      - { date: "1997", titre: "Conférence de Kyoto" }
+      - { date: "2001-09-11", titre: "Attentats du 11 septembre" }
+      - { date: "2015-12", titre: "Accord de Paris (COP21)" }
+    alt: "Frise chronologique de 1985 à 2020. 9 novembre 1989 : chute du mur de Berlin ; 1990 : guerre du Golfe (1990-1991) ; 1992 : Sommet de la Terre à Rio ; 1994 : génocide des Tutsi au Rwanda ; 1997 : conférence de Kyoto ; 11 septembre 2001 : attentats aux États-Unis ; décembre 2015 : accord de Paris sur le climat, adopté lors de la COP21."
+    legende: "Conflits et coopération internationale depuis 1989."
 exemples:
   - enonce: "Question de cours : comment la nature des conflits change-t-elle après 1989 ?"
     solution: "La guerre froide n'organise plus le monde ; on observe davantage de guerres civiles, de conflits liés à l'éclatement d'États, de terrorisme et de rivalités régionales, avec des acteurs non étatiques."

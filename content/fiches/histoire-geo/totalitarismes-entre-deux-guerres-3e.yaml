@@ -40,6 +40,17 @@ methode:
     - "Distinguer un régime démocratique (libertés, élections libres) d'un régime totalitaire à partir d'un document."
     - "Face à une affiche ou une photo de propagande, se demander qui l'a produite, pour qui, avec quel but."
   redaction: "Modèle de phrase : « Dans ce document, l'auteur … montre que le régime … cherche à … Cela prouve que … »"
+  figure:
+    type: frise
+    debut: 1918
+    fin: 1938
+    reperes:
+      - { date: "1919-06-28", titre: "Traité de Versailles" }
+      - { date: "1929-10", titre: "Krach de Wall Street" }
+      - { date: "1933-01-30", titre: "Hitler chancelier" }
+      - { date: "1936-06", titre: "Front populaire", details: ["Léon Blum"] }
+    alt: "Frise chronologique de 1918 à 1938. 28 juin 1919 : traité de Versailles ; octobre 1929 : krach de Wall Street ; 30 janvier 1933 : Hitler devient chancelier ; juin 1936 : Front populaire en France, avec Léon Blum."
+    legende: "Repères de l'entre-deux-guerres."
 exemples:
   - enonce: "Question de cours : pourquoi la crise de 1929 favorise-t-elle la montée des régimes autoritaires ?"
     solution: "Parce qu'elle crée chômage et misère, ce qui désespère une partie de la population et la rend plus sensible aux promesses de dirigeants qui prétendent apporter des solutions rapides, comme en Allemagne."
