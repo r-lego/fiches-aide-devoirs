@@ -87,5 +87,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Article 1 de la Charte et OFB (2020) vérifiés ; rien à corriger."
   majLe: 2026-12-02

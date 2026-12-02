@@ -91,5 +91,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Institutions, dates (1949, 1950, Maastricht 1992) et nombre d'États vérifiés ; rien à corriger."
   majLe: 2026-12-02

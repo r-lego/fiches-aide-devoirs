@@ -6,14 +6,15 @@ Des fiches courtes et claires pour les personnes qui aident un collégien à fai
 
 ## Contenu actuel
 
-| | 6e | 5e | 4e | 3e |
+| Matière (programme en vigueur en 2026-2027) | 6e | 5e | 4e | 3e |
 |---|---|---|---|---|
-| Programme en vigueur en 2026-2027 | cycle 3 — 2025 | cycle 4 — 2026 | cycle 4 — 2020 | cycle 4 — 2020 |
-| Mathématiques | ✅ | ✅ | ✅ | ✅ |
-| Français | ✅ | ✅ | ✅ | ✅ |
+| Mathématiques | ✅ 2025 | ✅ 2026 | ✅ 2020 | ✅ 2020 |
+| Français | ✅ 2025 | ✅ 2026 | ✅ 2020 | ✅ 2020 |
+| Histoire-géographie | ✅ 2020 | ✅ 2020 | ✅ 2020 | ✅ 2020 |
+| Enseignement moral et civique | ✅ 2024 | ✅ 2024 | ✅ 2024 | ✅ 2024 |
 
-- **399 fiches** (199 en maths, 200 en français), couvrant toutes les notions des programmes en vigueur en 2026-2027.
-- Les **programmes officiels** sont recopiés mot pour mot dans `content/referentiels/` (838 notions, dont celles du programme 2026 de 4e et 3e qui s'appliquera en 2027 et 2028).
+- **506 fiches** (199 en maths, 200 en français, 70 en histoire-géographie, 37 en EMC), couvrant toutes les notions des programmes en vigueur en 2026-2027.
+- Les **programmes officiels** sont recopiés mot pour mot dans `content/referentiels/` (dont le programme 2026 de maths et français de 4e et 3e, qui s'appliquera en 2027 et 2028).
 - Le site affiche automatiquement le programme en vigueur selon le niveau et l'année scolaire.
 
 ## Démarrer

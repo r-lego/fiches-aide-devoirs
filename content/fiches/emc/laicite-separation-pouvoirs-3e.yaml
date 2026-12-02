@@ -92,5 +92,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Articles 35.1 et 36.3 de la loi de 1905 cités uniquement comme le fait le programme, sans inventer leur contenu ; rien à corriger."
   majLe: 2026-12-02

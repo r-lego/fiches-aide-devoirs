@@ -1,0 +1,96 @@
+id: emc/charte-environnement-3e
+titre: "La Charte de l'environnement : droits et devoirs de chacun"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.transversaux.edd-charte-environnement
+prerequis:
+  - emc/police-environnement-incendies-4e
+  - emc/constitution-ve-republique-3e
+voirAussi:
+  - emc/risques-environnementaux-5e
+dureeLecture: 6
+enBref: >
+  La Charte de l'environnement fait partie du bloc de constitutionnalité : elle a donc valeur constitutionnelle. Elle reconnaît
+  le droit de vivre dans un environnement équilibré et respectueux de la santé et le devoir de chacun de participer à sa préservation,
+  avec des principes comme la prévention, la réparation et la précaution.
+programme:
+  attendus:
+    - "Savoir que la Charte de l'environnement fait partie des textes qui ont une valeur constitutionnelle et qu'elle a été ajoutée à la Constitution (le programme date cette adjonction de 2004)."
+    - "Connaître les principaux droits et devoirs qu'elle énonce."
+    - "Comprendre en quoi la Charte permet de prendre en compte les enjeux environnementaux dans l'évolution de la Constitution."
+  horsProgramme:
+    - "Les débats scientifiques et politiques sur les mesures climatiques : la fiche présente le texte et ses principes."
+    - "L'interprétation juridique fine de chaque article : on retient les grandes idées."
+comprendre: |
+  La **Charte de l'environnement** est un texte de dix articles, adossé à la Constitution : elle a donc **valeur constitutionnelle**,
+  comme la Déclaration de 1789 et le préambule de 1946. Elle a été ajoutée à la Constitution par la loi constitutionnelle du 1er mars 2005
+  (le programme situe ce chantier en 2004).
+  Elle énonce des droits et des devoirs : 
+  « Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé » (article 1) ;
+  « Toute personne a le devoir de prendre part à la préservation et à l'amélioration de l'environnement » (article 2).
+  D'autres articles posent des principes : la **prévention** (éviter ou limiter les atteintes à l'environnement), la **réparation**
+  (contribuer à réparer les dommages qu'on a causés, c'est le principe du pollueur-payeur), la **précaution** (agir malgré l'incertitude
+  scientifique quand un dommage grave et irréversible est possible), la promotion du **développement durable**, l'information et la
+  participation du public, l'éducation à l'environnement.
+  Comme la Charte a valeur constitutionnelle, une loi doit la respecter, et le Conseil constitutionnel peut la faire valoir. Ainsi,
+  la Constitution a évolué pour prendre en compte les enjeux environnementaux.
+methode:
+  etapes:
+    - "Identifier la situation environnementale étudiée (pollution, projet d'aménagement, usage d'une ressource)."
+    - "Chercher l'article de la Charte concerné (droit, devoir, prévention, réparation, précaution, information)."
+    - "Dire ce que le texte demande à l'État, aux entreprises et à chacun."
+    - "Repérer qui peut faire respecter ce texte (Conseil constitutionnel, juges)."
+    - "Conclure : en quoi la Charte change-t-elle les décisions publiques ?"
+exemples:
+  - enonce: "Une usine rejette des produits polluants dans une rivière. Quels principes de la Charte sont en jeu ?"
+    solution: "Le droit de vivre dans un environnement équilibré et respectueux de la santé (art. 1), le devoir de prévenir les atteintes (prévention) et de contribuer à réparer les dommages causés (réparation, pollueur-payeur)."
+    commentaire: "Relie des articles de la Charte à une situation concrète."
+  - enonce: "Les habitants d'une commune sont invités à donner leur avis sur un projet d'aménagement. Quel article de la Charte est mobilisé ?"
+    solution: "Le droit d'accéder aux informations relatives à l'environnement et de participer à l'élaboration des décisions publiques qui ont une incidence sur l'environnement."
+    commentaire: "L'information et la participation sont des droits garantis par la Charte."
+  - enonce: "Une élève trie ses déchets et réduit ses emballages. Quel article illustre ce comportement ?"
+    solution: "Le devoir de chacun de prendre part à la préservation et à l'amélioration de l'environnement (article 2)."
+    commentaire: "Un devoir qui concerne chaque personne, pas seulement l'État."
+contreExemples:
+  - enonce: "« La Charte de l'environnement est une simple déclaration d'intention sans valeur juridique. »"
+    pourquoiFaux: "Elle a valeur constitutionnelle : une loi doit la respecter et le Conseil constitutionnel peut la faire valoir."
+  - enonce: "« Seul l'État a des devoirs envers l'environnement. »"
+    pourquoiFaux: "L'article 2 affirme que toute personne a le devoir de prendre part à la préservation et à l'amélioration de l'environnement."
+erreursFrequentes:
+  - erreur: "Confondre Charte de l'environnement et loi sur l'environnement."
+    cause: "Les deux parlent d'environnement."
+    commentAider: "La Charte est de rang constitutionnel ; une loi est inférieure à la Constitution et doit la respecter."
+  - erreur: "Confondre prévention et précaution."
+    cause: "Les deux mots se ressemblent."
+    commentAider: "Prévention : on agit contre un risque connu. Précaution : on agit malgré une incertitude scientifique quand un dommage grave et irréversible est possible."
+expliquer:
+  - "Comparer avec la devise du collège ou le règlement : un texte général fixe des principes, ensuite on adapte les règles pour les appliquer."
+  - "Faire retrouver sur le texte de la Charte deux droits et deux devoirs, et chercher une situation concrète pour chacun."
+  - "Pour le brevet, savoir expliquer ce qu'est la Charte, sa valeur et deux principes."
+questions:
+  - question: "Quelle valeur a la Charte de l'environnement ?"
+    reponseAttendue: "Une valeur constitutionnelle : elle fait partie des textes auxquels la Constitution renvoie."
+  - question: "Que dit l'article 1 de la Charte ?"
+    reponseAttendue: "« Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé »."
+  - question: "Quelle différence entre prévention et précaution ?"
+    reponseAttendue: "Prévention : agir contre un risque connu ; précaution : agir malgré l'incertitude lorsqu'un dommage grave et irréversible est possible."
+  - question: "Quel devoir la Charte donne-t-elle à chacun ?"
+    reponseAttendue: "Prendre part à la préservation et à l'amélioration de l'environnement."
+vocabulaire:
+  - terme: "Charte de l'environnement"
+    definition: "Texte de valeur constitutionnelle qui énonce des droits et devoirs relatifs à l'environnement."
+  - terme: "principe de précaution"
+    definition: "Principe selon lequel on prend des mesures proportionnées quand un dommage grave et irréversible est possible, même sans certitude scientifique."
+  - terme: "pollueur-payeur"
+    definition: "Principe selon lequel celui qui cause un dommage à l'environnement doit contribuer à le réparer."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque les écodélégués et les objectifs de développement durable de l'ONU. On peut aussi lire la Charte
+  en entier (elle est courte) et chercher comment le développement durable est évoqué.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Dix articles, citations des articles 1 et 2, 1er mars 2005 / programme 2004 formulés sans contradiction ; vérifié."
+  majLe: 2026-12-02

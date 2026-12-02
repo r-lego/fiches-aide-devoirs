@@ -1,0 +1,109 @@
+id: emc/citoyennete-active-engagement-3e
+titre: "Citoyenneté active : élections, référendum et formes d'engagement"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.acteurs-engagement-collectif.citoyennete-active-elections-referendum
+prerequis:
+  - emc/representation-vote-6e
+  - emc/constitution-ve-republique-3e
+voirAussi:
+  - emc/opinion-publique-sondages-3e
+  - emc/lanceurs-d-alerte-3e
+dureeLecture: 8
+enBref: >
+  Les campagnes électorales et référendaires sont des moments décisifs de la vie démocratique ; le vote n'est pas obligatoire
+  mais marque un engagement dans la cité. L'engagement prend aussi d'autres formes : politique, syndical, associatif, humanitaire,
+  scolaire, dans les institutions, et la liberté de manifester permet d'exprimer ses opinions.
+programme:
+  attendus:
+    - "Comprendre que les campagnes électorales et référendaires sont des occasions de débats et des moments décisifs de la vie démocratique ; le vote n'est pas obligatoire, mais marque un engagement au sein de la cité."
+    - "Connaître les différentes élections (présidentielle, législatives, sénatoriales, régionales, départementales, municipales, européennes) et leurs temporalités et modalités."
+    - "Connaître les formes traditionnelles de l'engagement : engagement politique et exercice d'un mandat, engagement syndical, associatif ou humanitaire, démocratie scolaire."
+    - "Connaître l'engagement dans les institutions (armée, police, justice, éducation)."
+    - "Comprendre que la liberté de manifester permet d'exprimer ses opinions et de faire pression sur les gouvernements."
+  horsProgramme:
+    - "Les systèmes électoraux détaillés (modes de scrutin précis) : on retient les différences générales entre élections."
+    - "Faire campagne pour un parti ou prendre position sur un référendum : la fiche reste neutre."
+comprendre: |
+  Une démocratie vit de la participation des citoyens. Le **vote** n'est pas obligatoire en France, mais voter est une façon de
+  s'engager dans la cité. Il existe plusieurs élections : **présidentielle** (le Président est élu au suffrage universel direct,
+  pour cinq ans), **législatives** (députés), **sénatoriales** (sénateurs élus par des grands électeurs, c'est-à-dire au
+  suffrage indirect), **régionales**, **départementales**, **municipales** et **européennes**. Elles n'ont pas la même
+  périodicité ni les mêmes modalités. Pour voter, il faut être inscrit sur les listes électorales ; l'âge du vote est 18 ans.
+  Un **référendum** pose une question précise aux électeurs, qui répondent par oui ou par non. Les **campagnes** électorales et
+  référendaires sont des moments de débat entre les citoyens et entre les candidats ou les camps.
+  On peut aussi s'engager autrement : exercer un **mandat** (maire, conseiller…), participer à un **syndicat**, une **association**,
+  une action **humanitaire**, la **démocratie scolaire** (délégués de classe, conseil de la vie collégienne), ou rejoindre une **institution**
+  (armée, police, justice, éducation). La **liberté de manifester**, garantie, permet d'exprimer ses opinions et de faire pression sur les
+  gouvernements ; elle s'exerce dans le cadre de la loi, notamment avec une déclaration préalable.
+  Les délibérations des conseils municipaux sont publiques : chacun peut y assister.
+methode:
+  etapes:
+    - "Identifier la forme d'engagement étudiée : voter, se présenter, adhérer, manifester, s'engager dans une institution."
+    - "Repérer les règles (qui peut voter, comment, quand, quelles conditions)."
+    - "Retrouver l'objectif : choisir des représentants, décider sur un sujet, défendre une cause, aider."
+    - "Suivre le parcours d'un exemple : situation, mobilisation, débat, décision, application."
+    - "Conclure : en quoi cet engagement contribue-t-il à la vie démocratique ?"
+exemples:
+  - enonce: "Une élève de 14 ans veut participer à la vie démocratique. Quelles possibilités a-t-elle ?"
+    solution: "Elle ne peut pas encore voter (18 ans) mais peut devenir déléguée de classe, siéger au conseil de la vie collégienne, s'engager dans une association, ou assister à une séance publique du conseil municipal."
+    commentaire: "Illustre la démocratie scolaire et les formes traditionnelles d'engagement."
+  - enonce: "Associe : élection présidentielle, élection municipale, référendum. Que choisit-on dans chaque cas ?"
+    solution: "Présidentielle : le Président de la République, élu au suffrage universel direct. Municipale : l'équipe qui dirige la commune. Référendum : on répond par oui ou non à une question posée aux électeurs."
+    commentaire: "Le référendum n'est pas une élection de personnes."
+  - enonce: "Parcours d'une loi : la loi Veil de 1975. Quels sont les acteurs et les étapes ?"
+    solution: "Une situation (avortements clandestins), des mobilisations et des débats, un projet de loi défendu par la ministre de la Santé Simone Veil devant le Parlement fin 1974, la loi promulguée le 17 janvier 1975, puis son application."
+    commentaire: "Le programme propose de suivre le parcours d'une loi (loi Veil de 1975 ou loi sur le mariage pour tous de 2013) pour voir le jeu des acteurs et le contrôle de l'action publique."
+  - enonce: "Un syndicat organise une manifestation pour défendre les salaires. Quelle liberté s'exerce ?"
+    solution: "La liberté de manifester (et le droit syndical) : elle permet d'exprimer des opinions et de faire pression sur les gouvernements, dans le cadre de la loi."
+    commentaire: "La manifestation est une forme d'engagement collectif."
+contreExemples:
+  - enonce: "« Le vote est obligatoire en France. »"
+    pourquoiFaux: "Le vote n'est pas obligatoire, mais il marque un engagement dans la cité."
+  - enonce: "« Un référendum sert à élire un Président. »"
+    pourquoiFaux: "Un référendum pose une question aux électeurs qui répondent par oui ou non ; il n'élit pas une personne."
+  - enonce: "« S'engager, c'est forcément faire de la politique. »"
+    pourquoiFaux: "L'engagement peut être associatif, humanitaire, syndical, scolaire, ou dans des institutions comme l'armée, la police, la justice, l'éducation."
+erreursFrequentes:
+  - erreur: "Mélanger les élections et leurs périodicités."
+    cause: "Elles sont nombreuses et leur rythme diffère."
+    commentAider: "Faire un tableau : élection, ce qu'on élit, qui vote, durée du mandat. Recopier à partir d'une source officielle."
+  - erreur: "Croire que manifester n'est pas encadré."
+    cause: "On associe liberté à absence de règles."
+    commentAider: "Rappeler que manifester est une liberté garantie, exercée dans le cadre de la loi (déclaration préalable, respect de l'ordre public)."
+expliquer:
+  - "Faire le tableau des élections avec l'élève, puis vérifier qui était concerné par la dernière élection dans la famille."
+  - "Visiter ou regarder la retransmission d'une séance publique de conseil municipal : repérer qui parle, comment on vote, comment on décide."
+  - "Pour le brevet, savoir expliquer en quelques lignes pourquoi voter ou s'engager contribue à la vie démocratique, avec deux exemples d'engagement."
+questions:
+  - question: "Le vote est-il obligatoire ? Que signifie voter ?"
+    reponseAttendue: "Non ; mais voter marque un engagement au sein de la cité."
+  - question: "Cite les élections de la liste du programme."
+    reponseAttendue: "Présidentielle, législatives, sénatoriales, régionales, départementales, municipales, européennes."
+  - question: "Donne trois formes d'engagement collectif."
+    reponseAttendue: "Par exemple : engagement politique, syndical, associatif, humanitaire, démocratie scolaire, engagement dans une institution."
+  - question: "À quoi sert la liberté de manifester ?"
+    reponseAttendue: "À exprimer ses opinions et à faire pression sur les gouvernements, dans le cadre de la loi."
+  - question: "Qu'est-ce qu'un référendum ?"
+    reponseAttendue: "Une consultation où les électeurs répondent par oui ou non à une question précise."
+vocabulaire:
+  - terme: "suffrage universel direct"
+    definition: "Vote de tous les électeurs, qui choisissent eux-mêmes leurs représentants."
+  - terme: "référendum"
+    definition: "Vote par oui ou par non sur une question précise posée aux électeurs."
+  - terme: "mandat"
+    definition: "Fonction exercée par un élu pour une durée fixée."
+  - terme: "syndicat"
+    definition: "Organisation de personnes qui défendent leurs intérêts professionnels."
+pourAllerPlusLoin: |
+  Facultatif : le programme cite le service national universel parmi les dispositifs permettant de découvrir des formes d'engagement ;
+  son organisation ayant évolué, on peut se renseigner sur son état actuel. On peut aussi étudier un parcours d'engagement, par
+  exemple d'un maire ou d'un bénévole.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Loi Veil (17 janvier 1975), élections et SNU (prudence sur son état actuel) vérifiés ; rien à corriger."
+  majLe: 2026-12-02

@@ -1,0 +1,103 @@
+id: emc/information-desinformation-complotisme-3e
+titre: "Information, désinformation, complotisme et intelligences artificielles"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.acteurs-opinion.information-desinformation-complotisme
+prerequis:
+  - emc/opinion-publique-sondages-3e
+  - emc/emi-6e
+voirAussi:
+  - emc/guerre-informationnelle-cyberdefense-4e
+  - emc/emi-medias-sondages-ia-3e
+dureeLecture: 7
+enBref: >
+  L'information est un enjeu essentiel, tout particulièrement à l'ère du numérique et des intelligences artificielles. Il faut
+  distinguer information, erreur et désinformation, savoir comment la loi lutte contre la manipulation de l'information, voir
+  comment la désinformation peut nourrir le complotisme, et distinguer croyance, opinion et savoir.
+programme:
+  attendus:
+    - "Comprendre que l'information est un enjeu essentiel, tout particulièrement à l'ère du numérique et avec l'émergence des « intelligences artificielles »."
+    - "Étudier des exemples de désinformation et d'opérations de déstabilisation en s'appuyant sur la loi du 22 décembre 2018 relative à la lutte contre la manipulation de l'information."
+    - "Montrer comment la désinformation peut nourrir le complotisme, en lien notamment avec le racisme et l'antisémitisme."
+    - "Comprendre l'importance de l'établissement rigoureux des faits et de la distinction entre croyance, opinion et savoir."
+  horsProgramme:
+    - "Les détails techniques de fonctionnement des intelligences artificielles : non demandés."
+    - "Désigner des auteurs de désinformation à partir de l'actualité : la fiche présente des critères, pas des accusations."
+comprendre: |
+  Une **information** est un fait rapporté de façon exacte et vérifiable. Une **information fausse** peut circuler par erreur ; on
+  parle de **désinformation** quand elle est diffusée volontairement pour tromper ou nuire, parfois dans des **opérations de
+  déstabilisation** (faux comptes, faux sites, images truquées). À l'ère du numérique, tout circule vite et les **intelligences
+  artificielles** capables de produire des textes, des images ou des voix très réalistes rendent plus difficile de distinguer le
+  vrai du faux.
+  La loi du **22 décembre 2018** relative à la lutte contre la manipulation de l'information permet notamment, en période
+  électorale, de faire cesser la diffusion de fausses informations destinées à altérer la sincérité d'un scrutin.
+  Le **complotisme** est la tendance à tout expliquer par un complot caché, en rejetant les faits établis. La désinformation peut le
+  nourrir, et certaines théories du complot reprennent des préjugés racistes ou antisémites (par exemple le faux connu sous le nom de
+  « Protocoles des Sages de Sion », fabriqué au début du XXe siècle).
+  Pour s'en protéger, il faut établir les faits avec rigueur et distinguer la **croyance** (conviction sans preuve), l'**opinion**
+  (jugement personnel) et le **savoir** (fondé sur des faits vérifiés). Chacun a le droit d'avoir une opinion ; personne n'a le droit de modifier les faits.
+methode:
+  etapes:
+    - "Identifier la source : qui publie, quand, dans quel but ?"
+    - "Chercher d'autres sources fiables (médias reconnus, sites officiels, vérificateurs de faits) qui confirment ou non."
+    - "Examiner le contenu : date, lieu, preuves, images (une recherche d'image inversée peut révéler leur origine)."
+    - "Repérer les signaux d'alerte : émotion forte, absence de source, « on vous cache la vérité », explication unique à tout."
+    - "Classer : fait établi, opinion, rumeur, désinformation, théorie du complot ; puis décider de ne pas partager si le doute subsiste."
+exemples:
+  - enonce: "Une photo choquante circule en ligne avec une légende dramatique. Comment vérifier ?"
+    solution: "Retrouver la source de la photo (recherche d'image inversée), sa date et son lieu, chercher si des médias fiables ou des vérificateurs de faits en parlent ; ne pas partager avant."
+    commentaire: "Un réflexe simple d'établissement des faits."
+  - enonce: "Une image très réaliste montre une personnalité célèbre dans une situation invraisemblable. Que penser ?"
+    solution: "Elle peut avoir été créée par une intelligence artificielle ; on cherche la source d'origine et d'autres preuves avant de croire ou de partager."
+    commentaire: "Illustre le nouvel enjeu soulevé par le programme."
+  - enonce: "Classe : « L'eau bout à 100 °C au niveau de la mer », « Ce film est le meilleur de l'année », « Les médias nous mentent tous sur tout »."
+    solution: "Savoir (établi par la science) ; opinion (jugement personnel) ; croyance/complotisme (affirmation générale sans preuve)."
+    commentaire: "Illustre la distinction croyance, opinion, savoir."
+contreExemples:
+  - enonce: "« Une information partagée par mes amis est forcément fiable. »"
+    pourquoiFaux: "Le nombre de partages ne garantit pas l'exactitude : il faut vérifier la source et recouper."
+  - enonce: "« Douter de tout, c'est avoir de l'esprit critique. »"
+    pourquoiFaux: "L'esprit critique consiste à vérifier et à se fonder sur des faits établis ; douter de tout sans méthode conduit au complotisme."
+erreursFrequentes:
+  - erreur: "Confondre erreur et désinformation."
+    cause: "Les deux sont des informations fausses."
+    commentAider: "Demander : « Celui qui diffuse sait-il que c'est faux et veut-il tromper ? » Si oui, désinformation ; sinon, erreur."
+  - erreur: "Penser qu'on n'est pas concerné par la désinformation."
+    cause: "Confiance excessive dans son propre jugement."
+    commentAider: "Montrer ensemble un exemple où l'on s'est trompé ; la prudence est un réflexe, pas une honte."
+expliquer:
+  - "Utiliser une méthode en trois temps : qui parle, d'où le sait-il, qui d'autre le confirme ? et la répéter sur des exemples que l'élève rencontre."
+  - "Comparer le tri de l'information à celui des fruits : on regarde, on sent, on goûte avant de les donner aux autres ; on ne partage pas ce qu'on n'a pas vérifié."
+  - "Pour le brevet, savoir définir désinformation et complotisme, donner un exemple et citer la loi du 22 décembre 2018."
+questions:
+  - question: "Quelle différence entre information fausse par erreur et désinformation ?"
+    reponseAttendue: "La désinformation est diffusée volontairement pour tromper ou nuire ; l'erreur n'est pas intentionnelle."
+  - question: "Que permet la loi du 22 décembre 2018 ?"
+    reponseAttendue: "Lutter contre la manipulation de l'information, notamment en période électorale (faire cesser la diffusion de fausses informations destinées à altérer un scrutin)."
+  - question: "En quoi les intelligences artificielles posent-elles un nouveau défi pour l'information ?"
+    reponseAttendue: "Elles peuvent produire des textes, images ou voix très réalistes, ce qui rend plus difficile de distinguer le vrai du faux."
+  - question: "Quelle différence entre croyance, opinion et savoir ?"
+    reponseAttendue: "Croyance : conviction sans preuve ; opinion : jugement personnel ; savoir : fondé sur des faits vérifiés."
+  - question: "Comment la désinformation peut-elle nourrir le complotisme ?"
+    reponseAttendue: "En diffusant de fausses explications qui désignent des coupables cachés, parfois en reprenant des préjugés racistes ou antisémites."
+vocabulaire:
+  - terme: "désinformation"
+    definition: "Information fausse diffusée volontairement pour tromper ou nuire."
+  - terme: "complotisme"
+    definition: "Tendance à expliquer les événements par un complot caché, en rejetant les faits établis."
+  - terme: "esprit critique"
+    definition: "Capacité à vérifier, comparer et juger une information avec méthode."
+  - terme: "intelligence artificielle"
+    definition: "Ensemble de techniques informatiques qui permettent à des machines de produire des contenus (textes, images, voix) ou de réaliser des tâches de façon automatique."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque le travail de production d'une information rigoureuse (établir les faits). On peut tester des
+  outils de vérification (recherche d'image inversée, sites de vérification des faits) et s'intéresser aux règles européennes sur
+  l'intelligence artificielle.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Loi du 22 décembre 2018 et neutralité vérifiées ; rien à corriger."
+  majLe: 2026-12-02

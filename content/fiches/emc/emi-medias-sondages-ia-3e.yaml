@@ -1,0 +1,94 @@
+id: emc/emi-medias-sondages-ia-3e
+titre: "Éducation aux médias et à l'information en 3e : médias, sondages, IA et débats en ligne"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.transversaux.emi-medias-sondages-ia
+prerequis:
+  - emc/opinion-publique-sondages-3e
+  - emc/information-desinformation-complotisme-3e
+voirAussi:
+  - emc/emi-6e
+dureeLecture: 5
+enBref: >
+  L'éducation aux médias et à l'information de 3e rassemble cinq points : le rôle des médias, les sondages, le couple
+  information/désinformation, l'intelligence artificielle et les débats en ligne. L'objectif est d'apprendre à s'informer, à vérifier
+  et à débattre en respectant des règles, en ligne comme hors ligne.
+programme:
+  attendus:
+    - "Comprendre le rôle des médias dans la démocratie (informer, permettre le débat)."
+    - "Savoir lire un sondage avec esprit critique et distinguer information et désinformation."
+    - "Connaître les enjeux de l'intelligence artificielle pour l'information."
+    - "Participer à un débat en ligne en respectant des règles et en vérifiant ses sources."
+  horsProgramme:
+    - "Les détails techniques de fonctionnement des algorithmes et des intelligences artificielles : non demandés."
+    - "Juger de la ligne éditoriale d'un média précis : la fiche donne des critères, pas d'avis."
+comprendre: |
+  Les **médias** (presse écrite, radio, télévision, sites d'information, réseaux sociaux) informent les citoyens et permettent le
+  débat public : sans information fiable, il est difficile de voter ou de débattre. Pour être fiables, les médias professionnels respectent des
+  règles (vérifier les faits, citer leurs sources, distinguer information et commentaire). Les **réseaux sociaux** diffusent aussi
+  des contenus, mais n'ont pas toutes ces règles : chacun peut y publier et l'algorithme met en avant certains contenus.
+  Les **sondages** estiment l'opinion publique (voir la fiche sur l'opinion publique). Le couple **information/désinformation**
+  oppose les faits vérifiés aux contenus faux diffusés pour tromper. L'**intelligence artificielle** peut aider à s'informer, mais aussi
+  produire de faux contenus réalistes ou des erreurs présentées avec assurance : il faut vérifier ses réponses.
+  Les **débats en ligne** sont possibles et utiles, mais demandent des règles : respecter les personnes, argumenter, citer ses
+  sources, ne pas insulter (l'injure, le harcèlement et la haine en ligne sont punis par la loi).
+methode:
+  etapes:
+    - "Se demander qui produit l'information (média professionnel, institution, particulier) et quelles règles il suit."
+    - "Vérifier avec au moins deux sources indépendantes."
+    - "Lire un sondage avec les bonnes questions : qui, combien, quelle question, quand."
+    - "Vérifier un contenu généré par IA en le recoupant avec des sources fiables."
+    - "Débattre en ligne : écouter, argumenter, citer, rester respectueux, signaler les abus."
+exemples:
+  - enonce: "Un élève recherche une information sur un événement récent. Comment procéder ?"
+    solution: "Comparer au moins deux sources fiables et indépendantes (médias reconnus, sources officielles), regarder la date, et distinguer faits et commentaires."
+    commentaire: "Réflexe de base d'éducation à l'information."
+  - enonce: "Un outil d'intelligence artificielle répond à une question d'histoire avec une date précise. Peut-on s'y fier ?"
+    solution: "Non, pas sans vérifier : l'outil peut se tromper tout en répondant avec assurance. On recoupe avec une source fiable (manuel, site officiel, encyclopédie)."
+    commentaire: "L'IA est un outil, pas une source qui garantit l'exactitude."
+  - enonce: "Dans un débat en ligne, un participant insulte les autres. Que faire ?"
+    solution: "Ne pas répondre par l'insulte, rappeler les règles, signaler le message à la plateforme ; l'injure est punie par la loi."
+    commentaire: "Relie le débat en ligne à la liberté d'expression et à ses limites."
+contreExemples:
+  - enonce: "« Tout ce qui est publié sur Internet vaut une information vérifiée. »"
+    pourquoiFaux: "N'importe qui peut publier : il faut vérifier la source et recouper."
+  - enonce: "« Une réponse d'intelligence artificielle est toujours exacte. »"
+    pourquoiFaux: "Elle peut contenir des erreurs ou des inventions présentées comme sûres ; il faut vérifier."
+erreursFrequentes:
+  - erreur: "Se contenter de la première réponse trouvée."
+    cause: "Rapidité et confiance dans le premier résultat."
+    commentAider: "Imposer la règle des deux sources indépendantes avant de conclure."
+  - erreur: "Croire que débat en ligne signifie liberté totale."
+    cause: "Sentiment d'anonymat."
+    commentAider: "Rappeler les limites : injure, harcèlement, provocation à la haine sont punis en ligne comme hors ligne."
+expliquer:
+  - "Faire un jeu de piste : choisir une information du jour et retrouver, à deux, sa source d'origine et deux confirmations."
+  - "Expérimenter ensemble un outil d'IA avec une question dont on connaît la réponse : on regarde si elle est exacte et comment la vérifier."
+  - "Pour le brevet, savoir expliquer par écrit en quelques lignes comment s'informer et se protéger de la désinformation."
+questions:
+  - question: "Quel est le rôle des médias en démocratie ?"
+    reponseAttendue: "Informer les citoyens et permettre le débat public."
+  - question: "Pourquoi faut-il vérifier une réponse d'intelligence artificielle ?"
+    reponseAttendue: "Elle peut contenir des erreurs ou des inventions présentées avec assurance."
+  - question: "Cite deux règles d'un débat en ligne."
+    reponseAttendue: "Par exemple : respecter les personnes, argumenter et citer ses sources, ne pas insulter, signaler les abus."
+  - question: "Quelles précautions prendre devant un sondage ?"
+    reponseAttendue: "Vérifier qui l'a réalisé, l'échantillon, la question posée et la date."
+vocabulaire:
+  - terme: "média"
+    definition: "Moyen de diffuser de l'information à un large public (presse, radio, télévision, sites, réseaux sociaux)."
+  - terme: "algorithme"
+    definition: "Suite d'instructions qui décide, par exemple, quels contenus sont mis en avant sur un réseau social."
+  - terme: "source"
+    definition: "Origine d'une information : document, personne, institution ou média qui la fournit."
+pourAllerPlusLoin: |
+  Facultatif : le programme évoque la Semaine de la presse et des médias dans l'école, les médias scolaires et les compétences
+  numériques (cadre de référence des compétences numériques). On peut s'informer auprès de l'établissement.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "Cinq éléments de l'item couverts ; rien à corriger."
+  majLe: 2026-12-02

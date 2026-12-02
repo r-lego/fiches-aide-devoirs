@@ -29,8 +29,8 @@ comprendre: |
   citoyen de 1789, le préambule de la Constitution de 1946 et la Charte de l'environnement) ; en dessous, les traités internationaux
   régulièrement ratifiés, puis les lois votées par le Parlement, puis les règlements (décrets, arrêtés). Une règle inférieure ne
   peut pas contredire une règle supérieure.
-  Le **Conseil constitutionnel** vérifie qu'une loi respecte la Constitution et les droits qu'elle garantit ; il a reconnu la valeur
-  constitutionnelle de la Déclaration de 1789 et du préambule de 1946 par une décision du 16 juillet 1971. Le **Défenseur des droits**,
+  Le **Conseil constitutionnel** vérifie qu'une loi respecte la Constitution et les droits qu'elle garantit ; par une décision du 16 juillet 1971, il a
+  reconnu la valeur constitutionnelle du préambule de la Constitution de 1958, qui renvoie à la Déclaration de 1789 et au préambule de 1946. Le **Défenseur des droits**,
   autorité indépendante, veille au respect des droits et des libertés.
   Exemple du programme : les **lieux de privation de liberté** (prison, centre de rétention, hôpital psychiatrique, locaux de garde à vue)
   sont soumis à des contrôles, parce que priver quelqu'un de sa liberté ne doit se faire que dans le cadre de la loi, dans le respect de sa dignité.
@@ -91,5 +91,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : décision du Conseil constitutionnel du 16 juillet 1971 reformulée (elle reconnaît la valeur constitutionnelle du préambule de 1958, qui renvoie à 1789 et 1946) ; le reste vérifié (hiérarchie, bloc de constitutionnalité)."
   majLe: 2026-12-02

@@ -27,13 +27,13 @@ comprendre: |
   Une **Constitution** est le texte juridique placé au sommet de la hiérarchie des normes. Elle fixe l'organisation des pouvoirs publics,
   garantit les droits et libertés et détermine la **séparation des pouvoirs** : le pouvoir **législatif** (le Parlement, composé
   de l'Assemblée nationale et du Sénat, qui vote les lois et contrôle le gouvernement), le pouvoir **exécutif** (le Président de la République
-  et le gouvernement, dirigé par le Premier ministre, qui conduit la politique de la Nation) et l'**autorité judiciaire** (les juges).
+  et le gouvernement, dirigé par le Premier ministre, qui conduit la politique de la Nation) et l'**autorité judiciaire** (les juges, dont la Constitution garantit l'indépendance).
   Le Parlement contrôle l'action du gouvernement (questions, commissions d'enquête, possibilité de le renverser par une motion de censure).
   La Constitution actuelle, celle de la **Ve République**, date de **1958**. Elle renvoie à d'autres textes qui ont aussi une valeur
   constitutionnelle : la **Déclaration des droits de l'homme et du citoyen de 1789**, le **préambule de la Constitution de 1946** et la
   **Charte de l'environnement**. Le **Conseil constitutionnel** veille à ce que les lois les respectent.
   Elle a été modifiée plusieurs fois, ce qui montre le caractère évolutif de la République : élection du Président au suffrage
-  universel direct (1962), parité (1999), quinquennat (2000), décentralisation (2003), Charte de l'environnement, réforme de 2008.
+  universel direct (1962), importance accrue du Conseil constitutionnel (1971, amplifiée par la réforme de 2008), parité (1999), quinquennat (2000), décentralisation (2003), Charte de l'environnement, réforme de 2008.
 methode:
   etapes:
     - "Identifier l'institution étudiée (Parlement, gouvernement, Président, Conseil constitutionnel, juges) et son rôle."
@@ -101,5 +101,9 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : ajout de 1971 (Conseil constitutionnel) à la liste des révisions, présent dans l'extrait mais absent du texte."
+      - "comprendre : ajout de l'indépendance de l'autorité judiciaire (attendu lié à la QPC)."
   majLe: 2026-12-02

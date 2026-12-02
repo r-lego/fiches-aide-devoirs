@@ -87,5 +87,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "Lois du 13 avril 2016 et du 2 mars 2022, article 4 de 1789 et numéros d'aide vérifiés ; sujet traité avec mesure."
   majLe: 2026-12-02

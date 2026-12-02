@@ -33,7 +33,7 @@ describe('programmeEnVigueur : table de transition', () => {
   }
 
   it('renvoie null pour une matière non couverte ou une année sans programme', () => {
-    expect(programmeEnVigueur('6e', 'histoire-geo', '2026-2027', programmes)).toBeNull();
+    expect(programmeEnVigueur('6e', 'physique-chimie', '2026-2027', programmes)).toBeNull();
     expect(programmeEnVigueur('6e', 'maths', '2024-2025', programmes)).toBeNull();
   });
 });

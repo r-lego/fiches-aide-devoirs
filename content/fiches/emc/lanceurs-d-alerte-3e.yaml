@@ -1,0 +1,95 @@
+id: emc/lanceurs-d-alerte-3e
+titre: "Lanceurs d'alerte : informer au risque de prendre des risques"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.acteurs-opinion.lanceurs-d-alerte
+prerequis:
+  - emc/information-desinformation-complotisme-3e
+voirAussi:
+  - emc/libertes-individuelles-collectives-4e
+dureeLecture: 5
+enBref: >
+  Les médias sociaux sont un lieu de débats et de mobilisations. Dans ce contexte, des lanceurs d'alerte prennent des risques
+  pour informer leurs concitoyens d'un danger ou d'une irrégularité. La loi du 21 mars 2022 vise à améliorer leur protection.
+programme:
+  attendus:
+    - "Savoir que les médias sociaux sont un lieu de débats et de mobilisations."
+    - "Comprendre le rôle des lanceurs d'alerte, qui prennent des risques pour informer leurs concitoyens."
+    - "Analyser des exemples d'alerte ou de mobilisation (le mouvement #MeToo, les affaires financières ; le cas de Chelsea Manning ou celui d'Irène Frachon) en s'appuyant sur la loi du 21 mars 2022 visant à améliorer la protection des lanceurs d'alerte."
+  horsProgramme:
+    - "Le détail technique des procédures d'alerte : on retient les grandes étapes."
+    - "Porter un jugement personnel sur les personnes citées : la fiche présente les faits et le cadre légal."
+comprendre: |
+  Un **lanceur d'alerte** est une personne qui signale ou révèle, de bonne foi et sans contrepartie financière directe, des
+  informations sur un danger ou un grave manquement qu'elle a constatés : un crime ou un délit, une menace ou un préjudice pour l'intérêt
+  général, une violation grave du droit. Elle prend souvent des risques (perte d'emploi, poursuites, pressions) pour informer ses
+  concitoyens.
+  Le droit protège de mieux en mieux ces personnes : la **loi du 21 mars 2022** visant à améliorer la protection des lanceurs
+  d'alerte précise leur statut et prévoit des canaux de signalement (en interne, auprès d'autorités, voire publiquement dans certains
+  cas) ; le Défenseur des droits peut les orienter. Il y a des conditions : on doit agir de bonne foi, sans contrepartie financière.
+  Le programme cite des exemples différents. **Irène Frachon**, pneumologue, a alerté sur les dangers du Mediator, médicament
+  retiré du marché en 2009. **Chelsea Manning**, analyste militaire américaine, a transmis des documents confidentiels à WikiLeaks en 2010,
+  ce qui lui a valu une condamnation par la justice militaire américaine. Ces cas montrent que le droit et le sort des lanceurs
+  d'alerte varient selon les pays et les situations. Les médias sociaux peuvent aussi relayer des **mobilisations** (par exemple #MeToo, à
+  partir d'octobre 2017), mais une alerte relayée en ligne doit être vérifiée.
+methode:
+  etapes:
+    - "Identifier le danger ou le manquement signalé et pour qui il est important."
+    - "Identifier qui alerte, de quelle manière (auprès de qui) et avec quels risques."
+    - "Vérifier si les faits ont été établis (enquêtes, décisions de justice, sources indépendantes)."
+    - "Rappeler le cadre légal (loi du 21 mars 2022) et les protections prévues."
+    - "Distinguer l'alerte d'un simple témoignage ou d'une rumeur."
+exemples:
+  - enonce: "Irène Frachon alerte sur les risques d'un médicament. Pourquoi la qualifie-t-on de lanceuse d'alerte ?"
+    solution: "Parce qu'elle a révélé de bonne foi un danger pour la santé publique (le Mediator, retiré du marché en 2009), au risque de pressions, pour informer le public."
+    commentaire: "Exemple cité par le programme."
+  - enonce: "Chelsea Manning diffuse des documents militaires confidentiels. En quoi son cas est-il différent d'une alerte en France protégée par la loi de 2022 ?"
+    solution: "Il s'est déroulé aux États-Unis, dans un cadre juridique différent ; les conditions de protection d'un lanceur d'alerte dépendent du droit de chaque pays."
+    commentaire: "Le cas est cité par le programme ; il montre que ce droit varie selon les pays."
+  - enonce: "Un message dénonçant un scandale devient viral. Faut-il le partager tout de suite ?"
+    solution: "Non : une mobilisation en ligne doit s'appuyer sur des faits vérifiés ; on cherche d'abord si des sources fiables confirment l'information."
+    commentaire: "Relie le thème à l'éducation à l'information."
+contreExemples:
+  - enonce: "« Un lanceur d'alerte est quelqu'un qui diffuse n'importe quelle rumeur pour se faire connaître. »"
+    pourquoiFaux: "Un lanceur d'alerte agit de bonne foi, sans contrepartie financière directe, pour signaler un danger ou un grave manquement."
+  - enonce: "« Les lanceurs d'alerte sont protégés de la même façon dans tous les pays. »"
+    pourquoiFaux: "La protection dépend du droit de chaque pays ; en France, elle repose notamment sur la loi du 21 mars 2022."
+erreursFrequentes:
+  - erreur: "Confondre lanceur d'alerte et simple dénonciation ou rumeur."
+    cause: "Le mot « alerte » est employé largement."
+    commentAider: "Demander : « Les faits sont-ils vérifiables ? La personne agit-elle de bonne foi pour l'intérêt général ? »"
+  - erreur: "Croire qu'un lanceur d'alerte n'a aucun risque."
+    cause: "On ne voit que le résultat positif."
+    commentAider: "Rappeler que le risque est réel (poursuites, pressions) et que la loi a pour but de mieux protéger."
+expliquer:
+  - "Raconter un cas du programme en trois temps : le danger, l'alerte, ce qui s'est passé ensuite (enquête, mesures, protections)."
+  - "Discuter à partir d'un exemple de l'école : si un élève constate un danger (matériel défectueux), à qui peut-il le signaler ?"
+  - "Pour le brevet, savoir définir lanceur d'alerte et citer un exemple et la loi du 21 mars 2022."
+questions:
+  - question: "Qu'est-ce qu'un lanceur d'alerte ?"
+    reponseAttendue: "Une personne qui signale ou révèle de bonne foi, sans contrepartie financière directe, un danger ou un grave manquement dont elle a connaissance."
+  - question: "Quelle loi de 2022 protège les lanceurs d'alerte ?"
+    reponseAttendue: "La loi du 21 mars 2022 visant à améliorer la protection des lanceurs d'alerte."
+  - question: "Cite un exemple de lanceur d'alerte donné par le programme."
+    reponseAttendue: "Irène Frachon (Mediator) ou Chelsea Manning."
+  - question: "Pourquoi faut-il vérifier une alerte relayée sur les réseaux sociaux ?"
+    reponseAttendue: "Pour éviter de diffuser une rumeur ou de la désinformation et s'assurer que les faits sont établis."
+vocabulaire:
+  - terme: "lanceur d'alerte"
+    definition: "Personne qui signale de bonne foi, sans contrepartie financière directe, un danger ou un grave manquement."
+  - terme: "mobilisation"
+    definition: "Action collective de personnes qui se rassemblent pour défendre une cause, y compris en ligne."
+  - terme: "Défenseur des droits"
+    definition: "Autorité indépendante qui peut notamment orienter et protéger les lanceurs d'alerte."
+pourAllerPlusLoin: |
+  Facultatif : le programme cite aussi des affaires financières. On peut chercher les trois canaux de signalement (interne, externe,
+  divulgation publique) et le rôle du Défenseur des droits.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "exemples : « au risque de poursuites » remplacé par « au risque de pressions » pour Irène Frachon (fait non vérifié avec certitude)."
+      - "Mediator 2009, loi du 21 mars 2022, Manning 2010 et #MeToo 2017 vérifiés."
+  majLe: 2026-12-02

@@ -88,5 +88,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "VIGINUM (2021, SGDSN), ANSSI et définitions vérifiés ; rien à corriger."
   majLe: 2026-12-02

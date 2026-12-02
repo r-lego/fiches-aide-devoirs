@@ -1,0 +1,96 @@
+id: emc/opinion-publique-sondages-3e
+titre: "Démocratie délibérative et opinion publique : médias et sondages"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.acteurs-opinion.democratie-deliberative-opinion-publique
+prerequis:
+  - emc/representation-vote-6e
+  - emc/emi-6e
+voirAussi:
+  - emc/information-desinformation-complotisme-3e
+  - emc/emi-medias-sondages-ia-3e
+dureeLecture: 6
+enBref: >
+  La démocratie est un régime où l'opinion publique joue un rôle capital. Elle s'exprime par l'intermédiaire des médias, dont les
+  médias sociaux, et on essaie de la saisir par des sondages de natures diverses. Savoir lire un sondage demande un regard
+  critique : qui l'a commandé, qui a été interrogé, quelle question a été posée.
+programme:
+  attendus:
+    - "Comprendre que la démocratie est un régime où l'opinion publique joue un rôle capital."
+    - "Savoir que l'opinion publique s'exprime par l'intermédiaire des médias, dont les médias sociaux, et qu'on essaie de la saisir par des sondages de natures diverses."
+    - "Développer l'esprit critique à partir d'une réflexion sur la notion d'opinion publique ainsi que sur la conception, la conduite et le rôle des sondages."
+  horsProgramme:
+    - "Les calculs statistiques des sondages (marge d'erreur précise) : on retient l'idée qu'un sondage a des limites."
+    - "Commenter des résultats de sondage sur des sujets politiques actuels : la fiche reste neutre."
+comprendre: |
+  Dans une **démocratie**, le pouvoir vient du peuple, qui s'exprime par le vote, mais aussi entre deux élections : par le débat
+  public, les manifestations, les médias, les pétitions. L'ensemble des opinions partagées par une partie importante de la population sur
+  une question s'appelle l'**opinion publique**. Elle compte : les gouvernants et les élus en tiennent compte, et la liberté de la presse
+  et de débattre est donc essentielle. Une démocratie qui donne une large place à la discussion avant de décider est dite
+  **délibérative** (par exemple la Convention citoyenne pour le climat de 2019-2020, qui a réuni 150 citoyens tirés au sort pour formuler des propositions).
+  Pour connaître l'opinion publique, on utilise des **sondages** : on interroge un échantillon de personnes, choisi pour représenter
+  la population. Mais un sondage n'est pas le vote : il dépend de la façon dont l'échantillon a été constitué, de la formulation des
+  questions, du moment, et il comporte une **marge d'erreur**. Les médias sociaux amplifient certaines opinions et peuvent donner
+  une impression trompeuse de ce que pensent « les gens ». Il faut donc distinguer croyance, opinion et savoir.
+methode:
+  etapes:
+    - "Identifier la source : qui a commandé et réalisé le sondage ?"
+    - "Regarder l'échantillon : combien de personnes ? comment ont-elles été choisies ? Sont-elles représentatives ?"
+    - "Lire la question exacte : est-elle neutre ou orientée ?"
+    - "Vérifier la date, la marge d'erreur et ce que le sondage permet (ou non) de conclure."
+    - "Conclure avec prudence : un sondage éclaire l'opinion à un moment donné, il ne prédit pas ni ne remplace le vote."
+exemples:
+  - enonce: "Un sondage interroge 1 000 personnes choisies pour représenter la population française. Peut-on dire qu'il indique ce que pensent tous les Français ?"
+    solution: "On peut dire qu'il donne une indication de l'opinion à un moment donné, avec une marge d'erreur. Il ne dit pas ce que pense chacun et ne remplace pas un vote."
+    commentaire: "Un échantillon représentatif permet d'estimer, pas de savoir exactement."
+  - enonce: "Deux sondages posent respectivement la question « Êtes-vous favorable à cette mesure ? » et « Êtes-vous favorable à cette mesure qui protégera l'environnement ? ». Qu'en conclure ?"
+    solution: "La formulation de la question influence les réponses ; la seconde est orientée. Il faut toujours lire la question exacte."
+    commentaire: "Montre un biais fréquent des sondages."
+  - enonce: "Sur un réseau social, un message a beaucoup de « j'aime ». Cela prouve-t-il que la majorité des gens est d'accord ?"
+    solution: "Non : les réactions sur un réseau ne forment pas un échantillon représentatif ; elles reflètent les personnes actives sur ce réseau et ce que l'algorithme met en avant."
+    commentaire: "Distingue sondage et réactions en ligne."
+contreExemples:
+  - enonce: "« Un sondage, c'est comme une élection : le résultat est certain. »"
+    pourquoiFaux: "Un sondage est une estimation à un moment donné, avec une marge d'erreur. Seul le vote exprime la décision des électeurs."
+  - enonce: "« L'opinion publique, c'est ce que disent les médias. »"
+    pourquoiFaux: "Les médias contribuent à l'exprimer et à la façonner, mais l'opinion publique est celle des citoyens ; on essaie de la mesurer par des sondages et d'autres moyens."
+erreursFrequentes:
+  - erreur: "Confondre opinion, croyance et savoir."
+    cause: "Tout se dit « je pense que »."
+    commentAider: "Distinguer : savoir (établi par des faits vérifiés), opinion (jugement personnel argumenté), croyance (conviction sans preuve). Demander : « Comment le sait-on ? »"
+  - erreur: "Prendre un pourcentage de sondage pour un fait établi."
+    cause: "Les chiffres donnent une impression de précision."
+    commentAider: "Toujours demander : qui, combien, quand, quelle question ? et ne retenir que ce que le sondage permet de conclure."
+expliquer:
+  - "Faire un mini-sondage dans la classe ou la famille avec deux formulations différentes de la même question et comparer les résultats : on voit l'effet de la formulation."
+  - "Comparer l'échantillon d'un sondage avec une cuillère de soupe : si la soupe est bien mélangée, une cuillère suffit à savoir si elle est salée ; si elle n'est pas mélangée (échantillon mal choisi), l'estimation est fausse."
+  - "Pour le brevet, savoir expliquer en quelques lignes pourquoi l'opinion publique compte en démocratie et deux précautions pour lire un sondage."
+questions:
+  - question: "Pourquoi l'opinion publique joue-t-elle un rôle capital en démocratie ?"
+    reponseAttendue: "Parce que le pouvoir vient du peuple, et que les gouvernants tiennent compte de ce que pensent les citoyens entre deux élections."
+  - question: "Comment l'opinion publique s'exprime-t-elle ?"
+    reponseAttendue: "Par l'intermédiaire des médias, dont les médias sociaux, et on essaie de la saisir par des sondages."
+  - question: "Quelles questions se poser devant un sondage ?"
+    reponseAttendue: "Qui l'a commandé, combien de personnes et comment elles ont été choisies, quelle question a été posée, quand."
+  - question: "Quelle différence entre croyance, opinion et savoir ?"
+    reponseAttendue: "La croyance est une conviction sans preuve, l'opinion un jugement personnel, le savoir est fondé sur des faits vérifiés."
+vocabulaire:
+  - terme: "opinion publique"
+    definition: "Ensemble des opinions partagées par une partie importante de la population sur une question."
+  - terme: "sondage"
+    definition: "Enquête auprès d'un échantillon de personnes pour estimer l'opinion de l'ensemble de la population."
+  - terme: "échantillon représentatif"
+    definition: "Groupe de personnes choisi pour refléter la composition de la population."
+  - terme: "démocratie délibérative"
+    definition: "Démocratie qui donne une place importante à la discussion et à l'argumentation avant de décider."
+pourAllerPlusLoin: |
+  Facultatif : en période électorale, la publication des sondages est encadrée par la loi et contrôlée par la Commission des
+  sondages. On peut aussi chercher comment est conçu un sondage (choix de l'échantillon, formulation, redressement).
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "exemples : formulation de l'énoncé sur deux questions de sondage clarifiée ; contenu neutre."
+  majLe: 2026-12-02

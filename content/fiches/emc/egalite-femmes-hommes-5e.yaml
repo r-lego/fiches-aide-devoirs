@@ -31,7 +31,7 @@ comprendre: |
   féminins ou masculins, des écarts de salaire existent, et des stéréotypes (« les maths, c'est pour les garçons ») influencent
   l'orientation. L'État agit (lois, contrôles, actions à l'école) et les associations aussi ; c'est aussi un objectif de
   développement durable (**ODD5**, « Égalité entre les sexes »).
-  Pour l'adulte qui aide : distinguer toujours deux questions, « que dit le droit ? » et « que constate-t-on dans la réalité ? ».
+  Pour l'adulte qui aide : bien distinguer deux questions, « que dit le droit ? » et « que constate-t-on dans la réalité ? ».
 methode:
   etapes:
     - "Repérer le texte ou la donnée étudiée : une loi (avec sa date), un tableau de chiffres, un témoignage."
@@ -93,5 +93,8 @@ pourAllerPlusLoin: |
 meta:
   statut: genere
   generePar: "claude-code/redacteur-fiche@v1"
-  relecture: null
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : « distinguer toujours » remplacé par « bien distinguer » ; dates (1944, 1965, 1975, 1987, 2000) vérifiées."
   majLe: 2026-12-02

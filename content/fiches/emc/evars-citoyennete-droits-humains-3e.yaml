@@ -1,0 +1,96 @@
+id: emc/evars-citoyennete-droits-humains-3e
+titre: "Citoyenneté active et droits humains : égalité des droits et respect des personnes"
+matiere: emc
+rattachements:
+  - emc-c4-2024.emc.3e.transversaux.evars-citoyennete-active
+prerequis:
+  - emc/discrimination-inclusion-5e
+  - emc/citoyennete-active-engagement-3e
+voirAussi:
+  - emc/violences-sexistes-sexuelles-5e
+dureeLecture: 5
+enBref: >
+  La citoyenneté active peut s'appliquer à la défense des droits humains. Les droits humains concernent aussi la vie affective
+  et sexuelle : respect de chacun, égalité des droits, refus des discriminations. L'histoire récente montre que l'égalité des
+  droits s'est construite par des lois et des mobilisations.
+programme:
+  attendus:
+    - "Comprendre que la citoyenneté active passe par la défense des droits de chacun, y compris en lien avec la prise en compte de la sexualité dans la définition et le respect des droits humains."
+    - "Savoir que le droit interdit les discriminations liées à l'orientation sexuelle et à l'identité de genre, et que l'égalité des droits résulte de lois et de mobilisations."
+  horsProgramme:
+    - "Les débats de société sur des questions encore discutées : la fiche présente le cadre légal et les faits, sans prendre parti."
+    - "Les détails des lois étrangères : on retient que les droits varient selon les pays."
+comprendre: |
+  Les **droits humains** sont les droits reconnus à toute personne, sans distinction : la Déclaration universelle des droits de
+  l'homme (1948) affirme que tous les êtres humains naissent libres et égaux en dignité et en droits. Parmi eux, le respect de la vie
+  privée, de l'intimité et de la dignité, y compris dans la vie affective et sexuelle.
+  En France, la loi punit les discriminations fondées sur le sexe, l'orientation sexuelle ou l'identité de genre. Cette égalité des droits
+  est le fruit de l'histoire, de lois et de mobilisations de citoyens : par exemple la loi du 4 août 1982 a supprimé les dispositions du
+  Code pénal qui punissaient plus sévèrement les relations homosexuelles, et la loi du 17 mai 2013 a ouvert le mariage aux couples de personnes de même sexe.
+  Dans plusieurs pays du monde, les droits des personnes homosexuelles ou transgenres ne sont pas reconnus, et certains les
+  sanctionnent encore : la défense des droits humains reste donc un enjeu mondial.
+  La **citoyenneté active** consiste à agir : voter, s'engager dans une association de défense des droits, participer à un débat,
+  signaler une discrimination, respecter chacun dans sa classe, sur Internet et dans la vie. Elle repose sur le respect et le consentement
+  dans les relations avec les autres.
+methode:
+  etapes:
+    - "Identifier le droit en jeu (égalité, respect de la vie privée, interdiction de discriminer) et le texte qui le garantit."
+    - "Repérer ce que dit la loi en France, et si la situation est différente dans d'autres pays."
+    - "Chercher comment ce droit a été obtenu ou est défendu : lois, associations, mobilisations."
+    - "Repérer une action de citoyen possible (voter, s'informer, soutenir, signaler, respecter)."
+    - "Conclure par une phrase mesurée, appuyée sur des faits."
+exemples:
+  - enonce: "Que dit la Déclaration universelle des droits de l'homme (1948) à propos des droits de chacun ?"
+    solution: "Que tous les êtres humains naissent libres et égaux en dignité et en droits, sans distinction ; ce principe s'applique à tous, quelles que soient les différences."
+    commentaire: "Texte de référence pour les droits humains."
+  - enonce: "Une association aide des personnes victimes de discriminations liées à leur orientation sexuelle. Quelle forme d'engagement est-ce ?"
+    solution: "Un engagement associatif au service de la défense des droits humains : un exemple de citoyenneté active."
+    commentaire: "Relie les droits humains à l'engagement concret."
+  - enonce: "Un élève entend des moqueries sur l'orientation sexuelle d'un camarade. Que peut-il faire ?"
+    solution: "Ne pas participer, soutenir le camarade, rappeler que ces propos blessent et que les discriminations et injures sont punies par la loi, et en parler à un adulte si cela continue."
+    commentaire: "Une action simple de citoyen à l'échelle de la classe."
+contreExemples:
+  - enonce: "« L'égalité des droits a toujours existé, sans mobilisation. »"
+    pourquoiFaux: "L'égalité des droits s'est construite au fil du temps, par des lois et des mobilisations (par exemple la loi de 1982 ou celle de 2013)."
+  - enonce: "« Dans tous les pays, les personnes homosexuelles ont les mêmes droits qu'en France. »"
+    pourquoiFaux: "Les droits varient fortement d'un pays à l'autre ; dans plusieurs pays, ils ne sont pas reconnus."
+erreursFrequentes:
+  - erreur: "Confondre respect des personnes et accord avec toutes les opinions."
+    cause: "On croit que respecter, c'est être d'accord."
+    commentAider: "Distinguer : on respecte toujours les personnes et leurs droits, même si l'on n'a pas les mêmes opinions ; ce qui est interdit, ce sont les discriminations et l'injure."
+  - erreur: "Penser que ces sujets ne relèvent que de la vie privée."
+    cause: "Le sujet touche l'intimité."
+    commentAider: "Expliquer qu'il y a deux plans : la vie privée (protégée) et les droits humains (égalité, non-discrimination, dignité) qui relèvent du droit."
+expliquer:
+  - "Partir des droits de chacun à l'école : être respecté, ne pas être moqué, pouvoir parler à un adulte ; relier à la Déclaration universelle des droits de l'homme."
+  - "Construire une petite frise des dates de lois (1982, 2013) pour voir que l'égalité des droits est un processus."
+  - "Parler avec calme et neutralité : présenter la loi et les faits, laisser l'élève poser ses questions."
+questions:
+  - question: "Que dit la Déclaration universelle des droits de l'homme sur l'égalité ?"
+    reponseAttendue: "Que tous les êtres humains naissent libres et égaux en dignité et en droits."
+  - question: "Les discriminations liées à l'orientation sexuelle ou à l'identité de genre sont-elles permises en France ?"
+    reponseAttendue: "Non : la loi les interdit et les punit."
+  - question: "Pourquoi dit-on que l'égalité des droits est le résultat de mobilisations ?"
+    reponseAttendue: "Parce qu'elle a été obtenue par des lois qui ont suivi des débats et des actions de citoyens et d'associations."
+  - question: "Donne deux façons d'être un citoyen actif pour défendre les droits humains."
+    reponseAttendue: "Par exemple : voter, s'engager dans une association, signaler une discrimination, respecter les autres, s'informer."
+vocabulaire:
+  - terme: "droits humains"
+    definition: "Droits reconnus à toute personne, sans distinction, pour garantir sa dignité."
+  - terme: "citoyenneté active"
+    definition: "Fait d'agir et de s'engager pour faire vivre les droits et la démocratie."
+  - terme: "consentement"
+    definition: "Accord libre de la personne, qui peut toujours être refusé ou retiré."
+pourAllerPlusLoin: |
+  Facultatif : le programme invite à relier la citoyenneté active à la prise en compte de la sexualité dans la définition et le
+  respect des droits humains. On peut aussi chercher le rôle d'associations de défense des droits et d'institutions comme le
+  Défenseur des droits.
+meta:
+  statut: genere
+  generePar: "claude-code/redacteur-fiche@v1"
+  relecture:
+    verdict: ok
+    remarques:
+      - "comprendre : formulation de la loi du 4 août 1982 rendue exacte (suppression des dispositions pénales discriminatoires, et non « fin du délit d'homosexualité »)."
+      - "Loi du 17 mai 2013 et DUDH 1948 vérifiées."
+  majLe: 2026-12-02
