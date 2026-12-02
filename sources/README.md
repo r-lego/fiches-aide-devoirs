@@ -112,3 +112,19 @@ Choix de transcription :
 - Le programme est rédigé par cycle (thèmes A à E, « Connaissances » et « Compétences associées »). Les **intitulés** sont ceux du programme (annexe 3) ; la **répartition 4e / 3e** et l'`extrait` viennent des documents « attendus de fin d'année » Éduscol 2019, d'où `source.doc: reperes-annuels` (page = page du PDF d'attendus du niveau).
 - Le document « Repères annuels de progression en mathématiques au cycle 4 » (tableau par année, 2019) n'a pas été consulté : seuls les attendus 4e et 3e l'ont été.
 - Un item n'est créé que s'il figure dans les attendus du niveau. Les attendus du programme que ces documents placent en 5e (ou ne placent pas en 4e / 3e) ne sont pas transcrits.
+
+## hg-c3-2020 / hg-c4-2020 — histoire-géographie
+
+- **Texte** : programmes des cycles 3 et 4 (2015) consolidés, BO n°31 du 30 juillet 2020 (arrêté NOR MENE2018714A) : annexe 2 (cycle 3, partie « Histoire et géographie », p. 67-76) et annexe 3 (cycle 4, p. 78-90).
+- **Page officielle** : https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm
+- **Copies locales** : `pdfs/ensel714_annexe2_1312887.pdf`, `pdfs/ensel714_annexe3_1312891.pdf` (texte extrait dans `pdfs/txt/`).
+- **Application** : 6e jusqu'en 2026-2027 (nouveau programme de cycle 3 à la rentrée 2027, selon les sites académiques, à vérifier au BO) ; 5e-3e sans date de fin connue.
+- **Choix** : un item par thème (6e) ou par sous-thème des « repères annuels de programmation » (cycle 4) ; domaine `competences` pour les compétences travaillées communes.
+
+## emc-c3-2024 / emc-c4-2024 — EMC
+
+- **Texte** : arrêté du 29 mai 2024, BO n°24 du 13 juin 2024 — annexe « Programme d'enseignement moral et civique du cours préparatoire à la classe terminale… » (31 p.).
+- **Page officielle** : https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A
+- **Copie locale** : `pdfs/emc-2024-annexe-402159.pdf` (fournie par l'utilisateur ; texte extrait dans `pdfs/txt/`).
+- **Application** : 6e et 3e à la rentrée 2026 (Éduscol) ; 5e et 4e à la rentrée 2025 (à vérifier dans l'arrêté, l'annexe ne donne pas de calendrier).
+- **Choix** : un item par notion de la colonne « Notions abordées » ; enseignements transversaux (EMI, EDD, EVARS) d'après les lignes du niveau dans les tableaux p. 5-6 ; horaires indicatifs placés en `sousTitre`. Certains intitulés ont été reconstitués à partir d'une mise en tableau confuse dans l'extraction (signalés dans les rapports de transcription).

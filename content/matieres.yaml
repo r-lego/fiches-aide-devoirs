@@ -15,4 +15,10 @@
   couleur: "#a86a12"
   icone: globe
   ordre: 3
-  active: false
+  active: true
+- id: emc
+  nom: Enseignement moral et civique
+  couleur: "#2e6f5e"
+  icone: officiel
+  ordre: 4
+  active: true

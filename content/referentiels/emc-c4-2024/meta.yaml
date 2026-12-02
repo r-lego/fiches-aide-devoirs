@@ -1,0 +1,16 @@
+id: emc-c4-2024
+intitule: Programme d'enseignement moral et civique 2024, cycle 4 (5e, 4e, 3e)
+statut: en-vigueur
+matieres: [emc]
+source:
+  texte: Arrêté du 29 mai 2024 — annexe, programme d'enseignement moral et civique du CP à la terminale
+  bo: BO n°24 du 13 juin 2024
+  url: https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A
+  # Transcription faite sur l'annexe officielle (pdfs/emc-2024-annexe-402159.pdf, 31 p.).
+  annexes:
+    emc: https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A
+applications:
+  # Application progressive : rentrée 2026 en 6e et 3e (Éduscol) ; 5e et 4e dès la rentrée 2025.
+  - { niveau: 5e, debut: 2025-09-01 } # À VÉRIFIER (arrêté du 29 mai 2024)
+  - { niveau: 4e, debut: 2025-09-01 } # À VÉRIFIER (arrêté du 29 mai 2024)
+  - { niveau: 3e, debut: 2026-09-01 }

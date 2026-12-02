@@ -1,0 +1,278 @@
+# Transcription du programme d'enseignement moral et civique du cycle 4 (5e, 4e, 3e) — arrêté du 29 mai 2024, BO n°24 du 13 juin 2024, annexe.
+# Domaines = thèmes officiels de chaque niveau (la mention des horaires, ex. « (9-11 heures) », est reportée dans sousTitre) ;
+# un domaine « Enseignements transversaux » reprend les lignes du niveau des tableaux EMI / EDD (p. 5) et éducation à la vie affective, relationnelle et sexuelle (p. 6).
+# Item = une notion (ou un groupe de notions de la colonne « Notions abordées », joints par « , ») ; sousItems = puces de « Contenus d'enseignement » quand la notion en porte plusieurs.
+# Extraits = colonne « Contenus d'enseignement » du texte officiel (mise en forme des puces ôtée). Voir sources/README.md.
+programme: emc-c4-2024
+matiere: emc
+niveaux:
+  - niveau: 5e
+    domaines:
+      - id: egalite-discriminations
+        intitule: Agir pour l’égalité femmes-hommes et lutter contre les discriminations
+        sousTitre: 9-11 heures
+        items:
+          - id: egalite-femmes-hommes
+            intitule: Égalité femmes-hommes, égalité en droits, parité
+            extrait: "L’égalité entre les femmes et les hommes est un principe fondamental de la République française, garanti par la Constitution (article 3 du préambule de 1946 : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l’homme. »)…"
+            source: { doc: annexe, page: 16 }
+            motsCles: [égalité femmes-hommes, parité, stéréotypes de genre, violences sexistes et sexuelles, ODD5]
+          - id: discrimination-inclusion
+            intitule: Discrimination, inclusion
+            extrait: "la discrimination est un délit qui contrevient au principe d’égalité. Le Code pénal définit la discrimination comme « toute distinction opérée entre les personnes physiques » selon des critères liés à leur origine, à leur sexe, …"
+            source: { doc: annexe, page: 17 }
+            motsCles: [discrimination, inclusion, handicap, Défenseur des droits, Code pénal]
+          - id: racisme-antisemitisme-haine
+            intitule: Racisme, antisémitisme, antitsiganisme, xénophobie, haine anti-LGBT
+            extrait: "à la racine des agissements discriminatoires se trouvent des mécanismes d’exclusion (stéréotypes, préjugés, etc.) qui réduisent l’identité d’un individu à son appartenance à un groupe que l’on stigmatise."
+            source: { doc: annexe, page: 17 }
+            motsCles: [racisme, antisémitisme, xénophobie, stéréotypes, préjugés]
+          - id: harcelement
+            intitule: Harcèlement
+            extrait: "les agissements discriminatoires sont aussi à la racine du harcèlement, y compris du harcèlement en ligne (depuis 2022, le harcèlement scolaire est reconnu comme un délit)."
+            source: { doc: annexe, page: 17 }
+            motsCles: [harcèlement, cyberharcèlement, harcèlement scolaire, discours haineux]
+      - id: solidarite-echelles
+        intitule: La solidarité et ses échelles
+        sousTitre: 7-9 heures
+        items:
+          - id: solidarite-fraternite
+            intitule: Solidarité, fraternité
+            extrait: "Le principe de solidarité signifie que la Nation assure aux individus libres et égaux en droit une protection. Au nom de ce principe, lié à l’idéal de fraternité, l’État, les collectivités territoriales et la société civile (associations) unissent leurs forces …"
+            source: { doc: annexe, page: 17 }
+            motsCles: [solidarité, fraternité, impôt, associations, collectivités territoriales]
+            sousItems:
+              - id: solidarite-protection
+                intitule: Le principe de solidarité et la protection des individus
+                extrait: "Le principe de solidarité signifie que la Nation assure aux individus libres et égaux en droit une protection."
+                source: { doc: annexe, page: 17 }
+              - id: impot-solidarite-nationale
+                intitule: L’impôt et la solidarité nationale
+                extrait: "l’impôt traduit la participation des citoyennes et des citoyens à la solidarité nationale (impôts directs et indirects) ;"
+                source: { doc: annexe, page: 18 }
+              - id: solidarite-europe-monde
+                intitule: La solidarité à l’échelle de l’Union européenne et à l’échelle mondiale
+                extrait: "la solidarité s’exerce également à l’échelle de l’Union européenne et, dans le cadre de l’aide au développement (y compris durable), à l’échelle mondiale (institutions internationales et ONG) ;"
+                source: { doc: annexe, page: 18 }
+          - id: risques-sociaux-securite-sociale
+            intitule: Risques sociaux, Sécurité sociale
+            extrait: "les risques sociaux (maladie, accident, invalidité, grossesse non désirée, perte d’emploi, perte d’autonomie liée à l’âge) sont tous les événements auxquels les individus risquent de ne pouvoir faire face avec leurs seules ressources."
+            source: { doc: annexe, page: 18 }
+            motsCles: [risques sociaux, Sécurité sociale, santé publique, droit à la santé, CIDE]
+          - id: risques-environnementaux
+            intitule: Risques environnementaux
+            extrait: "les risques environnementaux (pollutions, incendies, catastrophes naturelles liées ou non au changement climatique) nécessitent la mobilisation de moyens à toutes les échelles, pour la prévention, la mise en sécurité des personnes, l’aide aux victimes et la reconstruction"
+            source: { doc: annexe, page: 18 }
+            motsCles: [risques environnementaux, catastrophes naturelles, sécurité civile, prévention]
+      - id: transversaux
+        intitule: Enseignements transversaux de la classe de cinquième
+        sousTitre: Éducation aux médias et à l’information, éducation au développement durable, éducation à la vie affective, relationnelle et sexuelle
+        items:
+          - id: emi-discours-haine-en-ligne
+            intitule: Discours de haine en ligne, lien avec les discriminations et cadre législatif
+            extrait: "Discours de haine en ligne, lien avec les discriminations et cadre législatif"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EMI, discours de haine, discriminations en ligne, cadre législatif]
+          - id: edd-solidarite-odd3
+            intitule: La solidarité en rapport avec l’ODD 3, la prévention de la santé publique, l’intervention publique face aux risques environnementaux
+            extrait: "La solidarité en rapport avec l’ODD 3, la prévention de la santé publique, l’intervention publique face aux risques environnementaux"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EDD, ODD 3, santé publique, prévention, risques environnementaux]
+          - id: evars-violences-sexistes-sexuelles
+            intitule: "Agir pour l’égalité femmes-hommes : les violences sexistes et sexuelles persistent, qui nécessitent l’action des pouvoirs publics et de la société civile"
+            extrait: "Agir pour l’égalité femmes-hommes : les violences sexistes et sexuelles persistent, qui nécessitent l’action des pouvoirs publics et de la société civile"
+            source: { doc: annexe, page: 6 }
+            motsCles: [éducation à la vie affective, violences sexistes et sexuelles, égalité femmes-hommes]
+          - id: evars-discriminations-sexe-orientation-genre
+            intitule: Discriminations liées au sexe, à l’orientation sexuelle et à l’identité de genre
+            extrait: "Discriminations liées au sexe, à l’orientation sexuelle et à l’identité de genre"
+            source: { doc: annexe, page: 6 }
+            motsCles: [éducation à la vie affective, discriminations, orientation sexuelle, identité de genre]
+  - niveau: 4e
+    domaines:
+      - id: etat-de-droit-libertes
+        intitule: L’État de droit et les libertés
+        sousTitre: 9 heures
+        items:
+          - id: libertes-droits-fondamentaux
+            intitule: Libertés et droits fondamentaux, libertés individuelles et libertés collectives
+            extrait: "Les libertés individuelles permettent aux citoyennes et aux citoyens d’être maîtres de leurs mouvements et de leurs choix (liberté de circulation ou de mariage, par exemple), mais aussi de leurs opinions et croyances …"
+            source: { doc: annexe, page: 18 }
+            motsCles: [libertés individuelles, libertés collectives, liberté d’expression, DDHC, CIDE]
+            sousItems:
+              - id: libertes-individuelles
+                intitule: Les libertés individuelles
+                extrait: "Les libertés individuelles permettent aux citoyennes et aux citoyens d’être maîtres de leurs mouvements et de leurs choix (liberté de circulation ou de mariage, par exemple), mais aussi de leurs opinions et croyances (liberté d’opinion, liberté de conscience)"
+                source: { doc: annexe, page: 18 }
+              - id: libertes-collectives
+                intitule: Les libertés collectives
+                extrait: "Les libertés collectives leur permettent de s’associer les uns avec les autres et de s’engager dans la vie de la société (droit de réunion, d’association, de manifestation, droit syndical, liberté de la presse)."
+                source: { doc: annexe, page: 19 }
+          - id: ordre-public
+            intitule: Ordre public
+            extrait: "nos libertés sont toutefois encadrées par la loi et limitées, en premier lieu par les libertés des autres, que nous n’avons pas le droit d’entraver ou de violer (art. 4 DDHC) ; ensuite par la défense de l’ordre public"
+            source: { doc: annexe, page: 19 }
+            motsCles: [ordre public, limites des libertés, article 4 DDHC, dérives sectaires]
+          - id: etat-de-droit-hierarchie-normes
+            intitule: État de droit et hiérarchie des normes
+            extrait: "les libertés sont garanties par le droit : elles figurent dans le bloc de constitutionnalité reconnu par le Conseil constitutionnel, et l’action de l’État elle-même est soumise à la justice (son action ne peut violer les droits du citoyen) ;"
+            source: { doc: annexe, page: 19 }
+            motsCles: [État de droit, hiérarchie des normes, Conseil constitutionnel, bloc de constitutionnalité]
+          - id: justice-institutions-judiciaires
+            intitule: Justice et institutions judiciaires
+            extrait: "l’indépendance de la justice est une condition de l’État de droit, son organisation garantissant le traitement équitable des justiciables ;"
+            source: { doc: annexe, page: 19 }
+            motsCles: [justice, institutions judiciaires, indépendance de la justice, justice des mineurs, Cour européenne des droits de l’homme]
+      - id: defendre-cadre-democratique
+        intitule: "Défendre le cadre démocratique : sécurité et défense nationale"
+        sousTitre: 9 heures
+        items:
+          - id: ordre-public-souverainete-defense
+            intitule: Ordre public et souveraineté nationale, défense
+            extrait: "La « sûreté » fait partie des droits affirmés par la Déclaration des droits de l’homme et du citoyen (DDHC, art. 2). Elle signifie à la fois que les droits du citoyen sont protégés et qu’il doit se trouver en sécurité."
+            source: { doc: annexe, page: 19 }
+            motsCles: [sûreté, défense nationale, forces armées, sécurité intérieure, souveraineté]
+            sousItems:
+              - id: surete-forces-securite-interieure
+                intitule: La sûreté et les forces de sécurité intérieure
+                extrait: "Les forces de sécurité intérieure, comme la police, la gendarmerie, les pompiers et les douanes, répondent à cette exigence ;"
+                source: { doc: annexe, page: 19 }
+              - id: forces-armees-souverainete
+                intitule: Les forces armées et la souveraineté nationale
+                extrait: "les forces armées ont vocation à défendre la souveraineté nationale, qui peut se trouver menacée ; elles ont aussi pour mission de servir la Nation quand elle est engagée par des traités ou comme membre d’organisations internationales comme l’ONU."
+                source: { doc: annexe, page: 19 }
+              - id: guerre-informationnelle-cyberdefense
+                intitule: La guerre informationnelle et la cyberdéfense
+                extrait: "La défense doit également affronter de nouveaux enjeux comme la guerre informationnelle et la cyberdéfense ;"
+                source: { doc: annexe, page: 19 }
+              - id: police-de-l-environnement
+                intitule: La police de l’environnement
+                extrait: "la police de l’environnement assure la protection du droit de chacun à vivre dans un environnement « sain et équilibré »."
+                source: { doc: annexe, page: 20 }
+      - id: transversaux
+        intitule: Enseignements transversaux de la classe de quatrième
+        sousTitre: Éducation aux médias et à l’information, éducation au développement durable, éducation à la vie affective, relationnelle et sexuelle
+        items:
+          - id: emi-liberte-expression-en-ligne
+            intitule: Liberté d’expression en ligne et hors ligne, ses atouts, ses abus et ses limites
+            extrait: "Liberté d’expression en ligne et hors ligne, ses atouts, ses abus et ses limites"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EMI, liberté d’expression, en ligne, abus, limites]
+          - id: emi-liberte-presse
+            intitule: Liberté de la presse
+            extrait: "Liberté de la presse"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EMI, liberté de la presse, médias]
+          - id: emi-guerre-informationnelle-cyberdefense
+            intitule: Guerre informationnelle et cyberdéfense
+            extrait: "Guerre informationnelle et cyberdéfense"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EMI, guerre informationnelle, cyberdéfense, ingérences, VIGINUM]
+          - id: edd-police-environnement-incendies
+            intitule: La police de l’environnement, les incendies de forêt, leur prévention et leur traitement
+            extrait: "La police de l’environnement, les incendies de forêt, leur prévention et leur traitement"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EDD, police de l’environnement, incendies de forêt, prévention]
+          - id: evars-etat-de-droit-libertes
+            intitule: L’État de droit et les libertés (lien possible avec les questions de harcèlement, de cyberharcèlement, de lutte contre la prostitution, etc.)
+            extrait: "L’État de droit et les libertés (lien possible avec les questions de harcèlement, de cyberharcèlement, de lutte contre la prostitution, etc.)"
+            source: { doc: annexe, page: 6 }
+            motsCles: [éducation à la vie affective, harcèlement, cyberharcèlement, État de droit]
+  - niveau: 3e
+    domaines:
+      - id: regles-jeu-democratique
+        intitule: Les règles du jeu démocratique
+        sousTitre: 6 à 8 heures
+        items:
+          - id: constitution
+            intitule: Constitution
+            extrait: "La Constitution, norme juridique fondamentale, garantit les droits et libertés, détermine la séparation des pouvoirs, ainsi que le contrôle de l’action du gouvernement par le Parlement ;"
+            source: { doc: annexe, page: 20 }
+            motsCles: [Constitution, Ve République, droits et libertés, bloc de constitutionnalité, QPC]
+            sousItems:
+              - id: constitution-norme-fondamentale
+                intitule: La Constitution, norme juridique fondamentale
+                extrait: "La Constitution, norme juridique fondamentale, garantit les droits et libertés, détermine la séparation des pouvoirs, ainsi que le contrôle de l’action du gouvernement par le Parlement ;"
+                source: { doc: annexe, page: 20 }
+              - id: constitution-textes-valeur-constitutionnelle
+                intitule: Les textes ayant une valeur constitutionnelle
+                extrait: "la Constitution de la Ve République fait référence à d’autres textes qui ont une valeur constitutionnelle (DDHC, préambule de la Constitution de 1946, Charte de l’environnement) ;"
+                source: { doc: annexe, page: 20 }
+              - id: constitution-evolutions-depuis-1958
+                intitule: Les modifications de la Constitution depuis 1958
+                extrait: "depuis 1958, elle a été l’objet de plusieurs modifications qui témoignent du caractère évolutif de la République française, notamment pour prendre en compte les enjeux environnementaux (Charte de l’environnement) ;"
+                source: { doc: annexe, page: 20 }
+          - id: separation-pouvoirs-laicite
+            intitule: Séparation des pouvoirs et laïcité de l’État
+            extrait: "elle affirme que la République est laïque, ce qui signifie que l’autorité politique est indépendante des autorités religieuses. Toutefois, ces dernières peuvent participer au débat public dans les limites fixées par la loi (art. 35.1 et 36.3 de la loi de 1905) ;"
+            source: { doc: annexe, page: 20 }
+            motsCles: [laïcité, séparation des pouvoirs, loi de 1905, République laïque]
+          - id: institutions-europeennes
+            intitule: Institutions européennes
+            extrait: "depuis l’après-guerre, la démocratie française s’inscrit dans les institutions du Conseil de l’Europe et de l’UE, qui élargissent le champ du débat et définissent une citoyenneté européenne."
+            source: { doc: annexe, page: 20 }
+            motsCles: [Union européenne, Conseil de l’Europe, citoyenneté européenne, droit communautaire]
+      - id: acteurs-opinion
+        intitule: "Les acteurs du jeu démocratique et leur engagement (1) : l’opinion"
+        sousTitre: 5 à 6 heures
+        items:
+          - id: democratie-deliberative-opinion-publique
+            intitule: Démocratie délibérative et opinion publique
+            extrait: "La démocratie est un régime où l’opinion publique joue un rôle capital, qui s’exprime par l’intermédiaire des médias, dont les médias sociaux, et qu’on essaie de saisir par des sondages de natures diverses ;"
+            source: { doc: annexe, page: 21 }
+            motsCles: [démocratie, opinion publique, sondages, médias sociaux]
+          - id: information-desinformation-complotisme
+            intitule: Information/désinformation, complotisme
+            extrait: "l’information constitue donc un enjeu essentiel, tout particulièrement à l’ère du numérique et avec l’émergence des « intelligences artificielles » ;"
+            source: { doc: annexe, page: 21 }
+            motsCles: [désinformation, complotisme, intelligence artificielle, esprit critique, fake news]
+          - id: lanceurs-d-alerte
+            intitule: Lanceurs d’alerte
+            extrait: "les médias sociaux sont eux aussi le lieu de débats et de mobilisations. Dans ce contexte, des lanceurs d’alerte prennent des risques pour informer leurs concitoyennes et leurs concitoyens."
+            source: { doc: annexe, page: 21 }
+            motsCles: [lanceurs d’alerte, mobilisations, réseaux sociaux]
+      - id: acteurs-engagement-collectif
+        intitule: "Les acteurs du jeu démocratique et leur engagement (2) : l’engagement collectif"
+        sousTitre: 5 à 6 heures
+        items:
+          - id: citoyennete-active-elections-referendum
+            intitule: Citoyenneté active, élections et référendum
+            extrait: "Les campagnes électorales et les campagnes référendaires sont des occasions de débats … et des moments décisifs de la vie démocratique – le vote n’étant pas obligatoire, mais marquant un engagement au sein de la cité ;"
+            source: { doc: annexe, page: 21 }
+            motsCles: [citoyenneté active, élections, référendum, engagement, manifestation]
+            sousItems:
+              - id: campagnes-electorales-referendaires
+                intitule: Les campagnes électorales et référendaires
+                extrait: "Les campagnes électorales et les campagnes référendaires sont des occasions de débats … et des moments décisifs de la vie démocratique – le vote n’étant pas obligatoire, mais marquant un engagement au sein de la cité ;"
+                source: { doc: annexe, page: 21 }
+              - id: formes-traditionnelles-engagement
+                intitule: Les formes traditionnelles de l’engagement
+                extrait: "les formes traditionnelles de l’engagement demeurent décisives : engagement politique et exercice d’un mandat, engagement syndical, engagement associatif ou humanitaire, démocratie scolaire ;"
+                source: { doc: annexe, page: 21 }
+              - id: engagement-institutions
+                intitule: L’engagement dans les institutions
+                extrait: "l’engagement dans les institutions (armée, police, justice, éducation) ;"
+                source: { doc: annexe, page: 21 }
+              - id: liberte-de-manifester
+                intitule: La liberté de manifester
+                extrait: "l’exercice de la liberté de manifester permet aux citoyennes et aux citoyens d’exprimer leurs opinions et de faire pression sur les gouvernements."
+                source: { doc: annexe, page: 21 }
+      - id: transversaux
+        intitule: Enseignements transversaux de la classe de troisième
+        sousTitre: Éducation aux médias et à l’information, éducation au développement durable, éducation à la vie affective, relationnelle et sexuelle
+        items:
+          - id: emi-medias-sondages-ia
+            intitule: Le rôle des médias, des sondages, le couple information/désinformation, l’intelligence artificielle, les débats en ligne
+            extrait: "Le rôle des médias, des sondages, le couple information/désinformation, l’intelligence artificielle, les débats en ligne"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EMI, médias, sondages, intelligence artificielle, débats en ligne]
+          - id: edd-charte-environnement
+            intitule: La Charte de l’environnement
+            extrait: "La Charte de l’environnement"
+            source: { doc: annexe, page: 5 }
+            motsCles: [EDD, Charte de l’environnement, bloc de constitutionnalité]
+          - id: evars-citoyennete-active
+            intitule: Citoyenneté active (lien possible avec la prise en compte de la sexualité dans la définition et le respect des droits humains)
+            extrait: "Citoyenneté active (lien possible avec la prise en compte de la sexualité dans la définition et le respect des droits humains)"
+            source: { doc: annexe, page: 6 }
+            motsCles: [éducation à la vie affective, citoyenneté active, droits humains]

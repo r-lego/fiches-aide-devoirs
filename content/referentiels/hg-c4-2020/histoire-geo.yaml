@@ -1,0 +1,379 @@
+# Histoire et géographie, cycle 4 (programme de 2015 modifié, version consolidée 2020), niveaux 5e, 4e et 3e.
+# Source : annexe 3 du BO n°31 du 30/07/2020. Pages = pages du PDF extrait (pdfs/txt/ensel714_annexe3_1312891.txt).
+# Un item par sous-thème des « repères annuels de programmation » ; les ids sont préfixés par le numéro du thème (t1, t2, t3).
+programme: hg-c4-2020
+matiere: histoire-geo
+niveaux:
+- niveau: 5e
+  domaines:
+  - id: histoire
+    intitule: Histoire
+    items:
+    - id: t1-byzance-europe-carolingienne
+      intitule: "Byzance et l'Europe carolingienne"
+      extrait: "La période qui s’étend du VIe au XIIIe siècle, de Justinien à la prise de Bagdad par les Mongols (1258), est l’occasion de montrer comment naissent et évoluent des empires, d’en souligner les facteurs d’unité, ou au contraire, de morcellement."
+      source: { doc: annexe, page: 81 }
+      motsCles: ["Byzance", "Justinien", "Charlemagne", "empire carolingien", "basileus"]
+    - id: t1-islam-pouvoirs-societes-cultures
+      intitule: "De la naissance de l'islam à la prise de Bagdad par les Mongols : pouvoirs, sociétés, cultures"
+      extrait: "Les relations entre les pouvoirs politiques, militaires et religieux permettent par ailleurs de définir les fonctions de calife, de basileus et d’empereur."
+      source: { doc: annexe, page: 81 }
+      motsCles: ["islam", "calife", "Bagdad", "1258", "Méditerranée", "échanges"]
+    - id: t2-ordre-seigneurial
+      intitule: "L’ordre seigneurial : la formation et la domination des campagnes"
+      extrait: "La société féodale, empreinte des valeurs religieuses du christianisme, se construit sous la domination conjointe des pouvoirs seigneuriaux, laïques et ecclésiastiques."
+      source: { doc: annexe, page: 81 }
+      motsCles: ["féodalité", "seigneurs", "paysans", "campagnes", "Église"]
+    - id: t2-societe-urbaine
+      intitule: "L’émergence d’une nouvelle société urbaine"
+      extrait: "Le mouvement urbain qui s’amorce principalement au XIIe siècle fait toutefois apparaître de nouveaux modes de vie et stimule l’économie marchande."
+      source: { doc: annexe, page: 81 }
+      motsCles: ["villes", "marchands", "commerce", "Moyen Âge", "XIIe siècle"]
+    - id: t2-etat-monarchique
+      intitule: "L’affirmation de l’État monarchique dans le Royaume des Capétiens et des Valois"
+      extrait: "Le gouvernement royal pose les bases d’un État moderne, en s’imposant progressivement face aux pouvoirs féodaux, en étendant son domaine et en développant un appareil administratif plus efficace pour le contrôler."
+      source: { doc: annexe, page: 81 }
+      motsCles: ["roi de France", "Capétiens", "Valois", "État moderne", "administration"]
+    - id: t3-charles-quint-soliman
+      intitule: "Le monde au temps de Charles Quint et Soliman le Magnifique"
+      extrait: "On réfléchira à l’expansion européenne dans le cadre des grandes découvertes et aux recompositions de l’espace méditerranéen, en tenant compte du rôle que jouent Ottomans et Ibériques dans ces deux processus historiques."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["grandes découvertes", "Ottomans", "Charles Quint", "Soliman", "mondialisation"]
+    - id: t3-humanisme-reformes-conflits-religieux
+      intitule: "Humanisme, réformes et conflits religieux"
+      extrait: "Les bouleversements scientifiques, techniques, culturels et religieux que connaît l’Europe de la Renaissance invitent à réinterroger les relations entre pouvoirs politiques et religion."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["humanisme", "Renaissance", "Réforme", "guerres de religion", "imprimerie"]
+    - id: t3-prince-renaissance-roi-absolu
+      intitule: "Du Prince de la Renaissance au roi absolu. (François Ier, Henri IV, Louis XIV)"
+      extrait: "À travers l’exemple français, on approfondit l’étude de l’évolution de la figure royale du XVIe au XVIIe siècles, déjà abordée au cycle 3."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["François Ier", "Henri IV", "Louis XIV", "monarchie absolue", "Renaissance"]
+  - id: geographie
+    intitule: Géographie
+    items:
+    - id: t1-croissance-demographique
+      intitule: "La croissance démographique et ses effets"
+      extrait: "Il s’agit de faire comprendre aux élèves la nécessité de prendre en compte la vulnérabilité des espaces humains, mais sans verser dans le catastrophisme."
+      source: { doc: annexe, page: 86 }
+      motsCles: ["démographie", "population mondiale", "développement durable", "ODD", "Chine", "Inde", "Afrique"]
+    - id: t1-richesse-pauvrete
+      intitule: "Répartition de la richesse et de la pauvreté dans le monde"
+      extrait: "On abordera ensuite, à grands traits, la géographie de la richesse et de la pauvreté à l’échelle du monde. L’objectif est de sensibiliser les élèves à l’inégale répartition des richesses."
+      source: { doc: annexe, page: 86 }
+      motsCles: ["inégalités", "richesse", "pauvreté", "développement", "carte du monde"]
+    - id: t2-energie-eau
+      intitule: "L’énergie, l’eau : des ressources à ménager et à mieux utiliser"
+      extrait: "Chaque sous-thème est abordé par une étude de cas au choix du professeur, contextualisée à l’échelle mondiale, qui doit permettre d’aborder les objectifs de développement durable de l’ONU (ODD)."
+      source: { doc: annexe, page: 87 }
+      motsCles: ["énergie", "eau", "ressources", "énergies renouvelables", "ODD"]
+    - id: t2-alimentation
+      intitule: "L’alimentation : comment nourrir une humanité en croissance démographique et aux besoins alimentaires accrus ?"
+      extrait: "Ce thème autorise aussi une présentation de type géo-histoire, qui donne de la profondeur à l’analyse et offre la possibilité de bien connecter la partie histoire et la partie géographie du programme de C4."
+      source: { doc: annexe, page: 87 }
+      motsCles: ["alimentation", "agriculture", "sous-alimentation", "sécurité alimentaire", "ODD"]
+    - id: t3-changement-climatique
+      intitule: "Le changement climatique et ses principaux effets géographiques régionaux"
+      extrait: "Le sous-thème 1 est traité à partir d’une étude de cas simple, au choix du professeur, des effets observés ou potentiels d’un changement climatique et d’une politique locale, régionale ou nationale, pour les éviter, les modérer ou s’y adapter."
+      source: { doc: annexe, page: 87 }
+      motsCles: ["changement climatique", "adaptation", "environnement", "effets régionaux"]
+    - id: t3-prevenir-adapter-risques
+      intitule: "Prévenir et s’adapter aux risques (industriels, technologiques et sanitaires ou liés au changement climatique)"
+      extrait: "Le sous-thème 2 est abordé à partir d’une étude de cas sur un risque industriel et technologique, un risque ou une crise sanitaire ou encore lié au changement climatique."
+      source: { doc: annexe, page: 87 }
+      motsCles: ["risques", "vulnérabilité", "résilience", "principe de précaution", "prévention"]
+  - id: competences
+    intitule: Compétences travaillées
+    items:
+    - id: se-reperer-temps
+      intitule: "Se repérer dans le temps : construire des repères historiques"
+      extrait: "Situer un fait dans une époque ou une période donnée. Ordonner des faits les uns par rapport aux autres. Mettre en relation des faits d’une époque ou d’une période donnée."
+      source: { doc: annexe, page: 78 }
+      motsCles: ["repères chronologiques", "frise chronologique", "périodes", "chronologie"]
+    - id: se-reperer-espace
+      intitule: "Se repérer dans l’espace : construire des repères géographiques"
+      extrait: "Nommer et localiser les grands repères géographiques. Nommer, localiser et caractériser un lieu dans un espace géographique."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["localiser", "cartes", "échelles", "repères géographiques"]
+    - id: raisonner-justifier
+      intitule: "Raisonner, justifier une démarche et les choix effectués"
+      extrait: "Poser des questions, se poser des questions à propos de situations historiques ou/et géographiques. Construire des hypothèses d’interprétation de phénomènes historiques ou géographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["raisonner", "hypothèses", "justifier", "sources"]
+    - id: sinformer-numerique
+      intitule: "S’informer dans le monde du numérique"
+      extrait: "Trouver, sélectionner et exploiter des informations. Vérifier l’origine/la source des informations et leur pertinence."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["recherche en ligne", "sources", "esprit critique", "numérique"]
+    - id: analyser-comprendre-document
+      intitule: "Analyser et comprendre un document"
+      extrait: "Comprendre le sens général d’un document. Identifier le document et son point de vue particulier. Confronter un document à ce qu’on peut connaître par ailleurs du sujet étudié."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["document", "analyse", "point de vue", "source"]
+    - id: pratiquer-langages
+      intitule: "Pratiquer différents langages en histoire et en géographie"
+      extrait: "Écrire pour construire sa pensée et son savoir, pour argumenter et écrire pour communiquer et échanger. Réaliser des productions graphiques et cartographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["écrire", "oral", "croquis", "carte", "lexique"]
+    - id: cooperer-mutualiser
+      intitule: "Coopérer et mutualiser"
+      extrait: "Organiser son travail dans le cadre d’un groupe pour élaborer une tâche commune et/ou une production collective et mettre à la disposition des autres ses compétences et ses connaissances."
+      source: { doc: annexe, page: 80 }
+      motsCles: ["travail de groupe", "coopération", "production collective"]
+- niveau: 4e
+  domaines:
+  - id: histoire
+    intitule: Histoire
+    items:
+    - id: t1-bourgeoisies-negoces-traites-esclavage
+      intitule: "Bourgeoisies marchandes, négoces internationaux, traites négrières et esclavage au XVIIIe siècle"
+      extrait: "L’étude des échanges liés au développement de l’économie de plantation dans les colonies amène à interroger l’enrichissement de la façade atlantique, le développement de la traite atlantique en lien avec les traites négrières en Afrique et l’essor de l’esclavage dans les colonies."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["traite négrière", "esclavage", "commerce atlantique", "plantations", "XVIIIe siècle"]
+    - id: t1-europe-des-lumieres
+      intitule: "L’Europe des Lumières : circulation des idées, despotisme éclairé et contestation de l’absolutisme"
+      extrait: "On pourra étudier les modes de diffusion des nouvelles idées, la façon dont différents groupes sociaux s’en emparent et la nouvelle place accordée à l’opinion publique dans un espace politique profondément renouvelé."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["Lumières", "philosophes", "despotisme éclairé", "opinion publique", "absolutisme"]
+    - id: t1-revolution-francaise-empire
+      intitule: "La Révolution française et l’Empire : nouvel ordre politique et société révolutionnée en France et en Europe"
+      extrait: "On caractérise les apports de la Révolution française, dans l’ordre politique aussi bien qu’économique et social non seulement en France mais en Europe dans le contexte des guerres républicaines et impériales."
+      source: { doc: annexe, page: 82 }
+      motsCles: ["Révolution française", "Napoléon", "Empire", "1789", "réformes"]
+    - id: t2-revolution-industrielle
+      intitule: "L’Europe de la « révolution industrielle »"
+      extrait: "L’Europe connaît un processus d’industrialisation fondé sur la révolution énergétique charbon-pétrole-électricité qui transforme les paysages, les villes et les campagnes, bouleverse la société et les cultures."
+      source: { doc: annexe, page: 83 }
+      motsCles: ["industrialisation", "ouvriers", "question sociale", "charbon", "machine à vapeur"]
+    - id: t2-conquetes-societes-coloniales
+      intitule: "Conquêtes et sociétés coloniales"
+      extrait: "De nouvelles conquêtes coloniales renforcent la domination européenne sur le monde. On pourra observer les logiques de la colonisation à partir de l’exemple de l’empire colonial français."
+      source: { doc: annexe, page: 83 }
+      motsCles: ["colonisation", "empire colonial français", "abolition de l’esclavage", "société coloniale"]
+    - id: t3-voter-1815-1870
+      intitule: "Une difficile conquête : voter de 1815 à 1870"
+      extrait: "De 1815 à 1870, des Français votent : qui vote ? pour élire qui ? comment vote-t-on ?"
+      source: { doc: annexe, page: 83 }
+      motsCles: ["vote", "suffrage universel", "1848", "droit de vote", "XIXe siècle"]
+    - id: t3-troisieme-republique
+      intitule: "La Troisième République"
+      extrait: "Après les événements de 1870 et 1871, l’enjeu est de réaliser l’unité nationale autour de la République : l'école, la municipalité, la caserne deviennent des lieux où se construit une culture républicaine progressiste et laïque."
+      source: { doc: annexe, page: 83 }
+      motsCles: ["IIIe République", "école", "laïcité", "1905", "culture républicaine"]
+    - id: t3-conditions-feminines
+      intitule: "Conditions féminines dans une société en mutation"
+      extrait: "Quel statut, quelle place, quel nouveau rôle pour les femmes dans une société marquée par leur exclusion politique ?"
+      source: { doc: annexe, page: 83 }
+      motsCles: ["femmes", "condition féminine", "XIXe siècle", "revendications", "travail des femmes"]
+  - id: geographie
+    intitule: Géographie
+    items:
+    - id: t1-espaces-paysages-urbanisation
+      intitule: "Espaces et paysages de l’urbanisation : géographie des centres et des périphéries"
+      extrait: "Le monde s’urbanise à grande vitesse depuis 1945. Plus de la moitié de l’humanité habite les villes, depuis 2007, et probablement les 2/3 à l’horizon 2050."
+      source: { doc: annexe, page: 88 }
+      motsCles: ["urbanisation", "centre", "périphérie", "paysages urbains", "vocabulaire urbain"]
+    - id: t1-villes-connectees-mondialisation
+      intitule: "Des villes inégalement connectées aux réseaux de la mondialisation"
+      extrait: "On insiste ensuite sur la connexion des villes aux grands réseaux de la mondialisation et aux différences que cela crée entre villes connectées et bien intégrées à une mondialisation qu’elles entraînent et des villes plus à l’écart."
+      source: { doc: annexe, page: 88 }
+      motsCles: ["mondialisation", "métropoles", "réseaux", "villes", "shrinking cities"]
+    - id: t2-monde-de-migrants
+      intitule: "Un monde de migrants"
+      extrait: "Les migrations transnationales, dont les motivations peuvent être extrêmement variées, sont souvent au centre de l’actualité et il est important que les élèves comprennent que cette géographie des migrations n’est pas centrée sur la seule Europe."
+      source: { doc: annexe, page: 88 }
+      motsCles: ["migrations", "migrants", "flux migratoires", "Sud-Sud"]
+    - id: t2-tourisme-espaces
+      intitule: "Le tourisme et ses espaces"
+      extrait: "Quant au tourisme international, il constitue désormais le mouvement de population le plus massif que le monde ait jamais connu ; il est porteur d’effets économiques, sociaux, territoriaux et environnementaux très importants."
+      source: { doc: annexe, page: 88 }
+      motsCles: ["tourisme", "tourisme international", "lieux touristiques", "effets du tourisme"]
+    - id: t3-mers-oceans-maritimisation
+      intitule: "Mers et Océans : un monde maritimisé"
+      extrait: "Intensément parcourus par les lignes de transport maritimes, essentielles au fonctionnement économique du monde, bordés par les littoraux qui concentrent les populations et les activités, les mers et les océans sont aussi des régulateurs climatiques."
+      source: { doc: annexe, page: 89 }
+      motsCles: ["mers", "océans", "transport maritime", "littoraux", "conteneurs"]
+    - id: t3-etats-unis-mondialisation
+      intitule: "L’adaptation du territoire des États-Unis aux nouvelles conditions de la mondialisation"
+      extrait: "Le territoire des États-Unis est un exemple intéressant d’adaptation d’une grande puissance attractive (qui accueille des flux migratoires importants) aux nouvelles conditions économiques et sociales issues de la mondialisation."
+      source: { doc: annexe, page: 89 }
+      motsCles: ["États-Unis", "puissance", "territoire", "mondialisation", "flux migratoires"]
+    - id: t3-ensemble-africain
+      intitule: "Les dynamiques d’un grand ensemble géographique africain (au choix : Afrique de l’Ouest, Afrique Orientale, Afrique australe)"
+      extrait: "Le continent africain, quant à lui, est celui où cette mondialisation produit les effets les plus importants et où les potentiels de développement, mais aussi les fragilités sont manifestes."
+      source: { doc: annexe, page: 89 }
+      motsCles: ["Afrique", "Afrique de l’Ouest", "Afrique orientale", "Afrique australe", "développement"]
+  - id: competences
+    intitule: Compétences travaillées
+    items:
+    - id: se-reperer-temps
+      intitule: "Se repérer dans le temps : construire des repères historiques"
+      extrait: "Situer un fait dans une époque ou une période donnée. Ordonner des faits les uns par rapport aux autres. Mettre en relation des faits d’une époque ou d’une période donnée."
+      source: { doc: annexe, page: 78 }
+      motsCles: ["repères chronologiques", "frise chronologique", "périodes", "chronologie"]
+    - id: se-reperer-espace
+      intitule: "Se repérer dans l’espace : construire des repères géographiques"
+      extrait: "Nommer et localiser les grands repères géographiques. Nommer, localiser et caractériser un lieu dans un espace géographique."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["localiser", "cartes", "échelles", "repères géographiques"]
+    - id: raisonner-justifier
+      intitule: "Raisonner, justifier une démarche et les choix effectués"
+      extrait: "Poser des questions, se poser des questions à propos de situations historiques ou/et géographiques. Construire des hypothèses d’interprétation de phénomènes historiques ou géographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["raisonner", "hypothèses", "justifier", "sources"]
+    - id: sinformer-numerique
+      intitule: "S’informer dans le monde du numérique"
+      extrait: "Trouver, sélectionner et exploiter des informations. Vérifier l’origine/la source des informations et leur pertinence."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["recherche en ligne", "sources", "esprit critique", "numérique"]
+    - id: analyser-comprendre-document
+      intitule: "Analyser et comprendre un document"
+      extrait: "Comprendre le sens général d’un document. Identifier le document et son point de vue particulier. Confronter un document à ce qu’on peut connaître par ailleurs du sujet étudié."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["document", "analyse", "point de vue", "source"]
+    - id: pratiquer-langages
+      intitule: "Pratiquer différents langages en histoire et en géographie"
+      extrait: "Écrire pour construire sa pensée et son savoir, pour argumenter et écrire pour communiquer et échanger. Réaliser des productions graphiques et cartographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["écrire", "oral", "croquis", "carte", "lexique"]
+    - id: cooperer-mutualiser
+      intitule: "Coopérer et mutualiser"
+      extrait: "Organiser son travail dans le cadre d’un groupe pour élaborer une tâche commune et/ou une production collective et mettre à la disposition des autres ses compétences et ses connaissances."
+      source: { doc: annexe, page: 80 }
+      motsCles: ["travail de groupe", "coopération", "production collective"]
+- niveau: 3e
+  domaines:
+  - id: histoire
+    intitule: Histoire
+    items:
+    - id: t1-civils-militaires-premiere-guerre-mondiale
+      intitule: "Civils et militaires dans la Première Guerre mondiale"
+      extrait: "En mobilisant les civils aussi bien que les militaires, la Grande Guerre met à l’épreuve la cohésion des sociétés et fragilise durablement des régimes en place."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["Grande Guerre", "1914-1918", "civils", "génocide des Arméniens", "violences de guerre"]
+    - id: t1-democraties-fragilisees-totalitarismes
+      intitule: "Démocraties fragilisées et expériences totalitaires dans l'Europe de l’entre-deux-guerres"
+      extrait: "Après la paix de Versailles puis la Grande Dépression, le régime nazi s’impose et noue des alliances. L’expérience politique française du Front Populaire se déroule dans ce cadre marqué par une montée des périls."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["totalitarisme", "nazisme", "stalinisme", "Front populaire", "entre-deux-guerres"]
+    - id: t1-deuxieme-guerre-mondiale-aneantissement
+      intitule: "La Deuxième Guerre mondiale, une guerre d'anéantissement"
+      extrait: "Violence de masse et anéantissement caractérisent la Deuxième Guerre mondiale, conflit aux dimensions planétaires. Les génocides des Juifs et des Tziganes ainsi que la persécution d’autres minorités sont étudiés."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["Seconde Guerre mondiale", "Shoah", "génocide", "1939-1945", "guerre totale"]
+    - id: t1-france-defaite-occupee-vichy-resistance
+      intitule: "La France défaite et occupée. Régime de Vichy, collaboration, Résistance"
+      extrait: "Dans le contexte du choc de la défaite de 1940, la Résistance militaire et civile agit contre le régime de Vichy négateur des valeurs républicaines."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["Vichy", "collaboration", "Résistance", "occupation", "1940"]
+    - id: t2-independances-nouveaux-etats
+      intitule: "Indépendances et construction de nouveaux États"
+      extrait: "L’effondrement rapide des empires coloniaux est un fait majeur du second XXe siècle. On étudiera les modalités d’accès à l’indépendance à travers un exemple au choix."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["décolonisation", "indépendance", "Tiers Monde", "empires coloniaux"]
+    - id: t2-monde-bipolaire-guerre-froide
+      intitule: "Un monde bipolaire au temps de la guerre froide"
+      extrait: "La guerre froide, l’autre fait majeur de la période, s’inscrit dans une confrontation Est-Ouest qui crée des modèles antagonistes et engendre des crises aux enjeux locaux et mondiaux."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["guerre froide", "États-Unis", "URSS", "Est-Ouest", "bipolaire"]
+    - id: t2-projet-europeen
+      intitule: "Affirmation et mise en œuvre du projet européen"
+      extrait: "Les étapes et les enjeux de la construction européenne sont à situer dans leur contexte international et à aborder à partir de réalisations concrètes."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["construction européenne", "Union européenne", "Communauté européenne", "traité"]
+    - id: t2-enjeux-conflits-apres-1989
+      intitule: "Enjeux et conflits dans le monde après 1989"
+      extrait: "Quelle est la nature des rivalités et des conflits dans le monde contemporain et sur quels territoires se développent-ils ?"
+      source: { doc: annexe, page: 84 }
+      motsCles: ["conflits contemporains", "après 1989", "conférence sur le climat", "coopération internationale"]
+    - id: t3-1944-1947-refonder-republique
+      intitule: "1944-1947: refonder la République, redéfinir la démocratie"
+      extrait: "En France, la Libération autorise la restauration de la légalité républicaine dans une dynamique de refondation. La République intègre politiquement les femmes."
+      source: { doc: annexe, page: 84 }
+      motsCles: ["Libération", "Conseil national de la Résistance", "IVe République", "droit de vote des femmes", "1944"]
+    - id: t3-ve-republique
+      intitule: "La Ve République, de la République gaullienne à l’alternance et à la cohabitation"
+      extrait: "Le retour au pouvoir du général de Gaulle en 1958 donne naissance à la Ve République marquée par le renforcement du pouvoir exécutif et le scrutin majoritaire."
+      source: { doc: annexe, page: 85 }
+      motsCles: ["Ve République", "de Gaulle", "1958", "alternance", "cohabitation", "institutions"]
+    - id: t3-femmes-hommes-societe-1950-1980
+      intitule: "Femmes et hommes dans la société des années 1950 aux années 1980 : nouveaux enjeux sociaux et culturels, réponses politiques"
+      extrait: "Dans la seconde moitié du XXe siècle, la société française connaît des transformations décisives : place des femmes, nouvelles aspirations de la jeunesse, développement de l’immigration, vieillissement de la population, montée du chômage."
+      source: { doc: annexe, page: 85 }
+      motsCles: ["société française", "femmes", "jeunesse", "immigration", "chômage", "Trente Glorieuses"]
+  - id: geographie
+    intitule: Géographie
+    items:
+    - id: t1-aires-urbaines
+      intitule: "Les aires urbaines, une nouvelle géographie d’une France mondialisée"
+      extrait: "La géographie des aires urbaines permet de sensibiliser les élèves à la diversité des espaces (centraux, péricentraux, périurbains, suburbains) concernés par l’urbanisation et aux relations entre les aires d’influences urbaines."
+      source: { doc: annexe, page: 89 }
+      motsCles: ["aire urbaine", "périurbain", "métropoles", "France", "urbanisation"]
+    - id: t1-espaces-productifs
+      intitule: "Les espaces productifs et leurs évolutions"
+      extrait: "Les mutations des espaces productifs, à dominante industrielle, agricole, touristique ou d’affaires, sont abordées en lien avec l’urbanisation et la mondialisation qui en redessinent la géographie."
+      source: { doc: annexe, page: 89 }
+      motsCles: ["industrie", "agriculture", "tourisme", "espaces productifs", "mutations"]
+    - id: t1-espaces-faible-densite
+      intitule: "Les espaces de faible densité (espaces ruraux, montagnes, secteurs touristiques peu urbanisés) et leurs atouts"
+      extrait: "Les espaces de faible densité sont abordés sous l’angle de la diversité de leurs dynamiques et de leurs atouts."
+      source: { doc: annexe, page: 90 }
+      motsCles: ["espaces ruraux", "montagne", "faible densité", "atouts", "France"]
+    - id: t2-amenager-inegalites-territoires
+      intitule: "Aménager pour répondre aux inégalités croissantes entre territoires français, à toutes les échelles"
+      extrait: "Il s’agit de présenter aux élèves l’aménagement du territoire considéré comme une tentative des pouvoirs publics de compenser les inégalités entre territoires, qu’elles soient économiques, sociales, d’accès aux équipements publics."
+      source: { doc: annexe, page: 90 }
+      motsCles: ["aménagement du territoire", "inégalités", "acteurs", "échelles", "croquis"]
+    - id: t2-territoires-ultra-marins
+      intitule: "Les territoires ultra-marins français : une problématique spécifique"
+      extrait: "L’étude du sous-thème 2 est conduite à partir de cartes à différentes échelles et d’exemples concrets."
+      source: { doc: annexe, page: 90 }
+      motsCles: ["outre-mer", "DROM", "territoires ultramarins", "France"]
+    - id: t3-ue-territoire-reference
+      intitule: "L’Union européenne, un nouveau territoire de référence et d’appartenance"
+      extrait: "On présente les caractéristiques du territoire de l’UE en insistant sur la position du territoire français dans cette géographie européenne et le potentiel que l’UE représente pour notre pays."
+      source: { doc: annexe, page: 90 }
+      motsCles: ["Union européenne", "territoire", "région transfrontalière", "politiques territoriales"]
+    - id: t3-france-europe-monde
+      intitule: "La France et l’Europe dans le monde"
+      extrait: "Cette approche permet de poser la question de la place et de l’influence culturelle, géopolitique, économique de la France et de l’Europe dans le monde, qu’on examine à partir d’exemples concrets."
+      source: { doc: annexe, page: 90 }
+      motsCles: ["influence", "géopolitique", "France", "Europe", "monde"]
+  - id: competences
+    intitule: Compétences travaillées
+    items:
+    - id: se-reperer-temps
+      intitule: "Se repérer dans le temps : construire des repères historiques"
+      extrait: "Situer un fait dans une époque ou une période donnée. Ordonner des faits les uns par rapport aux autres. Mettre en relation des faits d’une époque ou d’une période donnée."
+      source: { doc: annexe, page: 78 }
+      motsCles: ["repères chronologiques", "frise chronologique", "périodes", "chronologie"]
+    - id: se-reperer-espace
+      intitule: "Se repérer dans l’espace : construire des repères géographiques"
+      extrait: "Nommer et localiser les grands repères géographiques. Nommer, localiser et caractériser un lieu dans un espace géographique."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["localiser", "cartes", "échelles", "repères géographiques"]
+    - id: raisonner-justifier
+      intitule: "Raisonner, justifier une démarche et les choix effectués"
+      extrait: "Poser des questions, se poser des questions à propos de situations historiques ou/et géographiques. Construire des hypothèses d’interprétation de phénomènes historiques ou géographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["raisonner", "hypothèses", "justifier", "sources"]
+    - id: sinformer-numerique
+      intitule: "S’informer dans le monde du numérique"
+      extrait: "Trouver, sélectionner et exploiter des informations. Vérifier l’origine/la source des informations et leur pertinence."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["recherche en ligne", "sources", "esprit critique", "numérique"]
+    - id: analyser-comprendre-document
+      intitule: "Analyser et comprendre un document"
+      extrait: "Comprendre le sens général d’un document. Identifier le document et son point de vue particulier. Confronter un document à ce qu’on peut connaître par ailleurs du sujet étudié."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["document", "analyse", "point de vue", "source"]
+    - id: pratiquer-langages
+      intitule: "Pratiquer différents langages en histoire et en géographie"
+      extrait: "Écrire pour construire sa pensée et son savoir, pour argumenter et écrire pour communiquer et échanger. Réaliser des productions graphiques et cartographiques."
+      source: { doc: annexe, page: 79 }
+      motsCles: ["écrire", "oral", "croquis", "carte", "lexique"]
+    - id: cooperer-mutualiser
+      intitule: "Coopérer et mutualiser"
+      extrait: "Organiser son travail dans le cadre d’un groupe pour élaborer une tâche commune et/ou une production collective et mettre à la disposition des autres ses compétences et ses connaissances."
+      source: { doc: annexe, page: 80 }
+      motsCles: ["travail de groupe", "coopération", "production collective"]

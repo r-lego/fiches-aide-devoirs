@@ -1,0 +1,14 @@
+id: hg-c3-2020
+intitule: Programme d'histoire et géographie du cycle 3 (2015 modifié 2020), classe de 6e
+statut: en-vigueur
+matieres: [histoire-geo]
+source:
+  texte: Programme du cycle 3 (2015), version consolidée — annexe 2
+  bo: BO n°31 du 30 juillet 2020
+  url: https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm
+  # Transcription faite sur l'annexe 2 officielle (pdfs/ensel714_annexe2_1312887.pdf). URL directe du PDF non vérifiée.
+  annexes:
+    histoire-geo: https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm
+applications:
+  # 6e : remplacé par le nouveau programme d'histoire-géographie du cycle 3 à la rentrée 2027 (selon les sites académiques ; À VÉRIFIER au BO).
+  - { niveau: 6e, debut: 2016-09-01, fin: 2027-08-31 }

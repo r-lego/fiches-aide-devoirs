@@ -1,0 +1,95 @@
+# Transcription du programme d'enseignement moral et civique (arrêté du 29 mai 2024, BO n°24 du 13 juin 2024), classe de sixième.
+# Domaines = les trois thèmes officiels de la partie « Sixième : Apprendre à vivre dans une société démocratique » (volumes horaires indicatifs omis de l'intitulé),
+# plus un domaine « enseignements transversaux » (lignes « Sixième » des tableaux EMI/EDD et EVARS/empathie, pages 5 et 6).
+# Item = notion (colonne « Notions abordées ») ; extrait = contenu d'enseignement correspondant (colonne « Contenus d'enseignement »).
+programme: emc-c3-2024
+matiere: emc
+niveaux:
+- niveau: 6e
+  domaines:
+  - id: representer-interet-general
+    intitule: "Représenter les autres et servir l’intérêt général"
+    items:
+    - id: representation-vote
+      intitule: "Représentation et démocratie représentative / Vote"
+      extrait: "Les représentantes et représentants, choisis par un vote, portent la parole des autres, participent à des délibérations collectives et à la prise de décision ; à toutes les échelles (classe, collège, commune, département, région, pays, Union européenne), ils répondent à des besoins collectifs"
+      source: { doc: annexe, page: 15 }
+      motsCles: [représentation, délégué de classe, vote, élection, échelles de représentation]
+    - id: interet-general
+      intitule: "Intérêt général"
+      extrait: "l’intérêt général est l’intérêt commun de tous les membres de la société. Il n’est pas toujours compatible avec les intérêts de chacun ; dans une perspective de développement durable, la définition de l’intérêt général prend en compte les générations futures"
+      source: { doc: annexe, page: 15 }
+      motsCles: [intérêt général, intérêt commun, développement durable, générations futures, éco-délégués]
+    - id: responsabilite-representants
+      intitule: "Responsabilité"
+      extrait: "les représentants élus sont responsables : ils expriment la parole des électeurs et suivent les règles des assemblées et des conseils dans lesquels ils sont élus."
+      source: { doc: annexe, page: 15 }
+      motsCles: [responsabilité, élu, électeurs, assemblées, conseils]
+  - id: respecter-regles-laicite
+    intitule: "Respecter des règles et en comprendre la finalité : l’exemple de la laïcité à l’École"
+    items:
+    - id: laicite
+      intitule: "Laïcité"
+      extrait: "La laïcité garantit la liberté de conscience et l’égalité de toutes les citoyennes et tous les citoyens, quelles que soient leurs croyances ou opinions ; la neutralité de l’État à l’égard des religions et le libre exercice des cultes (loi de 1905) ;"
+      source: { doc: annexe, page: 15 }
+      motsCles: [laïcité, loi de 1905, neutralité de l’État, loi du 15 mars 2004, Charte de la laïcité, école]
+    - id: liberte-de-conscience
+      intitule: "Liberté de conscience"
+      extrait: "la liberté de conscience est celle de croire, celle de ne pas croire, celle aussi de changer de croyance ou de religion ;"
+      source: { doc: annexe, page: 15 }
+      motsCles: [liberté de conscience, croire, ne pas croire, droits de l’enfant, CIDE]
+  - id: droits-vie-privee
+    intitule: "Avoir des droits en tant que personne et respecter ceux des autres : l’exemple du droit à la vie privée"
+    items:
+    - id: vie-privee
+      intitule: "Vie privée"
+      extrait: "L’enfant comme l’adulte a droit au respect de sa vie privée (CIDE, DDHC et Charte des droits fondamentaux de l’Union européenne) ; le droit au respect de la vie privée comprend le droit à l’intimité et la protection du droit à l’image ;"
+      source: { doc: annexe, page: 16 }
+      motsCles: [vie privée, intimité, droit à l’image, CIDE, DDHC]
+    - id: identite-contexte-numerique
+      intitule: "Identité (vue en CP) dans un contexte numérique"
+      extrait: "ce droit doit être également respecté dans l’univers numérique et les réseaux sociaux (majorité numérique, données personnelles, traces numériques, réputation numérique)."
+      source: { doc: annexe, page: 16 }
+      motsCles: [majorité numérique, données personnelles, traces numériques, réputation numérique, CNIL]
+    - id: responsabilite-pratiques-communicationnelles
+      intitule: "Responsabilité (dans ses pratiques communicationnelles) (vue en CP, CE1, CE2)"
+      extrait: "Faire identifier aux élèves les risques liés aux usages numériques (cyberharcèlement, désinformation, risques pour la santé) pour faire comprendre pourquoi l’âge de la majorité numérique a été fixé à quinze ans par le législateur (loi du 7 juillet 2023)."
+      source: { doc: annexe, page: 16 }
+      motsCles: [cyberharcèlement, désinformation, usages numériques, majorité numérique, Safer Internet Day]
+  - id: enseignements-transversaux
+    intitule: "Enseignements transversaux (EMI, EDD, EVARS)"
+    sousTitre: "Lignes « Sixième » des tableaux transversaux du programme"
+    items:
+    - id: emi
+      intitule: "EMI"
+      extrait: "Vie privée et vie publique en ligne, droit à l’intimité et droit à l’image, explication de la majorité numérique à 15 ans. Réflexion sur les données personnelles, les traces numériques"
+      source: { doc: annexe, page: 5 }
+      motsCles: [éducation aux médias et à l’information, vie privée en ligne, traces numériques, données personnelles]
+      sousItems:
+      - id: emi-vie-privee-publique-en-ligne
+        intitule: "Vie privée et vie publique en ligne, droit à l’intimité et droit à l’image, explication de la majorité numérique à 15 ans"
+        extrait: "Vie privée et vie publique en ligne, droit à l’intimité et droit à l’image, explication de la majorité numérique à 15 ans"
+        source: { doc: annexe, page: 5 }
+      - id: emi-donnees-traces
+        intitule: "Réflexion sur les données personnelles, les traces numériques"
+        extrait: "Réflexion sur les données personnelles, les traces numériques"
+        source: { doc: annexe, page: 5 }
+    - id: edd
+      intitule: "EDD"
+      extrait: "Explication du rôle de représentation et d’impulsion des écodélégués, début des références aux ODD poursuivies dans la suite du programme. L’intérêt général dans une perspective durable"
+      source: { doc: annexe, page: 5 }
+      motsCles: [éducation au développement durable, écodélégués, ODD, intérêt général durable]
+      sousItems:
+      - id: edd-ecodelegues-odd
+        intitule: "Explication du rôle de représentation et d’impulsion des écodélégués, début des références aux ODD poursuivies dans la suite du programme"
+        extrait: "Explication du rôle de représentation et d’impulsion des écodélégués, début des références aux ODD poursuivies dans la suite du programme"
+        source: { doc: annexe, page: 5 }
+      - id: edd-interet-general-durable
+        intitule: "L’intérêt général dans une perspective durable"
+        extrait: "L’intérêt général dans une perspective durable"
+        source: { doc: annexe, page: 5 }
+    - id: evars
+      intitule: "Éducation à la vie affective, relationnelle et sexuelle"
+      extrait: "Le droit à la vie privée : l’intimité d’une personne recouvre la vie affective, relationnelle et sexuelle de cette personne"
+      source: { doc: annexe, page: 6 }
+      motsCles: [EVARS, intimité, vie privée, vie affective et relationnelle]

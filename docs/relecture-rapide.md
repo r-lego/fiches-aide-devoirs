@@ -21,3 +21,9 @@
 - Nombre de fiches ok / a-revoir.
 - Une ligne par correction importante (pas les détails de style).
 - La liste des `a-revoir` avec la raison en une phrase.
+
+## Histoire-géographie et EMC
+
+- Vérifie chaque date, chiffre, lieu, nom et texte de référence (le moindre doute → corrige ou retire).
+- Repères conformes au programme du niveau ; anachronismes absents.
+- EMC : neutralité stricte (aucune opinion politique), définitions exactes des notions et des institutions.

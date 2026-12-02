@@ -1,0 +1,175 @@
+# Histoire et géographie, cycle 3 (programme de 2015 modifié, version consolidée 2020), classe de 6e.
+# Source : annexe 2 du BO n°31 du 30/07/2020, pages 67-76 du PDF.
+# Les items sont les thèmes ; les sous-items sont les « repères annuels de programmation » du thème.
+programme: hg-c3-2020
+matiere: histoire-geo
+niveaux:
+  - niveau: 6e
+    domaines:
+      - id: histoire
+        intitule: "Histoire"
+        items:
+          - id: humanite-migrations
+            intitule: "La longue histoire de l’humanité et des migrations"
+            extrait: "L’étude de la préhistoire permet d’établir, en dialogue avec d’autres champs disciplinaires, des faits scientifiques, avant la découverte des mythes polythéistes et des récits sur les origines du monde et de l’humanité"
+            source: { doc: annexe, page: 71 }
+            motsCles: [préhistoire, migrations, néolithique, premières écritures, Égypte, Mésopotamie]
+            sousItems:
+              - id: debuts-humanite
+                intitule: "Les débuts de l’humanité."
+                extrait: "L’histoire des premières grandes migrations de l’humanité peut être conduite rapidement à partir de l’observation de cartes et de la mention de quelques sites de fouilles"
+                source: { doc: annexe, page: 71 }
+                motsCles: [préhistoire, premières migrations, peuplement, climat]
+              - id: revolution-neolithique
+                intitule: "La « révolution » néolithique."
+                extrait: "L’étude du néolithique interroge l’intervention des femmes et des hommes sur leur environnement."
+                source: { doc: annexe, page: 71 }
+                motsCles: [néolithique, sédentarisation, agriculture, élevage]
+              - id: premiers-etats-ecritures
+                intitule: "Premiers États, premières écritures."
+                extrait: "L’étude des premiers États et des premières écritures se place dans le cadre de l’Orient ancien et peut concerner l’Égypte ou la Mésopotamie."
+                source: { doc: annexe, page: 72 }
+                motsCles: [premiers États, écriture, Égypte, Mésopotamie]
+          - id: recits-fondateurs-mediterranee
+            intitule: "Récits fondateurs, croyances et citoyenneté dans la Méditerranée antique au Ier millénaire avant J-C"
+            extrait: "Ce thème propose une étude croisée de faits religieux, replacés dans leurs contextes culturels et géopolitiques."
+            source: { doc: annexe, page: 72 }
+            motsCles: [Grèce antique, Rome, mythe, démocratie, monothéisme, Athènes]
+            sousItems:
+              - id: cites-grecques
+                intitule: "Le monde des cités grecques."
+                extrait: "Que sait-on de l’univers culturel commun des Grecs vivant dans des cités rivales ? Dans quelles conditions la démocratie naît-elle à Athènes ?"
+                source: { doc: annexe, page: 72 }
+                motsCles: [cités grecques, Athènes, démocratie, citoyenneté]
+              - id: rome-mythe-histoire
+                intitule: "Rome du mythe à l’histoire."
+                extrait: "Comment le mythe de sa fondation permet-il à Rome d’asseoir sa domination et comment est-il mis en scène ?"
+                source: { doc: annexe, page: 72 }
+                motsCles: [Rome, mythe de fondation, Romulus, domination]
+              - id: monotheisme-juif
+                intitule: "La naissance du monothéisme juif dans un monde polythéiste."
+                extrait: "Quand et dans quels contextes a lieu la naissance du monothéisme juif ?"
+                source: { doc: annexe, page: 72 }
+                motsCles: [monothéisme, judaïsme, Bible, polythéisme]
+          - id: empire-romain
+            intitule: "L’empire romain dans le monde antique"
+            extrait: "L’enchaînement des conquêtes aboutit à la constitution d’un vaste empire marqué par la diversité des sociétés et des cultures qui le composent."
+            source: { doc: annexe, page: 72 }
+            motsCles: [empire romain, conquêtes, romanisation, christianisme, route de la soie, Chine des Han]
+            sousItems:
+              - id: conquetes-paix-romanisation
+                intitule: "Conquêtes, paix romaine et romanisation."
+                extrait: "Son unité est assurée par le pouvoir impérial, la romanisation et le mythe prestigieux de l’Urbs."
+                source: { doc: annexe, page: 72 }
+                motsCles: [conquêtes, paix romaine, romanisation, empereur]
+              - id: chretiens-empire
+                intitule: "Des chrétiens dans l’empire."
+                extrait: "Le christianisme issu du judaïsme se développe dans le monde grec et romain."
+                source: { doc: annexe, page: 72 }
+                motsCles: [christianisme, Jésus, persécutions, christianisme impérial]
+              - id: relations-autres-mondes-anciens
+                intitule: "Les relations de l’empire romain avec les autres mondes anciens : l’ancienne route de la soie et la Chine des Han."
+                extrait: "La route de la soie témoigne des contacts entre l’empire romain et d’autres mondes anciens."
+                source: { doc: annexe, page: 72 }
+                motsCles: [route de la soie, Chine des Han, commerce]
+      - id: geographie
+        intitule: "Géographie"
+        items:
+          - id: habiter-metropole
+            intitule: "Habiter une métropole"
+            extrait: "La métropolisation est une caractéristique majeure de l’évolution géographique du monde contemporain et ce thème doit donner les premières bases de connaissances à l’élève"
+            source: { doc: annexe, page: 75 }
+            motsCles: [métropole, métropolisation, ville, habiter, ville de demain]
+            sousItems:
+              - id: metropoles-habitants
+                intitule: "Les métropoles et leurs habitants."
+                extrait: "Il s’agit de caractériser ce qu’est une métropole, en insistant sur ses fonctions économiques, sociales, politiques et culturelles"
+                source: { doc: annexe, page: 75 }
+                motsCles: [métropole, habitants, fonctions, flux]
+              - id: ville-de-demain
+                intitule: "La ville de demain."
+                extrait: "Les élèves sont ensuite invités, dans le cadre d’une initiation à la prospective territoriale, à imaginer la ville du futur"
+                source: { doc: annexe, page: 75 }
+                motsCles: [ville du futur, prospective, développement durable, écoquartier]
+          - id: habiter-faible-densite
+            intitule: "Habiter un espace de faible densité"
+            extrait: "Certains espaces présentent des contraintes particulières pour l’occupation humaine. Les sociétés, suivant leurs traditions culturelles et les moyens dont elles disposent, s’y adaptent différemment."
+            source: { doc: annexe, page: 76 }
+            motsCles: [faible densité, espace rural, contraintes naturelles, biodiversité, agriculture]
+            sousItems:
+              - id: forte-contrainte-biodiversite
+                intitule: "Habiter un espace à forte(s) contrainte(s) naturelle(s) ou/et de grande biodiversité."
+                extrait: "On mettra en évidence les représentations dont ces espaces sont parfois l’objet ainsi que les dynamiques qui leur sont propres, notamment en matière de biodiversité."
+                source: { doc: annexe, page: 76 }
+                motsCles: [contraintes naturelles, biodiversité, adaptation]
+              - id: faible-densite-agricole
+                intitule: "Habiter un espace de faible densité à vocation agricole."
+                extrait: "Les espaces de faible densité à vocation agricole recouvrent tout autant des espaces riches intégrés aux dynamiques urbaines que des espaces ruraux en déprise et en voie de désertification."
+                source: { doc: annexe, page: 76 }
+                motsCles: [espace agricole, rural, déprise, désertification]
+          - id: habiter-littoraux
+            intitule: "Habiter les littoraux"
+            extrait: "Les littoraux concentrent une part accrue de la population mondiale et sont des espaces aménagés pour des usages et pratiques très variés."
+            source: { doc: annexe, page: 76 }
+            motsCles: [littoral, port, tourisme, aménagement, protection]
+            sousItems:
+              - id: littoral-industrialo-portuaire-touristique
+                intitule: "Littoral industrialo-portuaire, littoral touristique."
+                extrait: "La question porte plus spécifiquement sur les espaces littoraux à vocation industrialo-portuaire et/ou touristique."
+                source: { doc: annexe, page: 76 }
+                motsCles: [littoral industriel, port, littoral touristique, vulnérabilité]
+          - id: monde-habite
+            intitule: "Le monde habité"
+            extrait: "Où sont les femmes et les hommes sur la Terre ? Comment expliquer l’inégal peuplement de la Terre ? Quelles sont les dynamiques de peuplement en cours ?"
+            source: { doc: annexe, page: 76 }
+            motsCles: [population mondiale, peuplement, répartition, densité]
+            sousItems:
+              - id: repartition-population-mondiale
+                intitule: "La répartition de la population mondiale et ses dynamiques."
+                extrait: "Le thème est ainsi l’occasion de proposer une approche de géo-histoire en montrant les permanences des grands foyers de population et leurs évolutions dans la longue durée."
+                source: { doc: annexe, page: 76 }
+                motsCles: [population mondiale, foyers de population, dynamiques]
+              - id: formes-occupation-spatiale
+                intitule: "La variété des formes d’occupation spatiale dans le monde."
+                extrait: "Les formes d’occupation spatiale et les inégalités de la répartition de la population posent par ailleurs des contraintes spécifiques aux habitants."
+                source: { doc: annexe, page: 76 }
+                motsCles: [occupation de l’espace, inégalités, habitants]
+      - id: competences
+        intitule: "Compétences"
+        sousTitre: "Compétences travaillées en histoire et en géographie (cycle 3)"
+        items:
+          - id: se-reperer-dans-le-temps
+            intitule: "Se repérer dans le temps : construire des repères historiques"
+            extrait: "Situer chronologiquement des grandes périodes historiques. Ordonner des faits les uns par rapport aux autres et les situer dans une époque ou une période donnée."
+            source: { doc: annexe, page: 67 }
+            motsCles: [chronologie, frise chronologique, repères historiques, périodes]
+          - id: se-reperer-dans-l-espace
+            intitule: "Se repérer dans l’espace : construire des repères géographiques"
+            extrait: "Nommer et localiser les grands repères géographiques. Nommer et localiser un lieu dans un espace géographique."
+            source: { doc: annexe, page: 67 }
+            motsCles: [localiser, repères géographiques, échelle, carte]
+          - id: raisonner-justifier
+            intitule: "Raisonner, justifier une démarche et les choix effectués"
+            extrait: "Poser des questions, se poser des questions. Formuler des hypothèses. Vérifier. Justifier."
+            source: { doc: annexe, page: 67 }
+            motsCles: [hypothèses, justifier, questionner, démarche]
+          - id: s-informer-numerique
+            intitule: "S’informer dans le monde du numérique"
+            extrait: "Trouver, sélectionner et exploiter des informations dans une ressource numérique."
+            source: { doc: annexe, page: 67 }
+            motsCles: [numérique, recherche d’informations, sources, ressource numérique]
+          - id: comprendre-un-document
+            intitule: "Comprendre un document"
+            extrait: "Identifier le document et savoir pourquoi il doit être identifié. Extraire des informations pertinentes pour répondre à une question."
+            source: { doc: annexe, page: 68 }
+            motsCles: [document, source, point de vue, sens implicite]
+          - id: pratiquer-differents-langages
+            intitule: "Pratiquer différents langages en histoire et en géographie"
+            extrait: "S’approprier et utiliser un lexique historique et géographique approprié. Utiliser des cartes analogiques et numériques à différentes échelles, des photographies de paysages ou de lieux."
+            source: { doc: annexe, page: 68 }
+            motsCles: [lexique, cartes, croquis, écrire, oral, productions graphiques]
+          - id: cooperer-mutualiser
+            intitule: "Coopérer et mutualiser"
+            extrait: "Organiser son travail dans le cadre d’un groupe pour élaborer une tâche commune et/ou une production collective"
+            source: { doc: annexe, page: 68 }
+            motsCles: [travail de groupe, coopération, production collective]

@@ -393,3 +393,19 @@ Points à remarquer :
 - [ ] YAML : guillemets, antislashs, blocs `|` et `>`.
 - [ ] `pnpm content:check --fiche <id>` passe.
 - [ ] Aucune fiche `statut: revu` modifiée.
+
+## Histoire-géographie et EMC (ajout décembre 2026)
+
+**Histoire-géographie**
+- `comprendre` : la problématique du thème en langage simple, puis les **repères** attendus (dates, personnages, lieux, notions) tels que le programme les liste ; ne pas ajouter de repères que le programme n'exige pas sans les signaler en `pourAllerPlusLoin`.
+- `methode` (recommandée) : les capacités travaillées au collège — se repérer dans le temps (frise) et dans l'espace (carte, croquis), analyser un document (nature, auteur, date, idée principale, intérêt), raconter/expliquer (développement construit), réaliser un croquis.
+- `exemples` : une question de cours corrigée, un document court décrit et analysé (sans reproduire de document protégé), une frise ou une localisation commentée.
+- `contreExemples` : anachronismes, confusions de dates, de notions (ex. empire / royaume, climat / météo), généralisations abusives.
+- **Faits vérifiés** : chaque date, chiffre, lieu ou nom doit être exact ; en cas de doute, ne pas l'écrire.
+- Préciser quand un thème est au choix de l'enseignant (études de cas).
+
+**EMC (enseignement moral et civique, programme 2024)**
+- Partir des **notions** et **valeurs** du programme (liberté, égalité, fraternité, laïcité, droit, institutions…) avec des définitions exactes et des exemples concrets de la vie de l'élève et de la société.
+- **Neutralité** : présenter les institutions, les règles et les débats de manière factuelle et équilibrée ; aucune opinion politique ou partisane.
+- Textes de référence cités exactement (Déclaration des droits de l'homme et du citoyen de 1789, Constitution de 1958, Convention internationale des droits de l'enfant de 1989, loi de 1905…), avec leur date.
+- `methode` : pistes concrètes (débattre en respectant des règles, argumenter, analyser une situation, un document, une décision de justice) ; `questions` orientées vers la compréhension et le raisonnement, pas l'opinion.

@@ -1,0 +1,16 @@
+id: hg-c4-2020
+intitule: Programme d'histoire et géographie du cycle 4 (2015 modifié 2020)
+statut: en-vigueur
+matieres: [histoire-geo]
+source:
+  texte: Programme du cycle 4 (2015), version consolidée — annexe 3
+  bo: BO n°31 du 30 juillet 2020
+  url: https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm
+  # Transcription faite sur l'annexe 3 officielle (pdfs/ensel714_annexe3_1312891.pdf).
+  annexes:
+    histoire-geo: https://eduscol.education.gouv.fr/sites/default/files/document/programme-d-enseignement-du-cycle-4-67722.pdf
+applications:
+  # Un nouveau programme de cycle 4 est en préparation (consultation printemps 2026) : pas de date de fin connue.
+  - { niveau: 5e, debut: 2016-09-01 }
+  - { niveau: 4e, debut: 2016-09-01 }
+  - { niveau: 3e, debut: 2016-09-01 }
