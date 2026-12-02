@@ -48,6 +48,16 @@ methode:
   redaction: "Calcul d'une longueur : « Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore, on a $BC^2 = AB^2 + AC^2$. Donc $BC^2 = 6^2 + 8^2 = 36 + 64 = 100$, d'où $BC = \\sqrt{100} = 10$ cm. » Réciproque (cas rectangle) : « Dans le triangle EFG, $[EF]$ est le plus grand côté. D'une part $EF^2 = \\dots$, d'autre part $EG^2 + FG^2 = \\dots$. On constate que $EF^2 = EG^2 + FG^2$, donc d'après la réciproque du théorème de Pythagore, le triangle EFG est rectangle en G. » Contraposée (cas non rectangle) : « Dans le triangle KLM, $[KL]$ est le plus grand côté. D'une part $KL^2 = \\dots$ ; d'autre part $KM^2 + LM^2 = \\dots$. Ces deux résultats sont différents, donc l'égalité de Pythagore n'est pas vérifiée : d'après la contraposée du théorème de Pythagore, le triangle KLM n'est pas rectangle. »"
 exemples:
   - enonce: "Le triangle ABC est rectangle en B, avec $AC = 13$ cm et $AB = 5$ cm. Calculer $BC$."
+    figure:
+      type: geometrie-triangle
+      sommets: [A, B, C]
+      angleDroit: B
+      cotes: { AB: 5, BC: 12, AC: 13 }
+      unite: cm
+      masquer: [BC]
+      hypotenuse: true
+      alt: "Triangle ABC rectangle en B. Le côté AB mesure 5 cm, l'hypoténuse AC mesure 13 cm ; la longueur BC est inconnue (notée ?)."
+      legende: "Triangle ABC rectangle en B. L'hypoténuse [AC] est en trait épais ; l'angle droit est codé par un carré."
     solution: "L'hypoténuse est $[AC]$ (en face de l'angle droit en B). $AC^2 = AB^2 + BC^2$, donc $BC^2 = AC^2 - AB^2 = 13^2 - 5^2 = 169 - 25 = 144$, d'où $BC = \\sqrt{144} = 12$ cm."
     commentaire: "Ici on cherche un côté de l'angle droit : on soustrait. 12 est bien plus petit que 13."
   - enonce: "Le triangle ABC est rectangle en A, avec $AB = 3$ cm et $AC = 5$ cm. Calculer $BC$ (valeur approchée au centième)."
@@ -118,4 +128,4 @@ meta:
       - "Mineur : methode.etapes ne mentionne la contraposée que via la redaction (étape 5 : « comparer ») ; on pourrait ajouter « si les deux résultats diffèrent, le triangle n'est pas rectangle »."
       - "Mineur : contre-exemple 1, « un côté est toujours plus court que la somme des deux autres » est strictement une inégalité large (cas plat évoqué juste après) ; acceptable."
       - "Les fiches prérequis (racine-carree, carres-parfaits) et voirAussi (thales, cosinus) n'existent pas encore : avertissements du content:check, sans gravité."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

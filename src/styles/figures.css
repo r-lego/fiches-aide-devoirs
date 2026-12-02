@@ -1,0 +1,128 @@
+/*
+ * Styles des figures SVG générées (src/lib/figures). Importé par global.css.
+ * Couleurs : currentColor pour traits et textes ; accent = var(--matiere) (éclairci en thème sombre).
+ * L'accent n'est jamais le seul porteur d'information (épaisseur, pointillés, libellés).
+ */
+
+.f-figure {
+  --f-acc: var(--matiere);
+  --f-acc-txt: color-mix(in srgb, var(--matiere) 78%, #000);
+  --f-halo: var(--surface);
+  margin: var(--sp-3) 0 var(--sp-2);
+  text-align: center;
+  break-inside: avoid;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .f-figure {
+    --f-acc: color-mix(in srgb, var(--matiere) 55%, #fff);
+    --f-acc-txt: color-mix(in srgb, var(--matiere) 45%, #fff);
+  }
+}
+:root[data-theme='dark'] .f-figure {
+  --f-acc: color-mix(in srgb, var(--matiere) 55%, #fff);
+  --f-acc-txt: color-mix(in srgb, var(--matiere) 45%, #fff);
+}
+.f-figure figcaption {
+  margin-top: var(--sp-2);
+  color: var(--ink-soft);
+  font-size: var(--fs-s);
+  line-height: 1.4;
+}
+
+.fig-svg {
+  display: block;
+  margin-inline: auto;
+  color: var(--ink);
+  overflow: visible;
+  font-family: var(--font-texte);
+}
+.fig-svg .f-txt {
+  fill: currentColor;
+  font-family: var(--font-texte);
+}
+.fig-svg .f-trait {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fig-svg .f-acc {
+  stroke: var(--f-acc);
+}
+.fig-svg .f-acc-txt {
+  fill: var(--f-acc-txt);
+}
+.fig-svg .f-fill {
+  fill: currentColor;
+  stroke: none;
+}
+.fig-svg .f-fill-acc {
+  fill: var(--f-acc);
+}
+.fig-svg .f-pt {
+  fill: var(--f-acc);
+  stroke: var(--f-halo);
+}
+.fig-svg .f-grille {
+  stroke: currentColor;
+  stroke-opacity: 0.16;
+  stroke-width: 1;
+}
+.fig-svg .f-hach {
+  stroke: none;
+}
+.fig-svg .f-halo {
+  paint-order: stroke;
+  stroke: var(--f-halo);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.fig-svg .f-fin {
+  text-decoration: underline;
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 4px;
+}
+
+/* Deux variantes (large / étroite) : bascule en CSS, sans JS. */
+.fig-duo .fig-v {
+  display: none;
+}
+@media (max-width: 820px) {
+  .fig-duo .fig-h {
+    display: none;
+  }
+  .fig-duo .fig-v {
+    display: block;
+  }
+  .fig-duo-phrase .fig-h {
+    display: block;
+  }
+  .fig-duo-phrase .fig-v {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .fig-duo-phrase .fig-h {
+    display: none;
+  }
+  .fig-duo-phrase .fig-v {
+    display: block;
+  }
+}
+
+@media print {
+  .f-figure {
+    --f-acc: #000;
+    --f-acc-txt: #000;
+    --f-halo: #fff;
+  }
+  .fig-svg {
+    color: #000;
+  }
+  .fig-duo .fig-h {
+    display: block !important;
+  }
+  .fig-duo .fig-v {
+    display: none !important;
+  }
+}

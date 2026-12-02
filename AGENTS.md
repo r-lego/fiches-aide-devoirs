@@ -17,6 +17,7 @@ TypeScript est volontairement en **6.x** : `astro check` ne supporte pas encore 
 | `pnpm check` | `astro check` (types + .astro) |
 | `pnpm test` | Vitest (schémas, `programmes.ts`, …) |
 | `pnpm content:check` | validation du contenu (`scripts/content-check.ts`) ; voir aussi `content:coverage` et `content:diff` |
+| `pnpm content:figures [--fiche <id>] [--out <dossier>] [--png]` | exporte les figures en SVG autonomes (et PNG via `qlmanage`) pour la relecture visuelle ; défaut `.figures-export/` |
 
 La validation Zod des collections est aussi faite au build : une fiche ou un référentiel invalide fait échouer `pnpm build`.
 
@@ -37,6 +38,7 @@ Astro 7 dépend de `zod@^4` (et `astro/zod` ré-exporte `zod/v4`). Le projet a d
 ## Organisation du code
 
 - `src/schemas/` : contrats Zod + types (`import … from '../schemas'`).
+- `src/lib/figures/` : figures SVG générées au build à partir de spécifications YAML (types déduits de `src/schemas/figure.ts`) ; fonctions **pures**, sans import Astro. Référence : [docs/guide-figures.md](docs/guide-figures.md).
 - `src/lib/ids.ts`, `src/lib/programmes.ts` : fonctions **pures** (les données sont passées en paramètre).
 - `src/lib/data.ts` : accès aux collections Astro (pages/composants seulement) ; branche les données sur les fonctions pures.
 - `content/` : données réelles. `tests/fixtures/` : données de test (jamais chargées en prod).

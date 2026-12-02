@@ -2,12 +2,15 @@
  * Vérifications inter-fichiers de `content:check` (fonctions pures sur des données déjà chargées).
  */
 import { flattenItems } from '../../src/lib/programmes';
+import { collectFigures } from '../../src/lib/figures/collect';
+import { validateFigure } from '../../src/lib/figures/validate';
 import { checkMathsCalculs } from '../controles/maths-calculs';
 import { checkTerminologie, type Terme } from '../controles/francais-terminologie';
 import type { ContentData, Issue } from './load';
 
 export const COMPRENDRE_MIN_MOTS = 80;
 export const COMPRENDRE_MAX_MOTS = 250;
+export const MAX_FIGURES_RECOMMANDE = 4;
 
 export const countWords = (s: string): number => s.split(/\s+/).filter(Boolean).length;
 
@@ -197,6 +200,13 @@ export function checkContent(data: ContentData, opts: CheckOptions = {}): Issue[
     const mots = countWords(fiche.comprendre);
     if (mots < COMPRENDRE_MIN_MOTS || mots > COMPRENDRE_MAX_MOTS) {
       warn(f.file, 'comprendre', `${mots} mots (recommandé : ${COMPRENDRE_MIN_MOTS}-${COMPRENDRE_MAX_MOTS})`);
+    }
+
+    // figures : cohérence de chaque spécification (déjà bloquée par le schéma ; filet de sécurité) et nombre total
+    const figures = collectFigures(fiche);
+    for (const fig of figures) for (const m of validateFigure(fig.spec)) err(f.file, fig.path, `figure incohérente : ${m}`);
+    if (figures.length > MAX_FIGURES_RECOMMANDE) {
+      warn(f.file, 'figures', `${figures.length} figures (recommandé : ${MAX_FIGURES_RECOMMANDE} au plus, 1 à 3 en général)`);
     }
 
     issues.push(...checkMathsCalculs(fiche, f.file));

@@ -1,0 +1,105 @@
+---
+/**
+ * Galerie INTERNE de toutes les figures du contenu, groupées par matière, avec lien vers la fiche et l'emplacement.
+ * Générée uniquement avec FIXTURES=1 ou PUBLIER_TOUT=1 (comme /dev/fiche/) ; sans ces variables,
+ * getStaticPaths renvoie [] et la page n'existe pas en production.
+ *   /dev/figures/
+ */
+import type { GetStaticPaths } from 'astro';
+import { stringify } from 'yaml';
+import Base from '../../../layouts/Base.astro';
+import Figure from '../../../components/ui/Figure.astro';
+import MatiereVars from '../../../components/ui/MatiereVars.astro';
+import { loadFiches, loadMatieres } from '../../../lib/data';
+import { collectFigures } from '../../../lib/figures/collect';
+
+export const getStaticPaths = (() => {
+  const actif = ['1', 'true'].some((v) => process.env.FIXTURES === v || process.env.PUBLIER_TOUT === v);
+  return actif ? [{ params: { id: undefined } }] : [];
+}) satisfies GetStaticPaths;
+
+const [matieres, fiches] = await Promise.all([loadMatieres(), loadFiches()]);
+
+const ancres: Record<string, string> = { figures: 'comprendre', methode: 'methode', exemples: 'exemples', contreExemples: 'contre-exemples', questions: 'questions' };
+
+const groupes = matieres
+  .map((m) => ({
+    matiere: m,
+    figures: fiches
+      .filter((f) => f.matiere === m.id)
+      .flatMap((f) =>
+        collectFigures(f).map((fig) => ({
+          ...fig,
+          fiche: f,
+          ancre: ancres[fig.path.split(/[.[]/)[0]!] ?? '',
+          yaml: stringify(fig.spec),
+        })),
+      ),
+  }))
+  .filter((g) => g.figures.length > 0);
+const total = groupes.reduce((n, g) => n + g.figures.length, 0);
+---
+
+<Base title="Galerie des figures" noindex>
+  <MatiereVars />
+  <h1>Galerie des figures</h1>
+  <p>
+    {total} figure(s) dans le contenu, générées au build depuis les fiches (<code>src/lib/figures/</code>). Redimensionnez la
+    fenêtre, passez en thème sombre ou imprimez pour juger les variantes. Hors ligne : <code>pnpm content:figures --png</code>.
+  </p>
+  {total === 0 && <p>Aucune figure pour l'instant.</p>}
+  {
+    groupes.map((g) => (
+      <section data-matiere={g.matiere.id}>
+        <h2>
+          {g.matiere.nom} ({g.figures.length})
+        </h2>
+        {g.figures.map((x) => (
+          <article class="galerie-figure" id={`${x.fiche.id}-${x.path}`.replace(/[^a-z0-9-]/gi, '-')}>
+            <h3>
+              <a href={`/fiches/${x.fiche.id}/${x.ancre ? '#' + x.ancre : ''}`}>{x.fiche.titre}</a>
+            </h3>
+            <p class="galerie-lieu">
+              {x.fiche.id} · <code>{x.path}</code> ({x.bloc}) · {x.spec.type}
+              {x.spec.type === 'schema-phrase' ? ` / ${x.spec.variante}` : ''}
+            </p>
+            <Figure spec={x.spec} />
+            <details class="no-print">
+              <summary>Spécification (YAML) et texte alternatif</summary>
+              <pre><code>{x.yaml}</code></pre>
+            </details>
+          </article>
+        ))}
+      </section>
+    ))
+  }
+</Base>
+
+<style>
+  .galerie-figure {
+    margin-block: var(--sp-6);
+    padding-bottom: var(--sp-4);
+    border-bottom: 1px solid var(--line);
+  }
+  .galerie-figure h3 {
+    margin-bottom: var(--sp-1);
+  }
+  .galerie-lieu {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: var(--fs-s);
+  }
+  .galerie-figure details {
+    margin-top: var(--sp-3);
+    font-size: var(--fs-s);
+  }
+  .galerie-figure pre {
+    overflow-x: auto;
+    background: var(--surface-2);
+    padding: var(--sp-3);
+    border-radius: var(--r-s);
+  }
+  section[data-matiere] {
+    margin-top: var(--sp-7);
+  }
+</style>

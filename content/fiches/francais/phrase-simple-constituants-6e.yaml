@@ -32,6 +32,19 @@ comprendre: |
   circonstanciel. On pose les questions « qui ? », « quoi ? », « à qui ? », « de quoi ? ».
   Ces manipulations remplacent les devinettes : elles permettent à l'élève de **justifier** son analyse.
   La construction du verbe guide aussi : « construire » attend un COD, « parler » un COI, « être » un attribut.
+figures:
+  - type: schema-phrase
+    variante: constituants
+    phrase: "Ce matin, mes cousins construisent une cabane dans le jardin."
+    groupes:
+      - { texte: "Ce matin,", etiquette: "complément circonstanciel", pointille: true }
+      - { texte: "mes cousins", etiquette: "sujet" }
+      - { texte: "construisent", etiquette: "verbe", accent: true }
+      - { texte: "une cabane", etiquette: "COD" }
+      - { texte: "dans le jardin.", etiquette: "complément circonstanciel", pointille: true }
+    englobants: [{ de: 2, a: 3, etiquette: "groupe verbal" }]
+    alt: "Analyse de la phrase « Ce matin, mes cousins construisent une cabane dans le jardin. » : « Ce matin » est un complément circonstanciel ; « mes cousins » est le sujet ; « construisent » est le verbe ; « une cabane » est le COD ; « construisent une cabane » forme le groupe verbal ; « dans le jardin » est un complément circonstanciel."
+    legende: "Chaque constituant est encadré. Cadre pointillé : constituant qui se supprime et se déplace (complément circonstanciel)."
 methode:
   etapes:
     - "Trouver le verbe conjugué et vérifier qu'il n'y en a qu'un."
@@ -96,4 +109,4 @@ meta:
       - "Trois rattachements (consolider les acquis, constituants syntaxiques, manipulations et construction du verbe) couverts dans attendus, comprendre, méthode, exemples et questions."
       - "Analyses des exemples vérifiées ; terminologie conforme (groupe sujet, groupe verbal, verbe attributif, complément circonstanciel) ; phrases complexes en horsProgramme, non exigées par les items rattachés."
       - "Mineur : pas d'exemple avec COI analysé en entier (mentionné dans comprendre et méthode)."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

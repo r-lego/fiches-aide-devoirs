@@ -237,6 +237,7 @@ vocabulaire:                       # facultatif
   - terme: numérateur
     definition: "…"
 pourAllerPlusLoin: null            # facultatif
+figures: []                        # facultatif : 0 à 2 figures, affichées sous « Comprendre » (voir ci-dessous)
 
 meta:
   statut: genere                   # genere | a-revoir | revu
@@ -247,8 +248,11 @@ meta:
   majLe: 2026-11-28
 ```
 
+**Figures (facultatives, ajout rétrocompatible).** Une figure est une spécification déclarative (`src/schemas/figure.ts`) dont `src/lib/figures/` calcule le SVG au build : `figure: { type: …, alt: "…", legende: "…", … }`. Emplacements : `figures` (tableau, max 2, au niveau de la fiche, sous « Comprendre ») et `figure` (une seule) sur chaque `exemple`, `contreExemple`, `question` et sur `methode`. `alt` est obligatoire et non vide ; `legende` est un texte court (figcaption). Types : `geometrie-triangle`, `droite-graduee`, `solide-pave`, `repere-fonction`, `frise`, `schema-phrase` (variantes `constituants` et `accord`). La cohérence sémantique (`validateFigure`) est vérifiée par le schéma (donc par le build) et par `content:check`. Champs, validations et charte : `docs/guide-figures.md`.
+
 Règles portées par le schéma Zod :
 - cardinalités ci-dessus (min/max) ;
+- figures : union discriminée stricte + cohérence sémantique ; `figures` ≤ 2 ;
 - `rattachements` non vide ;
 - `meta.statut === 'revu'` ⇒ le fichier ne doit plus être réécrit par un agent sans demande explicite (règle documentée dans AGENTS.md, vérifiée en revue).
 

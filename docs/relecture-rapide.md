@@ -27,3 +27,13 @@
 - Vérifie chaque date, chiffre, lieu, nom et texte de référence (le moindre doute → corrige ou retire).
 - Repères conformes au programme du niveau ; anachronismes absents.
 - EMC : neutralité stricte (aucune opinion politique), définitions exactes des notions et des institutions.
+
+## Figures
+
+Pour une fiche qui contient des figures (`figure` / `figures`, voir `docs/guide-figures.md`) :
+
+- **Données** : chaque nombre, mot et date de la figure est identique à ceux du texte de la fiche (exemple, méthode ou « Comprendre ») ; aucune notion ni aucun fait absents du texte ; la figure ne révèle pas la réponse d'un exemple à chercher.
+- **`alt`** : décrit fidèlement et complètement la figure (lisible seul) ; la légende ne dit rien de faux.
+- **Rendu** : `pnpm content:figures --fiche <id> --png --out <dossier-hors-depot>`, puis regarder chaque PNG : pas de chevauchement ni de texte coupé, figure lisible, conforme à ce qu'affirme le texte (angle droit, longueurs, ordre des dates).
+- Corriger une incohérence évidente ; si la figure est à refaire ou inutile, la retirer et le noter dans les remarques.
+

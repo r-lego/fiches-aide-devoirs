@@ -16,7 +16,8 @@
     "test": "vitest run",
     "content:check": "tsx scripts/content-check.ts",
     "content:coverage": "tsx scripts/couverture.ts",
-    "content:diff": "tsx scripts/diff-referentiels.ts"
+    "content:diff": "tsx scripts/diff-referentiels.ts",
+    "content:figures": "tsx scripts/figures-export.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

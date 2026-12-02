@@ -2,6 +2,7 @@
 import type { Fiche } from '../../schemas';
 import BlocShell from './BlocShell.astro';
 import Md from '../ui/Md.astro';
+import Figure from '../ui/Figure.astro';
 
 export interface Props {
   methode: NonNullable<Fiche['methode']>;
@@ -19,6 +20,7 @@ const { methode } = Astro.props;
       ))
     }
   </ol>
+  {methode.figure && <Figure spec={methode.figure} />}
   {
     methode.redaction && (
       <div class="redaction">

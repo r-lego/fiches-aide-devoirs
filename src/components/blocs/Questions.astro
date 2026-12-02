@@ -2,6 +2,7 @@
 import type { Fiche } from '../../schemas';
 import BlocShell from './BlocShell.astro';
 import Md from '../ui/Md.astro';
+import Figure from '../ui/Figure.astro';
 
 export interface Props {
   questions: Fiche['questions'];
@@ -17,6 +18,7 @@ const { questions } = Astro.props;
           <div class="question-texte">
             <Md src={q.question} />
           </div>
+          {q.figure && <Figure spec={q.figure} />}
           <details>
             <summary>
               <span class="resume-ferme">Voir la réponse attendue</span>

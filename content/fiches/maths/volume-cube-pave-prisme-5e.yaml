@@ -41,6 +41,14 @@ exemples:
     solution: "$V = 3 \\times 3 \\times 3 = 27$ cm³."
     commentaire: "Ne pas confondre avec $3 \\times 3 = 9$, qui serait l'aire d'une face."
   - enonce: "Calculer le volume d'un pavé droit de 5 cm de long, 4 cm de large et 3 cm de haut."
+    figure:
+      type: solide-pave
+      longueur: 5
+      largeur: 4
+      hauteur: 3
+      unite: cm
+      alt: "Pavé droit en perspective cavalière : 5 cm de long, 4 cm de large (profondeur) et 3 cm de haut. Les arêtes cachées sont en pointillés."
+      legende: "Perspective cavalière (fuyantes à 45°, profondeur réduite de moitié). Les arêtes cachées sont en pointillés."
     solution: "$V = 5 \\times 4 \\times 3 = 60$ cm³."
   - enonce: "Un prisme droit a pour base un triangle rectangle dont les côtés de l'angle droit mesurent 3 cm et 4 cm, et pour hauteur 10 cm. Calculer son volume."
     solution: "Aire de la base : $\\dfrac{3 \\times 4}{2} = 6$ cm². Volume : $6 \\times 10 = 60$ cm³."
@@ -88,4 +96,4 @@ meta:
     remarques:
       - "Tous les calculs recalculés et justes (27 ; 60 ; 6×10 = 60 ; 200×50×40 = 400 000 cm³)."
       - "Contre-exemples réellement faux ; cylindre correctement renvoyé à un autre item en horsProgramme."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

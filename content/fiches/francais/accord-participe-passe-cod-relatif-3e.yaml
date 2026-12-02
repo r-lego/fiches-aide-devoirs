@@ -38,6 +38,25 @@ methode:
   redaction: "À l'oral : « Auxiliaire avoir, COD « que » qui remplace « les photos », placé avant le verbe, féminin pluriel : j'écris « prises ». »"
 exemples:
   - enonce: "Écrire correctement le participe passé : « Les fleurs que Léa a **cueilli…** sont dans le vase. »"
+    figure:
+      type: schema-phrase
+      variante: accord
+      phrase: "Les fleurs que Léa a cueillies sont dans le vase."
+      mots:
+        - { texte: "Les" }
+        - { texte: "fleurs" }
+        - { texte: "que", note: "COD =|les fleurs" }
+        - { texte: "Léa" }
+        - { texte: "a" }
+        - { texte: "cueilli", terminaison: "es", note: "participe passé" }
+        - { texte: "sont" }
+        - { texte: "dans" }
+        - { texte: "le" }
+        - { texte: "vase." }
+      fleches: [{ de: 2, vers: 5, etiquette: "féminin pluriel" }]
+      retours: [6]
+      alt: "Dans « Les fleurs que Léa a cueillies sont dans le vase. », le pronom « que » est le COD, placé avant le verbe, et remplace « les fleurs », féminin pluriel. Une flèche va de « que » au participe passé « cueillies », dont la terminaison « es » est mise en évidence."
+      legende: "Avec avoir, le participe passé s'accorde avec le COD placé avant : ici « que », qui remplace « les fleurs » (féminin pluriel)."
     solution: "Les fleurs que Léa a **cueillies** sont dans le vase."
     commentaire: "Léa a cueilli quoi ? « que » = les fleurs, féminin pluriel, placé avant le verbe : accord."
   - enonce: "Écrire correctement le participe passé : « Le livre que j'ai **lu…** hier était passionnant. »"
@@ -96,4 +115,4 @@ meta:
     verdict: ok
     remarques:
       - "Exemples, contre-exemples et accords recalculés : justes ; aucune correction nécessaire."
-  majLe: 2026-11-29
+  majLe: 2026-12-02

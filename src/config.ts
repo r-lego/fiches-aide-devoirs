@@ -1,9 +1,9 @@
 /**
- * Configuration du site (WP4). Valeurs PROVISOIRES : à remplacer par le lot « mise en ligne ».
+ * Configuration du site (WP4).
  */
 
 /** URL publique du site (sitemap, Open Graph). */
-export const SITE_URL = 'https://fiches-reperes.example.org';
+export const SITE_URL = 'https://fiches-aide-devoirs.vercel.app';
 
 export const SITE_NAME = 'Fiches Repères';
 

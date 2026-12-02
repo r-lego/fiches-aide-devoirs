@@ -7,27 +7,34 @@
  *  - Exemple, ContreExemple, ErreurFrequente, Question, Vocabulaire, Methode, ProgrammeFiche (types des blocs)
  *  - FicheResume, ficheResume(fiche)    : { id, titre, matiere, dureeLecture } pour AvantApres / listes
  *
+ * Figures (facultatives, voir figure.ts) : `figures` (max 2, sous « Comprendre ») et `figure` sur exemple,
+ * contreExemple, question et methode. Les types `FigureSpec`… sont exportés par `./figure`.
  * Tous les champs texte acceptent du Markdown simple + LaTeX (`$…$`, `$$…$$`).
  * Le schéma porte les cardinalités ; les règles inter-fichiers sont vérifiées par `content:check` (WP7).
  * Les longueurs en mots (comprendre : 80-250) ne sont PAS vérifiées ici (contrôle éditorial, WP7).
  * Règle (hors schéma) : `meta.statut: revu` => fichier intouchable par un agent (voir AGENTS.md).
  */
 import { z } from 'zod';
+import { figureSchema } from './figure';
 import { ficheIdSchema, isoDateSchema, itemIdSchema, matiereIdSchema, type FicheId, type MatiereId } from './common';
 
 const txt = z.string().min(1);
 
 export const exempleSchema = z.strictObject({
   enonce: txt,
+  /** Figure facultative, affichée entre l'énoncé et la réponse. */
+  figure: figureSchema.optional(),
   solution: txt,
   commentaire: txt.nullish(),
 });
-export const contreExempleSchema = z.strictObject({ enonce: txt, pourquoiFaux: txt });
+export const contreExempleSchema = z.strictObject({ enonce: txt, figure: figureSchema.optional(), pourquoiFaux: txt });
 export const erreurFrequenteSchema = z.strictObject({ erreur: txt, cause: txt, commentAider: txt });
-export const questionSchema = z.strictObject({ question: txt, reponseAttendue: txt });
+export const questionSchema = z.strictObject({ question: txt, figure: figureSchema.optional(), reponseAttendue: txt });
 export const vocabulaireSchema = z.strictObject({ terme: txt, definition: txt });
 export const methodeSchema = z.strictObject({
   etapes: z.array(txt).min(1),
+  /** Figure facultative, affichée après les étapes. */
+  figure: figureSchema.optional(),
   redaction: txt.nullish(),
 });
 export const programmeFicheSchema = z.strictObject({
@@ -66,6 +73,8 @@ export const ficheSchema = z
     enBref: txt.max(400),
     programme: programmeFicheSchema,
     comprendre: txt,
+    /** 0 à 2 figures, affichées sous « Comprendre » (docs/guide-figures.md). */
+    figures: z.array(figureSchema).max(2).optional(),
     methode: methodeSchema.nullish(),
     exemples: z.array(exempleSchema).min(2).max(4),
     contreExemples: z.array(contreExempleSchema).min(1),

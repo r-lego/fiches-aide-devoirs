@@ -37,6 +37,26 @@ methode:
     - "Analyser un document (texte de loi, gravure, tableau) : nature, auteur, date, point de vue."
     - "Distinguer ce qui change à court terme (événements) et ce qui dure (Code civil, égalité, administration)."
     - "Rédiger : j'annonce l'apport, je donne la date, j'explique en quoi c'est nouveau."
+  figure:
+    type: frise
+    debut: 1785
+    fin: 1820
+    reperes:
+      - date: "1789"
+        titre: "Début de la Révolution"
+        details: ["États généraux (5 mai)", "Prise de la Bastille (14 juillet)", "Déclaration des droits de l'homme et du citoyen (26 août)"]
+      - { date: "1792-09", titre: "La République est proclamée" }
+      - { date: "1799-11-09", titre: "Bonaparte prend le pouvoir (18 brumaire)" }
+      - { date: "1804", titre: "Sacre de Napoléon Ier : début de l'Empire", details: ["Code civil"] }
+      - { date: "1815", titre: "Défaite de Waterloo : fin de l'Empire" }
+    periodes: [{ de: "1793", a: "1794", inclusive: true, libelle: "La Terreur" }]
+    regimes:
+      - { de: "1785", a: "1789", libelle: "Monarchie absolue" }
+      - { de: "1791", a: "1792-08-10", libelle: "Monarchie constitutionnelle" }
+      - { de: "1792-09", a: "1804", libelle: "République" }
+      - { de: "1804", a: "1815", libelle: "Empire" }
+    alt: "Frise chronologique de 1785 à 1820. Monarchie absolue jusqu'en 1789 ; 1789 : États généraux, prise de la Bastille, Déclaration des droits de l'homme et du citoyen ; monarchie constitutionnelle de 1791 à 1792 ; septembre 1792 : proclamation de la République ; la Terreur en 1793-1794 ; 9 novembre 1799 : Bonaparte prend le pouvoir ; 1804 : sacre de Napoléon Ier, début de l'Empire, Code civil ; 1815 : défaite de Waterloo, fin de l'Empire."
+    legende: "La Révolution et l'Empire, 1785-1820. Bandes : régimes politiques ; zone hachurée : la Terreur (1793-1794)."
 exemples:
   - enonce: "Que proclame la Déclaration des droits de l'homme et du citoyen (26 août 1789) ?"
     solution: "Que les hommes naissent et demeurent libres et égaux en droits ; elle affirme des droits comme la liberté, la propriété, la sûreté, la résistance à l'oppression, et la souveraineté de la nation."

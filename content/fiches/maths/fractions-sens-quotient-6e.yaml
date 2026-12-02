@@ -38,6 +38,13 @@ exemples:
     solution: "$5 \\times \\frac{3}{5} = 3$ et $\\frac{7}{8} \\times 8 = 7$."
     commentaire: "Le nombre qui, multiplié par 5, donne 3 est le quotient de 3 par 5."
   - enonce: "Placer $\\frac{7}{4}$ sur une demi-droite graduée."
+    figure:
+      type: droite-graduee
+      fin: 2
+      subdivisions: 4
+      points: []
+      alt: "Demi-droite graduée de 0 à 2 dont chaque unité est partagée en quatre parts égales ; aucun point n'est encore placé."
+      legende: "Demi-droite d'origine 0, chaque unité partagée en 4 parts égales : il reste à placer 7/4."
     solution: "On partage chaque unité en 4 parts égales, et on compte 7 parts depuis 0. Le point est situé entre 1 et 2 : $\\frac{7}{4} = 1 + \\frac{3}{4} = 1{,}75$."
   - enonce: "Un segment de 12 cm représente l'unité. Le graduer en tiers puis placer $\\frac{2}{3}$."
     solution: "$12 \\div 3 = 4$ : on place une graduation tous les 4 cm. $\\frac{2}{3}$ se trouve à 8 cm de l'origine."
@@ -79,4 +86,4 @@ meta:
     verdict: ok
     remarques:
       - "Définition du quotient, exemples et contre-exemples recalculés : corrects. Les cinq attendus de l'extrait sont couverts. Aucune correction."
-  majLe: 2026-11-28
+  majLe: 2026-12-02

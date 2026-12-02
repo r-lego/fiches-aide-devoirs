@@ -2,6 +2,8 @@
 
 Des fiches courtes et claires pour les personnes qui aident un collégien à faire ses devoirs (bénévoles, étudiants, parents). Chaque fiche explique une notion **telle qu'elle est au programme officiel de l'Éducation nationale**, pour le niveau de l'élève : l'essentiel en 30 secondes, une explication, la méthode attendue en classe, des exemples, des contre-exemples, les erreurs fréquentes, des pistes pour l'expliquer et des questions pour vérifier.
 
+**Site : https://fiches-aide-devoirs.vercel.app**
+
 > Projet gratuit et ouvert. Les fiches sont rédigées avec l'aide d'une IA à partir des textes officiels, puis relues de façon indépendante. Une erreur ? Utilisez le bouton « Signaler une erreur » de la fiche ou ouvrez une [issue](https://github.com/r-lego/fiches-aide-devoirs/issues).
 
 ## Contenu actuel

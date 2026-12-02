@@ -79,7 +79,7 @@ const sommaire = [
   </nav>
 
   <CeQueDitLeProgramme programme={fiche.programme} items={items} meta={programme} />
-  <Comprendre texte={fiche.comprendre} />
+  <Comprendre texte={fiche.comprendre} figures={fiche.figures} />
   {fiche.methode && <Methode methode={fiche.methode} />}
   <Exemples exemples={fiche.exemples} />
   <ContreExemples contreExemples={fiche.contreExemples} />

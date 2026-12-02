@@ -1,0 +1,19 @@
+---
+/**
+ * Figure générée au build à partir d'une spécification déclarative (src/lib/figures).
+ * Le SVG est exclu de l'index Pagefind ; la légende reste indexable.
+ */
+import type { FigureSpec } from '../../schemas';
+import { renderFigure } from '../../lib/figures';
+
+export interface Props {
+  spec: FigureSpec;
+}
+const { spec } = Astro.props;
+const svg = renderFigure(spec);
+---
+
+<figure class="f-figure">
+  <div class="f-figure-img" data-pagefind-ignore set:html={svg} />
+  {spec.legende && <figcaption>{spec.legende}</figcaption>}
+</figure>
