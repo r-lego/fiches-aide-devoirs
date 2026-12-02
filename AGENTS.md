@@ -1,6 +1,6 @@
 # AGENTS.md — conventions du projet Fiches Repères
 
-Fiches pédagogiques pour les parents (collège, maths + français), rattachées aux programmes officiels.
+Fiches pédagogiques pour les personnes qui aident aux devoirs (collège, maths + français), rattachées aux programmes officiels.
 Documents de référence : [PLAN.md](PLAN.md) (le quoi/pourquoi), [IMPLEMENTATION.md](IMPLEMENTATION.md) (le comment, contrats §3, propriété des fichiers §4).
 
 ## Stack
@@ -16,7 +16,7 @@ TypeScript est volontairement en **6.x** : `astro check` ne supporte pas encore 
 | `pnpm dev:fixtures` / `pnpm build:fixtures` | idem, avec les fixtures (`FIXTURES=1`) : référentiel fictif `test-c0-2000` + 2 fiches d'exemple, chargés depuis `tests/fixtures/content/` |
 | `pnpm check` | `astro check` (types + .astro) |
 | `pnpm test` | Vitest (schémas, `programmes.ts`, …) |
-| `pnpm content:check` | validation du contenu. **Placeholder** (= `astro check`) jusqu'à WP7 qui le remplace par `scripts/content-check.ts` |
+| `pnpm content:check` | validation du contenu (`scripts/content-check.ts`) ; voir aussi `content:coverage` et `content:diff` |
 
 La validation Zod des collections est aussi faite au build : une fiche ou un référentiel invalide fait échouer `pnpm build`.
 

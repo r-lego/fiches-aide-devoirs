@@ -7,8 +7,8 @@ export const SITE_URL = 'https://fiches-reperes.example.org';
 
 export const SITE_NAME = 'Fiches Repères';
 
-/** Dépôt GitHub qui reçoit les signalements d'erreur (issues). Valeur provisoire. */
-export const GITHUB_REPO = 'OWNER/REPO';
+/** Dépôt GitHub qui reçoit les signalements d'erreur (issues). */
+export const GITHUB_REPO = 'r-lego/fiches-aide-devoirs';
 
 /** Lien « Signaler une erreur » : seul l'id de la fiche est transmis, aucune donnée personnelle. */
 export function signalerErreurUrl(ficheId: string, titre: string): string {
