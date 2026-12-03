@@ -40,6 +40,13 @@ exemples:
   - enonce: "Décrire le patron d'un tétraèdre dont toutes les arêtes mesurent 6 cm."
     solution: "Le patron est formé de 4 triangles équilatéraux de côté 6 cm, accolés par exemple en un grand triangle équilatéral de côté 12 cm partagé en 4."
   - enonce: "Un cône de révolution a pour rayon de base 3 cm et pour génératrice 5 cm. Quel est l'angle du secteur de son patron ?"
+    figure:
+      type: solide
+      forme: cone
+      patron: true
+      rayon: 3
+      generatrice: 5
+      alt: "Patron d'un cône de révolution : un disque de base de rayon 3 cm et un secteur de disque de rayon 5 cm, la génératrice, tangent au disque."
     solution: "$360 \\times \\frac{3}{5} = 216$ degrés. Vérification : l'arc mesure $\\frac{216}{360} \\times 2\\pi \\times 5 = 6\\pi$ cm, et le périmètre de la base vaut $2\\pi \\times 3 = 6\\pi$ cm."
     commentaire: "Le disque de base a 3 cm de rayon ; le secteur a 5 cm de rayon."
 contreExemples:
@@ -79,4 +86,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-03

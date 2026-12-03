@@ -44,6 +44,12 @@ methode:
   redaction: "« Les colonnes ont pour hauteurs 3, 1, 2 et 2 : il y a $3 + 1 + 2 + 2 = 8$ cubes. »"
 exemples:
   - enonce: "Un empilement est posé sur une grille de 2 lignes et 2 colonnes. Nombre de cubes dans chaque colonne : avant gauche 3, avant droit 1, arrière gauche 2, arrière droit 2. Combien de cubes au total ? Quelle est la vue de dessus ?"
+    figure:
+      type: solide
+      forme: empilement
+      empilement: [[3, 1], [2, 2]]
+      alt: "Empilement de cubes en perspective sur une grille de 2 lignes et 2 colonnes. Colonne avant gauche : 3 cubes ; avant droite : 1 cube ; arrière gauche : 2 cubes ; arrière droite : 2 cubes."
+      legende: "Avant gauche 3, avant droit 1, arrière gauche 2, arrière droit 2."
     solution: "Total : $3 + 1 + 2 + 2 = 8$ cubes. Vue de dessus : les quatre colonnes ont au moins un cube, donc on voit 4 carrés formant un grand carré 2 sur 2."
     commentaire: "La vue de dessus ne dit pas combien de cubes il y a dans chaque colonne, seulement où il y en a."
   - enonce: "Pour le même empilement, regardé de face (devant), combien de carrés voit-on dans chaque colonne de gauche à droite ?"
@@ -95,4 +101,4 @@ meta:
     verdict: ok
     remarques:
       - "Quatre automatismes officiels repris à l'identique ; exemples (8 cubes, vues, patron 1-4-1, perspective) vérifiés ; bloc methode présent ; aucune correction."
-  majLe: 2026-11-29
+  majLe: 2026-12-03

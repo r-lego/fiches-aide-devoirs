@@ -41,12 +41,39 @@ exemples:
   - enonce: "On lance un dé équilibré à six faces. Quelle est la probabilité d'obtenir un nombre pair ?"
     solution: "6 issues équiprobables : 1, 2, 3, 4, 5, 6. Les issues favorables sont 2, 4 et 6 : 3 issues. $P = \\frac{3}{6} = \\frac{1}{2}$."
   - enonce: "On suppose qu'à la naissance la probabilité d'avoir une fille est la même que celle d'avoir un garçon. Un couple a deux enfants. Calculer la probabilité d'avoir deux garçons, puis celle d'avoir au moins une fille."
+    figure:
+      type: arbre
+      racine: "Deux enfants"
+      branches:
+        - issue: G
+          proba: "1/2"
+          suite:
+            - { issue: G, proba: "1/2", resultat: "GG" }
+            - { issue: F, proba: "1/2", resultat: "GF" }
+        - issue: F
+          proba: "1/2"
+          suite:
+            - { issue: G, proba: "1/2", resultat: "FG" }
+            - { issue: F, proba: "1/2", resultat: "FF" }
+      alt: "Arbre à deux niveaux : premier enfant fille ou garçon, probabilité 1/2 chacun ; second enfant fille ou garçon, probabilité 1/2 chacun. Les quatre issues sont GG, GF, FG, FF."
     solution: "Issues (ordre de naissance) : GG, GF, FG, FF, équiprobables. Deux garçons : une seule issue, $P = \\frac{1}{4}$. « Au moins une fille » est l'événement contraire de « deux garçons » : $P = 1 - \\frac{1}{4} = \\frac{3}{4}$."
     commentaire: "On retrouve $\\frac{3}{4}$ en comptant GF, FG, FF : 3 issues sur 4."
   - enonce: "Une urne contient une boule bleue et deux boules violettes. On tire une boule, on la remet, puis on en tire une seconde. Quelle est la probabilité de tirer deux boules violettes ?"
     solution: "On numérote les boules : B, V1, V2. Un tableau à double entrée (1er tirage en lignes, 2e en colonnes) donne $3 \\times 3 = 9$ issues équiprobables. Deux violettes : V1V1, V1V2, V2V1, V2V2, soit 4 issues. $P = \\frac{4}{9}$."
     commentaire: "Distinguer les deux boules violettes est ce qui rend les 9 issues équiprobables."
   - enonce: "On lance deux dés équilibrés à six faces et on additionne les résultats. Quelle est la probabilité d'obtenir une somme égale à 7 ?"
+    figure:
+      type: tableau
+      doubleEntree: true
+      lignes:
+        - { entete: "+", valeurs: [1, 2, 3, 4, 5, 6] }
+        - { entete: "1", valeurs: [2, 3, 4, 5, 6, 7] }
+        - { entete: "2", valeurs: [3, 4, 5, 6, 7, 8] }
+        - { entete: "3", valeurs: [4, 5, 6, 7, 8, 9] }
+        - { entete: "4", valeurs: [5, 6, 7, 8, 9, 10] }
+        - { entete: "5", valeurs: [6, 7, 8, 9, 10, 11] }
+        - { entete: "6", valeurs: [7, 8, 9, 10, 11, 12] }
+      alt: "Tableau à double entrée des sommes de deux dés : premier dé en colonnes de 1 à 6, second dé en lignes de 1 à 6 ; chaque case contient la somme, de 2 en haut à gauche à 12 en bas à droite."
     solution: "$6 \\times 6 = 36$ issues équiprobables (couples). Les couples de somme 7 sont (1 ; 6), (2 ; 5), (3 ; 4), (4 ; 3), (5 ; 2), (6 ; 1) : 6 issues. $P = \\frac{6}{36} = \\frac{1}{6}$."
 contreExemples:
   - enonce: "Deux enfants : « Les issues sont deux garçons, un garçon et une fille, deux filles. Donc la probabilité d'avoir deux garçons est $\\frac{1}{3}$. »"
@@ -90,4 +117,4 @@ meta:
     verdict: ok
     remarques:
       - "Calculs et exemples recalculés : justes ; rattachements couverts dans le cœur de la fiche ; aucune restriction de niveau inventée."
-  majLe: 2026-11-29
+  majLe: 2026-12-03

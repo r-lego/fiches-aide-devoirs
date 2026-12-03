@@ -30,6 +30,15 @@ comprendre: |
   (le 7 était négatif). Deux nombres opposés donnent 0.
   Avec plusieurs nombres, l'ordre n'a pas d'importance : on regroupe les positifs, on regroupe les négatifs, puis on
   conclut avec la règle précédente.
+figures:
+  - type: droite-graduee
+    debut: -8
+    fin: 2
+    subdivisions: 1
+    deplacements: [{ de: -7, a: -3, etiquette: "+ 4" }]
+    points: [{ nom: A, valeur: -7 }]
+    alt: "Droite graduée de −8 à 2. On part du point A d'abscisse −7 et une flèche de 4 unités vers la droite mène à −3 : c'est le déplacement associé à (−7) + (+4)."
+    legende: "On part de −7 et on avance de 4."
 methode:
   etapes:
     - "Regarder les signes des deux nombres : identiques ou contraires ?"
@@ -91,4 +100,4 @@ meta:
       - "Tous les calculs recalculés : corrects ; les deux rattachements (addition de deux relatifs, de plusieurs relatifs) sont couverts."
       - "horsProgramme : multiplication et division de relatifs en 4e, conforme au référentiel."
       - "voirAussi maths/relatifs-parentheses-ecriture-5e : fiche à créer le cas échéant (simple avertissement)."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

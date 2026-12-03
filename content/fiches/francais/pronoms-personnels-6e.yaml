@@ -30,6 +30,23 @@ comprendre: |
   donne aussi le genre et le nombre du pronom.
   Attention : « le », « la », « les » peuvent être des **déterminants** (« le chat ») ou des **pronoms** (« je le vois ») ;
   « leur » peut être un **pronom** (« je leur parle ») ou un **déterminant possessif** (« leur maison »).
+figures:
+  - type: schema-phrase
+    variante: reprise
+    phrase: "Léa a un chat. Elle le caresse."
+    mots:
+      - { texte: "Léa", accent: true }
+      - { texte: "a" }
+      - { texte: "un" }
+      - { texte: "chat.", accent: true }
+      - { texte: "Elle", accent: true }
+      - { texte: "le", accent: true }
+      - { texte: "caresse." }
+    fleches:
+      - { de: 4, vers: 0, etiquette: "reprend" }
+      - { de: 5, vers: 3, etiquette: "reprend" }
+    alt: "Dans « Léa a un chat. Elle le caresse. », deux flèches partent des pronoms vers leur antécédent : « elle » reprend « Léa » et « le » reprend « un chat »."
+    legende: "Chaque pronom reprend son antécédent."
 methode:
   etapes:
     - "Repérer le pronom : il remplace un mot ou un groupe et ne s'accompagne pas d'un nom."
@@ -91,4 +108,4 @@ meta:
       - "Correction : comprendre, la liste des pronoms COD était présentée comme complète avec seulement le/la/les/l' ; complétée par me, te, nous, vous."
       - "Exemples vérifiés (leur pronom COI / déterminant possessif ; le article / pronom). Terminologie conforme."
       - "Mineur : les pronoms de 1re et 2e personne n'ont pas d'antécédent dans le texte, point non précisé ; en et y correctement renvoyés en horsProgramme."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

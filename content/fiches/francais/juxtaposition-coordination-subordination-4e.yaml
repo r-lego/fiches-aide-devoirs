@@ -24,6 +24,26 @@ comprendre: |
   **La subordination** : une proposition (la **subordonnée**) dépend d'une autre (la **principale**), souvent par un mot subordonnant :
   « Nous restons chez nous **parce qu'il pleut**. » La subordonnée complète la principale et ne peut pas fonctionner seule.
   Attention : « Pierre et Marie chantent » est une phrase simple ; « et » relie ici deux groupes, non deux propositions.
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Il pleut mais nous sortons."
+    elements:
+      - { texte: "Il pleut", etiquette: "1" }
+      - { texte: "mais", lien: true, nature: coordination }
+      - { texte: "nous sortons.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Il pleut mais nous sortons. » est découpée en deux propositions, « Il pleut » et « nous sortons. », reliées par la conjonction de coordination « mais » : elles sont coordonnées, de même rang."
+    legende: "Coordination : deux propositions de même rang."
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Nous restons chez nous parce qu'il pleut."
+    elements:
+      - { texte: "Nous restons chez nous", etiquette: "principale" }
+      - { texte: "parce qu'il pleut.", liaison: "parce qu'", nature: subordination, etiquette: "subordonnée" }
+    retours: [1]
+    alt: "La phrase « Nous restons chez nous parce qu'il pleut. » est découpée en deux propositions : « Nous restons chez nous » est la principale ; « parce qu'il pleut. » est la subordonnée, introduite par le mot subordonnant « parce que », mis en évidence. La subordonnée dépend de la principale."
+    legende: "Subordination : la subordonnée dépend de la principale."
 methode:
   etapes:
     - "Compter les verbes conjugués : un seul, la phrase est simple ; plusieurs, elle est complexe."
@@ -68,4 +88,4 @@ meta:
     verdict: ok
     remarques:
       - "questions : phrase « quand il pleut plus » incorrecte corrigée en « quand il ne pleut plus »."
-  majLe: 2026-11-29
+  majLe: 2026-12-03

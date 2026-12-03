@@ -29,6 +29,16 @@ comprendre: |
   Les expansions peuvent être supprimées sans que la phrase devienne incorrecte : il reste alors le GN minimal. On peut en cumuler plusieurs :
   « le **petit** chat **gris** **de ma voisine** ».
   Pour identifier un GN, on cherche le nom, puis le déterminant qui l'accompagne, puis ce qui se rapporte au nom.
+figures:
+  - type: schema-phrase
+    variante: groupe-nominal
+    phrase: "le chat de ma voisine"
+    mots:
+      - { texte: "le", etiquette: "déterminant" }
+      - { texte: "chat", role: noyau, etiquette: "noyau" }
+      - { texte: "de ma voisine", role: expansion, etiquette: "complément du nom" }
+    alt: "Le groupe nominal étendu « le chat de ma voisine » a pour noyau le nom « chat », précédé du déterminant « le ». L'expansion « de ma voisine », un complément du nom, précise le noyau : une flèche va de ce groupe vers « chat »."
+    legende: "GN étendu : le noyau « chat » et son complément du nom."
 methode:
   etapes:
     - "Repérer le nom : c'est le mot qui peut avoir un déterminant devant lui."
@@ -96,4 +106,4 @@ meta:
     remarques:
       - "Exemples et questions vérifiés ; terminologie officielle (expansion du nom, épithète, complément du nom)."
       - "Mineur : le GN minimal est défini « déterminant + nom » mais le nom propre sans déterminant est signalé dans comprendre et les questions ; cohérent."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

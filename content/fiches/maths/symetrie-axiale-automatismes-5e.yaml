@@ -42,6 +42,14 @@ exemples:
     solution: "On échange les deux comptages : A' est à 1 carreau à droite de l'origine et à 4 carreaux au-dessus."
     commentaire: "Pour un axe en diagonale, la symétrie échange le décalage horizontal et le décalage vertical."
   - enonce: "Sur feuille blanche, on veut le symétrique du point A par rapport à la droite (d), sachant que A est à 4 cm de (d). Comment s'y prend-on ?"
+    figure:
+      type: geometrie
+      points: { A: [0, 0], H: [4, 0], P: [4, -2], Q: [4, 3] }
+      pointsInvisibles: [H, P, Q]
+      droites: [{ par: [P, Q], nom: "(d)" }]
+      segments: [{ de: A, a: H, style: pointille }]
+      longueurs: [{ de: A, a: H, texte: "4 cm" }]
+      alt: "Une droite verticale (d) et un point A à gauche, à 4 cm de la droite (d), mesure indiquée sur un segment en pointillés."
     solution: "On trace la perpendiculaire à (d) passant par A, puis on reporte 4 cm de l'autre côté de (d) sur cette perpendiculaire, ce qui donne A'."
 contreExemples:
   - enonce: "Sur quadrillage, l'axe est vertical. A est 3 carreaux à gauche de l'axe, et un élève place A' 3 carreaux plus haut, du même côté de l'axe."
@@ -82,4 +90,4 @@ meta:
     remarques:
       - "Construction sur quadrillage (axes vertical, horizontal, diagonal) et sur feuille blanche couverte ; exemple de l'axe diagonal vérifié (4 ; 1) devient (1 ; 4)."
       - "Mineur : « reconnaître » le symétrique d'une figure n'a pas d'exemple ou de question dédié (seulement la vérification au calque) ; un ajout serait bienvenu."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

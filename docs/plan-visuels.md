@@ -1,7 +1,7 @@
 # Plan : ajouter des visuels aux fiches
 
-> Statut : **proposition**, à valider après les prototypes (page `/dev/visuels/`, visible avec `PUBLIER_TOUT=1 pnpm dev`).
-> Ce plan modifie un contrat figé (le schéma des fiches, IMPLEMENTATION.md §3.5) : il faut donc une décision explicite avant le lot V1.
+> Statut (2026-12-03) : **lots V0 à V4 réalisés et en ligne** (schéma validé par l'utilisateur ; galerie `/dev/figures/` avec `PUBLIER_TOUT=1 pnpm dev`).
+> Reste : V5 cartes de géographie (téléchargement d'un fond de carte à faire valider), V6 bonus.
 
 ## 1. Pourquoi, et pour quelles fiches
 

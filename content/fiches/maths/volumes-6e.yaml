@@ -47,6 +47,11 @@ exemples:
       alt: "Pavé droit de 3 cm de long, 2 cm de large et 2 cm de haut, en perspective cavalière."
     solution: "Une couche contient 3 × 2 = 6 cubes ; il y a 2 couches, donc 6 × 2 = 12 cubes : le volume est 12 cm³."
   - enonce: "Un escalier à 3 marches est fait de cubes de 1 cm³ : 1 cube sur la première marche, 2 sur la deuxième, 3 sur la troisième. Quel est son volume ?"
+    figure:
+      type: solide
+      forme: empilement
+      empilement: [[1, 2, 3]]
+      alt: "Escalier de cubes en perspective : trois colonnes alignées de 1, 2 et 3 cubes."
     solution: "1 + 2 + 3 = 6 cubes, soit 6 cm³."
     commentaire: "On compte chaque colonne de cubes séparément."
   - enonce: "Le solide A contient 10 cubes de 1 cm³ et le solide B en contient 12. Lequel a le plus grand volume ?"
@@ -92,4 +97,4 @@ meta:
       - "Texte officiel cycle 3 (6e) vérifié : seuls cm³, comparaison et détermination de volumes (dénombrement d'assemblages de cubes) sont attendus ; aucune formule du volume du pavé n'est exigée. Le classement horsProgramme est donc correct ; la formulation « pas dans les attendus transcrits » est à remplacer par « non exigée en 6e » (non bloquant)."
       - "Rattachement volumes couvert (unité, comparer, déterminer). Calculs recalculés : exacts ; contre-exemples réellement faux."
       - "pourAllerPlusLoin signale bien la multiplication L × l × h comme non exigible."
-  majLe: 2026-12-02
+  majLe: 2026-12-03

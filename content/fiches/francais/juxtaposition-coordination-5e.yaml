@@ -32,6 +32,17 @@ comprendre: |
   La **juxtaposition** fait le choix inverse : pas de mot de liaison, seulement une virgule, un point-virgule ou un deux-points.
   Le texte avance vite, par petites touches, et le lecteur comprend lui-même le lien. On l'emploie pour accélérer un récit ou
   énumérer des actions. La coordination, elle, rend le lien clair.
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Il pleuvait mais nous sommes sortis."
+    elements:
+      - { texte: "Il pleuvait", etiquette: "1" }
+      - { texte: "mais", lien: true, nature: coordination }
+      - { texte: "nous sommes sortis.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Il pleuvait mais nous sommes sortis. » est découpée en deux propositions, « Il pleuvait » et « nous sommes sortis. », reliées par le mot coordonnant « mais » : c'est une coordination, les deux propositions étant de même rang."
+    legende: "Un mot coordonnant relie deux propositions de même rang."
 methode:
   etapes:
     - "Repérer les verbes conjugués pour voir s'il s'agit de propositions ; sinon, relever les groupes reliés."
@@ -97,4 +108,4 @@ meta:
       - "Les deux rattachements (juxtaposition-et-coordination-effets-de-sens, mots-coordonnants) sont couverts dans le cœur de la fiche."
       - "Correction mineure (expliquer, 3e piste) : précision « où est » se prononce « ou et » pour que le moyen mnémotechnique « Mais où est donc Ornicar » soit exact (mais, ou, et, donc, or, ni, car)."
       - "Exemples et contre-exemples vérifiés."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

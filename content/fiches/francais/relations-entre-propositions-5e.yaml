@@ -30,6 +30,26 @@ comprendre: |
   (que, quand, parce que, si, qui…). « Nous restons à la maison **parce qu'**il pleut. » La proposition subordonnée n'a pas de
   sens complet seule, et on peut souvent la déplacer en tête de phrase.
   Quelle que soit la relation, un lien de **sens** (cause, conséquence, opposition, but…) existe entre les propositions, même quand aucun mot de liaison ne le dit (juxtaposition).
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Il pleut donc nous restons à la maison."
+    elements:
+      - { texte: "Il pleut", etiquette: "1" }
+      - { texte: "donc", lien: true, nature: coordination }
+      - { texte: "nous restons à la maison.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Il pleut donc nous restons à la maison. » est découpée en deux propositions, « Il pleut » et « nous restons à la maison. », reliées par le mot coordonnant « donc » : elles sont coordonnées et de même rang."
+    legende: "Coordination : deux propositions de même rang."
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Nous restons à la maison parce qu'il pleut."
+    elements:
+      - { texte: "Nous restons à la maison", etiquette: "proposition principale" }
+      - { texte: "parce qu'il pleut.", liaison: "parce qu'", nature: subordination, etiquette: "proposition subordonnée" }
+    retours: [1]
+    alt: "La phrase « Nous restons à la maison parce qu'il pleut. » est découpée en deux propositions. « Nous restons à la maison » est la principale. « parce qu'il pleut. » est la subordonnée : elle dépend de la principale et est reliée par le mot subordonnant « parce que », mis en évidence."
+    legende: "Subordination : la subordonnée dépend de la principale."
 methode:
   etapes:
     - "Repérer les verbes conjugués et délimiter chaque proposition."
@@ -100,4 +120,4 @@ meta:
       - "Correction factuelle (methode, étape 4) : le test du déplacement « possible avec un subordonnant » ne marche pas pour une complétive (« Je pense qu'il viendra ») ; ajout de « le plus souvent » et d'exemples de subordonnants."
       - "Correction (comprendre) : « Dans les trois cas, le sens peut être présent sans mot de liaison » était contradictoire pour la subordination ; reformulé."
       - "Mineur : « donc » est classé coordonnant (conforme aux mots-clés du référentiel) bien que mobile ; sans incidence au niveau."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

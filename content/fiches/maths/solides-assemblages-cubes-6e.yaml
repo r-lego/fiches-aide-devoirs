@@ -41,9 +41,19 @@ exemples:
   - enonce: "Un solide a deux faces circulaires parallèles de même taille et une surface courbe qui les relie. Quel est-il ?"
     solution: "Un cylindre."
   - enonce: "Un assemblage a une base de 2 × 2 cubes, un cube de plus empilé sur chacun des deux cubes de gauche. Combien de cubes ?"
+    figure:
+      type: solide
+      forme: empilement
+      empilement: [[2, 1], [2, 1]]
+      alt: "Assemblage de cubes en perspective : une base de 2 × 2 cubes, avec un cube de plus sur chacun des deux cubes de gauche."
     solution: "Base : 4 cubes. Au-dessus : 2 cubes. Total 6 cubes."
     commentaire: "Un dessin n'en montre pas forcément toutes les faces : le cube du dessous de la pile n'est pas visible."
   - enonce: "Vu de dessus, un assemblage montre 3 colonnes de hauteurs 3, 1 et 2 cubes. Combien de cubes ?"
+    figure:
+      type: solide
+      forme: empilement
+      empilement: [[3, 1, 2]]
+      alt: "Assemblage de cubes en perspective formé de trois colonnes alignées, de hauteurs 3, 1 et 2 cubes."
     solution: "3 + 1 + 2 = 6 cubes."
 contreExemples:
   - enonce: "« Un solide qui a 6 faces est forcément un cube. »"
@@ -88,4 +98,4 @@ meta:
     remarques:
       - "Les deux rattachements (automatismes-vision-espace : identifier les solides ; assemblages-de-cubes) sont couverts dans le cœur de la fiche ; les 7 solides de l'extrait sont tous traités. Exemples recalculés (4+2=6 ; 3+1+2=6). Aucune correction."
       - "attendus : la mention « patrons de couches » n'apparaît pas dans l'extrait officiel (« Voir dans l'espace des assemblages de cubes ») ; formulation à surveiller (mineur)."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

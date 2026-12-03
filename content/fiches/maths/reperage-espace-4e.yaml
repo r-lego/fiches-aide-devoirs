@@ -33,6 +33,14 @@ methode:
   redaction: "On écrit : « Dans ce repère, le point G a pour coordonnées $(4\\,;\\,3\\,;\\,2)$. »"
 exemples:
   - enonce: "Dans le pavé droit ABCDEFGH, on choisit A pour origine, [AB] pour l'axe des abscisses (B est à 4 unités), [AD] pour l'axe des ordonnées (D est à 3 unités), [AE] pour l'axe des altitudes (E est à 2 unités). Donner les coordonnées de A, B, D et E."
+    figure:
+      type: solide
+      forme: pave
+      longueur: 4
+      largeur: 3
+      hauteur: 2
+      sommets: true
+      alt: "Pavé droit ABCDEFGH en perspective cavalière. ABCD est la face du bas, EFGH celle du haut, E au-dessus de A. AB mesure 4 unités, AD 3 unités et AE 2 unités."
     solution: "A$(0\\,;\\,0\\,;\\,0)$ ; B$(4\\,;\\,0\\,;\\,0)$ ; D$(0\\,;\\,3\\,;\\,0)$ ; E$(0\\,;\\,0\\,;\\,2)$."
   - enonce: "Avec le même repère, donner les coordonnées de G, sommet opposé à A."
     solution: "G est à 4 unités sur le premier axe, 3 sur le deuxième, et à l'altitude 2 : G$(4\\,;\\,3\\,;\\,2)$."
@@ -76,4 +84,4 @@ meta:
   relecture:
     verdict: ok
     remarques: []
-  majLe: 2026-11-29
+  majLe: 2026-12-03

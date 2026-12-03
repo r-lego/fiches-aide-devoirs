@@ -30,6 +30,27 @@ comprendre: |
     restons à la maison **parce qu'**il pleut. »
   Pour reconnaître une subordonnée : elle ne peut pas former une phrase à elle seule (« Parce qu'il pleut. »), alors qu'une
   proposition coordonnée ou juxtaposée peut exister seule (« Il pleut. »).
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Il pleut, nous restons à la maison."
+    elements:
+      - { texte: "Il pleut", etiquette: "1" }
+      - { texte: ",", lien: true, nature: juxtaposition }
+      - { texte: "nous restons à la maison.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Il pleut, nous restons à la maison. » est découpée en deux propositions, « Il pleut » (1) et « nous restons à la maison. » (2). Elles sont séparées par une virgule seule, sans mot de liaison : c'est une juxtaposition."
+    legende: "Juxtaposition : une ponctuation seule."
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Il pleut et nous restons à la maison."
+    elements:
+      - { texte: "Il pleut", etiquette: "1" }
+      - { texte: "et", lien: true, nature: coordination }
+      - { texte: "nous restons à la maison.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Il pleut et nous restons à la maison. » est découpée en deux propositions, « Il pleut » et « nous restons à la maison. », reliées par la conjonction de coordination « et » : c'est une coordination. Les deux propositions sont de même statut."
+    legende: "Coordination : une conjonction de coordination."
 methode:
   etapes:
     - "Repérer les verbes conjugués et les propositions de la phrase."
@@ -37,6 +58,16 @@ methode:
     - "Tester : la proposition peut-elle former une phrase seule ? Si non (« quand il arrive »), c'est une subordonnée."
     - "Nommer le lien et justifier (« reliées par « mais » : coordination »)."
   redaction: "« Dans « Il pleut mais nous sortons », « mais » est une conjonction de coordination : les deux propositions sont coordonnées. »"
+  figure:
+    type: schema-phrase
+    variante: propositions
+    phrase: "Nous restons à la maison parce qu'il pleut."
+    elements:
+      - { texte: "Nous restons à la maison", etiquette: "proposition principale" }
+      - { texte: "parce qu'il pleut.", liaison: "parce qu'", nature: subordination, etiquette: "proposition subordonnée" }
+    retours: [1]
+    alt: "La phrase « Nous restons à la maison parce qu'il pleut. » est découpée en deux propositions. « Nous restons à la maison » est la principale. « parce qu'il pleut. » est la subordonnée : elle dépend de la principale et est introduite par la conjonction de subordination « parce que », mise en évidence ; le lien est une subordination."
+    legende: "Subordination : la subordonnée dépend de la principale."
 exemples:
   - enonce: "Dans « Le soleil se lève, les oiseaux chantent », comment les propositions sont-elles reliées ?"
     solution: "Par juxtaposition : une virgule, sans mot de liaison."
@@ -93,4 +124,4 @@ meta:
       - "Les deux items (juxtaposition/coordination/subordination ; rôle des conjonctions) sont couverts ; liste des 7 conjonctions de coordination exacte ; « car » correctement classé en coordination, « parce que » en subordination."
       - "erreursFrequentes[0].commentAider : « tout autre mot de liaison de ce type est le plus souvent une conjonction de subordination » est prudent mais flou (adverbes comme « alors », « puis » : juxtaposition avec adverbe). Non bloquant."
       - "Pas de correction factuelle."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

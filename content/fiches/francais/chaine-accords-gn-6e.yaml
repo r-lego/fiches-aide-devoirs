@@ -42,9 +42,10 @@ figures:
       - { texte: "maison", terminaison: "s", note: "nom noyau|féminin pluriel" }
       - { texte: "blanch", terminaison: "es" }
     fleches:
+      - { de: 2, vers: 0, etiquette: "accord" }
       - { de: 2, vers: 1, etiquette: "accord" }
       - { de: 2, vers: 3, etiquette: "accord" }
-    alt: "Dans le groupe nominal « les grandes maisons blanches », le nom noyau « maisons », féminin pluriel, commande l'accord. Deux flèches partent de « maisons » vers « grandes » et « blanches ». Les terminaisons de « les », « grandes », « maisons » et « blanches » sont mises en évidence."
+    alt: "Dans le groupe nominal « les grandes maisons blanches », le nom noyau « maisons », féminin pluriel, commande l'accord. Trois flèches partent de « maisons » vers « les », « grandes » et « blanches ». Les terminaisons de « les », « grandes », « maisons » et « blanches » sont mises en évidence."
     legende: "Le nom noyau commande le déterminant et les adjectifs."
 methode:
   etapes:
@@ -111,4 +112,4 @@ meta:
       - "Tous les exemples d'accords vérifiés (vieux/vieille, beau/beaux avec « de » devant adjectif pluriel, etc.)."
       - "voirAussi cite marques-du-feminin-6e et pluriels-irreguliers-6e : fiches à vérifier (avertissement possible, non bloquant)."
       - "Pas de correction factuelle."
-  majLe: 2026-12-02
+  majLe: 2026-12-03

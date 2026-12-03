@@ -37,6 +37,18 @@ methode:
     - "Sinon : y a-t-il une préposition suivie d'un groupe nominal ? Alors c'est un complément du nom."
     - "Vérifier par la suppression : le groupe nominal reste correct sans l'expansion."
   redaction: "« Dans « une robe de soie rouge », « de soie » est un complément du nom (préposition « de » + nom) ; « rouge » est une épithète, adjectif qui s'accorde avec « robe ». »"
+  figure:
+    type: schema-phrase
+    variante: groupe-nominal
+    phrase: "une robe de soie rouge"
+    retours: [1]
+    mots:
+      - { texte: "une", etiquette: "déterminant" }
+      - { texte: "robe", role: noyau, etiquette: "noyau" }
+      - { texte: "de soie", role: expansion, etiquette: "complément du nom" }
+      - { texte: "rouge", role: expansion, etiquette: "épithète" }
+    alt: "Le groupe nominal « une robe de soie rouge » a pour noyau le nom « robe », précédé du déterminant « une ». Deux expansions, chacune avec une flèche vers le noyau : « de soie » (préposition « de » et nom « soie ») est un complément du nom, « rouge » est une épithète."
+    legende: "Complément du nom (groupe introduit par une préposition) et épithète (adjectif)."
 exemples:
   - enonce: "Dans « un chat **noir** », quelle est la fonction du mot en gras ?"
     solution: "Épithète du nom « chat » (adjectif)."
@@ -91,4 +103,4 @@ meta:
       - "Item gn-epithete-complement-du-nom couvert dans le cœur ; exemples et contre-exemples vérifiés."
       - "Correction : questions[3].reponseAttendue affirmait que le complément du nom « reste au singulier » (faux en général : « un panier à fruits », « tarte aux pommes », exemple de la fiche elle-même). Reformulé : il ne s'accorde pas avec le nom noyau, son nombre dépend du sens."
       - "L'exemple « un jardin fleuri » (comprendre) emploie un participe passé devenu adjectif ; sans conséquence, mais horsProgramme exclut les participes comme expansion."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

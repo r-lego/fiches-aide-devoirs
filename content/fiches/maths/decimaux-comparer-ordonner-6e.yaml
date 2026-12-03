@@ -39,6 +39,15 @@ exemples:
     solution: "$3{,}99 < 4{,}05 < 4{,}15 < 4{,}5 < 4{,}51$."
     commentaire: "Avec deux chiffres après la virgule pour tous : 3,99 ; 4,05 ; 4,15 ; 4,50 ; 4,51."
   - enonce: "Encadrer 7,38 à l'unité puis au dixième."
+    figure:
+      type: droite-graduee
+      debut: 7
+      fin: 8
+      subdivisions: 10
+      libellesTous: 5
+      loupe: { de: 7.3, a: 7.4, subdivisions: 10, libellesTous: 5 }
+      points: [{ nom: A, valeur: 7.38, sur: loupe, etiquette: "7,38" }]
+      alt: "Droite graduée de 7 à 8, partagée en dixièmes. Un agrandissement de l'intervalle entre 7,3 et 7,4, partagé en centièmes, place le point 7,38 entre 7,3 et 7,4."
     solution: "$7 < 7{,}38 < 8$ et $7{,}3 < 7{,}38 < 7{,}4$."
   - enonce: "Trouver un nombre décimal compris entre 1,2 et 1,3, puis un entre 2,5 et 2,51."
     solution: "Par exemple $1{,}2 < 1{,}25 < 1{,}3$ et $2{,}5 < 2{,}505 < 2{,}51$."
@@ -86,4 +95,4 @@ meta:
     remarques:
       - "Exemples, rangements et encadrements recalculés : justes."
       - "Mineur : dans contreExemples (2e), « 2,599… » peut se lire comme un développement infini ; préférer « 2,599 » lors d'une relecture de style."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

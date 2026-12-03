@@ -30,6 +30,16 @@ comprendre: |
   compte pour **un seul** verbe, même s'il comporte un auxiliaire et un participe passé.
   Pour l'adulte : on ne demande pas encore de nommer chaque type de proposition ; on apprend d'abord à repérer
   les propositions et à dire si la phrase est simple ou complexe.
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Le chat dort pendant que je travaille."
+    elements:
+      - { texte: "Le chat dort", etiquette: "proposition 1" }
+      - { texte: "pendant que je travaille.", liaison: "pendant que", etiquette: "proposition 2" }
+    retours: [1]
+    alt: "La phrase « Le chat dort pendant que je travaille. » est découpée en deux propositions encadrées. « Le chat dort » est la proposition 1, organisée autour du verbe conjugué « dort ». « pendant que je travaille. » est la proposition 2, organisée autour du verbe conjugué « travaille » ; les mots « pendant que » sont mis en évidence."
+    legende: "Deux verbes conjugués, deux propositions : phrase complexe."
 methode:
   etapes:
     - "Souligner tous les verbes conjugués de la phrase (en repérant les temps composés comme un seul verbe)."
@@ -91,4 +101,4 @@ meta:
     remarques:
       - "Les deux items rattachés (proposition ; phrase simple ou complexe) sont couverts dans le cœur ; exemples et contre-exemples vérifiés (temps composé = un verbe, infinitif non conjugué)."
       - "Pas de correction factuelle."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

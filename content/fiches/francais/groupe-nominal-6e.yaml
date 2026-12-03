@@ -29,6 +29,17 @@ comprendre: |
   Pour reconnaître un GN, on peut le **remplacer par un pronom** (« le chat » → « il »). On peut aussi le déplacer
   avec les autres éléments de la phrase : il reste un bloc.
   Pour l'adulte : le déterminant ne s'efface pas d'un GN ordinaire ; il en est une partie essentielle.
+figures:
+  - type: schema-phrase
+    variante: groupe-nominal
+    phrase: "le petit chat noir"
+    mots:
+      - { texte: "le", etiquette: "déterminant" }
+      - { texte: "petit", role: expansion, etiquette: "expansion" }
+      - { texte: "chat", role: noyau, etiquette: "noyau" }
+      - { texte: "noir", role: expansion, etiquette: "expansion" }
+    alt: "Le groupe nominal « le petit chat noir » a pour noyau le nom « chat », mis en évidence. Il est précédé du déterminant « le ». Deux expansions, « petit » avant le nom et « noir » après, précisent le nom : une flèche va de chacune vers le noyau."
+    legende: "Le noyau du groupe nominal est le nom ; les expansions le précisent."
 methode:
   etapes:
     - "Repérer les noms de la phrase."
@@ -89,4 +100,4 @@ meta:
       - "Contrôle de l'item nature-groupe-nominal : couvert dans le cœur (attendus, comprendre, exemples, questions) ; exemples et analyses vérifiés."
       - "comprendre, methode et questions : le test « remplacer par un pronom (il, elle, le…) » ne fonctionne pas pour tous les GN (attribut « mon voisin », GN après préposition « le jardin »). À nuancer à l'occasion (« pour un sujet : il/elle ; pour un COD : le/la/les »), non bloquant."
       - "Pas de correction factuelle."
-  majLe: 2026-11-28
+  majLe: 2026-12-03

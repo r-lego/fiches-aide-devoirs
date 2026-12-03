@@ -31,6 +31,17 @@ comprendre: |
   (« Demain, peut-être. »).
   Pour reconnaitre un verbe conjugué, on essaie de changer le temps ou la personne : seul le verbe conjugué change (« dort » devient
   « dormait » ou « dorment »).
+figures:
+  - type: schema-phrase
+    variante: propositions
+    phrase: "Le chien dort et le chat joue."
+    elements:
+      - { texte: "Le chien dort", etiquette: "1" }
+      - { texte: "et", lien: true, nature: coordination }
+      - { texte: "le chat joue.", etiquette: "2" }
+    retours: [1, 2]
+    alt: "La phrase « Le chien dort et le chat joue. » est découpée en deux propositions, « Le chien dort » (verbe conjugué « dort ») et « le chat joue. » (verbe conjugué « joue »), reliées par « et » : une phrase complexe."
+    legende: "Deux verbes conjugués, deux propositions."
 methode:
   etapes:
     - "Chercher les verbes : mots qui changent quand on change le temps (« hier ») ou la personne (« nous »)."
@@ -95,4 +106,4 @@ meta:
     remarques:
       - "Correction factuelle (attendus et methode.etapes) : « un participe ne compte pas comme verbe conjugué » précisé en « employé seul (hors temps composé) », car dans « a mangé » le participe fait partie de la forme verbale conjuguée (cohérent avec la question sur « avons mangé… sommes sortis »)."
       - "Exemples, contre-exemples et questions vérifiés ; items voisins respectés (subordonnées renvoyées à la fiche suivante)."
-  majLe: 2026-11-28
+  majLe: 2026-12-03
