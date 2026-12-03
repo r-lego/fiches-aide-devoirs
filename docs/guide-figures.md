@@ -63,6 +63,11 @@ figure:
 Validations : `fin` > `debut` (entiers), `subdivisions` ≥ 1 (au plus 40 graduations), chaque point donne une fraction **ou** une valeur, est dans [debut ; fin] et **sur une graduation**, noms distincts. Les anciennes figures (sans `debut`, avec `num`/`den`) restent valides.
 Quand : fractions, décimaux (« 2,3 entre 2 et 3 »), repérage, nombres relatifs, comparaison et rangement. Pas pour : droite non graduée.
 
+`droite-graduee` — options :
+- `deplacements: [{ de: -4, a: 5 }]` : flèches au-dessus de l'axe d'une abscisse à l'autre, étiquette par défaut « + 9 » / « − 4 » (`a − de`) ou `etiquette: "…"` ; extrémités sur des graduations ; les flèches qui se recouvrent sont étagées. Quand : addition et soustraction de relatifs.
+- `libellesTous` : jusqu'à 60 graduations si `libellesTous` > 1 (libellés espacés), 40 sinon.
+- `loupe: { de: 7.3, a: 7.4, subdivisions: 10, libellesTous: 5 }` : sous l'axe, la portion [de ; a] (deux graduations de l'axe) agrandie et partagée en parts égales (centièmes) ; `points: [{ nom: A, valeur: 7.34, sur: loupe }]` place un point sur la loupe (vérifié sur ses graduations). Quand : lecture de centièmes, encadrement.
+
 ### `solide-pave`
 Pavé droit (ou cube) en perspective cavalière, arêtes cachées en pointillés.
 
@@ -115,6 +120,7 @@ figure:
   alt: "Frise de 1785 à 1820 : …"      # liste TOUS les repères et bandes, dans l'ordre
 ```
 Années **avant J.-C.** : écrire l'année négative, entre guillemets pour les dates (`"-753"`, `debut: -800`) ; affichage « 753 av. J.-C. », sans année 0 (1 av. J.-C. précède 1). Les années inférieures à 1000 s'écrivent avec ou sans zéros initiaux (`"303"` ou `"0303"`). La version étroite a une hauteur bornée (≈ 1 000) : sur de longues durées, seules les graduations principales sont numérotées.
+Les libellés de bandes (`periodes`, `regimes`) qui ne tiennent pas dans la bande sont placés à côté, repliés sur plusieurs lignes et recalés dans le cadre ; `pnpm content:check` signale en avertissement tout débordement hors cadre restant (`friseDebordements`).
 Validations : `debut` < `fin`, dates valides, triées, dans les bornes ; périodes et régimes cohérents. Les dates doivent être celles du texte de la fiche. Quand : un chapitre d'histoire (5 à 8 repères). Pas pour : une seule date, une comparaison de durées trop fines, des événements que la fiche ne cite pas.
 
 ### `schema-phrase` (variante `constituants`)
@@ -155,11 +161,64 @@ figure:
     - { texte: "dans" }
     - { texte: "le" }
     - { texte: "vase." }
-  fleches: [{ de: 2, vers: 5, etiquette: "féminin pluriel" }]   # indices de mots ; le mot d'arrivée a une terminaison
+  fleches: [{ de: 2, vers: 5, etiquette: "féminin pluriel" }]   # indices de mots ; le mot d'arrivée a une terminaison ; peut aussi pointer vers un mot placé avant
   retours: [6]             # indices des mots qui commencent une ligne dans la version étroite
   alt: "…"
 ```
+Plusieurs flèches peuvent arriver au **même mot** (« un garçon et une fille attentifs » : `{ de: 1, vers: 5, etiquette: "masculin pluriel" }` et `{ de: 4, vers: 5, etiquette: "masculin pluriel" }`) : les pointes sont écartées, une **seule étiquette commune** est affichée (les autres flèches la répètent ou n'en ont pas ; des étiquettes différentes sont refusées) ; `etiquette` est facultative. Les arcs sont relevés automatiquement quand des étiquettes ou des arcs se chevauchent. La ponctuation finale d'une terminaison (`"e,"`, `"ent."`) est affichée à côté du mot, sans soulignement ni gras.
 Validations : les mots recomposent la phrase, indices de flèches valides, flèche vers un mot avec terminaison, notes sans chevauchement, flèches sur une même ligne en version étroite (régler `retours`). Quand : accords (participe passé, sujet-verbe, groupe nominal). Pas pour : conjugaison, analyse de fonctions (utiliser `constituants`).
+
+### `schema-phrase` (variante `propositions`)
+Phrase complexe découpée en propositions encadrées, mots de liaison en évidence, nature du lien.
+
+```yaml
+figure:
+  type: schema-phrase
+  variante: propositions
+  phrase: "Je pense que tu as raison, mais il hésite."
+  elements:                # dans l'ordre ; propositions (cadre + étiquette) et liens hors cadre (`lien: true`)
+    - { texte: "Je pense", etiquette: "proposition principale" }
+    - { texte: "que tu as raison", liaison: "que", nature: subordination, etiquette: "subordonnée complétive" }
+    - { texte: ",", lien: true, nature: juxtaposition }
+    - { texte: "mais", lien: true, nature: coordination }
+    - { texte: "il hésite.", etiquette: "proposition principale" }
+  retours: []              # facultatif : indices d'éléments qui commencent une ligne en version étroite
+  alt: "…"
+```
+`liaison` : mot de liaison compris dans la proposition (« que », « qui », « parce que »), souligné en accent ; `nature` : `juxtaposition | coordination | subordination` (affichée sous le lien). Les `texte` (joints par une espace, sauf avant une ponctuation isolée) recomposent la phrase. Étiquettes : terminologie officielle ; des numéros (« 1 », « 2 ») conviennent aussi. Validations : recomposition, `etiquette` obligatoire sur une proposition, `nature` obligatoire sur un lien, `liaison` présente dans le texte, un lien entre deux propositions. Limite : propositions contiguës (une relative enchâssée au milieu d'une principale se décrit mal : voir `groupe-nominal`). Quand : phrase complexe, juxtaposition / coordination / subordination.
+
+### `schema-phrase` (variante `groupe-nominal`)
+Noyau mis en évidence, expansions encadrées et étiquetées, flèches de rattachement au noyau.
+
+```yaml
+figure:
+  type: schema-phrase
+  variante: groupe-nominal
+  phrase: "Le petit chat de Léa"
+  mots:
+    - { texte: "Le", etiquette: "déterminant" }                      # mot simple (étiquette facultative)
+    - { texte: "petit", role: expansion, etiquette: "adjectif épithète" }
+    - { texte: "chat", role: noyau, etiquette: "noyau" }
+    - { texte: "de Léa", role: expansion, etiquette: "complément du nom" }
+  retours: [3]             # facultatif (version étroite)
+  alt: "…"
+```
+Un seul `noyau` ; chaque `expansion` a une `etiquette` et reçoit une flèche vers le noyau. Validations : recomposition, un seul noyau, étiquettes, expansions sur la **même ligne** que le noyau dans les deux versions (version étroite : environ 4 mots courts ; sinon régler `retours` ou raccourcir). Quand : expansions du nom (épithète, complément du nom, relative).
+
+### `schema-phrase` (variante `reprise`)
+Flèche d'un pronom vers son antécédent (ou de tout mot vers un autre mot du texte).
+
+```yaml
+figure:
+  type: schema-phrase
+  variante: reprise
+  phrase: "Ma sœur adore ce livre : elle le relit souvent."
+  mots: [{ texte: "Ma" }, { texte: "sœur", accent: true }, { texte: "adore" }, { texte: "ce" }, { texte: "livre" }, { texte: ":" }, { texte: "elle", accent: true }, { texte: "le" }, { texte: "relit" }, { texte: "souvent." }]
+  fleches: [{ de: 6, vers: 1, etiquette: "reprend" }]    # du pronom vers l'antécédent
+  retours: [5]
+  alt: "…"
+```
+`accent: true` encadre le mot ; notes et flèches multiples comme pour `accord` (mots sans terminaison). Validations : recomposition, indices valides, flèches sur une même ligne en version étroite. Quand : pronoms et reprises, chaînes de référence.
 
 ## 3 bis. Types pour les maths
 
@@ -182,8 +241,8 @@ figure:
 ```
 Éléments (tous facultatifs, `style: plein | pointille | accent`) :
 `segments: [{ de, a }]` · `droites: [{ par: [A, B], nom: "(d)", contient: [C] }]` (prolongées jusqu'au cadre) · `demiDroites: [{ origine, par }]` · `polygones: [{ sommets, remplir }]` · `cercles: [{ centre, rayon | par, contient: [..], nom: "(C)" }]` · `arcs: [{ centre, de, a, sens }]`.
-Codages : `anglesDroits: [{ en, entre: [A, C] }]` · `segmentsEgaux: [{ marque: 1, segments: [[A, B], [C, D]] }]` (1, 2 ou 3 traits) · `anglesEgaux: [{ marque: 1, angles: [{ en, entre }, …] }]` · `angles: [{ en, entre, mesure: 40 | "?", nom: "α" }]` (arc + mesure affichée) · `parallelismes: [{ marque: 1, segments: [[A, B], [D, C]] }]` (chevrons) · `longueurs: [{ de, a, texte, cote: gauche | droite }]` (« 4 cm », « ? », « x »).
-Options : `nomsCaches: [P, Q]` (points sans nom, ex. pour définir un axe) · `afficherGrille: true` (quadrillage de pas 1 = une unité de coordonnées ; le cadre est arrondi aux entiers).
+Codages : `anglesDroits: [{ en, entre: [A, C] }]` · `segmentsEgaux: [{ marque: 1, segments: [[A, B], [C, D]] }]` (1, 2 ou 3 traits) · `anglesEgaux: [{ marque: 1, angles: [{ en, entre }, …] }]` · `angles: [{ en, entre, mesure: 40 | "?", nom: "α" }]` (arc + mesure affichée) · `parallelismes: [{ marque: 1, segments: [[A, B], [D, C]] }]` (chevrons) · `longueurs: [{ de, a, texte, cote: gauche | droite }]` (« 4 cm », « ? », « x »). Un libellé se pose au milieu du segment ; s'il y gêne le nom d'un point (milieu, pied de hauteur), un autre libellé (diagonales qui se croisent) ou un trait, il est décalé le long du segment et/ou de l'autre côté.
+Options : `nomsCaches: [P, Q]` (points sans nom) · `pointsInvisibles: [P, Q]` (ni marque ni nom : points d'appui d'une droite, typiquement un axe de symétrie `droites: [{ par: [P, Q], nom: "(d)" }]`) · `afficherGrille: true` (quadrillage de pas 1 = une unité de coordonnées ; le cadre est arrondi aux entiers).
 Validations : références existantes, points confondus refusés ; angle droit codé réellement droit (±0,5°) ; segments codés égaux réellement égaux (±1 %) ; angles codés égaux (±1°) ; mesure affichée = angle calculé (±1°) ; flèches de parallélisme : segments réellement parallèles (±0,5°) ; longueurs numériques affichées proportionnelles aux longueurs dessinées (±2 %, les « ? » et les inconnues « x » sont ignorées ; une même unité est supposée) ; point annoncé sur un cercle (`contient`, ±1 %) ou sur une droite réellement dessus.
 Quand : triangles, quadrilatères usuels, cercles, médiatrice et bissectrice (construction), Pythagore, Thalès, trigonométrie, angles (somme, alternes-internes), symétries axiale et centrale, translation et rotation sur quadrillage, parallélisme et perpendicularité. Pas pour : courbes de fonctions (`repere`), solides (`solide`), figures qui exigent des constructions dont les coordonnées ne sont pas exactes (les calculer).
 `geometrie-triangle` reste disponible pour un triangle défini par ses seules longueurs.
@@ -201,8 +260,21 @@ figure:
   alt: "Cylindre de rayon 3 cm et de hauteur 5 cm."
 ```
 Paramètres par forme : `cube` : `cote` · `pave` : `longueur`, `largeur`, `hauteur` · `prisme` : `base`, `hauteurBase` (hauteur du triangle de base), `profondeur`, `decalage` facultatif (position du sommet, défaut isocèle ; 0 = triangle rectangle) · `cylindre`, `cone` : `rayon`, `hauteur` · `pyramide` : `hauteur` et `cote` (base carrée) ou `longueur` + `largeur` · `boule` : `rayon`.
-Options : `cotes: false` (aucune dimension) · `masquer: [hauteur]` (dimension affichée « ? ») · `angle`, `coefficient` · `patron: true` (cube et pavé : patron en croix, faces nommées avec leurs dimensions, au lieu de la perspective).
-Validations : dimensions > 0, paramètres obligatoires présents, paramètres d'une autre forme refusés, `patron` réservé au cube et au pavé, angle dans ]0 ; 90[, coefficient dans ]0 ; 1].
+Options : `cotes: false` (aucune dimension) · `masquer: [hauteur]` (dimension affichée « ? ») · `angle`, `coefficient` · `sommets: true` (cube, pavé, prisme, pyramide : sommets nommés, convention ABCD en bas, EFGH en haut avec E au-dessus de A ; S pour le sommet d'une pyramide ; ABC / DEF pour un prisme).
+`prisme` : `profondeur` = prisme couché (défaut) ; **`hauteur` à la place = prisme debout** (triangle de base à plat ; `hauteurBase` tracée en pointillés dans la base).
+`patron: true` : cube et pavé (patron en croix, faces nommées avec leurs dimensions) ; **pyramide à base carrée** (`cote` + `hauteur` ou `apotheme`, le carré entouré de 4 triangles ; `apotheme` = hauteur d'une face, vérifiée avec `hauteur` si les deux sont donnés) ; **cône** (`rayon` + `hauteur` ou `generatrice` : disque + secteur de rayon la génératrice, tangent au disque ; `generatrice` affichée si donnée ou `masquer`).
+**`forme: empilement`** : cubes empilés sur une grille.
+```yaml
+figure:
+  type: solide
+  forme: empilement
+  empilement: [[3, 1, 0], [2, 1, 1], [1, 0, 0]]   # hauteurs ; 1re ligne = devant, 1re colonne = à gauche ; grille ≤ 5×5, hauteurs 0 à 6
+  vues: [face, dessus, gauche]                      # facultatif : vues orthogonales sous la perspective
+  perspective: true                                 # facultatif ; false = uniquement les vues
+  alt: "…"
+```
+Seules les faces visibles (devant, dessus, droite) sont dessinées. Vue de gauche : de gauche à droite, du fond vers le devant.
+Validations : dimensions > 0, paramètres obligatoires présents, paramètres d'une autre forme refusés, `patron` réservé au cube, au pavé, à la pyramide à base carrée et au cône, prisme avec `profondeur` ou `hauteur` (pas les deux), `sommets` hors patron, grille d'empilement rectangulaire, angle dans ]0 ; 90[, coefficient dans ]0 ; 1].
 Quand : vocabulaire des solides, volumes et aires (pavé, prisme, cylindre, pyramide, cône, boule), agrandissement-réduction, patrons. `solide-pave` reste disponible. Cylindre, cône et boule sont dessinés avec une base elliptique de rapport fixe (0,32).
 
 ### `fraction-parts`
@@ -290,14 +362,48 @@ figure:
   flechesLignes: [{ de: 0, vers: 1, coefficient: 0.005 }]  # à droite : coefficient de proportionnalité
   alt: "…"
 ```
-Une case est un nombre, un texte numérique (`"1,5"`) ou un texte libre (`"?"`, affiché en accent et gras). Validations : 1 à 4 lignes, 2 à 8 colonnes, lignes de même longueur ; si `proportionnel`, chaque ligne est proportionnelle à la première sur les colonnes complètes (0 ↔ 0) ; chaque flèche (même sans `proportionnel`) indique le bon coefficient sur toutes les cases connues.
+**Double entrée** : `doubleEntree: true` — la première ligne donne les en-têtes de colonnes (son `entete` est la case de coin : « + », « × »), chaque autre ligne a son en-tête (jusqu'à 8 lignes) ; `misesEnEvidence: [{ ligne: 1, colonne: 5 }]` colore des cases (indices de `lignes` et de `valeurs`, aussi utilisable sans double entrée). Exemple : somme de deux dés, 6×6, cases de somme 7 en diagonale.
+```yaml
+figure:
+  type: tableau
+  doubleEntree: true
+  lignes:
+    - { entete: "+", valeurs: [1, 2, 3, 4, 5, 6] }
+    - { entete: "1", valeurs: [2, 3, 4, 5, 6, 7] }
+    # … une ligne par valeur du second dé
+  misesEnEvidence: [{ ligne: 1, colonne: 5 }, { ligne: 2, colonne: 4 }]
+  alt: "…"
+```
+Une case est un nombre, un texte numérique (`"1,5"`) ou un texte libre (`"?"`, affiché en accent et gras). Validations : 1 à 4 lignes (8 en double entrée), 2 à 12 colonnes, lignes de même longueur, cases mises en évidence existantes, `doubleEntree` incompatible avec `proportionnel` ; si `proportionnel`, chaque ligne est proportionnelle à la première sur les colonnes complètes (0 ↔ 0) ; chaque flèche (même sans `proportionnel`) indique le bon coefficient sur toutes les cases connues.
 Quand : proportionnalité (coefficient, passage à l'unité, quatrième proportionnelle, pourcentages), tableaux de valeurs d'une fonction, conversions. Pas pour : tableaux de données statistiques riches (utiliser `diagramme`).
+
+### `arbre`
+Arbre de choix à 1 ou 2 niveaux (probabilités), horizontal : issues sur les nœuds, probabilités sur les branches.
+
+```yaml
+figure:
+  type: arbre
+  racine: "Tirage"         # facultatif
+  branches:
+    - issue: R
+      proba: "2/5"         # fraction « 2/5 », décimal (0,4) ou « ? »
+      suite:               # facultatif : second niveau
+        - { issue: R, proba: "1/4", resultat: "1/10" }   # resultat : texte à droite de la feuille
+        - { issue: V, proba: "3/4", resultat: "3/10" }
+    - issue: V
+      proba: "3/5"
+      suite:
+        - { issue: R, proba: "2/4", resultat: "3/10" }
+        - { issue: V, proba: "2/4", resultat: "3/10" }
+  alt: "…"
+```
+Validations : 1 à 5 branches par nœud, 10 feuilles au plus, probabilités lisibles et dans [0 ; 1], **somme égale à 1 par nœud quand toutes les probabilités sont fournies** (une « ? » désactive le contrôle de ce nœud), `resultat` sur les feuilles. Mettre `?` pour une probabilité à trouver. Quand : probabilités (3e), expériences à deux épreuves, dénombrement.
 
 ## 4. Vérifier
 
 ```bash
 pnpm content:check --fiche <id>                      # cohérence (erreur) ; avertissement au-delà de 4 figures
-pnpm content:figures --fiche <id> --png --out <dossier-hors-depot>   # SVG autonomes + PNG (macOS)
+pnpm content:figures --fiche <id> --png --out <dossier-hors-depot>   # SVG autonomes + PNG (Chrome/Chromium headless si installé, à la taille exacte de la figure, police Luciole ; repli qlmanage sur macOS, qui recadre à 900×900)
 pnpm content:figures --demo [préfixe] --png --out <dossier-hors-depot>   # démonstrations de types (_demos.ts)
 ```
-Regarder chaque PNG : libellés qui se chevauchent ou sortent du cadre, texte illisible, figure fausse ou trompeuse. Les fichiers sont nommés `<matiere>__<slug>__<emplacement>.png` (`__large` / `__etroite` pour les frises et schémas de phrase). Les PNG sont rendus avec une police de remplacement, donc légèrement plus étroits que sur le site : un léger écart est normal, un chevauchement ne l'est pas.
+Regarder chaque PNG : libellés qui se chevauchent ou sortent du cadre, texte illisible, figure fausse ou trompeuse. Les fichiers sont nommés `<matiere>__<slug>__<emplacement>.png` (`__large` / `__etroite` pour les frises et schémas de phrase). Avec Chrome (`CHROME_BIN` pour indiquer un autre exécutable), les PNG utilisent la police Luciole du site à taille exacte : frises larges et variantes étroites ne sont plus coupées. Avec le repli `qlmanage`, la police est de remplacement (un léger écart est normal, un chevauchement ne l'est pas).

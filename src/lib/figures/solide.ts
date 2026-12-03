@@ -14,19 +14,21 @@ type Forme = SolideSpec['forme'];
 const REQUIS: Record<Forme, (keyof SolideSpec)[]> = {
   cube: ['cote'],
   pave: ['longueur', 'largeur', 'hauteur'],
-  prisme: ['base', 'hauteurBase', 'profondeur'],
+  prisme: ['base', 'hauteurBase'], // + `profondeur` (couché) ou `hauteur` (debout)
   cylindre: ['rayon', 'hauteur'],
-  cone: ['rayon', 'hauteur'],
-  pyramide: ['hauteur'],
+  cone: ['rayon'], // + `hauteur` (ou `generatrice` pour le patron)
+  pyramide: [], // + `hauteur` (ou `apotheme` pour le patron)
   boule: ['rayon'],
+  empilement: [],
 };
-const DIMS = ['cote', 'longueur', 'largeur', 'hauteur', 'rayon', 'base', 'hauteurBase', 'decalage', 'profondeur'] as const;
+const DIMS = ['cote', 'longueur', 'largeur', 'hauteur', 'rayon', 'base', 'hauteurBase', 'decalage', 'profondeur', 'apotheme', 'generatrice'] as const;
 
 /** Dimensions autorisées par forme (les autres sont refusées : cohérence des paramètres). */
 function autorisees(spec: SolideSpec): string[] {
   const a: string[] = [...REQUIS[spec.forme]];
-  if (spec.forme === 'prisme') a.push('decalage');
-  if (spec.forme === 'pyramide') a.push('cote', 'longueur', 'largeur');
+  if (spec.forme === 'prisme') a.push('decalage', 'profondeur', 'hauteur');
+  if (spec.forme === 'pyramide') a.push('hauteur', 'cote', 'longueur', 'largeur', 'apotheme');
+  if (spec.forme === 'cone') a.push('hauteur', 'generatrice');
   return a;
 }
 
@@ -54,7 +56,49 @@ export function validateSolide(spec: SolideSpec): string[] {
   if (!(a > 0 && a < 90)) e.push('« angle » doit être strictement compris entre 0 et 90 degrés.');
   const c = spec.coefficient ?? 0.5;
   if (!(c > 0 && c <= 1)) e.push('« coefficient » doit être dans ]0 ; 1].');
-  if (spec.patron && spec.forme !== 'cube' && spec.forme !== 'pave') e.push('« patron » n\'existe que pour le cube et le pavé.');
+  if (spec.patron && !['cube', 'pave', 'pyramide', 'cone'].includes(spec.forme)) e.push('« patron » n\'existe que pour le cube, le pavé, la pyramide à base carrée et le cône.');
+  if (spec.forme === 'prisme' && (spec.profondeur === undefined) === (spec.hauteur === undefined)) e.push('Prisme : donner « profondeur » (prisme couché) ou « hauteur » (prisme debout), pas les deux ni aucune.');
+  if (spec.forme === 'pyramide') {
+    if (spec.patron) {
+      if (spec.cote === undefined) e.push('Patron de pyramide : base carrée uniquement (« cote »).');
+      if (spec.hauteur === undefined && spec.apotheme === undefined) e.push('Patron de pyramide : donner « hauteur » ou « apotheme ».');
+      if (spec.cote !== undefined && spec.hauteur !== undefined && spec.apotheme !== undefined && Math.abs(Math.hypot(spec.hauteur, spec.cote / 2) - spec.apotheme) > 0.01 * spec.apotheme)
+        e.push(`Pyramide : l'apothème ${frNum(spec.apotheme)} ne correspond pas à la hauteur ${frNum(spec.hauteur)} et au côté ${frNum(spec.cote)} (apothème attendu : ${frNum(Math.round(Math.hypot(spec.hauteur, spec.cote / 2) * 100) / 100)}).`);
+    } else {
+      if (spec.hauteur === undefined) e.push('Pyramide : « hauteur » est obligatoire.');
+      if (spec.apotheme !== undefined) e.push('Pyramide : « apotheme » ne sert que pour le patron.');
+    }
+  }
+  if (spec.forme === 'cone') {
+    if (spec.patron) {
+      if (spec.hauteur === undefined && spec.generatrice === undefined) e.push('Patron de cône : donner « hauteur » ou « generatrice ».');
+      if (spec.rayon !== undefined && spec.hauteur !== undefined && spec.generatrice !== undefined && Math.abs(Math.hypot(spec.hauteur, spec.rayon) - spec.generatrice) > 0.01 * spec.generatrice)
+        e.push(`Cône : la génératrice ${frNum(spec.generatrice)} ne correspond pas au rayon ${frNum(spec.rayon)} et à la hauteur ${frNum(spec.hauteur)}.`);
+      if (spec.generatrice !== undefined && spec.rayon !== undefined && spec.generatrice <= spec.rayon) e.push('Cône : la génératrice doit être plus grande que le rayon.');
+    } else {
+      if (spec.hauteur === undefined) e.push('Cône : « hauteur » est obligatoire.');
+      if (spec.generatrice !== undefined) e.push('Cône : « generatrice » ne sert que pour le patron.');
+    }
+  }
+  if (spec.sommets && !['cube', 'pave', 'prisme', 'pyramide'].includes(spec.forme)) e.push('« sommets » n\'existe que pour le cube, le pavé, le prisme et la pyramide.');
+  if (spec.sommets && spec.patron) e.push('« sommets » ne s\'applique pas à un patron.');
+  if (spec.forme === 'empilement') {
+    const g = spec.empilement;
+    if (!g || g.length < 1) e.push('Empilement : « empilement » (grille de hauteurs) est obligatoire.');
+    else {
+      if (g.length > 5 || g.some((l) => l.length < 1 || l.length > 5)) e.push('Empilement : grille de 1 à 5 lignes et de 1 à 5 colonnes.');
+      if (g.some((l) => l.length !== g[0]!.length)) e.push('Empilement : toutes les lignes ont le même nombre de colonnes.');
+      if (g.some((l) => l.some((h) => !Number.isInteger(h) || h < 0 || h > 6))) e.push('Empilement : chaque hauteur est un entier de 0 à 6.');
+      if (g.every((l) => l.every((h) => h === 0))) e.push('Empilement : au moins un cube.');
+    }
+    if (spec.patron || spec.sommets) e.push('Empilement : ni « patron » ni « sommets ».');
+    if (spec.vues && new Set(spec.vues).size !== spec.vues.length) e.push('Empilement : « vues » sans doublon.');
+    if (spec.perspective === false && !(spec.vues && spec.vues.length)) e.push('Empilement : « perspective: false » exige au moins une vue.');
+  } else {
+    if (spec.empilement) e.push('« empilement » ne s\'utilise qu\'avec la forme « empilement ».');
+    if (spec.vues) e.push('« vues » ne s\'utilise qu\'avec la forme « empilement ».');
+    if (spec.perspective !== undefined) e.push('« perspective » ne s\'utilise qu\'avec la forme « empilement ».');
+  }
   for (const m of spec.masquer ?? []) if (!(DIMS as readonly string[]).includes(m) || !ok.includes(m)) e.push(`« masquer » : « ${m} » n'est pas une dimension de la forme « ${spec.forme} ».`);
   return e;
 }
@@ -75,8 +119,15 @@ function polyedre(spec: SolideSpec): Poly {
       return { verts, faces: [[0, 1, 2, 3], [1, 5, 6, 2], [3, 2, 6, 7], [4, 5, 6, 7], [0, 4, 7, 3], [0, 1, 5, 4]] };
     }
     case 'prisme': {
-      const [B, h, D] = [spec.base!, spec.hauteurBase!, spec.profondeur!];
+      const [B, h] = [spec.base!, spec.hauteurBase!];
       const dx = spec.decalage ?? B / 2;
+      if (spec.hauteur !== undefined) {
+        // debout : triangle à plat (z = 0), extrudé vers le haut ; A B C en bas, D E F au-dessus
+        const H = spec.hauteur;
+        const v: V3[] = [[0, 0, 0], [B, 0, 0], [dx, h, 0], [0, 0, H], [B, 0, H], [dx, h, H]];
+        return { verts: v, faces: [[0, 1, 2], [3, 4, 5], [0, 1, 4, 3], [1, 2, 5, 4], [0, 2, 5, 3]] };
+      }
+      const D = spec.profondeur!;
       const verts: V3[] = [[0, 0, 0], [B, 0, 0], [dx, 0, h], [0, D, 0], [B, D, 0], [dx, D, h]];
       return { verts, faces: [[0, 1, 2], [3, 4, 5], [0, 1, 4, 3], [1, 2, 5, 4], [0, 2, 5, 3]] };
     }
@@ -137,7 +188,8 @@ interface Cote {
 }
 
 export function renderSolide(spec: SolideSpec): string {
-  if (spec.patron) return renderPatron(spec);
+  if (spec.forme === 'empilement') return renderEmpilement(spec);
+  if (spec.patron) return spec.forme === 'pyramide' ? renderPatronPyramide(spec) : spec.forme === 'cone' ? renderPatronCone(spec) : renderPatron(spec);
   const ang = ((spec.angle ?? 45) * Math.PI) / 180;
   const k = spec.coefficient ?? 0.5;
   const afficher = spec.cotes !== false;
@@ -148,6 +200,7 @@ export function renderSolide(spec: SolideSpec): string {
   let bw = 0;
   let bh = 0;
   let centre: P = [0, 0];
+  let sommetsSvg = '';
   const seg = (a: P, b: P, dash: boolean, w = 2) =>
     `<line class="f-trait" x1="${r(a[0])}" y1="${r(a[1])}" x2="${r(b[0])}" y2="${r(b[1])}" stroke-width="${w}"${dash ? ' stroke-dasharray="5 4"' : ''}/>`;
   // coordonnées locales : x vers la droite, y vers le BAS en px (origine : coin avant bas gauche ou centre de la base)
@@ -185,14 +238,28 @@ export function renderSolide(spec: SolideSpec): string {
       } else if (spec.forme === 'prisme') {
         const dx = spec.decalage ?? spec.base! / 2;
         cotes.push({ a: U(0, 0, 0), b: U(spec.base!, 0, 0), text: label(spec, 'base', spec.base!) });
-        cotes.push({ a: U(dx, 0, 0), b: U(dx, 0, spec.hauteurBase!), text: label(spec, 'hauteurBase', spec.hauteurBase!), trace: true, dir: [1, 0] });
-        cotes.push({ a: U(spec.base!, 0, 0), b: U(spec.base!, spec.profondeur!, 0), text: label(spec, 'profondeur', spec.profondeur!) });
+        if (spec.hauteur !== undefined) {
+          // prisme debout : hauteur du triangle de base (en pointillés, dans le plan de la base), hauteur du prisme sur l'arête verticale
+          cotes.push({ a: U(dx, 0, 0), b: U(dx, spec.hauteurBase!, 0), text: label(spec, 'hauteurBase', spec.hauteurBase!), trace: true, dir: [0, -1] });
+          cotes.push({ a: U(spec.base!, 0, 0), b: U(spec.base!, 0, spec.hauteur), text: label(spec, 'hauteur', spec.hauteur), dir: [1, 0] });
+        } else {
+          cotes.push({ a: U(dx, 0, 0), b: U(dx, 0, spec.hauteurBase!), text: label(spec, 'hauteurBase', spec.hauteurBase!), trace: true, dir: [1, 0] });
+          cotes.push({ a: U(spec.base!, 0, 0), b: U(spec.base!, spec.profondeur!, 0), text: label(spec, 'profondeur', spec.profondeur!) });
+        }
       } else {
         const [L, W] = spec.cote !== undefined ? [spec.cote, spec.cote] : [spec.longueur!, spec.largeur!];
         cotes.push({ a: U(0, 0, 0), b: U(L, 0, 0), text: label(spec, spec.cote !== undefined ? 'cote' : 'longueur', L) });
         if (spec.cote === undefined) cotes.push({ a: U(L, 0, 0), b: U(L, W, 0), text: label(spec, 'largeur', W) });
         cotes.push({ a: U(L / 2, W / 2, 0), b: U(L / 2, W / 2, spec.hauteur!), text: label(spec, 'hauteur', spec.hauteur!), trace: true, dir: [-1, 0], t: 0.3 });
       }
+    }
+    if (spec.sommets) {
+      const noms = spec.forme === 'cube' || spec.forme === 'pave' ? ['A', 'B', 'F', 'E', 'D', 'C', 'G', 'H'] : spec.forme === 'prisme' ? ['A', 'B', 'C', 'D', 'E', 'F'] : ['A', 'B', 'C', 'D', 'S'];
+      Pp.forEach((q, i) => {
+        const d: P = [q[0] - centre[0], q[1] - centre[1]];
+        const n = Math.hypot(d[0], d[1]) || 1;
+        sommetsSvg += txt(q[0] + (d[0] / n) * 13, q[1] + (d[1] / n) * 13 + 5.5, noms[i]!, { size: 16, anchor: 'middle', weight: 'bold', cls: 'f-halo' });
+      });
     }
   } else {
     // solides de révolution : ellipses de rapport fixe (0,32)
@@ -272,6 +339,7 @@ export function renderSolide(spec: SolideSpec): string {
     const cy = base[1] + d[1] * dd + 5;
     body += txt(cx, cy, c.text, { size: SIZE, anchor: 'middle', weight: 'bold', cls: 'f-halo' });
   }
+  body += sommetsSvg;
   const W = Math.round(bw + ML + 56);
   const H = Math.round(bh + MT + 40);
   return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Solide : ${spec.forme} en perspective cavalière`, type: 'solide', body, maxWidth: Math.round(W * 1.4) });
@@ -326,4 +394,167 @@ function renderPatron(spec: SolideSpec): string {
     body += txt(W / 2, H - 6, note, { size: 14, anchor: 'middle', weight: 'bold' });
   }
   return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Patron d'un ${cube ? 'cube' : 'pavé droit'}`, type: 'solide', cls: 'fig-patron', body, maxWidth: Math.round(W * 1.3) });
+}
+
+// ------------------------------------------------------------------------------------------------ patrons de pyramide et de cône
+
+const lib = (spec: SolideSpec, key: string, v: number | undefined): string | null =>
+  spec.masquer?.includes(key) ? '?' : v === undefined ? null : `${frNum(Math.round(v * 100) / 100)} ${spec.unite ?? 'cm'}`;
+
+/** Apothème (hauteur d'une face triangulaire) d'une pyramide à base carrée. */
+export function apothemeDe(spec: SolideSpec): number {
+  return spec.apotheme ?? Math.hypot(spec.hauteur!, spec.cote! / 2);
+}
+/** Génératrice d'un cône. */
+export function generatriceDe(spec: SolideSpec): number {
+  return spec.generatrice ?? Math.hypot(spec.hauteur!, spec.rayon!);
+}
+
+function renderPatronPyramide(spec: SolideSpec): string {
+  const c = spec.cote!;
+  const g = apothemeDe(spec);
+  const tot = c + 2 * g;
+  const s = Math.min(280 / tot, 280 / tot);
+  const M = 16;
+  const T = tot * s + 2 * M;
+  const [x0, y0] = [M + g * s, M + g * s]; // coin haut gauche de la base
+  const cs = c * s;
+  const pt = (x: number, y: number) => `${r(x)},${r(y)}`;
+  let body = '';
+  const tri = (a: string, b: string, apex: string) => `<polygon class="f-fill-acc" fill-opacity="0.08" stroke="none" points="${a} ${b} ${apex}"/><polygon class="f-trait" fill="none" points="${a} ${b} ${apex}" stroke-width="2"/>`;
+  body += tri(pt(x0, y0), pt(x0 + cs, y0), pt(x0 + cs / 2, M)); // haut
+  body += tri(pt(x0, y0 + cs), pt(x0 + cs, y0 + cs), pt(x0 + cs / 2, y0 + cs + g * s)); // bas
+  body += tri(pt(x0, y0), pt(x0, y0 + cs), pt(M, y0 + cs / 2)); // gauche
+  body += tri(pt(x0 + cs, y0), pt(x0 + cs, y0 + cs), pt(x0 + cs + g * s, y0 + cs / 2)); // droite
+  body += `<rect class="f-fill-acc" fill-opacity="0.18" x="${r(x0)}" y="${r(y0)}" width="${r(cs)}" height="${r(cs)}"/><rect class="f-trait" x="${r(x0)}" y="${r(y0)}" width="${r(cs)}" height="${r(cs)}" stroke-width="2"/>`;
+  if (spec.cotes !== false) {
+    const lc = lib(spec, 'cote', c);
+    if (lc) body += txt(x0 + cs / 2, y0 + cs / 2 + 5, lc, { size: 15, anchor: 'middle', weight: 'bold' });
+    const la = lib(spec, 'apotheme', spec.apotheme);
+    if (la) {
+      body += `<line class="f-trait" x1="${r(x0 + cs / 2)}" y1="${M}" x2="${r(x0 + cs / 2)}" y2="${r(y0)}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
+      body += txt(x0 + cs / 2 + 8, M + (g * s) / 2 + 5, la, { size: 15, anchor: 'start', weight: 'bold', cls: 'f-halo' });
+    }
+  }
+  return svgWrap({ w: Math.round(T), h: Math.round(T), alt: spec.alt, titre: spec.titre ?? "Patron d'une pyramide à base carrée", type: 'solide', cls: 'fig-patron', body, maxWidth: Math.round(T * 1.3) });
+}
+
+function renderPatronCone(spec: SolideSpec): string {
+  const R = spec.rayon!;
+  const g = generatriceDe(spec);
+  const theta = (2 * Math.PI * R) / g; // angle du secteur (rad), < 2π car g > R
+  // repère en unités, y vers le bas : sommet du secteur en (0, 0), secteur centré sur la verticale descendante
+  const a0 = Math.PI / 2 - theta / 2;
+  const a1 = Math.PI / 2 + theta / 2;
+  const arc: [number, number][] = [];
+  for (let i = 0; i <= 48; i++) {
+    const a = a0 + ((a1 - a0) * i) / 48;
+    arc.push([g * Math.cos(a), g * Math.sin(a)]);
+  }
+  const cDisc: [number, number] = [0, g + R];
+  const pts: [number, number][] = [[0, 0], ...arc, [cDisc[0] - R, cDisc[1] - R], [cDisc[0] + R, cDisc[1] + R]];
+  const xs = pts.map((q) => q[0]);
+  const ys = pts.map((q) => q[1]);
+  const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const s = Math.min(270 / (maxX - minX), 290 / (maxY - minY));
+  const M = 16;
+  const X = (x: number) => M + (x - minX) * s;
+  const Y = (y: number) => M + (y - minY) * s;
+  let body = '';
+  const d = `M${r(X(0))},${r(Y(0))} L${r(X(arc[0]![0]))},${r(Y(arc[0]![1]))} A${r(g * s)},${r(g * s)} 0 ${theta > Math.PI ? 1 : 0} 1 ${r(X(arc[48]![0]))},${r(Y(arc[48]![1]))} Z`;
+  body += `<path class="f-fill-acc" fill-opacity="0.1" stroke="none" d="${d}"/><path class="f-trait" d="${d}" stroke-width="2"/>`;
+  body += `<circle class="f-fill-acc" fill-opacity="0.18" cx="${r(X(cDisc[0]))}" cy="${r(Y(cDisc[1]))}" r="${r(R * s)}"/><circle class="f-trait" cx="${r(X(cDisc[0]))}" cy="${r(Y(cDisc[1]))}" r="${r(R * s)}" stroke-width="2"/>`;
+  if (spec.cotes !== false) {
+    const lr = lib(spec, 'rayon', R);
+    if (lr) {
+      body += `<line class="f-trait" x1="${r(X(0))}" y1="${r(Y(cDisc[1]))}" x2="${r(X(R))}" y2="${r(Y(cDisc[1]))}" stroke-width="1.8" stroke-dasharray="5 4"/><circle class="f-fill" cx="${r(X(0))}" cy="${r(Y(cDisc[1]))}" r="2.5"/>`;
+      body += txt(X(R / 2), Y(cDisc[1]) - 7, lr, { size: 15, anchor: 'middle', weight: 'bold', cls: 'f-halo' });
+    }
+    const lg = lib(spec, 'generatrice', spec.generatrice);
+    if (lg) {
+      body += `<line class="f-trait" x1="${r(X(0))}" y1="${r(Y(0))}" x2="${r(X(0))}" y2="${r(Y(g))}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
+      body += txt(X(0) + 8, Y(g / 2) + 5, lg, { size: 15, anchor: 'start', weight: 'bold', cls: 'f-halo' });
+    }
+  }
+  const W = Math.round((maxX - minX) * s + 2 * M);
+  const H = Math.round((maxY - minY) * s + 2 * M);
+  return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? "Patron d'un cône", type: 'solide', cls: 'fig-patron', body, maxWidth: Math.round(W * 1.3) });
+}
+
+// ------------------------------------------------------------------------------------------------ empilement de cubes
+
+/** Hauteur maximale par colonne (vue de face), par rangée (vue de gauche) et présence par case (vue de dessus). */
+export function vuesEmpilement(g: number[][]): { face: number[]; gauche: number[]; dessus: boolean[][] } {
+  const ny = g.length;
+  const nx = g[0]!.length;
+  const face = Array.from({ length: nx }, (_, x) => Math.max(...g.map((l) => l[x]!)));
+  // vue de gauche : de gauche à droite = de l'arrière (dernière ligne) à l'avant (première ligne)
+  const gauche = Array.from({ length: ny }, (_, k) => Math.max(...g[ny - 1 - k]!));
+  const dessus = g.map((l) => l.map((h) => h > 0));
+  return { face, gauche, dessus };
+}
+
+function renderEmpilement(spec: SolideSpec): string {
+  const g = spec.empilement!;
+  const ny = g.length;
+  const nx = g[0]!.length;
+  const hMax = Math.max(...g.flat());
+  const ang = ((spec.angle ?? 45) * Math.PI) / 180;
+  const k = spec.coefficient ?? 0.5;
+  const M = 14;
+  let body = '';
+  let W = 0;
+  let H = 0;
+  const persp = spec.perspective !== false;
+  if (persp) {
+    const wU = nx + k * ny * Math.cos(ang);
+    const hU = hMax + k * ny * Math.sin(ang);
+    const u = Math.min(40, 270 / wU, 230 / hU);
+    const X = (x: number, y: number) => M + (x + k * y * Math.cos(ang)) * u;
+    const Y = (y: number, z: number) => M + (hU - (z + k * y * Math.sin(ang))) * u;
+    const cubes: { x: number; y: number; z: number }[] = [];
+    g.forEach((l, y) => l.forEach((h, x) => { for (let z = 0; z < h; z++) cubes.push({ x, y, z }); }));
+    // du plus loin au plus proche (l'observateur est devant, à droite et au-dessus)
+    const cle = (c: { x: number; y: number; z: number }) => c.x * k * Math.cos(ang) - c.y + c.z * k * Math.sin(ang);
+    cubes.sort((a, b) => cle(a) - cle(b));
+    const poly = (pts: [number, number][], op: number) => {
+      const ps = pts.map(([x, y]) => `${r(x)},${r(y)}`).join(' ');
+      return `<polygon class="f-surf" stroke="none" points="${ps}"/><polygon class="f-fill-acc" fill-opacity="${op}" stroke="none" points="${ps}"/><polygon class="f-trait" points="${ps}" stroke-width="1.8"/>`;
+    };
+    for (const c of cubes) {
+      const { x, y, z } = c;
+      body += poly([[X(x, y), Y(y, z)], [X(x + 1, y), Y(y, z)], [X(x + 1, y), Y(y, z + 1)], [X(x, y), Y(y, z + 1)]], 0.16); // devant
+      body += poly([[X(x, y), Y(y, z + 1)], [X(x + 1, y), Y(y, z + 1)], [X(x + 1, y + 1), Y(y + 1, z + 1)], [X(x, y + 1), Y(y + 1, z + 1)]], 0.06); // dessus
+      body += poly([[X(x + 1, y), Y(y, z)], [X(x + 1, y + 1), Y(y + 1, z)], [X(x + 1, y + 1), Y(y + 1, z + 1)], [X(x + 1, y), Y(y, z + 1)]], 0.28); // droite
+    }
+    W = Math.round(wU * u + 2 * M);
+    H = Math.round(hU * u + 2 * M);
+  }
+  const vues = spec.vues ?? [];
+  if (vues.length) {
+    const v = vuesEmpilement(g);
+    const u2 = Math.min(26, 92 / Math.max(nx, ny, hMax));
+    const gap = 22;
+    const dims: Record<string, [number, number]> = { face: [nx, hMax], dessus: [nx, ny], gauche: [ny, hMax] };
+    const largeurs = vues.map((n) => dims[n]![0] * u2);
+    const total = largeurs.reduce((a, b) => a + b, 0) + gap * (vues.length - 1);
+    const hVues = Math.max(...vues.map((n) => dims[n]![1] * u2));
+    const y0 = persp ? H + 6 : M;
+    let x = Math.max(M, ((persp ? W : total + 2 * M) - total) / 2);
+    const carre = (cx: number, cy: number) => `<rect class="f-surf" stroke="none" x="${r(cx)}" y="${r(cy)}" width="${r(u2)}" height="${r(u2)}"/><rect class="f-fill-acc" fill-opacity="0.14" stroke="none" x="${r(cx)}" y="${r(cy)}" width="${r(u2)}" height="${r(u2)}"/><rect class="f-trait" x="${r(cx)}" y="${r(cy)}" width="${r(u2)}" height="${r(u2)}" stroke-width="1.6"/>`;
+    vues.forEach((n, i) => {
+      const [cw, ch] = [dims[n]![0] * u2, dims[n]![1] * u2];
+      const top = y0 + (hVues - ch);
+      if (n === 'face') v.face.forEach((h, cx) => { for (let z = 0; z < h; z++) body += carre(x + cx * u2, top + ch - (z + 1) * u2); });
+      else if (n === 'gauche') v.gauche.forEach((h, cx) => { for (let z = 0; z < h; z++) body += carre(x + cx * u2, top + ch - (z + 1) * u2); });
+      else v.dessus.forEach((l, j) => l.forEach((occ, cx) => { if (occ) body += carre(x + cx * u2, top + (ny - 1 - j) * u2); }));
+      const nom = n === 'face' ? 'de face' : n === 'dessus' ? 'de dessus' : 'de gauche';
+      body += txt(x + cw / 2, y0 + hVues + 20, nom, { size: 13, anchor: 'middle', weight: 'bold' });
+      x += largeurs[i]! + gap;
+    });
+    if (!persp) W = Math.round(total + 2 * M);
+    else W = Math.max(W, Math.round(total + 2 * M));
+    H = Math.round(y0 + hVues + 30);
+  }
+  return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? 'Empilement de cubes', type: 'solide', body, maxWidth: Math.round(W * 1.4) });
 }

@@ -19,9 +19,16 @@ const texteFleche = (f: Fleche) => `${f.operation === 'diviser' ? '÷' : '×'} $
 export function validateTableau(spec: TableauSpec): string[] {
   const e: string[] = [];
   const L = spec.lignes;
-  if (L.length < 1 || L.length > 4) e.push('Un tableau a entre 1 et 4 lignes.');
+  const maxL = spec.doubleEntree ? 8 : 4;
+  if (L.length < 1 || L.length > maxL) e.push(`Un tableau${spec.doubleEntree ? ' à double entrée' : ''} a entre 1 et ${maxL} lignes.`);
   const n = L[0]?.valeurs.length ?? 0;
-  if (n < 2 || n > 8) e.push('Un tableau a entre 2 et 8 colonnes de valeurs.');
+  if (n < 2 || n > 12) e.push('Un tableau a entre 2 et 12 colonnes de valeurs.');
+  if (spec.doubleEntree && spec.proportionnel) e.push('« doubleEntree » et « proportionnel » sont incompatibles.');
+  if (spec.doubleEntree && L.length < 2) e.push('Un tableau à double entrée a au moins 2 lignes (en-têtes de colonnes + une ligne).');
+  (spec.misesEnEvidence ?? []).forEach((m, i) => {
+    if (!(Number.isInteger(m.ligne) && m.ligne >= 0 && m.ligne < L.length && Number.isInteger(m.colonne) && m.colonne >= 0 && m.colonne < n))
+      e.push(`Mise en évidence ${i + 1} : case (ligne ${m.ligne}, colonne ${m.colonne}) inexistante.`);
+  });
   L.forEach((l) => {
     if (l.valeurs.length !== n) e.push(`Ligne « ${l.entete} » : ${l.valeurs.length} valeur(s) au lieu de ${n}.`);
   });
@@ -81,8 +88,8 @@ export function renderTableau(spec: TableauSpec): string {
   const L = spec.lignes;
   const n = L[0]!.valeurs.length;
   const RH = 38;
-  const wEntete = Math.max(64, ...L.map((l) => textWidth(l.entete, 15) + 20));
-  const wCase = Math.max(46, ...L.flatMap((l) => l.valeurs.map((c) => textWidth(caseTexte(c), 16) + 20)));
+  const wEntete = Math.max(spec.doubleEntree ? 44 : 64, ...L.map((l) => textWidth(l.entete, 15) + 20));
+  const wCase = Math.max(spec.doubleEntree || n > 8 ? 36 : 46, ...L.flatMap((l) => l.valeurs.map((c) => textWidth(caseTexte(c), 16) + 20)));
   const fc = spec.flechesColonnes ?? [];
   const fl = spec.flechesLignes ?? [];
   // niveaux des flèches de colonnes : les plus courtes en bas
@@ -119,8 +126,11 @@ export function renderTableau(spec: TableauSpec): string {
   const cx = (c: number) => ML + wEntete + c * wCase + wCase / 2;
   const cy = (l: number) => MT + l * RH + RH / 2;
   let body = '';
-  // fond de la colonne d'en-têtes
+  // fond de la colonne d'en-têtes (et de la ligne d'en-têtes pour un tableau à double entrée)
   body += `<rect class="f-fill-acc" fill-opacity="0.12" x="${ML}" y="${MT}" width="${wEntete}" height="${L.length * RH}"/>`;
+  if (spec.doubleEntree) body += `<rect class="f-fill-acc" fill-opacity="0.12" x="${ML + wEntete}" y="${MT}" width="${n * wCase}" height="${RH}"/>`;
+  for (const m of spec.misesEnEvidence ?? [])
+    body += `<rect class="f-fill-acc" fill-opacity="0.32" x="${ML + wEntete + m.colonne * wCase}" y="${MT + m.ligne * RH}" width="${wCase}" height="${RH}"/>`;
   // grille
   body += `<rect class="f-trait" x="${ML}" y="${MT}" width="${widthTable}" height="${L.length * RH}" stroke-width="2"/>`;
   for (let l = 1; l < L.length; l++) body += `<line class="f-trait" x1="${ML}" y1="${MT + l * RH}" x2="${ML + widthTable}" y2="${MT + l * RH}" stroke-width="1.5"/>`;
@@ -131,7 +141,8 @@ export function renderTableau(spec: TableauSpec): string {
     l.valeurs.forEach((c, k) => {
       const t = caseTexte(c);
       const inconnue = valeurCase(c) === null;
-      body += txt(cx(k), cy(i) + 6, t, { size: 16, anchor: 'middle', weight: inconnue ? 'bold' : 'normal', cls: inconnue ? 'f-acc-txt' : '' });
+      const gras = inconnue || (spec.doubleEntree && i === 0) || (spec.misesEnEvidence ?? []).some((m) => m.ligne === i && m.colonne === k);
+      body += txt(cx(k), cy(i) + 6, t, { size: 16, anchor: 'middle', weight: gras ? 'bold' : 'normal', cls: inconnue ? 'f-acc-txt' : '' });
     });
   });
   // flèches au-dessus (colonnes)

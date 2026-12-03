@@ -62,8 +62,14 @@ export const droiteGradueeSpecSchema = z.strictObject({
       den: z.number().int().optional(),
       valeur: nombre.optional(),
       etiquette: txt.optional(),
+      /** `loupe` : le point est placé sur la loupe (portion agrandie), pas sur l'axe principal. */
+      sur: z.literal('loupe').optional(),
     }),
   ),
+  /** Flèches de déplacement au-dessus de l'axe, de l'abscisse `de` à l'abscisse `a` ; étiquette par défaut « + 9 » / « − 4 » (a − de). */
+  deplacements: z.array(z.strictObject({ de: nombre, a: nombre, etiquette: txt.optional() })).optional(),
+  /** Loupe sous l'axe : la portion [de ; a] (deux graduations de l'axe) agrandie et partagée en `subdivisions` parts égales (ex. centièmes). */
+  loupe: z.strictObject({ de: nombre, a: nombre, subdivisions: z.number().int(), libellesTous: z.number().int().optional() }).optional(),
 });
 
 export const paveSpecSchema = z.strictObject({
@@ -143,12 +149,71 @@ export const schemaAccordSpecSchema = z.strictObject({
       note: txt.optional(),
     }),
   ),
-  fleches: z.array(z.strictObject({ de: z.number().int(), vers: z.number().int(), etiquette: txt })),
+  /** Flèche d'accord du mot `de` vers le mot `vers` (à terminaison), avant ou après. Plusieurs flèches peuvent arriver au même mot : une seule étiquette commune (les autres flèches la répètent ou n'en ont pas). */
+  fleches: z.array(z.strictObject({ de: z.number().int(), vers: z.number().int(), etiquette: txt.optional() })),
   /** Indices des mots qui commencent une nouvelle ligne dans la version étroite (téléphone). */
   retours: z.array(z.number().int()).optional(),
 });
 
-export const schemaPhraseSpecSchema = z.discriminatedUnion('variante', [schemaConstituantsSpecSchema, schemaAccordSpecSchema]);
+/** Phrase complexe découpée en propositions encadrées, avec les mots de liaison et la nature du lien. */
+export const schemaPropositionsSpecSchema = z.strictObject({
+  type: z.literal('schema-phrase'),
+  variante: z.literal('propositions'),
+  ...base,
+  phrase: txt,
+  /** Dans l'ordre de la phrase : propositions (encadrées, `etiquette` obligatoire) et liens hors cadre (`lien: true`, `texte` = « et », « , », « ; »…, `nature` obligatoire). */
+  elements: z.array(
+    z.strictObject({
+      texte: txt,
+      /** Proposition : « proposition principale », « subordonnée relative », « 1 »… */
+      etiquette: txt.optional(),
+      /** Mot de liaison compris dans la proposition (« que », « qui », « parce que ») : mis en évidence ; doit figurer dans `texte`. */
+      liaison: txt.optional(),
+      /** Lien avec la proposition précédente (affiché sous le mot de liaison ou sous le lien). */
+      nature: z.enum(['juxtaposition', 'coordination', 'subordination']).optional(),
+      /** Élément hors cadre : conjonction de coordination ou ponctuation de juxtaposition. */
+      lien: z.boolean().optional(),
+    }),
+  ),
+  /** Indices d'éléments qui commencent une ligne dans la version étroite (facultatif : repli automatique). */
+  retours: z.array(z.number().int()).optional(),
+});
+
+/** Groupe nominal : noyau mis en évidence, expansions encadrées et étiquetées, flèches de rattachement au noyau. */
+export const schemaGroupeNominalSpecSchema = z.strictObject({
+  type: z.literal('schema-phrase'),
+  variante: z.literal('groupe-nominal'),
+  ...base,
+  phrase: txt,
+  mots: z.array(
+    z.strictObject({
+      texte: txt,
+      /** `noyau` : le nom noyau (un seul) ; `expansion` : encadrée, étiquette obligatoire, flèche vers le noyau ; sans rôle : mot simple (étiquette facultative : « déterminant »). */
+      role: z.enum(['noyau', 'expansion']).optional(),
+      etiquette: txt.optional(),
+    }),
+  ),
+  retours: z.array(z.number().int()).optional(),
+});
+
+/** Reprise : flèche d'un pronom vers son antécédent (ou de tout mot vers un mot du texte). */
+export const schemaRepriseSpecSchema = z.strictObject({
+  type: z.literal('schema-phrase'),
+  variante: z.literal('reprise'),
+  ...base,
+  phrase: txt,
+  mots: z.array(z.strictObject({ texte: txt, /** Mot encadré (pronom, antécédent). */ accent: z.boolean().optional(), note: txt.optional() })),
+  fleches: z.array(z.strictObject({ de: z.number().int(), vers: z.number().int(), etiquette: txt.optional() })),
+  retours: z.array(z.number().int()).optional(),
+});
+
+export const schemaPhraseSpecSchema = z.discriminatedUnion('variante', [
+  schemaConstituantsSpecSchema,
+  schemaAccordSpecSchema,
+  schemaPropositionsSpecSchema,
+  schemaGroupeNominalSpecSchema,
+  schemaRepriseSpecSchema,
+]);
 
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -167,6 +232,8 @@ export const geometrieSpecSchema = z.strictObject({
   points: z.record(txt, coord),
   /** Points dont le nom n'est pas affiché. */
   nomsCaches: z.array(txt).optional(),
+  /** Points d'appui purement géométriques : ni marque ni nom (ex. deux points qui définissent un axe de symétrie). */
+  pointsInvisibles: z.array(txt).optional(),
   segments: z.array(z.strictObject({ de: txt, a: txt, style: styleTrait.optional() })).optional(),
   /** Droite passant par deux points, prolongée jusqu'au cadre ; `contient` : points annoncés sur la droite (vérifiés). */
   droites: z.array(z.strictObject({ par: paire, nom: txt.optional(), contient: z.array(txt).optional(), style: styleTrait.optional() })).optional(),
@@ -204,12 +271,12 @@ export const geometrieSpecSchema = z.strictObject({
 export const solideSpecSchema = z.strictObject({
   type: z.literal('solide'),
   ...base,
-  forme: z.enum(['cube', 'pave', 'prisme', 'cylindre', 'cone', 'pyramide', 'boule']),
+  forme: z.enum(['cube', 'pave', 'prisme', 'cylindre', 'cone', 'pyramide', 'boule', 'empilement']),
   /** Arête du cube ; côté de la base carrée d'une pyramide (sinon `longueur` et `largeur`). */
   cote: nombre.optional(),
   longueur: nombre.optional(),
   largeur: nombre.optional(),
-  /** Hauteur du pavé, du cylindre, du cône ou de la pyramide. */
+  /** Hauteur du pavé, du cylindre, du cône ou de la pyramide ; pour un prisme : hauteur d'un prisme « debout » (base triangulaire à plat), à la place de `profondeur` (prisme couché). */
   hauteur: nombre.optional(),
   rayon: nombre.optional(),
   /** Prisme droit à base triangulaire : côté `base` du triangle, `hauteurBase` du triangle, `decalage` du sommet (défaut : isocèle), `profondeur` du prisme. */
@@ -224,7 +291,19 @@ export const solideSpecSchema = z.strictObject({
   cotes: z.boolean().optional(),
   /** Dimensions affichées « ? » : cote, longueur, largeur, hauteur, rayon, base, hauteurBase, profondeur. */
   masquer: z.array(txt).optional(),
-  /** Cube et pavé : patron en croix au lieu de la perspective. */
+  /** Pyramide à base carrée, patron : hauteur du triangle d'une face latérale (apothème) ; remplace `hauteur` ou la complète (cohérence vérifiée). */
+  apotheme: nombre.optional(),
+  /** Cône, patron : génératrice (rayon du secteur) ; remplace `hauteur` ou la complète (cohérence vérifiée). */
+  generatrice: nombre.optional(),
+  /** Cube, pavé, prisme, pyramide : noms des sommets (A B C D en bas, E F G H en haut ; S pour le sommet d'une pyramide). */
+  sommets: z.boolean().optional(),
+  /** Empilement de cubes : hauteurs (nombre de cubes) par case d'une grille ; première ligne = devant, première colonne = à gauche. */
+  empilement: z.array(z.array(z.number().int())).optional(),
+  /** Empilement : vues orthogonales à dessiner à côté de la perspective. */
+  vues: z.array(z.enum(['face', 'dessus', 'gauche'])).optional(),
+  /** Empilement : afficher la perspective (défaut : oui ; `false` pour ne montrer que les vues). */
+  perspective: z.boolean().optional(),
+  /** Cube et pavé : patron en croix au lieu de la perspective ; pyramide à base carrée et cône : patron (face latérale + base). */
   patron: z.boolean().optional(),
 });
 
@@ -316,12 +395,28 @@ export const tableauSpecSchema = z.strictObject({
   type: z.literal('tableau'),
   ...base,
   lignes: z.array(z.strictObject({ entete: txt, valeurs: z.array(z.union([nombre, txt])) })),
+  /** Tableau à double entrée : la première ligne donne les en-têtes de colonnes (son `entete` est la case de coin : « + », « × »…), chaque autre ligne a son en-tête. Jusqu'à 8 lignes. */
+  doubleEntree: z.boolean().optional(),
+  /** Cases mises en évidence : indices de `lignes` (0 = première ligne) et de `valeurs` (0 = première valeur). */
+  misesEnEvidence: z.array(z.strictObject({ ligne: z.number().int(), colonne: z.number().int() })).optional(),
   /** Tableau de proportionnalité : les colonnes complètes doivent être proportionnelles. */
   proportionnel: z.boolean().optional(),
   /** Flèches au-dessus : de la colonne `de` à la colonne `vers`, « × coefficient » (ou « ÷ » avec `operation`). */
   flechesColonnes: z.array(z.strictObject({ de: z.number().int(), vers: z.number().int(), coefficient: nombre, operation: z.enum(['multiplier', 'diviser']).optional() })).optional(),
   /** Flèches à droite : de la ligne `de` à la ligne `vers` (coefficient de proportionnalité). */
   flechesLignes: z.array(z.strictObject({ de: z.number().int(), vers: z.number().int(), coefficient: nombre, operation: z.enum(['multiplier', 'diviser']).optional() })).optional(),
+});
+
+const probabilite = z.union([nombre, txt]);
+const feuilleArbre = { issue: txt, /** Probabilité de la branche : fraction « 1/2 », décimal (0,25 ou 0.25) ou « ? ». */ proba: probabilite.optional(), /** Texte à droite de la fin de la branche (« P(R, R) = 1/4 »). */ resultat: txt.optional() };
+
+/** Arbre de choix (probabilités) à 1 ou 2 niveaux : issues sur les nœuds, probabilités sur les branches. */
+export const arbreSpecSchema = z.strictObject({
+  type: z.literal('arbre'),
+  ...base,
+  /** Texte à la racine (ex. « Départ » ; facultatif). */
+  racine: txt.optional(),
+  branches: z.array(z.strictObject({ ...feuilleArbre, /** Deuxième niveau : branches issues de ce nœud. */ suite: z.array(z.strictObject(feuilleArbre)).optional() })),
 });
 
 /** Structure seule (sert à déduire les types). */
@@ -338,6 +433,7 @@ export const figureBaseSchema = z.discriminatedUnion('type', [
   diagrammeSpecSchema,
   repereSpecSchema,
   tableauSpecSchema,
+  arbreSpecSchema,
 ]);
 
 export type FigureSpec = z.infer<typeof figureBaseSchema>;

@@ -2,12 +2,14 @@
  * `pnpm content:figures [--fiche <id>] [--out <dossier>] [--png] [--fixtures]`
  * Écrit chaque figure du contenu en fichier .svg autonome (thème clair, couleurs et police résolues en dur),
  * nommé `<matiere>__<slug>__<emplacement>.svg` (`__large` / `__etroite` pour les figures à deux variantes).
- * Avec `--png` : convertit en PNG via `qlmanage` (macOS) pour la relecture visuelle ; sinon prévient sans échouer.
+ * Avec `--png` : convertit en PNG pour la relecture visuelle, via Chrome/Chromium headless (taille exacte du viewBox,
+ * police Luciole chargée depuis public/fonts/) ; repli sur `qlmanage` (macOS, recadre à 900×900) ; sinon prévient sans échouer.
  * `--demo [préfixe-d-id]` : exporte les démonstrations de types (src/pages/dev/figures/_demos.ts, accent des maths) au lieu des fiches.
  * Défaut de `--out` : `.figures-export/` à la racine du dépôt.
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { collectFigures } from '../src/lib/figures/collect';
@@ -35,6 +37,7 @@ function standaloneStyle(accent: string): string {
     `.f-acc-txt{fill:${accTxt}}`,
     `.f-fill{fill:${INK};stroke:none}`,
     `.f-fill-acc{fill:${accent}}`,
+    `.f-surf{fill:${SURFACE}}`,
     `.f-pt{fill:${accent};stroke:${SURFACE}}`,
     `.f-grille{stroke:${INK};stroke-opacity:.16;stroke-width:1}`,
     `.f-hach{stroke:none}`,
@@ -127,7 +130,63 @@ if (values.demo) {
 
 console.log(`content:figures : ${written.length} fichier(s) SVG écrit(s) dans ${out}`);
 
+/** Chemin d'un Chrome/Chromium installé (ou undefined). */
+function findChrome(): string | undefined {
+  const candidates = [
+    process.env.CHROME_BIN,
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium',
+  ].filter((c): c is string => !!c);
+  for (const c of candidates) if (existsSync(c)) return c;
+  for (const name of ['chromium', 'chromium-browser', 'google-chrome', 'google-chrome-stable']) {
+    const w = spawnSync('which', [name], { encoding: 'utf8' });
+    if (w.status === 0 && w.stdout.trim()) return w.stdout.trim();
+  }
+  return undefined;
+}
+
+/** PNG exact (taille du viewBox × 2) de chaque SVG autonome via Chrome headless. Renvoie le nombre de PNG écrits. */
+function pngViaChrome(chrome: string, files: string[]): number {
+  const tmp = mkdtempSync(join(tmpdir(), 'figures-png-'));
+  const fonts = resolve(REPO_ROOT, 'public/fonts');
+  const face = (file: string, weight: number, style: string) =>
+    `@font-face{font-family:Luciole;src:url('file://${fonts}/${file}') format('woff2');font-weight:${weight};font-style:${style}}`;
+  const css =
+    face('Luciole-Regular.woff2', 400, 'normal') + face('Luciole-Bold.woff2', 700, 'normal') +
+    face('Luciole-Italic.woff2', 400, 'italic') + face('Luciole-BoldItalic.woff2', 700, 'italic') +
+    'html,body{margin:0;padding:0;background:#fff}svg{display:block}';
+  let n = 0;
+  for (const file of files) {
+    const svg = readFileSync(file, 'utf8').replace(/^<\?xml[^>]*>\s*/, '');
+    const m = /<svg width="([\d.]+)" height="([\d.]+)"/.exec(svg);
+    if (!m) continue;
+    const [w, h] = [Math.ceil(Number(m[1])), Math.ceil(Number(m[2]))];
+    const html = join(tmp, 'page.html');
+    writeFileSync(html, `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${svg}</body></html>`);
+    const png = file.replace(/\.svg$/, '.png');
+    spawnSync(
+      chrome,
+      ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-sandbox', '--force-device-scale-factor=2', '--virtual-time-budget=3000',
+        `--window-size=${w},${h}`, `--screenshot=${png}`, 'file://' + html],
+      { stdio: 'ignore', timeout: 30000 },
+    );
+    if (existsSync(png)) n++;
+  }
+  rmSync(tmp, { recursive: true, force: true });
+  return n;
+}
+
 if (values.png && written.length > 0) {
+  const chrome = findChrome();
+  if (chrome) {
+    const n = pngViaChrome(chrome, written);
+    if (n < written.length) console.warn(`Avertissement : ${n}/${written.length} PNG générés (Chrome).`);
+    else console.log(`${n} PNG générés (Chrome, taille exacte).`);
+  } else {
+    pngViaQlmanage();
+  }
+}
+function pngViaQlmanage(): void {
   const ql = spawnSync('which', ['qlmanage'], { encoding: 'utf8' });
   if (ql.status !== 0) {
     console.warn('Avertissement : qlmanage introuvable (macOS uniquement) ; PNG non générés, les SVG restent disponibles.');

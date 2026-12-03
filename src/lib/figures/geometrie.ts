@@ -62,6 +62,7 @@ export function validateGeometrie(spec: GeometrieSpec): string[] {
     return true;
   };
   for (const n of spec.nomsCaches ?? []) known(n, 'nomsCaches');
+  for (const n of spec.pointsInvisibles ?? []) known(n, 'pointsInvisibles');
   for (const s of spec.segments ?? []) seg(s.de, s.a, `Segment [${s.de}${s.a}]`);
   for (const d of spec.droites ?? []) {
     if (!seg(d.par[0], d.par[1], `Droite (${d.par[0]}${d.par[1]})`)) continue;
@@ -291,7 +292,8 @@ export function renderGeometrie(spec: GeometrieSpec): string {
   const polys: P[][] = [];
   const bodyParts: string[] = [];
   const front: string[] = []; // codages et textes (au-dessus)
-  const vertices = Object.keys(p);
+  const invisibles = new Set(spec.pointsInvisibles ?? []);
+  const vertices = Object.keys(p).filter((n) => !invisibles.has(n));
   const centroid: P = [
     vertices.reduce((t, n) => t + px(n)[0], 0) / vertices.length,
     vertices.reduce((t, n) => t + px(n)[1], 0) / vertices.length,
@@ -552,18 +554,26 @@ export function renderGeometrie(spec: GeometrieSpec): string {
         front.push(`<path class="f-trait" stroke-width="1.8" d="M${r(t1[0])},${r(t1[1])} L${r(tip[0])},${r(tip[1])} L${r(t2[0])},${r(t2[1])}"/>`);
       }
     }
-  // ---- libellés de longueur
+  // ---- libellés de longueur : au milieu du segment si la place est libre, sinon décalés le long du segment
+  // (les deux côtés sont essayés), en évitant noms de points, autres libellés et traits.
   for (const l of spec.longueurs ?? []) {
-    const m = mid(l.de, l.a);
+    const A = px(l.de);
+    const B = px(l.a);
     const d = unitDir(l.de, l.a);
     const left: P = [d[1], -d[0]]; // à gauche en allant de « de » vers « a »
     const w = textWidth(l.texte, 15) + 2;
     const dist = (n: P) => (w / 2) * Math.abs(n[0]) + 8 * Math.abs(n[1]) + 6;
-    const cand = (n: P): P => [m[0] + n[0] * dist(n), m[1] + n[1] * dist(n)];
-    const out: P = norm(sub(m, centroid));
+    const out: P = norm(sub([(A[0] + B[0]) / 2, (A[1] + B[1]) / 2], centroid));
     const pref: P = l.cote === 'gauche' ? left : l.cote === 'droite' ? [-left[0], -left[1]] : left[0] * out[0] + left[1] * out[1] >= 0 ? left : [-left[0], -left[1]];
     const alt: P = [-pref[0], -pref[1]];
-    const cands = l.cote ? [cand(pref)] : [cand(pref), cand(alt)];
+    const len = Math.hypot(B[0] - A[0], B[1] - A[1]);
+    const cands: P[] = [];
+    for (const t of [0.5, 0.36, 0.64, 0.26, 0.74, 0.18, 0.82]) {
+      // pas de décalage en deçà de la place que prend le libellé le long du segment
+      if (t !== 0.5 && Math.abs(t - 0.5) * len < 10) continue;
+      const m: P = [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+      for (const n of l.cote ? [pref] : [pref, alt]) cands.push([m[0] + n[0] * dist(n), m[1] + n[1] * dist(n)]);
+    }
     const c = place(cands, w, 15);
     boxes.push(textBox(c[0], c[1], w, 15));
     front.push(txt(c[0], c[1] + 5, l.texte, { size: 15, anchor: 'middle', weight: 'bold', cls: 'f-halo' }));

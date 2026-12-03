@@ -281,8 +281,9 @@ export function renderRepereGeneral(spec: RepereSpec): string {
         const dd = Math.hypot(x + w / 2 - target[0], y - 6 - target[1]);
         if (!best || dd < best.dd) best = { x, y, dd };
       }
-    const lx = best ? best.x : Math.max(4, target[0] - w - 8);
-    const ly = best ? best.y : target[1] + 16;
+    // dans tous les cas, l'étiquette reste dans le cadre (marges de 4 px)
+    const lx = Math.max(4, Math.min(best ? best.x : target[0] - w - 8, W - 4 - w));
+    const ly = Math.max(18, Math.min(best ? best.y : target[1] + 16, H - 6));
     body += txt(lx, ly, lab, { size: 15, anchor: 'start', weight: 'bold', cls: 'f-acc-txt f-halo' });
     placed.push([lx - 2, ly - 16, lx + w, ly + 6]);
   }

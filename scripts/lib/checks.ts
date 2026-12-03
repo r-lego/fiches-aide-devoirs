@@ -3,7 +3,7 @@
  */
 import { flattenItems } from '../../src/lib/programmes';
 import { collectFigures } from '../../src/lib/figures/collect';
-import { validateFigure } from '../../src/lib/figures/validate';
+import { figureAvertissements, validateFigure } from '../../src/lib/figures/validate';
 import { checkMathsCalculs } from '../controles/maths-calculs';
 import { checkTerminologie, type Terme } from '../controles/francais-terminologie';
 import type { ContentData, Issue } from './load';
@@ -204,7 +204,11 @@ export function checkContent(data: ContentData, opts: CheckOptions = {}): Issue[
 
     // figures : cohérence de chaque spécification (déjà bloquée par le schéma ; filet de sécurité) et nombre total
     const figures = collectFigures(fiche);
-    for (const fig of figures) for (const m of validateFigure(fig.spec)) err(f.file, fig.path, `figure incohérente : ${m}`);
+    for (const fig of figures) {
+      const incoh = validateFigure(fig.spec);
+      for (const m of incoh) err(f.file, fig.path, `figure incohérente : ${m}`);
+      if (incoh.length === 0) for (const m of figureAvertissements(fig.spec)) warn(f.file, fig.path, `figure : ${m}`);
+    }
     if (figures.length > MAX_FIGURES_RECOMMANDE) {
       warn(f.file, 'figures', `${figures.length} figures (recommandé : ${MAX_FIGURES_RECOMMANDE} au plus, 1 à 3 en général)`);
     }

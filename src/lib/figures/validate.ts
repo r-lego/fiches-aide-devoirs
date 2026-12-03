@@ -4,7 +4,7 @@ import { validateTriangle } from './triangle';
 import { validateDroiteGraduee } from './droite-graduee';
 import { validatePave } from './pave';
 import { validateRepere } from './repere';
-import { validateFrise } from './frise';
+import { friseDebordements, validateFrise } from './frise';
 import { validateSchemaPhrase } from './schema-phrase';
 import { validateGeometrie } from './geometrie';
 import { validateSolide } from './solide';
@@ -12,6 +12,7 @@ import { validateFractionParts } from './fraction-parts';
 import { validateDiagramme } from './diagramme';
 import { validateRepereGeneral } from './repere-general';
 import { validateTableau } from './tableau';
+import { validateArbre } from './arbre';
 
 export function validateFigure(spec: FigureSpec): string[] {
   const e: string[] = [];
@@ -41,6 +42,21 @@ export function validateFigure(spec: FigureSpec): string[] {
       return [...e, ...validateRepereGeneral(spec)];
     case 'tableau':
       return [...e, ...validateTableau(spec)];
+    case 'arbre':
+      return [...e, ...validateArbre(spec)];
   }
 }
 
+
+/**
+ * Contrôles de rendu non bloquants (sur une figure valide) : éléments qui sortent du cadre, etc.
+ * Renvoie des avertissements (vide = rien à signaler). Plus coûteux que `validateFigure` (calcule la mise en page).
+ */
+export function figureAvertissements(spec: FigureSpec): string[] {
+  switch (spec.type) {
+    case 'frise':
+      return friseDebordements(spec);
+    default:
+      return [];
+  }
+}

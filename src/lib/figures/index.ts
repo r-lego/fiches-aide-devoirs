@@ -16,6 +16,7 @@ import { renderFractionParts } from './fraction-parts';
 import { renderDiagramme } from './diagramme';
 import { renderRepereGeneral } from './repere-general';
 import { renderTableau } from './tableau';
+import { renderArbre } from './arbre';
 
 export type { FigureSpec } from './types';
 export { validateFigure } from './validate';
@@ -50,5 +51,7 @@ export function renderFigure(spec: FigureSpec): string {
       return renderRepereGeneral(spec);
     case 'tableau':
       return renderTableau(spec);
+    case 'arbre':
+      return renderArbre(spec);
   }
 }

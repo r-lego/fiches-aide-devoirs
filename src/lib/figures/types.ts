@@ -20,7 +20,11 @@ import type {
   repereFonctionSpecSchema,
   schemaAccordSpecSchema,
   schemaConstituantsSpecSchema,
+  schemaGroupeNominalSpecSchema,
+  schemaPropositionsSpecSchema,
+  schemaRepriseSpecSchema,
   triangleSpecSchema,
+  arbreSpecSchema,
 } from '../../schemas/figure';
 
 export type FigureSpec = z.infer<typeof figureBaseSchema>;
@@ -31,7 +35,10 @@ export type RepereFonctionSpec = z.infer<typeof repereFonctionSpecSchema>;
 export type FriseSpec = z.infer<typeof friseSpecSchema>;
 export type SchemaConstituantsSpec = z.infer<typeof schemaConstituantsSpecSchema>;
 export type SchemaAccordSpec = z.infer<typeof schemaAccordSpecSchema>;
-export type SchemaPhraseSpec = SchemaConstituantsSpec | SchemaAccordSpec;
+export type SchemaPropositionsSpec = z.infer<typeof schemaPropositionsSpecSchema>;
+export type SchemaGroupeNominalSpec = z.infer<typeof schemaGroupeNominalSpecSchema>;
+export type SchemaRepriseSpec = z.infer<typeof schemaRepriseSpecSchema>;
+export type SchemaPhraseSpec = SchemaConstituantsSpec | SchemaAccordSpec | SchemaPropositionsSpec | SchemaGroupeNominalSpec | SchemaRepriseSpec;
 
 export type GroupeConstituant = SchemaConstituantsSpec['groupes'][number];
 export type MotAccord = SchemaAccordSpec['mots'][number];
@@ -47,3 +54,4 @@ export type DiagrammeHistogrammeSpec = z.infer<typeof diagrammeHistogrammeSpecSc
 export type DiagrammeSpec = DiagrammeBarresSpec | DiagrammeCirculaireSpec | DiagrammeHistogrammeSpec;
 export type RepereSpec = z.infer<typeof repereSpecSchema>;
 export type TableauSpec = z.infer<typeof tableauSpecSchema>;
+export type ArbreSpec = z.infer<typeof arbreSpecSchema>;

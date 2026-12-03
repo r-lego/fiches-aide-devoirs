@@ -143,6 +143,13 @@ function lignesRepere(rp: FriseSpec['reperes'][number], wrapMax: number): Ligne[
 
 const LH = 17;
 
+/** Ligne(s) de dates (petite police) de la version étroite : coupée après le tiret si elle dépasse la colonne. */
+function lignesDates(t: string, max = 192): Ligne[] {
+  if (textWidth(t, 13) <= max || !t.includes(' \u2013 ')) return [{ t, small: true }];
+  const [a, b] = t.split(' \u2013 ');
+  return [{ t: `${a} \u2013`, small: true }, { t: b!, small: true }];
+}
+
 function ligneSvg(x: number, y: number, l: Ligne, anchor: 'start' | 'end', size: number): string {
   const dx = l.indent ? (anchor === 'start' ? 10 : -10) : 0;
   return txt(x + dx, y, l.t, { size: l.small ? size - 1 : size, anchor, weight: l.b ? 'bold' : 'normal', cls: l.acc ? 'f-acc-txt' : '' });
@@ -169,7 +176,14 @@ interface Drapeau {
   box: [number, number];
 }
 
-export function renderFriseLarge(spec: FriseSpec): string {
+export interface FriseRendu {
+  svg: string;
+  /** Éléments qui sortent du cadre (en pratique : rien après repli des libellés ; filet de sécurité). */
+  debords: string[];
+}
+
+function friseLarge(spec: FriseSpec): FriseRendu {
+  const debords: string[] = [];
   const W = 900;
   const L = 44;
   const R = 852;
@@ -187,6 +201,7 @@ export function renderFriseLarge(spec: FriseSpec): string {
     const w = Math.max(...lignes.map((l) => textWidth(l.t, l.b ? fs + 1 : fs) + (l.indent ? 10 : 0))) + 4;
     const x = X(dateToYear(rp.date));
     const droite = x + 8 + w > W - 4;
+    if (droite && x - 8 - w < 0) debords.push(`Repère « ${rp.titre} » : libellé trop large pour la frise (version large).`);
     return {
       idx,
       x,
@@ -249,14 +264,40 @@ export function renderFriseLarge(spec: FriseSpec): string {
   const regimes = (spec.regimes ?? []).map((g) => ({ de: dateToYear(g.de), a: dateToYear(g.a), libelle: g.libelle }));
   const yR = A + 36;
   const hR = 40;
-  const ext: { x0: number; x1: number; row: number }[] = [];
-  const rows = (x0: number, x1: number) => {
+  const ext: { x0: number; x1: number; row: number; n: number }[] = [];
+  const rows = (x0: number, x1: number, n = 1) => {
     let row = 0;
-    while (ext.some((e) => e.row === row && e.x0 < x1 + 6 && x0 < e.x1 + 6)) row++;
-    ext.push({ x0, x1, row });
+    while (ext.some((e) => row < e.row + e.n && e.row < row + n && e.x0 < x1 + 6 && x0 < e.x1 + 6)) row++;
+    ext.push({ x0, x1, row, n });
     return row;
   };
   const yRow = (row: number) => yR + hR + 24 + row * 22;
+  const maxW = W - 12;
+  /** Libellé hors bande : une ligne si elle tient dans le cadre, sinon replié en plusieurs lignes ; recalé dans le cadre. */
+  const externe = (texte: string, size: number, ancre: 'start' | 'end', x: number) => {
+    let lignes = [texte];
+    if (textWidth(texte, size) + 4 > maxW) {
+      for (let c = 70; c >= 8; c--) {
+        lignes = wrap(texte, c);
+        if (lignes.every((l) => textWidth(l, size) + 4 <= maxW)) break;
+      }
+    }
+    const lw = Math.max(...lignes.map((l) => textWidth(l, size) + 4));
+    const x0 = ancre === 'start' ? x : x - lw;
+    const dx = Math.max(6, Math.min(x0, W - 6 - lw));
+    if (lw > maxW + 0.5) debords.push(`Libellé « ${texte} » trop large pour la frise (version large).`);
+    // inchangé (une ligne, dans le cadre) : ancre d'origine ; sinon alignement à gauche du bloc recalé
+    const simple = lignes.length === 1 && dx === x0;
+    return { lignes, x0: dx, x1: dx + lw, simple, ancre, x };
+  };
+  const dessineExterne = (e: ReturnType<typeof externe>, row: number, opts: { weight: 'bold'; cls?: string }) =>
+    e.lignes
+      .map((l, k) =>
+        e.simple
+          ? txt(e.x, yRow(row + k), l, { size: 14, anchor: e.ancre, ...opts })
+          : txt(e.x0, yRow(row + k), l, { size: 14, anchor: 'start', ...opts }),
+      )
+      .join('');
   let externes = '';
   regimes.forEach((g, i) => {
     const x0 = X(g.de);
@@ -271,11 +312,10 @@ export function renderFriseLarge(spec: FriseSpec): string {
       const tw = textWidth(g.libelle, 14) + 4;
       const fitLeft = x1 - tw >= 18;
       const ax = fitLeft ? x1 : x0;
-      const tx = fitLeft ? x1 : x0;
-      const startX = fitLeft ? x1 - tw : Math.max(8, x1 - tw);
-      const row = rows(startX, startX + tw);
+      const e = fitLeft ? externe(g.libelle, 14, 'end', x1) : externe(g.libelle, 14, 'start', Math.max(8, x1 - tw));
+      const row = rows(e.x0, e.x1, e.lignes.length);
       body += `<line class="f-trait" x1="${r(ax)}" y1="${yR + hR}" x2="${r(ax)}" y2="${yRow(row) - 14}" stroke-width="1.3"/>`;
-      externes += txt(fitLeft ? tx : startX, yRow(row), g.libelle, { size: 14, anchor: fitLeft ? 'end' : 'start', weight: 'bold' });
+      externes += dessineExterne(e, row, { weight: 'bold' });
     }
   });
   // périodes (bandes hachurées)
@@ -293,19 +333,26 @@ export function renderFriseLarge(spec: FriseSpec): string {
     const pa = parseDate(p.a);
     const dates = p.inclusive && pa && pa.m === undefined ? `${formatDate(p.de)}-${formatDate(p.a)}` : `${formatDate(p.de)} – ${formatDate(p.a)}`;
     const t = `${p.libelle} (${dates})`;
-    const tw = textWidth(t, 14) + 4;
-    const row = rows(x1 + 8, x1 + 8 + tw);
-    body += txt(x1 + 8, yRow(row) + 0 - (row === 0 ? 0 : 0), t, { size: 14, anchor: 'start', weight: 'bold', cls: 'f-acc-txt' });
+    // à droite de la bande ; s'il n'y a pas la place, recalé dans le cadre (et replié si nécessaire)
+    const e = externe(t, 14, 'start', x1 + 8);
+    const row = rows(e.x0, e.x1, e.lignes.length);
+    body += dessineExterne(e, row, { weight: 'bold', cls: 'f-acc-txt' });
   });
   body += externes;
-  const usedRows = Math.max(0, ...ext.map((e) => e.row)) + 1;
+  const usedRows = Math.max(0, ...ext.map((e) => e.row + e.n - 1)) + 1;
   const H = yRow(usedRows - 1) + 16;
-  return svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-h', body, maxWidth: 980, agrandissement: 1.1 });
+  const svg = svgWrap({ w: W, h: H, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-h', body, maxWidth: 980, agrandissement: 1.1 });
+  return { svg, debords };
+}
+
+export function renderFriseLarge(spec: FriseSpec): string {
+  return friseLarge(spec).svg;
 }
 
 // -------------------------------------------------------------- version étroite
 
-export function renderFriseEtroite(spec: FriseSpec): string {
+function friseEtroite(spec: FriseSpec): FriseRendu {
+  const debords: string[] = [];
   const DX = spec.debut < 0 ? 22 : 0; // marge gauche pour « av. J.-C. » en deux lignes
   const W = 320 + DX;
   const top = 18;
@@ -360,7 +407,7 @@ export function renderFriseEtroite(spec: FriseSpec): string {
       bandes.push(`<text x="${r(cx)}" y="${r(cy)}" text-anchor="middle" font-size="13" font-weight="700" class="f-txt" transform="rotate(-90 ${r(cx)} ${r(cy)})">${g.libelle.replace(/&/g, '&amp;')}</text>`);
     } else {
       const lignes: Ligne[] = wrap(g.libelle, wrapMax).map((t) => ({ t, b: true }));
-      lignes.push({ t: g.de_ <= lin(spec.debut) ? `jusqu'en ${formatDate(g.a)}` : `${formatDate(g.de)} \u2013 ${formatDate(g.a)}`, small: true });
+      lignes.push(...lignesDates(g.de_ <= lin(spec.debut) ? `jusqu'en ${formatDate(g.a)}` : `${formatDate(g.de)} \u2013 ${formatDate(g.a)}`));
       etiqs.push({ ay: y0 + hb / 2, ax: B0 + BW, lignes, h: lignes.length * LH + 4, pt: false });
     }
   });
@@ -374,7 +421,7 @@ export function renderFriseEtroite(spec: FriseSpec): string {
     const pa = parseDate(p.a);
     const dates = p.inclusive && pa && pa.m === undefined ? `${formatDate(p.de)}-${formatDate(p.a)}` : `${formatDate(p.de)} \u2013 ${formatDate(p.a)}`;
     const lignes: Ligne[] = wrap(p.libelle, wrapMax).map((t) => ({ t, b: true, acc: true }));
-    lignes.push({ t: dates, small: true });
+    lignes.push(...lignesDates(dates));
     etiqs.push({ ay: (Y(pp.de) + Y(pp.a)) / 2, ax: P0 + PW, lignes, h: lignes.length * LH + 4, pt: false });
   });
   spec.reperes.forEach((rp) => {
@@ -399,11 +446,22 @@ export function renderFriseEtroite(spec: FriseSpec): string {
     const d = k < 0 ? `M${e.ax},${r(e.ay)} H${colX - 7}` : `M${e.ax},${r(e.ay)} H${r(lane)} V${r(ly)} H${colX - 7}`;
     body += `<path class="f-trait${e.pt ? ' f-acc' : ''}" d="${d}" stroke-width="1.5"${e.pt ? '' : ' stroke-dasharray="3 3"'}/>`;
     e.lignes.forEach((l, i) => (body += ligneSvg(colX, y + 13 + i * LH, l, 'start', fs)));
+    for (const l of e.lignes) if (colX + textWidth(l.t, l.b ? fs + 1 : l.small ? fs - 1 : fs) > 320 - 2) debords.push(`Libellé « ${l.t} » trop large pour la version étroite.`);
     H2 = Math.max(H2, y + e.h + 10);
   }
   for (const rp of spec.reperes) body += `<circle class="f-pt" cx="${AX}" cy="${r(Y(dateToYear(rp.date)))}" r="5.5" stroke-width="2"/>`;
   if (DX) body = `<g transform="translate(${DX} 0)">${body}</g>`;
-  return svgWrap({ w: W, h: H2, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-v', body, maxWidth: 440 });
+  const svg = svgWrap({ w: W, h: H2, alt: spec.alt, titre: spec.titre ?? `Frise chronologique ${formatYear(spec.debut)}–${formatYear(spec.fin)}`, type: 'frise', cls: 'fig-v', body, maxWidth: 440 });
+  return { svg, debords };
+}
+
+export function renderFriseEtroite(spec: FriseSpec): string {
+  return friseEtroite(spec).svg;
+}
+
+/** Débordements hors cadre des deux versions (calculés au rendu). Vide = OK. Sert de contrôle de rendu (avertissement). */
+export function friseDebordements(spec: FriseSpec): string[] {
+  return [...friseLarge(spec).debords, ...friseEtroite(spec).debords];
 }
 
 export function renderFrise(spec: FriseSpec): string {

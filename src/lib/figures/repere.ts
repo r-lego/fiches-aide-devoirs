@@ -149,8 +149,9 @@ export function renderRepere(spec: RepereFonctionSpec): string {
       const d = Math.hypot(x + ew / 2 - target[0], y - 6 - target[1]);
       if (!best || d < best.d) best = { x, y, d };
     }
-  const lx = best ? best.x : Math.max(4, target[0] - ew - 8);
-  const ly = best ? best.y : target[1] + 16;
+  // dans tous les cas, l'étiquette reste dans le cadre (marges de 4 px)
+  const lx = Math.max(4, Math.min(best ? best.x : target[0] - ew - 8, W - 4 - ew));
+  const ly = Math.max(18, Math.min(best ? best.y : target[1] + 16, H - 6));
   body += txt(lx, ly, eq, { size: 15, anchor: 'start', weight: 'bold', cls: 'f-acc-txt f-halo' });
   return svgWrap({
     w: W,

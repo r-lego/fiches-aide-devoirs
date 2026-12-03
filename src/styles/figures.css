@@ -63,6 +63,9 @@
   fill: var(--f-acc);
   stroke: var(--f-halo);
 }
+.fig-svg .f-surf {
+  fill: var(--f-halo);
+}
 .fig-svg .f-grille {
   stroke: currentColor;
   stroke-opacity: 0.16;

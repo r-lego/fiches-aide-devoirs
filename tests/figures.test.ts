@@ -399,3 +399,187 @@ describe('frise : années avant J.-C.', () => {
     expect(Math.max(...hs)).toBeLessThan(1400);
   });
 });
+
+// ------------------------------------------------------------------------------------------ extensions (lot figures 2)
+
+import { separePonctuation } from '../src/lib/figures/schema-phrase';
+import { valeurProba } from '../src/lib/figures/arbre';
+import { vuesEmpilement } from '../src/lib/figures/solide';
+import { etiquetteDeplacement } from '../src/lib/figures/droite-graduee';
+import { friseDebordements } from '../src/lib/figures/frise';
+import { figureAvertissements } from '../src/lib/figures/validate';
+
+describe('schema-phrase : ponctuation, flèches multiples, nouvelles variantes', () => {
+  it('sépare la ponctuation finale de la terminaison (non soulignée)', () => {
+    expect(separePonctuation('e,')).toEqual({ fin: 'e', ponct: ',' });
+    expect(separePonctuation('ent.')).toEqual({ fin: 'ent', ponct: '.' });
+    expect(separePonctuation('s')).toEqual({ fin: 's', ponct: '' });
+    expect(renderFigure(demoType('phrase-accord-multiple'))).toContain('>ent</tspan>,');
+  });
+  it('accepte plusieurs flèches vers un même mot, une seule étiquette commune', () => {
+    const a = demoType('phrase-accord-multiple') as any;
+    expect(erreurs(a)).toBe('');
+    const svg = renderFigure(a);
+    expect(svg.match(/>masculin pluriel<\/text>/g)!.length).toBe(2); // une étiquette par version (large, étroite)
+    a.fleches[1].etiquette = 'féminin';
+    expect(erreurs(a)).toMatch(/étiquettes différentes/);
+  });
+  it('accepte une flèche vers un mot placé avant', () => {
+    const a = demoType('phrase-accord-arriere') as any;
+    expect(erreurs(a)).toBe('');
+    expect(renderFigure(a)).toContain('masculin pluriel');
+  });
+  it('propositions : recomposition, liens et liaison présente dans le texte', () => {
+    const p = demoType('phrase-propositions') as any;
+    expect(erreurs(p)).toBe('');
+    p.elements[1].liaison = 'quand';
+    expect(erreurs(p)).toMatch(/ne figure pas/);
+    const q = demoType('phrase-propositions') as any;
+    q.elements[3].nature = undefined;
+    expect(erreurs(q)).toMatch(/nature/);
+    expect(erreurs({ ...(demoType('phrase-propositions') as any), phrase: 'Autre phrase.' })).toMatch(/recomposent/);
+  });
+  it('groupe-nominal : un seul noyau, expansions étiquetées, sur la même ligne que le noyau', () => {
+    const g = demoType('phrase-groupe-nominal') as any;
+    expect(erreurs(g)).toBe('');
+    g.mots[1].etiquette = undefined;
+    expect(erreurs(g)).toMatch(/etiquette/);
+    const h = demoType('phrase-groupe-nominal') as any;
+    h.mots[0].role = 'noyau';
+    expect(erreurs(h)).toMatch(/Un seul noyau/);
+  });
+  it('reprise : flèche pronom → antécédent', () => {
+    const r = demoType('phrase-reprise') as any;
+    expect(erreurs(r)).toBe('');
+    expect(renderFigure(r)).toContain('reprend');
+    r.fleches[0].vers = 6;
+    expect(erreurs(r)).toMatch(/identiques/);
+  });
+});
+
+describe('geometrie : points invisibles et libellés de longueur', () => {
+  it('pointsInvisibles : ni marque ni nom, mais la droite est tracée', () => {
+    const g = demoType('geometrie-axe-invisible') as any;
+    expect(erreurs(g)).toBe('');
+    const svg = renderFigure(g);
+    expect(svg).not.toContain('>P<');
+    expect(svg).not.toContain('>Q<');
+    expect(svg).toContain('(d)');
+    g.pointsInvisibles = ['Z'];
+    expect(erreurs(g)).toMatch(/inconnu/);
+  });
+  it('les libellés de longueur évitent le nom du milieu et les autres libellés', () => {
+    expect(renderFigure(demoType('geometrie-diagonales-longueurs'))).toContain('7,2 cm');
+  });
+});
+
+describe('frise : débordements', () => {
+  it('replie un libellé de période trop long et ne signale aucun débordement', () => {
+    const f = {
+      type: 'frise', debut: 1900, fin: 1950, pas: 10,
+      reperes: [{ date: '1914', titre: 'Début' }],
+      periodes: [{ de: '1930', a: '1949', libelle: 'Une période au libellé démesurément long qui ne tiendra jamais sur une seule ligne de la frise' }],
+      alt: 'x',
+    } as FriseSpec;
+    expect(friseDebordements(f)).toEqual([]);
+    expect(figureAvertissements(f as any)).toEqual([]);
+    expect(renderFigure(f as any)).toContain('fig-h');
+  });
+});
+
+describe('repere : étiquette de droite dans le cadre', () => {
+  it('ne sort jamais du cadre et « lignes » sans nom n\'affiche rien', () => {
+    const s = demoType('repere-droites') as any;
+    const svg = renderFigure(s);
+    const w = Number(/viewBox="0 0 ([\d.]+)/.exec(svg)![1]);
+    for (const m of svg.matchAll(/<text x="([\d.-]+)"[^>]*text-anchor="start"[^>]*>\(d2?\)/g)) expect(Number(m[1])).toBeLessThan(w);
+    const g = demoType('repere-grandeurs') as any;
+    delete g.lignes[0].nom;
+    delete g.lectures[0].sur;
+    expect(renderFigure(g)).not.toContain('>trajet<');
+  });
+});
+
+describe('arbre', () => {
+  it('lit les probabilités et vérifie la somme à 1 si toutes sont données', () => {
+    expect(valeurProba('3/10')).toBeCloseTo(0.3, 9);
+    expect(valeurProba('0,25')).toBe(0.25);
+    expect(valeurProba('?')).toBeNull();
+    const a = demoType('arbre-deux-niveaux') as any;
+    expect(erreurs(a)).toBe('');
+    a.branches[0].suite[0].proba = '1/2';
+    expect(erreurs(a)).toMatch(/somme 1/);
+    const b = demoType('arbre-un-niveau') as any;
+    b.branches[0].proba = '?';
+    expect(erreurs(b)).toBe(''); // probabilité à trouver : pas de contrôle de somme
+    b.branches[1].proba = 'x';
+    expect(erreurs(b)).toMatch(/illisible/);
+  });
+});
+
+describe('solide : empilement, patrons, prisme debout, sommets', () => {
+  it('calcule les vues d\'un empilement', () => {
+    const v = vuesEmpilement([[3, 1, 0], [2, 1, 1], [1, 0, 0]]);
+    expect(v.face).toEqual([3, 1, 1]);
+    expect(v.gauche).toEqual([1, 2, 3]);
+    expect(v.dessus[2]).toEqual([true, false, false]);
+    const e = demoType('solide-empilement') as any;
+    expect(erreurs(e)).toBe('');
+    e.empilement = [[1, 2], [1]];
+    expect(erreurs(e)).toMatch(/même nombre de colonnes/);
+  });
+  it('patrons de pyramide et de cône : cohérence hauteur / apothème / génératrice', () => {
+    const p = demoType('solide-patron-pyramide') as any;
+    expect(erreurs(p)).toBe('');
+    p.hauteur = 3;
+    expect(erreurs(p)).toMatch(/apothème/);
+    const c = demoType('solide-patron-cone') as any;
+    expect(erreurs(c)).toBe('');
+    c.hauteur = 5;
+    expect(erreurs(c)).toMatch(/génératrice/);
+  });
+  it('prisme : profondeur (couché) ou hauteur (debout), pas les deux', () => {
+    const p = demoType('solide-prisme-debout') as any;
+    expect(erreurs(p)).toBe('');
+    p.profondeur = 6;
+    expect(erreurs(p)).toMatch(/pas les deux/);
+  });
+  it('sommets nommés du pavé (convention ABCDEFGH)', () => {
+    const svg = renderFigure(demoType('solide-pave-sommets'));
+    for (const n of 'ABCDEFGH') expect(svg).toContain(`>${n}</text>`);
+  });
+});
+
+describe('droite-graduee : déplacements et loupe', () => {
+  it('étiquette par défaut « + 9 » / « − 4 » ; extrémités sur des graduations', () => {
+    expect(etiquetteDeplacement(-4, 5)).toBe('+ 9');
+    expect(etiquetteDeplacement(5, 1)).toBe('− 4');
+    const d = demoType('droite-deplacements') as any;
+    expect(erreurs(d)).toBe('');
+    d.deplacements[0].a = 40;
+    expect(erreurs(d)).toMatch(/hors de l'intervalle/);
+  });
+  it('loupe : bornes sur des graduations, points de la loupe sur ses graduations', () => {
+    const l = demoType('droite-loupe') as any;
+    expect(erreurs(l)).toBe('');
+    l.points[0].valeur = 7.345;
+    expect(erreurs(l)).toMatch(/graduation de la loupe/);
+    const m = demoType('droite-loupe') as any;
+    m.loupe.de = 7.25;
+    expect(erreurs(m)).toMatch(/graduations de l'axe/);
+  });
+});
+
+describe('tableau : double entrée et 12 colonnes', () => {
+  it('accepte le tableau 6×6 des sommes de deux dés et les cases en évidence', () => {
+    const t = demoType('tableau-double-entree') as any;
+    expect(erreurs(t)).toBe('');
+    expect(renderFigure(t)).toContain('fill-opacity="0.32"');
+    t.misesEnEvidence.push({ ligne: 9, colonne: 0 });
+    expect(erreurs(t)).toMatch(/inexistante/);
+    expect(erreurs(demoType('tableau-12-colonnes'))).toBe('');
+    const u = demoType('tableau-12-colonnes') as any;
+    u.lignes.forEach((l: any) => l.valeurs.push(13));
+    expect(erreurs(u)).toMatch(/12 colonnes/);
+  });
+});
