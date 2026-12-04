@@ -31,6 +31,21 @@ comprendre: |
   Marseille, Toulouse, Lille, Bordeaux…), concentrent population, emplois, universités et fonctions de commandement ; elles sont
   reliées entre elles et au reste du monde (aéroports, gares, ports, réseaux numériques). On dit qu'elles sont connectées à
   la mondialisation. Les aires d'influence des villes se superposent : une petite ville dépend d'une plus grande.
+figures:
+  - type: carte
+    fond: france
+    points:
+      - { nom: Paris, lat: 48.86, lon: 2.35 }
+      - { nom: Lyon, lat: 45.76, lon: 4.84 }
+      - { nom: Marseille, lat: 43.3, lon: 5.37 }
+      - { nom: Toulouse, lat: 43.6, lon: 1.44 }
+      - { nom: Lille, lat: 50.63, lon: 3.06 }
+      - { nom: Bordeaux, lat: 44.84, lon: -0.58 }
+    legendeCarte:
+      entrees:
+        - { symbole: rond, texte: "Métropole citée dans la fiche" }
+    legende: "Les métropoles françaises citées dans la fiche."
+    alt: "Carte de la France métropolitaine avec six métropoles marquées par des ronds : Paris au nord, Lille tout au nord, Lyon à l'est, Marseille au sud-est sur la Méditerranée, Toulouse au sud-ouest et Bordeaux à l'ouest, près de l'Atlantique."
 methode:
   etapes:
     - "Lire le titre, l'échelle et la légende de la carte ou du schéma."
@@ -94,4 +109,4 @@ meta:
     verdict: ok
     remarques:
       - "Aucune anomalie ; mention de l'Insee (aires d'attraction depuis 2020) exacte."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

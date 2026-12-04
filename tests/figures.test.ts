@@ -1,10 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import { parse } from 'yaml';
 import { figureSchema, ficheSchema } from '../src/schemas';
+import { figureBaseSchema } from '../src/schemas/figure';
+import { FONDS } from '../src/lib/figures/carte';
+import { project } from '../src/lib/figures/projection';
+import { DEMOS as DEMOS_GALERIE } from '../src/pages/dev/figures/_demos';
 import { collectFigures } from '../src/lib/figures/collect';
 import { renderFigure, validateFigure } from '../src/lib/figures';
-import type { DroiteGradueeSpec, FriseSpec, PaveSpec, RepereFonctionSpec, SchemaAccordSpec, SchemaConstituantsSpec, TriangleSpec } from '../src/lib/figures/types';
+import type { CarteSpec, DroiteGradueeSpec, FriseSpec, PaveSpec, RepereFonctionSpec, SchemaAccordSpec, SchemaConstituantsSpec, TriangleSpec } from '../src/lib/figures/types';
 import { trianglePoints } from '../src/lib/figures/triangle';
 import { paveGeometry } from '../src/lib/figures/pave';
 import { clipLine, equation } from '../src/lib/figures/repere';
@@ -581,5 +585,87 @@ describe('tableau : double entrée et 12 colonnes', () => {
     const u = demoType('tableau-12-colonnes') as any;
     u.lignes.forEach((l: any) => l.valeurs.push(13));
     expect(erreurs(u)).toMatch(/12 colonnes/);
+  });
+});
+
+describe('carte', () => {
+  const base = () =>
+    figureBaseSchema.parse({
+      type: 'carte',
+      fond: 'europe',
+      zones: { FRA: 'aplat-fonce', DEU: 'hachures' },
+      points: [
+        { nom: 'Paris', lat: 48.86, lon: 2.35 },
+        { nom: 'Berlin', lat: 52.52, lon: 13.4 },
+      ],
+      fleches: [{ de: 'Paris', vers: 'Berlin' }],
+      legendeCarte: { entrees: [{ style: 'aplat-fonce', texte: 'France' }, { style: 'hachures', texte: 'Allemagne' }, { fleche: 'plein', texte: 'Flux' }] },
+      alt: "Carte de l'Europe : la France et l'Allemagne, Paris et Berlin reliées par une flèche.",
+    }) as CarteSpec;
+
+  it('les fonds sont compacts et leurs projections placent les villes dans le cadre', () => {
+    for (const id of ['monde', 'europe', 'france'] as const) {
+      expect(statSync(`src/lib/figures/fonds/${id}.json`).size).toBeLessThan(120 * 1024);
+      const f = FONDS[id];
+      const [x, y] = project(f.projection, 48.86, 2.35);
+      expect(x).toBeGreaterThan(0);
+      expect(x).toBeLessThan(f.cadre.w);
+      expect(y).toBeGreaterThan(0);
+      expect(y).toBeLessThan(f.cadre.h);
+    }
+    // Paris à l'ouest de Moscou et au sud de Stockholm
+    const eu = FONDS.europe.projection;
+    expect(project(eu, 48.86, 2.35)[0]).toBeLessThan(project(eu, 55.75, 37.6)[0]);
+    expect(project(eu, 48.86, 2.35)[1]).toBeGreaterThan(project(eu, 59.33, 18.07)[1]);
+    // Equal Earth : le centre du fond est (0°, 0°)
+    expect(project(FONDS.monde.projection, 0, 0)[0]).toBeCloseTo(FONDS.monde.cadre.w / 2, 0);
+  });
+
+  it('valide une carte cohérente et refuse les incohérences', () => {
+    expect(validateFigure(base())).toEqual([]);
+    const inconnue = base();
+    inconnue.zones = { ...inconnue.zones, ZZZ: 'pointilles' };
+    expect(validateFigure(inconnue).join('|')).toMatch(/ZZZ.*n'existe pas/);
+    const sansLegende = base();
+    sansLegende.legendeCarte!.entrees = sansLegende.legendeCarte!.entrees.filter((en) => en.style !== 'hachures');
+    expect(validateFigure(sansLegende).join('|')).toMatch(/« hachures » est utilisé mais absent/);
+    const fleche = base();
+    fleche.fleches = [{ de: 'Paris', vers: 'Rome' }];
+    expect(validateFigure(fleche).join('|')).toMatch(/point « Rome »/);
+    const dehors = base();
+    dehors.points = [{ nom: 'Tokyo', lat: 35.7, lon: 139.7 }];
+    dehors.fleches = undefined;
+    dehors.legendeCarte!.entrees = dehors.legendeCarte!.entrees.slice(0, 2);
+    expect(validateFigure(dehors).join('|')).toMatch(/Tokyo.*hors du cadre/);
+    const trop = base();
+    trop.points = Array.from({ length: 13 }, (_, i) => ({ nom: `P${i}`, lat: 45 + i * 0.5, lon: i })) as CarteSpec['points'];
+    trop.fleches = undefined;
+    trop.legendeCarte!.entrees = trop.legendeCarte!.entrees.slice(0, 2);
+    expect(validateFigure(trop).join('|')).toMatch(/Trop de points étiquetés/);
+  });
+
+  it('rend deux variantes : étiquettes (large) et pastilles numérotées avec liste (étroite)', () => {
+    const html = renderFigure(base());
+    expect(html.startsWith('<div class="fig-duo">')).toBe(true);
+    const [large, etroite] = html.match(/<svg [\s\S]*?<\/svg>/g)!;
+    expect(large).toContain('fig-h');
+    expect(etroite).toContain('fig-v');
+    expect(large).toMatch(/>Paris<\/text>/);
+    expect(etroite).toContain('class="c-badge"');
+    expect(etroite).toContain('>Lieux<');
+    // zones à motifs : motif défini et repris dans la légende
+    expect(large).toMatch(/<pattern id="[^"]+-hachures"/);
+    expect(large).toContain('>Allemagne<');
+    // pas de SVG de plus de 150 Ko
+    expect(large.length).toBeLessThan(150 * 1024);
+  });
+
+  it('les démonstrations de cartes sont valides et sans avertissement de mise en page', () => {
+    const cartes = DEMOS_GALERIE.filter((d) => d.spec.type === 'carte');
+    expect(cartes.length).toBeGreaterThanOrEqual(3);
+    for (const d of cartes) {
+      expect(validateFigure(d.spec), d.id).toEqual([]);
+      expect(figureAvertissements(d.spec), d.id).toEqual([]);
+    }
   });
 });

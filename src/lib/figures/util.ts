@@ -71,7 +71,7 @@ export function arrowHead(x: number, y: number, angle: number, size = 9, cls = '
   return `<polygon class="${cls}" points="${p.map(([px, py]) => `${r(px)},${r(py)}`).join(' ')}"/>`;
 }
 
-function hash(s: string): string {
+export function hash(s: string): string {
   let h = 5381;
   for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
   return h.toString(36);

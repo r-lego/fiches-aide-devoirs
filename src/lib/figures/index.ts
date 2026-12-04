@@ -17,6 +17,7 @@ import { renderDiagramme } from './diagramme';
 import { renderRepereGeneral } from './repere-general';
 import { renderTableau } from './tableau';
 import { renderArbre } from './arbre';
+import { renderCarte } from './carte';
 
 export type { FigureSpec } from './types';
 export { validateFigure } from './validate';
@@ -53,5 +54,7 @@ export function renderFigure(spec: FigureSpec): string {
       return renderTableau(spec);
     case 'arbre':
       return renderArbre(spec);
+    case 'carte':
+      return renderCarte(spec);
   }
 }

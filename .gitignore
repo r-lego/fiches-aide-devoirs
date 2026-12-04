@@ -12,3 +12,4 @@ coverage/
 .claude/worktrees/
 pdfs/
 .figures-export/
+data-raw/

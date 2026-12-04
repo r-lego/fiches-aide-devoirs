@@ -29,6 +29,22 @@ comprendre: |
   ville de l'industrie automobile, elle a perdu une grande partie de sa population (près de 2 millions d'habitants en 1950, moins de 700 000 dans les années 2020) après le déclin de cette industrie,
   et s'est déclarée en faillite en 2013. Une même ville peut aussi être connectée dans ses quartiers d'affaires, mais exclure d'autres quartiers.
   Pour l'adulte : on s'appuie sur deux études de cas choisies par l'enseignant ; les exemples ci-dessus sont des pistes.
+figures:
+  - type: carte
+    fond: monde
+    cadre: { sud: 5, nord: 66, ouest: -135, est: 150 }
+    points:
+      - { nom: New York, lat: 40.71, lon: -74.01, cote: e }
+      - { nom: Londres, lat: 51.51, lon: -0.13, cote: no }
+      - { nom: Tokyo, lat: 35.68, lon: 139.69, cote: o }
+      - { nom: Shanghai, lat: 31.23, lon: 121.47, cote: so }
+      - { nom: Detroit, lat: 42.33, lon: -83.05, symbole: carre, cote: no }
+    legendeCarte:
+      entrees:
+        - { symbole: rond, texte: "Ville très connectée citée en exemple" }
+        - { symbole: carre, texte: "Ville en rétrécissement (exemple du programme)" }
+    legende: "Les villes citées dans la fiche."
+    alt: "Planisphère centré sur l'hémisphère nord. Quatre villes très connectées, marquées par des ronds : New York et Londres de part et d'autre de l'Atlantique, Shanghai et Tokyo en Asie de l'Est. Detroit, ville en rétrécissement, est marquée par un carré, au nord-est des États-Unis, près de New York."
 methode:
   etapes:
     - "Localiser la ville sur un planisphère puis à l'échelle de son pays."
@@ -86,4 +102,4 @@ meta:
     verdict: ok
     remarques:
       - "Population de Detroit datée (moins de 700 000 dans les années 2020). Études de cas au choix signalées."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

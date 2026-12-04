@@ -86,6 +86,70 @@
   text-underline-offset: 4px;
 }
 
+/* Cartes (type `carte`) : terres grises, mer teintée, zones à motifs ; l'accent ne porte jamais seul l'information. */
+.fig-svg .c-mer {
+  fill: color-mix(in srgb, #4f8fc8 16%, var(--surface));
+}
+.fig-svg .c-terre {
+  fill: color-mix(in srgb, var(--ink) 9%, var(--surface));
+}
+.fig-svg .c-front {
+  stroke: color-mix(in srgb, var(--ink) 40%, var(--surface));
+  stroke-width: 0.6px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.fig-svg .c-front-fort {
+  stroke: color-mix(in srgb, var(--ink) 75%, var(--surface));
+  stroke-width: 0.9px;
+}
+.fig-svg .c-fonce {
+  fill: var(--f-acc);
+}
+.fig-svg .c-clair {
+  fill: color-mix(in srgb, var(--f-acc) 32%, var(--surface));
+}
+.fig-svg .c-cadre {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 55%, var(--surface));
+  stroke-width: 1px;
+}
+.fig-svg .c-pt {
+  fill: currentColor;
+  stroke: var(--f-halo);
+  stroke-width: 1.8px;
+  stroke-linejoin: round;
+}
+.fig-svg .c-lien {
+  stroke: currentColor;
+  stroke-width: 1px;
+}
+.fig-svg .c-badge {
+  fill: var(--f-halo);
+  stroke: currentColor;
+  stroke-width: 1.4px;
+}
+.fig-svg .c-lieu {
+  fill: var(--ink-soft);
+}
+.fig-svg .c-fleche {
+  fill: none;
+  stroke: var(--f-acc-txt);
+  stroke-linecap: butt;
+  stroke-linejoin: round;
+}
+.fig-svg .c-fleche-halo {
+  fill: none;
+  stroke: var(--f-halo);
+  stroke-opacity: 0.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fig-svg .c-tete {
+  fill: var(--f-acc-txt);
+  stroke: var(--f-acc-txt);
+}
+
 /* Deux variantes (large / étroite) : bascule en CSS, sans JS. */
 .fig-duo .fig-v {
   display: none;

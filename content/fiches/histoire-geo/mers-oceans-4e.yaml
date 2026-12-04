@@ -31,6 +31,33 @@ comprendre: |
   Chaque État a une **zone économique exclusive** (ZEE) jusqu'à 200 milles marins (environ 370 km) de ses côtes, selon la convention de Montego Bay (1982) : la France a le deuxième
   domaine maritime du monde. Les conflits d'intérêts sont nombreux (pêche, frontières maritimes, pollution, piraterie). Ces milieux sont fragiles : pollutions (plastiques, hydrocarbures), surpêche, réchauffement.
   Pour l'adulte : privilégier la lecture de cartes de routes maritimes et de ports, comme le demande le programme.
+figures:
+  - type: carte
+    fond: monde
+    points:
+      - { nom: Shanghai, lat: 31.23, lon: 121.47, taille: petit, cote: ne }
+      - { nom: Singapour, lat: 1.29, lon: 103.85, taille: petit, cote: se }
+      - { nom: Rotterdam, lat: 51.92, lon: 4.48, taille: petit, cote: ne }
+      - { nom: Malacca, lat: 3.0, lon: 100.8, symbole: losange, cote: so }
+      - { nom: Suez, lat: 30.0, lon: 32.55, symbole: losange, cote: se }
+      - { nom: Gibraltar, lat: 35.97, lon: -5.5, symbole: losange, cote: so }
+      - { nom: Panama, lat: 9.08, lon: -79.68, symbole: losange, cote: so }
+    fleches:
+      - de: Shanghai
+        vers: Rotterdam
+        epaisseur: 3
+        via: [[22, 115], [10, 110], [3.2, 106], [1.4, 104.2], [2.6, 101.6], [5.8, 96], [5.5, 80], [12.5, 45], [20, 38.5], [27.8, 33.7], [29.9, 32.6], [33, 30], [34.5, 20], [37, 8], [36.5, -2], [35.95, -5.5], [36.4, -9.5], [43, -10], [48.5, -6], [50.7, 0.8]]
+    textes:
+      - { texte: Océan Pacifique, lat: 5, lon: -140, court: Pacifique }
+      - { texte: Océan Atlantique, lat: 15, lon: -35, court: Atlantique }
+      - { texte: Océan Indien, lat: -20, lon: 78, court: Indien }
+    legendeCarte:
+      entrees:
+        - { symbole: rond, texte: "Grand port" }
+        - { symbole: losange, texte: "Détroit ou canal" }
+        - { fleche: plein, texte: "Route d'un porte-conteneurs entre la Chine et l'Europe (schéma)" }
+    legende: "Ports, détroits et canaux cités dans la fiche."
+    alt: "Planisphère avec les océans Pacifique, Atlantique et Indien. Trois ports sont marqués par des ronds : Shanghai et Singapour en Asie, Rotterdam en Europe. Quatre passages sont marqués par des losanges : Malacca, Suez, Gibraltar et Panama. Une flèche schématique relie Shanghai à Rotterdam en passant par le détroit de Malacca, le canal de Suez et le détroit de Gibraltar."
 methode:
   etapes:
     - "Lire la légende d'une carte des routes maritimes : épaisseur des flux, principaux ports, détroits."
@@ -90,4 +117,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

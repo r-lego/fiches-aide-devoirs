@@ -17,7 +17,8 @@
     "content:check": "tsx scripts/content-check.ts",
     "content:coverage": "tsx scripts/couverture.ts",
     "content:diff": "tsx scripts/diff-referentiels.ts",
-    "content:figures": "tsx scripts/figures-export.ts"
+    "content:figures": "tsx scripts/figures-export.ts",
+    "content:fonds": "tsx scripts/import-fonds-carte.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

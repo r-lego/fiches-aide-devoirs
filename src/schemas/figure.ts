@@ -419,6 +419,66 @@ export const arbreSpecSchema = z.strictObject({
   branches: z.array(z.strictObject({ ...feuilleArbre, /** Deuxième niveau : branches issues de ce nœud. */ suite: z.array(z.strictObject(feuilleArbre)).optional() })),
 });
 
+const styleZoneCarte = z.enum(['aplat-fonce', 'aplat-clair', 'hachures', 'pointilles', 'croise']);
+const symboleCarte = z.enum(['rond', 'carre', 'triangle', 'losange', 'etoile']);
+const styleFlecheCarte = z.enum(['plein', 'pointille']);
+const lieuCarte = z.union([txt, z.tuple([nombre, nombre])]);
+
+/**
+ * Carte : fond (monde, europe, france), zones colorées par motif, lieux, flux, textes en lat/lon, légende.
+ * Les fonds sont dans src/lib/figures/fonds/ (import : `pnpm content:fonds`). La clé `legende` (commune à tous les types)
+ * est la légende de la figure (<figcaption>) ; la légende de la carte elle-même s'appelle `legendeCarte`.
+ */
+export const carteSpecSchema = z.strictObject({
+  type: z.literal('carte'),
+  ...base,
+  fond: z.enum(['monde', 'europe', 'france']),
+  /** Zoom : rectangle lat/lon contenu dans le fond (défaut : tout le fond). */
+  cadre: z.strictObject({ sud: nombre, nord: nombre, ouest: nombre, est: nombre }).optional(),
+  /** Zones mises en évidence : identifiant (ISO A3 pour un pays, code INSEE pour une région) → style. Les autres zones restent en gris clair. */
+  zones: z.record(z.string(), styleZoneCarte).optional(),
+  /** Lieux (villes, détroits…). `nom` est l'identifiant (référencé par les flèches) et le texte de l'étiquette par défaut. */
+  points: z
+    .array(
+      z.strictObject({
+        nom: txt,
+        lat: nombre,
+        lon: nombre,
+        symbole: symboleCarte.optional(),
+        taille: z.enum(['petit', 'moyen', 'grand']).optional(),
+        /** Texte de l'étiquette si différent du nom. */
+        etiquette: txt.optional(),
+        /** Pas d'étiquette (point servant seulement d'extrémité de flèche). */
+        sansEtiquette: z.boolean().optional(),
+        /** Côté préféré de l'étiquette : e, o, n, s, ne, no, se, so. */
+        cote: z.enum(['e', 'o', 'n', 's', 'ne', 'no', 'se', 'so']).optional(),
+      }),
+    )
+    .optional(),
+  /** Flux : de un point (nom) ou un lieu [lat, lon] vers un autre, par des étapes `via` [lat, lon] ; courbure de −1 à 1 sans étape. */
+  fleches: z
+    .array(
+      z.strictObject({
+        de: lieuCarte,
+        vers: lieuCarte,
+        via: z.array(z.tuple([nombre, nombre])).optional(),
+        epaisseur: nombre.optional(),
+        style: styleFlecheCarte.optional(),
+        courbure: nombre.optional(),
+      }),
+    )
+    .optional(),
+  /** Textes libres (mers, océans) placés en lat/lon ; `court` : version pour la variante étroite ; `angle` en degrés. */
+  textes: z.array(z.strictObject({ texte: txt, lat: nombre, lon: nombre, court: txt.optional(), angle: nombre.optional() })).optional(),
+  /** Légende de la carte : entrées dans l'ordre d'affichage ; chaque style de zone utilisé et chaque style de flèche doivent y figurer. */
+  legendeCarte: z
+    .strictObject({
+      titre: txt.optional(),
+      entrees: z.array(z.strictObject({ style: styleZoneCarte.optional(), symbole: symboleCarte.optional(), fleche: styleFlecheCarte.optional(), texte: txt })),
+    })
+    .optional(),
+});
+
 /** Structure seule (sert à déduire les types). */
 export const figureBaseSchema = z.discriminatedUnion('type', [
   triangleSpecSchema,
@@ -434,6 +494,7 @@ export const figureBaseSchema = z.discriminatedUnion('type', [
   repereSpecSchema,
   tableauSpecSchema,
   arbreSpecSchema,
+  carteSpecSchema,
 ]);
 
 export type FigureSpec = z.infer<typeof figureBaseSchema>;

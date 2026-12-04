@@ -13,6 +13,7 @@ import { validateDiagramme } from './diagramme';
 import { validateRepereGeneral } from './repere-general';
 import { validateTableau } from './tableau';
 import { validateArbre } from './arbre';
+import { carteAvertissements, validateCarte } from './carte';
 
 export function validateFigure(spec: FigureSpec): string[] {
   const e: string[] = [];
@@ -44,6 +45,8 @@ export function validateFigure(spec: FigureSpec): string[] {
       return [...e, ...validateTableau(spec)];
     case 'arbre':
       return [...e, ...validateArbre(spec)];
+    case 'carte':
+      return [...e, ...validateCarte(spec)];
   }
 }
 
@@ -56,6 +59,8 @@ export function figureAvertissements(spec: FigureSpec): string[] {
   switch (spec.type) {
     case 'frise':
       return friseDebordements(spec);
+    case 'carte':
+      return carteAvertissements(spec);
     default:
       return [];
   }

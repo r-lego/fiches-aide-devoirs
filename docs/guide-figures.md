@@ -399,11 +399,46 @@ figure:
 ```
 Validations : 1 à 5 branches par nœud, 10 feuilles au plus, probabilités lisibles et dans [0 ; 1], **somme égale à 1 par nœud quand toutes les probabilités sont fournies** (une « ? » désactive le contrôle de ce nœud), `resultat` sur les feuilles. Mettre `?` pour une probabilité à trouver. Quand : probabilités (3e), expériences à deux épreuves, dénombrement.
 
+### `carte`
+Fond de carte (monde, Europe, France métropolitaine) avec zones à motifs, lieux étiquetés, flux, textes et légende. Fonds dans `src/lib/figures/fonds/` (sources et licences : `SOURCES.md` ; régénération : `pnpm content:fonds`). Deux variantes basculées en CSS : **large** (noms écrits à côté des points) et **étroite** (~340 px : lieux numérotés, noms listés sous la carte).
+
+```yaml
+figure:
+  type: carte
+  fond: europe                   # monde | europe | france
+  cadre: { sud: 35.5, nord: 54.5, ouest: -10, est: 19 }   # facultatif : zoom (rectangle lat/lon dans le fond)
+  zones:                         # identifiant → style ; les autres zones restent en gris clair
+    FRA: aplat-fonce             # aplat-fonce | aplat-clair | hachures | pointilles | croise
+    DEU: hachures
+  points:                        # lieux ; `nom` = identifiant et étiquette
+    - { nom: Strasbourg, lat: 48.58, lon: 7.75, symbole: carre, taille: moyen, cote: se }
+    - { nom: Lille, lat: 50.63, lon: 3.06 }
+  fleches:                       # flux : de/vers = nom de point ou [lat, lon] ; `via` = étapes [lat, lon]
+    - { de: Lille, vers: Strasbourg, epaisseur: 3, style: plein, courbure: 0.2 }
+  textes:                        # mers, océans (lat/lon) ; `court` pour la variante étroite
+    - { texte: Mer du Nord, lat: 56.5, lon: 3, court: Nord }
+  legendeCarte:                  # légende de la carte (ordre = ordre d'affichage) ; `legende` reste la légende de la figure
+    titre: Légende               # facultatif
+    entrees:
+      - { style: aplat-fonce, texte: France }
+      - { style: hachures, texte: Allemagne }
+      - { symbole: carre, texte: "Siège d'institution" }
+  alt: "…"
+```
+- Identifiants de zones : code **ISO A3** pour un pays (`FRA`, `DEU`, `CHN`…), code **INSEE** pour une région du fond `france` (`84` = Auvergne-Rhône-Alpes, `93` = Provence-Alpes-Côte d'Azur…). Liste complète : `pnpm content:figures --zones monde|europe|france`.
+- `symbole` : `rond` (défaut), `carre`, `triangle`, `losange`, `etoile` ; `taille` : `petit`, `moyen` (défaut), `grand` ; `cote` : côté préféré de l'étiquette (`e`, `o`, `n`, `s`, `ne`, `no`, `se`, `so`). Les étiquettes sont placées automatiquement sans chevauchement (trait de rappel si elles s'éloignent) ; `sansEtiquette: true` pour un point qui ne sert que d'extrémité de flèche.
+- L'information n'est jamais portée par la couleur seule : zones à motifs reprises dans la légende, lieux nommés (large) ou numérotés (étroite).
+- **Validations** : identifiants de zones existants dans le fond ; **chaque style de zone utilisé et chaque style de flèche figurent dans `legendeCarte`** (et aucune entrée inutile) ; dès qu'il y a plusieurs symboles, tous sont dans la légende ; points, étapes de flèches et textes **dans le cadre** ; flèches qui référencent des points existants ; au plus **12 points étiquetés** (25 points, 8 flèches, 8 textes). Avertissement (non bloquant) si une étiquette ne trouve pas d'emplacement libre ou si un texte déborde.
+- **Charte** : chaque lieu, chiffre ou fait de la carte figure dans le texte de la fiche ; coordonnées exactes ; pas de frontière ni d'appartenance contestable non écrite dans la fiche ; pas de frontières historiques (fonds actuels seulement) ; outre-mer non représenté (v1).
+- Une route maritime ou un flux est un **schéma** : le dire dans la légende (« schématique »).
+- Quand : géographie (situer, repérer les lieux cités, flux, routes maritimes, croquis). Pas pour : cartes historiques (Empire romain…), cartes à très grande échelle.
+
 ## 4. Vérifier
 
 ```bash
 pnpm content:check --fiche <id>                      # cohérence (erreur) ; avertissement au-delà de 4 figures
 pnpm content:figures --fiche <id> --png --out <dossier-hors-depot>   # SVG autonomes + PNG (Chrome/Chromium headless si installé, à la taille exacte de la figure, police Luciole ; repli qlmanage sur macOS, qui recadre à 900×900)
 pnpm content:figures --demo [préfixe] --png --out <dossier-hors-depot>   # démonstrations de types (_demos.ts)
+pnpm content:figures --zones <monde|europe|france>   # identifiants et noms des zones d'un fond de carte
 ```
 Regarder chaque PNG : libellés qui se chevauchent ou sortent du cadre, texte illisible, figure fausse ou trompeuse. Les fichiers sont nommés `<matiere>__<slug>__<emplacement>.png` (`__large` / `__etroite` pour les frises et schémas de phrase). Avec Chrome (`CHROME_BIN` pour indiquer un autre exécutable), les PNG utilisent la police Luciole du site à taille exacte : frises larges et variantes étroites ne sont plus coupées. Avec le repli `qlmanage`, la police est de remplacement (un léger écart est normal, un chevauchement ne l'est pas).

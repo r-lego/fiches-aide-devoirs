@@ -32,6 +32,32 @@ comprendre: |
   à l'Espagne. Elle bénéficie des échanges, des financements et d'un grand marché. Une **région transfrontalière** est un
   espace de part et d'autre d'une frontière où des habitants travaillent, étudient et se déplacent : par exemple le Rhin
   supérieur (France, Allemagne, Suisse) ou la région de Lille et de la Belgique.
+figures:
+  - type: carte
+    fond: europe
+    cadre: { sud: 35.5, nord: 54.5, ouest: -10, est: 19 }
+    zones:
+      FRA: aplat-fonce
+      DEU: hachures
+      NLD: hachures
+      ITA: hachures
+      ESP: hachures
+      BEL: pointilles
+      CHE: pointilles
+    points:
+      - { nom: Bruxelles, lat: 50.85, lon: 4.35, symbole: carre }
+      - { nom: Luxembourg, lat: 49.61, lon: 6.13, symbole: carre }
+      - { nom: Strasbourg, lat: 48.58, lon: 7.75, symbole: carre }
+      - { nom: Lille, lat: 50.63, lon: 3.06, symbole: triangle }
+    legendeCarte:
+      entrees:
+        - { style: aplat-fonce, texte: France }
+        - { style: hachures, texte: "Allemagne, Pays-Bas, Italie, Espagne (pays cités avec la France)" }
+        - { style: pointilles, texte: "Belgique et Suisse (pays des régions transfrontalières citées)" }
+        - { symbole: carre, texte: "Ville où siègent des institutions de l'UE" }
+        - { symbole: triangle, texte: "Région de Lille et de la Belgique" }
+    legende: "La France et les pays cités dans la fiche, avec les villes des institutions européennes."
+    alt: "Carte de l'ouest de l'Europe. La France est en aplat foncé ; l'Allemagne, les Pays-Bas, l'Italie et l'Espagne, cités avec elle, sont hachurés ; la Belgique et la Suisse, pays des régions transfrontalières citées, sont en pointillés. Trois carrés marquent Bruxelles, Luxembourg et Strasbourg, où siègent des institutions de l'UE ; un triangle marque Lille, près de la frontière belge."
 methode:
   etapes:
     - "Lire la carte de l'UE : États, capitales, frontières, grands axes."
@@ -95,4 +121,4 @@ meta:
     verdict: ok
     remarques:
       - "27 États, environ 450 millions d'habitants, sièges et PAC 1962 vérifiés ; chiffres à actualiser si l'UE change."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

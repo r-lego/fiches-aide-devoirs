@@ -25,6 +25,7 @@ import type {
   schemaRepriseSpecSchema,
   triangleSpecSchema,
   arbreSpecSchema,
+  carteSpecSchema,
 } from '../../schemas/figure';
 
 export type FigureSpec = z.infer<typeof figureBaseSchema>;
@@ -55,3 +56,4 @@ export type DiagrammeSpec = DiagrammeBarresSpec | DiagrammeCirculaireSpec | Diag
 export type RepereSpec = z.infer<typeof repereSpecSchema>;
 export type TableauSpec = z.infer<typeof tableauSpecSchema>;
 export type ArbreSpec = z.infer<typeof arbreSpecSchema>;
+export type CarteSpec = z.infer<typeof carteSpecSchema>;

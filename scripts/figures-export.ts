@@ -4,6 +4,7 @@
  * nommé `<matiere>__<slug>__<emplacement>.svg` (`__large` / `__etroite` pour les figures à deux variantes).
  * Avec `--png` : convertit en PNG pour la relecture visuelle, via Chrome/Chromium headless (taille exacte du viewBox,
  * police Luciole chargée depuis public/fonts/) ; repli sur `qlmanage` (macOS, recadre à 900×900) ; sinon prévient sans échouer.
+ * `--zones <monde|europe|france>` : liste les identifiants et noms des zones d'un fond de carte.
  * `--demo [préfixe-d-id]` : exporte les démonstrations de types (src/pages/dev/figures/_demos.ts, accent des maths) au lieu des fiches.
  * Défaut de `--out` : `.figures-export/` à la racine du dépôt.
  */
@@ -14,6 +15,7 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { collectFigures } from '../src/lib/figures/collect';
 import { renderFigure } from '../src/lib/figures';
+import { listeZones } from '../src/lib/figures/carte';
 import { DEMOS } from '../src/pages/dev/figures/_demos';
 import { REPO_ROOT, loadContent, wantsFixtures } from './lib/load';
 
@@ -25,6 +27,13 @@ const FONT = "Luciole, 'Atkinson Hyperlegible', Arial, Helvetica, sans-serif";
 function darken(hex: string, part: number): string {
   const n = parseInt(hex.slice(1), 16);
   const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => Math.round(v * part));
+  return '#' + ch.map((v) => v.toString(16).padStart(2, '0')).join('');
+}
+
+/** Mélange `hex` avec du blanc (part de la couleur : `part`). */
+function lighten(hex: string, part: number): string {
+  const n = parseInt(hex.slice(1), 16);
+  const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => Math.round(v * part + 255 * (1 - part)));
   return '#' + ch.map((v) => v.toString(16).padStart(2, '0')).join('');
 }
 
@@ -43,6 +52,14 @@ function standaloneStyle(accent: string): string {
     `.f-hach{stroke:none}`,
     `.f-halo{paint-order:stroke;stroke:${SURFACE};stroke-width:4px;stroke-linejoin:round}`,
     `.f-fin{text-decoration:underline;text-decoration-thickness:2.5px;text-underline-offset:4px}`,
+    // cartes
+    `.c-mer{fill:#e3edf7}.c-terre{fill:#e6e7ea}`,
+    `.c-front{stroke:#9ea2aa;stroke-width:.6px;stroke-linejoin:round;vector-effect:non-scaling-stroke}.c-front-fort{stroke:#4b505a;stroke-width:.9px}`,
+    `.c-fonce{fill:${accent}}.c-clair{fill:${lighten(accent, 0.32)}}`,
+    `.c-cadre{fill:none;stroke:#7e838c;stroke-width:1px}`,
+    `.c-pt{fill:${INK};stroke:${SURFACE};stroke-width:1.8px;stroke-linejoin:round}.c-lien{stroke:${INK};stroke-width:1px}`,
+    `.c-badge{fill:${SURFACE};stroke:${INK};stroke-width:1.4px}.c-lieu{fill:#566074}`,
+    `.c-fleche{fill:none;stroke:${accTxt};stroke-linejoin:round}.c-fleche-halo{fill:none;stroke:${SURFACE};stroke-opacity:.85;stroke-linecap:round;stroke-linejoin:round}.c-tete{fill:${accTxt};stroke:${accTxt}}`,
   ].join('');
 }
 
@@ -77,9 +94,19 @@ const { values, positionals } = parseArgs({
     png: { type: 'boolean', default: false },
     fixtures: { type: 'boolean', default: false },
     demo: { type: 'boolean', default: false },
+    zones: { type: 'string' },
   },
   allowPositionals: true,
 });
+
+if (values.zones) {
+  if (!['monde', 'europe', 'france'].includes(values.zones)) {
+    console.error('Fond inconnu : monde, europe ou france.');
+    process.exit(2);
+  }
+  console.log(listeZones(values.zones as 'monde' | 'europe' | 'france').join('\n'));
+  process.exit(0);
+}
 
 const out = values.out ? resolve(values.out) : join(REPO_ROOT, '.figures-export');
 const data = loadContent({ fixtures: wantsFixtures(values.fixtures) });
