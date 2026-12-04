@@ -29,6 +29,32 @@ comprendre: |
   riche en minerais (or, platine), et la Communauté de développement de l'Afrique australe (SADC, 1992) réunit les États voisins.
   Dans chaque cas, on observe des dynamiques d'**urbanisation**, des **potentiels** (jeunesse, ressources, marchés) et des **fragilités** (pauvreté, inégalités, dépendance aux matières premières, conflits, services de base insuffisants).
   Pour l’adulte : suivre l’ensemble choisi par l’enseignant.
+figures:
+  - type: carte
+    fond: monde
+    cadre: { sud: -36, nord: 15.5, ouest: -10, est: 52 }
+    zones:
+      NGA: hachures
+      CIV: hachures
+      KEN: pointilles
+      ETH: pointilles
+      TZA: pointilles
+      ZAF: croise
+    points:
+      - { nom: Lagos, lat: 6.52, lon: 3.38, symbole: rond, cote: so }
+      - { nom: Addis-Abeba, lat: 9.03, lon: 38.74, symbole: etoile, cote: n }
+      - { nom: Nairobi, lat: -1.29, lon: 36.82, symbole: rond, cote: no }
+      - { nom: Mombasa, lat: -4.04, lon: 39.67, symbole: rond, cote: e }
+      - { nom: Johannesburg, lat: -26.2, lon: 28.05, symbole: rond, cote: no }
+    legendeCarte:
+      entrees:
+        - { style: hachures, texte: "Afrique de l'Ouest : Nigeria, Côte d'Ivoire" }
+        - { style: pointilles, texte: "Afrique orientale : Kenya, Éthiopie, Tanzanie" }
+        - { style: croise, texte: "Afrique australe : Afrique du Sud" }
+        - { symbole: rond, texte: "Ville ou port cité" }
+        - { symbole: etoile, texte: "Siège de l'Union africaine (Addis-Abeba)" }
+    legende: "Les pays et villes cités dans la fiche, par grand ensemble."
+    alt: "Carte de l'Afrique au sud du Sahara. Le Nigeria et la Côte d'Ivoire, en Afrique de l'Ouest, sont hachurés ; le Kenya, l'Éthiopie et la Tanzanie, en Afrique orientale, sont en pointillés ; l'Afrique du Sud, en Afrique australe, est en motif croisé. Des ronds marquent Lagos (Nigeria), Nairobi, Mombasa (port du Kenya) et Johannesburg ; une étoile marque Addis-Abeba, siège de l'Union africaine."
 methode:
   etapes:
     - "Localiser l'ensemble étudié sur une carte de l'Afrique (pays, villes, ports, fleuves)."
@@ -86,4 +112,4 @@ meta:
     verdict: ok
     remarques:
       - "Population datée (environ 1,4 milliard vers 2022). Ensemble au choix de l'enseignant bien signalé."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

@@ -31,6 +31,26 @@ comprendre: |
   européenne. Le tourisme est une activité majeure, la France étant l'une des premières destinations touristiques mondiales (la première par le nombre de visiteurs étrangers avant 2020).
   Ces évolutions sont liées à l'urbanisation (les activités se concentrent près des villes et des axes) et à la
   mondialisation (concurrence, exportations, entreprises qui s'installent ou qui délocalisent).
+figures:
+  - type: carte
+    fond: france
+    points:
+      - { nom: Toulouse, lat: 43.6, lon: 1.44, symbole: carre }
+      - { nom: Dunkerque, lat: 51.03, lon: 2.38, symbole: carre }
+      - { nom: Fos-sur-Mer, lat: 43.44, lon: 4.94, symbole: carre }
+      - { nom: Bordeaux, lat: 44.84, lon: -0.58, symbole: triangle }
+      - { nom: Paris, lat: 48.86, lon: 2.35, symbole: losange }
+    textes:
+      - { texte: Bretagne, lat: 48.2, lon: -3.0 }
+      - { texte: Beauce, lat: 48.2, lon: 1.4 }
+      - { texte: Champagne, lat: 48.6, lon: 5.4 }
+    legendeCarte:
+      entrees:
+        - { symbole: carre, texte: "Espace industriel (aéronautique à Toulouse, littoraux de Dunkerque et Fos-sur-Mer)" }
+        - { symbole: triangle, texte: "Vignobles de Bordeaux" }
+        - { symbole: losange, texte: "Grande ville touristique (Paris, avec le quartier d'affaires de La Défense)" }
+    legende: "Exemples d'espaces productifs cités dans la fiche. Les noms de régions agricoles (Bretagne, Beauce, Champagne) sont posés sur la carte sans limites."
+    alt: "Carte de la France métropolitaine. Trois carrés marquent des espaces industriels : Toulouse au sud-ouest, Dunkerque tout au nord sur la mer du Nord, Fos-sur-Mer au sud-est sur la Méditerranée. Un triangle marque Bordeaux, ses vignobles, à l'ouest. Un losange marque Paris, grande ville touristique avec le quartier d'affaires de La Défense. Les mots Bretagne, Beauce et Champagne, régions agricoles citées, sont écrits à leur emplacement approximatif."
 methode:
   etapes:
     - "Identifier le type d'espace productif sur la carte ou la photographie : industriel, agricole, touristique, d'affaires."
@@ -94,4 +114,4 @@ meta:
     verdict: ok
     remarques:
       - "« Première puissance agricole de l'UE » nuancé en « l'une des premières » ; « première destination touristique mondiale » nuancé (première en visiteurs étrangers avant 2020)."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

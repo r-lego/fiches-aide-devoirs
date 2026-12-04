@@ -29,6 +29,24 @@ comprendre: |
   quartiers pauvres, et des différences entre les femmes et les hommes (ODD 5). La pauvreté se manifeste par un manque d'argent,
   de nourriture, d'eau, de soins, d'école ou de logement. Les objectifs de développement durable de l'ONU (2015) visent à réduire la pauvreté
   et les inégalités d'ici 2030. L'outil clé pour étudier ce thème est la carte : le choix des couleurs et des seuils compte.
+figures:
+  - type: carte
+    fond: monde
+    zones:
+      CHN: hachures
+      IND: hachures
+      BRA: hachures
+    textes:
+      - { texte: Amérique du Nord (très riche), lat: 48, lon: -105, court: Am. du Nord }
+      - { texte: Europe (très riche), lat: 57, lon: 15, court: Europe }
+      - { texte: Afrique (beaucoup de PMA), lat: 3, lon: 18, court: Afrique }
+      - { texte: Japon (très riche), lat: 30, lon: 160, court: Japon }
+      - { texte: Australie (très riche), lat: -25, lon: 134, court: Australie }
+    legendeCarte:
+      entrees:
+        - { style: hachures, texte: "Pays émergents : Chine, Inde, Brésil" }
+    legende: "Pays et régions cités dans la fiche, selon leur richesse."
+    alt: "Planisphère. La Chine, l'Inde et le Brésil sont hachurés : pays émergents. Des textes indiquent que l'Amérique du Nord, l'Europe, le Japon et l'Australie sont très riches, et qu'en Afrique se trouvent beaucoup de pays les moins avancés."
 methode:
   etapes:
     - "Lire le titre, la légende et l'échelle de la carte : qu'est-ce qui est mesuré (PIB, IDH…), quelle année, quels seuils."
@@ -88,4 +106,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

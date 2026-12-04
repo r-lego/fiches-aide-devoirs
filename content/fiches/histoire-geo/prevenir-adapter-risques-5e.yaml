@@ -30,6 +30,20 @@ comprendre: |
   On peut **prévenir** (réduire l'aléa : règles de sécurité, contrôles) et **s'adapter** (réduire la vulnérabilité : plans d'évacuation,
   information, entraînement). Le **principe de précaution** dit qu'en cas de doute sérieux sur un danger grave, on prend des mesures sans
   attendre la preuve complète.
+figures:
+  - type: carte
+    fond: monde
+    points:
+      - { nom: Toulouse, lat: 43.60, lon: 1.44, symbole: carre, cote: so }
+      - { nom: Rouen, lat: 49.44, lon: 1.10, symbole: carre, cote: no }
+      - { nom: Tchernobyl, lat: 51.39, lon: 30.10, symbole: triangle, cote: ne }
+      - { nom: Fukushima, lat: 37.42, lon: 141.03, symbole: triangle, cote: so }
+    legendeCarte:
+      entrees:
+        - { symbole: carre, texte: "Accident d'usine : AZF à Toulouse (2001), Lubrizol à Rouen (2019)" }
+        - { symbole: triangle, texte: "Autres exemples cités : Tchernobyl (1986), Fukushima (2011)" }
+    legende: "Lieux des accidents cités dans la fiche."
+    alt: "Planisphère avec quatre lieux. En France, deux carrés : Toulouse, où l'usine AZF a explosé en 2001, et Rouen, où l'usine Lubrizol a brûlé en 2019. Deux triangles : Tchernobyl en Europe de l'Est (1986) et Fukushima au Japon (2011), cités comme autres exemples."
 methode:
   etapes:
     - "Localiser le lieu étudié et décrire le risque (quel danger ? pour qui ?)."
@@ -89,4 +103,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

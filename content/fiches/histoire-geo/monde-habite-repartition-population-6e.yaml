@@ -33,6 +33,17 @@ comprendre: |
   La façon d'occuper l'espace varie : grandes métropoles très denses, campagnes, habitat dispersé ou regroupé, espaces
   presque inhabités. Chaque cas pose des **contraintes** aux habitants : manque de logements ou d'espace en ville dense,
   éloignement des services dans les espaces très peu peuplés. Le programme demande seulement quelques exemples concrets.
+figures:
+  - type: carte
+    fond: monde
+    textes:
+      - { texte: "Foyer : Asie de l'Est", lat: 36, lon: 120, court: "Foyer : Asie Est" }
+      - { texte: "Foyer : Asie du Sud", lat: 15, lon: 78, court: "Foyer : Asie Sud" }
+      - { texte: "Foyer : Europe", lat: 52, lon: 12, court: "Foyer : Europe" }
+      - { texte: "Foyer : côte est de l'Amérique du Nord", lat: 40, lon: -75, court: "Foyer : côte est" }
+      - { texte: "Presque vide : Sahara", lat: 24, lon: 10, court: "Vide : Sahara" }
+    legende: "Grands foyers de population et un grand espace presque vide, cités dans la fiche."
+    alt: "Planisphère avec cinq textes. Quatre grands foyers de population : Asie de l'Est, Asie du Sud, Europe et côte est de l'Amérique du Nord. Un grand espace presque vide : le Sahara, en Afrique du Nord."
 methode:
   etapes:
     - "Lire le titre, la légende et l'échelle d'une carte de la population mondiale."
@@ -87,4 +98,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

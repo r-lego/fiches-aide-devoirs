@@ -30,6 +30,25 @@ comprendre: |
   économie dépendante du tourisme, de l'agriculture et des aides publiques. Ils ont aussi des atouts : biodiversité,
   paysages, ressources de la mer, et le centre spatial de Kourou en Guyane, d'où partent des fusées européennes. Ces territoires donnent
   à la France un vaste espace maritime, l'un des plus étendus du monde (plus de 10 millions de km²).
+figures:
+  - type: carte
+    fond: monde
+    points:
+      - { nom: Saint-Pierre-et-Miquelon, lat: 46.83, lon: -56.33, symbole: carre, cote: no }
+      - { nom: Guadeloupe, lat: 16.25, lon: -61.55, symbole: rond, cote: no }
+      - { nom: Martinique, lat: 14.64, lon: -61.02, symbole: rond, cote: ne }
+      - { nom: Guyane, lat: 4.0, lon: -53.0, symbole: rond, cote: se }
+      - { nom: La Réunion, lat: -21.12, lon: 55.54, symbole: rond, cote: se }
+      - { nom: Mayotte, lat: -12.82, lon: 45.15, symbole: rond, cote: ne }
+      - { nom: Polynésie française, lat: -17.68, lon: -149.45, symbole: carre, cote: s }
+      - { nom: Nouvelle-Calédonie, lat: -21.25, lon: 165.5, symbole: carre, cote: s }
+      - { nom: Wallis-et-Futuna, lat: -13.77, lon: -177.15, symbole: carre, cote: ne }
+    legendeCarte:
+      entrees:
+        - { symbole: rond, texte: "Département et région d'outre-mer (DROM)" }
+        - { symbole: carre, texte: "Autre territoire ultra-marin cité" }
+    legende: "Les territoires ultra-marins cités dans la fiche (positions approximatives ; Saint-Martin et Saint-Barthélemy, trop proches de la Guadeloupe, ne sont pas marqués)."
+    alt: "Planisphère avec neuf points pour les territoires ultra-marins français cités. Cinq ronds marquent les départements et régions d'outre-mer : Guadeloupe et Martinique dans les Caraïbes, Guyane en Amérique du Sud, La Réunion et Mayotte dans l'océan Indien. Quatre carrés marquent d'autres territoires : Saint-Pierre-et-Miquelon dans l'Atlantique Nord, Polynésie française, Nouvelle-Calédonie et Wallis-et-Futuna dans le Pacifique. Saint-Martin et Saint-Barthélemy, très proches de la Guadeloupe, ne sont pas marqués."
 methode:
   etapes:
     - "Situer le territoire étudié sur un planisphère (océan, hémisphère, distance à la métropole)."
@@ -93,4 +112,4 @@ meta:
     verdict: ok
     remarques:
       - "Liste des territoires, DROM, Mayotte 2011 et ordre de grandeur de l'espace maritime (plus de 10 millions de km²) vérifiés."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

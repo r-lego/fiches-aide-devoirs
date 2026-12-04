@@ -29,6 +29,17 @@ comprendre: |
   renouvelables, les services d'accueil. Ils font face à des difficultés : éloignement des services, des commerces, des
   médecins, distances, accès aux transports et au numérique. Ces espaces sont liés aux villes voisines : les habitants s'y
   rendent pour travailler, consommer, se soigner, et les citadins y vont pour les loisirs.
+figures:
+  - type: carte
+    fond: france
+    textes:
+      - { texte: Alpes, lat: 45.3, lon: 6.6 }
+      - { texte: Pyrénées, lat: 42.8, lon: 0.2 }
+      - { texte: Massif central, lat: 45.1, lon: 2.8, court: Massif c. }
+    legendeCarte:
+      entrees: []
+    legende: "Les trois massifs de montagne cités dans la fiche, à titre d'exemples d'espaces de faible densité."
+    alt: "Carte de la France métropolitaine avec trois noms de massifs de montagne : les Alpes à l'est, les Pyrénées au sud-ouest le long de la frontière espagnole, et le Massif central au centre du pays."
 methode:
   etapes:
     - "Identifier le type d'espace (rural, montagne, touristique) sur la carte ou la photographie."
@@ -92,4 +103,4 @@ meta:
     verdict: ok
     remarques:
       - "Aucune anomalie factuelle ; exemples au choix signalés."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

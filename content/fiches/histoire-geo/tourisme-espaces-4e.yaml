@@ -28,6 +28,24 @@ comprendre: |
   **territoriaux** (aménagements, hôtels, routes, transformation du paysage), **environnementaux** (pollution, consommation d'eau, dégradation des milieux, mais aussi protection de sites
   grâce aux revenus touristiques). Certains lieux subissent un excès de visiteurs (surtourisme, par exemple à Venise).
   Pour l'adulte : le cours demande une étude de cas locale ou régionale choisie par l'enseignant ; les exemples ci-dessus ne sont que des pistes.
+figures:
+  - type: carte
+    fond: europe
+    cadre: { sud: 35.5, nord: 54.5, ouest: -10, est: 19 }
+    zones:
+      FRA: aplat-clair
+    points:
+      - { nom: Disneyland Paris, lat: 48.87, lon: 2.78, symbole: carre, cote: no }
+      - { nom: Venise, lat: 45.44, lon: 12.33, symbole: triangle }
+    textes:
+      - { texte: Mer Méditerranée, lat: 38.5, lon: 8, court: Méditerranée }
+    legendeCarte:
+      entrees:
+        - { style: aplat-clair, texte: "France, l'une des premières destinations touristiques mondiales" }
+        - { symbole: carre, texte: "Parc de loisirs (Disneyland Paris, ouvert en 1992)" }
+        - { symbole: triangle, texte: "Ville où l'on parle de surtourisme (Venise)" }
+    legende: "Des lieux touristiques cités dans la fiche : la France, un parc de loisirs, une ville touchée par le surtourisme, un littoral."
+    alt: "Carte de l'Europe de l'Ouest et du Sud. La France est colorée en aplat clair, comme l'une des premières destinations touristiques du monde. Un carré marque Disneyland Paris, près de Paris ; un triangle marque Venise, en Italie du Nord, exemple de surtourisme. Le nom de la mer Méditerranée est écrit au sud, le long des littoraux touristiques."
 methode:
   etapes:
     - "Identifier le type d'espace touristique (littoral, montagne, ville, parc) et sa localisation."
@@ -85,4 +103,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, noms, lois et chiffres vérifiés : rien à corriger."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

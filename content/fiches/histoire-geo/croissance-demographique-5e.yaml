@@ -29,6 +29,21 @@ comprendre: |
   En Chine, la politique de l'enfant unique (de 1979 à 2015) a ralenti la croissance et accéléré le vieillissement. Dans un pays d'Afrique,
   la population jeune est très nombreuse et il faut créer des écoles, des hôpitaux et des emplois. En Europe et aux États-Unis, la question est
   différente : la population vieillit. Il s'agit de comprendre, pas de s'alarmer : les sociétés trouvent aussi des solutions.
+figures:
+  - type: carte
+    fond: monde
+    zones:
+      CHN: hachures
+      IND: hachures
+    textes:
+      - { texte: Afrique (forte croissance), lat: 5, lon: 20, court: "Afrique : croissance" }
+      - { texte: Europe (vieillissement), lat: 52, lon: 15, court: "Europe : vieillissement" }
+      - { texte: États-Unis (vieillissement), lat: 40, lon: -100, court: "É.-U. : vieillissement" }
+    legendeCarte:
+      entrees:
+        - { style: hachures, texte: "Chine et Inde : plus d'un milliard d'habitants chacune" }
+    legende: "Pays et régions cités dans la fiche : forte croissance, grands pays peuplés, vieillissement."
+    alt: "Planisphère. La Chine et l'Inde sont hachurées : chacune compte plus d'un milliard d'habitants. Trois textes sont posés sur la carte : sur l'Afrique, forte croissance de la population ; sur l'Europe et sur les États-Unis, vieillissement de la population."
 methode:
   etapes:
     - "Lire un graphique d'évolution de la population mondiale : repérer l'échelle, les dates, la courbe (accélération puis ralentissement)."
@@ -85,4 +100,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, chiffres et définitions vérifiés ; aucune correction nécessaire."
-  majLe: 2026-12-02
+  majLe: 2026-12-04

@@ -31,6 +31,23 @@ comprendre: |
   paysages. Ils abritent pourtant une faune et une flore riches (oiseaux, poissons, dunes, marais). On cherche donc à les
   **protéger** (réserves, règles d'aménagement), et chaque société aménage selon ses moyens.
   Les cas étudiés sont choisis par le professeur ; l'important est de savoir caractériser et différencier ces deux types de littoraux.
+figures:
+  - type: carte
+    fond: europe
+    cadre: { sud: 41, nord: 54, ouest: -2, est: 10 }
+    zones:
+      NLD: hachures
+    points:
+      - { nom: Rotterdam, lat: 51.92, lon: 4.48, symbole: carre, cote: e }
+      - { nom: Dunkerque, lat: 51.03, lon: 2.38, symbole: carre, cote: so }
+      - { nom: Côte d'Azur, lat: 43.6, lon: 6.9, symbole: triangle, cote: o }
+    legendeCarte:
+      entrees:
+        - { symbole: carre, texte: "Grand port (littoral industrialo-portuaire)" }
+        - { symbole: triangle, texte: "Littoral touristique" }
+        - { style: hachures, texte: "Pays-Bas" }
+    legende: "Exemples de littoraux cités dans la fiche."
+    alt: "Carte de l'ouest de l'Europe. Deux carrés marquent des grands ports : Rotterdam, aux Pays-Bas (hachurés), et Dunkerque, en France. Un triangle marque un littoral touristique : la Côte d'Azur, sur la Méditerranée."
 methode:
   etapes:
     - "Situer le littoral étudié sur une carte à plusieurs échelles."
@@ -88,4 +105,4 @@ meta:
     verdict: ok
     remarques:
       - "Dates, chiffres et rattachements vérifiés (programme HG 2020) ; cas d'étude signalés au choix de l'enseignant ; aucune erreur relevée."
-  majLe: 2026-12-02
+  majLe: 2026-12-04
